@@ -1,0 +1,90 @@
+SOURCE: https://oldbattletech.de/img/downloads/szenarien/citech3.zip
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_citech3_zip_20261218.zip
+TITLE: citech3.zip (Old BattleTech scenario)
+
+ZIP archive with 7 entries:
+  SZ-KARTE.PCX (159458 bytes)
+  VERT-01.PCX (141809 bytes)
+  VERT-02.PCX (137097 bytes)
+  ANGR-01.PCX (147363 bytes)
+  ANGR-02.PCX (137530 bytes)
+  CITECH-3.DOC (24064 bytes)
+  CITECH-3.TXT (2660 bytes)
+
+--- Preview: CITECH-3.TXT ---
+
+LUFTKAMPF
+
+"... LandungsSchiff White Command an Echo Flug 1: Wir haben zwei
+gegnerische Einheiten in der Ortung. Fliegen Sie Sektor 4-3-2 an und
+fangen Sie die J„ger ab ..."
+
+
+SITUATION
+Black Earth
+Mai 3050
+    Dem Kommandanten der Luftstreitkr„fte der Gerfalken-Galaxie war es
+gleich zu Beginn der Operationen auf Black Earth gelungen, die
+gegnerischen Luft-/Raumj„ger noch am Boden zu Ѓberraschen. Trotzdem
+erlaubte er den Piloten der 17. Skye RKG, ihre J„ger zu bemannen und
+aufzusteigen. In der sich dann entwickelnden Luftschlacht wurden die
+Flieger der Siebzehnten nahezu komplett ausgeschaltet; sp„ter waren die
+Luft-/Raumj„ger der Inneren Sph„re dann nur noch vereinzelt dazu imstande,
+ihren arg in Bedr„ngnis geratenen Bodentruppen zu Hilfe zu kommen.
+
+
+SPIELVORBEREITUNGEN
+    Benutzen Sie fЃr dieses Luftkampf-Szenario die (leeren) RЃckseiten
+zweier normaler BattleTech-Karten und legen Sie sie wie gezeigt
+nebeneinander aus. (Siehe SZ-KARTE.PCX)
+
+
+ANGREIFER
+    Die Angreifer dieses Szenarios sind zwei Omnij„ger des Trin„rsterns
+Echo des 305. AngriffsSternhaufens.
+
+Pilot Stellan (BordschЃtze 4, Pilot 4); Visigoth PRIME
+Pilot Clay (BordschЃtze 4, Pilot 4); Sulla PRIME
+
+Aufstellung
+    Der Angreifer kommt in der ersten Runde Ѓber die Seite der Karte ins
+Spiel, die der vom Verteidiger gew„hlten Heimatseite gegenЃberliegt.
+
+
+VERTEIDIGER
+    Die Verteidiger sind in diesem Szenario zwei Luft-/Raumj„ger der 17.
+Skye RKG.
+
+Pilot McAndrews (BordschЃtze 4, Pilot 5); KL-15 Killer
+Pilot Harbich (BordschЃtze 4, Pilot 5); F-90 Stingray
+
+Aufstellung
+    Vor Spielbeginn w„hlt der Verteidiger, ob er in der ersten Runde Ѓber
+die westliche oder ”stliche Kartenseite ins Spiel kommen m”chte.
+
+
+SIEGESBEDINGUNGEN
+    Es gewinnt die Seite, der es gelingt, s„mtliche Luft-/Raumj„ger des
+Gegners zu vernichten. Maschinen, die infolge von Kampfauswirkungen
+unfreiwillig den Spielplan verlassen mЃssen, gelten in diesem Zusammenhang
+als vernichtet.
+
+
+SONDERREGELN
+    Die Clans spielen das gesamte Szenario hindurch nach der Ehrenstufe
+2.
+    Sollte der Verteidiger das Szenario gewinnen, so dЃrfen all seine
+Ѓberlebenden Luft-/Raumj„ger im Rahmen von Szenario 4 LuftunterstЃtzung
+fliegen. Dies mЃssen sie allerdings in ihrem gegenw„rtigen Zustand tun;
+weder k”nnen sie eventuell hier erlittene Kampfsch„den reparieren, noch
+darf Treibstoff nachgetankt werden. Falls der Verteidiger in Szenario 4
+Bomben einsetzen m”chte, so mЃssen seine Luft-/Raumj„ger diese bereits zu
+Beginn von Szenario 3 mit sich fЃhren.
+
+
+
+(Szenario-Design: Frank Lenzer; Autor: Hartwig Nieder-Gassel)
+
+EndOfFile
+

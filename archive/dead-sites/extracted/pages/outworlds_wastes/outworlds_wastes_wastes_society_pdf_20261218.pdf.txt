@@ -1,0 +1,1001 @@
+SOURCE: https://raw.githubusercontent.com/Eudicods/outworlds-wastes/rules-pdf/society.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/outworlds_wastes/outworlds_wastes_wastes_society_pdf_20261218.pdf
+TITLE: Outworlds Wastes: society.pdf
+
+4                             65
+            6                             Clan
+            3                             Standard
+            260 Fusion                    Sniper
+
+                                               (hexes)
+
+Ultra AC/2           LA 1 2/Sht [DB,R/C]                  2 9 18 27   2*    LT(C) CT(C) RT(C)                           1
+Ultra AC/2           LA 1 2/Sht [DB,R/C]                  2 9 18 27
+Ultra AC/2           RA 1 2/Sht [DB,R/C]                  2 9 18 27   3     LL  RA                              RL      1
+Ultra AC/2           RA 1 2/Sht [DB,R/C]                  2 9 18 27
+                                                                      4     LA  RA                              RA      1
+
+                                                                      5     LA  RL                              RA      1
+
+Total Heat (Dissipation): 8 (20)                                      6     LL  RT                              RL      1
+
+                                                                      7     LT  CT                              RT      1
+
+                                                                      8     CT  LT                              CT      2
+
+                                                                      9     RT  LL                              LT      2
+
++3 Punch             LA -- 3                              ---- -- --  10    RA  LA                              LA      2
++3 Punch             RA -- 3                              ---- -- --
+-2 Kick              -- -- 13                             ---- -- --  11    RL  LA                              LL      2
+Vs Death From Above  -- -- 20                             ---- -- --
+Vs Charge            -- -- 6.5/hex                        ---- -- --  12    HD  HD                              HD      2
+-1 Push              -- ----                              ---- -- --
+                                                                      *A result of 2 may inict a critical hit.
+
+Ammo: (Ultra AC/2) 270                                                1 LT  LA  RT  LL                              RL     RL
+Quirks: Anti-Aircraft Targeting, Improved Communications
+                                                                      2 LT  LT  RT  LL                              RL     RL
+
+                                                                      3 CT CT   CT  LL                              RL     RL
+
+1345                                                                  4 LA  RT  RA  LL                              LL     RL
+
+                                                                      5 LA RA   RA  LL                              LL     RL
+
+                                                                      6 HD HD   HD  LL                              LL     RL
+
+                                                                                                                                                                                Overow
+
+                                    Roll Again
+
+Endo Steel                          Roll Again                              Endo Steel                                          Heat                      Double  Heat Sinks:
+Endo Steel                                                                  Roll Again                                         Level*                                  10 (20)
+Roll Again                                                                  Roll Again                                                         Effects
+Roll Again                                                                  Roll Again                                           30    Shutdown
+Roll Again                                                                  Roll Again                                           28    Ammo Exp, avoid on 8+
+Roll Again                                                                  Roll Again                                           26    Shutdown, avoid on 10+
+                                                                                                                                 25    -5 Movement Points
+                 (CASE)                                                                         (CASE)                           24    +4 Modier to Fire
+                                                                                                                                 23    Ammo Exp, avoid on 6+
+Endo Steel                                                                  Endo Steel                                           22    Shutdown, avoid on 8+
+Endo Steel                                                                  Endo Steel                                           20    -4 Movement Points
+Roll Again                                                                  Roll Again                                           19    Ammo Exp, avoid on 4+
+Roll Again                                                                  Roll Again                                           18    Shutdown, avoid on 6+
+Roll Again                                                                  Roll Again                                           17    +3 Modier to Fire
+Roll Again                                                                  Roll Again                                           15    -3 Movement Points
+Roll Again                                                                  Roll Again                                           14    Shutdown, avoid on 4+
+Roll Again                                                                  Roll Again                                           13    +2 Modier to Fire
+                                                                                                                                 10    -2 Movement Points
+Roll Again                                                                  Roll Again                                            8    +1 Modier to Fire
+Roll Again                                                                  Roll Again                                            5    -1 Movement Points
+
+
+6                                               40
+9                                               Clan
+6                                               Standard
+240 Fusion                                      Striker
+
+ER Large Laser       CT 12         10 [DE]           (hexes)      2*    LT(C)  CT(C)                            RT(C)      1
+ATM 3                LT 2          [M,C,S]
+                                   2/Msl              -- 8 15 25  3     LL     RA                               RL         1
+  Standard           RT 2          1/Msl
+  Extended Range                   3/Msl              4 5 10 15   4     LA     RA                               RA         1
+  High Explosive     HD 2          [M,C,S]            4 9 18 27
+ATM 3                              2/Msl              --3 6 9     5     LA     RL                               RA         2
+  Standard                         1/Msl
+  Extended Range                   3/Msl              4 5 10 15   6     LL     RT                               RL         2
+  High Explosive                   5 [DE]             4 9 18 27
+ER Small Laser                                        --3 6 9     7     LT     CT                               RT         2
+                                                      --2 4 6
+                                                                  8     CT     LT                               CT         2
+                                                      ---- -- --
+                                                      ---- -- --  9     RT     LL                               LT         2
+                                                      ---- -- --
+                                                      ---- -- --  10    RA     LA                               LA         3
+                                                      ---- -- --
+Total Heat (Dissipation): 18 (20)                     ---- -- --  11    RL     LA                               LL         3
+                                                      ---- -- --
+                                                                  12    HD     HD                               HD         3
+
+      Punch          LA -- 4                                      *A result of 2 may inict a critical hit.
+                     RA -- 4                                      Artemis IV FCS: +2
+      Punch          -- --8
+-2 Kick              -- --8
+-1 Club              -- -- 12
+Vs Death From Above  -- -- 4/hex
+Vs Charge            -- ----
+-1 Push
+
+Ammo: (ATM 3 ER) 20, (ATM 3 HE) 20, (ATM 3) 20                    1 LT  LA     RT                           LL         RL     RL
+Quirks: Battle Fists (LA), Battle Fists (RA)
+                                                                  2 LT  LT     RT                           LL         RL     RL
+
+                                                                  3 CT  CT     CT                           LL         RL     RL
+
+1328 (1475)                                                       4 LA  RT     RA                           LL         LL     RL
+
+                                                                  5 LA  RA     RA                           LL         LL     RL
+
+                                                                  6 HD  HD     HD                           LL         LL     RL
+
+                                                                                                                                                                                   Overow
+
+Ferro-Fibrous                                   Roll Again              Ferro-Fibrous                                              Heat                      Double  Heat Sinks:
+Roll Again                                                              Roll Again                                                Level*                                  10 (20)
+Roll Again                                                              Roll Again                                                                Effects
+Roll Again                                                              Roll Again                                                  30    Shutdown
+Roll Again                                                              Roll Again                                                  28    Ammo Exp, avoid on 8+
+Roll Again                                                              Roll Again                                                  26    Shutdown, avoid on 10+
+                                                                        Roll Again                                                  25    -5 Movement Points
+                 (CASE)                                                 Roll Again                                                  24    +4 Modier to Fire
+                                                                                                                                    23    Ammo Exp, avoid on 6+
+Endo Steel                                                                                  (CASE)                                  22    Shutdown, avoid on 8+
+Ferro-Fibrous                                                                                                                       20    -4 Movement Points
+Ferro-Fibrous                                                           Endo Steel                                                  19    Ammo Exp, avoid on 4+
+Ferro-Fibrous                                                           Endo Steel                                                  18    Shutdown, avoid on 6+
+Roll Again                                                              Ferro-Fibrous                                               17    +3 Modier to Fire
+Roll Again                                                              Ferro-Fibrous                                               15    -3 Movement Points
+                                                                        Roll Again                                                  14    Shutdown, avoid on 4+
+Endo Steel                                                                                                                          13    +2 Modier to Fire
+Endo Steel                                                              Endo Steel                                                  10    -2 Movement Points
+                                                                        Endo Steel                                                   8    +1 Modier to Fire
+                                                                                                                                     5    -1 Movement Points
+
+
+6                                        40
+9                                        Clan
+6                                        Standard
+240 XL                                   Striker
+
+                                              (hexes)
+
+LB 10-X AC           RA 2 10 [DB,C/F/S]  -- 6 12 18             2*    LT(C) CT(C) RT(C)                           3
+ER Medium Laser      LT 5 7 [DE]         -- 5 10 15
+ER Medium Laser      CT 5 7 [DE]         -- 5 10 15             3     LL          RA                      RL      3
+
+Total Heat (Dissipation): 12 (10)                               4     LA          RA                      RA      4
+
+                                                                5     LA          RL                      RA      6
+
+                                                                6     LL          RT                      RL      6
+
+                                                                7     LT          CT                      RT      6
+
+                                                                8     CT          LT                      CT      6
+
+                                                                9     RT          LL                      LT      8
+
+     Punch           LA -- 4             ---- -- --             10    RA          LA                      LA      8
++1 Punch             RA -- 4             ---- -- --
+-2 Kick              -- --8              ---- -- --             11    RL          LA                      LL      10
+Vs Death From Above  -- -- 12            ---- -- --
+Vs Charge            -- -- 4/hex         ---- -- --             12    HD          HD                      HD      10
+-1 Push              -- ----             ---- -- --
+                                                                *A result of 2 may inict a critical hit.
+
+Ammo: (LB 10-X) 20, (LB 10-X Cluster) 20                        1 LT  LA  RT          LL                      RL     RL
+Quirks: Improved Targeting (Long), Improved Targeting (Medium)
+                                                                2 LT  LT  RT          LL                      RL     RL
+
+                                                                3 CT CT   CT          LL                      RL     RL
+
+1256 (1395)                                                     4 LA  RT  RA          LL                      LL     RL
+
+                                                                5 LA RA   RA          LL                      LL     RL
+
+                                                                6 HD HD   HD          LL                      LL     RL
+
+                                                                                                                                                                        Overow
+
+                                   Roll Again
+
+Roll Again                                                            Roll Again
+Roll Again                                                            Roll Again
+Roll Again                                                            Roll Again
+Roll Again                                                            Roll Again
+Roll Again
+Roll Again                                                                                (CASE)
+Roll Again
+Roll Again
+
+Endo Steel                         Endo Steel                                                                             Heat                           Heat Sinks:
+Endo Steel                                                                                                               Level*                                     10
+Endo Steel                                                                                                                               Effects
+Roll Again                                                            Endo Steel                                           30    Shutdown
+Roll Again                                                            Endo Steel                                           28    Ammo Exp, avoid on 8+
+Roll Again                                                            Endo Steel                                           26    Shutdown, avoid on 10+
+Roll Again                                                            Roll Again                                           25    -5 Movement Points
+Roll Again                                                                                                                 24    +4 Modier to Fire
+                                                                                                                           23    Ammo Exp, avoid on 6+
+                                                                                                                           22    Shutdown, avoid on 8+
+                                                                                                                           20    -4 Movement Points
+                                                                                                                           19    Ammo Exp, avoid on 4+
+                                                                                                                           18    Shutdown, avoid on 6+
+                                                                                                                           17    +3 Modier to Fire
+                                                                                                                           15    -3 Movement Points
+                                                                                                                           14    Shutdown, avoid on 4+
+                                                                                                                           13    +2 Modier to Fire
+                                                                                                                           10    -2 Movement Points
+                                                                                                                            8    +1 Modier to Fire
+                                                                                                                            5    -1 Movement Points
+
+
+           8                               25
+           12                              Clan
+           0                               Standard
+                                           Striker
+            200 Fusion
+                                                (hexes)
+-2 Medium Pulse Laser     CT 4     7 [P]                                2*        LT(C)       CT(C)                   RT(C)
+     ER Small Laser       LA 2     5 [DE]       -- 4 8 12                                                               RL
+     ER Small Laser       LA 2     5 [DE]       --2 4 6                 3         LL          RA                       RA
+     ER Small Laser       LA 2     5 [DE]       --2 4 6                                                                RA
+     ER Small Laser       LA 2     5 [DE]       --2 4 6                 4         LA          RA                        RL
+     ER Small Laser       RA 2     5 [DE]       --2 4 6                                                                 RT
+     ER Small Laser       RA 2     5 [DE]       --2 4 6                 5         LA          RL                       CT
+     ER Small Laser       RA 2     5 [DE]       --2 4 6                                                                 LT
+     ER Small Laser       RA 2     5 [DE]       --2 4 6                 6         LL          RT                       LA
+                                                --2 4 6                                                                 LL
+                                                                        7         LT          CT                       HD
+
+                                                                        8         CT          LT
+
+                                                                        9         RT          LL
+
+                                                                        10        RA          LA
+
+Total Heat (Dissipation): 20 (20)                                       11        RL          LA
+
+                                                                        12        HD          HD
+
+                                                                        *A result of 2 may inict a critical hit.
+
++3 Punch                  LA -- 1          ---- -- --                   1 LT  LA          RT  LL                  RL  RL
++3 Punch                  RA -- 1          ---- -- --
+-2 Kick                   -- --5           ---- -- --
+Vs Charge                 -- -- 2.5/hex    ---- -- --
+-1 Push                   -- ----          ---- -- --
+
+Quirks: Easy to Maintain, Narrow/Low Prole, No/Minimal Arms, Weak Legs  2 LT  LT          RT  LL                  RL  RL
+
+                                                                        3 CT CT           CT  LL                  RL  RL
+
+           990 (1100)                                                   4 LA  RT          RA  LL                  LL  RL
+
+                                                                        5 LA RA           RA  LL                  LL  RL
+
+                                                                        6 HD HD           HD  LL                  LL  RL
+
+                                                                                                                                                                              Overow
+
+                                           Ferro-Fibrous
+
+           Roll Again                                                         Roll Again
+           Roll Again                                                         Roll Again
+           Roll Again                                                         Roll Again
+           Roll Again                                                         Roll Again
+           Roll Again                                                         Roll Again
+           Roll Again                                                         Roll Again
+
+           Endo Steel                      Endo Steel                         Endo Steel                                      Heat                      Double  Heat Sinks:
+           Endo Steel                                                         Endo Steel                                     Level*                                  10 (20)
+           Ferro-Fibrous                                                      Ferro-Fibrous                                                  Effects
+           Ferro-Fibrous                                                      Ferro-Fibrous                                    30    Shutdown
+           Roll Again                                                         Roll Again                                       28    Ammo Exp, avoid on 8+
+           Roll Again                                                         Roll Again                                       26    Shutdown, avoid on 10+
+           Roll Again                                                         Roll Again                                       25    -5 Movement Points
+           Roll Again                                                         Roll Again                                       24    +4 Modier to Fire
+           Roll Again                                                         Roll Again                                       23    Ammo Exp, avoid on 6+
+           Roll Again                                                         Roll Again                                       22    Shutdown, avoid on 8+
+                                                                                                                               20    -4 Movement Points
+           Endo Steel                                                         Endo Steel                                       19    Ammo Exp, avoid on 4+
+           Ferro-Fibrous                                                      Ferro-Fibrous                                    18    Shutdown, avoid on 6+
+                                                                                                                               17    +3 Modier to Fire
+                                                                                                                               15    -3 Movement Points
+                                                                                                                               14    Shutdown, avoid on 4+
+                                                                                                                               13    +2 Modier to Fire
+                                                                                                                               10    -2 Movement Points
+                                                                                                                                8    +1 Modier to Fire
+                                                                                                                                5    -1 Movement Points
+
+
+           8                               25
+           12                              Clan
+           0                               Standard
+                                           Striker
+            200 Fusion
+                                                (hexes)
+-2 Medium Pulse Laser     CT 4     7 [P]                                2*        LT(C)       CT(C)                   RT(C)
+     ER Small Laser       LA 2     5 [DE]       -- 4 8 12                                                               RL
+     ER Small Laser       LA 2     5 [DE]       --2 4 6                 3         LL          RA                       RA
+     ER Small Laser       LA 2     5 [DE]       --2 4 6                                                                RA
+     ER Small Laser       LA 2     5 [DE]       --2 4 6                 4         LA          RA                        RL
+     ER Small Laser       RA 2     5 [DE]       --2 4 6                                                                 RT
+     ER Small Laser       RA 2     5 [DE]       --2 4 6                 5         LA          RL                       CT
+     ER Small Laser       RA 2     5 [DE]       --2 4 6                                                                 LT
+     ER Small Laser       RA 2     5 [DE]       --2 4 6                 6         LL          RT                       LA
+                                                --2 4 6                                                                 LL
+                                                                        7         LT          CT                       HD
+
+                                                                        8         CT          LT
+
+                                                                        9         RT          LL
+
+                                                                        10        RA          LA
+
+Total Heat (Dissipation): 20 (20)                                       11        RL          LA
+
+                                                                        12        HD          HD
+
+                                                                        *A result of 2 may inict a critical hit.
+
++3 Punch                  LA -- 1          ---- -- --                   1 LT  LA          RT  LL                  RL  RL
++3 Punch                  RA -- 1          ---- -- --
+-2 Kick                   -- --5           ---- -- --
+Vs Charge                 -- -- 2.5/hex    ---- -- --
+-1 Push                   -- ----          ---- -- --
+
+Quirks: Easy to Maintain, Narrow/Low Prole, No/Minimal Arms, Weak Legs  2 LT  LT          RT  LL                  RL  RL
+
+                                                                        3 CT CT           CT  LL                  RL  RL
+
+           990 (1100)                                                   4 LA  RT          RA  LL                  LL  RL
+
+                                                                        5 LA RA           RA  LL                  LL  RL
+
+                                                                        6 HD HD           HD  LL                  LL  RL
+
+                                                                                                                                                                              Overow
+
+                                           Ferro-Fibrous
+
+           Roll Again                                                         Roll Again
+           Roll Again                                                         Roll Again
+           Roll Again                                                         Roll Again
+           Roll Again                                                         Roll Again
+           Roll Again                                                         Roll Again
+           Roll Again                                                         Roll Again
+
+           Endo Steel                      Endo Steel                         Endo Steel                                      Heat                      Double  Heat Sinks:
+           Endo Steel                                                         Endo Steel                                     Level*                                  10 (20)
+           Ferro-Fibrous                                                      Ferro-Fibrous                                                  Effects
+           Ferro-Fibrous                                                      Ferro-Fibrous                                    30    Shutdown
+           Roll Again                                                         Roll Again                                       28    Ammo Exp, avoid on 8+
+           Roll Again                                                         Roll Again                                       26    Shutdown, avoid on 10+
+           Roll Again                                                         Roll Again                                       25    -5 Movement Points
+           Roll Again                                                         Roll Again                                       24    +4 Modier to Fire
+           Roll Again                                                         Roll Again                                       23    Ammo Exp, avoid on 6+
+           Roll Again                                                         Roll Again                                       22    Shutdown, avoid on 8+
+                                                                                                                               20    -4 Movement Points
+           Endo Steel                                                         Endo Steel                                       19    Ammo Exp, avoid on 4+
+           Ferro-Fibrous                                                      Ferro-Fibrous                                    18    Shutdown, avoid on 6+
+                                                                                                                               17    +3 Modier to Fire
+                                                                                                                               15    -3 Movement Points
+                                                                                                                               14    Shutdown, avoid on 4+
+                                                                                                                               13    +2 Modier to Fire
+                                                                                                                               10    -2 Movement Points
+                                                                                                                                8    +1 Modier to Fire
+                                                                                                                                5    -1 Movement Points
+
+
+              9                            35
+              14                           Clan
+              7                            Standard
+                                           Striker
+               315 XL
+                                                (hexes)
+
+Streak SRM 4           CT 3 2/Msl [M,C]    -- 4 8 12     2* LT(C) CT(C) RT(C) 1                           2
+SRM 6                  LA 4 2/Msl [M,C,S]  --3 6 9
+SRM 6                  RA 4 2/Msl [M,C,S]  --3 6 9       3     LL      RA      RL                  2      2
+
+Total Heat (Dissipation): 11 (20)                        4     LA      RA      RA                  2      3
+
+                                                         5     LA      RL      RA                  2      3
+
+                                                         6     LL      RT      RL                  2      4
+
+                                                         7     LT      CT      RT                  3      4
+
+                                                         8     CT      LT      CT                  3      4
+
+                                                         9     RT      LL      LT                  3      5
+
++3 Punch               LA -- 2             ---- -- --    10    RA      LA      LA                  3      5
++3 Punch               RA -- 2             ---- -- --
+-2 Kick                -- --7              ---- -- --    11    RL      LA      LL                  4      6
+Vs Death From Above    -- -- 11            ---- -- --
+Vs Charge              -- -- 3.5/hex       ---- -- --    12    HD      HD      HD                  4      6
+-1 Push                -- ----             ---- -- --
+                                                         *A result of 2 may inict a critical hit.
+
+Ammo: (Streak SRM 4) 25, (SRM 6) 30                      1 LT      LA      RT  LL                     RL  RL
+Quirks: No/Minimal Arms
+                                                         2 LT      LT      RT  LL                     RL  RL
+
+                                                         3 CT CT           CT  LL                     RL  RL
+
+890 (1047)                                               4 LA      RT      RA  LL                     LL  RL
+
+                                                         5 LA RA           RA  LL                     LL  RL
+
+                                                         6 HD HD           HD  LL                     LL  RL
+
+                                                                                                                                                               Overow
+
+                                      Ferro-Fibrous
+
+Ferro-Fibrous                                                  Ferro-Fibrous
+Roll Again                                                     Roll Again
+Roll Again                                                     Roll Again
+Roll Again                                                     Roll Again
+Roll Again                                                     Roll Again
+Roll Again                                                     Roll Again
+Roll Again                                                     Roll Again
+Roll Again                                                     Roll Again
+Roll Again                                                     Roll Again
+
+                 (CASE)                                                            (CASE)
+
+Endo Steel                                                     Endo Steel                                      Heat                      Double  Heat Sinks:
+Endo Steel                                                     Endo Steel                                     Level*                                  10 (20)
+Endo Steel                                                     Endo Steel                                                     Effects
+Endo Steel                                                     Ferro-Fibrous                                    30    Shutdown
+Ferro-Fibrous                                                  Ferro-Fibrous                                    28    Ammo Exp, avoid on 8+
+Ferro-Fibrous                                                  Roll Again                                       26    Shutdown, avoid on 10+
+Roll Again                                                     Roll Again                                       25    -5 Movement Points
+Roll Again                                                                                                      24    +4 Modier to Fire
+                                                                                                                23    Ammo Exp, avoid on 6+
+                                                                                                                22    Shutdown, avoid on 8+
+                                                                                                                20    -4 Movement Points
+                                                                                                                19    Ammo Exp, avoid on 4+
+                                                                                                                18    Shutdown, avoid on 6+
+                                                                                                                17    +3 Modier to Fire
+                                                                                                                15    -3 Movement Points
+                                                                                                                14    Shutdown, avoid on 4+
+                                                                                                                13    +2 Modier to Fire
+                                                                                                                10    -2 Movement Points
+                                                                                                                 8    +1 Modier to Fire
+                                                                                                                 5    -1 Movement Points
+
+
+13       ProtoMech
+Striker
+                    1 Plasma Cannon  MG [DE,H,AI]  -- 6 12 18
+                                                   ---- -- --
+         5          vs Frenzy
+         8                           --3
+         5
+
+                    Ammo: (Plasma Cannon) 10
+
+                    538              Standard
+
+
+7               1 ER Medium Laser  MG 7 [DE]  -- 5 10 15
+Brawler                                       ---- -- --
+                vs Frenzy          --2
+             5
+             8
+             5
+
+                336                Standard
+
+
+9                   1  Imp. Heavy Medium  T 10 [DE,X]  --3 6 9
+Ambusher            1  Laser              T [E]        ---- -- --
+                vs     Magnetic Clamps    --2          ---- -- --
+             3         System
+             5
+             5         Frenzy
+
+                       300                Standard
+
+
+10  ProtoMech
+
+Ambusher            1  Fusillade Launcher      MG [M,C,S]
+                         Standard                     2/Msl
+    4               1    Extended Range               1/Msl    4 5 10 15
+    6               1    High Explosive               3/Msl    4 9 18 27
+    0          vs                                              --3 6 9
+                       AP Gauss Rie            RA 3 [DB,AI,X]  --3 6 9
+                       Magnetic Clamps System   T [E]          ---- -- --
+                       Frenzy                   --3            ---- -- --
+
+               Ammo: (AP Gauss) 40
+
+                       272              Standard
+
+                                    2                                      1
+
+                                    3                                      1
+
+                                    4                                      1
+
+                                    5                                      2
+
+                                    6                                      2
+
+                                    7                                      2
+
+                                    8                                      2
+
+                                    9                                      2
+
+                                    10                                     3
+
+                                    11                                     3
+
+                                    12                                     3
+
+
+7        (Quad)
+
+Striker              1 SRM 4              T 2/Msl [M,C,S]  --3 6 9
+                     1 Quad Melee System  T [E]            ---- -- --
+         5       vs Frenzy                --4              ---- -- --
+         8
+         0            Ammo: (SRM 4) 10
+
+                 255      EDP
+
+                      2                                                1
+
+                      3                                                2
+
+                      4                                                2
+
+                      5                                                2
+
+                      6                                                2
+
+                      7                                                3
+
+                      8                                                3
+
+                      9                                                3
+
+                      10                                               3
+
+                      11                                               4
+
+                      12                                               4
+
+
+1                                    2                                                                        0
+                                                                                                              +2
+1 Advanced SRM 2 (Body)   2/Msl [M,C,S] -- 4 8 12                                                             +5
+1 ER Small Laser                                                                                              +7
+1 Heavy Battle Claw       5 [DE]     --24 6
+                                                                                                              +2
+                                     ------ --                                                                +5
+
+Ammo: (Advanced SRM 2) 2
+
+                                                Standard (Basic)     Juggernaut     299
+
+   2                              1                1              1              2
+
+   3                              1                1              2              2
+
+   4                              1                1              2              3
+
+   5                              1                2              2              3
+
+   6                              1                2              2              4
+
+   7                              1                2              3              4
+
+   8                              2                2              3              4                           +0 +0 +0 +0 +1 +2
+                                                                                                             +0 +0 +0 +1 +2 +3
+   9                              2                2              3              5                           +0 +0 +1 +2 +3 +4
+                                                                                                             +0 +1 +2 +3 +4 +5
+   10                             2                3              3              5                           +1 +2 +3 +4 +5 +6
+                                                                                                             +2 +3 +4 +5 +6 +7
+   11                             2                3              4              6
+
+   12                             2                3              4              6
+
+                                                                                         Claws with magnets   -1
+
+                                                                                                                                                     -2
+                                                                                                                                                     -4
+                                                                                                                                                     -2
+                                                                                         *Modiers are cumulative
+
+                                                                                                 Head                 Head
+                                                                                         Rear Center Torso    Front Right Torso
+                                                                                          Rear Right Torso    Rear Center Torso
+                                                                                         Front Right Torso     Rear Right Torso
+                                                                                                              Front Right Torso
+                                                                                              Right Arm       Front Center Torso
+                                                                                         Front Center Torso    Front Left Torso
+                                                                                                                Rear Left Torso
+                                                                                               Left Arm       Rear Center Torso
+                                                                                          Front Left Torso     Front Left Torso
+                                                                                           Rear Left Torso
+                                                                                         Rear Center Torso            Head
+
+                                                                                                 Head
+
+                                                                                              Right Torso                                                Right Side
+                                                                                              Left Torso                                                 Right Side
+                                                                                         Right Torso (rear)                                              Left Side
+                                                                                          Left Torso (rear)                                              Left Side
+                                                                                         Center Torso (rear)
+                                                                                             Center Torso                                                   Rear
+                                                                                                                                                            Rear
+
+                                                                                                            Right Side (Unit 1/Unit 2)
+                                                                                                            Right Side (Unit 1/Unit 2)
+                                                                                                             Left Side (Unit 1/Unit 2)
+                                                                                                             Left Side (Unit 1/Unit 2)
+
+                                                                                                                Rear (Unit 1/Unit 2)
+                                                                                                                Rear (Unit 1/Unit 2)
+                                                                                         *Unit 1 and Unit 2 represent two battle armor units.
+
+
+1                                    2                                                                        0
+                                                                                                              +2
+1 Advanced SRM 2 (Body)   2/Msl [M,C,S] -- 4 8 12                                                             +5
+1 ER Small Laser                                                                                              +7
+1 Heavy Battle Claw       5 [DE]     --24 6
+                                                                                                              +2
+                                     ------ --                                                                +5
+
+Ammo: (Advanced SRM 2) 2
+
+                                                Standard (Basic)     Juggernaut     299
+
+   2                              1                1              1              2
+
+   3                              1                1              2              2
+
+   4                              1                1              2              3
+
+   5                              1                2              2              3
+
+   6                              1                2              2              4
+
+   7                              1                2              3              4
+
+   8                              2                2              3              4                           +0 +0 +0 +0 +1 +2
+                                                                                                             +0 +0 +0 +1 +2 +3
+   9                              2                2              3              5                           +0 +0 +1 +2 +3 +4
+                                                                                                             +0 +1 +2 +3 +4 +5
+   10                             2                3              3              5                           +1 +2 +3 +4 +5 +6
+                                                                                                             +2 +3 +4 +5 +6 +7
+   11                             2                3              4              6
+
+   12                             2                3              4              6
+
+                                                                                         Claws with magnets   -1
+
+                                                                                                                                                     -2
+                                                                                                                                                     -4
+                                                                                                                                                     -2
+                                                                                         *Modiers are cumulative
+
+                                                                                                 Head                 Head
+                                                                                         Rear Center Torso    Front Right Torso
+                                                                                          Rear Right Torso    Rear Center Torso
+                                                                                         Front Right Torso     Rear Right Torso
+                                                                                                              Front Right Torso
+                                                                                              Right Arm       Front Center Torso
+                                                                                         Front Center Torso    Front Left Torso
+                                                                                                                Rear Left Torso
+                                                                                               Left Arm       Rear Center Torso
+                                                                                          Front Left Torso     Front Left Torso
+                                                                                           Rear Left Torso
+                                                                                         Rear Center Torso            Head
+
+                                                                                                 Head
+
+                                                                                              Right Torso                                                Right Side
+                                                                                              Left Torso                                                 Right Side
+                                                                                         Right Torso (rear)                                              Left Side
+                                                                                          Left Torso (rear)                                              Left Side
+                                                                                         Center Torso (rear)
+                                                                                             Center Torso                                                   Rear
+                                                                                                                                                            Rear
+
+                                                                                                            Right Side (Unit 1/Unit 2)
+                                                                                                            Right Side (Unit 1/Unit 2)
+                                                                                                             Left Side (Unit 1/Unit 2)
+                                                                                                             Left Side (Unit 1/Unit 2)
+
+                                                                                                                Rear (Unit 1/Unit 2)
+                                                                                                                Rear (Unit 1/Unit 2)
+                                                                                         *Unit 1 and Unit 2 represent two battle armor units.
+
+
+                 1             3                                                                        0
+                                                                                                        +2
+1 SRM 2 (Body)      2/Msl [M,C,S] -- 3 6 9                                                              +5
+1 Small Laser                                                                                           +7
+1 Battle Claw       3 [DE]     --12 3
+                                                                                                        +2
+Ammo: (SRM 2) 2                ------ --                                                                +5
+
+                                            Standard (Basic)     Ambusher     230
+
+2                           1               1                 1            2
+
+3                           1               1                 2            2
+
+4                           1               1                 2            3
+
+5                           1               2                 2            3
+
+6                           1               2                 2            4
+
+7                           1               2                 3            4
+
+8                           2               2                 3            4                           +0 +0 +0 +0 +1 +2
+                                                                                                       +0 +0 +0 +1 +2 +3
+9                           2               2                 3            5                           +0 +0 +1 +2 +3 +4
+                                                                                                       +0 +1 +2 +3 +4 +5
+10                          2               3                 3            5                           +1 +2 +3 +4 +5 +6
+                                                                                                       +2 +3 +4 +5 +6 +7
+11                          2               3                 4            6
+
+12                          2               3                 4            6
+
+                                                                                   Claws with magnets   -1
+
+                                                                                                                                               -2
+                                                                                                                                               -4
+                                                                                                                                               -2
+                                                                                   *Modiers are cumulative
+
+                                                                                           Head                 Head
+                                                                                   Rear Center Torso    Front Right Torso
+                                                                                    Rear Right Torso    Rear Center Torso
+                                                                                   Front Right Torso     Rear Right Torso
+                                                                                                        Front Right Torso
+                                                                                        Right Arm       Front Center Torso
+                                                                                   Front Center Torso    Front Left Torso
+                                                                                                          Rear Left Torso
+                                                                                         Left Arm       Rear Center Torso
+                                                                                    Front Left Torso     Front Left Torso
+                                                                                     Rear Left Torso
+                                                                                   Rear Center Torso            Head
+
+                                                                                           Head
+
+                                                                                        Right Torso                                                Right Side
+                                                                                        Left Torso                                                 Right Side
+                                                                                   Right Torso (rear)                                              Left Side
+                                                                                    Left Torso (rear)                                              Left Side
+                                                                                   Center Torso (rear)
+                                                                                       Center Torso                                                   Rear
+                                                                                                                                                      Rear
+
+                                                                                                      Right Side (Unit 1/Unit 2)
+                                                                                                      Right Side (Unit 1/Unit 2)
+                                                                                                       Left Side (Unit 1/Unit 2)
+                                                                                                       Left Side (Unit 1/Unit 2)
+
+                                                                                                          Rear (Unit 1/Unit 2)
+                                                                                                          Rear (Unit 1/Unit 2)
+                                                                                   *Unit 1 and Unit 2 represent two battle armor units.
+
+
+                 1             3                                                                        0
+                                                                                                        +2
+1 SRM 2 (Body)      2/Msl [M,C,S] -- 3 6 9                                                              +5
+1 Small Laser                                                                                           +7
+1 Battle Claw       3 [DE]     --12 3
+                                                                                                        +2
+Ammo: (SRM 2) 2                ------ --                                                                +5
+
+                                            Standard (Basic)     Ambusher     230
+
+2                           1               1                 1            2
+
+3                           1               1                 2            2
+
+4                           1               1                 2            3
+
+5                           1               2                 2            3
+
+6                           1               2                 2            4
+
+7                           1               2                 3            4
+
+8                           2               2                 3            4                           +0 +0 +0 +0 +1 +2
+                                                                                                       +0 +0 +0 +1 +2 +3
+9                           2               2                 3            5                           +0 +0 +1 +2 +3 +4
+                                                                                                       +0 +1 +2 +3 +4 +5
+10                          2               3                 3            5                           +1 +2 +3 +4 +5 +6
+                                                                                                       +2 +3 +4 +5 +6 +7
+11                          2               3                 4            6
+
+12                          2               3                 4            6
+
+                                                                                   Claws with magnets   -1
+
+                                                                                                                                               -2
+                                                                                                                                               -4
+                                                                                                                                               -2
+                                                                                   *Modiers are cumulative
+
+                                                                                           Head                 Head
+                                                                                   Rear Center Torso    Front Right Torso
+                                                                                    Rear Right Torso    Rear Center Torso
+                                                                                   Front Right Torso     Rear Right Torso
+                                                                                                        Front Right Torso
+                                                                                        Right Arm       Front Center Torso
+                                                                                   Front Center Torso    Front Left Torso
+                                                                                                          Rear Left Torso
+                                                                                         Left Arm       Rear Center Torso
+                                                                                    Front Left Torso     Front Left Torso
+                                                                                     Rear Left Torso
+                                                                                   Rear Center Torso            Head
+
+                                                                                           Head
+
+                                                                                        Right Torso                                                Right Side
+                                                                                        Left Torso                                                 Right Side
+                                                                                   Right Torso (rear)                                              Left Side
+                                                                                    Left Torso (rear)                                              Left Side
+                                                                                   Center Torso (rear)
+                                                                                       Center Torso                                                   Rear
+                                                                                                                                                      Rear
+
+                                                                                                      Right Side (Unit 1/Unit 2)
+                                                                                                      Right Side (Unit 1/Unit 2)
+                                                                                                       Left Side (Unit 1/Unit 2)
+                                                                                                       Left Side (Unit 1/Unit 2)
+
+                                                                                                          Rear (Unit 1/Unit 2)
+                                                                                                          Rear (Unit 1/Unit 2)
+                                                                                   *Unit 1 and Unit 2 represent two battle armor units.
+
+
+                 1                   3                                                                       0
+                                                                                                             +2
+1 SRM 2 (Body)      2/Msl [M,C,S] -- 3 6 9                                                                   +5
+1 Flamer [BA]       2 [DE,H,AI] -- 1 2 3                                                                     +7
+1 Battle Claw
+                                      ------ --                                                              +2
+Ammo: (SRM 2) 2                                                                                              +5
+
+                                                 Standard (Basic)     Ambusher     208
+
+2                   1                            1                 1            2
+
+3                   1                            1                 2            2
+
+4                   1                            1                 2            3
+
+5                   1                            2                 2            3
+
+6                   1                            2                 2            4
+
+7                   1                            2                 3            4
+
+8                   2                            2                 3            4                           +0 +0 +0 +0 +1 +2
+                                                                                                            +0 +0 +0 +1 +2 +3
+9                   2                            2                 3            5                           +0 +0 +1 +2 +3 +4
+                                                                                                            +0 +1 +2 +3 +4 +5
+10                  2                            3                 3            5                           +1 +2 +3 +4 +5 +6
+                                                                                                            +2 +3 +4 +5 +6 +7
+11                  2                            3                 4            6
+
+12                  2                            3                 4            6
+
+                                                                                        Claws with magnets   -1
+
+                                                                                                                                                    -2
+                                                                                                                                                    -4
+                                                                                                                                                    -2
+                                                                                        *Modiers are cumulative
+
+                                                                                                Head                 Head
+                                                                                        Rear Center Torso    Front Right Torso
+                                                                                         Rear Right Torso    Rear Center Torso
+                                                                                        Front Right Torso     Rear Right Torso
+                                                                                                             Front Right Torso
+                                                                                             Right Arm       Front Center Torso
+                                                                                        Front Center Torso    Front Left Torso
+                                                                                                               Rear Left Torso
+                                                                                              Left Arm       Rear Center Torso
+                                                                                         Front Left Torso     Front Left Torso
+                                                                                          Rear Left Torso
+                                                                                        Rear Center Torso            Head
+
+                                                                                                Head
+
+                                                                                             Right Torso                                                Right Side
+                                                                                             Left Torso                                                 Right Side
+                                                                                        Right Torso (rear)                                              Left Side
+                                                                                         Left Torso (rear)                                              Left Side
+                                                                                        Center Torso (rear)
+                                                                                            Center Torso                                                   Rear
+                                                                                                                                                           Rear
+
+                                                                                                           Right Side (Unit 1/Unit 2)
+                                                                                                           Right Side (Unit 1/Unit 2)
+                                                                                                            Left Side (Unit 1/Unit 2)
+                                                                                                            Left Side (Unit 1/Unit 2)
+
+                                                                                                               Rear (Unit 1/Unit 2)
+                                                                                                               Rear (Unit 1/Unit 2)
+                                                                                        *Unit 1 and Unit 2 represent two battle armor units.
+
+
+                 1                   3                                                                       0
+                                                                                                             +2
+1 SRM 2 (Body)      2/Msl [M,C,S] -- 3 6 9                                                                   +5
+1 Flamer [BA]       2 [DE,H,AI] -- 1 2 3                                                                     +7
+1 Battle Claw
+                                      ------ --                                                              +2
+Ammo: (SRM 2) 2                                                                                              +5
+
+                                                 Standard (Basic)     Ambusher     208
+
+2                   1                            1                 1            2
+
+3                   1                            1                 2            2
+
+4                   1                            1                 2            3
+
+5                   1                            2                 2            3
+
+6                   1                            2                 2            4
+
+7                   1                            2                 3            4
+
+8                   2                            2                 3            4                           +0 +0 +0 +0 +1 +2
+                                                                                                            +0 +0 +0 +1 +2 +3
+9                   2                            2                 3            5                           +0 +0 +1 +2 +3 +4
+                                                                                                            +0 +1 +2 +3 +4 +5
+10                  2                            3                 3            5                           +1 +2 +3 +4 +5 +6
+                                                                                                            +2 +3 +4 +5 +6 +7
+11                  2                            3                 4            6
+
+12                  2                            3                 4            6
+
+                                                                                        Claws with magnets   -1
+
+                                                                                                                                                    -2
+                                                                                                                                                    -4
+                                                                                                                                                    -2
+                                                                                        *Modiers are cumulative
+
+                                                                                                Head                 Head
+                                                                                        Rear Center Torso    Front Right Torso
+                                                                                         Rear Right Torso    Rear Center Torso
+                                                                                        Front Right Torso     Rear Right Torso
+                                                                                                             Front Right Torso
+                                                                                             Right Arm       Front Center Torso
+                                                                                        Front Center Torso    Front Left Torso
+                                                                                                               Rear Left Torso
+                                                                                              Left Arm       Rear Center Torso
+                                                                                         Front Left Torso     Front Left Torso
+                                                                                          Rear Left Torso
+                                                                                        Rear Center Torso            Head
+
+                                                                                                Head
+
+                                                                                             Right Torso                                                Right Side
+                                                                                             Left Torso                                                 Right Side
+                                                                                        Right Torso (rear)                                              Left Side
+                                                                                         Left Torso (rear)                                              Left Side
+                                                                                        Center Torso (rear)
+                                                                                            Center Torso                                                   Rear
+                                                                                                                                                           Rear
+
+                                                                                                           Right Side (Unit 1/Unit 2)
+                                                                                                           Right Side (Unit 1/Unit 2)
+                                                                                                            Left Side (Unit 1/Unit 2)
+                                                                                                            Left Side (Unit 1/Unit 2)
+
+                                                                                                               Rear (Unit 1/Unit 2)
+                                                                                                               Rear (Unit 1/Unit 2)
+                                                                                        *Unit 1 and Unit 2 represent two battle armor units.

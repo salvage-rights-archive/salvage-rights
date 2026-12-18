@@ -1,0 +1,37 @@
+SOURCE: https://raw.githubusercontent.com/Eudicods/outworlds-wastes/rules-pdf/pride-2024-part-1-pirate-point.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/outworlds_wastes/outworlds_wastes_wastes_pride_2024_part_1_pirate_point_pdf_20261218.pdf
+TITLE: Outworlds Wastes: pride-2024-part-1-pirate-point.pdf
+
+------------------------ START TRANSMISSION -----------------------  Secondary Objectives:
+                                                                     Hoist the Flag. Randomly earn 1 Battlefield Support (BSP) action
+                                       STRIKE BACK                   for each flag hoisted over a control point. Secure a control point
+                                                                     by occupying the control point with a 'Mech with no enemy units in
+'RED CELL' IS A VIOLENT SPLINTER GROUP FORMED FROM WORD OF BLAKE     adjacent hexes. Select the BSP by random roll or by drawing from
+REMNANTS. THEY MANDATE STRICT ADHERENCE TO THEIR INTERPRETATION OF   the BSP deck.
+BLAKEIST IDEOLOGY AND RESTRICT LOCAL POPULATIONS THEY CONTROL.       Capture the Turrets. If a friendly infantry unit ends its turn in
+TETSKI IS AN ABANDONED SYSTEM NEAR THE MAGISTRACY OF CANOPUS.        the same hex as turret, it may capture the turret. During the End
+TETSKI WAS ABANDONED DURING THE SECOND SUCCESSION WAR DUE TO         Phase, the turret may be destroyed or the infantry unit inside the
+CONTAMINATION FROM BIOLOGICAL AGENTS RELEASED DURING THE CONFLICT    turret may use the turret weapons with their gunnery skill during
+WITH THE TAURIAN CONCORDAT. THE 'RED CELL' APPEARS TO HAVE REMOVED   the next turn.
+THE CONTAMINATION.                                                   Each player is encouraged to pick a flag to physically place on the
+SEVERAL MAGISTRACY WORLDS ARE WITHIN RANGE OF TETSKI; IT IS          battlefield when they Hoist the Flag. You're fighting oppressive
+THEREFORE CRITICAL THAT WE PREVENT 'RED CELL' OPERATIONS IN THE      Blakeist extremists, so flags signaling inclusion or non-conformity
+REGION. A STRIKE ON THEIR MAIN BASE SHOULD CURTAIL THEIR             are encouraged; but don't let me tell you what to do!
+OPERATIONS.
+Unit Limits: 5K BV for each force dropping on the planet and a       See Wikipedia for some sample flags:
+corresponding 4K BV of defending forces.                             https://en.wikipedia.org/wiki/Jolly_Roger
+Map: One central mapsheet with a large base and 8 adjoining          https://en.wikipedia.org/wiki/Pride_flag
+mapsheets with flat desert terrain. The GM places 2 control points   Optional Rules:
+and 2 turrets for every friendly force. The turrets are heavy        Trace contamination. All conventional infantry must be XCT troops.
+buildings with a construction factor of 100. Turrets contain 2 ER    Any attack against infantry does an additional 1D6 damage. Vehicles
+Large Lasers or 2 Clan LRM 10s. The GM also secretly determines      suffer Crew Stunned when the armor is breached. MechWarriors suffer
+where all defending forces are positioned.                           one additional warrior hit if the cockpit takes damage.
+                                                                     Resources:
+Deployment: Friendly units may drop in any of the outer 8
+mapsheets. Roll a PSR for each dropping unit. If the unit fails,      Outworlds Wastes - https://outworlds-wastes.jeremylt.org
+they scatter in a random direction by 1D6 hexes. Apply 1 level of                                       Editor: Jeremy L Thompson
+fall damage to the unit; however it is standing after the drop.                                         Authors: Colorado BattleTech Wizard's Chest crew
+Primary Objective: Destroy all enemy forces. Enemy units are not
+salvageable. Earn a portion of 5M C-bills based upon the percentage  ------------------------- END TRANSMISSION ------------------------
+of enemy units destroyed.

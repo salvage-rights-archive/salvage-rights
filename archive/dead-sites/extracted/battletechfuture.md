@@ -1736,3 +1736,3509 @@ Gundamtech: Rules Prototype 1
 Proudly powered by WordPress |
 Theme: Color NewsMagazine WordPress Theme by Postmagthemes
 
+## Battletech Homebrew Rules - Battletech Into The Future
+
+- Local file: `pages/battletechfuture/battletechfuture_homebrew_rules_index_20261218.html`
+- Source: https://battletechfuture.com/battletech-homebrew-rules/
+- Live fetch: 20261218 UTC
+
+Skip to content
+News and Releases
+Meme By Amaris
+Painted Minis
+Fiction
+Video Releases
+Videos by the Prof
+The Sixth World
+Intros to Battletech
+Alternate History Submissions
+Product Review
+Challenges and Events
+Corporate Warfare Event
+Police Event 2024
+Timelines
+Resurgence Era
+Davion Triumphant
+History and Timeline
+Dramatis Personae
+Battletech Vengeance
+Conflict Zone Wolf Empire and Tamar Hinterlands
+Conflict Zone Wolf Empire Dramatis Personae
+War of the Reaches: Conflict Zone
+Conflict Zone War for Terra Again
+Dramatis Personae War for Terra Again
+Vengeance Dramatis Personae
+Factions of Battletech Vengeance
+King to Pawn system
+Ruleset
+Settings
+GI Joe X Battletech Super Crossover
+GI Joe X Battletech Rules
+GI Joe in Battletech
+Cobra in battletech
+Allies of Joes and Cobra
+Worst Setting in History
+SL ComNet
+Resources
+Site Info
+About
+Contact
+Privacy
+Battletech Into The Future
+Battletech Fandom, for the fans, by the fans
+Recent releases
+XXXG-01H Heavyarms Gundam
+ZGMF-1017 GINN (Gundamtech)
+Gundamtech: Rules Prototype 1
+Battletech Homebrew Rules
+Home
+by professorheyteen
+flanaganrandr@battletechfuture.com
+19 April 2024
+0
+3 yrs
+This is the page where we compile various battletech homebrew rules, alternative rules and “fan fixes” to Classic Battletech, Alpha Strike and other games related to the Battletech universe.
+Completed works
+Lutra Gaming / The Otter Pops
+M41A Pulse Rifle and Smart Gun (for Mechwarrior 3rd Edition)
+Homebrew battlemechs
+CAZ-series Cazador (IS)
+Works in Progress
+6 Tech Level construction rules (WIP) (Google Doc)
+XXXG-01H Heavyarms Gundam
+by professorheyteen
+6 December 2026
+0
+3 mins 2 weeks
+ZGMF-1017 GINN (Gundamtech)
+by professorheyteen
+3 December 2026
+2 mins 2 weeks
+Gundamtech: Rules Prototype 1
+by professorheyteen
+2 December 2026
+14 mins 2 weeks
+Catalog: The Ostsol
+by professorheyteen
+2 November 2026
+1 min 2 mths
+Catalog: The Crusader
+by professorheyteen
+15 September 2026
+1 min 3 mths
+Catalog: The Dragon
+by professorheyteen
+8 September 2026
+1 min 3 mths
+Catalog: The Victor
+by professorheyteen
+7 September 2026
+1 min 3 mths
+XXXG-01H Heavyarms Gundam
+ZGMF-1017 GINN (Gundamtech)
+Gundamtech: Rules Prototype 1
+Proudly powered by WordPress |
+Theme: Color NewsMagazine WordPress Theme by Postmagthemes
+
+## 6 Tech Level construction rules (WIP)
+
+- Local file: `pages/battletechfuture/battletechfuture_6_tech_level_construction_rules_docx_20261218.docx`
+- Source: https://docs.google.com/document/d/1KKiet9XA56JcUMG3dmOc0_3oageT52KJ/edit?usp=sharing
+- Live fetch: 20261218 UTC
+
+Tech level 1
+Standard: ICE Engine, Fuel Cell engine, Gyro, Primitive cockpit, primitive (industrial) armor, ballistic weapons (Rifle, MG), missiles (SRM, LRM, MRM, Thunderbolt), Melee weapons, Shield, Chemical Laser (Small, Medium, Large), Flamer (vehicular), Maximum battlemech tonnage 60 tons.
+Experimental: Fusion, Gyro, Cockpit, Armor, Ballistic weapons (Autocannon) PPC weapons (Light, Standard), Anti-missile system, Jump Jets, CASE, Supercharger, Coolant pod, Flamer
+Tech Level 2
+Standard: Fusion engine, Gyro, Cockpit, Armor, Ballistic weapons, Ballistic weapons (Autocannon), Missiles (SRM, MRM, LRM), PPC weapons (Light, Standard), Anti-missile system, Jump Jets, CASE, Flamer, Maximum battlemech tonnage 80 tons, 100 tons on Slow Quad.
+Experimental: PPC weapons (Snub, Heavy), Light Fusion, Small cockpit, Laser (Small, Medium, Large), Advanced Ballistic weapons (LBX, Ultra), Streak SRM, Artemis IV, Double Heat Sinks, Ferro-fibrous armor, Endo-composite, Targeting Computer, ECM, Active Probe, Light Autocannon, Rotary Autocannon, MML, Gauss Weapons (Light, Regular), Partial Wing, Supercharger
+Tech Level 3
+Standard: Light Fusion, Compact Gyro, Double Heat Sinks, Ballistic weapons, Advanced Ballistic weapons (LBX, Ultra), Missiles (SRM, Streak SRM, MRM, LRM), Artemis IV, PPC weapons, Laser weapons (Small, Medium, Large), Ferro-fibrous armor, Endo-composite, Targeting Computer, Active Probe, ECM, Light Autocannon, Rotary Autocannon, MML, Gauss Weapons (Light, Regular), Partial Wing, Supercharger
+Experimental: XL Engine, XL Gyro, Compact Engine, Heavy-Duty Gyro, Small Cockpit, ER Laser (small, medium, large), Pulse laser (small, medium, large), ER PPC, Streak LRM, Endo-steel, Light Ferro-fibrous, Heavy ferro-fibrous, Improved Jump Jets, Gauss Weapons (Heavy), MASC, Triple Strength Myomer, ER Flamer
+Tech Level 4
+Standard: XL engine, XL Gyro, Compact Engine, Heavy-Duty Gyro, Small cockpit, ER Laser (small, medium, large), Pulse laser (small, medium, large), ER PPC, Streak LRM, Enhanced LRM, Endo-steel, Light ferro-fibrous, Heavy ferro-fibrous, Improved Jump Jets, Gauss Weapons (Heavy), MASC, ER Flamer
+Experimental: XXL Engine, Clan XL Engine, Clan Ferro-fibrous, Clan Endo-steel, Clan Double Heat Sink, Compact Heat Sink, Clan ER Laser technology, Clan ER PPC, Clan Pulse Laser technology, Clan Targeting Computer, Clan Anti-missile system, Clan ECM, Clan Active Probe, Plasma Cannon, Plasma Rifle, ATM, Anti-Personal Gauss Rifle, Clan CASE, CASE II, Clan Partial Wing, Triple-Strength Myomer
+Tech Level 5
+Standard: XXL Engine, Clan XL Engine, Clan Ferro-fibrous, Clan Endo-steel, Clan Double Heat Sink, Compact Heat Sink, Clan ER Laser technology, Clan ER PPC, Clan Pulse Laser technology, Clan Targeting Computer, Clan Anti-missile system, Clan ECM, Clan Active Probe, Plasma Rifle, Plasma Cannon, ATM, Anti-Personal Gauss, Clan CASE, CASE II, Clan Partial Wing, Triple Strength Myomer
+Experimental: Hardened Armor, Laser Reflective Armor, Ballistic Armor, Stealth Armor, Impact Resistant Armor, Reactive armor, Anti-penetrative Ablation Armor, Heat Dissipation Armor, Heavy Laser, X-pulse laser, Laser Anti-Missile, Heavy Assault Gauss
+Tech Level 6
+Standard: Hardened Armor, Laser Reflective Armor, Ballistic Armor, Stealth Armor, Impact Resistant Armor, Reactive Armor, Anti-Penetrative Ablative Armor, Heat Dissipation Armor, Heavy Laser, Heavy Assault Gauss, Laser Anti-Missile
+Experimental: Ferro-Lamellor Armor, Ballistic Reinforced Armor, Improved Heavy Laser, Re-engineered Laser, iATM, Improved Heavy Lasers, Complex Targeting Computer, Advanced Laser Anti-Missile.
+
+Rules change / updates / new components
+Motive Systems
+Man-walker bipedal: Base model.
+Chicken-walker bipedal: -1 to all Piloting skill test due to stability of the designs.
+Underwater Operations (Tech level 2 onwards): Allow mech to move underwater with no penalty.
+Require Jump jets (converted to underwater thrusters), 5% of Mech weight used in Conversion equipment / survival equipment. 1 Critical used in all location except Head.
+At Tech Level 4, requires 4 critical slots.
+AT Tech Level 5, reduce the weight required to 2.5% of the Mech weight.
+At Tech Level 6, requires 2 critical slots.
+Space Operations (Tech level 2 onwards): Allow a mech to move in space with no penalties.
+Require Fusion Engine, require Jump Jets, 5% of the Mech weight used in Conversion / survival equipment. 1 Critical used in all locations except Head.
+At Tech Level 4, requires 4 critical slots.
+AT Tech Level 5, reduce the weight required to 2.5% of the Mech weight.
+At Tech Level 6, requires 2 critical slots.
+Heavy Quad (Stable) (Tech level 2 onwards): Allow lateral movement. -2 to all piloting skill checks. At Tech level 4, add 6 critical slots to the Heavy Quad Head.
+Siege Mode (Tech Level 2 onwards): Allow a mech to become immobile to give it Heat Sink bonus, bonus to-hit on ballistic / PPC weapons and cannot fall due to damage.
+5% of the Mech weight in Conversion equipment. 1 Critical used in torso and legs.
+Mobile Quad (tech level 3 onward): Allow lateral movement, -1 to MP cost (to a minimum of 1) on all terrain. At Tech level 4, add 6 critical slots to the Mobile Quad head.
+Multiple-leg design (Tech level 3 onward): Similar to Quad, except for looks purposes. 6 legged designs are considering the front legs as “front legs” and the 4 back legs as “rear legs”, 8 legged mechs are considering the front 4 legs as “front legs” and the back 4 legs as “rear legs”.
+Hover Thrust System (Tech Level 3 onwards): +2 walking MP on clear terrain and roads, hover over water, require double MP cost to cross Forest terrain, crossing Rough terrain require 1 additional MP.
+Require Fusion engine. 5% of Mech weight in Lift equipment. 1 Critical used in each torso and legs. Damage to Lift Equipment prevents thrust movement, dropping speed to Standard speed, still having penalties to cross forest and rough terrain. Hover Thrust System is not compatible with TSM or MASC.
+Generates 1 point of heat per 2 MP used.
+At Tech Level 5, lift equipment requires 1 CT critical slot and either a critical slot in each leg or a critical slot in each torso.
+Bimodal LAM (Tech level 4 onwards): Allow conversion from Mech form to VTOL mode.
+Require Fusion engine. Require Partial Wing, Jump Jets. 5% of Mech weight to be used in Conversion Equipment.
+QuadVee (Tech Level 4 onwards): Allow conversion to Tank mode, torso is turret.
+5% of Mech Weight to be used in Conversion Equipment.
+Wave Rider Mode (Tech level 4 onwards): Allow conversion from Mech form to ASF mode.
+Require Fusion engine. Require Partial Wing, Jump Jets. 5% of Mech weight to be used in Conversion Equipment. Legs must include 1 Jump Jets each.
+Full LAM (Tech Level 5 onwards): Allow conversion to VTOL mode and ASF mode.
+Require Fusion engine. Require Partial Wing, Jump Jets. 5% of Mech weight to be used in Conversion equipment. Legs must include 1 Jump Jets each.
+Flight Mode (Tech Level 5 onwards): Allow mech to behave like a VTOL without conversion.
+Require Fusion engine. Require Partial Wing, Improved Jump Jets or Superior Jump Jets, Endo-Composite or Steel internal structure.
+Extra Critical Slots
+For all models, at Tech Level 4, you gain 2 “3 slots” critical groups you can add to any location (max 1 per location).
+At Tech Level 4, Quad models gain an extra 6 critical slots group in the battlemech head, which can also be used to mount melee weapons.
+For all models, at Tech Level 6, you gain 2 additional “3 slots” critical group you can add to any location (max 1 per location).
+Internal Structure
+Internal Structure is the basic skeleton and musculature of the battlemech. Internal Structure grants a certain number of Internal Structure points to absorb damage, along with:
+Hip, Upper Leg, Lower Leg, Foot actuator in each leg.
+In the case of Underwater Operations or Space Operations battlemech, the Foot actuator can be removed. In that case, the battlemech cannot move on “solid ground”.
+Shoulder, Upper Arm, Lower Arm and Hand actuator in each arm. The lower arm and hand actuator CAN be removed to free up weapon space in the arms.
+Standard Internal Structure (Std 1)
+Basic battlemech internal structure includes the ‘mech chassis skeleton, the myomer musculature and connective actuators. A mech internal structure weighs 10% of the machine total weight.
+Composite Structure (Exp 2, remains experimental)
+This version of the battlemech internal structure is lighter then the standard version, but is far more fragile, taking double the damage compared to normal internal structure. Composite structure weighs 5% of a machine total weight.
+Endo-composite structure (Exp 2 / Std 3)
+Endo-composite is a superior compound used in the construction of a battlemech chassis, which is lighter yet bulkier overall. Endo-composite structure weight 7.5% of the machine total weight, rounded to the next highest 0.5 ton, but requires 7 critical slots.
+Heavy-Duty Chassis (Exp 3, remains experimental)
+Replace the internal structure of the battlemech with the internal structure of a “larger” model. You can install the chassis of a heavier battlemech in the same class (Example, a 20 tons battlemech can be equipped with 35 tons ‘mech chassis), with the appropriate weight for the new chassis. Requires 1 critical per 5 tons difference between the original weight and the new chassis weight class. As the mech structure and musculature is now of a “new weight class”, melee and melee weapon damage is calculated based on the chassis weight. Can be combined with other internal structure upgrades.
+Advanced Endo-composite structure (Exp 3 / Std 4)
+This version of the endo-composite compound is less bulky then the original, requiring only 4 critical slots instead.
+Hardened Internal Structure (Exp 3 / Std 4)
+This version of the internal structure weighs 12.5% of a battlemech total weight, but changes the Critical range from internal damage to 9-10: 1 criticals 11-12: 2 criticals.
+Endo-steel structure (Exp 3 / Std 4)
+Endo-steel is a refinement on the endo-composite idea, further lowering the weight of the structure while making the structure more limiting. Endo-steel structure weight 55 of the machine total weight, rounded up to the next highest 0.5 ton, but required 14 critical slots.
+Advanced endo-steel structure (Exp 4 / Std 5)
+A more advanced version of Endo-steel, this compound only requires 7 critical slots instead of 14.
+Reinforced Endo-Composite (Exp 4 / Std 5)
+Combines the resistance of Hardened Internal Structure with basic weight saving capabilities. Weighing 10% of a battlemech weight, gives the enhanced critical range of Hardened Internal Structure. Requires 4 Critical Slots.
+Minimal Endo-Composite (Exp 5 / Std 6)
+Minimal endo-composite weighs 7.5% of the machine total weight, and requires 2 critical slots
+Minimal Endo-steel (Exp 6)
+Minimal endo-steel weighs 5% of the machine total weights, and requires 4 critical slots.
+Strengthened Endo-steel (Exp 6)
+Combines the resistance of Hardened Internal Structure with the advanced weight saving of endo-steel. Strengthened Endo-Steel weighs 7.5% of a battlemech weight and provides the enhanced critical range of Hardened Internal Structure.
+Engine models
+ICE (Tech 0)
+Internal Combustion Engines, common on basic combat vehicles, along with turbines in airplanes. Compared to a fusion engine, generates a low amount of power and requires constant fuel, requiring internal capacity to function. ICE engines are not generally used on Battlemechs. Double the weight of a standard Fusion engine of the same Engine Rating.
+Fuel Cell (Std 1)
+Lithium / Reactive Rare Earth battery, which can be recharged for use, requiring no immediate fuel and generates decent power for its rating. First, primitive battlemechs can be powered by Fuel Cells, both internal and replaceable. Come with 1 built-in Heat Sink. Weight is 20% higher then the equivalent Fusion engine.
+Fusion (Exp 1 / Std 2)
+Standard engine type for battlemechs, with almost infinite energy generation as long as heat generation is dissipated. Come with 10 built in Heat Sinks. Standard weight. All Fusion Engines generate 1 Heat when moving at cruising/walking speed and 2 Heat when moving at flank/running speed.
+Light Fusion (Exp 2 / Std 3)
+Light Fusion engines are 25% lighter then their regular counterparts, but require space in the side torsos, not just the center torso. Come with 10 built-in Heat Sinks. Weight is 25% lighter then a comparable Fusion Engine, but require 2 Critical Slots in each side torsos, which cannot be used for external hard points.
+XL Engine (Exp 3 / Std 4)
+Further development in the light engine department, XL engines are 50% lighter, but require even more room in the side torsos. Come with 10 built-in Heat Sinks. Weight is 50% lighter then a comparable Fusion Engine, but require 3 Critical Slots in each side torsos, which cannot be used for external hard points.
+Compact Engine (Exp 3 / Std 4)
+A miniaturization of the original Fusion engine design, which is more massive but also much smaller. Weight 50% more then the regular Fusion engine, but only requires 3 Center Torso slot instead of the standard 6.
+XL Engine, Advanced (Clan) (Exp 4 / Std 5)
+Miniaturization of the standard XL engine, requires only 2 Critical Slots in each side torsos.
+XXL Engine (Exp 4 / Std 5)
+Modification of the standard XL engine to further lighten the device by spreading it out, requires 6 of each side torso slots to accommodate, but weighs only 33% of the weight of a regular fusion engine. XXL engines dissipate heat with more difficulty, generating 1 Heat while idle, 2 while walking and 4 while running.
+XXL Engine, Advanced (Clan) (Exp 5 / Std 6)
+Miniaturization of the XXL engine model, requiring only 4 side torso slots rather then 6 for the same weight.
+Compact Light Engine (Exp 5 / Std 6)
+Miniaturized Light Engine require the normal number of Engine slots in the Center Torso, but weighs only 75% of the weight of a standard fusion engine.
+Compact XL Engine (Exp 6)
+Miniaturized version of the XL engine, requiring 8 Critical Slots in the Center Torso, but weighs 50% of the weight of a standard fusion engine.
+Cockpit
+“Cockpit” includes the sensor, life support and actual sitting location of the pilot, including ejection system.
+Basic Cockpit (Std 1)
+A basic cockpit weighs 3 tons, providing 2 Sensors Critical slots in the Head, 2 Life Support Critical slots and the actual cockpit. All cockpits feature a “rumble seat” which can be deployed for a passenger.
+Extra Survival Cockpit system (Std 2)
+An Extra Surival cockpit weighs 3.5 tons, providing 2 Sensor Critical slots in the Head, 3 Life Support Critical slots, providing an extra Life Support Hit bubble, and the actual cockpit.
+Small Cockpit (Std 2)
+A small cockpit weighs 2 tons, providing 2 Sensor Critical slots in the Head, 1 Life Support Critical slots and the actual cockpit. All piloting checks are a +1 difficulty while in a small cockpit. Battlemech with small cockpits cannot be used in Underwater Operations or Space Operations battlemech. Small cockpits do not have a rumble seat.
+Full Head Ejection System (Std 3)
+When the pilot ejects, he is protected by the full head, taking 1 less Injury and can survive even in unfriendly environment. Full head ejection system is can be used in conjunction with other cockpit types.
+Command Console Cockpit (Std 3)
+Command Consoles are two-pilot cockpits, with the pilot sharing his space with a tactical officer. If the Command Console is manned (and the tactical officer is not piloting the battlemech), you gain a +2 to your Initiative rolls, cumulative with communication equipment. A command console is a secondary cockpit, weigh 3 tons and takes 1 critical slot. Armored Command Consoles can absorb 1 hit, and weighs 4 tons and takes 1 critical slot. A small version of the Command Console is available at Tech 4, weighing 2 tons and taking 1 critical slot, but if used to pilot the battlemech, you suffer a +1 to the Target number of all Piloting checks. This penalty is negated at Tech 5.
+Advanced Small Cockpit (Std 4)
+Similar to a Small cockpit, but gives no penalty to piloting checks.
+
+Gyro
+Standard Gyro (Std 1)
+A standard gyro weighs 1 ton per 100 point of Engine rating, rounded up to the nearest full ton. A standard gyro can take 2 hits before being destroyed, and requires 4 Center Torso critical slots
+Compact Gyro (Exp 3 / Std 4)
+A compact gyro is 50% heavier then a regular battlemech gyro, but requires 2 Center Torso critical slots instead of 4. It can still take 2 hits before being destroyed.
+Heavy-Duty Gyro (Exp 3 / Std 4)
+A heavy-duty gyro is much denser and resistant then a regular battlemech gyro. It weighs double the weight of a regular gyro and requires 4 Center Torso critical slots, and can take 3 hits before being destroyed.
+XL Gyro (Exp 3 / Std 4)
+An XL gyro is much lighter then its standard counterpart, but also requires more space to accommodate balance controls. It weighs half the weight of a regular gyro and requires 6 Center Torso slots.
+Compact Heavy-Duty Gyro (Exp 4 / Std 5)
+A Compact heavy-duty gyro is extremely resistant while keeping a small form factor, but this requires more energy to maintain active. It weighs triple the weight of a regular gyro and requires 2 Center Torso slots, and can take 3 hits before being destroyed. The Compact Heavy-Duty gyro generates 1 point of Heat every turn.
+Heavy-Duty XL Gyro (Exp 4 / Std 5)
+An XL gyroscope equipment that is more durable. It weighs the same as a regular gyro and requires 6 Center Torso slots, but can take an additional hit before being destroyed.
+Compact Heavy-Duty XL Gyro (Exp 6)
+This form factor for the unit gyroscope takes the standard 4 slots, can take 3 hits and weighs the same as a regular gyro.
+
+Jump Jets
+All Jump Jets require a Fusion Engine to work effectively. They are not compatible with ICE engines, and require double the weight on a Fuel Cell engine equipped mech.
+
+Jump Jets (Exp 1 / Std 2)
+Jump jets allow battlemechs to jump about 30 meters up or horizontally, providing 1 jump MP. Jump Jets take 1 Critical Slot and weight 0.5 tons for ‘mechs between 10-55 tons, 1 ton for ‘mechs between 60-85 tons and 2 tons for ‘mechs between 90-100 tons. A battlemech maximum jump speed is equal to its Walk MP.
+Improved Jump Jets (Exp 3 / Std 4)
+Improved Jump Jets allow a battlemech to move up to its Running Speed while jumping, but required 2 Critical Slots and weight double the regular weight.
+Superior Jump Jets (Exp 5 / Std 6)
+Superior jump jets weight the same as Improved Jump Jets, but require only 1 Critical Slot. This is an Experimental tech at Level 5, and Standard Tech at Level 6.
+Light Jump Jets (Exp 4 / Std 5)
+Light jump jets weight half the weight of a standard Jump Jet. This is an experimental tech at Level 4, and Standard Tech at Level 5.
+Compact Jump Jets (Exp 4 / Std 5)
+Compact Jump Jets take 1 Critical slot per 2 Standard Jump Jets installed, to a minimum of 1. This is an experimental tech at Level 4, and Standard Tech at Level 5.
+Maximum Jump Jets (exp 6)
+Maximum Jump Jets perform like Improved Jump Jets, weight the same as regular Jump Jets and require only 1 Critical Slot. This is the peak of Jump Jets technology, which is experimental at Level 6.
+Partial Wing
+Basic Partial Wing (Exp 2 / Std 3)
+In standard atmosphere, the Partial Wing adds +2 Jump MP, and an additional 3 heat dissipated per turn. The weight of the system is 5% of the 'Mech's weight (4% for Tech level 5 and above), rounded up to the nearest 0.5 ton. It occupies three critical spaces in each side torso for BattleMech, 2 critical slots in each side torsos at Tech level 5 and above. At Tech Level 5 and above, the Partial Wing requires 2 Torso slots instead.
+Vector Thrust Kit (Exp 3 / Std 4)
+Vector Thrust Kits include a pair of Jump Jets mounted in the Partial Wing, taking no additional critical, but requiring weight to be attributed to them. When using Improved Jump Jets, a pair can still be included in the Vector Thrust Kit. When using Compact Jump Jets, you can include 4 within the Vector Thrust Kit. The first critical to the Vector Thrust Kit destroys the Jump Jets, the second destroys the Partial Wing. Vector Trust Kits are Experimental Level 3 tech, Standard Level 4 tech. Vector Thrust kits are available in Inner Sphere and Clan-tech variant.
+Deployable Wing Kit (Exp 3 / Std 4)
+Deployable Wing Kits provide no bonuses to heat dissipation or jump distance when they are retracted, but when deployed, they provide an extra MP of jump movement if using Standard Jump Jets or equivalent and 2 extra MP of jump movement if using Improved Jump Jets, for a total of 3 or 4 extra Jump MP. When the Deployable Wing Kit is extended, any hit to the torso can cause damage to the Wing Kit on a 9+. Deployable Wing Kit are Experimental Level 3 tech, Standard Level 4 tech. Deployable Wing Kit are available in Inner Sphere and Clan-tech variant.
+Deployable Thrust Kit (Exp 4 / Std 5)
+Combines Vector Thrust Kit and Deployable Wing Kit into a single element. The jump jets mounted in the Vector Thrust Kit cannot be used while the Deployable Wing Kit is retracted. Deployable Thrust Kit are Experimental Level 4 tech, Standard Level 5 tech.
+Heat Sinks
+Most actions performed by a battlemech generate a certain amount of heat, from basic movement to firing all forms of weapons. ICE engines do not include any heat sinks, while Fuel Cell engines include 1. Fusion engines come with 10 Heat Sinks. An engine can “mount” up to their Engine Rating / 25 Heat Sinks directly within them, any extra heat sinks need to be placed in the ‘mech criticals.
+Standard Heat Sink
+Basic Heat Sink remove 1 point of Heat per turn during the Heat phase. If the heat generated by the unit is lower then that of the actions taken, the heat is deducted from the Heat scale instead. Basic Heat Sinks weigh 1 ton and take 1 critical slot if they are not included in the engine.
+Double Heat Sink (Exp 2 / Std 3)
+The Double Heat Sink, as the name implies, removes 2 points of Heat per turn during the Heat phase. Double Heat Sinks still only weigh 1 ton, but take 3 critical slots if they are not included in the engine.
+Advanced Double Heat Sink (Exp 4 / Std 5)
+This version of the double heat sink is more compact, requiring only 2 critical slots.
+Laser Heat Sink (Exp 5 / Std 6)
+Laser Heat Sinks function in the same way as Advanced Double Heat Sinks, but unlike normal heat sinks, they are not affected external temperature and environment, and work equally well in all environment.
+Compact Heat Sink (Exp 4 / Std 5)
+Compact Heat Sinks are comparable to regular heat sinks, but 2 of them can fit in the same critical slot. Unfortunately, Compact Heat Sinks weigh 1.5 ton each.
+Advanced Compact Heat Sink (Exp 5 / Std 6)
+Advanced Compact Heat Sinks weigh the same as a regular Heat Sink, but can fit 2 of them in a critical slot.
+Compact Double Heat Sink (Exp 6)
+The final evolution of the standard heat sink, the Compact Double Heat sink takes 1 critical slot, weigh 1 ton and provides 2 points of Heat diminution.
+Coolant Pod (Exp 2 / Std 3)
+Coolant Pods weigh 1 ton and take 1 critical slot, and can be mounted on external hardpoints. When activated in the Heat phase, the coolant pod flushes extra coolant into the machine, doubling the heat sink efficiency for that turn during the Heat phase. Damaged Coolant pods deal 20 points of damage when they detonate and spread their liquid nitrogen-coolant mixture on the ‘mech.
+Radical Heat Sink enhancer (Exp 4 / Std 5)
+The Radical Heat Sink enhancer weighs 4 tons and take 3 critical slots in one of the ‘mech torso. Similar to a Coolant pod, the device can be activated during the Heat Phase to double the effectiveness of the machine heat sinks for the round, after it is activated, it can be disabled. The chances are 3+ / 5+ / 7+ / 10+ / 11+, increasing with every round the device is used. When the device is disabled, all movement by the machine generate 1 additional heat point, same with firing any weapon.
+Armor
+A ton of regular armor provides 16 points of armor which can be distributed on the ‘mech chassis. The maximum armor factor in a single location can be equal to double the value of the internal structure in that location. If the damage dealt to the armor is higher then the Barrier Rating of the armor, the damage causes can cause critical hits as if the damage was done to the internal structure. On armor with barrier rating 10 or more, this can only cause a maximum of 1 critical hit, whatever the critical roll result is. On armor with a barrier rating of 12 or more, incoming overflow damage only causes a critical on a 9+. Armor with a Barrier Rating of 20 cannot be penetrated.
+Tank Armor (Tech 0)
+The most basic type of armor used by military forces, Tank Armor is outclassed by all form of battlemech armor. While it provides 8 points of armor per ton with an armor Barrier Rating of 6, meaning many of the more powerful weapons will penetrate it easily.
+Advanced Tank Armor (Std 1)
+The closest thing to battlemech armor normally in use on regular armored vehicle. It provides 8 points of armor per ton, but provides a Barrier Rating of 8.
+Primitive / Industrial armor (Std 1)
+Primitive armor is the original armor mounted on 1st generation battlemech. While still superior to regular “tank armor” compound, it is lacking compared to more modern compounds. Primitive / Industrial armor provides 66% of the coverage of Standard ‘mech armor with a Barrier Rating of 8.
+Standard Battlemech armor (Exp 1 / Std 2)
+This is the compound used in most battlemech construction, providing 16 points of Barrier Rating 10 armor per ton. While it can still be penetrated by some of the most powerful weapons out there, Standard Battlemech armor is considered the standard once it is introduced in full production.
+Ferro-fibrous armor (Exp 2 / Std 3)
+A bulkier version of the standard battlemech armor, Ferro-fibrous provides 12% more armor overall for the same tonnage. Multiply the armor factor by 1.12 after calculating it to see what that increase is. Ferro-fibrous armor does require 14 critical slots, however. Ferro-fibrous compounds have a Barrier Rating of 12.
+Light Ferro-fibrous (Exp 2 / Std 3)
+Light ferro-fibrous generates a smaller increase in armor coverage per ton then the standard ferro-fibrous, but only requires half the critical slots. Multiple the armor factor by 1.06 after calculating it to see what the actual armor factor is. Light ferro-fibrous requires 7 critical slots. Light ferro-fibrous still has a Barrier Rating of 12.
+Heavy Ferro-fibrous (Exp 2 / Std 3)
+Heavy ferro-fibrous takes the standard Ferro-fibrous to another level, providing an increase of 24% in the overall armor per ton. Multiple the armor factor by 1.24 after calculating it to see what the actual armor factor is. Heavy ferro-fibrous requires 21 critical slots. Heavy ferro-fibrous has a Barrier Rating of 12.
+Refined Battlemech Armor (Exp 3 / Std 4)
+A basic improvement on the Standard battlemech armor, it works exactly as regular armor, but provides a Barrier Rating of 12. This type of armor requires 2 critical slots and costs 10% more then regular armor.
+Advanced Ferro-fibrous (Exp 4 / Std 5)
+A more advanced ferro-fibrous compound which is less bulky and also more resistant. Multiply the armor factor by 1.20 after calculating it to see what that increase is. Advanced Ferro-fibrous armor does require 7 critical slots, and has a barrier rating of 13.
+Laser Reflective Armor (Exp 4 / Std 5)
+A conversion of standard Ferro-fibrous armor, Laser Reflective armor halves all damage from directed-energy weapons (PPC and most Lasers), but takes additional damage from sheer impact (physical attacks, falls, ect…), along with being easier to bypass with specialized armor-piercing ammo. Laser Reflective armor provides 16 points of armor per ton and requires 10 critical slots on the battlemech. Laser Reflective armor has an effective Barrier Rating of 20 against energy weapons and of 10 against all other damage.
+Stealth Armor (Exp 4 / Std 5)
+Modern stealth armor compound based on standard battlemech armor. Provides 16 points of armor per ton and has an effective Barrier Rating of 10, with a requirement of using 2 critical slots in each of the legs, arms and torsos. Stealth armor requires a functioning ECM system. When active, generating 10 points of Heat, Stealth armor cause anyone shooting at the ‘mech to have a +1 to-hit at medium range and a +2 to-hit at long range.
+Variable Form Stealth Armor (Exp 5 / Std 6)
+Evolution of the Stealth armor compound to be used in Variable Form battlemechs. While it provides only 14 points of armor per ton, it still has an effective Barrier Rating of 10. This version of Stealth Armor only takes 1 critical slot in each torso and arms, it still requires an ECM system to function normally.
+Reactive Armor (Exp 4 / Std 5)
+This type of armor is built to counteract explosives like missiles. Provides 16 points of armor per ton with a barrier rating of 20 against explosive (Missiles, Mortars) and 10 against all other weapons. Reactive armor requires 14 critical slots on the battlemech.
+Impact Resistant Armor (Exp 4 / Std 5)
+Impact resistant armor reduces physical / hard impact damage done to the armor by 1 point per 3 points of damage dealt. Provides 14 points of armor per ton, and requires 14 critical slots. Impact Resistant armor has a barrier rating of 20 against physical / hard impact and 10 against all other damage.
+Heat Resistant Armor (Exp 4 / Std 5)
+Heat Resistant armor provides protection against fire-type damage along with the thermal elements associated with it. Half all damage from flame weapons and generate 1 Heat less for each of those hits. Provides 16 points of armor per ton and requires 6 critical slots, with a Barrier Rating of 10.
+Ferro-Lamellor Armor (Exp 5 / Std 6)
+Improvement on the standard Ferro-fibrous, ferro-lamellar armor reduces all incoming damage by 1 point per 5 points of damage and prevents the effect of all armor-piercing ammo. Ferro-lamellar armor generates 14 points per ton with a barrier rating of 15, but also requires 12 critical slots.
+Hardened Armor (Exp 5 / Std 6)
+A heavier armor compound which increases protection per ton. While a ton only give 8 points, each of those points are worth 2 each. Prevents the effect of all armor-piercing ammo. Also, on regular critical hit roll, the damage roll gets a -2. All piloting skills get a +1 difficulty modifier as the armor is not as flexible, and the ‘mech running speed is reduced by 1. Hardened Armor has a Barrier Rating of 20.
+Improved Hardened Armor (Exp 6)
+Improved Hardened Armor is similar to Hardened Armor, but does not provide penalties to movement speeds and piloting skills, but in exchange requires 6 Critical Slots. Improved Hardened Armor has a Barrier Rating of 20.
+Refined Ferro-Lamellar armor (Exp 6)
+A small improvement over Ferro-lamellar, Refined Ferro-lamellar provides 16 points of armor per ton with a reduction of damage of 1 per 4 points, preventing the effect of armor-piercing ammo with a barrier rating of 15, and requires only 8 critical slots.
+Ballistic weapons
+Machine Guns (Tech 0 / Advanced Exp 3 / Std 4)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Tons
+Crit
+Ammo
+MG
+0
+2 / AI 2D6
+0
+1-2
+3-4
+5-6
+0.5
+1
+200
+HMG
+0
+3 / AI 3D6
+0
+1
+2
+3
+0.5
+1
+100
+LMG
+0
+1 / AI 1D6
+0
+1-3
+4-6
+7-9
+0.5
+1
+300
+AMG
+0
+2 / AI 2D6
+0
+1-2
+3-4
+5-6
+0.25
+1
+200
+AHMG
+0
+3 / AI 3D6
+0
+1
+2
+3
+0.25
+1
+100
+ALMG
+0
+1 / AI 1D6
+0
+1-3
+4-6
+7-9
+0.25
+2 x1
+300
+Machine guns are ballistic weapons primarily used to clear infantry or provide minimal support to larger weapons mounted on an armored vehicle. While they have limited range and power, machine guns do not generate significant heat and are fed by large amounts of ammunition, allowing for extended periods of deployment without resupply. Advanced machine gun models are built with more advanced materials making them significantly lighter and efficient.
+Machine Gun ammo can be bought in half ton or full ton bins.
+Rifles (Tech 0)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Tons
+Crit
+Ammo
+Light
+1
+3
+-
+1-4
+5-8
+9-12
+3
+1
+18/24/36
+Medium
+2
+6
+1
+1-5
+6-10
+11-15
+5
+2
+9/13/18
+Heavy
+4
+9
+2
+1-6
+7-12
+13-18
+8
+3
+6/9/12
+Rifles are basic heavy caliber canons derived from tank weapons, with an autoloader and feeding its targeting data into a battlemech neural connection. While the general power of a rifle is good, it becomes obsolete as more advanced ballistic weapons like autocannons and gauss rifles become readily available.
+Rifle ammunition increases at Tech Level 2 to be 50% more per ton, and 100% more per ton at Tech Level 3.
+Autocannons, Primitive (Exp 1 / Std 2)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Tons
+Crit
+Ammo
+2-class
+1
+2
+2
+1-8
+9-16
+17-24
+6
+1
+60/90
+5-class
+2
+5
+1
+1-6
+7-12
+13-18
+8
+4
+24/36
+10-class
+3
+10
+-
+1-5
+6-10
+11-15
+12
+7
+12/18
+20-class
+6
+20
+-
+1-3
+4-6
+7-9
+14
+10
+6/9
+Autocannons replaced rifles as the standard ballistic weapon mounted on battlemechs soon after their introduction. Featuring superior loading mechanisms and built of more reliable materials, autocannons generally fire HEAP rounds.
+Standard autocannon ammunition is counted in the first bracket of ammo, and most specialized ammo types will be using similar ammo brackets.
+The second bracket is Caseless ammo for autocannon, which is far less bulky. Caseless ammunition is available at Experimental Tech Level 2, or Standard Tech Level 3.
+High Capacity rounds for autocannons deal more damage, but is bulkier. Increase the damage of the autocannon by 33% (3, 7, 13, 26), but it can only carry two-third of the normal ammunition load. This type of rounds is Experimental Tech Level 2, or Standard Tech Level 3.
+Flak ammunition for autocannon only deals half the normal damage against ground targets, but against any flyer, they have a -2 bonus to-hit modifier. Flak ammunition is available from Tech Level 2 onwards.
+Flechette canisters for autocannons deal half the normal damage to all targets, but deal their full unmodified damage to an infantry unit Flechette ammunition is Experimental at Tech Level 2 and Standard at Tech Level 3.
+Heavy Incendiary Autocannon ammunitions use the first bracket of ammunition capacity, deal 1D6 points of extra damage to infantry and cause 1D6 points of heat on a target it hits. Heavy Incendiary ammunition are available at Experimental Tech Level 3 or Standard Tech Level 4.
+Precision Autocannon ammunition uses the first bracket of ammunition capacity, and negates 2 points of Target Movement Modifier from the target it is fired at. Precision ammunition are available at Experimental Tech Level 4, or Standard Tech Level 5.
+Armor-Piercing autocannon rounds suffer uses the first bracket of ammunition capacity. These ammunitions have a +1 to-hit penalty on all shots, but when they hit a target, they can count their damage as double for purpose of penetrating Barrier Rating. Even if the Barrier Rating is not beat, AP rounds can cause a critical hit on a 9+. Armor Piercing ammunition are available at Experimental Tech Level 4, or Standard Tech Level 5.
+Autocannon, Modern (Exp 2 / Std 3)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Tons
+Crit
+Ammo
+2-class
+1
+2
+2
+1-8
+9-16
+17-24
+4
+1
+60/90
+5-class
+2
+5
+1
+1-6
+7-12
+13-18
+6
+3
+24/36
+10-class
+3
+10
+-
+1-5
+6-10
+11-15
+10
+6
+12/18
+20-class
+6
+20
+-
+1-3
+4-6
+7-9
+12
+8
+6/9
+Modern autocannons are lighter and a bit smaller then primitive ones, but have similar overall performance. Modern autocannons can use caseless and special ammunitions.
+Hyper Velocity Autocannon (Exp 3 / Std 4)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Tons
+Crit
+Ammo
+2-class
+2
+2
+3
+1-10
+11-20
+21-35
+4
+2
+50
+5-class
+3
+5
+1
+1-8
+9-16
+17-28
+6
+7
+20
+10-class
+5
+10
+-
+1-6
+7-12
+13-20
+10
+7
+10
+20-class
+8
+20
+-
+1-4
+5-8
+9-16
+12
+9
+5
+Hyper Velocity Autocannons are bulkier and generate more heat then traditional modern autocannon and the ammunition used in them is bulkier overall for the same effectiveness, but they feature a much longer range. Hyper Velocity Autocannons can use Flak, Flechette and Armor Piercing ammunition.
+Light autocannon (Exp 3 / Std 4)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Tons
+Crit
+Ammo
+2-class
+1
+2
+-
+1-6
+7-12
+13-18
+3
+1
+60/90
+5-class
+2
+5
+-
+1-5
+6-10
+11-15
+5
+2
+24/36
+10-class
+3
+10
+-
+1-4
+5-8
+9-12
+8
+4
+12/18
+20-class
+6
+20
+-
+1-2
+3-4
+5-6
+10
+6
+6/9
+Light autocannons can use special ammunition like a regular autocannon, but have lower range.
+Autocannons, Ultra (Exp 3 / Std 4)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Tons
+Crit
+Ammo
+2-class
+1/shot
+2
+2
+1-8
+9-17
+18-25
+5
+2
+60/90
+5-class
+2/shot
+5
+1
+1-6
+7-13
+14-20
+7
+4
+24/36
+10-class
+4/shot
+10
+-
+1-6
+7-12
+13-18
+11
+6
+12/18
+20-class
+6/shot
+20
+-
+1-3
+4-7
+8-10
+13
+9
+6/9
+Ultra Autocannons sacrifice the ability for using highly specialized ammunition for a much higher rate of fire. Ultra autocannons can fire single-shot, double shot or triple shots.
+While firing in single fire mode, there is no changes on how the weapon operated. On double shot mode, on an unmodified to-hit roll of 2, the weapon jams. On triple shot mode, on an unmodified of 4 or less, the weapon jams. When the weapon is jammed, it unjams during the following turn End phase. At Experimental Tech 4 or Standard Tech 5, the Ultra autocannon unjam during the End phase of the turn it jammed. At Experimental Tech 6, the Ultra autocannon cannot jam.
+Ultra Autocannon cannot use any specialized ammunition outside of Caseless ammunition, Flak ammunition and Flechette ammunition.
+Advanced Ultra Autocannon (Exp 4 / Std 5)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Tons
+Crit
+Ammo
+2-class
+1/shot
+2
+1
+1-9
+10-18
+19-27
+4
+1
+60/90
+5-class
+2/shot
+5
+-
+1-7
+8-14
+15-21
+6
+3
+24/36
+10-class
+3/shot
+10
+-
+1-6
+7-12
+13-18
+9
+4
+12/18
+20-class
+5/shot
+20
+-
+1-4
+5-8
+9-12
+11
+8
+6/9
+Autocannons, LBX (Exp 3 / Std 4)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Tons
+Crit
+Ammo
+2-class
+0
+2
+2
+1-9
+10-18
+19-27
+3
+2
+60
+5-class
+1
+5
+1
+1-7
+8-14
+15-21
+5
+3
+24
+10-class
+2
+10
+-
+1-6
+7-12
+13-18
+8
+5
+12
+20-class
+4
+20
+-
+1-4
+5-8
+9-12
+11
+8
+6
+LBX autocannons use a combination of railgun and regular ballistic weapon, using heavy slugs as a standard shell or high powered “cluster” shells.
+When firing cluster shells, you get a -1 bonus to-hit, but if you hit, roll on the appropriate Cluster Hit table for damage dealt, with a +1 to the roll at Medium range and a +3 to the roll at Short Range.
+Advanced LBX autocannon (Exp 4 / Std 5)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Tons
+Crit
+Ammo
+2-class
+0
+2
+1
+1-10
+11-20
+21-30
+2
+1
+60
+5-class
+1
+5
+-
+1-8
+9-15
+16-24
+4
+2
+24
+10-class
+2
+10
+-
+1-6
+7-12
+13-18
+7
+4
+12
+20-class
+4
+20
+-
+1-4
+5-8
+9-12
+10
+7
+6
+
+Gauss Rifles (Exp 3 / Std 4)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Tons
+Crit
+Ammo
+AP
+1
+3 / 2 / 1 / AI XD6
+-
+1-3
+4-6
+7-9
+1
+2
+60
+Light
+1
+8/6/4
+-
+1-8
+9-17
+18-25
+10
+4
+24
+Gauss
+1
+15/12/8
+-
+1-7
+8-15
+16-22
+12
+6
+12
+Heavy
+2
+25/20/12
+-
+1-6
+7-13
+14-20
+16
+9
+6
+Gauss weapons use magnetic acceleration to fire a projectile at multiple times the speed of sound towards a target. Gauss Rifles are particular in that they deal significantly more damage at short range, tapering off at longer ranges. Gauss weapons also generate very little heat, and a Gauss weapon ammunition is not reactive, therefore it does not explode when hit (even though it is still destroyed). However, when the gauss weapon itself is hit, the capacitor explodes, dealing its maximum damage bracket in damage in the hit location.
+Advanced Gauss Weapons (Exp 4 / Std 5)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Tons
+Crit
+Ammo
+AP
+1
+3 AI 2D6
+-
+1-3
+4-6
+7-9
+0.5
+1
+60
+Light
+1
+8/7/6
+-
+1-8
+9-17
+18-25
+8
+3
+24
+Gauss
+1
+15/13/10
+-
+1-7
+8-15
+16-22
+10
+5
+12
+Heavy
+2
+25/22/20
+-
+1-6
+7-13
+14-20
+14
+7
+6
+Advanced Gauss weapons are lighter and less bulky then their regular counterparts, as well as maintaining their destructive power over longer distances.
+Hyper Assault Gauss (Exp 4 / Std 5)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Tons
+Crit
+Ammo
+10-class
+2
+10 x 1
+5 x 2
+2 x 5
+2
+1-8
+9-16
+17-24
+8
+5
+12
+20-class
+4
+20 x 1
+10 x 2
+5 x 4
+4 x 5
+2
+1-8
+9-16
+17-24
+10
+6
+9
+30-class
+6
+30 x 1
+15 x 2
+10 x 3
+5 x 6
+6 x 5
+3 x 10
+2
+1-8
+9-16
+17-24
+13
+8
+6
+40-class
+8
+40 x 1
+20 x 2
+10 x 4
+8 x 5
+5 x 8
+4 x 10
+2 x 20
+2
+1-8
+9-16
+17-24
+16
+10
+5
+Hyper Assault Gauss weapons use railgun acceleration to fire a large number of smaller projectiles, as opposed to regular gauss rifles. Unlike the standard gauss weapon, damage does not change with range, but the chances of larger numbers of projectiles hitting increase based on range. At short range, add 2 to the Cluster hit table, while at long range, deduct 2.
+
+Laser Weapons
+Chemical Lasers (Std 1)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Tons
+Crit
+Ammo
+Small
+1
+3
+-
+1
+2
+3
+0.5
+1
+70
+Medium
+2
+5
+-
+1-3
+4-6
+7-9
+1
+1
+40
+Large
+4
+8
+-
+1-5
+6-10
+11-15
+5
+2
+25
+Chemical lasers are the most basic laser weapon type, superheating a gas canister to a plasma in a canister and firing it as modulated light. Laser weapons are generally accurate and light for their power, but generate more heat then ballistic weapons. Unlike almost all other energy weapons, Chemical lasers require “canisters” of ammunition, which are inert gas which needs to be superheated. Damage to chemical laser ammunition bin destroy the ammunition, but it does not explode.
+Laser, Standard (Std 2)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+
+Tons
+Crit
+Small
+1
+3
+-
+1
+2
+3
+
+0.5
+1
+Medium
+3
+5
+-
+1-3
+4-6
+7-9
+
+1
+1
+Large
+8
+8
+-
+1-5
+6-10
+11-15
+
+5
+2
+Binary
+16
+12
+-
+1-5
+6-10
+11-15
+
+9
+4
+Standard lasers are the bulk of the laser weapons used by battlemechs. Using concentrated light through superheated plasma, the laser deals significant damage at very reasonable ranges.
+Laser, Extended Range (Exp 3 / Std 4)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+
+Tons
+Crit
+Small
+2
+3
+-
+1-2
+3-4
+5
+
+0.5
+1
+Medium
+5
+5
+-
+1-4
+5-8
+9-12
+
+1
+1
+Large
+12
+8
+-
+1-7
+8-14
+15-19
+
+5
+2
+Binary
+24
+12
+-
+1-7
+8-14
+15-19
+
+9
+4
+Extended range lasers generate more heat to allow for a more focused beam of energy. This guarantees longer effective range on most lasers.
+
+Advanced Laser, Extended Range (Exp 4 / Std 5)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+
+Tons
+Crit
+Small
+2
+5
+-
+1-2
+3-4
+5-6
+
+0.5
+1
+Medium
+5
+7
+-
+1-5
+6-10
+11-15
+
+1
+1
+Large
+12
+10
+-
+1-8
+9-15
+16-25
+
+4
+1
+Micro
+1
+2
+-
+1
+2
+3-4
+
+0.25
+1
+Binary
+24
+16
+-
+1-8
+9-15
+16-25
+
+7
+2
+Advanced ER lasers generate similar heat to their less advanced counterpart, but are more powerful over their target range.
+Laser, Pulse (Exp 2 / Std 3)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+
+Tons
+Crit
+Small
+2
+3 / AI 2D6
+-
+1
+2
+3
+
+1
+1
+Medium
+4
+6
+-
+1-2
+3-4
+5-6
+
+2
+1
+Large
+10
+9
+-
+1-3
+4-7
+8-10
+
+7
+2
+Pulse Lasers get a -2 bonus to all hit rolls.
+X-Pulse Lasers (Exp 3 / Std 4)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+
+Tons
+Crit
+Small
+3
+3
+-
+0-2
+3-4
+5
+
+1
+1
+Medium
+6
+6
+-
+1-3
+4-6
+7-9
+
+2
+1
+Large
+14
+9
+-
+1-5
+6-10
+11-15
+
+7
+2
+X-Pulse Lasers gain a -1 to all hit rolls.
+Variable Speed Pulse (Exp 3 / Std 4)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+
+Tons
+Crit
+Small
+3
+5/4/3
+-
+0-2
+3-4
+5-6
+
+2
+1
+Medium
+7
+9/7/5
+-
+0-2
+3-5
+6-9
+
+4
+2
+Large
+10
+11/9/7
+-
+0-4
+5-8
+9-15
+
+9
+4
+Variable Speed Pulse lasers damage drops off with the range and gains a -1 to all hit rolls.
+Advanced Laser, Pulse (Exp 4 / Std 5)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+
+Tons
+Crit
+Small
+2
+3 / AI 2D6
+-
+1-2
+3-4
+5-6
+
+1
+1
+Medium
+4
+7
+-
+1-4
+5-8
+9-12
+
+2
+1
+Large
+10
+10
+-
+1-6
+7-14
+15-20
+
+6
+2
+Micro
+1
+3 / AI 1D6
+-
+1
+2
+3
+
+0.5
+1
+Pulse Lasers get a -2 bonus to all hit rolls.
+Advanced Laser, Extended Pulse (Exp 5 / Std 6)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+
+Tons
+Crit
+Small
+2
+5
+-
+1-2
+3-4
+5-6
+
+1.5
+1
+Medium
+6
+7
+-
+1-5
+6-9
+10-14
+
+2
+2
+Large
+13
+10
+-
+1-7
+8-15
+16-23
+
+6
+2
+Micro
+1
+3 / AI 1D6
+-
+1
+2-3
+4
+
+1
+1
+Extended Range Pulse Lasers get a -1 bonus to all hit rolls.
+Laser, Heavy (Exp 3 / Std 4)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+
+Tons
+Crit
+Small
+3
+6
+-
+1
+2
+3
+
+0.5
+1
+Medium
+7
+10
+-
+1-3
+4-6
+7-9
+
+1
+2
+Large
+18
+16
+-
+1-5
+6-10
+11-15
+
+5
+3
+Heavy Lasers have a +1 to all hit rolls.
+Re-Engineered Lasers (Exp 5 / Std 6)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+
+Tons
+Crit
+Small
+4
+4
+-
+1
+2
+3
+
+1.5
+1
+Medium
+6
+6
+-
+1-3
+4-6
+7-9
+
+2.5
+2
+Large
+9
+9
+-
+1-5
+6-10
+11-15
+
+8
+5
+Re-engineered lasers ignore Hardened Armor double HP or Ferro-lamellar damage reduction.
+Laser, Improved Heavy (Exp 5 / Std 6)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+
+Tons
+Crit
+Small
+3
+6
+-
+1
+2
+3
+
+0.5
+1
+Medium
+7
+10
+-
+1-3
+4-6
+7-9
+
+1
+2
+Large
+18
+16
+-
+1-5
+6-10
+11-15
+
+5
+3
+Explode when hit unless equipped with cooling coil
+Particle Weapons
+Basic Particle Projection Cannon
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+
+Tons
+Crit
+Light
+5
+5
+3
+1-6
+7-12
+13-18
+
+3
+2
+PPC
+10
+10
+3
+1-6
+7-12
+13-18
+
+7
+3
+ER PPC
+15
+10
+-
+1-7
+8-14
+15-23
+
+7
+3
+Heavy
+15
+15
+3
+1-6
+7-12
+13-18
+
+10
+4
+Snub-nose
+10
+10/8/5
+-
+1-9
+10-13
+14-15
+
+6
+2
+ER Light PPC
+7
+5
+-
+1-7
+8-14
+15-23
+
+3
+2
+ER Heavy PPC
+22
+15
+-
+1-7
+8-14
+15-23
+
+10
+4
+All particle projection cannons accelerate a mass of protons and neutrons to near light-speed before ejecting them towards their target, leading to a massive impact. While considered energy weapons, PPCs deal a very different type of damage to regular lasers. Light and Regular PPC are Exp 1 / Std 2. Heavy and Snub PPPC are Exp 2 / Std 3. All ER PPC are Exp 3 / Std 4.
+Advanced Particle Projection Cannon (Exp 4 / Std 5)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+
+Tons
+Crit
+ER Light PPC
+7
+7
+-
+1-7
+8-14
+15-23
+
+2
+1
+ER PPC
+15
+15
+-
+1-7
+8-14
+15-23
+
+6
+2
+ER Heavy PPC
+22
+20
+-
+1-7
+8-14
+15-23
+
+8
+3
+Snub-nose
+10
+15/10/8
+-
+1-10
+11-15
+16-19
+
+6
+2
+PPC Capacitor (Exp 2 / Std 3)
+A PPC capacitor needs to installed in the same location as the PPC it is linked to, and cannot be mounted on an external mount, because it needs to feed directly into a battlemech’s fusion engine. Weighing 1 ton and taking 1 critical slot, if the PPC Capacitor is damaged, the associated PPC is rendered useless. A Light PPC equipped with a PPC capacitor generates 3 more heat and causes 3 extra points of damage. A PPC equipped with a PPC capacitor generates 5 Heat and causes 5 extra points of damage. An Heavy PPC equipped with a PPC capacitor generates 7 Heat and causes 7 extra points of damage.
+PPC Accelerator (Exp 2 / Std 3)
+A PPC accelerator needs to be installed in the same location as the PPC it is linked to, and cannot be mounted on an external mount. Weighing 1 ton and taking 1 critical slot, if the PPC Accelerator is damaged, the associated PPC is rendered useless. A PPC equipped with a PPC accelerator generates 3 Heat and increases each range band by 2, increasing the Minimum range by 1 as well. PPC accelerators cannot be mounted on a snub-nose PPC.
+Blue Shield Particle Field Damper
+The Blue Shield Particle Field Damper is a “power field” which absorbs significant amounts of neutrons and protons to reduce the impact of any PPC. The BSPFD takes 1 critical slot per ‘mech location, except for the head, and weighs 3 tons. At Experimental Level 5 or Standard 6, the BSPFD takes 1 critical slot in each torso and weighs 2 tons. The Device can be activated or deactivated during the end phase of every round, and is available as Experimental Tech at Level 3. If the device is damaged, it leaks out particles and deals 5 points of damage to the location. At Standard Tech level 4, the BSPFD can operate for 6 rounds before burning out, while an Experimental Level 4 or Standard Level 5 is able to last 8 turns. At Tech Level 6, the BSPFD can last 12 turns before starting to experience issues.
+While the BSPFD is active, reduce all particle weapon damage dealt to the equipped battlemech by half, rounded up. At Experimental Level 3, the BSPFD can operate for 3 rounds before it is starting to burn out. After that, there is a chance that the system will fail. On turn 4+, the controlling player must roll 2D6. If the roll is less than (2 + # of turns past 3) the system fails. For example, on turn 6, the Shield Damper will fail on a roll of 5 (2 + (6-3=3)) or less. If a Particle Field Damper runs for two turns and is then deactivated, note that the system only has three turns of error-free operation left -- deactivating the system doesn't restart the BSPFD's error-free state at 0. This changes at Standard Level 5, where deactivating the device reduces the “activated turn” counter by 1.
+
+Thermal Weapons
+Flamer, standard
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Ammo
+Tons
+Crit
+Vehicular
+3
+2 / AI 4D6
+-
+1
+2
+3
+20
+0.5
+1
+Standard
+3
+2 / AI 4D6
+-
+1
+2
+3
+-
+1
+1
+Extended Range
+4
+2 / AI 2D6
+-
+1-3
+4-5
+6-7
+-
+1.5
+1
+Heavy Flamer
+5
+4 / AI 6D6
+-
+1-2
+3
+4
+-
+1.5
+1
+Being hit by a flamer increases the heat generated by a battlemech by 2 for the next 2 turns, hits are cumulative. Heavy Flamers generate 4 Heat instead of 2. Vehicular Flamer are Tech 0. Standard flamers are Exp 1 / Std 2. Heavy flamers are Exp 2 / Std 3. ER Flamer are Exp 3 / Std 4.
+Flamer, Advanced (Exp 4 / Std 5)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Ammo
+Tons
+Crit
+Standard
+3
+2 / AI 4D6
+-
+1-2
+3
+4
+-
+0.5
+1
+Extended Range
+4
+2 / AI 2D6
+-
+1-3
+4-6
+7-9
+-
+1
+1
+Heavy Flamer
+5
+4 / AI 6D6
+-
+1-2
+3-4
+5-6
+-
+1
+1
+
+Thermal Displacement weapon
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Ammo
+Tons
+Crit
+Plasma cannon
+7
+-
+-
+1-6
+7-12
+13-18
+10
+3
+1
+Plasma Rifle
+10
+10
+-
+1-5
+6-10
+11-15
+10
+6
+2
+Heavy Plasma Cannon
+12
+-
+-
+1-4
+5-8
+9-12
+8
+5
+2
+ER Plasma Rifle
+15
+10
+-
+1-7
+8-14
+15-21
+10
+7
+3
+Burst Plasma
+10
+12/9/5
+-
+1-6
+7-10
+11-12
+12
+6
+2
+Plasma cannons (Exp 3 / Std 4) generate 2D6 points of Heat to any Heat tracking units, or 3D6 points of damage to non-Heat tracking units (like vehicles). Heavy Plasma (Exp 4 / Std 5) cannons generate 3D6 points of Heat or 4D6 points of damage.
+The Plasma Rifle (Exp 3 / Std 4) and ER Plasma Rifle (Exp 4 / Std 5) generates 1D6 point of Heat to Heat Tracking units, or 2D6 points of damage to non-Heat tracking units. Burst plasma Rifles (Exp 4 / Std 5) deal 1D6+2 of Heat or 2D6+4 points of damage at short range, 1D6 / 2D6 at medium range and 1D6-2 / 2D6-4 at long range.
+Plasma weapon ammunition is not explosive, but is destroyed in the advent of a critical hit.
+
+Missile weapons
+Rocket Pods (Tech 0)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Ammo
+Tons
+Crit
+RL/10
+3
+1/rocket
+-
+1-5
+6-11
+12-18
+-
+0.5
+1
+RL/15
+4
+1/rocket
+-
+1-4
+5-9
+10-15
+-
+1
+2
+RL/20
+5
+1/rocket
+-
+1-3
+4-7
+8-12
+-
+1.5
+3
+RL/30
+7
+1/rocket
+-
+1-2
+3-5
+6-10
+-
+2
+4
+Rocket Pods are generally mounted externally on battlemechs, armored vehicle, VTOL and aircrafts. A Rocket Launcher can fire its rockets in bursts of 5 rockets or increment thereof, rather then firing all of them at once.
+Thunderbolt / Tactical Missile launcher (Std 1)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Ammo
+Tons
+Crit
+TB/5
+3
+5
+5
+1-6
+7-12
+13-18
+12
+3
+1
+TB/10
+5
+10
+5
+1-6
+7-12
+13-18
+6
+7
+2
+TB/15
+7
+15
+5
+1-6
+7-12
+13-18
+4
+11
+3
+TB/20
+8
+20
+5
+1-6
+7-12
+13-18
+3
+15
+5
+Can be fired indirectly or directly. When a target is hit with a TAG, suffers no penalties from being fired indirectly. Does not benefit from NARC or Artemis missile guidance. Individual missiles can be loaded on external mounts rather then mounting full launcher.
+Advanced Thunderbolt Missile launcher (Exp 3 / Std 4)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Ammo
+Tons
+Crit
+TB/5
+3
+5
+3
+1-6
+7-12
+13-18
+16
+1.5
+1
+TB/10
+5
+10
+3
+1-6
+7-12
+13-18
+8
+3.5
+1
+TB/15
+7
+15
+3
+1-6
+7-12
+13-18
+5
+5.5
+2
+TB/20
+8
+20
+3
+1-6
+7-12
+13-18
+4
+7.5
+4
+Advanced Thunderbolt launchers are slightly lighter and smaller then their regular counterparts, and the missiles are more compact for the same destructive power, and feature a shorter minimum range before warhead activation. Anti-missile systems suffer a -1 on their roll against Advanced Thunderbolts.
+Short Range Missile launcher (Std 1)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Ammo
+Tons
+Crit
+SRM 1
+2
+2/missile
+-
+1-3
+4-6
+7-9
+100
+0.5
+1
+SRM 2
+2
+2/missile
+-
+1-3
+4-6
+7-9
+50
+1
+1
+SRM 3
+3
+2/missile
+-
+1-3
+4-6
+7-9
+33
+1.5
+2
+SRM 4
+3
+2/missile
+-
+1-3
+4-6
+7-9
+25
+2
+2
+SRM 5
+4
+2/missile
+-
+1-3
+4-6
+7-9
+20
+2.5
+3
+SRM 6
+4
+2/missile
+-
+1-3
+4-6
+7-9
+16
+3
+3
+SRM 7
+5
+2/missile
+-
+1-3
+4-6
+7-9
+14
+3.5
+4
+SRM 8
+5
+2/missile
+-
+1-3
+4-6
+7-9
+12
+4
+4
+SRM 9
+6
+2/missile
+-
+1-3
+4-6
+7-9
+11
+4.5
+5
+SRM 10
+6
+2/missile
+-
+1-3
+4-6
+7-9
+10
+5
+5
+Short-range missiles are small, semi-guided missiles specialized in giving a lot of punch in a small package. Each individual SRM tube weighs half a ton, and a ton of SRM ammo provides 100 individual warheads. SRMs have a variety of available munition types available to them at various tech levels.
+Long Range Missile launcher (Std 1)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Ammo
+Tons
+Crit
+LRM 5
+2
+1/missile
+6
+1-7
+8-14
+15-21
+24
+2
+1
+LRM 10
+4
+1/missile
+6
+1-7
+8-14
+15-21
+12
+5
+2
+LRM 15
+5
+1/missile
+6
+1-7
+8-14
+15-21
+16
+7
+3
+LRM 20
+6
+1/missile
+6
+1-7
+8-14
+15-21
+6
+10
+5
+LRM 30
+8
+1/missile
+6
+1-7
+8-14
+15-21
+4
+14
+7
+LRM 40
+10
+1/missile
+6
+1-7
+8-14
+15-21
+3
+18
+10
+Long range missile are fine and slender guided missiles made to swarm on a target, fired in a parabolical arc, allowing for indirect fire with the weapon. A ton of LRM ammo is usually about 120 missiles. There are a few special munition types available for LRM launchers.
+Medium Range Missile launcher (Std 1)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Ammo
+Tons
+Crit
+MRM 5
+2
+1/missile
+-
+1-3
+4-8
+9-15
+48
+2
+1
+MRM 10
+4
+1/missile
+-
+1-3
+4-8
+9-15
+24
+3
+2
+MRM 15
+5
+1/missile
+-
+1-3
+4-8
+9-15
+16
+5
+3
+MRM 20
+6
+1/missile
+-
+1-3
+4-8
+9-15
+12
+7
+3
+MRM 30
+8
+1/missile
+-
+1-3
+4-8
+9-15
+6
+10
+5
+MRM 40
+12
+1/missile
+-
+1-3
+4-8
+9-15
+4
+12
+7
+Basic Medium range missiles are deadfire missiles without a guidance system, leading the weapon to cause a +1 to-hit on all attacks made with them. They are also unaffected by NARC beacons or Artemis IV, but can be equipped with an external guidance system (Apollo).
+Streak SRM launchers (Exp 3 / Std 4)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Ammo
+Tons
+Crit
+SRM 2
+2
+2/missile
+-
+1-3
+4-6
+7-9
+50
+1.5
+1
+SRM 4
+3
+2/missile
+-
+1-3
+4-6
+7-9
+25
+3
+1
+SRM 6
+4
+2/missile
+-
+1-3
+4-6
+7-9
+16
+4.5
+2
+Streak launchers only fire when all tubes have a target lock, ensuring all missiles hit the target rather then having to roll on the Cluster hit table.
+
+Multi Type Missile Launcher (Exp 2 / Std 3)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Ammo
+Tons
+Crit
+MML 3
+2
+
+40 or 33
+1.5
+1
+MML 5
+3
+
+24/20
+3
+2
+MML 7
+4
+
+14/17
+4.5
+3
+MML 9
+5
+
+11/13
+6
+4
+MML 12
+6
+
+10 / 8
+7.5
+5
+MML 15
+7
+
+8 / 6
+9
+6
+MML can fire LRMs or SRMs. In the ammo field, the first number is how much LRM ammo is included per ton, second number is how many SRM ammo are included per ton. MML can be fired indirectly with LRMs, and can benefit from NARC or Artemis FCS.
+Enhanced LRM (Exp 3 / Std 4)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Ammo
+Tons
+Crit
+eLRM 5
+2
+1/missile
+3
+1-7
+8-14
+15-21
+24
+3
+2
+eLRM 10
+4
+1/missile
+3
+1-7
+8-14
+15-21
+12
+6
+4
+eLRM 15
+5
+1/missile
+3
+1-7
+8-14
+15-21
+16
+9
+6
+eLRM 20
+6
+1/missile
+3
+1-7
+8-14
+15-21
+6
+12
+9
+eLRM 30
+8
+1/missile
+3
+1-7
+8-14
+15-21
+4
+16
+11
+
+Extended LRM (exp 3 / Std 4)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Ammo
+Tons
+Crit
+xLRM 5
+3
+1/missile
+10
+1-12
+13-22
+23-38
+18
+6
+1
+xLRM 10
+6
+1/missile
+10
+1-12
+13-22
+23-38
+9
+8
+4
+xLRM 15
+8
+1/missile
+10
+1-12
+13-22
+23-38
+6
+12
+6
+xLRM 20
+12
+1/missile
+10
+1-12
+13-22
+23-38
+4
+18
+8
+
+Advanced Short-Range Missile launcher (exp 4 / std 5)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Ammo
+Tons
+Crit
+SRM 1
+2
+2/missile
+-
+1-4
+5-8
+9-12
+50
+0.25
+1
+SRM 2
+2
+2/missile
+-
+1-4
+5-8
+9-12
+25
+0.5
+1
+SRM 3
+3
+2/missile
+-
+1-4
+5-8
+9-12
+16
+0.75
+1
+SRM 4
+3
+2/missile
+-
+1-4
+5-8
+9-12
+12
+1
+1
+SRM 5
+4
+2/missile
+-
+1-4
+5-8
+9-12
+10
+1.25
+2
+SRM 6
+4
+2/missile
+-
+1-4
+5-8
+9-12
+8
+1.5
+2
+SRM 7
+5
+2/missile
+-
+1-4
+5-8
+9-12
+7
+1.75
+2
+SRM 8
+5
+2/missile
+-
+1-4
+5-8
+9-12
+6
+2
+3
+SRM 9
+6
+2/missile
+-
+1-4
+5-8
+9-12
+5
+2.25
+3
+SRM 10
+6
+2/missile
+-
+1-4
+5-8
+9-12
+5
+2.5
+3
+
+Advanced Long-Range Missile launcher (exp 4 / std 5)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Ammo
+Tons
+Crit
+LRM 5
+2
+1/missile
+-
+1-7
+8-14
+15-21
+24
+1
+1
+LRM 10
+4
+1/missile
+-
+1-7
+8-14
+15-21
+12
+2.5
+1
+LRM 15
+5
+1/missile
+-
+1-7
+8-14
+15-21
+16
+3.5
+2
+LRM 20
+6
+1/missile
+-
+1-7
+8-14
+15-21
+6
+5
+4
+LRM 30
+8
+1/missile
+-
+1-7
+8-14
+15-21
+4
+7
+6
+LRM 40
+10
+1/missile
+-
+1-7
+8-14
+15-21
+3
+9
+8
+
+Advanced Medium Range Missile launcher (exp 4 / std 5)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Ammo
+Tons
+Crit
+MRM 5
+2
+1/missile
+-
+1-5
+6-12
+13-18
+48
+1
+1
+MRM 10
+4
+1/missile
+-
+1-5
+6-12
+13-18
+24
+1.5
+1
+MRM 15
+5
+1/missile
+-
+1-5
+6-12
+13-18
+16
+2.5
+2
+MRM 20
+6
+1/missile
+-
+1-5
+6-12
+13-18
+12
+3.5
+2
+MRM 30
+8
+1/missile
+-
+1-5
+6-12
+13-18
+6
+5
+4
+MRM 40
+12
+1/missile
+-
+1-5
+6-12
+13-18
+4
+6
+6
+
+Advanced Streak SRM launchers (exp 4 / std 5)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Ammo
+Tons
+Crit
+SRM 2
+2
+2/missile
+-
+1-4
+5-8
+9-12
+50
+1
+1
+SRM 4
+3
+2/missile
+-
+1-4
+5-8
+9-12
+25
+2
+1
+SRM 6
+4
+2/missile
+-
+1-4
+5-8
+9-12
+16
+3
+2
+
+Advanced Tactical Missile launcher (exp 5 / std 6)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Ammo
+Tons
+Crit
+ATM 3
+2
+Per missile
+Per missile
+Per missile
+Per missile
+Per missile
+20
+1.5
+2
+ATM 6
+4
+Per missile
+Per missile
+Per missile
+Per missile
+Per missile
+10
+3.5
+3
+ATM 9
+6
+Per missile
+Per missile
+Per missile
+Per missile
+Per missile
+7
+5
+4
+ATM 12
+8
+Per missile
+Per missile
+Per missile
+Per missile
+Per missile
+5
+7
+5
+Standard
+
+2/missile
+2
+1-5
+6-10
+11-15
+
+ER
+
+1/missile
+4
+1-9
+10-18
+19-27
+
+HE
+
+3/missile
+-
+1-3
+4-6
+7-9
+
+ATM can with 3 types of missiles, the Standard and ER can be fired indirectly. The ATM comes with an integral Artemis FCS (+2 to all cluster rolls), and when a target is hit with a TAG, the ATM ignores indirect fire penalties.
+Improved Advanced Tactical Missile launcher (exp 6)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Ammo
+Tons
+Crit
+iATM 3
+2
+Per missile
+Per missile
+Per missile
+Per missile
+Per missile
+20
+1.5
+2
+iATM 6
+4
+Per missile
+Per missile
+Per missile
+Per missile
+Per missile
+10
+3.5
+3
+iATM 9
+6
+Per missile
+Per missile
+Per missile
+Per missile
+Per missile
+7
+5
+4
+iATM 12
+8
+Per missile
+Per missile
+Per missile
+Per missile
+Per missile
+5
+7
+5
+Standard
+
+2/missile
+2
+1-5
+6-10
+11-15
+
+ER
+
+1/missile
+4
+1-9
+10-18
+19-27
+
+HE
+
+3/missile
+-
+1-3
+4-6
+7-9
+
+ATM can with 3 types of missiles, the Standard and ER can be fired indirectly. The ATM uses Streak technology when firing directly, but has no bonuses when firing indirectly, but when a target is hit with a TAG, it still ignores indirect fire penalties.
+Streak LRM (exp 4 / std 5)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Ammo
+Tons
+Crit
+sLRM 5
+2
+1/missile
+-
+1-8
+9-16
+17-24
+24
+2
+1
+sLRM 10
+4
+1/missile
+-
+1-8
+9-16
+17-24
+12
+5
+2
+sLRM 15
+5
+1/missile
+-
+1-8
+9-16
+17-24
+16
+7
+3
+sLRM 20
+6
+1/missile
+-
+1-8
+9-16
+17-24
+6
+10
+5
+sLRM 30
+8
+1/missile
+-
+1-8
+9-16
+17-24
+4
+14
+7
+sLRM 40
+10
+1/missile
+-
+1-8
+9-16
+17-24
+3
+18
+10
+Streak LRM cannot fire indirectly.
+
+Advanced Extended LRM
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Ammo
+Tons
+Crit
+AxLRM 5
+3
+1/missile
+6
+1-12
+13-22
+23-38
+18
+3
+1
+AxLRM 10
+6
+1/missile
+6
+1-12
+13-22
+23-38
+9
+4
+3
+AxLRM 15
+8
+1/missile
+6
+1-12
+13-22
+23-38
+6
+6
+5
+AxLRM 20
+12
+1/missile
+6
+1-12
+13-22
+23-38
+4
+9
+7
+
+Missile Fire Control System and Upgrades
+Artemis IV FCS (Exp 3 / Std 4)
+The Artemis FCS system allows missile grouping to be more effective, improving overall damage potential of multiple missile launchers. All similar launchers mounted on a battlemech have to be equipped with the Artemis system, which weighs 1 ton and takes 1 critical slot per launcher. On a successful hit, when rolling on the Cluster table, add 2 to your roll, with a roll of more then 12 counting as 12.
+Artemis V FCS (Exp 4 / Std 5)
+An upgraded version of the Artemis IV system, Artemis V weighs 1.5 tons and takes 2 critical slots per launcher. The Artemis V grants a -1 to hit modifier when firing linked missile lauchers, and when a successful hit is scored, add 3 to the Cluster table roll, with a roll of more then 12 counting as 12.
+NARC missile beacon (Exp 2 / Std 3)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Ammo
+Tons
+Crit
+Narc
+0
+None
+-
+1-3
+5-8
+7-9
+6
+3
+2
+aNarc
+0
+None
+-
+1-4
+5-8
+9-12
+6
+2
+1
+NARC beacons allow all missiles setup with the appropriate type of warhead to effectively track a target hit by the beacon. If a target is hit by a NARC beacon, any properly setup missile launcher that hits the target gets a +2 to the Cluster table roll, with a roll of more then 12 counting as 12.
+Improved NARC missile beacon (Exp 3 / Std 4)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Ammo
+Tons
+Crit
+iNarc
+0
+None
+-
+1-4
+5-9
+10-15
+4
+5
+3
+aiNarc
+0
+None
+-
+1-5
+6-10
+11-18
+4
+4
+2
+iNarc function similarly to regular NARC beacon, albeit with a longer range and better overall performance (-1 to hit modifier for missiles, +3 to Cluster rolls), but the beacon can be “taken off” by any mech with hand actuators during the End Phase if that arm was not used to fire any weapon. Improved NARC can also fire specialized ammunition
+ECM pod: Target hit with this pod is considered to be in a full ECM bubble until taken off.
+Haywire pod: Target suffers a +2 penalty to all attack rolls and cannot act as a spotter for indirect fire weapons.
+
+Apollo Fire Control System
+MRM launchers equipped with an Apollo missile guidance system is more accurate then normal, based on the Tech level of the FCS. Apollo FCS weighs 1 ton and takes 1 critical, associated with the launcher.
+Exp 2/ Std 3: Eliminates the +1 to hit, but causes a -1 to Cluster hit table roll.
+Exp 4 / Std 5: Eliminated all penalties from firing MRMs.
+Exp 6: Apollo FCS is integrated in the MRM launcher.
+
+Melee Weapon
+Mech Dagger / Heat Dagger
+A ‘mech dagger weighs 1 ton per 25 tons of the battlemech it is mounted on, rounded to the highest half-ton, and takes 1 critical per 25 tons of the ‘mech it is mounted on. Unlike other melee weapons, daggers can be mounted in other locations then the arms and be “drawn” as long as the battlemech with the dagger has a working hand actuator. A ‘mech dagger deals 1 point of damage per 10 tons of the battlemech, +1 per 30 tons, rounded up, attacking with a -1 to all attack rolls. A Battlemech can use 2 daggers at the same time, making 2 physical attacks in the same turn.
+Hatchet / Heat Hatchet
+A hatchet weighs 1 ton per 15 tons of the battlemech it is mounted on, rounded to the highest half-ton and take 1 critical per 15 tons of the battlemech. A hatchet that is hard mounted on a battlemech considers the hand actuator as the 1st critical slot of the weapon. A hatchet deals 1 point of damage per 5 tons of the battlemech wielding it.
+Sword / Heat Sword
+A sword weighs 1 ton per 20 tons of the battlemech it is mounted on, rounded to the highest half-ton, and takes 1 critical per 20 tons of the battlemech it is mounted on, rounded to the next full number. A sword that is hard mounted on a battlemech considers the hand actuator as the 1st critical slot of the weapon. A sword deals 1 point of damage per 10 tons of the battlemech, +1 per 20 tons, rounded up. Therefore a 40 tons battlemech with a sword deals 6 points of damage, a 60 tons mech would deal 9, while a 50 tons battlemech woud deal 8 (5 + (50/20 rounded up, 3). Less powerful then the hatchet, the sword is generally lighter, and slightly more accurate, giving a -1 to all attack rolls with it.
+Mace
+A mace weighs 1 ton per 10 tons of the battlemech it is mounted on, rounded to the highest half-ton, and takes 1 critical per 10 tons of the battlemech it is mounted on, rounded to the next full number. A mace that is hard mounted on a battlemech considers the hand actuator as the 1st critical slot of the weapon, but even then, it is impossible for a battlemech heavier then 90 tons to mount a mace, unless the weapon is hard mounted as a dual-wielding weapon. A mace deals 1 point of damage per 4 tons of the battlemech, rounded down, but due to its clumsiness, it imposes a +1 to all attack rolls with it.
+Lance / Pile-bunker
+A lance, or pile-bunker, is a basically a pneumatic hammer mounted on a ‘mech arm to inflict penetrating damage. The lance weighs 1 ton per 20 tons of the battlemech it is mounted on, rounded to the nearest half-ton, and takes 1 critical per 20 tons. The lance deals 1 point of damage per 8 tons of the ‘mech carrying it, rounded up. After the attack is made, even if the damage does not beat the armor Barrier Rating, make a Critical Hit Roll, reducing it by 2 if the damage does not beat the BR, no modifier if equal to the Barrier Rating, or adding 2 if the damage beats the BR. Lances cannot be equipped with a Melee Weapon Thermal Capacitor, but have their own upgraded version. Lances are not mounted in the hand, and take full criticals to be hard installed on a battlemech.
+Detonation Activated Pile-Bunker (DAPB)
+While the basic lance is pneumatic device, the DAPB uses a powder charge to drive the lance into its target. The DAPB weighs the same and requires the same amount of criticals as a regular lance, but must mount ammo (1 ton of ammo provides 6 successful attacks). This ammo is only taken off in the case of a successful attack roll. If the ammo is hit, it explodes dealing 5 points of damage per charge. The DAPB deals 1 point of damage per 6 tons of the ‘mech carrying it, and have the opportunity to deal critical hit like a regular lance. Lances are not mounted in the hand, and take full critical slots to be hard installed on a battlemech.
+Gauss Accelerated Pile-Bunker (GAPB)
+A further improvement on the original lance design, the GAPB accelerates the pile-bunker lancer using a magnetic accelerator, making it go to supersonic speeds. Unlike the DAPB, it does not require ammo, but a hit on the GAPB causes the magnetic accelerator to explode, dealing 20 points of damage. The GAPB is the same weight as a lance, but requires 1 critical per 15 tons of the ‘mech equipped with it. The GAPB deals 1 point of damage per 5 tons of the ‘mech carrying it, ignores all barrier rating, causing a critical hit with a +1 to the critical roll on any armor.
+Melee Weapon Thermal Capacitor (Exp 2 / Std 3)
+At exp 2 / Std 3, a melee weapon can be upgraded to a Heat weapon. The thermal capacitor requires 1 ton and 1 critical, and if it is damaged, the weapon can still be used, but not activated. Activating a thermal capacitor generates 1 heat per 10 tons (rounded up) of the battlemech using it, but increases the damage of the melee weapon by 1 per heat point generated. As such, a 45 tons mech using a Heat Hatchet will deal 14 points of damage. This extra damage is considered thermal damage as far as armor protection is concerned.
+Spikes
+Talons
+Talons are blades mounted on a battlemech’s legs, which enhances melee attacks done with the legs, like kicks and death from above attacks. Talons weigh 1 ton per 15 tons of the battlemech it is mounted on, rounded to the nearest half ton, and require 1 leg critical per 40 tons of the mech it is equipped on, rounded to the highest critical slot. Talons increase damage dealt by kicks and death from above attacks by 50% (rounded up), and provide a -1 bonus to these attacks. When hard mounted on a battlemech, the first critical slot of the talon is the included in the Foot Actuator. Talons can be equipped with a Thermal Capacitor, in which case it needs to be mounted in the leg OR the associated torso.
+Vibroblade
+Particle Acceleration Blade / Burning Sword
+The Particle Acceleration Blade (also called Burning Sword) is a massive battlemech melee weapon which features an “arc” of particles ranging from the tip of the blade to the hilt. The Burning Sword weighs 1 ton per 10 tons of the battlemech, rounded to the nearest half-ton, and takes 1 critical per ton, rounded up. Added to this is a particle generator, which takes 2 criticals and weighs 2 tons, but this generator can be installed in the ‘mech torsos if required. When activated, the Burning Sword generates 1 point of heat per 10 tons of the battlemech using it, but deals 1 point of damage per 3 tons of the battlemech using it, rounded up. While the main component of this damage is particle energy, there is also an impact from the “hard” part of the blade, and a Burning Sword can be used as a regular sword if it the particle generator is damaged or if the pilot does not want to trigger the thermal effect of it.
+Beam Dagger
+Beam Saber
+Beam Sword
+Battlemech Shields (Exp 1 / Std 2 or Associated armor type)
+Basic battlemech shields can be hard mounted or external mounted on any battlemechs. Shields come in 3 sizes. Shields require lower arm actuators if hard mounted on a battlemech, and a lower hand and hand actuator if mounted externally.
+Light Shields: Weight 5% of the Battlemech weight and takes 1 critical slot for every 25 tons. Small shields absorb 3 points of damage per hit to the torsos, equipped arm and head.
+Medium Shields: Weight 7% of the Battlemech weight and takes 1 critical slot for every 20 tons. Medium shields absorb 5 points of damage per hit to the torso, arms and head.
+Heavy Shield: Weight 10% of the Battlemech weight and takes 1 critical slot for every 15 tons. Heavy shields absorb 7 points of damage per hit to the torso, arm and head.
+Weapons mounted in the same arm as the Battlemech shield have a +1 to all hit-rolls, or +2 to all hit-rolls if the Shield is mount on an external mount. With a light shield, all attacks from the front arc take a +1 penalty to hit. With a medium shield, all attacks from the front arc take a +2 penalty to hit and side arc take a +1 penalty to hit. With a heavy shield, all attacks from the front arc and side arc take a +2 penalty to hit. If your opponent hit roll is in the MoF defined by your shield, the shield takes 1 point of Capacity Damage. Whenever a shield reduces damage to a ‘mech, the shield takes 1 point of Capacity Damage.
+The Damage Capacity of a shield determines the number of hits it is able to take, and is determined by the quality of the armor used in the shield construction and shield type.
+Armor Type
+Light shield
+Medium Shield
+Heavy Shield
+Critical slot increase
+Primitive / Industrial
+6
+9
+15
+
+Standard armor
+11
+18
+25
+
+Ferro-Fibrous
+15
+22
+30
++2
+Light Ferro-fibrous
+13
+20
+28
++1
+Heavy Ferro-fibrous
+18
+24
+36
++3
+Cl Ferro-fibrous
+15
+22
+30
++1
+Laser Reflective
+10
+16
+22
++1
+Ballistic
+10
+16
+22
++1
+Reactive
+10
+16
+22
++1
+Heat Dissipation
+11
+18
+25
++1
+Hardened Shield
+22
+36
+50
++3 / -1 MP
+Ferro-Lamellor
+10
+16
+22
++2
+Blue Shield Particle Upgrade
+Blue Shield Particle Upgrade increases the weight and critical slots required by the shield by 1 ton and 1 critical. Shields equipped with this reduce damage from PPCs in half before applying the shield damage reduction. Unlike a full ‘mech device, the BSPU cannot burn out.
+
+Specialized Equipment
+Supercharger (Fuel Cell supercharger Exp 1 / Fusion superchargerExp 2 / Std 3)
+A supercharger boosts a battlemech top speed by 25%, doubling its walking speed at full running speed by either overcharging the Fusion engine, drawing more power from a Fuel Cell or using injected oxidizers in an ICE. This does have the tendency to damage the engine if used for extended periods of time. The first time it is activated, the supercharger will work with no problem. From turn 2 onwards, on a result of 3 + (2 x (Number of turn active -2)) or more on 2D6, the Supercharger is damaged, being inoperable until repaired and dealing 1 Critical Hit to the engine. The target number goes down by 2 for every round the Supercharger is left inactive.
+Superchargers weigh 1/10th of the engine weight (rounded up to the nearest half-ton) and occupies 1 critical slot in a location where an engine is located.
+Superchargers can be mounted on external mounts, but if damaged, cause a Critical Hit to the ‘mech’s engine, and must be mounted either in the CT or CTR of a battlemech.
+MASC (Exp 3 / Std 4)
+Myomer Accelerator Signal Circuitry boosts the speed and power of a battlemech when activated. This allows the battlemech to move up to 25% faster, doubling its walking speed at full running speed, but also boosts the power of melee attacks by a fair amount. Physical attacks powered by a MASC deal 50% more damage (rounded up), as well. However, battlemech actuators are not meant to take this type of stress and can be damaged in the process. The first time it is activated, the MASC will work with no problem. From turn 2 onwards, on a result of 3 + (2 x (Number of turn active -2)) or more on 2D6, cause a damage to the leg actuators of the battlemech. If a physical attack was made by the ‘Mech using its upper limbs, this also causes a critical in the arm actuators. The target number goes down by 2 for every round the MASC is left inactive.
+A regular MASC requires a number of critical slots equal to the ‘mech weight divided by 20, rounded up, and an equal tonnage. An Advanced MASC requires a number of critical slots equal to the ‘mech weight divided by 25, rounded up, and an equal tonnage.
+MASC cannot be mounted externally and must be built into an omnimech as well.
+CASE (Exp 1 / Std 2)
+Cellular Ammunition Storage Equipment is a device designed to prevent catastrophic ammunition explosion on a battlemech, venting the explosion away from core components.
+Basic CASE weighs half a ton and require 1 torso critical slot. Basic CASE cannot be mounted in arms or legs. Weapons with ammunition past Experimental Tech 4 or Standard 5 are considered as being equipped with CASE from the get go.
+Targeting Computer (Exp 2 / Std 3 for standard, Exp 3 / Std 4 for Advanced, Exp 4 / Std 5 for Complex)
+Targeting Computer / Advanced Fire Control equipment increases the odds a pilot has to hit a target by a small margin, usually significant enough for commanders to request these be installed. A ‘mech with a targeting computer gains a -1 to-hit for all eligible weapons tied to it, or can make aimed shots (except against the Head) at +3 hit penalty even if the target is not immobile. A Standard Targeting Computer weighs 1 ton and takes 1 critical per 4 tons of weapons it controls, while an Advanced Targeting Computer weighs 1 ton and takes 1 critical per 5 tons of weapons it controls. The Complex Targeting Computers weighs 1 ton and takes 1 critical per 6 tons of weapons it controls.
+Anti-Missile Sytem (Exp 1 / Std 2)
+The AMS reduces the effectiveness of missiles and volleys of missiles fired at a unit. On a successful hit from a missile weapon using the cluster table, you can expand 1-unit AMS ammunition and generate 1 point of Heat to give that roll a -4, with a result less then 2 meaning the entire volley was destroyed. Individual, non-capital missiles are intercepted on a 4+ until Tech level 4, where the missiles are intercepted on a 3+. An AMS weighs 0.5 tons and takes 1 critical slot. 1 ton and slot of AMS ammo provides 20 uses, while an Advanced AMS grants 40 uses instead.
+Laser Anti-Missile System (Exp 3 / Std 4)
+The Laser AMS functions in a similar way as the regular AMS, but uses a pulse laser as a mean to defend the ‘mech instead. On a successful hit from a missile weapon using the cluster table, you can generate 5 point of Heat to give that roll a -4, with a result less then 2 meaning the entire volley was destroyed. Individual, non-capital missiles are intercepted on a 3+, on a 2+ with an Advanced Laser AMS. A Laser AMS weighs 1.5 ton and requires 2 critical slots, while an advanced Laser AMS requires 1 ton and 1 critical slot.
+Chaff Pod (Exp 2 / Std 3)
+Chaff pods are dynamic anti-missile systems used pre-emptively by the mounting unit, as opposed to an Anti-Missile system, which is a reactive measure. When activated, a chaff pod releases smoke, electronic noisemakers, thermal flares and metallic strips, disrupting tracking on the using unit. After a unit mounting a Chaff pod ends its movement, it can release one set of chaff by spending 1 ammo and generating 3 heat. Until the End phase, the hex the ‘mech is in counts as being obscured by light smoke and any guided missiles fired at it counts as if affected by an AMS (-4 to Cluster roll, individual non-capital warheads being intercepted on a 4+).
+A Chaff pod weighs 1 ton and takes 1 critical, and 1 ton/critical slot worth of ammunition provides 6 chaff.
+Electronic Warfare Equipment / Prototype ECM / Guardian ECM / Advanced ECM
+While all battlemechs mount basic laser-spoofing and ECM technology as part of its sensor and armor suite, more advanced EW devices are sometimes required. Any ‘mech protected by an active ECM will gives a +1 to-hit to ranged weapon attacks against it, and advanced electronics cannot be used on any ‘mech “protected” by the EW bubble (Active Probes, C3 Computers, Artemis and NARC FCS, Streak launchers can fire, but count as normal, ECM-equipped ‘mech cannot be affected by a TAG). There are various types of Electronic Warfare equipment, available at various tech level.
+The basic EWE (Electronic Warfare Equipment) weighs 7.5 tons and take 4 criticals, and is only effective over 90 meters (3 hexes). (Exp 1 / Std 2)
+The early Prototype ECM weighs 3 tons and takes 3 critical slots and has an effective range of 120 meters (4 hexes). (Exp 2 / Std 3)
+The Basic ECM weighs 2 tons and takes 3 Critical slots and has an effective range of 150 meters (5 hexes). (Exp 3 / Std 4)
+The production version of the Guardian ECM weighs 1.5 tons and takes 2 critical slots, with an effective range of 180 meters (6 hexes). (Exp 4 / Std 5)
+The Advanced Guardian ECM weighs 1 ton and takes 1 critical but has a similar range to the production ECM (180 meters / 6 hexes). (Exp 5 / Std 6)
+ECM booster increases the range of an ECM device by 60 meters (2 hexes) and weighs 1 ton and requires 1 critical. (Exp 3 / Std 4)
+Beagle Active Probe / Active Probe / Light Active Probe
+The Beagle Active probe has a range of 120 meters (4 hexes) and weighs 1.5 tons and take 2 critical slots. The advanced version has a range of 150 meters (5 hexes) and weighs 1 ton, taking 1 critical slot. A Light version of the advanced probe exists, with a range of 90 meters (3 hexes), weighing 0.5 tons and taking 1 critical slot.
+
+TAG (Exp 2 / Std 3)
+Name
+Heat
+Damage
+Min
+Short
+Medium
+Long
+Ammo
+Tons
+Crit
+TAG
+0
+None
+-
+1-5
+6-9
+10-15
+-
+1
+1
+Light TAG
+0
+None
+-
+1-3
+4-6
+7-9
+-
+0.5
+1
+The Target Acquisition Gear (TAG) is a laser/microwave target painter that can be used to guide various forms of missiles to a target. A target hit by a TAG (which are fired before the Shooting Phase in their own, special phase) is affected by the following modifiers:
+No to-hit penalties for indirect fire of LRM, ATM or Thunderbolt missiles.
++1 to Cluster rolls made by guided multi-tube missile launchers (a result of more then 12 results as a 12, MRM launchers are not affected unless they have an Apollo FCS installed).
+Streak missile launchers gain a -1 to-hit modifier when shooting against this target.
+Communcation and Satellite Uplink (Tech 0)
+While all battlemechs feature basic communication and satellite uplink equipment (including connectivity with their associated dropships), additional equipment can be mounted battlemechs to increase their command and control capacity. Usually mounted on command units, Communication and Satellite Uplinks grant bonuses to their side Initiative roll based on how much of it is carried.
+Communication and Satellite Uplink can only be equipped in a battlemech torso. Basic Communication Equipment weighs 3 tons and takes 3 critical slots, and gives a +1 to the Initiative of the side with the machine as long as it is active and the pilot is aware. Heavy Communication Equipment weighs 7 tons and takes 7 critical slots, but grants a +2 to the Initiative of the side with the machine as long as it remains active.
+Advanced Communication equipment exists in regular and heavy capacity, weighing 2 tons and taking 2 criticals for the normal version, and 5 tons and 5 criticals for the heavy version.
+C3 Computer series
+Units that are part of C3 network calculate the range modifier for their weapons from the nearest unit part of the same C3 network, except to calculate minimum or maximum ranges. There are two types of C3 system: Master-Slave and Cellular Network.
+Master-Slave networking equipment (Exp 3 / Std 4)
+Master-slave setup allows up to 12 units to be linked together within a C3 network, with 1 unit being equipped with the central computer of the network and each other machine having a computer which communicates with it.
+A basic C3 Master includes a TAG and weighs 5 tons and takes 5 critical slots. The Light version of the C3 Master removes the TAG to save weight, weighing 4 tons and still taking 5 critical slots. The Advanced version of the C3 Master does not include the TAG and weighs 3 tons and takes 3 critical slots.
+A C3 slave computer weighs 1 ton and takes 1 critical slot. The Advanced version of this device integrates it to the battlemech sensor array, taking no critical slots, but still weighs 1 ton.
+A C3 Emergency Master system can take over the role of a Master system if the master is destroyed, but only for a short period of time (same rule as MASC or Supercharger). This system weighs 2 tons and takes 2 critical slots.
+Cellular Network equipment (Exp 4 / Std 5)
+In a cellular network, each ‘mech part of the C3 network has an integral C3 computer which grants it C3 access. Destroying any member of the C3 network does not disable the cellular network, and cellular C3 networks are not compatible with regular C3 setup. A Cellular C3 Network can link up to 6 units. The Cellular (C3i) equipment weighs 2.5 tons and takes 2 critical slots. An Advanced version exists, with a weight of 2 tons and requiring 1 critical.
+Actuator Enhancement System (Exp 3 / Std 4)
+Actuator Enhancement System improves the actuators and myomer linkage in the battlemech arm and leg to increase overall performance. When mounted in the arms of a battlemech, they provide a -1 bonus to all attacks made with weapons in that arm, including with physical attacks. If mounted in a battlemech legs, they provide a -2 to all piloting skill rolls. If the AES is damaged, you lose the bonuses associated with it, but no other penalties are associated with it.
+The AES weighs 1 ton per 35 tons of the battlemech, rounded to the nearest half ton. It requires a number of critical equal to the weight of the device, rounded up. On Quad battlemechs of either variety, the AES weighs 1 ton per 50 tons of the battlemech instead, and takes criticals based on this metric.
+The AES improves the durability of the MASC system as well. A unit with AES using a MASC counts the number of turns where the MASC is activated as 1 turn less, and if the MASC causes damage to the ‘mech actuators, the first hit always is done on the AES, causing no additional damage.
+Gyroscopic Support Computer (Exp 3 / Std 4)
+A GSC improves the the overall stability of a battlemech, including stabilizing a battlemech weapon while the machine is in movement A battlemech equipped with a GSC gets a -1 to all piloting skill roll difficulty as long as the device is active, and the movement modifier for firing weapons is lowered by 1 (so Walking is a +0, Running a +1 and Jumping a +2). The GSC has to be installed in the Center Torso, and weighs 1 ton per 50 tons of the battlemech, taking 1 critical per ton of the device, rounded up.
+Super Cooled Myomer
+Super Cooled Myomer prevents a battlemech from generating heat while walking or running. Prototype Super Cooled Myomer (Exp 3/Std 4) requires 6 critical slots, and if it is hit, it counts as a Heat sink critical. Production Super Cooled Myomer (Exp4/Std 5) requires 4 critical slots and suffers the same issues with critical hits. Advanced Super Cooled Myomer (Exp 5/Std 6) requires 3 critical slots and no longer suffer the critical hit issues.
+Super Cooled Myomer of all kind is not compatible with MASC or Triple Strength Myomer.
+Fusion Engine Extra Shielding (Exp 3 / Std 4)
+Fusion Engine extra shielding is an extra layer of protection for a battlemech engine to prevent catastrophic engine failures, along with preventing thermal issues with the engine. Extra Shielding takes 1 critical in each of the torsos where the engine is located, and weighs 1/10th of the engine rating, rounded to the nearest half ton. On an engine critical, only half the extra heat is generated per turn due to the engine critical. If the battlemech engine is destroyed, it doesn’t go critical and cause extra damage, the pilot not taking any damage from it.
+
+Triple-Strength Myomer
+Triple-strength myomer is a compound used in battlemech skeletal constructions, improving a battlemech carry capacity and mobility, depending on the type used. Triple-strength myomer requires 6 Critical Slots but does not weigh anything substantial over what the regular internal structure does, being bulkier and requiring a few extra power converters.
+Basic TSM (exp 3 / Std 4) allows a battlemech to carry supplemental equipment easier, lowering the speed of the battlemech by 1 for every 10% of carried equipment weight. Such a battlemech can also carry up to 50% more extra equipment, up to a total of 30% of its weight.
+Military-grade TSM (exp 4 / Std 5) allows a battlemech to do the same as above, but when a ‘mech reaches 9 points of Heat in the Heat scale, it doubles the damage of all physical attacks performed by the machine.
+Advanced TSM (Exp 5 / Std 6) covers the same as both things above, but also increases the walking speed of the battlemech by 2, recalculating its running speed, when the Heat reaches 9.0
+Complex TSM (exp 6) allows a Battlemech to gain the same benefits as above, but with only 5 points of Heat instead.
+TSM is not compatible with the MASC or Actuator Enhancement System.
+TSM Thermal Trigger (Exp 4 / Std 5)
+This device, when linked to Military-grade or higher TSM, generates the necessary amount of heat for the myomer muscles to be activated without relying on the battlemech cooling system. It requires 1 critical slot and weigh 1 ton per 35 tons of the battlemech, rounded up. When activated, the Thermal Trigger generates an amount of Heat necessary to activate the Triple Strength Myomer, which can then be soaked by the battlemech normal heat sinks and cooling systems. Damaged Thermal Triggers are problematic however, as they keep generating the necessary heat for the system to work at full efficiency, without letting the pilot shut it off anymore.
+TSMASC (Exp 6)
+This device is a modification on the Triple-Strength Myomer and Accelerator System Circuitry which increases the MASC reliability significantly. A battlemech equipped with TSMASC does not gain the benefits of the Advanced TSM in regards to increases in speed or attack power bonuses, but allows the MASC to function almost twice as well, the Target Number for the MASC activation only increasing every other round instead of every round, and giving 2 rounds of “free activation”. The TSMASC requires the regular MASC size plus the 6 critical slots for the Triple Strength Myomer. Unlike normally, a hit to the Triple Strength Myomer disables the additional activations of the MASC, while a second hit to the Triple Strength Myomer disables the whole system altogether (but doesn’t damage the actual MASC).
+
+Armored Components (Exp 1 / Std 2)
+Armored components are built to last longer and under more stress then normal components. Armored Components can take 1 critical hit before being damaged. Any weapon, equipment, arm or leg actuator can be armored. The reinforced and armored components do not require critical slots, but weigh 0.5 tons per critical slot the equipment occupies, with the exception of the cockpit, which requires 1 ton of additional armor. In the case of a shoulder or hip actuator, if “Limb Blown Off” critical is rolled, this counts as a hit against that actuator instead of blowing off the limb right away.
+Laser Cooling Coil (Same as associated laser)
+Cooling coils are a special radiator attached to any laser weapon to help diffuse the heat generated by the weapon. The size and weight of the cooling coil depends on the laser it is attached to: on a small-class laser, the cooling coil takes 1 extra critical slot, but the weight increase is negligible. On a medium-class, the coil weighs 0.5 ton and takes 1 critical slot. On a large-class laser, the coil weighs 1 ton and takes 1 critical slot. On a Binary Laser, as two large laser cores are fused together, the coil weighs 2 tons and takes 2 critical slots. Cooling coils reduce the heat generated by a small laser by 1, a medium laser by 2 and a large laser by 3. If the cooling coil is damaged, the laser can still fire, but generates an equivalent number of extra heat points. Destroying the laser weapon destroys the coil, which also needs to be replaced in that case.
+Hyper Cooling Jackets (Same as associated laser +1/2)
+A derivative version of the Laser Cooling Coil, the Hyper Cooling Jacket pushes the limit of what cooling coils can do. Keeping the same size and weight as regular cooling jackets, the Hyper Cooling Jacket doubles the weapon cooling, but with a tradeoff: the weapons they are attached to are less destructive. Small lasers deal 1 point of damage less, Medium lasers deal 2 points of damage less and Large lasers deal 3 points of damage less.
+Battlemech turret (Exp 2 / Std 3)
+A battlemech turret can be mounted on a ‘mech side torso or head, or in the case of a Quad battlemech, on the “back” of the ‘mech. The battlemech turret weighs 1/10th of the weight of all equipment loaded on it, and requires 1 critical slot for the turning equipment. If the turning equipment is destroyed, the turret is now “fixed” in the position it was aiming at the time it was damaged. Head or “quad back” turrets have a 360-degree rotation angle, while a shoulder mounted turret can point forward, read or on the side it is installed. Head turrets are only really useful with a Small Cockpit, torso mounted cockpit or on a Quad with the appropriate Tech Level.
+
+External and Handheld equipment
+A battlemech can be equipped with up to 20% of it’s based weight of external and/or handheld equipment in unprotected bays. For every 5% of the mech weight in external equipment, the battlemech movement speed is slowed by 1 walking MP, recalculating the Running speed and maximum jumping capacity, to a minimum of 1 MP. As an example, a 20-ton battlemech can add a Hatchet in its hand, for 2 tons, 10% of it’s max weight. This slows the machine down by 2 walking MP.
+Handheld equipment can be jettisoned at any point, while hardpoint mounted equipment can only be dismounted during the end phase. A battlemech can mount 1 external piece of hardware per location, with a size no larger then the base number of Critical Slots in that location (example, leg mounts can only accommodate equipment of Critical slot size 2 or less, side torsos could normal load something up to 12 slots in size.) If armor modifier, internal structure modifier or myomer improvements (MASC, TSM) is installed in a location, this lowers the maximum size of external equipment which can be mounted on that location. Hand-held weapons can be “two-handed”, using the slots from both arms to count how much they can carry.
+When the location where the external equipment is mounted is damaged, your opponent rolls 2D6. On a 7+, the external mount is damage, while handheld equipment is damaged on a 9+ (except for shields, which would take an extra point of DC damage). If the external mounted weapon has ammunition, the ammo ignites and explodes on a 9+ on an external mount, 11+ for handheld weapons, causing damage as if the location was equipped with CASE.
+Reinforced External Mount (Exp 1 / Std 2)
+Reinforced External mounts take 1 critical slot and weight 1 ton. Equipment mounted in a location with a Reinforced External Mount can take 1 hit before they are destroyed. Ammo in weapons with a Reinforced External Mount does not explode if the external equipment is damaged.
+External Thunderbolt Missile launcher
+Thunderbolt missiles can be mounted on external mounts “individually”, rather then including their launcher. 1 ton of external Thunderbolt missiles contains the either 5 Thunderbolt-5, 3 Thunderbolt-10, 2 Thunderbolt-15 or 1 Thunderbolt 20. Hit to the attached missiles detonate all remaining ammo in the pod, regardless of the roll.
+External Jump Jets (Exp 2 / Std 3)
+External jump jets can be mounted in a battlemech legs and torso, following the standard jump jets rules. All versions of the Jump Jets can be used, but if a battlemech jumps, is hit in a location where the jump jet is equipped and the jump jet is damaged, the battlemech counts as if it had Fallen unless the pilot makes a Piloting Skill roll at +2, following all damage being applied this round.
+
+Setting information
+Tech Level 1: Pre-space colonization / FTL
+Tech Level 2: Early space colonization / pre-FTL
+Tech Level 3: FTL travel / early galactic colonization
+Tech Level 4: Galactic colonization period / First Contact
+Tech Level 5: Early Transhumanism / Universal travel
+Tech Level 6:
+Tech Level 1
+Imperial Union of Nations
+Government type: Feudal monarchy with elected head of the Empire
+Head of State: Emperor-Elect
+Military: Imperial Legion and House Militaries
+Intelligence services: Imperial Secret Services
+Dominant language: “Japanese”
+Other major language: “Korean”, “Mongolian”
+The IUN is the largest political organization in the world, with 49 member-states led by noble houses, which elect the Emperor every 20 years. Each member-state is free to manage and run its portion of the Empire as it sees fit, many of them are now Constitutional Monarchies with strong social security nets, while some are more conservative in their approach, either being Absolute Monarchies, religious palatinates or traditional feudal monarchies, but in all cases, social security nets and such are kept due to the free travel laws within the current IUN.
+The Imperial Legion is in charge of international security of the IUN, but also to serve as a police force if necessary if member-state “internal wars” get out of hands. There are 9 legions, each of which is roughly equivalent to a member-state House Military, doubled with the fact the Legion can draft any House Military to assist them in military action.
+The IUN views battlemechs as modern knights, soldiers who need to be of utmost moral and nationalistic fiber. IUN battlemechs are bipedal, fully humanoid and carry built-in melee weapons, and within the Union, duels between pilots are common to resolve arguments, which had the advantage of limiting the destruction of military asset between House Militaries in recent times.
+The IUN has recently been expanding southwards and establishing “client-states”, which the other major powers oppose and lead to various levels of rebellion, leading to large scale military deployment in the area of the Legion, which weakens it in the face of internal trouble in the IUN.
+Imperial Military formations
+Military formations in the empire are built around 5 man units, called Points. 5 Points form a Star, which are then placed into Binary or Trinary formations depending on the unit type composing them. Larger formations are called Clusters and are comprised of between 2 to 5 binaries or trinaries. Two to three Clusters from Clustered Battalion, and 3 to 5 Clustered Battalion form a Clustered Regiment, which is the largest “normal” military force in the Empire. Above this are Galaxies, which are composed of multiple Clustered Regiment assigned to the same front or military operation and not part of a static military structure.
+In these formations, each battlemech is considered a full Point (the pilot actually getting the renumeration comparable to 5 infantrymen), but “pure battlemech” forces are still rare at the beginning of the War to End All Wars, generally with 2 or 3 battlemechs escorting a similar number of points of infantrymen or armored vehicles. As the war progressed, full battlemech stars became more and more common.
+
+Treaty of the Strait Alliance
+Government type: Democractic institutions, centralized parliamentary system.
+Commander in Chief: Director-General
+Head of State: Various
+Military: Treaty Military Forces, member-state militaries
+Intelligence services: Alliance Intelligence Services
+Dominant language: “English”
+Other major language: “German”, “Italian”, “Spanish”
+The Treaty of the Strait is military alliance composed of ethnically and socially similar nations on the second largest continent, surrounding the Strait of Hildebarand. Originally a military alliance, the Treaty grew into a political union where each member-state sends representatives to the Central Parliament, which selects a Prime Minister amongst its members. The people elect a President of the Treaty States directly, opposed to the representatives who are selected based on local rules. The Treaty Parliament also nominates various directors (Director of Intelligence, Director of Law, Director of Medecine), and the leader of the military is named in this way, being the Director-General of the Treaty Military Forces. The Treaty Military Forces is composed of the military of each of the member-states, but recent events have led the TMF to have a core of “elite” troops which is attached only to the Director-General office and not any of the state militaries.
+TMF battlemechs are generally bird-like, many of them having limited or no arms at all. TMF uses battlemechs as part of their combined arms divisions, with extremely specific roles (scout, sniper, support battery, ect…) They have mainly been used in police action, short military action against rogue states and in the southern regions where the IUN is expanding. Battlemech pilots are growing dissatisfied with their role and position in the military, as being considered at the same level as tank crew while they view themselves as better.
+The Treaty has recently been fighting low-intensity wars with the IUN in the southern regions, but they also are facing internal turmoil as some of the poorer member states started believing they were exploited by the richer states, leading to calls for leaving the alliance, outright civil disobedience and even insurrection.
+Treaty Military formations
+Treaty military forces are built around infantry platoons, commanded by a lieutenant or equivalent, with 4 platoons and support vehicles being called “a lance”. Each platoon is composed of 4 6-man Tactical Squad, commanded by a Sergeant. 4 IFV, tank hunters and main battle tanks are also called a Lance, the crew of each vehicle being part of a the same “squad”. As battlemech integrated the battle formations, a similar disposition of each battlemech being a quarter of a Lance was taken into consideration.
+3 to 4 Lances compose a company, which is commanded by a Captain or equivalent. Most companies are built around combined arms, with air assets generally attached as the fourth lance when available. 4 companies form a battalion, which is commanded by a Major or equivalent. Battalions have support assets like artillery, dedicated scouts and air transport assigned to them directly.
+Larger formations are the regiments, which are commanded by a Colonel, which is normally composed of 2 or 3 battalion. Regiments have their own political officers and generally have a specific “station” when not deployed. 2 to 3 regiments under the same force is a Brigade, which is commanded by a Brigadier / Brigadier General. While there is no larger “standard” structure, each Brigadier reports to a General, which is a position which is more “mobile” as it doesn’t command a specific force. The military structure ends with the Secretary of the Army, Navy or Air Force, which reports directly to the Minister of Defense and the Treaty Parliament.
+
+Tehonecticlan Grand Caliphate
+Government type: Theocratic Absolute Monarchy
+Commander in Chief: Grand Jaguar
+Head of State: Caliph
+Military: Holy Warriors of Tehonecticlan
+Intelligence services: Hidden Blades
+Dominant language: “Nahuatl”
+Other major language: “Quechua”, “Yucatec”, “Navajo”
+The Grand Caliphate is built around the traditional Nahuatl religion, with the Sultans of the city-states and township-states serving at the discretion of the High Priests, all of which are subservient to the One Chosen, the Caliph of Tehonecticlan. The history of the Caliphate is one of violence and conquest, until the Reform brought by Prophet Ixactihuil, who was also the first Caliph, who united the separate city-states into a nation, while also reducing many of the more “drastic” approaches of the Nahuatl religion, including a full-on ban on human sacrifices and restrictions on “prisoner warfare”. For 450 years now, the Caliphate has grown and joined the international stage with massive trade of their local natural resources, concentrated originally on spice and grain, but later on being almost exclusively centered on gas and petrol products.
+Caliphate battlemechs look like dinosaurs, with a combination of motive systems, generally having short forelimbs and packing most of the weaponry in the torsos. Investment in traditional military forces has basically been halted for the past 25 years as all of the military budget is transferred to battlemech development.
+As the international community is moving away from gas and petrol-based machinery, the Caliphate sees its political and commercial might dwindle, leading them to be more active on the international stage, pushing to take over nations producing rare earth materials and attempting to secure territory to build their own orbital elevator, the second nation in the world to attempt this. Unfortunately, the power of the Sultans is being threatened internally as well as traditionalist religious extremist are trying to revert the changes brought by the Prophet.
+Caliphate Military formations
+The Caliphate is the army which focused the majority of its budget into battlemech development, and their battlemech forces are organized in a completely different way from any of their other forces (infantry, armor, air force, ect…) The smallest unit is the Triad, composed of 3 battlemechs, commanded by a Champion (equivalent of a sergeant). Two triads united are a Sextent, which is commanded in turn by a Leader (equivalent of a Lieutenant). A Sextent generally has attached infantry support, as well, as with air transport.
+4 Sextents compose a Hall (from Hall of Heroes), lead by a Hero (equivalent of a Captain). Halls train and live together as an “extended family”. A Hall has its own support structure, along with artillery support, medical support, etc. Two Halls compose a House, lead by a Patriarch (equivalent of a Major). While the title is masculine, women can hold the title of Patriarch. 3 Houses form a Temple, which is led by a Bishop (equivalent of a Colonel). This is the largest “standard” battlemech formation.
+Larger formations do exist, but are generally combined arms formations. Multiple Temples, along with other military units, are generally regrouped in a City, which is commanded by a Cardinal (equivalent of the Brigadier General). Each City reports to the Grand Jaguar, who represents the military interest in front of the Caliph.
+
+Kingdom of Thespira
+Government type: Constitutional Monarchy
+Head of State: King or Queen, Prime Minister
+Military: Thespiran Armed Forces
+Intelligence services: Civilian and Military Intelligence Agency
+Dominant language: “French”
+Other major language: “Dutch”
+A small island nation sandwiched between major states, Thespira has managed to remain independent mainly by being a trade partner with everyone and keeping a “fairly” neutral stance in most conflicts. A basic constitutional monarchy, Thespiran people elect a parliament which nominates a Prime Minister, which makes most decisions, which needs to be countersigned by the upper House of Lords, which is named by the King or Queen. Thespira’s main industry in recent years is aerospatial and civilian space exploration, as they begin construction of a massive orbital elevator on one of their island possessions near the equator.
+Thespira has been mainly a parts supplier for battlemechs, but they have begun various local projects, which takes advantage of their advanced technological base and access to rare materials gathered in space exploration, but they have mostly been buying battlemechs from the Treaty nations at this time.
+Pressure on Thespira from international partners and opponents is leading them to take a harder stance on their national defense, while they also view the threat to their “in construction” orbital elevator with utmost care. Rumor floats around of a battlemech capable of leaping tall buildings and carrying weapons unlike anything used by any of the other nations.
+United Republics of Hang Shia
+Government type: Federal democracy
+Head of State: President
+Military: Hang Armed Forcs
+Intelligence services: Crystal Eyes
+Dominant language: “Mandarin”
+Other major language: “Cantonese”
+A large nation which declared its independence from the Imperial Union about 300 years ago after a lengthy, violent revolution, Hang Shia was a beacon of freedom and liberty for most of its existence. Unfortunately, recently this has taken a turn for the worst, as political and institutional collapse is starting due to omnipresent corruption, massive drug abuse problems, growing crime and declining manufacturing capabilities. The last 3 presidential elections were marred with extreme electoral frauds, which even if proven led to no action by anyone, while military leadership is rapidly being replaced by friends of the leading parties and appointments based on who you are, rather then what you did. The extreme poverty of the majority is ignored by the super-wealthy oligarchs who basically run the federation from the landlocked capital and its surrounding states.
+Military spending in Hang Shia has stagnated, but “middle-class” officers have been grumbling for a few years in wanting new equipment, especially new top of the line battlemechs, along with a more proper redistribution of power… and wealth. With Treaty, Caliphate and Imperial forces generally establishing “special economic zones” in coastal areas, where they bribe local officials or simply bully their way in, it is only a matter of time before some officers do take matters in their own hands.
+First Battlemech military deployment (May 7th, 2187)
+After two decades of nuclear non-proliferation and common border skirmishes with their other rivals, the Caliphate’s Holy Warriors had seen a severe blow to their morale due to constantly losing face and territory, even failing at standard police action in minor nations where they had been invited to assist. Investment in the military was high, but the returns were not very good overall. Military R&D did make breakthrough in Mind-Machine interface, artificial muscles and advanced armor technology over the years, many of them published in major technological and scientific journals, but actual application of this technology had not been seen at the time. It was the people at Iturri Heavy Industries, who had commercialized an early IndustrialMech using a Mind-Machine interface, who showed the Grand Jaguar the potential of militarized ‘Mech technology, with a demonstration of what would later become the E11-GL Eagle. The Grand Jaguar was not satisfied simply with those combat walkers, he wanted them to be at the cutting edge of technology, leading to the adoption of a fuel cell battery rather then a turbine powerplant, chemical lasers rather then ballistic weapons and inclusion of a muti-tube missile launcher. Two models started rolling out, in limited quantity, of Iturri’s plants, the E10-GL Eagle, a heavy anti-armor machine, and the R10-SK Rattlesnake, a light infantry hunter. For three years the Holy Warriors elite was trained on fighting in these war machines, waiting for their first deployment.
+Opportunity came start May 5th 2187, as the 7th Treaty Rangers lander a force in a Caliphate port town, saying they were there to liberate it from oppressors. Minor skirmishes between local militias and the Rangers ended quickly, and diplomats tried to smooth things over, but the Treaty forces refused to budge, claiming the town was being used to smuggle out illegal biological and chemical weapons (en: the port in question did receive frequent shipments of materials required for the manufacture of chemical laser ammunition, so the statement was not entirely false. No evidence was ever shown of biological warfare material transiting through the port.) On the dawn of may 7th, the Holy Warriors First Battlemech House was brought in the area using heavy transport VTOL, the ancestor of the early VTOL dropships. 15 minutes after dawn, the first E10-GL engaged a Treaty Rhino MBT, disabling it with two shots from its large lasers. Infantry elements of the 7th Ranger engaged the combat walkers with a variety of light and heavy weapons, but most advanced groups were eliminated by duos of R10-SK escorting their larger brethren. Anti-tank assets were put into play rapidly, but advanced armor of the new battlemechs prevented critical damage to the machines, and rapid movement of the units through the town allowed for elimination of the occupiers.
+By noon, most of the 7th Treaty Rangers had either been destroyed or had retreated to the port, where they embarked in their landing ships in order to retreat. This was a bit of a godsend for the First Battlemech House, as the fuel cells in their machines were at that point running dry and were expecting support from the 17th Infantry Temple to relieve them. This show of force did, however, trigger a new arms race between all the major powers, now wanting to both acquire and develop battlemech technology.
+
+War to End All Wars (2217-2226)
+The War to End All Wars started in 2217, 30 years after the first military deployment of battlemechs by the Tehonecticlan Grand Caliphate. Tensions between the three major powers of the world had climbed since then as each nation tried expanding their sphere of influence, all the while the resources crunch and rush for Rare Earth materials was in full force. While space exploration was seen as a potentially very lucrative venture, most of the world powers simply wanted to make sure the majority of the “minor states” were allied with them either as a buffer against the others or for their markets to sell to directly in “free trade” schemes. Clashes between Treaty forces and Union forces in Hang Shia made everyone fear for the worst, even after the nuclear weapon ban of 2198.
+The war was kicked off by a raid orchestrated by minor nations and renegade Hang Shia officers against the Thespiran orbital elevator construction site. The sneak attack destroyed a significant portion of the Thespiran construction equipment at the site and damaged local military installations, but was repelled by the newest production battlemech from the Kingdom and its support units. While nothing of immense value was lost, Thespira blamed saber rattling by the three major world power for the actions of the renegades. Diplomacy failed quickly after as Treaty forces engaged with Union forces in Hang Shia and Tehonecticlan basically razing the island of Shedu to the ground as punishment for locals financing terrorist (some would say independentist) activities. Rather then the previous small skirmishes throughout occupied territories and at the borders of client states, actual military action within the major power control zones began in earnest.
+Over the first 2 years of the conflict, combat was mainly intense battles for a few days followed by a détente where diplomats tried to smooth things over while military commanders looked at what they won and lost. Territorial gains were minimal for each faction, while damages were usually limited to the immediate surrounding of where the battle occurred. This was likely “as clean” as a war could get, with war crimes and atrocities being kept to a minimum by some unknown, unwritten agreement between the parties. Unfortunately, this was not going to stay.
+Things escalated quickly after the Thespiran submarine TRS Vanguard warned a Union commercial vessel, the Hitori, that it crossed into their national waters. The Hitori attempted to course correct and asked for an escort until it left Thespiran waters, but a group of Caliphate diver bombers located the ship, which they assumed was carrying weapons to Thespiran assets, which they considered hostile. The bombers struck and sank the Hitori and severely damaged the Vanguard. In retaliation, the Union sent a squadron of bombers to attack the Caliphate port of Geo’Ni’Tewakan, which had generally been viewed as a “neutral, civilian” port. Unlike previous battles in the conflict, the Union was not satisfied with damaging the port and landed a small military force in the city, occupying it even though it was nowhere near the front lines of the more normal conflict.
+This escalation led to more military action on all fronts, with attacks on civilian assets progressively increasing as “an eye for an eye” started to take precedence over previous unwritten agreements between the parties. The Thespiran military entered the conflict in full force at this point, targeting Caliphate assets primarily, all the while selling their advanced battlemech technology to the Treaty nations. Union forces quickly stole this technology and reverse engineered it about 1 year later, all the while Caliphate forces spent large amounts of money into their R&D teams to match these technological advantages. This more or less total war period lasted until late 2225, with each faction depleting their military resources and civilian casualties rising over time.
+By the middle of 2225, the Kingdom of Thespira started diplomatic talks with all the involved parties, trying to finally find a solution to the conflict after the complete destruction of the United Republics of Hang Shia, which had been at the center of the fight for all the involved powers. While many minor nations refused to sit at the negotiation table due to the atrocities brought upon them by the three major powers, Treaty, Union and Caliphate military started agreeing to military pull back and relinquishing power back to local authorities in many occupied areas. Negotiations were interrupted for about a month as militaries clashed on the island of Rowarani, over the discovery of a Rare Earth deposit of significant size, but all nations agreed afterwards to leave the island as its own independent nation, under the protection of the Kingdom of Thespira.
+Peace officially came in mid 2226, with the signing of the Treaty of Shedu, which ended military action by all involved parties along with an agreement for war crimes tribunals to be held for a variety of military, terrorist and political agents from all parties. War exhaustion was at an all time high, and no nation at the time were in any shape to continue military action in the future. The end of this war also ended the era of land-based conquest and expansion, and with the opening of the Thespiran Orbital Elevator, things would forever now be moved to the stars as well.
+War end result:
+Truce between all parties, no major territorial gains for any major players.
+Kingdom of Thespira becomes dominant “balancing” political force on the planet.
+Destruction of the United Republics, separation into multiple smaller, independent states.
+Planetary resources partially exhausted, exo-planetary exploitation required to maintain industrial base.
+

@@ -1,0 +1,32 @@
+SOURCE: http://www.pryderockindustries.com/
+WAYBACK CAPTURE: 20031010004035
+FILE: pages/pryderock/pryderock_home_index_20261218.html
+TITLE: Pryde Rock Industries page: home page
+
+|
+|
+"The Best in BattleTech Programs" |
+PRI Pages
+|
+|
+PRI News
+Thursday, October 9, 2003
+Micro Mech and Small Vehicle Rules
+I just uploaded the Micro Mech player-made design rules and the Small Vehicle player-made design rules. Very nice little systems if you ask me.
+Wednesday, October 8, 2003
+New Uploads
+Well, I took a little time to upload some programs I've found since my last major update. Have a lot more to add but I just don't know how long its going to take. Anyways, here goes.
+Lance Generator is a small program designed to generate random lances. It has an interesting structure but isn't very powerful. Could be fun to play with.
+Mechforce is an excel spreadsheet that uses the old Mercenary Handbook rules to allow you to design and run a unit. VERY nice spreadsheet and a must use for people who want to run a unit.
+WarriorMaker is a program I saw but was unable to obtain a while back. It seems to be a MechWarrior character designer, but I don't know much more about it. I was able to find some skill, weapon, and gear editors for the program and have uploaded them. I hope somebody uses this program and can give it to me.
+New Server, Address, and Dead News Script
+P.R.I. has had the joy of shifting to a new physical server in the last few days and has ended up with much of its automation broken. I'm still trying to get the counters and news script working correctly again, but for now I'm doing this the old fashioned way. Standard html editing and uploadeding via ftp.
+Anyways, my new address if everybody wants to update their links and jazz is http://www.pryderockindustries.com . The old address should hopefully be online soon so those who don't know about this can figure out what is up the next time they try to come this way.
+I hope you enjoy this site and will continue to bring you new content in the future.
+Medron Pryde
+First hit tracker for this page started on Tuesday, November 12, 2002. Trackers added to other pages on the August 10, 2003.
+|
+Counter Disabled
+Since Sunday August 10, 2003
+Battletech, MechWarrior, BattleMech and 'Mech are registered trademarks and MechCommander is a Trademark of Wizkids Corporation. Any use of Wizkids' copyrighted material or trademarks in this file should not be viewed as a challenge to those copyrights or trademarks.
+Copyright (c) 2003 P.R.I.. All rights reserved. Reproduction in whole or in part in any form or in any medium without express written permission from PRI is prohibited. The P.R.I. name and P.R.I. logo are trademarks of P.R.I.. All other trademarks and trade names are the properties of their respective owners.

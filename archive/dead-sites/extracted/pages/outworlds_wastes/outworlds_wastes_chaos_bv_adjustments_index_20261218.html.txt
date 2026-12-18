@@ -1,0 +1,35 @@
+SOURCE: https://outworlds-chaos.jeremylt.org/bv-adjustments.html
+LIVE FETCH: 20261218 UTC
+FILE: pages/outworlds_wastes/outworlds_wastes_chaos_bv_adjustments_index_20261218.html
+TITLE: Outworlds Wastes: Chaos Campaign: bv adjustments page
+
+1 Introduction
+2 Background
+3 Force Construction
+4 Force Maintenance
+5 DropShip
+Customization
+6 Event Play
+7 League Play
+8 Tracks
+9 Renorsal Reversal
+10 Outworlds
+Wastes Maps
+11 Sample Tracking
+12 Sample Forces
+13 Force BV Adjustments
+14 Combat
+Vehicle Primer
+15 References
+16 Downloads
+[ Last Section ][ Home ][ Next Section ]
+13 Force BV Adjustments
+BV adjustments are applied in the following order.
+Each unit equipped with TAG or a C 3 master computer adds BV for each ton of semi-guided LRM ammunition
+carried by all units in the force.
+Each unit that is part of a C 3 network increases its BV by 5% of the total BV of all units included in the C 3
+network.
+Pilot/crew skill levels are not included in the BV for BattleTech: Outworlds Wastes .
+This summary is provided here for convenience. BattleTech: TechManual p. 315 and all relevant errata , including the June
+2021 Battle Value Errata , supersedes this information.
+[ Last Section ][ Home ][ Next Section ]

@@ -1,0 +1,102 @@
+SOURCE: http://www.pryderockindustries.com/pryderockindustries/industries/croutoncommand/MCOR.html
+WAYBACK CAPTURE: 20050330232834
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_pryderockindustries_industr_36be71_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/pryderockindustries/industries/croutoncommand/MCOR.html
+
+The Magistracy of Canopus
+CANOPUS IV - Days to Jump Point: 15
+Majesty Metals and Manufacturing
+LCT-1V Locust (BattleMech)
+STG-3R Stinger (BattleMech)
+WSP-1A Wasp (BattleMech)
+Heavy LRM Carrier (Tracked Vehicle)
+Name | Component | Typical Use |
+Bergan VII | Chassis | Locust |
+Earthwerks STG | Chassis | Stinger |
+1A Type 3 | Chassis | Wasp |
+GM 120 | Fusion Engine | Stinger; Wasp |
+LTV 160 | Fusion Engine | Locust |
+Pitban LFT-20 | Jump Jets | Stinger; Wasp |
+StarSlab/1 | Armor | Locust; Stinger; Wasp |
+Duoteck 65 | Communications System | Locust; Stinger; Wasp |
+O/P 911 | Targeting/Tracking System | Locust; Stinger; Wasp |
+Martell Model 5 | Medium Laser | Locust; Stinger; Wasp; To Dunianshire (MMM) for Shadow Hawk; To Alpheratz / OA (ADL) for Merlin; To Dunianshire (CIA) for Manticore; To Dunianshire (MMM) for Sabre |
+SperryBrowning | Machine Gun | Locust; Stinger |
+DUNIANSHIRE - Days to Jump Point: 3
+Majesty Metals and Manufacturing
+SHD-2H Shadow Hawk (BattleMech)
+Manticore (Tracked Vehicle)
+Pike (Tracked Vehicle)
+Heavy LRM Carrier (Tracked Vehicle)
+SB-27 Sabre (Aerospace Fighter)
+Leopard (Dropship)
+Name | Component | Typical Use |
+Lang T1 | Chassis | Shadow Hawk |
+? (Sabre Frame) | Frame | Sabre |
+Jones 160 | I.C.E. | Heavy LRM Carrier & to Canopus IV (MMM) for Heavy LRM Carrier |
+Jones 180 | I.C.E. | Pike |
+VOX 225 | Fusion Engine | Sabre |
+Pitban 240 | Fusion Engine | To Alpheratz / OA (ADL) for Merlin; Manticore |
+Core Tek 275 | Fusion Engine | Shadow Hawk |
+Star League V84 | Interplanetary Drive | Leopard |
+Pitban LFT-50 | Jump Jets | Shadow Hawk; To Alpheratz / OA (ADL) for Merlin |
+Maximillian 43 | Armor | Shadow Hawk |
+StarSlab/4 | Armor | Heavy LRM Carrier & to Canopus IV (MMM) for Heavy LRM Carrier |
+StarSlab/9 | Armor | Manticore; Pike |
+Communicator | Communications System | To Perdition / TC (PPL) for Light SRM Carrier; Heavy LRM Carrier & to Canopus IV (MMM) for Heavy LRM Carrier |
+Magestrix Alpha | Communications System | To Alpheratz / OA (ADL) for Merlin; Manticore; Pike |
+O/P 300 COMSET | Communications System | Shadow Hawk |
+O/P AIR500 | Communications System | Sabre |
+FireScan with IndirecTrack | Targeting/Tracking System | To Perdition / TC (PPL) for Light SRM Carrier; Heavy LRM Carrier & to Canopus IV (MMM) for Heavy LRM Carrier |
+Magestrix Gamma | Targeting/Tracking System | To Alpheratz / OA (ADL) for Merlin; Manticore; Pike |
+O/P 2000A | Targeting/Tracking System | Shadow Hawk |
+O/P 3000 | Targeting/Tracking System | Sabre |
+Parti-Kill Heavy Cannon | PPC | Manticore |
+ZeusBolt | AC/2 | Pike |
+Armstrong J11 | AC/5 | Shadow Hawk |
+Holly | LRM-5 | Shadow Hawk; To Alpheratz / OA (ADL) for Merlin |
+Holly | LRM-10 | To Dunianshire (CIA) for Manticore |
+Marklin Mini Missile Pack | SRM-2 | To Canopus IV (MMM) for Wasp; To Dunianshire (MMM) for Shadow Hawk; Pike |
+Marklin 6 Pack | SRM-6 | Manticore |
+* Added in are the TR3025 specified Com and T&T systems for the Shadow
+Hawk, plus those for the Sabre. Since no specific models of these
+components are specified in the AeroTech manual, I dediced to use the
+same O/P Com and T&T units used by the Seydlitz, which also happen to
+be installed by the Taurian Concordat in their Sabre. Note that the
+Sabre uses a 225-rated engine, not a 250, and the standard manufacture
+for this engine rating is VOX.
+IMPORTS
+Name | Component | Typical Use |
+Delta Dart | LRM-20 | From Sterope / TC (SDI) to Canopus IV (MMM) & Dunianshire (MMM) for Heavy LRM Carrier |
+DETROIT / New Colony Region - Days to Jump Point: ?
+Detroit Consolidated 'MechWorks
+ABS-3L Anubis (BattleMech)
+MHL-2L Marshal (BattleMech)
+Name | Component | Typical Use |
+Detroit Type III ES | Chassis / ES | Anubis |
+Earthwerks GRF | Chassis | Marshal |
+* This factory is a joint production facility run by both the Magistracy of Canupus
+and the Taurian Concordat , with financial and technical aid provided by their
+Capellan allies. The factory complexes consist of this BattleMech assembly plant
+and a similar aeropace fighter production facility, but no hard information on the latter
+is available.
+IMPORTS
+Name | Component | Typical Use |
+Magna 220 | Fusion Engine | From Taurus / TC (Mag) to Detroit (DCM) for Marshal |
+Ceres Motors 240 Extralight | Fusion Engine / XL | From Capella / CC (CMI) to Detroit (DCM) for Anubis |
+Rawlings 55 | Jump Jets | From Illiushin / TC (VMI) to Detroit (DCM) for Marshal |
+Durallex Super Medium FF | Armor / FF | From Taurus / TC (TTI) to Detroit (DCM) for Marshal |
+Hellespont Lite Stealth | Armor / Stealth | From Sian / CC (HMW) to Detroit (DCM) for Anubis |
+Ceres Metals Model 666 | Communications System | From Capella / CC (CMI) to Detroit (DCM) for Anubis |
+Neil 9000-A | Communications System | From Pinard / TC (PDE) to Detroit (DCM) for Marshal |
+Dynatec 990 | Targeting/Tracking System | From Grand Base / CC (EI) to Detroit (DCM) for Anubis |
+Octagon Tartrac, System C | Targeting/Tracking System | From Pinard / TC (PDE) to Detroit (DCM) for Marshal |
+Apple Churchill Guardian | Guardian ECM Suite | From Capella / CC (CMI) to Detroit (DCM) for Anubis |
+Diverse Optics Type 18 | Medium Laser | From Sterope / TC (SDI) to Detroit (DCM) for Marshal |
+Diverse Optics | ER Small Laser | From Irian / FWL (DOI) to Detroit (DCM) for Anubis |
+Diverse Optics Type 27P | Medium Pulse Laser | From Sterope / TC (SDI) to Detroit (DCM) for Marshal |
+Sunglow Type 2 | Large Laser | From Sterope / TC (SDI) to Detroit (DCM) for Marshal |
+Hotshot | Flamer | From Sterope / TC (SDI) to Detroit (DCM) for Marshal |
+SperryBrowning | Machine Gun | From MacLeod's Land / TD (PPL) to Detroit (DCM) for Marshal |
+Sian/Ceres Jaguar | LRM-5 | From Capella / CC (CMI) to Detroit (DCM) for Anubis |
+Delta Dart | LRM-15 | From Sterope / TC (SDI) to Detroit (DCM) for Marshal |

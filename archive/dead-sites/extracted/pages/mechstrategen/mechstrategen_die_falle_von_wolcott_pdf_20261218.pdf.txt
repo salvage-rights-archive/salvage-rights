@@ -1,0 +1,538 @@
+SOURCE: https://mechstrategen.de/wp-content/uploads/2026/01/die-falle-von-wolcott.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/mechstrategen/mechstrategen_die_falle_von_wolcott_pdf_20261218.pdf
+TITLE: Die Falle von Wolcott (MechStrategen)
+
+S�ren Spieckermann
+
+
+                      Die Falle von Wolcott
+
+RECHTLICHE HINWEISE / DISCLAIMER
+Dies ist ein ino zielles Fan-Projekt. Es ist nicht von The Topps Company, Inc. oder Catalyst Game Labs
+lizenziert, genehmigt oder unterst�tzt.
+BattleTech�, BattleMech�, 'Mech� und Alpha Strike� sind eingetragene Marken und/oder
+Warenzeichen von The Topps Company, Inc. in den Vereinigten Staaten und anderen L�ndern. Catalyst
+Game Labs ist ein Warenzeichen von InMediaRes Productions, LLC.
+Alle verwendeten Namen, Begriffe, Ereignisse und Fraktionen des BattleTech-Universums werden hier
+ausschlie�lich zu Unterhaltungszwecken und ohne gewinnorientierte Absicht verwendet.
+Eine Verletzung von Urheberrechten oder Markenrechten ist nicht beabsichtigt. Dieses Dokument wird
+kostenlos zur Verf�gung gestellt und darf nicht verkauft werden.
+LEGAL DISCLAIMER
+This is an uno cial fan project. It is not endorsed, sponsored, or licensed by The Topps Company, Inc.
+or Catalyst Game Labs.
+BattleTech, 'Mech, BattleMech, and Alpha Strike are trademarks and/or registered trademarks of The
+Topps Company, Inc. and/or Catalyst Game Labs. All rights reserved. Used without permission.
+This document is provided for free and may not be sold.
+
+                                    Die Falle von Wolcott
+
+                                                          Seite 1
+
+
+Die Falle von Wolcott
+
+Inhaltsverzeichnis
+
+Geschichte                                     3
+Design-Notiz: Der Reiz der Ungleichheit in
+diesem Szenario                                7
+Globale Sonderregeln (Die ,,Gro�en
+Gleichmacher")                                 9
+Mission 1: Die Provokation                  10
+Mission 2: Im Morast stecken                11
+Mission 3: Zellbrigen (Das Duell der Ehre)  12
+Mission 4: Zahltag (Capture the Flag)       13
+Beispiele f�r m�gliche Einheiten            15
+Weiterf�hrende Quellen und Links            18
+Impressum                                   19
+
+Die Falle von Wolcott
+
+         Seite 2
+
+
+                      Die Falle von Wolcott
+
+Geschichte
+
+Die Schlacht von Wolcott im Oktober 3050 stellt einen entscheidenden Wendepunkt w�hrend der Clan-
+Invasion dar. Sie war einer der ersten F�lle, in denen eine Macht der Inneren Sph�re, das Draconis-
+Kombinat, die technologisch �berlegenen Clan-Invasoren in einem bedeutenden Gefecht besiegen
+konnte. Der Sieg war kein Zufall, sondern das Ergebnis der akribischen Planung von Gunji-no-Kanrei
+Theodore Kurita im Rahmen der Operation SAKKAKU. Durch eine meisterhafte Kombination aus Terrain-
+Ausnutzung, psychologischer Kriegsf�hrung und taktischer T�uschung lockten die Streitkr�fte des
+Kombinats eine �berlegene Streitmacht von Clan Smoke Jaguar in einen Hinterhalt. Das Ergebnis war
+nicht nur ein moralisch wichtiger Sieg, der bewies, dass die Clans nicht unbesiegbar sind, sondern auch
+der strategisch wertvolle Erwerb von vier OmniMechs und zwei Dutzend Elementar-Kampfanz�gen, was
+dem Kombinat entscheidende Einblicke in die Clan-Technologie erm�glichte.
+
+Strategischer Hintergrund: Operation SAKKAKU
+
+Der Erfolg des Draconis-Kombinats auf Wolcott basierte vollst�ndig auf der vorausschauenden
+Strategie von Theodore Kurita, bekannt als Operation SAKKAKU. Ziel war es, die technologischen und
+taktischen Vorteile der Clans zu neutralisieren und sie in ein Gefecht zu zwingen, das den St�rken der
+Inneren Sph�re entgegenkam.
+
+Der Batchall: Psychologische Kriegsf�hrung
+
+Als die Beta-Galaxie von Clan Smoke Jaguar in der Umlaufbahn von Wolcott ankam, forderte
+Galaxiekommandant Dietr Osis die Verteidiger zu einem Batchall (einer rituellen Herausforderung zum
+Kampf) auf. Hohiro Kurita II, der Sohn von Theodore und Oberbefehlshaber der Kombinatsstreitkr�fte
+auf dem Planeten, nahm die Herausforderung an und legte die Bedingungen fest:
+
+                                    Die Falle von Wolcott
+
+                                                          Seite 3
+
+
+                      Die Falle von Wolcott
+
+Kampfplatz: Das stinkende Sumpftal (Swamp Valley).
+
+� Siegbedingungen:
+
+                 Sieg f�r die Jaguars: Der Planet Wolcott geh�rt ihnen.
+               Sieg f�r das Kombinat: Die Clans schw�ren, Wolcott niemals wieder anzugreifen, und �bergeben
+               vier OmniMechs sowie zwei Dutzend Elementar-Kampfanz�ge.
+Anfangs z�gerte Osis, diese ungew�hnlich hohen Eins�tze zu akzeptieren. Hohiro Kurita provozierte
+den Jaguar-Kommandanten jedoch gezielt, indem er ihn daran erinnerte, dass der Planet nur von
+"gr�nen" Truppen verteidigt werde und die Chancen daher �berw�ltigend zu Gunsten der Clans st�nden.
+Die subtile Unterstellung, er f�rchte sich vor einem Kampf gegen unerfahrene Truppen, traf Osis' Clan-
+Kriegerehre. Er akzeptierte die Bedingungen und f�hrte den Angriff pers�nlich an der Spitze des Swath
+Keshik und des 225. Jaguar Battle Cluster an.
+
+Schlachtverlauf
+
+Der Hinterhalt
+
+Die Smoke Jaguars landeten im Sumpftal, wobei ihre Landungsschiffe nur wenige Meter �ber dem
+Boden schwebten, w�hrend OmniMechs und Elementare absprangen, um einen Perimeter zu bilden.
+Aufgrund der Kombination aus nat�rlichem Nebel, k�nstlichen St�rsendern (Chaff) und der sorgf�ltigen
+Tarnung der Kombinatskr�fte entdeckten sie die wartenden Verteidiger nicht. Die Kombinats-Mechs
+hatten ihre thermische Signatur zus�tzlich maskiert, indem sie nur die unter der Wasserlinie liegenden
+W�rmetauscher aktivierten und k�rzlich einen neuen Tarnanstrich erhalten hatten.
+
+                                    Die Falle von Wolcott
+
+                                                          Seite 4
+
+
+                      Die Falle von Wolcott
+
+Kombinierte Waffenstrategie
+Die Schlacht wurde durch einen �berraschungsangriff des Draconis-Kombinats er�ffnet, der die Smoke
+Jaguars v�llig unvorbereitet traf:
+1. Erste Welle: Schnelle Savannah-Master-Hovercrafts brachen aus dem Unterholz hervor und griffen die
+Clan-Streitkr�fte an. Ihre hohe Geschwindigkeit machte sie zu schwer zu treffenden Zielen und zwang
+die Jaguars, ihre Reihen zu schlie�en, um sich gegenseitig zu sch�tzen.
+2. Zweite Welle: Diese verdichtete Formation machte die Jaguars zu einem idealen Ziel f�r schwerere
+Drillson- und Saracen-Hoverpanzer, die den Angriff fortsetzten.
+3. Artilleriebeschuss: Gleichzeitig er�ffnete das schwere Mech-Bataillon der Genyosha einen massiven
+Beschuss mit Langstreckenraketen, der die Clan-Streitkr�fte festnagelte.
+4. Zerm�rbungstaktik: W�hrend die Jaguars unter dem schweren Bombardement festsa�en, f�hrten die
+wendigeren leichten Mechs der Genyosha �ber Stunden hinweg st�ndige "Hit-and-Run"-Angriffe durch.
+Die Kapitulation
+Nach mehreren Stunden ununterbrochener Angriffe, ohne die Position der Hauptstreitmacht des
+Feindes genau bestimmen zu k�nnen und unter st�ndigem Druck, signalisierte Galaxiekommandant
+Osis schlie�lich seine Kapitulation.
+
+                                    Die Falle von Wolcott
+
+                                                          Seite 5
+
+
+                      Die Falle von Wolcott
+
+Nachwirkungen und Konsequenzen
+
+�bergabe der Technologie und das Schicksal von Dietr Osis
+
+Getreu seinem Wort h�ndigte Galaxiekommandant Osis die vier OmniMechs und die zwei Dutzend
+Elementar-Anz�ge an die Kurita-Streitkr�fte aus. Hohiro Kurita gestattete den �brigen Kriegern der
+Jaguars den R�ckzug. In einer Geste, die von den Streitkr�ften des Kombinats missverstanden wurde,
+bot sich Osis, auf dem Kopf seines Stormcrow stehend, als Diener an. Die Kombinats-Soldaten
+interpretierten dies f�lschlicherweise als Bitte, Seppuku begehen zu d�rfen. Seine letzten Worte waren
+eine an die Verteidiger gerichtete Bitte, nicht zuzulassen, dass die restlichen Jaguars "seine Kinder
+zerst�ren", was sich vermutlich auf die Exekution seiner Sibko-Nachkommen bezog. Unmittelbar danach
+wurde Osis von einem Jaguar-Elementar wegen seines Versagens hingerichtet. Sein kop oser K�rper
+
+   el in das tr�be Sumpfwasser. Der Elementar bot den Draconis-Anf�hrern daraufhin an, auch Osis'
+"Kinder" hinzurichten, was diese jedoch ablehnten.
+
+Langfristige Bedeutung
+
+               Territorialer Status: Wolcott blieb w�hrend der gesamten restlichen Invasion in der Hand des
+               Draconis-Kombinats.
+               Strategischer St�tzpunkt: Nach dem Erfolg in der Schlacht von Luthien wurde der Planet von den
+               Ryuken-Regimentern als Garnison und Ausgangspunkt f�r �berf�lle in die Besatzungszone von
+               Clan Smoke Jaguar genutzt.
+               Symbol der Ehre: Zu Ehren dieser entscheidenden Schlacht wurde eine Fregatte der Kyushu-
+               Klasse auf den Namen Victory at Wolcott getauft.
+
+                                    Die Falle von Wolcott
+
+                                                          Seite 6
+
+
+                      Die Falle von Wolcott
+
+Design-Notiz: Der Reiz der Ungleichheit in diesem
+Szenario
+
+Warum ich die Balance breche
+In den meisten Partien von BattleTech Alpha Strike streben Spieler nach mathematischer Perfektion:
+Beide Seiten stellen exakt die gleiche Punktzahl (PV) auf, um ein ,,faires" Spiel zu garantieren. Das ist
+gut f�r Turniere, aber es bildet selten die Realit�t milit�rischer Kon ikte oder die Dramatik der
+BattleTech-Lore ab.
+In einem echten Krieg ist die Ausgangslage fast nie symmetrisch. Ein Verteidiger ist oft zahlenm��ig
+unterlegen, kennt aber das Gel�nde. Ein Angreifer hat vielleicht die besseren Waffen, aber
+Nachschubprobleme. Dieses Szenariopaket ist ein bewusster Versuch, diese Asymmetrie spielbar zu
+machen.
+
+                                    Die Falle von Wolcott
+
+                                                          Seite 7
+
+
+                      Die Falle von Wolcott
+
+Das Experiment: PV vs. Taktik: Ich konfrontieren den DCMS-Spieler mit einer massiven materiellen
+Unterlegenheit (100 bis 150 PV weniger). Auf dem Papier ist das ein sicherer Verlust. Doch PV misst
+nur reine Kampfkraft (R�stung, Schaden,,...). PV misst nicht:
+
+               Strategische Positionierung.
+               Den Vorteil von dichtem Nebel gegen Langstreckenwaffen.
+               Psychologische Fesseln des Gegners (wie das clan-typische Zellbrigen).
+In diesem Paket ist die ,,Balance" nicht in den Armeelisten zu nden, sondern in den Siegbedingungen
+und Sonderregeln. Der Clan-Spieler muss gewinnen, indem er rohe Gewalt anwendet; der DCMS-Spieler
+gewinnt, indem er kl�ger spielt, dem Kampf ausweicht und den Gegner in Fallen lockt. Das Ziel ist es,
+das Gef�hl eines Desperate Stand zu erzeugen, bei dem ein Sieg durch Taktik s��er schmeckt als jeder
+Sieg durch reine W�rfelkraft.
+
+                                    Die Falle von Wolcott
+
+                                                          Seite 8
+
+
+                      Die Falle von Wolcott
+
+Globale Sonderregeln (Die ,,Gro�en Gleichmacher")
+
+Diese Regeln gelten f�r alle 4 Missionen, um die PV-Differenz von 100+ Punkten auszugleichen:
+         1. Dichter Nebel der Sakkaku: Die maximale Sichtweite (Line of Sight) betr�gt 18 Zoll. Angriffe �ber
+               10 Zoll erhalten einen zus�tzlichen Modi kator von +1.
+               Warum das hilft: Clans zahlen viel PV f�r hohen Schaden auf ,,Long" Range. Diese Punkte sind
+               hier wertlos.
+         2. T�ckischer Sumpf: Das gesamte Gel�nde au�erhalb von Stra�en gilt als schwieriges Gel�nde.
+                               Clan: Zahlt +2 Zoll Bewegungskosten pro 1 Zoll Bewegung (sie kennen die sicheren Pfade
+                               nicht).
+                               DCMS: Zahlt normale Bewegungskosten (sie haben die Pfade kartographiert).
+                              Sprungd�sen: Funktionieren f�r beide Seiten normal.
+
+                                    Die Falle von Wolcott
+
+                                                          Seite 9
+
+
+                      Die Falle von Wolcott
+
+Mission 1: Die Provokation
+
+Situation: Eine kleine Einheit des DCMS zeigt sich offen, um die Vorhut der Jaguare in einen Engpass zu
+locken. Die Jaguare wollen diese ,,l�stigen Fliegen" zerschlagen.
+
+          Verteidiger (DCMS): 200 PV - Fokus:Schnelle Einheiten (Hover, Light Mechs).
+
+               Angreifer (Clan Smoke Jaguar): 300 PV (+100 PV Differenz) - Fokus: Schnelle OmniMechs
+               (Dasher, Dragon y).
+
+Aufbau: Langes, schmales Spielfeld. DCMS startet an einer kurzen Kante, Clan an der
+gegen�berliegenden.
+
+Ziele:
+
+               DCMS (Katz und Maus): Der DCMS-Spieler muss seine Einheiten �ber die Clan-Startkante hinaus
+               bewegen (,,Durchbruch").
+               Clan (Vernichtung): Zerst�re alle DCMS-Einheiten.
+Sonderregel ,,Die Kenntnis des Gel�ndes": Der DCMS-Spieler erh�lt aufgrund perfekter Ortskenntnis in
+jeder Runde automatisch einen TMM (Target Movement Modi er) von +1 zus�tzlich auf alle seine
+Einheiten, solange sie sich mindestens 2 Zoll bewegt haben.
+
+Siegbedingung:
+
+               Der DCMS-Spieler gewinnt, wenn mindestens 50% seiner PV das Spielfeld �ber die gegnerische
+               Kante verlassen.
+               Der Clan gewinnt nur, wenn er das verhindert.
+
+                                    Die Falle von Wolcott
+
+                                                         Seite 10
+
+
+                      Die Falle von Wolcott
+
+Mission 2: Im Morast stecken
+
+Situation: Die Jaguare sind der Vorhut gefolgt und stecken nun im tiefsten Sumpf fest. Schwere DCMS-
+Einheiten blockieren den einzigen festen Pfad.
+
+               Verteidiger (DCMS): 250 PV - Einheiten: Schwere Mechs mit guter Panzerung (z.B. Grand Dragon).
+
+               Angreifer (Clan Smoke Jaguar): 360 PV (+110 PV Differenz) - Einheiten: Mittlere und Schwere
+               OmniMechs.
+
+Aufbau: Der Clan startet in der Tischmitte, komplett umgeben von Sumpf. Das DCMS verteilt sich an
+den vier R�ndern des Tisches.
+Ziele:
+
+               King of the Hill (Invers): In der Mitte des Tisches be ndet sich ein Zielmarker
+               (Versorgungsg�ter/Datenkern).
+               DCMS: Muss den Marker erobern (Ende einer Runde in 2 Zoll Umkreis ohne gegnerische Einheit).
+               Clan: Muss den Marker halten/verteidigen
+Sonderregel ,,Schlamm-H�lle": Aufgrund des tiefen Schlamms m�ssen alle Clan-Mechs, die laufen (nicht
+springen), jeden Zug einen Piloting Skill Roll (1W6. Gew�rfelter Wert muss gr��er dem Skill-Wert sein
+um erfolgreich zu sein) machen. Bei Misserfolg erhalten sie 1 Punkt Schaden an der Struktur (St�rze/
+�berhitzung der Aktuatoren) und ihre Bewegung endet sofort. Das DCMS ist davon nicht betroffen (sie
+stehen auf vorbereiteten Plattformen oder kennen die festen Stellen).
+
+                                    Die Falle von Wolcott
+
+                                                         Seite 11
+
+
+                      Die Falle von Wolcott
+
+Mission 3: Zellbrigen (Das Duell der Ehre)
+
+Situation: Die Hauptstreitkr�fte treffen aufeinander. Hohiro Kurita funkt die Clanner offen an und fordert
+sie zu Duellen heraus. Die stolzen Jaguare k�nnen nicht ablehnen, obwohl sie taktisch im Nachteil sind.
+
+               Verteidiger (DCMS - Genyosha): 300 PV
+               Besonderheit: Elite-Piloten (Skill verbessern!). Min. 50% aller Einheiten Skill 2 oder 3.
+
+               Angreifer (Clan Smoke Jaguar): 420 PV (+120 PV Differenz)
+               Besonderheit: Massive Feuerkraft.
+
+Aufbau: Standard ,,Battleline" Aufstellung (gegen�berliegende Spielfeldkanten).
+
+Ziele:
+
+Vernichtung: Wer am Ende mehr gegnerische PV zerst�rt hat, gewinnt.
+
+Sonderregel ,,Erzwungene Ehre (Zellbrigen)": Dies ist der Schl�ssel zum Sieg f�r das unterlegene DCMS.
+
+         1. Der Clan-Spieler muss seine Angriffe deklarieren, bevor der DCMS-Spieler es tut.
+         2. Wenn eine Clan-Einheit das Feuer auf ein Ziel er�ffnet, ist sie an dieses Ziel ,,gebunden". Sie darf
+
+               kein anderes Ziel beschie�en, bis dieses zerst�rt ist oder das Spielfeld verl�sst.
+        3. Der DCMS-Spieler hat diese Einschr�nkung nicht. Er kann Focus Fire nutzen (z.B. 3 DCMS Mechs
+
+               schie�en auf den selben Clan Mech).
+Taktik: Der DCMS-Spieler kann einen sehr schnellen Mech (hoher TMM) nutzen, um einen schweren
+Clan-Mech zu ,,binden" (der Clan-Mech trifft ihn kaum), w�hrend der Rest der DCMS-Armee die anderen
+Clan-Mechs nacheinander ausschaltet.
+
+                                    Die Falle von Wolcott
+
+                                                         Seite 12
+
+
+                      Die Falle von Wolcott
+
+Mission 4: Zahltag (Capture the Flag)
+
+Situation: Die Schlacht ist entschieden, die Jaguare ziehen sich zur�ck. Doch Kurita will seinen
+Wetteinsatz: Die OmniMechs. Die DCMS-Truppen versuchen, die iehenden Clanner bewegungsunf�hig
+zu machen, um die Maschinen zu bergen.
+
+               Verteidiger (DCMS): 350 PV - Ziel: Mechs lahmlegen (,,Mission Kill").
+
+               Angreifer (Clan Smoke Jaguar): 500 PV (+150 PV Differenz) - Ziel: R�ckzug zur Landezone.
+
+Aufbau: Der Clan muss das Spielfeld von Kante A zu Kante B (kurze Kanten) �berqueren. Das DCMS
+darf an den beiden langen Seiten anken aufstellen (Zangenangriff).
+
+Ziele:
+
+               DCMS: Erh�lt 1 Siegpunkt f�r jeden zerst�rten Clan-Mech, aber 3 Siegpunkte f�r jeden Clan-Mech,
+               der ,,immobilisiert" wurde (0 MV oder Shutdown), aber nicht komplett zerst�rt ist.
+               Clan: Erh�lt Punkte f�r jeden Mech, der Kante B erreicht (prozentualer Anteil am PV).
+Sonderregel ,,Gezielte Sch�sse & EMP": Um die PV-Differenz auszugleichen, hat das DCMS spezielle
+Munition geladen.
+
+               Jeder erfolgreiche Treffer des DCMS zwingt die Clan-Einheit zu einem Wurf auf die Kritische-
+               Treffer-Tabelle (selbst wenn die Panzerung noch nicht durchdrungen ist). Dies repr�sentiert EMP-
+               Minen und ,,Klebemunition".
+               Dies erh�ht drastisch die Chance, dass Clan-Mechs langsamer werden (MP Hits) oder Waffen
+               verlieren, ohne dass der DCMS-Spieler die massive Clan-Panzerung komplett wegschie�en muss.
+
+                                    Die Falle von Wolcott
+
+                                                         Seite 13
+
+
+                      Die Falle von Wolcott
+
+Siegbedingung: Der DCMS-Spieler gewinnt, wenn er mindestens 6 Siegpunkte sammelt (was dem
+Erbeuten von 2 OmniMechs entspricht). Der Clan gewinnt, wenn er mehr als 60% seiner PV von der
+Platte retten kann.
+
+                                    Die Falle von Wolcott
+
+                                                         Seite 14
+
+
+                      Die Falle von Wolcott
+
+Beispiele f�r m�gliche Einheiten
+
+1. Angreifer: Clan Smoke Jaguar (Beta Galaxy)
+
+Konzept: Hochtechnologie, massive Feuerkraft, Arroganz. Wenige Einheiten, die aber extrem teuer sind.
+
+      1. Dire Wolf (Daishi) Prime - Der Anf�hrer (Dietr Osis)
+
+                               Das Monster auf dem Schlachtfeld. Massive Panzerung und Feuerkraft. PV: 56
+                               MUL Link: Dire Wolf Prime
+
+      2. Timber Wolf (Mad Cat) Prime - Die Ikone
+
+                               Schnell, t�dlich, vielseitig. PV: 54
+                               MUL Link: Timber Wolf Prime
+
+      3. Summoner (Thor) Prime - Der Springer
+
+                               Mobil durch Sprungd�sen (wichtig im Sumpf!), gute Reichweite. PV: 43
+                               MUL Link: Summoner Prime
+
+      4. Stormcrow (Ryoken) Prime - Der J�ger
+
+                               Sehr schnell f�r einen Medium Mech, hohe Feuerkraft. PV: 43
+                               MUL Link: Stormcrow Prime
+
+      5. Mist Lynx (Koshi) Prime - Der Scout
+
+                               Springt weit, ideal um DCMS Einheiten zu nden.PV: 27
+                               MUL Link: Mist Lynx Prime
+
+                                    Die Falle von Wolcott
+
+                                                         Seite 15
+
+
+                   Die Falle von Wolcott
+
+. Elemental Battle Armor - Die Kr�ten
+
+                  K�nnen sich an OmniMechs festhalten (Mechanized Battle Armor). T�dlich im Nahkampf.
+                  PV: 19 (pro Squad)
+                  Elemental Battle Armor [Laser] (Sqd5) - Master Unit List
+
+                                Die Falle von Wolcott
+
+                                                    Seite 16
+
+
+                      Die Falle von Wolcott
+
+2. Verteidiger: Draconis Combine (Genyosha / ,,Yuutsu")
+
+Konzept: Kenner des Gel�ndes, Nahkampf-Spezialisten und schnelle Flankierer.
+
+      1. Hatamoto-Chi HTM-27T - Der Samurai
+
+                               Der Anker der Linie. Sieht aus wie ein Samurai, h�lt viel aus. PV: 39
+                               MUL Link: Hatamoto-Chi HTM-27T
+
+      2. Grand Dragon DRG-5K - Das Arbeitstier
+
+                               Sehr schnell f�r einen Heavy, perfekt um Clanner auszuman�vrieren und in den R�cken zu
+                               fallen. PV: 33
+                               MUL Link: Grand Dragon DRG-5K
+
+      3. Catapult CPLT-C1 - Der Sumpf-Lauerer
+
+                               Indirektes Feuer (IF1). Kann �ber W�lder hinweg schie�en, ohne gesehen zu werden. PV: 32
+                               MUL Link: Catapult CPLT-C1
+
+      4. Jenner JR7-F - Der Flitzer
+
+                               Extrem schnell, gut gepanzert f�r einen Light Mech. Keine Munition die explodieren kann.
+                               PV: 32
+                               MUL Link: Jenner JR7-F
+
+      5. Panther PNT-9R - Der Scharfsch�tze
+
+                               Langsam, springt aber. Hat eine PPC f�r Distanzsch�sse. Nutzt Deckung maximal aus.
+                               PV: 19
+                               MUL Link: Panther PNT-9R
+
+                                    Die Falle von Wolcott
+
+                                                         Seite 17
+
+
+                      Die Falle von Wolcott
+
+        . Saladin Assault Hover Tank (Standard) - Die Glaskanone
+
+                               Extrem schnell (Hover), tr�gt eine massive AC/20. T�dlich, stirbt aber beim ersten Treffer.
+                               High Risk, High Reward. PV: 19
+                               MUL Link: Saladin Assault Hover Tank
+
+Weiterf�hrende Quellen und Links
+
+Zentrales Fan-Wiki f�r BattleTech: https://www.sarna.net/wiki/Main_Page
+O zielle Errata: https://battletech.com/errata/
+Farbschemas: https://camospecs.com/
+Master Unit List f�r Einheitenkarten: http://masterunitlist.info/
+Alpha Strike Quick Start Rules: https://battletech.com/wp-
+content/uploads/2025/07/Alpha%20Strike%20Quick%20Start%20Rules%202019-08.pdf
+Jeffs BattleTech Tools - List builder: https://jeffs-bt-tools.github.io/battletech-tools/alpha-strike
+Reactor Ops - List builder: https://www.reactorops.com/build/
+Kartenbuilder: https://inkarnate.com/
+3D-Druckdateien f�r Geb�ude: https://thunderhead-studio.com/ oder https://hardwarestudios.co/
+
+                                    Die Falle von Wolcott
+
+                                                         Seite 18
+
+
+                      Die Falle von Wolcott
+
+Impressum
+
+Titel des Buches: Die Falle von Wolcott
+Autor: S�ren Spieckermann
+Herausgeber: S�ren Spieckermann
+Kontakt: Stauferstrasse 26, 74523 Schw�bisch Hall, Germany / Telefon: 0172 308 32 88
+Webseite: https://mechstrategen.de
+Layout, Satz & Gestaltung: S�ren Spieckermann
+Bildmaterial: KI-generierte Illustrationen (erstellt mit Unterst�tzung von OpenAI / DALL�E, Gemini 3)
+sowie ggf. eigene Gra ken und Tabellen. Die in diesem Dokument enthaltenen Illustrationen sind
+k�nstlerische Darstellungen und keine o ziellen Artworks der Rechteinhaber.
+Urheberrechtshinweis: � 2026 S�ren Spieckermann
+Alle Rechte vorbehalten. Dieses Werk ist urheberrechtlich gesch�tzt. Jede Verwertung au�erhalb der
+engen Grenzen des Urheberrechtsgesetzes ist ohne Zustimmung des Autors unzul�ssig und strafbar.
+Dies gilt insbesondere f�r Vervielf�ltigungen, �bersetzungen, Mikrover lmungen sowie die
+Einspeicherung und Verarbeitung in elektronischen Systemen.
+Haftungsausschluss: Alle Inhalte wurden sorgf�ltig recherchiert und nach bestem Wissen erstellt. Der
+Autor �bernimmt jedoch keine Haftung f�r die Vollst�ndigkeit, Richtigkeit oder Aktualit�t der Angaben.
+Kontaktadresse nach EU-Produktsicherheitsverordnung: soeren.spieckermann@web.de
+
+                                    Die Falle von Wolcott
+
+                                                         Seite 19
+
+
+Die Falle von Wolcott
+
+In "Die Falle von Wolcott" gelingt es den Streitkr�ften des Draconis-Kombinats,
+eine �berlegene Macht der Clan Smoke Jaguar in einen meisterhaft inszenierten
+Hinterhalt zu locken.
+Durch psychologische Kriegsf�hrung und strategische T�uschung sichern sie sich
+nicht nur einen moralisch entscheidenden Sieg, sondern erlangen auch wertvolle
+Clan-Technologie.
+Dieser triumphale Sieg wird zum Symbol f�r die Verwundbarkeit der Clans und
+ver�ndert die Dynamik im interstellarischen Kon ikt.

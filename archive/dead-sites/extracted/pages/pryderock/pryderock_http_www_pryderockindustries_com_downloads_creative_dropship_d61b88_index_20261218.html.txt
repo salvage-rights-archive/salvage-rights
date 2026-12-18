@@ -1,0 +1,227 @@
+SOURCE: http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/bom_bowtie_bob_defiler_keg_stand.html
+WAYBACK CAPTURE: 20040818020036
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_downloads_creative_dropship_d61b88_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/bom_bowtie_bob_defiler_keg_stand.html
+
+BattleMech Technical Readout
+Type/Model: |
+Defiler Keg Stand |
+Tech: |
+Clan / 3067 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+100 tons |
+Chassis: |
+Standard |
+Power Plant: |
+300 XL Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+3 Standard Jump Jets |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Standard |
+Armament:
+6 Medium Pulse Lasers
+1 Gauss Rifle
+2 LRM 10s
+1 Beer Hold*
+2 ER Medium Lasers
+1 Mini Fridge*
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+Originally designed by Clan Smoke Jaguar, the Defiler was still in prototype stage when Huntress was taken by Inner Sphere forces.   Very few of these are still in existence, and even fewer still have ever seen combat. Originally designed to be a devastatingly effective close range fighter, it has many variants set up for different combat environments.
+Notable 'Mechs & MechWarriors:
+The first time anyone heard of Robert "Bowtie Bob" Simmons, he was leading a band of pirates in the Periphery.   No one knows for sure where he came from, but it is rumored that he and his pirates are ex-Smoke Jaguars based on the equipment they have been seen using.
+Bowtie's mech of choice is a Clan Omni he calls "Keg Stand".   It is a one-of-a-kind conversion of a very rare Defiler Omni-Mech.   Very similar to the Primary variant, "Keg Stand" has been modified to suit it's pilot's odd quirks.   Although the weapons loadout changes depend on available replacements, two things remain the same.   The most notable change is the cargo hold that was added after an ammo explosion almost gutted the left side of the mech.   According to Bob, it can hold up to a 1/2 ton of beer kegs.   The second major addition is the so-called "mini" fridge installed in the head of the mech which apparently holds up to another 1/4 ton of beer within reach of the pilot.
+Type/Model: |
+Defiler Keg Stand |
+Mass: |
+100 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+152 pts Standard |
+0 |
+10.00 |
+Engine: |
+300 XL |
+10 |
+9.50 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+3 |
+|
+|
+Heat Sinks: |
+20 Double [40] |
+16 |
+10.00 |
+(Heat Sink Loc: 3 LA, 3 RA, 1 LL, 1 RL)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA, R: Sh+UA+LA |
+14 |
+.00 |
+Armor Factor: |
+307 pts Standard |
+0 |
+19.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+31 |
+46 |
+|
+Center Torso (Rear): |
+|
+16 |
+|
+L/R Side Torso: |
+21 |
+32/32 |
+|
+L/R Side Torso (Rear): |
+|
+10/10 |
+|
+L/R Arm: |
+17 |
+34/34 |
+|
+L/R Leg: |
+21 |
+42/42 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+3 Medium Pulse Lasers |
+RA |
+12 |
+|
+3 |
+6.00 |
+3 Medium Pulse Lasers |
+LA |
+12 |
+|
+3 |
+6.00 |
+1 Gauss Rifle |
+RT |
+1 |
+24 |
+9 |
+15.00 |
+(Ammo Loc: 3 RT)
+2 LRM 10s |
+LT |
+8 |
+48 |
+6 |
+9.00 |
+(Ammo Loc: 4 LT)
+1 Beer Hold* |
+LT |
+0 |
+|
+2 |
+.50 |
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+CT |
+5 |
+|
+1 |
+1.00 |
+1 Mini Fridge* |
+HD |
+0 |
+|
+1 |
+.25 |
+3 Standard Jump Jets: |
+|
+|
+|
+3 |
+6.00 |
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT)
+TOTALS: |
+|
+43 |
+|
+78 |
+99.75 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.25 |
+Calculated Factors: |
+Total Cost: |
+28,712,500 C-Bills |
+Battle Value: |
+3,044 |
+Cost per BV: |
+9,432.49 |
+Weapon Value: |
+6,960 / 6,960 (Ratio = 2.29 / 2.29) |
+Damage Factors:     |
+SRDmg = 70; MRDmg = 47; LRDmg = 13 |
+BattleForce2: |
+MP: 3J,    Armor/Structure: 8/6 |
+|
+Damage PB/M/L: 10/8/3,    Overheat: 0 |
+|
+Class: MA,    Point Value: 30 |
+|
+Specials: omni |
+Created with HeavyMetal Pro

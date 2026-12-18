@@ -1,0 +1,175 @@
+SOURCE: https://oldbattletech.de/img/downloads/szenarien/gipfelst.zip
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_gipfelst_zip_20261218.zip
+TITLE: gipfelst.zip (Old BattleTech scenario)
+
+ZIP archive with 12 entries:
+  VERT-03.PCX (188821 bytes)
+  VERT-04.PCX (196124 bytes)
+  VERT-05.PCX (194946 bytes)
+  ANGR-01.PCX (212599 bytes)
+  ANGR-02.PCX (198721 bytes)
+  GIPFELST.DOC (38400 bytes)
+  GIPFELST.TXT (9565 bytes)
+  LIESMICH.DOC (24576 bytes)
+  LIESMICH.TXT (2907 bytes)
+  SZ-KARTE.PCX (82958 bytes)
+  VERT-01.PCX (194120 bytes)
+  VERT-02.PCX (192737 bytes)
+
+--- Preview: GIPFELST.TXT ---
+
+GIPFELSTљRMER
+
+    "Renny, alles klar bei dir?"
+    "Mein Mech muб dringend zur Reparatur. Jammer wird mir den Kopf
+abreiбen, aber ich sch„tze, daб Techs nun mal zum Leiden geboren sind. Ich
+selbst bin aber soweit in Ordnung."
+    "Ich auch. (Pause) Halt die Augen offen."
+    "Das ist wohl nicht mehr n”tig, Victor."
+    "Was meinst du?"
+    "Das da hinten sieht mit ganz nach LandungsSchiffen aus - und Mechs,
+die darauf zulaufen, daher auch diese Staubwolke."
+    (Lange Pause) "Aber das sind Nebelparder - Clanner. Die laufen nicht
+einfach davon."
+    "Sie sind niemals davongelaufen. Bis heute."
+    "Dann haben wir gerade gegen einen Omega-Stern gek„mpft, der uns hier
+aufhalten sollte, damit die anderen entkommen konnten?"
+    "Sieht ganz so aus. (Pause) Du hast allen Grund zur Freude, Victor.
+Wir haben sie in die Flucht geschlagen. Wir haben gewonnen."
+    - Transkription eines Mech-Funkgespr„chs zwischen Prinz Victor
+Steiner-Davion und Leftenant Renny Sanderlin
+
+
+SITUATION
+Mitsuhama-BergrЃcken, Schuyler
+Nebelparder-Besatzungszone
+13. August 3059
+    Die SBVS griffen die Welt Schuyler am 10. August 3059 mit einer von
+Prinz Victor als "Dream Team" bezeichneten  Gruppe aus Verb„nden an: der
+10. Lyranischen Garde, den 1. Genyosha, den Davion Heavy Guards, den St.-
+Ives-Lanciers, der 4. Wolfsgarde und der 91. ComGuards-Division. Sie
+trafen dort auf den heftigen Widerstand zweier gut vorbereiteter
+GarnisonsSternhaufen, letztendlich vermochten die Parder gegen eine solche
+Konzentration von Kr„ften jedoch nichts auszurichten. Die SBVS kamen drei
+Tage lang gut voran, wobei sie die Clanner regelrecht vor sich her
+trieben. Ein Sternhaufen knickte am Olasin-Fjord unter dem Druck der St.-
+Ives-Lanciers, Wolfsgarde und ComGuards ein. Der andere Sternhaufen
+gelangte bis zum Mitsuhama-BergrЃcken und schien fest entschlossen, diese
+Position zu halten. W„hrend die 1. Genyosha und Davion Heavy Guards ein
+Flankierungsman”ver gegen die Clantruppen ausfЃhrten und sie somit an Ort
+und Stelle festnagelten, fЃhrte Prinz Victor die 10. Lyranische Garde in
+einem direkten Angriff gegen den Sternhaufen, in der festen Absicht, ihnen
+genauso gegenЃberzutreten, wie es sich fЃr einen echten Samurai des
+Drachen ziemt.
+
+
+SPIELVORBEREITUNGEN
+    Legen Sie die beiden BattleTech-Spielpl„ne auf die in der
+Graphikdatei SZ-KARTE.PCX gezeigte Weise aus. Verwenden sie zu diesem
+Zweck die Karten "Fluбtal" (River Valley) aus GEOTECH I und
+"HЃgellandschaft 1" (Rolling Hills #1) aus GEOTECH II. Der gezeigte Fluб
+markiert eine schmale Serpentine. Dies bedeutet, daб ein BattleMech auf
+diesem Spielplan lediglich den Fluб selbst und das Gel„nde in einer
+Entfernung von zwei Hexen links und rechts davon benutzen kann. B„ume und
+HЃgel, die sich innerhalb dieses Bereichs befinden, stellen gЃltige
+Gel„ndemerkmale dar. S„mtliches Terrain auбerhalb dieses Bereichs gilt
+entweder als Steilwand oder Abgrund und kann nicht betreten werden.
+Die normalen Auswirkungen von Wasserhexen auf Bewegung und Deckung werden
+in diesem Szenario ignoriert.
+ANGREIFER
+    Angreifer sind Prinz Victor Steiner-Davion und Leftenant Renny
+Sanderlin.
+
+    Archon-Prinz Victor Steiner-Davion (Pilot 4, SchЃtze 2), Daishi A
+    Leftenant Renny Sanderlin (Pilot 4, SchЃtze 2), PTR-4D Penetrator
+
+Aufstellung
+    Die Angreifer kommen in der Bewegungsphase der ersten Runde Ѓber den
+sЃdlichen Kartenrand ins Spiel, wobei sie die oben geschilderten
+Einschr„nkungen beachten mЃssen. Zu Beginn des Szenarios hat Victor die
+FЃhrung Ѓbernommen.
+
+VERTEIDIGER
+Verteidiger ist der Omega-Stern des 4. Parder-Verbandes, der
+zurЃckgelassen wurde, um den RЃckzug der Hauptstreitmacht zu decken.
+
+4. Parder-Verband, Omega-Stern
+    Sterncommander Elyssia Furey (Pilot 4, SchЃtze 3), Man O' War A
+    MechKrieger Damon (Pilot 4, SchЃtze 2), Hankyu C
+    MechKrieger Shane (Pilot 3, SchЃtze 3), Peregrine
+    MechKrieger Tanya (Pilot 3, SchЃtze 4), Grendel PRIME
+    MechKrieger Grant (Pilot 4, SchЃtze 3), Shadow Cat A
+
+Aufstellung
+    Der "Grendel" wird in einer Entfernung von maximal 2 Feldern von Hex
+0910 und die "Shadow Cat" maximal 2 Felder von Hex 1005 entfernt auf dem
+Spielplan "Fluбtal" plaziert. Beide mЃssen im Bereich der oben definierten
+Serpentine bleiben. Der "Man O' War" wird auf dem n”rdlichen Spielplan an
+das Ende der Serpentine gestellt (Hex 0816) und die restlichen beiden
+Mechs ebenfalls auf den n”rdlichen Spielplan, wobei sie bei der
+Aufstellung eine Entfernung von mindestens 10 Hexen zum "Man O' War"
+aufweisen mЃssen.
+
+
+SIEGESBEDINGUNGEN
+    Das Gefecht dauert solange an, bis eine der beiden Parteien zerst”rt
+wurde.
+    Der SBVS-Spieler erringt einen eindeutigen Sieg, falls sowohl Prinz
+Victor als auch Renny Sanderlin noch Ѓber einsatzbereite Mechs verfЃgen,
+nachdem sie alle fЃnf ClanMechs ausschalten oder zerst”ren konnten.
+(Soweit es die Bestimmung des Ausmaбes eines Sieges betrifft, gilt ein
+Mech, dem ein Bein fehlt, nicht l„nger als einsatzbereit.) Der
+SBVS-Spieler hat einen knappen Sieg errungen, wenn beide SBVS-Mechs auf
+den BergrЃcken ("HЃgellandschaft 1") gelangen konnten, einer der beiden
+SBVS-Mechs allerdings kampfunf„hig oder zerst”rt wurde, bevor die letzen
+beiden Clanmaschinen ausgeschaltet werden konnten. Wenn zumindest einer
+der beiden SBVS-Mechs noch teilweise einsatzf„hig ist und alle fЃnf
+ClanMechs zerst”rt werden konnten, hat der SBVS-Spieler lediglich einen
+Teilsieg errungen. Wenn beide Mechs im Kampf verlorengingen oder Prinz
+Victor get”tet wurde, hat der SBVS-Spieler das Szenario verloren.
+    Der Clan-Spieler gewinnt einen eindeutigen Sieg, wenn er die SBVS-
+Mechs zerst”ren konnte, ohne dabei mehr als einen ClanMech zu verlieren.
+Falls die Clantruppen lediglich zwei Mechs in dem Prozeб verlieren, hat
+der Clan-Spieler einen knappen Sieg errungen, und bei nur drei Mechs einen
+Teilsieg. Falls der Clan-Spieler vier oder mehr Mechs verliert, hat er
+verloren, selbst wenn die Claneinheit zuletzt allein auf dem Schlachtfeld
+sein sollte.
+    In diesem Szenario k”nnen also auch beide Seiten verlieren.
+
+SONDERREGELN
+    FЃr dieses Szenario gelten die folgenden Sonderregeln.
+
+Schuбlinie
+    Ein ClanMech darf sich weder bewegen noch feuern, bis er erstmals
+Ѓber eine Schuбlinie zu Renny oder Victor verfЃgt. Auf dem sЃdlichen
+Spielplan gilt eine Schuбlinie als blockiert, wenn sie durch ein Hex
+verl„uft, das nicht Teil der (oben definierten) Serpentine ist.
+
+Per Zufall ermittelte Sch„den
+    Der "Grendel" und die "Shadow Cat" haben bei vorausgegangenen
+Luftangriffen Sch„den davongetragen. Um diese zu bestimmen, wЃrfelt der
+Clan-Spieler fЃr jeden dieser beiden Mechs mit 2W6+1. Das Ergebnis stellt
+die jeweils erlittenen Schadenspunkte dar. Dieser Schaden wird in
+FЃnfergruppen aufgeteilt und mit Hilfe der Front/RЃcken-Spalte auf der
+Tabelle "BattleMech Trefferzonen" auf die Maschinen verteilt. Sollte es
+dabei zu kritischen Sch„den kommen, werden diese ganz normal wirksam,
+auбer in den folgenden F„llen: 3. Reaktortreffer, 2. Gyroskoptreffer,
+Cockpittreffer, 2. HЃftgelenkstreffer, sowie alle kritischen Treffer, die
+zur Zerst”rung eines Beines, des Kopfes oder des mittleren Torsos
+fЃhren wЃrden.
+
+Spezielle F„higkeiten
+    Victor Steiner-Davion erh„lt einen Modifikator von -2 auf die
+Zielzahl seiner Schuбwaffenangriffe, wenn er in der betreffenden Runde
+lediglich die H„lfte oder weniger seiner Bewegungspunkte beim Gehen, oder
+einen Modifikator von -1, wenn er die H„lfte oder weniger seiner
+Bewegungspunkte beim Laufen verbraucht hat.
+    Falls Sterncommander Elyssia Furey w„hrend einer Runde jegliche
+Bewegung vermeidet, darf ihr Mech bereits am Ende der betreffenden
+Bewegungsphase und zudem mit einem halbierten Modifikator fЃr die Bewegung
+des Zieles (aufrunden) feuern.
+
+Ehrenstufen
+    Die Nebelparder mЃssen sich in diesem Szenario an die Bedingungen der
+Ehrenstufe 2 halten (siehe "Clanehre" in u

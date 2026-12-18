@@ -1,0 +1,217 @@
+SOURCE: https://oldbattletech.de/img/downloads/szenarien/kilian.zip
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_kilian_zip_20261218.zip
+TITLE: kilian.zip (Old BattleTech scenario)
+
+ZIP archive with 18 entries:
+  AG-ERL-1.PCX (194211 bytes)
+  AG-ERL-2.PCX (187037 bytes)
+  AG-ERL-3.PCX (188916 bytes)
+  AG-ERL-4.PCX (185299 bytes)
+  KILLIAN.TXT (6737 bytes)
+  LIESMICH.TXT (3808 bytes)
+  SPIELPL.PCX (139395 bytes)
+  VT-ARTIL.PCX (150535 bytes)
+  VT-BFL-1.PCX (201069 bytes)
+  VT-BFL-2.PCX (192732 bytes)
+  VT-BFL-3.PCX (189900 bytes)
+  VT-BFL-4.PCX (193595 bytes)
+  VT-INFAN.PCX (177210 bytes)
+  VT-PANZR.PCX (179630 bytes)
+  AG-BFL-1.PCX (194190 bytes)
+  AG-BFL-2.PCX (192429 bytes)
+  AG-BFL-3.PCX (191772 bytes)
+  AG-BFL-4.PCX (162892 bytes)
+
+--- Preview: KILLIAN.TXT ---
+
+
+                             DIE KILLIAN-HљGEL
+
+                          Ein BattleTech-Szenario
+
+
+
+
+VORGESCHICHTE
+
+Colonel Markus Barton ist Kommandeur des 2. Regiments von MaCarrons
+Armored Cavalry, das auch allgemein als Bartons Regiment bekannt ist,
+und er ist ein Mann mit einer Bestimmung. Vierzig Jahre lang hatte er auf
+eine Gelegenheit gewartet, die Entehrung seines Vaters durch die Hand von
+von Lester J. Otto zu r„chen. Eine erste Gelegenheit wurde von ihm vertan,
+doch nun hat er sich geschworen, kein zweites Mal einen Fehler zu begehen.
+     Im Jahr 3044 erf„hrt Archie McCarron, daб Haus Davion seine
+capellanische Grenzverteidigung verst„rkt, wovon auch der Planet Marlette
+betroffen ist, den die Konf”deration Capelle im 4. Nachfolgekrieg verloren
+hatte. Archie hatte sich bereits dafЃr entschieden, "Baxters Brawlwers" zu
+entsenden, um die Davions zu st”ren, doch als Barton w„hrend des Briefings
+erfuhr, daб Marlette von General Lester Otto befehligt wurde, bestand er
+darauf, den Einsatz selbst durchzufЃhren. Archie gestattete schlieбlich
+die Entsendung beider Regimenter nach Marlette.
+     Barton weiб, daб er auf Marlette seine zweite Chance erh„lt, und
+dieses Mal wird er Vergeltung Ѓben oder bei dem Versuch zugrundegehen.
+
+
+SITUATION: Marlette, 0724 Uhr, 14. Mai 3044
+
+Marcus Barton entsandte die "Wild Ones" zu einem Ablenkungsangriff auf den
+Raumhafen, um einige der VC-Verteidiger zu binden. Er selbst wandte sich
+zusammen mit seinem eigenen Regiment in Richtung Nordosten zur Stannic-
+BrЃcke und General Ottos Fort. Der Vorstoб zur BrЃcke wЃrde Ѓber die Ebene
+hinweg von "Waynes Wreckers" angefЃhrt, wobei die tats„chliche St„rke und
+das Ziel von Bartons Bataillon im Verborgenen bleiben sollten. Captain
+Martha Kitagawa und Elemente ihrer schweren Verfolgungskompanie, "Richards
+Reavers", bekamen den Auftrag, die Killian-HЃgel zu sichern, die entlang
+der geplanten Route des Vormarsches lagen. Ihr standen Teile der Marlette
+Rangers gegenЃber, die zum Mechbataillon der Marlette MCM geh”rten und vom
+2. Mobilen Infanterieregiment Marlettes unterstЃtzt wurden.
+     Captain Kitagawa fЃhrte ihre beiden Lanzen wohlgemut Ѓber die Ebene
+auf die in der Ferne auftauchenden HЃgel zu. Ihr Charger "Reiko" - so
+benannt nach einem legend„ren japanischen Helden - bewegte sich zum
+Rhytmus ihrer Gedanken. Theodore Kurita hatte Reiko Archie McCarron im
+Laufe seines Staatsbesuches in der Konf”deration Capella nach dem Krieg
+von 3039 geschenkt. Und Archie hatte Martha die Ehre zuteil werden lassen,
+seine neueste Errungenschaft in den Kampf zu fЃhren. Sie war fest
+entschlossen, ihm zu zeigen, daб sie sein Vertrauen verdient hatte.
+     Vorne in den HЃgel zogen die Marlette Rangers ihre Battlemechs und
+Panzer zusammen, um die "Wreckers" aufzuhalten. Die Vergr”бerung der
+Optoelektronik des Chargers erfasste den fЃhrenden Warhammer des Feindes,
+und Marthas Lippen verzogen sich zu einem L„cheln. Makus Barton hatte in
+aller ™ffentlichkeit damit geprahlt, daб er einen PPK-Schuб direkt durch
+das pers”nliche Abzeichen an General Lester Ottos BattleMech jagen wЃrde.
+Nun hatten die Ranger offensichlich in aller Eile ihre Mechs mit Kopien
+des Generalsabzeichens bemalt.
+     "Angriffsformation A-7, aggressiv!" rief Martha in ihr Comlink.
+W„hrend die beiden Lanzen ihre Positionen einnahmen, brachte sie Reiko ins
+Laufen. Sie richtete ihr Zielkreuz genau auf das frisch angebrachte Symbol
+auf der Brust des Davion-Warhammers aus und feuerte. Reiko erzitterte
+unter dem Abschuб des Doombuds, der todbringende Rauchfahnen ausspieh, und
+Martha schaute fasziniert zu, wie die Raketen im Flug ihre Bahn
+korrigierten und dann in den Warhammer einschlugen. Es war ein guter Tag,
+um zu sterben, und Captain Kitagawa wollte dafЃr sorgen, daб die Davion-
+Ranger auch genau das taten.
+
+
+SPIELVORBEREITUNGEN
+
+Legen sie die BattleTech-Karten wie im Graphikfile SPIELPL.PCX gezeigt
+aus. Sie ben”tigen die (leere) RЃckseite einer normalen BattleTech-Karte
+und den Spielplan HљGELLANDSCHAFT 1 (Rolling Hills #1). Der ”stliche
+Kartenrand gilt als die "Heimatseite" des Verteidigers.
+
+
+VERTEIDIGER
+
+Der Verteidiger setzt sich aus Elementen der 2. Kompanie, 2. Bataillon der
+Marlette Rangers (Mark Capella-Miliz), sowie Teilen des 2. Mobilen
+Infanterieregiments Marlette zusammen.
+
+Befehlslanze
+     Captain Peter Williams (BordschЃtze 2, Mechpilot 3), Warhammer-6R
+     Antonia Lowder (BordschЃtze 3, Mechpilot 4), Rifleman-3N
+     Bill Slocombe (BordschЃtze 4, Mechpilot 5), Enforcer-4R
+     Horatius Glenn (BordschЃtze 5, Mechpilot 5), Blackjack-1
+
+Panzerzug
+     (BordschЃtze 3, Fahrer 4), Manticore
+     (BordschЃtze 3, Fahrer 4), Manticore
+     (BordschЃtze 4, Fahrer 5), Bulldog
+     (BordschЃtze 4, Fahrer 5), Bulldog
+
+Infanteriekompanie
+     Drei ZЃge motorisierte Infanterie: Ein Zug mit Sturmgewehren, ein Zug
+     mit Maschinengewehren und ein Zug mit KSR.
+
+ArtillerieunterstЃtzung
+     Ein einzelnes Sniper-GeschЃtz, das auбerhalb des Gefechtsfeldes
+     aufgestellt wird.
+
+Aufstellung
+     Die Marlette Rangers stellen sich auf der HЃgel-Karte auf. Die
+     Infanterie darf versteckt aufgestellt werden.
+
+
+ANGREIFER
+
+Angreifer sind Elemente der 2. Kompanie, 3. Bataillon, Bartons Regiment
+von McCarrons Armored Cavalry.
+
+Befehlslanze
+     Captain Martha Kitagawa (BordschЃtze 2, Mechpilot 3), Charger-3K
+     Tara Kelly (BordschЃtze 3, Pilot 4), Ostsol-4D
+     Michael Miyano (BordschЃtze 3, Mechpilot 4), Ostroc-2C
+     Sevrin Montez (BordschЃtze 4, Mechpilot 4), Scorpion-1N
+
+Erkundungslanze
+     Ivor Powell Jones (BordschЃtze 3, Mechpilot 3), Phoenix Hawk-1
+     James Essex (BordschЃtze 3, Mechpilot 4), Clint-2-3T
+     Paolo Brielli (BordschЃtze 4, Mechpilot 4), Stinger-3R
+     Lucan Richert (BordschЃtze 4, Mechpilot 5), Wasp-1A
+
+Aufstellung
+     Die Angreifer kommen in der ersten Runde Ѓber die westliche
+     Kartenseite auf das Gefechtsfeld.
+
+
+SONDERREGELN
+
+FЃr Artillerie gelten die Regeln, wie sie im Datenpaket BT-ARI.EXE
+pr„sentiert werden.
+
+
+SIEGESBEDINGUNGEN
+
+Der Angreifer muб alle gegnerischen Mechs und Panzer entweder zerst”ren
+oder aber zum RЃckzug vom Gefechtsfeld zwingen.
+
+
+HISTORISCHER AUSGANG
+
+Die Geschwindigkeit und schiere Wildheit des Angriffs der Armored Cavalry
+auf die HЃgel Ѓberraschte die Verteidiger. Bartons Kr„ften gelang es, die
+Panzer und Infanterie der Zweiten zu Ѓberrennen und in der Folge zu
+zerst”ren. Die Ranger verloren die H„lfte ihrer Mechs, und der Rest erlitt
+schwere Sch„den.
+     Captain Kitagawas Truppe erlitt nur leichte Sch„den. Bartons
+einleitender Zug gegen Fort Bourgogne war ein gl„nzender Erfolg.
+
+
+
+--- Preview: LIESMICH.TXT ---
+
+
+
+                       DIE KILLIAN-HљGEL
+
+
+
+VORWORT
+
+Das vollst„ndige Datenpaket KILLIAN.EXE enth„lt die folgenden Dateien:
+
+  ->  LIESMICH.TXT (Vorwort und Erl„uterungen)
+  ->  KILLIAN.TXT (Szenariobeschreibung "Die Killian-HЃgel")
+
+  ->  SPIELPL.PCX (Darstellung des Szenario-Spielplans)
+  ->  VT-BEF-1.PCX (BattleMech-Datenblatt)
+  ->  VT-BEF-2.PCX (BattleMech-Datenblatt)
+  ->  VT-BEF-3.PCX (BattleMech-Datenblatt)
+  ->  VT-BEF-4.PCX (BattleMech-Datenblatt)
+  ->  VT-PANZR.PCX (Kettenfahrzeug-Datenblatt)
+  ->  VT-INFAN.PCX (Infanterie-Datenblatt)
+  ->  VT-ARTIL.PCX (Fahrzeug-/Artillerie-Datenblatt)
+  ->  AG-BEF-1.PCX (BattleMech-Datenblatt)
+  ->  AG-BEF-2.PCX (BattleMech-Datenblatt)
+  ->  AG-BEF-3.PCX (BattleMech-Datenblatt)
+  ->  AG-BEF-4.PCX (BattleMech-Datenblatt)
+  ->  AG-ERL-1.PCX (BattleMech-Datenblatt)
+  ->  AG-ERL-2.PCX (BattleMech-Datenblatt)
+  ->  AG-ERL-3.PCX (BattleMech-Datenblatt)
+  ->  AG-ERL-4.PCX (BattleMech-Datenblatt)
+
+Dieses Szenario wurde speziell zur Erg„nzung des in der Sparte
+ERWEITERUNGEN zu findenden Datenpakets BT-ARI.EXE zusammengestellt und
+sollte - soweit es die Artillerie betrifft - mit den dort pr„sentierten
+Regeln gespielt werden.
+Alle Datenbl„tter der in diesem Szenario verw

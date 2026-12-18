@@ -1,0 +1,205 @@
+SOURCE: https://outworlds-wastes.jeremylt.org/bv-adjustments.html
+LIVE FETCH: 20261218 UTC
+FILE: pages/outworlds_wastes/outworlds_wastes_bv_adjustments_index_20261218.html
+TITLE: Outworlds Wastes: bv adjustments page
+
+1 Introduction
+2 Background
+3 Force Construction
+4 Force Management
+5 Scenarios
+6 Scenario
+Conversion
+7 Instant Action
+8 League Play
+9 Event Play
+10 Renorsal Reversal
+11 Outworlds
+Wastes Maps
+12 Sample Tracking
+13 Sample Event Tracking
+14 Sample Forces
+15 Force
+BV Adjustments
+16 Combat Vehicle Primer
+17 References
+18 Downloads
+[ Last Section ][ Home ][ Next Section ]
+15 Force BV Adjustments
+BV adjustments are applied in the following order.
+Each unit equipped with TAG or a C 3 master computer adds BV for each ton of semi-guided LRM ammunition
+carried by all units in the force.
+Each unit that is part of a C 3 network increases its BV by 5% of the total BV of all units included in the C 3
+network.
+Pilot/crew skill levels apply a multiplier to the unit BV.
+| | | | | | | | |
+Gunnery
+| |
+Piloting/Driving/Anti-’Mech
+| | | | | | | | |
+|
+1
+|
+2
+|
+3
+|
+4
+|
+5
+|
+6
+|
+7
+|
+8
+|
+| | | | | | | | |
+1
+|
+2.11
+|
+2.02
+|
+1.92
+|
+1.76
+|
+1.60
+|
+1.54
+|
+1.46
+|
+1.38
+|
+2
+|
+1.85
+|
+1.76
+|
+1.68
+|
+1.54
+|
+1.40
+|
+1.35
+|
+1.28
+|
+1.21
+|
+3
+|
+1.58
+|
+1.51
+|
+1.44
+|
+1.32
+|
+1.20
+|
+1.16
+|
+1.10
+|
+1.04
+|
+4
+|
+1.32
+|
+1.26
+|
+1.20
+|
+1.10
+|
+1.00
+|
+0.95
+|
+0.90
+|
+0.85
+|
+5
+|
+1.19
+|
+1.13
+|
+1.08
+|
+0.99
+|
+0.90
+|
+0.86
+|
+0.81
+|
+0.77
+|
+6
+|
+1.12
+|
+1.07
+|
+1.02
+|
+0.94
+|
+0.85
+|
+0.81
+|
+0.77
+|
+0.72
+|
+7
+|
+1.06
+|
+1.01
+|
+0.96
+|
+0.88
+|
+0.80
+|
+0.76
+|
+0.72
+|
+0.68
+|
+8
+|
+0.99
+|
+0.95
+|
+0.90
+|
+0.83
+|
+0.75
+|
+0.71
+|
+0.68
+|
+0.64
+|
+| | | | | | | | |
+This summary is provided here for convenience. BattleTech: TechManual p. 315 and all relevant errata , including the June
+2021 Battle Value Errata , supersedes this information.
+[ Last Section ][ Home ][ Next Section ]

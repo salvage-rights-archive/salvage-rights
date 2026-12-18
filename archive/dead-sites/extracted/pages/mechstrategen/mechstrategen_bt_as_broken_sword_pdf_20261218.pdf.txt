@@ -1,0 +1,2003 @@
+SOURCE: https://mechstrategen.de/wp-content/uploads/2024/12/BT_AS_Broken_sword.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/mechstrategen/mechstrategen_bt_as_broken_sword_pdf_20261218.pdf
+TITLE: Broken Sword - Kampagnenheft (MechStrategen)
+
+1
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt  Version 1.0
+
+�nderungshistorie
+
+Version Datum      �nderung
+
+1.0 23.12.2024 Initialversion
+
+                                                       2
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt  Version 1.0
+
+Inhaltsverzeichnis
+
+1. Danksagung ....................................................................................................... 4
+2. Einleitung ........................................................................................................... 5
+3. Kampagnenregeln ............................................................................................ 10
+
+       Einheitenauswahl ............................................................................................. 10
+       Kartengr��e ..................................................................................................... 10
+       Missionen ..........................................................................................................11
+       Unentschieden - Taktischer Sieg ......................................................................11
+       Dauer einer Mission ..........................................................................................11
+       Einheitenaufstellung .......................................................................................... 11
+       Spielfl�chengestaltung ......................................................................................11
+4. Kampagnenbaum ............................................................................................. 13
+5. Regelanpassungen & optionale Regeln ........................................................... 14
+       Missionssonderregeln ...................................................................................... 15
+6. Missionsbeschreibungen.................................................................................. 19
+       Mission: Orbitalabwurf...................................................................................... 19
+       Mission: R�ckzugszone sichern ....................................................................... 21
+       Mission: Flucht ................................................................................................. 24
+       Mission: Nachschub erobern............................................................................ 27
+       Mission: Aufkl�rung .......................................................................................... 29
+       Mission: Gegenangriff ...................................................................................... 32
+       Mission: Ablenkung / Sabotage (Capture the Flag) .......................................... 35
+       Mission: Durchbruch ........................................................................................ 37
+       Mission: Infiltration ........................................................................................... 39
+       Mission: Evakuierung ....................................................................................... 41
+7. Stichwortverzeichnis und Bildquellen ............................................................... 43
+8. Impressum ....................................................................................................... 43
+9. Anhang: Layouttypen ....................................................................................... 44
+
+                                                       3
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+1. Danksagung
+
+Ein herzliches Dankesch�n an die Strategiespielefreunde Bad Emstal e.V. f�r ihre
+Unterst�tzung (insb. der Bilder) und Inspiration bei der Erstellung dieser
+Kampagnenbeschreibung.
+Ebenso m�chte ich dem Discord-Nutzer Xinthius meinen Dank aussprechen. Deine
+Anregungen und Ideen haben ma�geblich dazu beigetragen, dieses Projekt zu
+realisieren.
+Ein weiteres Dankesch�n geht an die Mitglieder des Discord-Servers "Battletech
+DE", die in zahllosen Diskussionen mit ihrer Expertise, ihren kreativen Vorschl�gen
+und ihrer Begeisterung entscheidend zum Gelingen beigetragen haben.
+Eure Unterst�tzung zeigt, wie stark die Battletech-Community zusammenh�lt und
+miteinander w�chst. Danke, dass ihr Teil dieses Projekts wart und es mit Leben
+gef�llt habt!
+Gru�
+S�ren Spieckermann
+
+                                                        4
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt  Version 1.0
+
+2. Einleitung
+
+          Broken sword - Kampagnen-Szenario f�r Battletech Alpha Strike
+
+Ein Einsteiger-Abenteuer in den sp�ten Nachfolgekriegen
+
+Ihr seid Battletech-Fans und m�chtet den Sprung von klassischen Einzelgefechten zu
+einer spannenden Kampagne wagen? Dann ist das Szenario ,,Broken sword" genau
+das Richtige f�r euch! Dieses speziell f�r Einsteiger entwickelte Kampagnenszenario
+f�r Battletech Alpha Strike f�hrt euch in die erbarmungslosen Konflikte der sp�ten
+Nachfolgekriege (Renaissance-�ra) - eine Zeit, in der Intrigen, strategische Man�ver
+und explosive Gefechte an der Tagesordnung waren.
+
+Die Rahmenhandlung: Operation "Brocken Sword"
+
+Die Welt Valentina, ein abgelegener Planet am Rand der Draconis-Kombinats-
+Grenzen, ist f�r das Haus Kurita von strategischer Bedeutung. Der Planet ist ein
+wichtiger Knotenpunkt f�r den Nachschubverkehr in benachbarte Systeme, doch
+interne Machtk�mpfe und Angriffe durch Piraten haben die Garnison des Planeten
+geschw�cht.
+
+Ger�chte �ber aufst�ndische Zivilisten und ein wachsames ISF (Kuritas
+Geheimdienst) sorgen f�r zus�tzliche Spannungen. Vor diesem Hintergrund rekrutiert
+das Kombinat die S�ldnereinheit "Iron Revenants" als Verst�rkung. Doch schon vor
+ihrer Ankunft bricht die H�lle los.
+
+Unmittelbar nach Unterzeichnung ihres Vertrags gibt Koordinator Takashi Kurita den
+ber�chtigten Befehl "Death to Mercenaries" aus - eine Erkl�rung, dass alle
+S�ldnereinheiten Feinde des Draconis-Kombinats sind. Offiziell sollen die Iron
+Revenants einfach ihren ausgehandelten Auftrag erf�llen, doch in Wahrheit werden sie
+in eine t�dliche Falle gelockt.
+
+Prolog:
+
+Die Iron Revenants erhalten einen Auftrag von einem kuritanischen
+Verbindungsbeamten, der von "einem gut bezahlten Routinejob" spricht.
+
+Ihr Ziel ist es, eine geschw�chte Garnison auf Valentina zu unterst�tzen und Ordnung
+aufrechtzuerhalten. Der Vertrag ist lukrativ, und die Bedingungen erscheinen
+akzeptabel. Doch bereits im Anflug auf den Planeten macht sich Unruhe breit.
+Sensoren der S�ldner-Dropships melden ungew�hnliche St�rungen, und die
+Funkverbindung zur Garnison des Planeten bleibt bruchst�ckhaft.
+
+Kurz darauf schlagen mehrere feindliche Raumj�gerangriffe in die Formation der
+S�ldner ein.
+
+Mit schweren Sch�den und ausweichenden Man�vern bleibt den Iron Revenants keine
+Wahl: Sie initiieren einen Notfallabwurf ihrer BattleMechs und anderer Ausr�stung in
+die Atmosph�re von Valentina. Die Dropships der Einheit schaffen es nicht mehr, sicher
+zu landen, und fl�chten aus dem System, um sich neu zu formieren.
+
+                                                       5
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt                        Version 1.0
+
+Die S�ldner befinden sich abgeschnitten auf der Planetenoberfl�che - isoliert, gejagt
+und v�llig auf sich allein gestellt.
+
+Kapitel 1: Die Bruchlandung
+
+Die BattleMechs der Einheit landen in einer dicht besiedelten Region auf Valentina, die
+von Kurita-Garnisonstruppen stark kontrolliert wird.
+
+Die Abwurfkapseln schlagen in einer Mischung aus industriellen Komplexen, dichten
+W�ldern und einer kleinen Stadt ein. Der Kontakt zwischen den verschiedenen
+Landezonen der Einheit ist unregelm��ig, was die Situation zus�tzlich chaotisch
+macht.
+
+Kaum haben die ersten BattleMechs den Boden erreicht, sto�en sie auf massiven
+Widerstand. Kurita-Streitkr�fte, bestehend aus Battlemechs und weiteren Einheiten,
+r�cken schnell vor.
+
+Es ist offensichtlich, dass der "Death to Mercenaries"-Befehl hier mit aller H�rte
+umgesetzt wird: Die Kurita-Einheiten greifen erbarmungslos an, ohne die M�glichkeit
+einer Kapitulation anzubieten.
+
+Unter dem Kommando ihrer Offiziere gelingt es den Iron Revenants, eine erste
+Verteidigungslinie zu bilden. Sie schlagen mehrere Angriffe zur�ck, doch die Situation
+bleibt kritisch.
+
+Die Verluste sind hoch, und die Einheit ist gezwungen, sich in Richtung eines
+
+nahegelegenen  Industriekomplexes        zur�ckzuziehen,  der  bessere
+
+Deckungsm�glichkeiten bietet.
+
+Dort k�nnen sie sich kurz sammeln, bevor weitere Kurita-Verst�rkungen eintreffen.
+
+Durch einen gefangenen feindlichen Piloten erfahren die Iron Revenants, dass der
+Koordinator pers�nlich den Befehl zur Eliminierung aller S�ldner erteilt hat.
+
+Die Einheit wurde absichtlich in eine Falle gelockt, um ein Exempel zu statuieren. Nun
+k�mpfen die S�ldner nicht nur gegen eine �bermacht von planetaren
+Garnisonsstreitkr�ften, sondern auch gegen die Propaganda eines Imperiums, das sie
+als Verr�ter brandmarkt.
+
+Erste Sp�hermissionen enth�llen, dass die Kurita-Streitkr�fte strategische
+Nachschubbasen in der N�he eingerichtet haben.
+
+Kapitel 2: Guerillakrieg
+
+Die S�ldner beginnen, in den Schatten zu operieren. Um ihre �berlebenschancen zu
+erh�hen, greifen sie Nachschubkonvois der Kurita-Truppen an und pl�ndern kleinere
+Basen.
+
+                                                       6
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt  Version 1.0
+
+Die Operationen der S�ldner ersch�ttern die Versorgungslinien der Garnison, doch die
+Gefahr steigt: Haus Kurita entsendet immer st�rkere Truppen, darunter Elite-Lanzen
+von BattleMechs, um die "Eindringlinge" zu vernichten.
+
+Kapitel 3: Neuformierung
+
+Nach intensiven K�mpfen und schweren Verlusten ziehen sich die Iron Revenants in
+ein weitl�ufiges Waldgebiet zur�ck, das von zerkl�ftetem Terrain durchzogen ist.
+
+Hier finden sie eine alte, verlassene Forschungsstation, die sie als provisorische Basis
+nutzen. W�hrend die Techniker fieberhaft an Reparaturen arbeiten, geraten die
+verbliebenen K�mpfer in einen Streit: Einige wollen weiterk�mpfen, w�hrend andere
+einen Plan zur Kapitulation diskutieren.
+
+Um ihre Einigkeit zu bewahren, organisieren die Kommandanten der Einheit eine
+gezielte Offensive gegen eine nahegelegene Kurita-Patrouille, um Zeit und
+Ressourcen zu gewinnen.
+
+Der Sieg gibt der Einheit neuen Mut, doch die Verluste sind ein schwerer Schlag. Sie
+entscheiden, eine letzte Mission zu wagen: den Angriff auf den Raumhafen.
+
+Kapitel 4: Der Raumhafen
+
+Die einzige M�glichkeit, den Planeten zu verlassen, ist die Kontrolle �ber den
+Raumhafen auf Valentina.
+
+Diese befestigte Anlage wird von starken Kurita-Einheiten verteidigt. Der Zeitdruck
+w�chst, denn die planetare Garnison hat Verst�rkungen angefordert, die innerhalb
+weniger Tage eintreffen sollen.
+
+Die Iron Revenants erfahren von einem Techniker, den sie in einer Nachschubbasis
+gefangen nehmen, dass es eine Schwachstelle in der Verteidigung des Raumhafens
+gibt: Ein nur schwach befestigtes Zugangstor am n�rdlichen Ende des Raumhafens.
+
+Doch der Plan birgt Risiken, denn das n�rdliche Gebiet wird von wenigen, aber schwer
+bewaffneten Einheiten �berwacht.
+
+Finale: Flucht oder Tod
+
+Der Angriff auf den Raumhafen gipfelt in einer verzweifelten Schlacht. Die S�ldner
+m�ssen die Kontrolle �ber den Raumhafen erlangen und ihre Evakuierung
+organisieren.
+
+Doch kurz vor ihrem Abflug trifft eine Kurita-Kampfgruppe ein, die keine Gefangenen
+machen will. Der Ausgang der Schlacht entscheidet, ob die Iron Revenants
+entkommen oder auf Valentina ihr Ende finden.
+
+                                                        7
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt  Version 1.0
+
+Warum diese Kampagne perfekt f�r Einsteiger ist
+
+,,Broken sword" wurde speziell entwickelt, um neue Spieler an Kampagnen im
+Battletech-Universum heranzuf�hren. Dabei geht es nicht nur um
+zusammenh�ngende Gefechte, sondern auch um die spannende Dynamik
+strategischer Entscheidungen und sich entwickelnden Handlungsstr�ngen.
+
+Highlights der Kampagne:
+
+Zusammenh�ngende Missionen: Statt isolierter Gefechte erleben die Spieler eine
+fortlaufende Handlung, in der ihre Siege und Niederlagen den Verlauf der Kampagne
+beeinflussen.
+
+Einfache Regeln f�r den Einstieg: Die Kampagne nutzt die verschlankten Alpha Strike-
+Regeln, die schnelle und dynamische Spiele erm�glichen.
+
+Fraktionen im Fokus: Die Spieler schl�pfen in die Rollen der S�ldner oder Verteidigern
+des Hauses Kurita - mit jeweils einzigartigen Zielen, Herausforderungen und
+Strategien.
+
+Taktische Tiefe: Jede Mission bringt einzigartige Herausforderungen mit sich und
+verlangt von den Spielern, sich auf wechselnde Bedingungen einzustellen. Planung,
+Risikobereitschaft und kluge Ressourcennutzung sind der Schl�ssel zum Erfolg.
+
+F�r wen eignet sich ,,Broken sword"?
+
+Einsteiger: Wer Battletech bisher nur aus Einzelgefechten kennt, wird hier erstmals die
+Faszination zusammenh�ngender Kampagnen erleben.
+
+Erfahrene Spieler: Auch Veteranen, die neue Spieler an das Universum heranf�hren
+m�chten, finden in dieser Kampagne die perfekte Balance aus Zug�nglichkeit und
+taktischer Tiefe. Die Spieler k�nnen die Kampagne auch um weitere Regeln
+selbstst�ndig erweitern.
+
+Gruppen mit begrenzter Zeit: Dank der modularen Struktur der Kampagne k�nnen
+Missionen flexibel gespielt werden - ob in einer gro�en Sitzung oder verteilt auf
+mehrere Abende.
+
+Die Schlacht beginnt: Wirst du die S�ldner retten oder sind diese dem Untergang
+geweiht?
+
+Das Battletech-Universum bietet unendliche M�glichkeiten f�r taktische Gefechte und
+fesselnde Geschichten. Mit ,,Broken sword" k�nnt ihr direkt in das Herz dieses
+faszinierenden Universums eintauchen - sei es als wagemutiger S�ldner, der seine
+Einheit sch�tzen will, oder als ehrgeiziger Angreifer, der bereit ist, alles zu riskieren,
+um den Sieg zu erringen.
+
+                                                        8
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt  Version 1.0
+
+Teilt eure Erfahrungen, epische Momente und Wendungen der Kampagne mit uns in
+den Kommentaren! M�ge das bessere Haus triumphieren - oder der S�ldner, der am
+besten bezahlt wird.
+
+Battlemech an, Waffen bereit - die Schlacht beginnt!
+
+Diese Kampagne ist f�r Battletech Alpha Strike und den Quick-Start Rules gedacht.
+Erg�nzt um einige Optionale Regelungen und Kampagnenregeln.
+
+Es steht jeder Spielgruppe frei von diesen Regeln abzuweichen und z.B. nach den
+
+erweiterten Regeln der Commander`s Edition zu spielen. Die Kampagne ist nicht als
+Turnierkampagne aufgebaut, sondern soll Spielern die M�glichkeit geben ein paar
+interessante Runden Battletech Alpha Strike zu spielen.
+Die Kampagne ist bewusst einfach gehalten. Die Kampagnenelemente sind etwas
+st�rker ausgebaut als bei der ersten Kampagne ,,Schlacht um Brixtania". So k�nnen
+z.B. in einer Mission zerst�rte Einheiten nicht direkt in der n�chsten Mission erneut
+eingesetzt werden.
+Die Kampagnen eigenen sich f�r das Spielen mit reine Battlemecheinheiten wie auch
+f�r gemischte Einheiten (Battlemechs plus Fahrzeuge und Infanterie).
+Die Kampagne ist zeitlich im vierten Nachfolgekrieg (Late Succession War -
+Renaissance ; 3020 - 3049) angesiedelt.
+Die Spieler haben die M�glichkeit als S�ldner oder Kurita-Einheiten anzutreten. Wobei
+es auf eine korrekte Farbgestaltung der Einheiten nicht ankommt.
+Wenn jemand z.B. seine Einheiten in Davion-Farben bemalt hat, kann er diese
+nat�rlich nutzen.
+
+                                                        9
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt  Version 1.0
+
+3. Kampagnenregeln
+
+Einheitenauswahl
+
+Die Kampagne beinhaltet unterschiedliche Missionsarten. In jeder Mission k�nnen
+Einheiten bis zu einem bestimmten PV-Gesamtwert in die Schlacht gef�hrt werden.
+
+Vor jeder Mission w�hlt jeder Spieler aus seinem Einheitenpool die Einheiten, welche
+er in dieser Mission nutzen will. Dabei darf das Missionslimit (PV-Gesamtwert) f�r die
+Seite des Spielers nicht �berschritten werden. Es steht einem Spieler frei auch weniger
+als in der Mission angegebenen PV zu nutzen.
+
+Es wird empfohlen je Spieler einen Einheitenpool mit einem PV-Gesamtwert von 500
+PV zu nutzen. Z.B. eine oder zwei ,,erweiterte Kompanien". (12 -16 Battlemechs plus
+Fahrzeuge/Infanterie je Kompanie).
+
+Die Kampagne ist zeitlich im vierten Nachfolgekrieg (Late Succession War -
+Renaissance ; 3020 - 3049) angesiedelt, was bei der Einheitenauswahl f�r den
+Einheitenpool ber�cksichtigt werden sollte. Hilfestellung bietet dazu die ,,Master Unit
+List" (http://masterunitlist.info/). Nach Absprache der Spieler kann aber auch jede
+anderen Zeitperiode gespielt werden. Oder man w�hlt die Einheiten frei, und orientiert
+sich nur an den PV-Werten.
+
+Alle Einheiten haben in der Standardregel den Skill-Wert 4 und starten unbesch�digt
+in eine Mission.
+
+Kampagnenregel:
+
+    � Alle Einheiten, welche in einer Mission zerst�rt werden, k�nnen f�r die n�chste Mission
+         der Kampagne nicht genutzt werden (keine Feldreparatur m�glich). Nach einer Mission
+         ,,Pause" sind die Einheiten dann wieder einsatzbereit.
+
+    � Alle Einheiten, welche in einer Mission durch eine Munitionsexplosion oder durch
+         Cockpittreffer zerst�rt werden, k�nnen f�r die n�chste zwei Mission der Kampagne
+         nicht genutzt werden (keine Feldreparatur m�glich). Nach zwei Missionen ,,Pause" sind
+         die Einheiten wieder einsatzbereit.
+
+    � Die S�ldnereinheiten unterliegen generell nicht der Regel ,,Forced Withdrawal" da
+         diese um Ihr �berleben k�mpfen und ein R�ckzug keine Option ist. Au�er es in der
+         Missionsbeschreibung ist es anders definiert.
+
+Kartengr��e
+
+Die �bliche Kartengr��e f�r die Missionen betr�gt 44 x 34 Zoll (ca. 111 cm x 86cm).
+Dieses Ma� entspricht zwei nebeneinandergelegten Battletech Neopren-Karten (diese
+sind jeweils 34 x 22 Zoll gro�). Es kann aber auch auf anderen Kartengr��en gespielt
+werden. Die Layoutvorgaben m�ssen dann entsprechend angepasst werden.
+
+                                                       10
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt  Version 1.0
+
+Missionen
+
+Die Kampagne ist in verschiedene Missionen aufgeteilt. In Abh�ngigkeit des Ausgangs
+einer Mission folgt man dem Kampagnenbaum zur n�chsten Mission.
+
+Vor Beginn jeder Mission (mit Ausnahme der ersten Mission) wird ein 1D6 Wurf (Ein
+sechsseitiger W�rfel) von dem Spieler durchgef�hrt, welche die vorangegangene
+Mission erfolgreich absolviert hatte (siehe dazu auch ,,Unentschieden - Taktischer
+Sieg"). Anhand des Resultats ergeben sich weitere Missionseigenschaften. Dieser
+,,Momentum"-Wurf soll simulieren das der in der vorangegangenen Mission
+erfolgreiche Spieler gerade im Vorteil ist und die ,,Kampagneninitiative" hat. Bei der
+ersten Mission der Kampagne entf�llt diese ,,Kampagneninitiativ"-Regel.
+
+Unentschieden - Taktischer Sieg
+
+Kann keiner der Spieler innerhalb der Missionsdauer seine Siegbedingung erreichen,
+dann gilt das Gefecht als unentschieden. Um dennoch einen ,,Sieger" (f�r den
+Kampagneninitiativwurf) zu ermitteln werden die PV-Werte der zerst�rten Einheiten je
+Spieler zusammengerechnet. Der Spieler welche mehr PV des Gegners zerst�rt hat
+ist der taktische Sieger der Mission. Haben beide Spieler gleich viel PV des Gegners
+zerst�rt, entscheidet ein Wurf 2D6 �ber den taktischen Sieger. Der Spieler mit dem
+h�heren W�rfelwert hat gewonnen. W�rfeln beide Spieler die gleiche Augenzahl, wird
+der Wurf wiederholt.
+
+Dauer einer Mission
+
+Sofern eine Mission nichts anderes angibt, geht eine Mission �ber max. 8 Runden.
+
+Einheitenaufstellung
+
+Der Spieler, welche den Initiativwurf der Runde 1 verloren hat, stellt zuerst seine erste
+Einheit. Es werden dann im Wechsel die weiteren Einheiten gestellt. (Standard-
+Aufstellungsregel von Alpha Strike)
+
+Spielfl�chengestaltung
+
+Im Alpha-Strike-Spiel wird die verf�gbare Spielfl�che in der Regel im Einvernehmen
+von beiden Spielern ausgew�hlt. Es ist aber auch m�glich zu w�rfeln, wer das
+Gel�nde aufbaut. Dazu wirft jeder Spieler zwei sechsseitige W�rfel (2D6). Der
+Spieler, der den niedrigeren Wert gew�rfelt hat, legt das Gel�nde auf das Spielfeld
+(Missionsregeln beachten!). Der Gewinner w�hlt aus, von welcher Seite aus er
+beginnt.
+
+In den Missionsbeschreibungen ist ein Layouttyp f�r die Spielfl�che angegeben. Es
+gibt folgende Layouttypen:
+
+    � Stadt
+    � Landschaft
+    � Urbanes Gel�nde
+
+                                                       11
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt                                   Version 1.0
+
+F�r jeden Layouttyp sind Beispielbilder im Anhang vorhanden. Diese Beispielbilder
+dienen nur zur groben Orientierung und Veranschaulichung wie das Gel�nde
+beschaffen sein sollte.
+
+Abbildung 1: Battletech AlphaStrike Spielsituation. Bildquelle: Xinthius
+
+                                                       12
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+4. Kampagnenbaum
+
+Sieg Kurita  Sieg S�ldner
+
+                       R�ckzugszone  Nachschub     Ablenkung /  Infiltration                                      Evakuierung
+                            sichern    erobern      Sabotage
+
+Orbitalabwurf                        Aufkl�rung    Durchbruch
+
+                             Flucht
+
+                                     Gegenangriff
+
+                                                                    13
+
+                                                Inoffizielles Fanprodukt von S�ren Spieckermann
+             Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+5. Regelanpassungen & optionale Regeln
+
+Diese Regeln dienen dazu das die Kampagne z�gig und mit dem zur Geschichte
+passenden Rahmen gespielt werden kann. Nat�rlich kann davon abgewichen, oder
+weitere Regeln aus dem CM-Regelbuch hinzugezogen werden.
+
+Force Building (CM: Seite 110)
+
+Diese Regel ist optional: Bitte sprecht mit dem Gegner ab, ob Stern-
+/Lanzenformationssonderregeln verwendet werden.
+
+Multiple Attack Rolls (CM Seite 174,175)
+
+F�r jeden Schadenspunkt wird ein separater Wurf mit 2D6 durchgef�hrt.
+
+Special Command Abilities (CM-Seite 76 und folgende)
+
+Special Abilities der Einheiten k�nnen verwendet werden. Einige der Special Abilities
+ergeben aber nur Sinn, wenn auch weitere Optionale Regeln Anwendung finden. Z.B.
+LRM/SRM in Verwendung mit den Regeln f�r verschiedene Munitionsarten. Generell
+sinnvolle Special Abilities sind CASE, CASEII, IF, REAR und ENE.
+
+Special Pilot Abilities und Special und Command Abilities finden jedoch keine
+Anwendung. Nach Absprache k�nnen diese aber genutzt werden.
+
+Forced Withdrawal (CM-Seite 126/127)
+
+Generell findet in jedem Gefecht die Forced Withdrawal Regelung f�r Kurita-
+Einheiten Verwendung. Es muss sich jede Einheit mit max. Geschwindigkeit vom
+Spielfeld zur�ckziehen (die Einheit muss aber nicht Sprinten, kann aber wenn
+gew�nscht), wenn sie nur noch die H�lfte ihrer internen Strukturpunkte hat. Es wird
+bei der Ermittlung der verbleibenden halben internen Struktur abgerundet. Also ein
+Vulture Prime mit 3 Punkten interner Struktur muss sich erst zur�ckziehen, wenn er 2
+Punkte der internen Struktur verloren hat und nicht schon beim ersten verlorenen
+Punkt.
+
+Einheitenr�ckzug
+
+Erkennt ein Spieler das er nicht mehr Gewinnen kann, oder er will unn�tige Verluste
+vermeiden, dann kann dieser Spieler Einheiten zur�ckziehen. Dazu bewegt er die
+Einheit �ber eine beliebige Spielfeldkante des Spielfeldes weg. Eine Einheit, welche
+�ber diesen Weg das Spielfeld verlassen hat, kann nicht mehr zur�ckkehren.
+
+Einheiten, die auf diesem Weg zur�ckgezogen wurden, werden bzgl. der
+Siegbedingungen der Mission wie Einheiten gez�hlt, welche durch ,,Forced
+Withdrawal" zum R�ckzug gezwungen wurden.
+
+                                                       14
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt  Version 1.0
+
+Skill-Wert (CM-Seite 29)
+
+Alle Einheiten haben einen Skillwert von 4. Nach Absprache kann von dieser
+Vorgabe abgewichen werden. Achtung: Durch �nderung des Skill-Werts einer Einheit
+�ndert sich auch der PV-Wert der Einheit!
+
+                      Abbildung 2: Battletech AlphaStrike Spielsituation. Bildquelle: Strategiespielfreunde Bad
+                      Emstal e.V.
+
+Missionssonderregeln
+
+In einigen der Missionen gibt es zus�tzliche Missionsregeln. Diese sind hier n�her
+erl�utert.
+
+Orbitalabwurf
+
+Zu Beginn einer definierten Runde k�nnen Battlemechs (oder Fahrzeuge bzw.
+Infanterie. Aber keine Luftfahrzeuge) per Orbitalabwurf von einem Landungsschiff auf
+dem Gefechtsfeld abgesetzt werden. Die Landezonen der Einheiten auf der Karte
+orientieren sich am Flugkorridor der Landungsschiffe (Siehe Missionsbeschreibung).
+Der Spieler kann innerhalb eines 8 Zoll Abstands zu den Flugkorridoren seinen
+Landezone f�r die Einheit bestimmen. Die Landezone muss sich aber min. 6 Zoll von
+einer gegnerischen Einheit entfernt befinden. F�r jede zu landende Einheit w�rfelt
+der Spieler 2D6. Ist das Ergebnis gr��er oder gleich 5, kann die Einheit ohne
+Sch�den landen. Die Ausrichtung der Einheit kann vom Spieler frei bestimmt werden.
+
+                                                       15
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt  Version 1.0
+
+Wenn der Wurf kleiner 5 ist, erleidet die Einheit bei der Landung Schaden. F�r jeden
+Punkt unterhalb der 5 wird ein Schadenspunkt von der Panzerung der Einheit
+abgestrichen.
+
+Nach der Landung k�nnen sich die gelandeten Einheiten in dieser Runde nicht
+bewegen (Stillstand) und auch keine Angriffe ausf�hren. Einheiten k�nnen NICHT im
+Wald und NICHT auf Geb�uden abgesetzt werden. Wird eine gerade abgeworfene
+Einheit angegriffen gilt ein TMM von +3 f�r dies Einheit (anstelle des TMM-Wertes
+der Einheit).
+
+Gel�nde halten (z.B. Landezonen oder Nachschublager)
+
+Befindet sich am Ende einer Runde min. eine Einheit eines Spielers innerhalb eines
+Gel�ndes (und keine weitere feindliche Einheit), dann gilt das Gel�nde als in diese
+Runde ,,gehalten". Ein Spieler gilt innerhalb des Gel�ndes, wenn die Base seiner
+Spielfigur min. zur H�lfte auf dem Gel�nde steht.
+
+Geb�ude auskundschaften (z.B. um einen Beobachtungsposten zu erkennen)
+
+Befindet sich am Ende einer Runde min. eine Einheit des Spielers, der
+auskundschaften will innerhalb einer 6 Zoll Entfernung zum Geb�ude , dann gilt das
+Geb�ude als ,,aufgekl�rt". Der andere Spieler gibt dann vor der n�chsten Runde
+bekannt, welche Art von Geb�ude es ist (z.B. ob es eine der Nachschubbasen ist
+oder nicht).
+
+Geb�ude zerst�ren
+
+Geb�ude, welche ein Missionsziel darstellen (z.B. Nachschubgeb�ude), k�nnen
+zerst�rt werden. (alle anderen Geb�ude und Gel�ndestrukturen nicht). Jedes
+Geb�ude hat dazu einen Strukturwert, der in der Mission beschrieben ist. Wird ein
+Geb�ude angegriffen wird nach denselben Regeln wie bei einem Angriff auf eine
+andere Einheit gespielt. Da sich das Geb�ude nicht bewegt gilt ein TMM f�r das
+Geb�ude von 0. Ist der Strukturwert durch Angriffe auf 0 oder weniger gesunken, gilt
+das Geb�ude als zerst�rt.
+
+Ein Geb�ude wird auch dann zerst�rt, wenn auf dem Geb�ude ein oder mehrere
+Einheiten platziert sind deren Gr��e zusammengerechnet den Strukturwert des
+Geb�udes �berschreiten.
+
+z.B. Strukturwert Geb�ude mit (restlichem) Strukturwert von 4. Es stehen zwei
+Battlemechs auf dem Geb�ude am Ende der Bewegungsphase. Der eine Battlemech
+hat die Gr��e 3, der andere die Gr��e 2 (=Summe 5 ; Und das ist gr��er als der
+Strukturwert (4) des Geb�udes).
+
+Verst�rkung
+
+Eine bestimmte Anzahl an Battlemechs/Fahrzeugen stellen Verst�rkungskr�fte dar
+die auf dem Anmarsch sind. Diese Verst�rkung trifft erst nach einer gewissen Zeit
+ein. Die Zeit ist dabei in einem Verst�rkungs-Wert angegeben (z.B. 15). Am Ende
+jeder Runde w�rfelt der Spieler, welcher die Verst�rkung erwartet, 2D6 und zieht den
+
+                                                       16
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt  Version 1.0
+
+gew�rfelten Wert von dem Wert der Reserve ab. F�llt der Wert der Reserve auf 0
+oder darunter, gilt die Verst�rkung als eingetroffen und kann in der folgenden Runde
+auf der Karte an der Aufstellungskante des Spielers platziert werden.
+
+Beispiel: Verst�rkungswert: 15
+
+    � Verst�rkungswurf nach Runde 1: 2D6 = 9  Rest-Verst�rkungswert 6 (15-9=6).
+         Verst�rkung ist noch nicht eingetroffen.
+
+    � Verst�rkungswurf nach Runde 2: 2D6 = 4  Rest-Verst�rkungswert 2 (6-4=2).
+         Verst�rkung ist noch nicht eingetroffen.
+
+    � Verst�rkungswurf nach Runde 3: 2D6 = 7  Rest-Verst�rkungswert -5 (2-7=-5).
+         Verst�rkung ist eingetroffen und betritt in Runde 4 die Spielfl�che.
+
+Capture the Flag
+
+Bei einer ,,Capture the Flag" Mission muss ein Gegenstand von dem Gebiet des
+Gegners in das eigene Gebiet gebracht werden. Dazu muss eine Einheit zum
+Gegenstand laufen (direkter Kontakt) und zum Ende der Runde dort stehen bleiben.
+Dann gilt der Gegenstand als aufgenommen. Dann muss diese Einheit zur�ck zur
+eigenen Aufstellungszone laufen. Erreicht diese die Zone gilt der Gegenstand als
+erfolgreich zur�ckgebracht. Wird die Einheit, welche den Gegenstand aufgenommen
+hat, auf dem R�ckweg zerst�rt, dann bleibt der Gegenstand an der Stelle liegen und
+kann von einer anderen Einheit aufgenommen werden.
+
+                                                       17
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt  Version 1.0
+
+                                                       18
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt                    Version 1.0
+
+6. Missionsbeschreibungen
+
+Mission: Orbitalabwurf
+
+Hintergrundgeschichte:
+
+Die Iron Revenants wurden im Orbit schon angegriffen und m�ssen nun per
+
+Orbitalabwurf (High altitude) auf dem Planeten landen. Dabei sto�en Sie in ein
+
+Hornissennest. Die Landezonen sind in einem von feindlichen Kr�ften besetztem
+
+Gebiet.
+
+Dauer der Mission          Max. 8 Runden oder bis einer der Spieler seine
+
+                           Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite
+
+(ggf. Wert�nderung durch                 350 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative                      n/a
+
+(1D6 Wurf des Spielers
+
+der die vorherige Mission
+
+gewonnen hatte)
+
+Hinweise zur                             Layouttyp: Stadt
+
+Spielfl�chengestaltung Das Gefecht findet innerhalb einer Stadt statt. D.h.
+
+(Siehe dazu auch das       Viele Geb�ude und Stra�en. Wenig Wald.
+
+Kartenlayout)
+
+Siegbedingungen Haus Min. 60% (gemessen am PV-Wert der Einheiten) der
+
+Kurita                     Iron Revenants zerst�ren oder zum R�ckzug
+
+                                         gezwungen.
+
+Siegbedingungen Iron Min . 50% (gemessen am PV-Wert der Einheiten) der
+
+Revenants                  Iron Revenants konnten die Spielfl�che �ber die
+
+                           Kurita-Aufstellungskanten verlassen
+
+Einheitenaufstellung       Die Einheiten werden per Orbitalabwurf im Abstand
+
+Iron Revenants             von 8 Zoll zu den beiden Flugkorridoren abgesetzt. Die
+
+(Siehe dazu auch das       Landezone muss sich aber min. 6 Zoll von einer
+
+Kartenlayout)              gegnerischen Einheit entfernt befinden. Siehe dazu die
+
+                           Missionssonderregel ,,Orbitalabwurf".
+
+Einheitenaufstellung       Die Einheiten des Hauses Kurita marschieren �ber
+
+Kurita                     deren Aufstellungskanten ein.
+
+(Sieh dazu auch das
+
+Kartenlayout)
+
+                                                       19
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt                       Version 1.0
+
+Kartenlayout ,,Orbitalabwurf"
+
+                                                Min. 44 Zoll
+
+                                            10 Zoll
+
+Min. 34 Zoll
+           Kurita- Aufstellungskante
+
+                                         Mittelkant
+                                            e
+
+                                                                                                                       Kurita- Aufstellungskante
+
+5 Zoll 5 Zoll
+
+                                                       20
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt                             Version 1.0
+
+Mission: R�ckzugszone sichern
+
+Hintergrundgeschichte:
+
+Die Iron Revenants konnten erfolgreich aus der Landezone fliehen. Die Einheiten
+
+des Hauses Kurita versuchen nun zu den eingerichteten R�ckzugsbasen der
+
+S�ldner vorzudringen und die Verteidigungslinien der S�ldner zu durchbrechen.
+
+Dauer der Mission            Max. 8 Runden oder bis einer der Spieler seine
+
+                                    Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite
+
+(ggf. Wert�nderung durch                     300 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative       W�rfel- Auswirkung
+
+(1D6 Wurf des Spielers    ergebnis
+
+der die vorherige Mission 1         Keine Auswirkungen
+
+gewonnen hatte)           2         +1 bei jedem Initiativwurf f�r
+
+                                    den Spieler der Iron
+
+                                    Revenants in den ersten
+
+                                    beiden Runden
+
+                          3         Keine Auswirkungen
+
+                          4         +1 bei jedem Initiativwurf f�r
+
+                                    den Spieler der Iron
+
+                                    Revenants in den ersten vier
+
+                                    Runden
+
+                          5         Keine Auswirkungen
+
+                          6         Der Spieler der Iron
+
+                                    Revenants darf +20 PV ins
+
+                                    Feld f�hren (d.h. 320 PV-
+
+                                    Gesamt)
+
+Hinweise zur                             Layouttyp: Landschaft
+
+Spielfl�chengestaltung       Das Gefecht findet innerhalb einer landschaftlich
+
+(Siehe dazu auch das         gepr�gten Gegend statt. D.h. Wald, H�gel, freie
+
+Kartenlayout)                Wiesen pr�gen die Spielfl�che. Es gibt aber auch
+
+                          kleinere Geb�udeansammlungen auf der Spielfl�che.
+
+Siegbedingungen Haus         Min. 50% der eigenen Einheiten �ber die Iron
+
+Kurita                    Revenants-Aufstellungskante bewegt. Oder 70% der
+
+                             S�ldnereinheiten zerst�rt oder zum R�ckzug
+
+                                             gezwungen.
+
+Siegbedingungen Iron         Min . 60% der Kurita Einheiten zerst�ren oder zum
+
+Revenants                                R�ckzug gezwungen.
+
+Einheitenaufstellung      Die Einheiten der S�ldner (Iron Revenants) werden im
+
+Iron Revenants               Bereich +/- 5 Zoll um die Mittellinie aufgestellt.
+
+(Siehe dazu auch das
+
+Kartenlayout)
+
+Einheitenaufstellung         Die Kurita Einheiten marschieren �ber deren
+
+Kurita                                   Aufstellungskante ein.
+
+(Sieh dazu auch das
+
+Kartenlayout)
+
+                                                       21
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt                                   Version 1.0
+
+Kartenlayout ,,R�ckzugszone sichern"                           Mittelkan
+                                                                  t e
+                                                   Min. 44 Zoll
+
+Min. 34 Zoll                        Iron Revenants -                      Iron Revenants kante
+                                       Aufstellungszone
+          Kurita-Aufstellungskante
+
+                                max. 5 max. 5
+
+                                                Zoll Zoll
+
+                                                       22
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt  Version 1.0
+
+                                                       23
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt                                  Version 1.0
+
+Mission: Flucht
+
+Hintergrundgeschichte:
+
+Die Iron Revenants wurden bei der Landung versprengt und sind nun auf der
+
+Flucht. Eine kleine Einheit der S�ldner deckt den R�ckzug der Hauptstreitkr�fte
+
+und stellt sich den Verfolgern in den Weg.
+
+Dauer der Mission            Max. 8 Runden oder bis einer der Spieler seine
+
+                                            Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite                     Iron Revenants 200 PV
+
+(ggf. Wert�nderung durch                    Kurita: 300 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative       W�rfel- Auswirkung
+
+(1D6 Wurf des Spielers    ergebnis
+
+der die vorherige Mission 1         Keine Auswirkungen
+
+gewonnen hatte)           2         +1 bei jedem Initiativwurf f�r
+
+                                    den Spieler der Kurita-
+
+                                    Einheiten in den ersten drei
+
+                                    Runden
+
+                          3         Keine Auswirkungen
+
+                          4         +1 bei jedem Initiativwurf f�r
+
+                                    den Spieler der Kurita-
+
+                                    Einheiten in den ersten f�nf
+
+                                    Runden
+
+                          5         Keine Auswirkungen
+
+                          6         Der Spieler der Kurita
+
+                                    Einheiten darf +20 PV ins
+
+                                    Feld f�hren (d.h. 270 PV-
+
+                                    Gesamt)
+
+Hinweise zur                        Layouttyp: Urbanes Gel�nde
+
+Spielfl�chengestaltung Das Gefecht findet innerhalb einer bewohnten Gegend
+
+(Siehe dazu auch das         statt. D.h. Wald, H�gel, freie Wiesen inkl. einiger
+
+Kartenlayout)                       Geb�ude pr�gen die Spielfl�che.
+
+Siegbedingungen Haus         Min. 80% der Iron Revenants zerst�ren oder zum
+
+Kurita                    R�ckzug gezwungen. Oder min. 50% der Einheiten
+
+                             (gemessen am PV-Wert von 300) �ber die Iron
+
+                             Revenants- Aufstellungskante bewegen.
+
+Siegbedingungen Iron         Min . 70% der Kurita Einheiten zerst�ren oder zum
+
+Revenants                 R�ckzug gezwungen. Oder die max. Missionsdauer
+
+                             wurde erreicht ohne das Haus Kurita einen Sieg
+
+                                            erreichen konnte.
+
+Einheitenaufstellung      Die Einheiten der Iron Revenants marschieren �ber
+
+Iron Revenants                              deren Aufstellungskante ein
+
+(Siehe dazu auch das
+
+Kartenlayout)
+
+Einheitenaufstellung         Max 150 PV der Einheiten der Kurita Einheiten
+
+Kurita Einheiten          marschieren �ber deren Aufstellungskante in Runde
+
+(Sieh dazu auch das       eins ein. Die restlichen Einheiten betreten das Spielfeld
+
+Kartenlayout)                in Runde drei �ber die Kurita-Aufstellungskante.
+
+                                                       24
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt  Version 1.0
+
+Kartenlayout ,,Flucht"
+
+                        Min. 44 Zoll
+
+Min. 34 Zoll
+           Kurita- Aufstellungskante
+
+                                         Mittelkant
+                                             e
+
+                                                                                                                       Iron Revenants- Aufstellungskante
+
+                                                       25
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt  Version 1.0
+
+                                                       26
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt                              Version 1.0
+
+Mission: Nachschub erobern
+
+ Hintergrundgeschichte:
+ Die Iron Revenants konnten ihre Stellungen halten. Aber die Nachschubsituation ist
+ kritisch. Um Nachschub zu besorgen, greifen Sie die Nachschubdepots des
+ Gegners in der Region an.
+
+Dauer der Mission             Max. 8 Runden oder bis einer der Spieler seine
+Einsetzbare PV je Seite                    Siegbedingung erreicht hat.
+(ggf. Wert�nderung durch                     Iron Revenants: 280 PV
+Kampagneninitiativwurf)                            Kurita: 250 PV
+Kampagneninitiative
+(1D6 Wurf des Spielers     W�rfel- Auswirkung
+der die vorherige Mission
+gewonnen hatte)            ergebnis
+
+Hinweise zur               1         Keine Auswirkungen
+Spielfl�chengestaltung
+(Siehe dazu auch das       2         +1 bei jedem Initiativwurf f�r
+Kartenlayout)
+                                     den Spieler der Iron
+Siegbedingungen Haus
+Kurita                               Revenants in den ersten drei
+Siegbedingungen Iron
+Revenants                            Runden
+
+                           3         Keine Auswirkungen
+
+                           4         +1 bei jedem Initiativwurf f�r
+
+                                     den Spieler der Iron
+
+                                     Revenants in den ersten 5
+
+                                     Runden
+
+                           5         Keine Auswirkungen
+
+                           6         Der Spieler der Iron
+
+                                     Revenants darf +20 PV ins
+
+                                     Feld f�hren (d.h. 270 PV-
+
+                                     Gesamt)
+
+                                         Layouttyp: Landschaft
+
+                              Das Gefecht findet innerhalb einer landschaftlich
+
+                              gepr�gten Gegend statt. D.h. Wald, H�gel, freie
+
+                              Wiesen pr�gen die Spielfl�che. Es gibt nur wenige
+
+                                     kleine zus�tzliche Geb�ude.
+
+                           Der Spieler in der Rolle der Kurita-Einheiten platziert
+
+                              zus�tzlich 3 Geb�ude/Nachschubbasen auf dem
+
+                              Mittelteil der Karte (10 Zoll von der Mittelkante in
+
+                           Richtung der Kurita-Zone). Der min. Abstand zwischen
+
+                              zwei Nachschubbasen ist 6 Zoll. Die Orte der
+
+                              Nachschubbasen sind dem Gegner bekannt.
+
+                           Jede dieser Nachschubbasen hat einen Strukturwert
+
+                                              von 5.
+
+                           Siehe dazu die Missionssonderregel ,,Gel�nde halten".
+
+                              Min. 70% der Iron Revenants wurden zerst�rt oder
+
+                           zum R�ckzug gezwungen. Oder die Nachschubbasen
+
+                              konnten nicht vom Gegner gehalten werden.
+
+                           Min. 2 der drei Nachschubbasen wurden erobert (d.h.
+
+                              gleichzeitig f�r min. 2 Runden gehalten).
+
+                                                       27
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt                Version 1.0
+
+Einheitenaufstellung      Die Kurita Einheiten marschieren �ber deren
+Haus Kurita                              Aufstellungskante ein.
+(Siehe dazu auch das
+Kartenlayout)         Die Einheiten der Iron Revenants marschieren �ber
+Einheitenaufstellung                 deren Aufstellungskante ein.
+Iron Revenants
+(Sieh dazu auch das
+Kartenlayout)
+
+Kartenlayout ,,Nachschub erobern"
+
+                      Min. 44 Zoll
+
+Min. 34 Zoll
+           Iron Revenants- Aufstellungskante
+
+                                         Mittelkant
+                                            e
+
+                                                                                                                       Kurita- Aufstellungskante
+                                        G
+                                        B
+
+                                  G
+                                  B
+
+                                     G
+                                     B
+
+                                              max. 10
+                                              Zoll
+Nachschubbasen k�nnen freigestellt werden
+(innerhalb der 10 Zoll-Zone von der Mittellinie in
+Richtung Kurita). Der min. Abstand zwischen zwei
+Nachschubbasen ist 6 Zoll.
+
+                                                       28
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt                                  Version 1.0
+
+Mission: Aufkl�rung
+
+Hintergrundgeschichte:
+
+Die Iron Revenants konnten ihren R�ckzugsbereich nicht halten und m�ssen sich
+
+neuformieren. Um einen besseren �berblick zu erhalten, starten Sie eine
+
+Aufkl�rungsmission.
+
+Dauer der Mission            Max. 8 Runden oder bis einer der Spieler seine
+
+                                    Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite
+
+(ggf. Wert�nderung durch                     250 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative       W�rfel- Auswirkung
+
+(1D6 Wurf des Spielers    ergebnis
+
+der die vorherige Mission 1         Keine Auswirkungen
+
+gewonnen hatte)           2         +1 bei jedem Initiativwurf f�r
+
+                                    den Spieler der Kurita-
+
+                                    Einheiten in den ersten
+
+                                    beiden Runden
+
+                          3         Keine Auswirkungen
+
+                          4         +1 bei jedem Initiativwurf f�r
+
+                                    den Spieler der Kurita-
+
+                                    Einheiten in den ersten drei
+
+                                    Runden
+
+                          5         Keine Auswirkungen
+
+                          6         Der Spieler, der der Kurita-
+
+                                    Einheiten darf, +20 PV ins
+
+                                    Feld f�hren (d.h. 270 PV-
+
+                                    Gesamt)
+
+Hinweise zur                             Layouttyp: Landschaft
+
+Spielfl�chengestaltung       Das Gefecht findet innerhalb einer nahezu
+
+(Siehe dazu auch das      unbewohnten Gegend statt. D.h. Wald, H�gel, freie
+
+Kartenlayout)                Wiesen pr�gen die Spielfl�che. Es gibt nur wenige
+
+                                    kleine zus�tzliche Geb�ude.
+
+                          Der Spieler in der Rolle der Kurita Einheiten platziert 5
+
+                          Geb�ude auf dem Mittelteil der Karte, wovon er 3 als
+
+                             Beobachtungsposten geheim notiert. Der andere
+
+                          Spieler darf zu Beginn nicht wissen, welche drei der
+
+                             f�nf Geb�ude die Beobachtungsposten sind.
+
+                          Jeder Beobachtungsposten hat einen Strukturwert von
+
+                                              3.
+
+                             Siehe dazu die Missionssonderregel ,,Geb�ude
+
+                             zerst�ren" und ,,Geb�ude auskundschaften".
+
+Siegbedingungen Haus         Mind. zwei Beobachtungsposten sind am
+
+Kurita                       Missionsende nicht zerst�rt oder 70% der Iron
+
+                             Revenants sind zerst�rt oder zum R�ckzug
+
+                                         gezwungen worden.
+
+Siegbedingungen Iron Min. zwei der drei geheimen Beobachtungsposten
+
+Revenants                 m�ssen ausgekundschaftet und zerst�rt sein. (nur aus
+
+                                                       29
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt  Version 1.0
+
+Einheitenaufstellung  der Ferne zerst�ren ohne auskundschaften gilt als
+Kurita                nicht zerst�rt!) Siehe dazu die Missionssonderregel
+(Siehe dazu auch das  ,,Geb�ude auskundschaften".
+Kartenlayout)         Die Kurita-Einheiten marschieren �ber deren
+Einheitenaufstellung  Aufstellungskante ein.
+Iron Revenants
+(Sieh dazu auch das   Die Einheiten der Iron Revenants marschieren �ber
+Kartenlayout)         deren Aufstellungskante ein.
+
+                                                       30
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt              Version 1.0
+Kartenlayout ,,Aufkl�rung"
+
+Min. 34 Zoll                                G
+           Kurita- Aufstellungskante        B
+
+                                         MittelkantGG
+                                            e
+B                                        B
+                                                                                                                       Iron Revenants- Aufstellungskante
+         G
+         B
+
+                                         G
+                                         B
+
+max. 15                                  max. 15
+Zoll                                     Zoll
+
+Basen k�nnen frei aufgestellt werden (innerhalb der
++/- 15 Zoll-Zone von der Mittellinie)
+
+                                                       31
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt                                   Version 1.0
+
+Mission: Gegenangriff
+
+Hintergrundgeschichte:
+
+Die Kurita Einheiten treiben die S�ldner vor sich her. Um die Initiative
+
+zur�ckzugewinnen starten die Iron Revenants aber nun einen Gegenangriff. Die
+
+Kurita Einheiten werden davon vollkommen �berrascht.
+
+Dauer der Mission            Max. 8 Runden oder bis einer der Spieler seine
+
+                                    Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite                  Haus Kurita: 260 PV
+
+(ggf. Wert�nderung durch            Iron Revenants: 300 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative       W�rfel- Auswirkung
+
+(1D6 Wurf des Spielers    ergebnis
+
+der die vorherige Mission 1         80 PV von den Iron
+
+gewonnen hatte)                     Revenants Einheiten kommen
+
+                                    erst in Runde 3 auf dem
+
+                                    Schlachtfeld (Iron Revenants-
+
+                                    Aufstellungskante) an.
+
+                          2         +1 bei jedem Initiativwurf f�r
+
+                                    den Kurita-Spieler in den
+
+                                    ersten beiden Runden
+
+                          3         Keine Auswirkungen
+
+                          4         +1 bei jedem Initiativwurf f�r
+
+                                    den Kurita-Spieler in den
+
+                                    ersten vier Runden
+
+                          5         Keine Auswirkungen
+
+                          6         Der Spieler der Kurita-
+
+                                    Einheiten darf +20 PV ins
+
+                                    Feld f�hren (d.h. 280 PV-
+
+                                    Gesamt)
+
+Hinweise zur                        Layouttyp: Urbanes Gel�nde
+
+Spielfl�chengestaltung Das Gefecht findet innerhalb einer bewohnten Gegend
+
+(Siehe dazu auch das         statt. D.h. Wald, H�gel, freie Wiesen inkl. einiger
+
+Kartenlayout)                       Geb�ude pr�gen die Spielfl�che.
+
+Siegbedingungen Haus       Min. 60% der Iron Revenants zerst�ren oder zum
+Kurita                                        R�ckzug gezwungen
+Siegbedingungen Iron
+Revenants                 Min . 70% der Kurita-Einheiten zerst�ren oder zum
+Einheitenaufstellung                          R�ckzug gezwungen.
+Haus Kurita
+(Siehe dazu auch das          Die Kurita-Einheiten marschieren �ber deren
+Kartenlayout)                                Aufstellungskante ein.
+Einheitenaufstellung
+Iron Revenants            Die Einheiten der Iron Revenants marschieren �ber
+(Sieh dazu auch das                      deren Aufstellungskante ein.
+Kartenlayout)
+
+                                                       32
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt                        Version 1.0
+
+Kartenlayout ,,Gegenangriff"
+
+                                                 Min. 44 Zoll
+
+Min. 34 Zoll
+           Kurita- Aufstellungskante
+
+                                         Mittelkant
+                                            e
+
+                                                                                                                       Iron Revenants- Aufstellungskante
+
+                                                       33
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt  Version 1.0
+
+                                                       34
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt                           Version 1.0
+
+Mission: Ablenkung / Sabotage (Capture the Flag)
+
+Hintergrundgeschichte:
+
+Um die Kurita-Einheiten vom Raumhafen wegzulocken, starten die Iron Revenants
+
+einen Ablenkungsangriff auf ein Datenzentrum.
+
+Dauer der Mission            Max. 8 Runden oder bis einer der Spieler seine
+
+                                    Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite
+
+(ggf. Wert�nderung durch                       250 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative       W�rfel- Auswirkung
+
+(1D6 Wurf des Spielers    ergebnis
+
+der die vorherige Mission 1         Keine Auswirkungen.
+
+gewonnen hatte)           2         +1 bei jedem Initiativwurf f�r den
+
+                                    Spieler der Iron Revenants in den
+
+                                    ersten zwei Runden
+
+                          3         Keine Auswirkungen
+
+                          4         +1 bei jedem Initiativwurf f�r den
+
+                                    Spieler der Iron Revenants in den
+
+                                    ersten vier Runden
+
+                          5         Keine Auswirkungen
+
+                          6         Der Spieler der Iron Revenants darf
+
+                                    +30 PV ins Feld f�hren (d.h. 280 PV-
+
+                                    Gesamt)
+
+Hinweise zur                                   Layouttyp: Stadt
+
+Spielfl�chengestaltung Das Gefecht findet innerhalb einer Stadt statt. D.h.
+
+(Siehe dazu auch das             Viele Geb�ude und Stra�en. Wenig Wald.
+
+Kartenlayout)
+
+Siegbedingungen Haus Die Daten des Datenzentrums wurden nicht durch die
+
+Kurita                       S�ldner erobert. Max. 30% der Kurita Einheiten
+
+                             wurden zerst�rt oder zum R�ckzug gezwungen.
+
+Siegbedingungen Iron      Der Datenw�rfel des Datenzentrums wurde erobert
+
+Revenants                        und zu den eigenen Linien zur�ckgebracht.
+
+                          Siehe dazu die Missionssonderregeln ,,Capture the
+
+                          Flag"
+
+Einheitenaufstellung         Die Kurita-Einheiten marschieren �ber deren
+
+Haus Kurita                              Aufstellungskante ein.
+
+(Siehe dazu auch das         100 PV der Einheiten betreten in Runde 1 die
+
+Kartenlayout)                Spielfl�che. Die Restlichen Einheiten treffen als
+
+                                 Verst�rkung ein. Verst�rkungswert = 15.
+
+                          Siehe dazu die Missionssonderregel ,,Verst�rkung".
+
+Einheitenaufstellung      Die Einheiten der Iron Revenants marschieren �ber
+
+Iron Revenants                      deren Aufstellungskante ein.
+
+(Sieh dazu auch das
+
+Kartenlayout)
+
+                                                       35
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt                       Version 1.0
+
+Kartenlayout ,,Ablenkung / Sabotage"
+
+                                                Min. 44 Zoll
+
+Min. 34 Zoll
+           Kurita- Aufstellungskante
+
+                                         Mittelkant
+                                            e
+
+                                                                                                                       Iron Revenants- Aufstellungskante
+                     DW
+            Min. 15 Zoll
+
+ 1 Zoll
+Der Datenw�rfel (DW) ist min. 15 Zoll von der Kurita-Aufstellungskante entfernt
+positioniert.
+
+                                                       36
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt                              Version 1.0
+
+Mission: Durchbruch
+
+Hintergrundgeschichte:
+
+Die Kurita-Einheiten haben weiterhin die Initiative und treiben die S�ldner vor sich
+
+her. Um Ihnen den Weg zum Raumhafen abzuschneiden, planen Sie einen
+
+Durchbruch durch deren Linien
+
+Dauer der Mission              Max. 8 Runden oder bis einer der Spieler seine
+
+                                        Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite
+
+(ggf. Wert�nderung durch                 300 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative            W�rfel-   Auswirkung
+
+(1D6 Wurf des Spielers         ergebnis
+
+der die vorherige Mission      1         Keine Auswirkungen
+
+gewonnen hatte)                2         +1 bei jedem Initiativwurf f�r den
+
+                                         Spieler der Kurita-Einheiten in den
+
+                                         ersten beiden Runden
+
+                               3         Keine Auswirkungen
+
+                               4         +1 bei jedem Initiativwurf f�r den
+
+                                         Spieler der Kurita-Einheiten in den
+
+                                         ersten vier Runden
+
+                               5         Keine Auswirkungen
+
+                               6         Der Spieler der Kurita-Einheiten
+
+                                         darf +30 PV ins Feld f�hren (d.h.
+
+                                         330 PV-Gesamt)
+
+Hinweise zur                             Layouttyp: Landschaft
+
+Spielfl�chengestaltung         Das Gefecht findet innerhalb einer landschaftlich
+
+(Siehe dazu auch das           gepr�gten Gegend statt. D.h. Wald, H�gel, freie
+
+Kartenlayout)              Wiesen pr�gen die Spielfl�che. Es gibt aber auch
+
+                           kleinere Geb�udeansammlungen auf der Spielfl�che.
+
+Siegbedingungen Haus Min. 30% der eigenen Einheiten (gemessen am PV-
+
+Kurita                         Wert) �ber die Iron Revenants-Aufstellungskante
+
+                                         bewegt.
+
+Siegbedingungen Iron       Min . 50% der Kurita-Einheiten zerst�ren oder zum
+
+Revenants                                R�ckzug gezwungen.
+
+Einheitenaufstellung           Die Kurita Einheiten marschieren �ber deren
+
+Haus Kurita                              Aufstellungskante ein.
+
+(Siehe dazu auch das
+
+Kartenlayout)
+
+Einheitenaufstellung       Die Einheiten der Iron Revenants werden im Bereich
+
+Iron Revenants                 +/- 5 Zoll um die Mittellinie aufgestellt.
+
+(Sieh dazu auch das
+
+Kartenlayout)
+
+                                                       37
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt                                   Version 1.0
+
+Kartenlayout ,,Durchbruch "                                    Mittelkan
+                                                                  t e
+                                                   Min. 44 Zoll
+
+Min. 34 Zoll                        Iron Revenants-                       Iron Revenants-kante
+          Kurita-Aufstellungskante     Aufstellungszone
+
+                                    max. 5                     max. 5
+                                                               Zoll
+                                    Zoll
+
+                                                       38
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt                              Version 1.0
+
+Mission: Infiltration
+
+ Hintergrundgeschichte:
+ Die Iron Revenants nehmen den n�rdlichen Eingang des Raumhafens in einem
+ Zangenangriff unter Feuer. Schaffen Sie es die Kurita Einheiten zu vertreiben,
+ dann ist der Weg zu den Landungsschiffen frei.
+
+Dauer der Mission             Max. 8 Runden oder bis einer der Spieler seine
+                                           Siegbedingung erreicht hat.
+Einsetzbare PV je Seite                        Haus Kurita: 280 PV
+(ggf. Wert�nderung durch                     Iron Revenants: 350 PV
+Kampagneninitiativwurf)
+Kampagneninitiative        W�rfel- Auswirkung
+(1D6 Wurf des Spielers
+der die vorherige Mission  ergebnis
+gewonnen hatte)
+                           1         Keine Auswirkungen
+Hinweise zur
+Spielfl�chengestaltung     2         +1 bei jedem Initiativwurf f�r
+(Siehe dazu auch das
+Kartenlayout)                        den Spieler in den ersten
+Siegbedingungen Haus
+Kurita                               beiden Runden
+Siegbedingungen Iron
+Revenants                  3         Keine Auswirkungen
+Einheitenaufstellung
+Haus Kurita                4         +1 bei jedem Initiativwurf f�r
+(Sieh dazu auch das
+Kartenlayout)                        den Spieler in den ersten vier
+Einheitenaufstellung
+Iron Revenants                       Runden
+(Siehe dazu auch das
+Kartenlayout)              5         Keine Auswirkungen
+
+                           6         Der Spieler +20 PV ins Feld
+
+                                     f�hren
+
+                                             Layouttyp: Stadt
+
+                              Das Gefecht findet innerhalb einer Stadt statt. D.h.
+
+                              Viele Geb�ude und Stra�en. Wenig Wald.
+
+                            Min. 50% der Iron Revenants zerst�ren oder zum
+                                               R�ckzug gezwungen
+
+                           Min . 70% der Kurita-Einheiten zerst�ren oder zum
+                                              R�ckzug gezwungen.
+
+                               Die Kurita-Einheiten marschieren �ber deren
+                            Aufstellungskante ein. (d.h. stehen zu Beginn der
+                           Runde 1 Zoll von der Kante entfernt auf der Karte).
+
+                           Die Einheiten der Iron Revenants marschieren mit je
+                               50% der Einheiten �ber die rechte und linke -
+                              Aufstellungskanten ein. Die Aufstellungskanten
+
+                             grenzen links und rechts an die Kante der Kurita-
+                                                     Einheiten an.
+
+                                                       39
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt              Version 1.0
+
+Kartenlayout ,,Infiltration"
+
+                              Min. 44 Zoll
+
+Iron Revenants- Aufstellungskante
+
+Min. 34 Zoll
+           Kurita- Aufstellungskante
+
+                                         Mittelkant
+                                            e
+
+Iron Revenants -Aufstellungskante
+
+                                                       40
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt                            Version 1.0
+
+Mission: Evakuierung
+
+Hintergrundgeschichte:
+
+Die Iron Revenants sprinten zu den Landezonen, um vom Planeten evakuiert zu
+
+werden. Aber die Kurita Einheiten warten schon.
+
+Dauer der Mission            Max. 8 Runden oder bis einer der Spieler seine
+
+                                   Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite
+
+(ggf. Wert�nderung durch 250 PV je Seite + 150 PV Verst�rkung f�r Kurita
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative      W�rfel- Auswirkung
+
+(1D6 Wurf des Spielers   ergebnis
+
+der die vorherige Mission 1        Keine Auswirkungen
+
+gewonnen hatte)          2         +1 bei jedem Initiativwurf f�r
+
+                                   den Spieler in den ersten
+
+                                   beiden Runden
+
+                         3         Keine Auswirkungen
+
+                         4         +1 bei jedem Initiativwurf f�r
+
+                                   den Spieler in den ersten vier
+
+                                   Runden
+
+                         5         Keine Auswirkungen
+
+                         6         Der Spieler darf +20 PV ins
+
+                                   Feld f�hren (d.h. 270 PV-
+
+                                   Gesamt)
+
+Hinweise zur                             Layouttyp: Stadt
+
+Spielfl�chengestaltung Das Gefecht findet innerhalb einer Stadt statt. D.h.
+
+(Siehe dazu auch das         Viele Geb�ude und Stra�en. Wenig Wald.
+
+Kartenlayout)            Der Spieler in der Rolle der Iron Revenants platziert
+
+                         zus�tzlich 2 Landezonen. Der mind. Abstand zwischen
+
+                             zwei Landezonen, bzw. der Durchmesser einer
+
+                         Landezone, betr�gt 8 Zoll. Die Orte der Landezonen
+
+                         sind bekannt. Das Gebiet einer Landezone darf kein
+
+                         Geb�ude, Wald oder andere Hindernisse beinhalten.
+
+Siegbedingungen Haus         Min. 70% der Iron Revenants zerst�rt.
+
+Kurita
+
+Siegbedingungen Iron In den Runden 4, 6 und 8 treffen die Landungsschiffe
+
+Revenants                ein. Befinden sich am Ende dieser Runden Einheiten
+
+                         der Iron Revenants in einer Landezone, dann werden
+
+                         diese Einheiten evakuiert (von der Karte entfernt). Min
+
+                         30% (gemessen am PV-Gesamtwert der eingesetzten
+
+                             Einheiten) m�ssen erfolgreich evakuiert werden.
+
+Einheitenaufstellung     Die Kurita-Einheiten (250 PV) marschieren �ber deren
+
+Haus Kurita                              Aufstellungskante ein.
+
+(Siehe dazu auch das     Einheiten mit einer Kampfkraft von 150 PV treffen als
+
+Kartenlayout)                Verst�rkung ein. Verst�rkungswert = 35.
+
+                         Siehe dazu die Missionssonderregel ,,Verst�rkung".
+
+Einheitenaufstellung     Die Einheiten der Iron Revenants marschieren �ber
+
+Iron Revenants                     deren Aufstellungskante ein.
+
+                                                       41
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt                      Version 1.0
+ (Sieh dazu auch das
+ Kartenlayout)
+
+Kartenlayout ,,Evakuierung"
+
+                                               Min. 44 Zoll
+
+                         LZ
+
+                        LZ
+Min. 34 Zoll
+           Kurita- Aufstellungskante
+
+                                         Mittelkant
+                                            e
+
+                                                                                                                       Iron Revenants- Aufstellungskante
+
+     Min 10 Zoll
+
+       , max. 25 Zoll
+
+                    Landezonen k�nnen freigestellt werden. M�ssen aber
+                    min 10 Zoll von der Kurita-Aufstellungskante entfernt
+                    .Au�erdem d�rfen die Landezonen max. 25 Zoll von
+                    der Aufstellungskante der Kurita.-Einheiten entfernt
+                    sein. Der mind. Abstand zwischen den Basen betr�gt
+                    8 Zoll. Der Durchmesser einer Landezone betr�gt
+                    ebenfalls 8 Zoll-
+
+                                                       42
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt  Version 1.0
+
+7. Stichwortverzeichnis und Bildquellen
+
+PV: Point Value. St�rke der eingesetzten Einheit. Steht links oben auf dem Sheet der
+Einheit-
+
+CM: Regelbuch BattleTech Alpha Strike: Commander`s Edition
+n/a: Steht f�r not available (nicht verf�gbar)
+1D6 bzw. 1W6: Gew�rfelt wird mit einem W�rfel der sechs Seiten hat (1 bis 6)
+2D6 bzw. 2W6: Gew�rfelt wird mit zwei W�rfel, von denen jeder sechs Seiten hat (1
+bis 6)
+
+Bildquellen
+Mit Hilfe von k�nstlicher Intelligenz generierte Bilder und eigene Aufnahmen. (Bilder
+ohne Beschriftung)
+Weitere Bilder wurden durch die Strategiespielefreunde Bad Emstal e.V. und den
+Discordnutzer Xinthius bereitgestellt.
+
+8. Impressum
+
+S�ren Spieckermann
+Stauferstrasse 26
+74523 Schw�bisch Hall
+E-Mail: soeren.spieckermann@web.de
+
+                                                       43
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt  Version 1.0
+
+9. Anhang: Layouttypen
+
+Layouttyp Stadt
+
+                             Abbildung 3: Stadt Bildquelle: Strategiespielefreunde Bad Emstal e.V.
+
+                                                       44
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt  Version 1.0
+
+                             Abbildung 4: Stadt Bildquelle: Strategiespielefreunde Bad Emstal e.V.
+
+                                                       45
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt  Version 1.0
+
+Layouttyp Landschaft
+
+                        Abbildung 5: Landschaft: Bildquelle: Strategiespielefreunde Bad Emstal e.V.
+
+                                                       46
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt  Version 1.0
+
+                        Abbildung 6: Landschaft: Bildquelle: Strategiespielefreunde Bad Emstal e.V.
+
+                                                       47
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt  Version 1.0
+
+Layouttyp Urbanes Gel�nde
+
+                    Abbildung 7: Urbanes Gel�nde: Bildquelle: Strategiespielefreunde Bad Emstal e.V.
+
+                                                       48
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Broken sword- Kampagnenheft, Fanprodukt  Version 1.0
+
+                                         Abbildung 8: Urbanes Gel�nde: Bildquelle: Xinthius
+
+                                                       49
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.

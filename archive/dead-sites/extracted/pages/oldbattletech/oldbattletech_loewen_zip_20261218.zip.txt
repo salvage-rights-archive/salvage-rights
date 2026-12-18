@@ -1,0 +1,186 @@
+SOURCE: https://oldbattletech.de/img/downloads/szenarien/loewen.zip
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_loewen_zip_20261218.zip
+TITLE: loewen.zip (Old BattleTech scenario)
+
+ZIP archive with 15 entries:
+  VERT-04.PCX (187372 bytes)
+  VERT-05.PCX (194116 bytes)
+  VERT-06.PCX (194106 bytes)
+  ANGR-01.PCX (193565 bytes)
+  ANGR-02.PCX (187660 bytes)
+  ANGR-03.PCX (187558 bytes)
+  ANGR-04.PCX (186466 bytes)
+  LIESMICH.DOC (14848 bytes)
+  LIESMICH.TXT (3074 bytes)
+  LÖWEN.DOC (36352 bytes)
+  LÖWEN.TXT (6381 bytes)
+  SZ-KARTE.PCX (89336 bytes)
+  VERT-01.PCX (185810 bytes)
+  VERT-02.PCX (182887 bytes)
+  VERT-03.PCX (187609 bytes)
+
+--- Preview: LIESMICH.TXT ---
+
+
+            BATTLETECH-SZENARIO: IN DER H™HLE DES L™WEN
+
+
+VORWORT
+
+Das vollst„ndige Datenpaket L™WEN.EXE enth„lt die folgenden Dateien:
+
+  ->  LIESMICH.DOC/.TXT (Vorwort und Erl„uterungen)
+  ->  L™WEN.DOC/.TXT (Szenariobeschreibung "In der H”hle des L”wen")
+  ->  SZ-KARTE.PCX (Darstellung der Szenariokarte)
+  ->  ANGR-01.PCX (BattleMech-Datenblatt)
+  ->  ANGR-02.PCX (BattleMech-Datenblatt)
+  ->  ANGR-03.PCX (BattleMech-Datenblatt)
+  ->  ANGR-04.PCX (BattleMech-Datenblatt)
+  ->  VERT-01.PCX (BattleMech-Datenblatt)
+  ->  VERT-02.PCX (BattleMech-Datenblatt)
+  ->  VERT-03.PCX (BattleMech-Datenblatt)
+  ->  VERT-04.PCX (BattleMech-Datenblatt)
+  ->  VERT-05.PCX (BattleMech-Datenblatt)
+  ->  VERT-06.PCX (BattleMech-Datenblatt)
+
+Alle Datenbl„tter der in diesem Szenario verwendeten Einheiten liegen dem
+Datenpaket als fertig ausgefЃllte PCX-Graphikdateien bei, die vor dem
+Spiel nur noch ausgedruckt werden mЃssen. Desweiteren ben”tigen Sie zwei
+normale BattleTech-Karten aus der Grundbox. Zum Spielen wird die
+Regelstufe 1 verwendet
+Bitte beachten Sie auch noch die folgenden Erl„uterungen zu den
+Datenbl„ttern.
+
+
+DIE BATTLEMECH-/FAHRZEUG-DATENBLЋTTER
+
+Die fertig ausgefЃllten Datenbl„tter sind als PCX-Graphikdateien mit einer
+Aufl”sung von 640 x 875 bei 16 Farben (Graustufen) angelegt. Die relativ
+geringe Aufl”sung und Farbanzahl wurde fЃr diese Graphikdateien gew„hlt,
+um die DatenЃbertragung des Pakets wegen des (im Vergleich zu
+hochaufl”senden Graphiken) geringeren Datenumfangs m”glichst rasch und
+problemlos zu gestalten.
+
+Die Datenbl„tter selbst entsprechen weitestgehend der Ѓblichen BattleTech-
+Norm, sind jedoch um einige Details erg„nzt worden:
+
+Sie werden entdecken, daб die Munition der verschiedenen Waffensysteme auf
+den Datenbl„ttern direkt unterhalb des entsprechenden GeschЃtzes zusammen
+mit der Trefferzonenangabe in Form abkreuzbarer Punkte (ganz „hnlich wie
+bei den Panzerungspunkten) vermerkt wurde. Wir hoffen, daб Ihnen diese Art
+und Weise der Munitionsabrechnung entgegenkommt.
+Diese besondere Art der Munitionsverwaltung „ndert aber natЃrlich nichts
+an der Regel, nach der eine Waffe aus beliebigen Munitionskammern
+nachgeladen werden kann, solange es sich nur um den richtigen Munitionstyp
+handelt.
+
+Desweiteren werden sie den sogenannten "Rundenz„hler" bemerken, der Ihnen
+als kleine Spielhilfe dienen mag. In der Bewegungsphase jeder Runde k”nnen
+Sie nun das K„stchen mit der jeweiligen Bewegungsart der Einheit ankreuzen
+(G=Gehen, L=Laufen, S=Springen fЃr BattleMechs; bzw.
+E=Einsatzgeschwindigkeit, H=H”chstgeschwindigkeit fЃr Fahrzeuge),
+und gleich daneben auch noch die Anzahl der zurЃckgelegten Felder
+verzeichnen - beide Informationen werden in der Waffeneinsatzphase ja
+wieder ben”tigt. Auбerdem haben wir bei jedem Rundeneintrag einen kleinen
+Freiraum gelassen, um dort die W„rmeentwicklung nachhalten zu k”nnen.
+
+Wir hoffen, Sie finden diese kleinen Ged„chtnisstЃtzen nЃtzlich.
+
+Viel Spaб beim Spielen!
+                    Ihre BattleTech-Redaktion von FANPRO
+
+
+--- Preview: LÖWEN.TXT ---
+
+IN DER H™HLE DES L™WEN
+
+    Wir hatten die Konf”derations-Reservekavallerie seit Stunden
+verfolgt. Zwei ihrer Mechs hatten wir zerst”ren k”nnen, doch die anderen
+beiden waren uns aber immer einen Schritt voraus geblieben. Es handelte
+sich um leichte Maschinen, und deswegen h„tte es ihnen eigentlich nicht
+weiter schwerfallen sollen, uns zu entkommen. Vermutlich hatten wir sie
+aber so sehr besch„digt, daб sie langsamer geworden waren - oder sie
+wuбten ganz genau, daб sie uns in einen Hinterhalt locken wЃrden.
+    Jedenfalls hatten wir zu ihnen aufgeschlossen und waren gerade dabei,
+ihnen den Rest zu geben, als die Husaren auftauchten. Der Commando und der
+Spider allein w„ren kein groбes Problem fЃr uns gewesen, aber eine ganze
+Lanze aus frischen Panthern und Dervishs war da schon etwas ganz anderes.
+    Bill Bochte und ich warnten den General davor, noch l„nger an Ort und
+Stelle zu bleiben, doch sie wollte vorher unbedingt noch den Commando
+erledigen. Und dann erwies sich ihr Zeus als viel zu langsam, um noch
+rechtzeitig wegzukommen. Wir wollen sie dort nicht zurЃcklassen, aber sie
+gab uns drei Mal den direkten Befehl, zuletzt in einer Lautst„rke, daб uns
+die Ohren klingelten.
+    Ich sehe sie immer noch vor mir, die Autokanone auf Dauerfeuer, ein
+Panther als rauchendes Wrack auf den Felsen vor ihr liegend, der andere
+als kopfloser Zuschauer daneben stehend. Die beiden Dervishs gaben
+allerdings nicht auf, sondern feuerten selbst dann noch eine Salve nach
+der anderen auf sie ab, nachdem sie schon l„ngst das Feuer eingestellt
+hatte.
+    Wir haben dann nicht mehr mit angesehen, wie sie fiel; zumindest
+dieser Schmerz ist uns erspart geblieben. Die Infanteristen, die ihren
+Zeus nach der Einnahme von Liao gefunden haben, berichteten, daб der
+Reaktor explodiert ist, noch bevor sie aussteigen konnte. Ich frage mich,
+ob sie es Ѓberhaupt erst versucht hat.
+    Wahrscheinlich sollte ich mich darЃber freuen, das die Vereinigten
+Sonnen Liao erobern konnten. FЃr die Mashals ist das sicherlich das
+wichtigste Ѓberhaupt. Ich hingegen wЃrde mit Freuden ein Dutzend
+capellanische Welten dafЃr hergeben, wenn ich meinen Kommandeur damit
+wieder lebendig machen k”nnte. Sie hat ihr Leben fЃr uns gegeben ... ein
+General, der fЃr drei einfache Rekruten gestorben ist.
+    Eine Befehlshaberin wie Mona Troy werden die Blue Star Irregulars
+kein zweites Mal bekommen.
+
+    - Aus einem Interview mit Tom Mangual, MechKrieger bei den 3. Blue
+Star Irregulars, Great Battles of Liao, Frederick Landers, New Avalon
+Military Press, 3031
+
+
+SITUATION: LIAO (DREYMAN-PASS), 2200 UHR LOKALZEIT, 4. SEPTEMBER 3028
+
+    Im 4. Nachfolgekrieg geh”rte der Planet Liao fЃr Hanse Davion zu den
+wichtigsten Kampfschaupl„tzen der ersten Invasionswelle. FЃr die
+Vereinigten Sonnen war er als potentieller Absprungpunkt fЃr ein weiteres
+Eindringen in den capellanischen Raum von einigem Nutzen, zugleich besaб
+er als alte Heimat der Familie Liao jedoch auch einen symbolischen Wert.
+    Beide Seiten setzten bei diesem Feldzug eine groбe Anzahl von Mechs
+ein. Der Planet wurde von der 1. Konf”derations-Reservekavallerie Liaos,
+Vincents Kommandos und Haus LuSann verteidigt. Zudem war es den Davion-
+Invasoren entgangen, daб das 2. Regiment (Pr„fektoratsgarde) der Capella-
+Husaren erst kЃrzlich wegen eines Man”vers auf Liao eingetroffen war. Um
+die Welt einzunehmen, hatte Prinz Davion die 33. Avalon-Husaren RKG und
+drei Regimenter der Blue Star Irregulars entsandt.
+    W„hrend Vincents Kommandos von den 1. Blue Star Irregulars auf dem
+SЃdkontinent gebunden wurden und Haus LuSann gemeinsam mit den Capella-
+Husaren die Verbotene Stadt beschЃtzte, wurde die Konf”derations-
+Reservekavallerie regelrecht herumgeschubst, zuerst von den Avalon-
+Husaren, und dann von der 3. BSI.
+    Als sie die Reservekavallerie verfolgten, um dieser Einheit den Rest
+zu geben, rannte das 3. BSI geradewegs in die Capella-Husaren hinein.
+General Mona Troy von den Blue Star Irregulars gelang es dabei, die Reste
+der Reservekavallerie-Lanze zu zerst”ren und dann den Dreyman-Pass solange
+zu blockieren, bis ihren unerfahrenen MechKriegern die Flucht vor den
+Husaren gelungen war.
+
+
+SPIELVORBEREITUNGEN
+
+    Legen sie die beiden Spielpl„ne in der im Grafikfile sz-karte.pcx
+gezeigte Weise aus.
+
+
+VERTEIDIGER
+    Verteidiger sind die Reste der Erkundungslanze, Alpha-Kompanie, 2.
+Bataillon, 1. Konf”derations-Reservekavallerie. Sie werden verst„rkt durch
+die Kampflanze der Charlie-Kompanie, 2. Bataillon, Pr„fektoratsgarde,
+Capella-Husaren.
+
+ErkundungsLanze (Reste)
+    Hank Groth (Mechpilot 5, BordschЃtze 4), COM-2D Commando
+    Jim Whitney (Mechpilot 4, BordschЃtze 4), SDR-5V Spider
+
+KampfLanze
+    Commander Ted Jacobs (Mechpilot 3, BordschЃtze 3), PNT-9R Panther
+    Lou Meyer (Mechpilot 4, BordschЃtze 4), PNT-9R Panther
+    Emmet Phillips (Mechpilot 5, Bo

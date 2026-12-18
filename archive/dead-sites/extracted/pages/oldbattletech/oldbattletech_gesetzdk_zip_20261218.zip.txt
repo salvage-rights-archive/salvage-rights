@@ -1,0 +1,211 @@
+SOURCE: https://oldbattletech.de/img/downloads/szenarien/gesetzdk.zip
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_gesetzdk_zip_20261218.zip
+TITLE: gesetzdk.zip (Old BattleTech scenario)
+
+ZIP archive with 35 entries:
+  GESETZDK.TXT (15176 bytes)
+  LIESMICH.DOC (29184 bytes)
+  LIESMICH.TXT (3898 bytes)
+  SZ-KARTE.PCX (80462 bytes)
+  VERT-01.PCX (195070 bytes)
+  VERT-02.PCX (203228 bytes)
+  VERT-03.PCX (195607 bytes)
+  VERT-04.PCX (200289 bytes)
+  VERT-05.PCX (194581 bytes)
+  VERT-06.PCX (200273 bytes)
+  VERT-07.PCX (199145 bytes)
+  VERT-08.PCX (194611 bytes)
+  VERT-09.PCX (200333 bytes)
+  VERT-10.PCX (201651 bytes)
+  VERT-11.PCX (259255 bytes)
+  ANGR-01.PCX (197952 bytes)
+  ANGR-02.PCX (191253 bytes)
+  ANGR-03.PCX (198752 bytes)
+  ANGR-04.PCX (191961 bytes)
+  ANGR-05.PCX (200713 bytes)
+  ANGR-06.PCX (198495 bytes)
+  ANGR-07.PCX (197569 bytes)
+  ANGR-08.PCX (200090 bytes)
+  ANGR-09.PCX (204492 bytes)
+  ANGR-10.PCX (206185 bytes)
+  ANGR-11.PCX (201650 bytes)
+  ANGR-12.PCX (193748 bytes)
+  ANGR-13.PCX (211853 bytes)
+  ANGR-14.PCX (198977 bytes)
+  ANGR-15.PCX (205020 bytes)
+  ANGR-16.PCX (198047 bytes)
+  ANGR-17.PCX (197972 bytes)
+  ANGR-18.PCX (204331 bytes)
+  ANGR-19.PCX (159299 bytes)
+  GESETZDK.DOC (24064 bytes)
+
+--- Preview: GESETZDK.TXT ---
+
+DAS GESETZ DES KRIEGES
+
+ISA-Befrager: Als Sternenbund-Truppen auf Jeronimo gelandet sind, haben
+Sie deren Batchall zurЃckgewiesen. Warum?
+Kotare: Sternenbund-Truppen? Suratbrut. Heuerlinge und Verr„ter.
+ISA-Befrager: Also haben Sie lieber Ihren gesamten Sternhaufen vergeudet?
+Kotare: Der Tod eines Kriegers in der Schlacht stellt niemals eine
+Vergeudung dar.
+ISA-Befrager: Selbst, nachdem man ihn im Stich gelassen hat? Der
+BefehlsTrin„rstern der Omega-Galaxis ist im Juli von Jeronimo geflohen.
+Kotare: Selektierung. Wir verfЃgten Ѓber zu geringe Ressourcen fЃr einen
+RЃckzug aller, also sind wir zurЃckgeblieben, um die Flucht der anderen zu
+decken.
+ISA-Befrager: Ein nobles Opfer, aber Sie haben immer noch nicht meine
+eigentliche Frage beantwortet: Warum haben Sie sich dem Batchall
+verweigert?
+Kotare: Sie geh”rten nicht zu den Clans. Sie beschmutzen unsere
+Traditionen und das Andenken des Sternenbundes.
+ISA-Befrager: Aber wie steht es mit der Ersten Wolfslegion?
+Kotare: (spuckt aus) Verr„ter. Wer mit der Einheit bricht-
+ISA-Befrager: Ersparen Sie mir den Sermon. Sie behaupten, daб sie das
+Andenken des Sternenbundes beschmutzen, aber halten die Clans selbst nicht
+auch den Sternenbund in Ehren? Warum haben Sie sich dann gegen den
+Sternenbund zur Wehr gesetzt?
+Kotare: Welchen Sternenbund? Euer sogenannter neuer Sternenbund ist eine
+einzige LЃge. Wir verehren den Sternenbund. Wir streben nach der
+Wiederkehr des wahren Sternenbundes.
+ISA-Befrager: Sie wollen also einen Bund, der von den Clans angefЃhrt
+wird, anstatt von der Inneren Sph„re?
+Kotare: Die M„chte der Inneren Sph„re haben den Sternenbund zerst”rt.
+ISA-Befrager: Diesen Verdienst sollten Sie wohl lieber Amaris dem
+Usurpator zurechnen.
+Kotare: Die Groбen H„user waren korrupt und haben sich gegenseitig
+bek„mpft. Sie haben den Sternenbund verraten.
+ISA-Befrager: Ich dachte immer, die Clans wЃrden an "das Recht des
+St„rkeren" glauben?
+Kotare: Die St„rksten werden obsiegen und die Schwachen werden untergehen.
+ISA-Befrager: Und was sagt uns das Ѓber die Nebelparder?
+    -Auszug aus der Niederschrift einer Befragung, Delinquent 1508:
+Sterncolonel Ralph Kotare.
+
+
+SITUATION
+Stormcast Plains, Jeronimo
+Nebelparder-Besatzungszone
+15. September 3059
+    Obwohl der gr”бte Teil der Parder-Streitkr„fte in der Besatzungszone
+bis Mitte August eliminiert worden war oder sich zurЃckgezogen hatte,
+waren noch vereinzelte Truppenansammlungen zurЃckgeblieben. Vier Welten
+befanden sich noch in den H„nden der Parder, deren Truppen dort entweder
+nicht f„hig oder nicht willens zur Flucht waren. Die heftigste Gegenwehr
+schlug den SBVS auf den Welten Albiero und Jeronimo entgegen, wo
+unerbittliche Clanoffiziere auf einem Kampf bis zum Tod bestanden. Auf
+Jeronimo traten vier Eliteverb„nde der SBVS gegen einen ClanSternhaufen
+der Garnisonsklasse an, und keine der beiden Seiten gab Pardon.
+
+
+SPIELVORBEREITUNGEN
+    Legen Sie die BattleTech-Spielpl„ne auf die in der Graphikdatei SZ-
+KARTE.PCX gezeigte Weise aus. Hierzu ben”tigen Sie die Spielpl„ne
+"Fluбtal" (River Valley) aus GEOTECH I, "HЃgellandschaft 1" (Rolling Hills
+#1) aus GEOTECH II, "Groбer See 2" (Large Lakes #2) und "Dichter Wald 2"
+(Heavy Forest #2) aus GEOTECH III, sowie den Spielplan "Open Terrain #1"
+aus GEOTECH IV und einen Standard-BattleTech-Spielplan aus der Grundbox
+oder GEOTECH I.
+
+ANGREIFER
+    Angreifer sind Teile der 1. Bataillons der 1. Kell Hounds (The Dragon
+Dogs) und der 1. Wolfslegion. Jeder Elementarstrahl besteht, so nicht
+anders vermerkt, aus fЃnf Elementaren mit leichten Lasern.
+
+BefehlsLanze des 1. Bataillons, 1. Kell Hounds
+    Major Christian Kell (Pilot 1, SchЃtze 1), Ryoken PRIME
+    Lieutenant Bernard Lamp (Pilot 3, SchЃtze 1), Puma PRIME
+    Lydia Desmoulins (Pilot 3, SchЃtze 2), TMP-3M Tempest
+    Rowland Gracian (Pilot 4, SchЃtze 3), Fenris PRIME
+
+FeuerunterstЃtzungsLanze, 1. Kell Hounds
+    Lieutenant Barbara Huss (Pilot 3, SchЃtze 3), CES-3R Caesar
+    Gerard Nabokov (Pilot 4, SchЃtze 2), PTR-4D Penetrator
+    Sergeant Helen Selden (Pilot 2, SchЃtze 1), ON1-K Orion
+    Kurt Rifkin (Pilot 3, SchЃtze 2), MAD-5D Marauder
+
+BefehlsStern, 1. Wolfslegion
+    Sterncolonel Evantha Fetladral (SchЃtze 2), Elementarstrahl 1
+    Sterncommander Anatole Kerensky (Pilot 1, SchЃtze 2), Mad Cat PRIME
+    MechKrieger Clifford (Pilot 2, SchЃtze 2), Thor D
+    MechKrieger Golm (Pilot 1, SchЃtze 2), Loki PRIME
+    MechKrieger Hollif (Pilot 3, SchЃtze 1), Fenris D
+    MechKrieger Edora (Pilot2, SchЃtze2), Daishi PRIME
+    Strahlcommander Adri (SchЃtze 2), Elementarstrahl 2
+
+AngriffsStern, Trin„rstern Alpha, 1. Wolfslegion
+    Sterncommander Cosmo Carns (Pilot 3, SchЃtze 2), Man 'O War C
+    MechKrieger Mhong (Pilot 3, SchЃtze2), Black Hawk PRIME
+    MechKrieger Llewellyn (Pilot 3, SchЃtze 2), Ryoken PRIME
+    MechKrieger Iona (Pilot 1, SchЃtze 1), Vulture B
+    MechKrieger Piero (Pilot 2, SchЃtze 2), Mad Cat PRIME
+    Strahlcommander Jana (SchЃtze 2), Elementarstrahl 1
+    Strahlcommander Arlee Shaw (SchЃtze 2), Elementarstrahl 2
+
+Aufstellung
+    Die beiden Lanzen der Kell Hounds betreten die Karte in der
+Bewegungsphase von Spielrunde 1 Ѓber die SЃdseite. Die Truppen der
+Wolfslegion kommen in der Bewegungsphase von Runde 4 Ѓber die ”stliche
+Kartenseite ins Spiel.
+
+
+VERTEIDIGER
+    Verteidiger ist der BefehlsTrin„rstern des 10. Parder-Verbandes.
+Jeder Elementarstrahl besteht, so nicht anders angegeben, aus fЃnf
+Elementaren mit leichten Lasern.
+
+BefehlsBin„rstern Alpha
+    Sterncolonel Ralph Kotare (Pilot 2, SchЃtze 1), Shadow Cat A
+    Sterncaptain Sia (Pilot 3, SchЃtze 4), Goshawk
+    MechKrieger Anura (Pilot 4, SchЃtze 2), Hunchback IIC
+    MechKrieger Bevan (Pilot 3, SchЃtze 2), Rifleman IIC
+    MechKrieger Lea (Pilot 4, SchЃtze 3), Galahad
+    Strahlcommander Mari Nevversan (SchЃtze 1), Elementarstrahl 1
+    Strahlcommander James (SchЃtze 2), Elementarstrahl 2
+    Strahlcommander Colum (SchЃtze 2), Elementarstrahl 3 (Flammer)
+    Strahlcommander Lytton (SchЃtze 2), Elementarstrahl 4
+    Strahlcommander Nicholas (SchЃtze 3), Elementarstrahl 5
+
+KampfBin„rstern Alpha
+    Sterncommander Saran (Pilot 4, SchЃtze 2), Dragonfly PRIME
+    MechKrieger Francois (Pilot 4, SchЃtze 4), Mad Cat C
+    MechKrieger Ihara (Pilot 2, SchЃtze 2), Galahad
+    MechKrieger Miguel (Pilot 3, SchЃtze 4), Vulture A
+    MechKrieger Ezra (Pilot 4, SchЃtze 3), Loki PRIME
+    Strahlcommander Nadine (SchЃtze 2), Elementarstrahl 1
+(Maschinengewehre)
+    Strahlcommander William (SchЃtze 2), Elementarstrahl 2
+(Maschinengewehre)
+    Strahlcommander Hector (SchЃtze 3), Elementarstrahl 3
+    Strahlcommander Soren (SchЃtze 3), Elementarstrahl 4
+    Strahlcommander Maynard (SchЃtze 3), Elementarstrahl 5
+(Maschinengewehre)
+
+Aufstellung
+    Der verteidigende Spieler plaziert seinen Einheiten zuerst. Er darf
+seine Truppen dabei an beliebigen Stellen auf den Spielpl„nen "Groбer See"
+und "HЃgellandschaft" aufstellen.
+
+
+SIEGESBEDINGUNGEN
+    Das Szenario endet, sobald eine der beiden Parteien zerst”rt ist oder
+zum vollst„ndigen RЃckzug gezwungen wurde. Sobald dies eingetreten ist,
+werden die Siegespunkte zusammengez„hlt und mit der Tabelle "Ausmaб des
+Sieges" verglichen.
+
+Aktion                                           Siegespunkte
+Pro zerst”rtem Mech der IS/des Clans Wolf                   10
+Pro zerst”rtem Elementarstrahl des Clans Wolf                5
+Pro zum RЃckzug gezwungenem Mech der IS/des Clans Wolf        8
+Pro zum RЃckzug gezwungenem Elementarstrahl des Clans Wolf     3
+Pro zerst”rtem Mech der Parder                            -5
+Pro zerst”rtem Elementarstrahl der Parder                   -3
+
+--------------------------------------------------------------------------
+
+                            Ausmaб des Sieges
+
+        151 oder mehr     љberw„ltigender Sieg der Clans
+        101 bis 150       Eindeutiger Sieg der Clans
+        

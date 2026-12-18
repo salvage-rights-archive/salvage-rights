@@ -1,0 +1,2253 @@
+SOURCE: https://mechstrategen.de/wp-content/uploads/2025/08/BT_AS_damian.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/mechstrategen/mechstrategen_bt_as_damian_pdf_20261218.pdf
+TITLE: Battle for Damian - Kampagnenheft (MechStrategen)
+
+Clan Ghost Bear vs. die Elite der Freien Republik
+
+                                                       1
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+�nderungshistorie
+
+Version Datum      �nderung
+
+1.0 22.08.2025 Initialversion
+
+                                                       2
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+Inhaltsverzeichnis
+
+1. Danksagung ....................................................................................................... 5
+2. Einleitung ........................................................................................................... 6
+
+       Die Rahmenhandlung: Operation "Der Kampf um Damian" ............................... 6
+       Warum diese Kampagne perfekt f�r Einsteiger ist ............................................. 9
+       Highlights der Kampagne: .................................................................................. 9
+       F�r wen eignet sich ,,Kampf um Damian"? ......................................................... 9
+3. Kampagnenregeln.............................................................................................11
+       Einheitenauswahl ..............................................................................................11
+       Kampagnenregel ............................................................................................... 11
+       Kartengr��e ..................................................................................................... 14
+       Missionen ......................................................................................................... 14
+       Unentschieden - Taktischer Sieg ..................................................................... 14
+       Dauer einer Mission ......................................................................................... 15
+       Einheitenaufstellung ......................................................................................... 15
+       Spielfl�chengestaltung ..................................................................................... 15
+4. Kampagnenbaum ............................................................................................. 16
+5. Regelanpassungen & optionale Regeln ........................................................... 17
+       Missionssonderregeln ...................................................................................... 18
+6. Missionsbeschreibungen.................................................................................. 22
+       Mission: Hinterhalt............................................................................................ 22
+       Mission: Verteidigung ....................................................................................... 24
+       Mission: Nachschub zerst�ren ......................................................................... 26
+       Mission: Angriff (1)............................................................................................ 29
+       Mission: Aufkl�rung .......................................................................................... 31
+       Mission: Angriff (2)............................................................................................ 34
+       Mission: Eroberung .......................................................................................... 38
+       Mission: Bergung (Capture the Flag) ............................................................... 40
+       Mission: Durchbruch ........................................................................................ 42
+       Mission: Zerst�rung.......................................................................................... 44
+7. Stichwortverzeichnis und Bildquellen ............................................................... 47
+8. Impressum ....................................................................................................... 47
+
+                                                        3
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+9. Anhang: Layouttypen ....................................................................................... 48
+10. Anhang: Quick Sheets ................................................................................... 54
+
+                                                       4
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+1. Danksagung
+
+Ein herzliches Dankesch�n an die Strategiespielefreunde Bad Emstal e.V. f�r ihre
+Unterst�tzung (insb. der Bilder) und Inspiration bei der Erstellung dieser
+Kampagnenbeschreibung.
+Ein weiteres Dankesch�n geht an die Mitglieder des Discord-Servers "BattleTech
+DE", die in zahllosen Diskussionen mit ihrer Expertise, ihren kreativen Vorschl�gen
+und ihrer Begeisterung entscheidend zum Gelingen beigetragen haben.
+Eure Unterst�tzung zeigt, wie stark die Battletech-Community zusammenh�lt und
+miteinander w�chst. Danke, dass ihr Teil dieses Projekts wart und es mit Leben
+gef�llt habt!
+Gru�
+S�ren Spieckermann
+
+                                                        5
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+2. Einleitung
+
+Kampf um Damian - Kampagnen-Szenario f�r Battletech Alpha Strike
+
+Ein Einsteiger-Abenteuer in der �ra der Claninvasion
+
+Ihr seid Battletech-Fans und m�chtet den Sprung von klassischen Einzelgefechten zu
+einer spannenden Kampagne wagen? Dann ist das Szenario ,,Kampf um Damian"
+genau das Richtige f�r euch! Dieses speziell f�r Einsteiger entwickelte
+Kampagnenszenario f�r Battletech Alpha Strike f�hrt euch in die erbarmungslosen
+Konflikte der Clan Invasion - eine Zeit, in der Intrigen, strategische Man�ver und
+explosive Gefechte an der Tagesordnung waren.
+
+Die Rahmenhandlung: Operation "Der Kampf um Damian"
+
+Das Jahr 3052. Der Clan-Invasionskrieg tobt, und die Clans treiben ihren
+unaufhaltsamen Vormarsch in die Innere Sph�re weiter voran. Nach den j�ngsten
+Schlachten um Tukayyid, bei denen die Clans empfindliche Verluste erlitten, ist die
+Freie Republik Rasalhaag geschw�cht, aber nicht gebrochen. Einer der am st�rksten
+umk�mpften Planeten in diesem Konflikt ist Damian, eine ressourcenreiche Welt nahe
+der Grenze zu den von Clan Ghost Bear kontrollierten Gebieten. Vom Clan
+Geisterb�ren 3050 erobert, zeigt sich aber noch immer Widerstand auf dem Planeten.
+
+Damian, einst eine friedliche Kolonialwelt mit einer Mischung aus landwirtschaftlichen
+und industriellen Siedlungen, ist strategisch von unsch�tzbarem Wert. Seine Minen
+liefern das seltene Metall Boranit, das f�r die Herstellung moderner Waffen- und
+Mechtechnologie unverzichtbar ist. Clan Ghost Bear, auf der Suche nach Ehre und
+Expansion, richtet seine Aufmerksamkeit auf diese lebenswichtige Welt - und die
+Krallen des B�ren sind bereit, zuzuschlagen.
+
+Das Ziel der Geisterb�ren
+
+Clan Ghost Bear hat sich nach Tukayyid neuformiert und setzt auf einen
+Pr�zisionsschlag, um Damian nun endg�ltig zu erobern und als Versorgungsbasis f�r
+zuk�nftige Invasionen zu nutzen. Der Gro�er Rat der Clans hat die vollst�ndige
+Eroberung des Planeten als Schl�sselpriorit�t eingestuft, um die Nachschubwege zu
+sichern und die Pr�senz der Freien Republik Rasalhaag weiter zu schw�chen. Die
+Invasion im Jahr 3050 hatte die Welt nur unvollst�ndig erobert.
+
+Star Colonel Torin Tseng, ein aufstrebender Kommandeur der Geisterb�ren, f�hrt die
+Invasionsstreitmacht an. Torin ist bekannt f�r seine taktische Brillanz und seinen Fokus
+auf Disziplin, der perfekt zum Ethos des Clans passt. Er sieht Damian nicht nur als ein
+strategisches Ziel, sondern auch als eine Gelegenheit, die Ehre des Clans nach den
+R�ckschl�gen auf Tukayyid wiederherzustellen.
+
+                                                        6
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+Der Planet Damian
+Damian ist eine kalte, raue Welt, deren dichte W�lder, gefrorene Seen und schroffe
+Bergketten jede milit�rische Operation zu einer Herausforderung machen. Die
+Hauptstadt Gr�fjell, ein befestigtes Industriezentrum, liegt in einem Tal, das von
+schneebedeckten Bergen umgeben ist. Dort hat die Freie Republik eine ihrer
+wertvollsten Einheiten stationiert: die 3. Husaren-Kompanie.
+
+Die Husaren sind f�r ihren Widerstandswillen und ihre F�higkeit bekannt, selbst
+�berw�ltigende Gegner in die Knie zu zwingen. Mit erfahrenen Mech-Piloten und
+modernsten Maschinen repr�sentieren sie die Hoffnung der Republik gegen die
+scheinbar unaufhaltsamen Clans.
+
+Die Schlacht um Damian
+Am Morgen des 15. November 3052 f�llt der Clan Ghost Bear aus dem Orbit �ber
+Damian herab. Ihre DropShips landen in perfekter Formation und setzen OmniMechs
+wie den Mad Dog (Vulture), Dire Wolf (Daishi) und Timber Wolf (Mad Cat) ab. Innerhalb
+von Stunden sichern sich die Clas mehrere Au�enposten. Doch die Geisterb�ren
+untersch�tzen die Entschlossenheit der 3. Husaren-Kompanie.
+
+Die Geisterb�ren sind �berzeugt, dass sie Damian in einem Blitzangriff vollst�ndig
+einnehmen k�nnen. Die Invasion im Jahr 3050 hatte nur �rtlich begrenzten Erfolg. Star
+Colonel Torin Tseng f�hrt seine Elite-Truppen pers�nlich an und fordert die Husaren-
+Kommandeure zu einem formellen Trial of Possession (Besitzpr�fung) heraus. Doch
+Major Helga Kaarina von den Husaren lehnt die Herausforderung ab und erkl�rt, dass
+Damian nicht durch Ehre, sondern durch Blut verteidigt werden wird.
+
+Die Geisterb�ren sind gezwungen, Damian im offenen Kampf zu erobern. Was als
+einfacher Blitzkrieg geplant war, entwickelt sich zu einem blutigen Stellungskrieg, der
+die taktischen und technischen F�higkeiten beider Seiten auf die Probe stellt.
+
+Die Strategie der Verteidiger
+Die Husaren setzen auf Guerillataktiken und nutzen die nat�rliche Umgebung Damians
+zu ihrem Vorteil. In den engen T�lern und W�ldern des Planeten legen sie Hinterhalte,
+um die Clans zu verlangsamen. Ihre Griffin-, Shadow Hawk- und Catapult-Mechs sind
+f�r ihre Umgebung optimiert und ideal f�r hit-and-run-Angriffe.
+
+                                                        7
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+Major Helga Kaarina f�hrt ihre Truppen mit beispielloser K�hnheit. Sie wei�, dass
+Verst�rkungen aus dem nahegelegenen System Jarett auf dem Weg sind, aber die
+Husaren m�ssen mindestens eine Woche durchhalten, um die Ankunft der 3.
+Rasalhaager Garde zu erm�glichen. Jede Stunde, die sie gewinnen, bedeutet
+Hoffnung f�r Damian.
+
+Der Konter der Geisterb�ren
+
+Die Geisterb�ren setzen auf ihre technische �berlegenheit und Disziplin. OmniMechs
+wie der Kodiak, das Markenzeichen des Clans, f�hren brutale Angriffe durch und
+rei�en L�cher in die Verteidigungslinien der Husaren. Doch die magnetischen St�rme
+Damians und die unvorhersehbare Geografie des Planeten erschweren selbst den
+Geisterb�ren den Vormarsch.
+
+Star Colonel Torin Tseng erkennt, dass er die Initiative zur�ckgewinnen muss, bevor
+die Rasalhaager Verst�rkung eintrifft. In einer waghalsigen Aktion befiehlt er einen
+direkten Angriff auf Gr�fjell, ungeachtet der Verluste. Torin selbst steuert seinen
+personalisierten Dire Wolf und f�hrt den Angriff an.
+
+Der Wendepunkt
+
+Am siebten Tag des Konflikts eskaliert die Schlacht um Gr�fjell. Die Geisterb�ren
+r�cken mit voller St�rke vor, doch die Husaren haben einen letzten Plan. Major Kaarina
+f�hrt einen �berraschungsangriff auf die Nachschublinien der Clans, w�hrend die
+Verteidiger der Stadt verzweifelt die Hauptangriffe abwehren. Es gelingt den Husaren,
+Torins Kommandoeinheit schwer zu besch�digen, doch die Verluste auf beiden Seiten
+sind verheerend.
+
+In einem letzten Duell stehen sich Torin Tseng und Helga Kaarina gegen�ber. Ihr
+Warhammer tritt gegen seinen Dire Wolf an, w�hrend um sie herum die Schlacht tobt.
+Beide Krieger k�mpfen mit allem, was sie haben, doch schlie�lich gelingt es Kaarina,
+Torins Mech zu zerst�ren. Der Star Colonel �berlebt schwer verletzt, doch der Verlust
+seines Mechs zwingt die Geisterb�ren zum R�ckzug.
+
+Nachspiel
+
+Die Schlacht um Damian ist ein pyrrhischer Sieg f�r die Freie Republik Rasalhaag. Die
+3. Husaren-Kompanie hat schwere Verluste erlitten, doch sie hat den Planeten
+gehalten und den Vormarsch von Clan Ghost Bear gestoppt.
+
+                                                       8
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+F�r die Geisterb�ren ist der R�ckzug eine bittere Niederlage, die an ihrem Stolz nagt.
+Doch sie schw�ren, eines Tages zur�ckzukehren, um Damian unter ihre Kontrolle zu
+bringen. F�r die Bev�lkerung von Damian wird der Name "W�lfe von Rasalhaag"
+jedoch zu einem Symbol des Widerstands und der Hoffnung.
+
+Warum diese Kampagne perfekt f�r Einsteiger ist
+
+,,Kampf um Damian" wurde speziell entwickelt, um neue Spieler an Kampagnen im
+Battletech-Universum heranzuf�hren. Dabei geht es nicht nur um
+zusammenh�ngende Gefechte, sondern auch um die spannende Dynamik
+strategischer Entscheidungen und sich entwickelnden Handlungsstr�ngen. Im
+Gegensatz zu den beiden anderen Kampagnen ,,Die Schlacht um Brixtania" und
+,,Broken sword" wurden die Kampagnenelemente noch st�rker ausgebaut.
+
+Highlights der Kampagne:
+
+Zusammenh�ngende Missionen: Statt isolierter Gefechte erleben die Spieler eine
+fortlaufende Handlung, in der ihre Siege und Niederlagen den Verlauf der Kampagne
+beeinflussen.
+
+Einfache Regeln f�r den Einstieg: Die Kampagne nutzt die Alpha Strike-Regeln, die
+schnelle und dynamische Spiele erm�glichen.
+
+Fraktionen im Fokus: Die Spieler schl�pfen in die Rollen der Clans oder Verteidigern
+der freien Republik - mit jeweils einzigartigen Zielen, Herausforderungen und
+Strategien.
+
+Taktische Tiefe: Jede Mission bringt einzigartige Herausforderungen mit sich und
+verlangt von den Spielern, sich auf wechselnde Bedingungen einzustellen. Planung,
+Risikobereitschaft und kluge Ressourcennutzung sind der Schl�ssel zum Erfolg.
+
+F�r wen eignet sich ,,Kampf um Damian"?
+
+Einsteiger: Wer Battletech bisher nur aus Einzelgefechten kennt, wird hier erstmals die
+Faszination zusammenh�ngender Kampagnen erleben.
+
+Erfahrene Spieler: Auch Veteranen, die neue Spieler an das Universum heranf�hren
+m�chten, finden in dieser Kampagne die perfekte Balance aus Zug�nglichkeit und
+taktischer Tiefe. Die Spieler k�nnen die Kampagne auch um weitere Regeln
+selbstst�ndig erweitern.
+
+Gruppen mit begrenzter Zeit: Dank der modularen Struktur der Kampagne k�nnen
+Missionen flexibel gespielt werden - ob in einer gro�en Sitzung oder verteilt auf
+mehrere Abende.
+
+Die Schlacht beginnt: Wirst du den Planeten retten oder ist dieser dem
+Untergang geweiht?
+
+                                                       9
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+Diese Kampagne ist f�r BattleTech Alpha Strike Quick Rules gedacht. Erg�nzt um
+einige Optionale Regelungen aus der Commander`s Edition Version 7 und
+Kampagnenregeln.
+
+Es steht jeder Spielgruppe frei von diesen Regeln abzuweichen und z.B. nach den
+erweiterten Regeln der Commander`s Edition zu spielen. Die Kampagne ist nicht als
+Turnierkampagne aufgebaut, sondern soll Spielern die M�glichkeit geben ein paar
+interessante Runden Battletech Alpha Strike zu spielen.
+
+Die Kampagne ist bewusst einfach gehalten. Die Kampagnenelemente sind etwas
+st�rker ausgebaut als bei der ersten Kampagne ,,Schlacht um Brixtania" und ,,Broken
+Sword". So k�nnen z.B. in einer Mission zerst�rte Einheiten nicht direkt in der n�chsten
+Mission erneut eingesetzt werden bzw. m�ssen repariert werden.
+
+Die Kampagnen eigenen sich f�r das Spielen mit reine Battlemecheinheiten wie auch
+f�r gemischte Einheiten (Battlemechs plus Fahrzeuge, VTOLs und Infanterie).
+
+Die Kampagne ist zeitlich in der Clan Invasion (3050 - 3061) angesiedelt.
+
+Die Spieler haben die M�glichkeit als Clan Geisterb�ren oder Einheiten der freien
+Republik anzutreten. Wobei es auf eine korrekte Farbgestaltung der Einheiten nicht
+ankommt.
+
+Wenn jemand z.B. seine Einheiten in Davion-Farben bemalt hat, kann er diese
+nat�rlich nutzen.
+
+                                                       10
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+3. Kampagnenregeln
+
+Einheitenauswahl
+
+Die Kampagne beinhaltet unterschiedliche Missionsarten. In jeder Mission k�nnen
+Einheiten bis zu einem bestimmten PV-Gesamtwert in die Schlacht gef�hrt werden.
+
+Vor jeder Mission w�hlt jeder Spieler aus seinem Einheitenpool die Einheiten, welche
+er in dieser Mission nutzen will. Dabei darf das Missionslimit (PV-Gesamtwert) f�r die
+Seite des Spielers nicht �berschritten werden. Es steht einem Spieler frei auch weniger
+als in der Mission angegebenen PV zu nutzen.
+
+Es wird empfohlen je Spieler einen Einheitenpool mit einem PV-Gesamtwert von 500
+PV zu nutzen. Z.B. eine oder zwei ,,erweiterte Kompanien". (12 -16 Battlemechs plus
+Fahrzeuge/Infanterie je Kompanie).
+
+Die Kampagne ist zeitlich in der Clan Invasions-�ra (3050 - 3062) angesiedelt, was
+bei der Einheitenauswahl f�r den Einheitenpool ber�cksichtigt werden sollte.
+Hilfestellung bietet dazu die ,,Master Unit List" (http://masterunitlist.info/).
+
+Die jeweiligen Spieler sollten nur solche Einheiten ins Feld f�hren, welche in ihrer Zeit
+verf�gbar sind, und zu ihrer Fraktion passen.
+
+Nach Absprache der Spieler kann aber auch jede anderen Zeitperiode gespielt
+werden. Oder man w�hlt die Einheiten frei, und orientiert sich nur an den PV-Werten.
+
+Alle Einheiten haben in der Standardregel den Skill-Wert 4 und starten unbesch�digt
+in die erste Mission.
+
+Kampagnenregel
+
+Allgemein
+
+    � Alle Einheiten unterliegen generell der Regel ,,Forced Withdrawal". Au�er es in der
+         Missionsbeschreibung anders definiert.
+
+    � Alle Piloten starten in die erste Mission der Kampagne mit einem maximalen Skillwert
+         von 4.
+
+    � Innerhalb einer Mission kann max. eine Einheit mit dem Skill von 1 und zwei Einheiten
+         mit dem Skill von 2 eingesetzt werden. Alle anderen Einheiten m�ssen einen Skillwert
+         von 3 oder mehr (schlechter) haben
+
+    � Jeder Spieler startet mit sechs (6) Reparaturkits in die Kampagne. Reparaturkits k�nne
+         am Ende jeder Mission dazu genutzt werden zerst�rte Einheiten so zu reparieren, damit
+         diese in der n�chsten Mission einsatzbereit sind.
+
+Wetter
+
+Vor jeder Mission, aber nach Bekanntgabe der Aufstellung der Einheiten f�r die
+Mission durch die Spieler, werden die Umweltbedingungen (Wetter/Tageszeit) f�r die
+Mission ausgew�rfelt. Diese Umweltbedingungen haben Einfluss auf die max. Line of
+
+                                                       11
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+Sight (LOS) welche m�glich ist. Zu Einheiten, welche weiter entfernt sind, ist die LOS
+generell blockiert. Es werden zwei W6 W�rfel f�r die Umweltbedingungen geworfen.
+
+W�rfelwert        Auswirkung
+2 oder 3          Pechschwarze Nacht mit Gewittersturm. LOS max. 6 Zoll -
+                  Nur short range Angriffe oder indirektes Feuer m�glich
+4 oder 5          Nacht, Schneesturm. LOS max. 16 Zoll
+5 oder 6          Nebel. LOS max. 24 Zoll
+7 oder 8          D�mmerung, Morgengrauen, Regen (sintflutartig): LOS max.
+                  30 Zoll
+8 oder 9          Regen, Schneeschauer: LOS max. 42 Zoll
+>9                Normales Tageslicht LOS max. 120 Zoll
+
+Es wird empfohlen das immer der Spieler die Umweltbedingungen ausw�rfelt, welcher
+die vorherige Mission verloren hatte.
+
+Optionale Regel:
+
+Auswirkungen auf den Trefferwurf (ATTACK MODIFIERS) haben die
+Umweltbedingungen nicht. Optional k�nnen folgende Treffermodifikatoren verwendet
+werden:
+
+W�rfelwert                            Zus�tzlicher Attack modifier
+Pechschwarze Nacht mit Gewittersturm  +2
+Nacht, Schneesturm                    +1
+Nebel                                 +1
+D�mmerung, Morgengrauen, Regen        +1
+(sintflutartig)
+Regen, Schneeschauer                  +0
+Normales Tageslicht                   +0
+
+�berleben von Einheiten und Erfahrung
+
+    � Alle Einheiten, welche in einer Mission zerst�rt werden, m�ssen ein ,,�berlebenswurf"
+         f�r den Piloten absolvieren. Mit einem W6 wird gew�rfelt.
+             o Bei dem Wert 1 (eins) ist der (Mech)Pilot t�dlich verwundet worden. Die Einheit
+                  hat im n�chsten Einsatz (siehe Reparatur von Einheiten) wieder den Skill von
+                  4 (oder den aktuellen Wert, wenn die Einheit einen Skillwert von >4 hatten, als
+                  diese zerst�rt wurde).
+             o Bei einem Wert von 6 (sechs) wurde der Pilot verwundet. In der n�chsten
+                  Mission, in der die Einheit zum Einsatz kommt, muss ein Ersatzpilot mit dem
+                  Skill 4 die Einheit steuern (oder mit dem aktuellen Wert, wenn die Einheit einen
+                  Skillwert von >4 hatte). Erst in der �bern�chsten Mission hat die Einheit wieder
+                  ihren urspr�nglichen Piloten mit dessen Skillwert.
+             o Bei einem W�rfelwert von 2 bis 5 gibt es keine Auswirkungen auf den Piloten.
+                  Er konnte sich erfolgreich aus der zerst�rten Einheit retten.
+
+                                                       12
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt                     Version 1.0
+
+� Am Ende einer Mission k�nnen Einheiten, welche nicht zerst�rt wurden, an Erfahrung
+
+gewinnen. Jede Einheit, welche nicht zerst�rt wurde, und die mindestens eine
+
+gegnerische Einheit in der Mission zerst�rt hat, f�hrt einen ,,Erfahrungswurf" mit zwei
+
+W6 W�rfeln aus.
+
+Dabei gelten folgende Regeln:
+
+W�rfelwert Auswirkung
+
+3 bis 11         Skill Level bleibt konstant (kein Erfahrungsgewinn)
+
+2 oder 12        Skill Level der Einheit erh�ht sich ab der n�chsten Mission
+
+                 um +1
+
+Es k�nnen max. zwei Einheiten je Spieler und Mission eine Skill-Level Erh�hung
+
+erringen. Der jeweilige Spieler muss entscheiden in welcher Einheitenreihenfolge er die
+
+Erfahrungsw�rfe durchf�hrt. Sobald zwei Einheiten eines Spielers eine
+
+Skillwerterh�hung errungen haben, sind die Erfahrungsw�rfe f�r diesen Spieler
+
+beendet.
+
+Beispiel: Ein ARC-6R (Archer), LCT-1V (Locust), STK-3H (Stalker) und ein WHM-
+
+6D (Warhammer) hatten von Spieler A �berlebt und min. einen Gegner zerst�rt. F�r
+
+alle diese Einheiten macht er nun einen Erfahrungswurf. Er legt folgende Reihenfolge
+
+fest:
+
+� Gew�hlte Reihenfolge: ARC, STK, WHM und dann LCT
+
+          o F�r den ARC w�rfelt er eine 2. Diese Einheit erh�lt +1 Skillwertung
+
+          o F�r den STK w�rfelt er eine 7. Diese Einheit erh�lt keine Erfahrung
+
+          o F�r den WHM w�rfelt er eine 12. Diese Einheit erh�lt +1 Skillwertung
+
+          o Damit hat er das Maximum von 2 Skillupgrades erreicht. F�r den LCT
+
+           kann er dadurch keinen Erfahrungswurf absolvieren.
+
+Hinweis: Durch die Skill-Wert Erh�hung �ndert sich nat�rlich auch der PV-Wert der
+Einheit. Dadurch kann es sein das im Kampagnenverlauf der Einheitenpool �ber die
+500PV Grenze kommt. Das ist zul�ssig. F�r eine einzelne Mission, und deren PV-Limit,
+ist der ge�nderte PV-Wert jedoch zu ber�cksichtigen.
+
+Reparatur von Einheiten
+
+    � Alle Einheiten, welche in einer Mission zerst�rt werden, k�nnen f�r die n�chste Mission
+         der Kampagne nicht genutzt werden (keine Feldreparatur m�glich). Nach einer Mission
+         ,,Pause" sind die Einheiten dann wieder einsatzbereit.
+
+    � Besch�digte Einheiten sind zu Beginn der n�chsten Mission wieder voll einsatzbereit.
+    � Alle Einheiten, welche in einer Mission durch eine Munitionsexplosion oder durch
+
+         Cockpittreffer zerst�rt werden (Kritische Treffer), k�nnen f�r die n�chste zwei Mission
+         der Kampagne nicht genutzt werden (keine Feldreparatur m�glich). Nach zwei
+         Missionen ,,Pause" sind die Einheiten wieder einsatzbereit.
+
+             o F�r Fahrzeuge bei den kritischen Treffern f�r ,,Munitionsexplosion" oder ,,Crew
+                  Killed".
+
+    � Eine zerst�rte Einheit kann durch das Verwenden eines ,,Reparaturkits" am Ende der
+         Mission sofort wieder f�r die n�chste Mission einsatzbereit gemacht werden. Die
+         Anzahl der noch verf�gbaren Reparaturkits des Spielers verringert sich dadurch um 1.
+         Wenn ein Spieler keine Reparaturkits mehr zur Verf�gung hat, entf�llt diese
+         Handlungsoption.
+
+                                                       13
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt               Version 1.0
+
+� Optionale Regel f�r besch�digte Einheiten: Einheiten, welche alle Panzerungspunkte
+
+und min. einen Strukturpunkt im Gefecht verloren haben (aber nicht zerst�rt wurden),
+
+absolvieren einen ,,Reparaturwurf" mit zwei D6 W�rfeln.
+
+Dabei gelten folgende Regeln:
+
+W�rfelwert Auswirkung
+
+2 bis 7  Alle Strukturpunkte und die H�lfte der Panzerung werden bis
+
+         zum Beginn der n�chsten Mission repariert. Wird die Einheit
+
+         nicht in der n�chsten Mission eingesetzt, dann erfolgt eine
+
+         komplette Reparatur.
+
+8 oder h�her Die Einheit wird komplett repariert und steht mit vollen
+
+         Struktur- und Panzerungspunkten in der n�chsten Mission
+
+         zur Verf�gung.
+
+Kartengr��e
+
+Die �bliche Kartengr��e f�r die Missionen betr�gt 44 x 34 Zoll (ca. 111 cm x 86cm).
+Dieses Ma� entspricht zwei nebeneinandergelegten Battletech Neopren-Karten (diese
+sind jeweils 34 x 22 Zoll gro�). Es kann aber auch auf anderen Kartengr��en gespielt
+werden. Die Layoutvorgaben in der jeweiligen Mission m�ssen dann entsprechend
+angepasst werden. Der Autor der Kampagne spielt bevorzugt auf 180cm x 120cm
+Spielfl�che.
+
+Missionen
+
+Die Kampagne ist in verschiedene Missionen aufgeteilt. In Abh�ngigkeit des Ausgangs
+einer Mission folgt man dem Kampagnenbaum zur n�chsten Mission.
+
+Vor Beginn jeder Mission (mit Ausnahme der ersten Mission) wird ein 1D6 Wurf (Ein
+sechsseitiger W�rfel) von dem Spieler durchgef�hrt, welche die vorangegangene
+Mission erfolgreich absolviert hatte (siehe dazu auch ,,Unentschieden - Taktischer
+Sieg"). Anhand des Resultats ergeben sich weitere Missionseigenschaften. Dieser
+,,Momentum"-Wurf soll simulieren das der in der vorangegangenen Mission
+erfolgreiche Spieler gerade im Vorteil ist und die ,,Kampagneninitiative" hat. Bei der
+ersten Mission der Kampagne entf�llt diese ,,Kampagneninitiativ"-Regel.
+
+Unentschieden - Taktischer Sieg
+
+Kann keiner der Spieler innerhalb der Missionsdauer seine Siegbedingung erreichen,
+dann gilt das Gefecht als unentschieden. Um dennoch einen ,,Sieger" (f�r den
+Kampagneninitiativwurf) zu ermitteln werden die PV-Werte der zerst�rten Einheiten je
+Spieler zusammengerechnet. Der Spieler welche mehr PV des Gegners zerst�rt hat
+ist der taktische Sieger der Mission. Haben beide Spieler gleich viel PV des Gegners
+zerst�rt, entscheidet ein Wurf 2D6 �ber den taktischen Sieger. Der Spieler mit dem
+h�heren W�rfelwert hat gewonnen. W�rfeln beide Spieler die gleiche Augenzahl, wird
+der Wurf wiederholt.
+
+                                                       14
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+Dauer einer Mission
+
+Sofern eine Mission nichts anderes angibt, geht eine Mission �ber max. 8 Runden.
+
+Einheitenaufstellung
+
+Der Spieler, welche den Initiativwurf der Runde 1 verloren hat, stellt zuerst seine erste
+Einheit. Es werden dann im Wechsel die weiteren Einheiten gestellt. (Standard-
+Aufstellungsregel von Alpha Strike)
+
+Spielfl�chengestaltung
+
+Im Alpha-Strike-Spiel wird die verf�gbare Spielfl�che in der Regel im Einvernehmen
+von beiden Spielern ausgew�hlt. Es ist aber auch m�glich zu w�rfeln, wer das
+Gel�nde aufbaut. Dazu wirft jeder Spieler zwei sechsseitige W�rfel (2D6). Der
+Spieler, der den niedrigeren Wert gew�rfelt hat, legt das Gel�nde auf das Spielfeld
+(Missionsregeln beachten!). Der Gewinner w�hlt aus, von welcher Seite aus er
+beginnt.
+
+In den Missionsbeschreibungen ist ein Layouttyp f�r die Spielfl�che angegeben. Es
+gibt folgende Layouttypen:
+
+    � Stadt
+    � Landschaft
+    � Urbanes Gel�nde
+
+F�r jeden Layouttyp sind Beispielbilder im Anhang vorhanden. Diese Beispielbilder
+dienen nur zur groben Orientierung und Veranschaulichung wie das Gel�nde
+beschaffen sein sollte.
+
+                            Abbildung 1: Battletech AlphaStrike Spielsituation. Bildquelle: Xinthius
+
+                                                       15
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+4. Kampagnenbaum                     Sieg Clan Geisterb�ren
+
+      Sieg Freie Republik Rasalhaag
+
+                      Verteidigung   Angriff (1)             Eroberung
+                                     Aufkl�rung
+Hinterhalt                            Angriff (2)            Bergung     Zerst�rung
+
+                       Nachschub
+                        zerst�ren
+
+                                                             Durchbruch
+
+                                                       16
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+5. Regelanpassungen & optionale Regeln
+
+Diese Regeln dienen dazu das die Kampagne z�gig und mit dem zur Geschichte
+passenden Rahmen gespielt werden kann. Nat�rlich kann davon abgewichen, oder
+weitere Regeln aus dem CM-Regelbuch hinzugezogen werden.
+
+Force Building (CM: Seite 110)
+
+Diese Regel ist optional: Bitte sprecht mit dem Gegner ab, ob Stern-
+/Lanzenformationssonderregeln verwendet werden.
+
+Multiple Attack Rolls (CM Seite 174,175)
+
+F�r jeden Schadenspunkt wird ein separater Wurf mit 2D6 durchgef�hrt.
+
+Special Command Abilities (CM-Seite 76 und folgende)
+
+Special Abilities der Einheiten k�nnen verwendet werden. Einige der Special Abilities
+ergeben aber nur Sinn, wenn auch weitere Optionale Regeln Anwendung finden. Z.B.
+LRM/SRM in Verwendung mit den Regeln f�r verschiedene Munitionsarten. Generell
+sinnvolle Special Abilities die verwendet werden sollten sind: CAR, CASE, CASEII,
+IF, FLK, REAR, HAT, OMNI, MEL, MEC, OVL, IT, TUR und ENE.
+
+Special Pilot Abilities, Special Command Abilities und Formations-Bonus Abilities
+finden jedoch keine Anwendung. Nach Absprache k�nnen diese aber genutzt
+werden.
+
+Forced Withdrawal (CM-Seite 126/127)
+
+Generell findet in jedem Gefecht die Forced Withdrawal Regelung f�r Einheiten des
+Clans Verwendung. Die Einheiten der Freien Republik k�mpfen um ihr �berleben
+und unterliegen nicht dieser Regelung.
+Es muss sich bei Forced Withdrawal jede Einheit mit max. Geschwindigkeit vom
+Spielfeld zur�ckziehen (die Einheit muss aber nicht Sprinten, kann aber wenn
+gew�nscht), wenn sie nur noch die H�lfte ihrer internen Strukturpunkte hat. Es wird
+bei der Ermittlung der verbleibenden halben internen Struktur abgerundet. Also ein
+Vulture Prime mit 3 Punkten interner Struktur muss sich erst zur�ckziehen, wenn er 2
+Punkte der internen Struktur verloren hat und nicht schon beim ersten verlorenen
+Punkt.
+
+Einheitenr�ckzug
+
+Erkennt ein Spieler das er nicht mehr Gewinnen kann, oder er will unn�tige Verluste
+vermeiden, dann kann dieser Spieler Einheiten zur�ckziehen. Dazu bewegt er die
+Einheit �ber eine beliebige Spielfeldkante des Spielfeldes und damit von der Karte.
+Eine Einheit, welche �ber diesen Weg das Spielfeld verlassen hat, kann nicht mehr
+innerhalb derselben Mission zur�ckkehren. Ein Verlassen der Karte, ohne die
+Mission aufgegeben zu haben (z.B: um eine Einheit vor der Zerst�rung zu bewahren)
+ist nicht zul�ssig (au�er Force Withdrawal Regelung), Wenn ein Spieler sich
+zur�ckzieht, muss er dies vor der Movementphase ank�ndigen. Ab diesem Zeitpunkt
+
+                                                       17
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+m�ssen alle seiner Einheiten sich gem�� den ,,Forced Withdrawal-Regeln vom
+Spielfeld zur�ckziehen.
+
+Einheiten, die auf diesem Weg zur�ckgezogen wurden, werden bzgl. der
+Siegbedingungen der Mission wie Einheiten gez�hlt, welche durch ,,Forced
+Withdrawal" zum R�ckzug gezwungen wurden.
+
+Skill-Wert (CM-Seite 29)
+
+Alle Einheiten haben zu Beginn der Kampagne einen Skillwert von 4 oder h�her.
+Nach Absprache kann von dieser Vorgabe abgewichen werden. Achtung: Durch
+�nderung des Skill-Werts einer Einheit �ndert sich auch der PV-Wert der Einheit!
+
+Einheiten k�nnen im Verlauf der Kampagne Skillwertverbesserungen (Erfahrung)
+gewinnen. (siehe Kapitel Kampagnenregeln)
+
+                      Abbildung 2: Battletech AlphaStrike Spielsituation. Bildquelle: Strategiespielfreunde Bad
+                      Emstal e.V.
+
+Missionssonderregeln
+
+In einigen der Missionen gibt es zus�tzliche Missionsregeln. Diese sind hier n�her
+erl�utert.
+Verteidigung (z.B. Landezonen oder Nachschublager)
+
+                                                       18
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+Befindet sich am Ende einer Runde min. eine Einheit eines Spielers innerhalb eines
+Gel�ndes (und keine weitere feindliche Einheit), dann gilt das Gel�nde als in diese
+Runde ,,gehalten". Ein Spieler gilt innerhalb des Gel�ndes, wenn die Base seiner
+Spielfigur min. zur H�lfte auf dem Gel�nde steht. Die Fl�che des Gel�ndes kann sich
+aus einem Objektive-Marker (z.B. ausgedruckter Kreis/Rechteck mit x Zoll
+Durchmesser/Kantenl�nge) oder aus dem verwendeten Gel�ndemodell selbst
+ergeben.
+
+Aufkl�rung (Geb�ude auskundschaften z.B., um einen Beobachtungsposten zu
+erkennen)
+
+Befindet sich am Ende einer Runde min. eine Einheit des Spielers, der
+auskundschaften will innerhalb einer 2 Zoll Entfernung zum Geb�ude, dann gilt das
+Geb�ude als ,,aufgekl�rt". Der andere Spieler gibt dann vor der n�chsten Runde
+bekannt, welche Art von Geb�ude es ist (z.B. ob es eine der Nachschubbasen ist
+oder nicht).
+
+Angriff (1) / Angriff (2)
+
+Geb�ude, welche ein Missionsziel darstellen (z.B. Nachschubgeb�ude), k�nnen
+zerst�rt werden. (alle anderen Geb�ude und Gel�ndestrukturen nach Absprache. Es
+kann dann nach den Regeln der Commander`s Edition gespielt werden, welche eine
+Zerst�rung von Geb�uden zul�sst). Jedes Geb�ude hat dazu einen Strukturwert (CF-
+Wert), der in der Mission beschrieben ist. Wird ein Geb�ude angegriffen wird nach
+denselben Regeln wie bei einem Angriff auf eine andere Einheit gespielt. Da sich das
+Geb�ude nicht bewegt gilt ein TMM f�r das Geb�ude von 0. Ist der Strukturwert
+durch Angriffe auf 0 oder weniger gesunken, gilt das Geb�ude als zerst�rt.
+
+Ein Geb�ude wird auch dann zerst�rt, wenn auf dem Geb�ude ein oder mehrere
+Einheiten platziert sind deren Gr��e (Size -Wert auf der Einheitenkarte)
+zusammengerechnet die Gewichtskapazit�t (Weight Capacity) des Geb�udes
+�berschreiten.
+
+z.B. Mittleres Geb�ude mit einer Gewichtskapazit�t von 4. Es stehen zwei
+Battlemechs auf dem Geb�ude am Ende der Bewegungsphase. Der eine Battlemech
+hat die Gr��e 3, der andere die Gr��e 2 (=Summe 5; Und das ist gr��er als der
+Gewichtskapazit�t (4) des Geb�udes).
+
+F�r Strukturwerte und Gewichtskapazit�ten kann die Alpha Strike Buildings Table
+herangezogen werden.
+
+                                                       19
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+Verst�rkung
+
+Eine bestimmte Anzahl an Battlemechs/Fahrzeugen stellen Verst�rkungskr�fte dar
+die auf dem Anmarsch sind. Diese Verst�rkung trifft erst nach einer gewissen Zeit
+ein. Die Zeit ist dabei in einem Verst�rkungs-Wert angegeben (z.B. 15). Am Ende
+jeder Runde w�rfelt der Spieler, welcher die Verst�rkung erwartet, 2D6 und zieht den
+gew�rfelten Wert von dem Verst�rkungs-Wert ab. F�llt der Verst�rkungs-Wert auf 0
+oder darunter, gilt die Verst�rkung als eingetroffen und kann in der folgenden Runde
+auf der Karte an der Aufstellungskante des Spielers platziert werden.
+
+Beispiel: Verst�rkungswert: 15
+
+    � Verst�rkungswurf nach Runde 1: 2D6 = 9  Rest-Verst�rkungswert 6 (15-9=6).
+         Verst�rkung ist noch nicht eingetroffen.
+
+    � Verst�rkungswurf nach Runde 2: 2D6 = 4  Rest-Verst�rkungswert 2 (6-4=2).
+         Verst�rkung ist noch nicht eingetroffen.
+
+    � Verst�rkungswurf nach Runde 3: 2D6 = 7  Rest-Verst�rkungswert -5 (2-7=-5).
+         Verst�rkung ist eingetroffen und betritt in Runde 4 die Spielfl�che.
+
+Bergung / Capture the Flag
+
+Bei einer Bergungsmission ,,Capture the Flag" muss ein Gegenstand von dem Gebiet
+des Gegners in das eigene Gebiet gebracht werden. Dazu muss eine Einheit zum
+Gegenstand laufen (direkter Basekontakt) und zum Ende der Runde dort stehen
+bleiben. Es darf kein Waffenangriff durch die Einheit in der Runde durchgef�hrt
+werden. Dann erst gilt der Gegenstand als aufgenommen. Anschlie�end muss diese
+Einheit zur�ck zur eigenen Aufstellungszone laufen. Erreicht diese die Zone gilt der
+Gegenstand als erfolgreich zur�ckgebracht. Wird die Einheit, welche den
+Gegenstand aufgenommen hat, auf dem R�ckweg zerst�rt, dann bleibt der
+Gegenstand an der Stelle liegen und kann von einer anderen Einheit aufgenommen
+werden.
+
+                                                       20
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+                                                       21
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt                  Version 1.0
+
+6. Missionsbeschreibungen
+
+Mission: Hinterhalt
+
+Hintergrundgeschichte:
+
+Die verteidigende 3. Husaren-Kompanie der Freien Republik hat eine Einheit des
+
+Clans aus der Stadt gelockt und greift diese nun in einem Zangen-Hinterhalt an.
+
+Dauer der Mission          Max. 8 Runden oder bis einer der Spieler seine
+
+                           Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite
+
+(ggf. Wert�nderung durch                    350 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative                         n/a
+
+(1D6 Wurf des Spielers
+
+der die vorherige Mission
+
+gewonnen hatte)
+
+Hinweise zur               Layouttyp: Landschaft
+
+Spielfl�chengestaltung     Das Gefecht findet innerhalb einer landschaftlich
+
+(Siehe dazu auch das       gepr�gten Gegend statt. D.h. Wald, H�gel, freie
+
+Kartenlayout)              Wiesen pr�gen die Spielfl�che. Es gibt aber auch
+
+                           kleinere Geb�udeansammlungen auf der Spielfl�che.
+
+                           Wichtig: Der Bereich der Mittellinie (10 Zoll links
+
+                           und rechts davon) stellt eine unbewachsene Ebene
+
+                           dar. Darin sind keine H�user oder W�lder/Berge
+
+                                            erlaubt
+
+Siegbedingungen Clan Min. 50% (gemessen am PV-Wert der Einheiten) der
+
+Geisterb�ren               eigenen Einheiten sind nicht zerst�ren oder nicht zum
+
+                           R�ckzug gezwungen.
+
+Siegbedingungen Freie Min. 50% (gemessen am PV-Wert der Einheiten) der
+
+Republik Rasalhaag         Clan Einheiten sind zerst�rt oder zum R�ckzug
+
+                                            gezwungen
+
+Einheitenaufstellung       Die Einheiten des Clans werden im Bereich +/- 5 Zoll
+
+Clan Geisterb�ren          um die Mittellinie aufgestellt.
+
+(Siehe dazu auch das       Die R�ckzugskante f�r Clan-Einheiten stellen die
+
+Kartenlayout)              beiden langen Kanten der Karte dar.
+
+Einheitenaufstellung       Die Freie Republik Rasalhaag Einheiten marschieren
+
+Freie Republik             �ber deren beiden Aufstellungskanten ein.
+
+Rasalhaag
+
+(Sieh dazu auch das
+
+Kartenlayout)
+
+                                                       22
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt                                        Version 1.0
+
+Kartenlayout ,,Hinterhalt"                                      Mittelkan
+                                                                   t e
+                                                    Min. 44 Zoll
+
+Min. 34 Zoll                                                Clan Geisterb�ren -   Freie Republik Rasalhaag -Aufstellungskante
+                                                                Aufstellungszone
+               Freie Republik Rasalhaag -Aufstellungskante
+
+                                                            max. 5 max. 5
+
+                                                            Zoll Zoll
+
+                                                       23
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt                                Version 1.0
+
+Mission: Verteidigung
+
+Hintergrundgeschichte:
+
+Die Clan Einheiten konnten den Hinterhalt �berstehen. Nun greift die Freie
+
+Republik eine Kommunikationsbasis des Clans an.
+
+Dauer der Mission            Max. 8 Runden oder bis einer der Spieler seine
+
+                                    Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite
+
+(ggf. Wert�nderung durch                         300 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative       W�rfel- Auswirkung
+
+(1D6 Wurf des Spielers    ergebnis
+
+der die vorherige Mission 1         Keine Auswirkungen
+
+gewonnen hatte)           2         +1 bei jedem Initiativwurf f�r
+
+                                    den Spieler des Clans in den
+
+                                    ersten beiden Runden
+
+                          3         Keine Auswirkungen
+
+                          4         +1 bei jedem Initiativwurf f�r
+
+                                    den Spieler des Clans in den
+
+                                    ersten vier Runden
+
+                          5         Keine Auswirkungen
+
+                          6         Der Spieler des Clans darf
+
+                                    +30 PV ins Feld f�hren (d.h.
+
+                                    320 PV-Gesamt)
+
+Hinweise zur                        Layouttyp: Landschaft
+
+Spielfl�chengestaltung       Das Gefecht findet innerhalb einer landschaftlich
+
+(Siehe dazu auch das         gepr�gten Gegend statt. D.h. Wald, H�gel, freie
+
+Kartenlayout)                Wiesen pr�gen die Spielfl�che. Es gibt aber auch
+
+                          kleinere Geb�udeansammlungen auf der Spielfl�che.
+
+                          Drei Kommunikationsgeb�ude werden im Bereich um 2
+
+                                    Zoll um die Mittellinie aufgestellt.
+
+                             Kommunikationsgeb�ude haben folgende
+
+                          Eigenschaften der Geb�ude (Mittleres Milit�rgeb�ude):
+
+                             CF-Wert (Strukturpunkte): 8 / Gewichtskapazit�t: 4
+
+Siegbedingungen Clan Min. zwei der drei Kommunikationsgeb�ude sind nicht
+
+Geisterb�ren                                     zerst�rt.
+
+Siegbedingungen Freie               Mindestens zwei Geb�ude der
+
+Republik Rasalhaag           Kommunikationseinrichtung wurden zerst�rt.
+
+Einheitenaufstellung      Die Einheiten des Clans werden in der Clan-H�lfte der
+
+Clan Geisterb�ren            Spielfl�che bis zur Mittellinie aufgestellt.
+
+(Siehe dazu auch das
+
+Kartenlayout)
+
+Einheitenaufstellung      Die Freie Republik Einheiten marschieren �ber deren
+
+Freie Republik                      Aufstellungskante ein.
+
+Rasalhaag
+
+(Sieh dazu auch das
+
+Kartenlayout)
+
+                                                       24
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt                                   Version 1.0
+                                                                 Kommunikationsgeb�ude
+Kartenlayout ,,Verteidigung"
+
+                                                   Min. 44 Zoll
+Min. 34 Zoll
+
+          Freie Republik-Aufstellungskante
+
+                                      Mittelkan
+                                          t e
+                                                           Clan Geisterb�ren -
+                                                               Aufstellungszone
+                                                                       Clan Geisterb�ren Kante
+
+max. 2  max. 2
+Zoll    Zoll
+
+                                                       25
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt                           Version 1.0
+
+Mission: Nachschub zerst�ren
+
+Hintergrundgeschichte:
+
+Die Clan Einheiten wurden im Hinterhalt vernichtend geschlagen. Die Freie
+
+Republik-Einheiten nutzen ihren Vorteil und greifen nun die Nachschubbasis des
+
+Clans an. Die Clans sind in Unterzahl, haben aber Verst�rkung angefordert.
+
+Dauer der Mission            Max. 8 Runden oder bis einer der Spieler seine
+
+                                    Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite
+
+(ggf. Wert�nderung durch                     250 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative       W�rfel- Auswirkung
+
+(1D6 Wurf des Spielers    ergebnis
+
+der die vorherige Mission 1         Keine Auswirkungen
+
+gewonnen hatte)           2         +1 bei jedem Initiativwurf
+
+                          3         Keine Auswirkungen
+
+                          4         +1 bei jedem Initiativwurf
+
+                          5         Keine Auswirkungen
+
+                          6         Der Spieler darf +50 PV ins
+
+                                    Feld f�hren (d.h. 300 PV-
+
+                                    Gesamt)
+
+Hinweise zur                        Layouttyp: Urbanes Gel�nde
+
+Spielfl�chengestaltung Das Gefecht findet innerhalb einer bewohnten Gegend
+
+(Siehe dazu auch das         statt. D.h. Wald, H�gel, freie Wiesen inkl. einiger
+
+Kartenlayout)                       Geb�ude pr�gen die Spielfl�che.
+
+                          Drei Nachschubgeb�ude werden im Bereich um 2 Zoll
+
+                                    um die Mittellinie aufgestellt.
+
+                          Die Geb�ude haben folgende Eigenschaften (Mittleres
+
+                             Milit�rgeb�ude): CF-Wert (Strukturpunkte): 8 /
+
+                                    Gewichtskapazit�t: 4
+
+Siegbedingungen Clan         Min. zwei der drei Nachschubgeb�ude sind nicht
+
+Geisterb�ren                                 zerst�rt.
+
+Siegbedingungen Freie Mindestens zwei Nachschubgeb�ude wurden zerst�rt.
+
+Republik Rasalhaag
+
+Einheitenaufstellung      Die Einheiten des Clans werden in der Clan-H�lfte der
+
+Clan Geisterb�ren                  Spielfl�che bis zur Mittellinie aufgestellt.
+
+(Siehe dazu auch das      Nur 100 PV (der m�glichen 250 PV) stehen in Runde 1
+
+Kartenlayout)                       zur Aufstellung bereit.
+
+                          Die restlichen 150 PV sind als Verst�rkung im
+
+                          Anmarsch. Siehe Missionssonderregel ,,Verst�rkung".
+
+                          Die Verst�rkung trifft nach einem Verst�rkungswert von
+
+                          18 ein.
+
+Einheitenaufstellung      Die Freie Republik Einheiten marschieren �ber deren
+
+Freie Republik                      Aufstellungskante ein.
+
+Rasalhaag
+
+(Sieh dazu auch das
+
+Kartenlayout)
+
+                                                       26
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt                                   Version 1.0
+                                                                 Nachschubgeb�ude
+Kartenlayout ,,Nachschub zerst�ren"
+
+                                                   Min. 44 Zoll
+Min. 34 Zoll
+
+          Freie Republik-Aufstellungskante
+
+                                      Mittelkan
+                                          t e
+                                                           Clan Geisterb�ren -
+                                                               Aufstellungszone
+                                                                       Clan Geisterb�ren Kante
+
+max. 2  max. 2
+Zoll    Zoll
+
+                                                       27
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+                                                       28
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt                           Version 1.0
+
+Mission: Angriff (1)
+
+Hintergrundgeschichte:
+
+Die Clan Geisterb�ren sind weiterhin im Vorteil. Sie treten zum Angriff an und
+
+versuchen einen wichtigen Kommandoposten der Freien Republik auszuschalten.
+
+Die Einheiten der Freien Republik sind leicht in Unterzahl.
+
+Dauer der Mission            Max. 8 Runden oder bis einer der Spieler seine
+
+                                    Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite             Clan Geisterb�ren: 280 PV
+
+(ggf. Wert�nderung durch            Freie Republik: 230 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative       W�rfel- Auswirkung
+
+(1D6 Wurf des Spielers    ergebnis
+
+der die vorherige Mission 1         Keine Auswirkungen
+
+gewonnen hatte)           2         +1 bei jedem Initiativwurf
+
+                          3         Keine Auswirkungen
+
+                          4         +1 bei jedem
+
+                          5         Keine Auswirkungen
+
+                          6         Der Spieler darf +20 PV ins
+
+                                    Feld f�hren
+
+Hinweise zur                        Layouttyp: Landschaft
+
+Spielfl�chengestaltung       Das Gefecht findet innerhalb einer landschaftlich
+
+(Siehe dazu auch das         gepr�gten Gegend statt. D.h. Wald, H�gel, freie
+
+Kartenlayout)                Wiesen pr�gen die Spielfl�che. Es gibt nur wenige
+
+                                    kleine zus�tzliche Geb�ude.
+
+                          Der Spieler in der Rolle der Freien Republik platziert
+
+                          zus�tzlich 1 Geb�ude In seiner Aufstellungszone (10
+
+                             Zoll von der Kante in Richtung der Mittellinie).
+
+                          Das Geb�ude hat einen CF/Strukturwert von 5 und
+
+                                    eine Gewichtskapazit�t von 2.
+
+                             Siehe dazu die Missionssonderregel ,,Angriff (1)".
+
+Siegbedingungen Clan                Der Kommandoposten ist zerst�rt
+
+Geisterb�ren
+
+Siegbedingungen Freie Der Kommandoposten hat �berlebt ODER 70% der
+
+Republik Rasalhaag        Clan-Einheiten (gemessen am PV-Wert) sind zerst�rt
+
+                             oder zum R�ckzug gezwungen worden (Force
+
+                                            witdrawal).
+
+Einheitenaufstellung         Die Clan-Einheiten marschieren �ber deren
+
+Clan Geisterb�ren                   Aufstellungskante ein.
+
+(Siehe dazu auch das
+
+Kartenlayout)
+
+Einheitenaufstellung         Die Einheiten der Freie Republik Rasalhaag
+
+Freie Republik               marschieren �ber deren Aufstellungskante ein.
+
+Rasalhaag
+
+(Sieh dazu auch das
+
+Kartenlayout)
+
+                                                       29
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt                   Version 1.0
+
+Kartenlayout ,,Angriff (1)"
+
+                                               Min. 44 Zoll
+
+Min. 34 Zoll
+           Clan Geisterb�ren- Aufstellungskante
+
+                                         Mittelkant
+                                            e
+
+                                                                                                                       Freie Republik- Aufstellungskante
+
+Kommandoposten                                               max. 10
+                                                             Zoll
+
+                                                       30
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt                          Version 1.0
+
+Mission: Aufkl�rung
+
+Hintergrundgeschichte:
+
+Die Einheiten der Freie Republik Rasalhaag starten eine Aufkl�rungsmission, um
+
+Beobachtungsposten des Clan Geisterb�ren zu erkunden und wichtige Daten zu
+
+sichern.
+
+Dauer der Mission            Max. 8 Runden oder bis einer der Spieler seine
+
+                                    Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite
+
+(ggf. Wert�nderung durch                     250 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative       W�rfel- Auswirkung
+
+(1D6 Wurf des Spielers    ergebnis
+
+der die vorherige Mission 1         Keine Auswirkungen
+
+gewonnen hatte)           2         +1 bei jedem Initiativwurf f�r
+
+                                    den Spieler
+
+                          3         Keine Auswirkungen
+
+                          4         +1 bei jedem Initiativwurf f�r
+
+                                    den Spieler
+
+                          5         Keine Auswirkungen
+
+                          6         Der Spieler darf, +20 PV ins
+
+                                    Feld f�hren (d.h. 270 PV-
+
+                                    Gesamt)
+
+Hinweise zur                              Layouttyp: Landschaft
+
+Spielfl�chengestaltung       Das Gefecht findet innerhalb einer nahezu
+
+(Siehe dazu auch das      unbewohnten Gegend statt. D.h. Wald, H�gel, freie
+
+Kartenlayout)                Wiesen pr�gen die Spielfl�che. Es gibt nur wenige
+
+                                    kleine zus�tzliche Geb�ude.
+
+                          Der Spieler in der Rolle der Clan-Einheiten platziert 5
+
+                          Geb�ude auf dem Mittelteil der Karte, wovon er 3 als
+
+                             Beobachtungsposten geheim notiert. Der andere
+
+                          Spieler darf zu Beginn nicht wissen, welche drei der
+
+                             f�nf Geb�ude die Beobachtungsposten sind.
+
+                          Jeder Beobachtungsposten hat einen CF/Strukturwert
+
+                             von 3 und eine Gewichtskapazit�t von 0.
+
+                             Siehe dazu die Missionssonderregel ,,Angriff" und
+
+                                            ,,Aufkl�rung".
+
+Siegbedingungen Clan         Mind. zwei Beobachtungsposten sind am
+
+Geisterb�ren                 Missionsende nicht zerst�rt oder 70% der Freien
+
+                          Republik sind zerst�rt oder zum R�ckzug gezwungen
+
+                                             worden.
+
+Siegbedingungen Freie Min. zwei der drei geheimen Beobachtungsposten
+
+Republik Rasalhaag        m�ssen ausgekundschaftet und zerst�rt sein. (nur aus
+
+                          der Ferne zerst�ren ohne auskundschaften gilt als
+
+                          nicht zerst�rt!) Siehe dazu die Missionssonderregel
+
+                          ,,Aufkl�rung".
+
+Einheitenaufstellung      Die Clan Geisterb�ren -Einheiten marschieren �ber
+
+Clan Geisterb�ren         deren Aufstellungskante ein.
+
+                                                       31
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+Einheitenaufstellung  Die Einheiten der Freie Republik Rasalhaag
+Freie Republik        marschieren �ber deren Aufstellungskante ein.
+Rasalhaag
+
+                                                       32
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt           Version 1.0
+Kartenlayout ,,Aufkl�rung"
+
+Min. 34 Zoll                                   G
+           Freie Republik- Aufstellungskante   B
+
+                                         MittelkantGG
+                                            e
+B                                           B
+                                                                                                                       Clan Geisterb�ren - Aufstellungskante
+         G
+         B
+
+                                            G
+                                            B
+
+max. 15                                     max. 15
+Zoll                                        Zoll
+
+Basen k�nnen frei aufgestellt werden (innerhalb der
++/- 15 Zoll-Zone von der Mittellinie)
+
+                                                       33
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt                           Version 1.0
+
+Mission: Angriff (2)
+
+Hintergrundgeschichte:
+
+Die Einheiten der Freien Republik treiben die Claner vor sich her. Um die Initiative
+
+zur�ckzugewinnen starten die Claner aber nun einen Gegenangriff. Die Freie
+
+Republik-Einheiten werden �berrascht und stellen sich dem Kampf.
+
+Dauer der Mission            Max. 8 Runden oder bis einer der Spieler seine
+
+                                    Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite             Freie Republik: 290 PV
+
+(ggf. Wert�nderung durch            Clan Geisterb�ren: 250 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative       W�rfel- Auswirkung
+
+(1D6 Wurf des Spielers    ergebnis
+
+der die vorherige Mission 1         80 PV von den Clan Einheiten
+
+gewonnen hatte)                     kommen erst zum Start der
+
+                                    Runde 3 auf dem
+
+                                    Schlachtfeld (Clan-
+
+                                    Aufstellungskante) an.
+
+                          2         +1 bei jedem Initiativwurf
+
+                          3         Keine Auswirkungen
+
+                          4         +1 bei jedem Initiativwurf
+
+                          5         Keine Auswirkungen
+
+                          6         Der Spieler darf +20 PV ins
+
+                                    Feld f�hren
+
+Hinweise zur                        Layouttyp: Urbanes Gel�nde
+
+Spielfl�chengestaltung Das Gefecht findet innerhalb einer bewohnten Gegend
+
+(Siehe dazu auch das         statt. D.h. Wald, H�gel, freie Wiesen inkl. viele
+
+Kartenlayout)                       Geb�ude pr�gen die Spielfl�che.
+
+Siegbedingungen Clan      Min. 70% der Freie Republik Rasalhaag zerst�ren oder
+Geisterb�ren                                 zum R�ckzug gezwungen
+Siegbedingungen Freie
+Republik Rasalhaag         Min. 60% der Clan Geisterb�ren -Einheiten zerst�ren
+Einheitenaufstellung                     oder zum R�ckzug gezwungen.
+Clan Geisterb�ren
+(Siehe dazu auch das                 Die Einheiten marschieren �ber deren
+Kartenlayout)                                   Aufstellungskante ein.
+Einheitenaufstellung
+Freie Republik                       Die Einheiten marschieren �ber deren
+Rasalhaag                                       Aufstellungskante ein.
+(Sieh dazu auch das
+Kartenlayout)
+
+                                                       34
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+Kartenlayout ,,Angriff (2)"
+
+                             Min. 44 Zoll
+
+Min. 34 Zoll
+           Freie Republik - Aufstellungskante
+
+                                         Mittelkant
+                                            e
+
+                                                                                                                       Clan Geisterb�ren- Aufstellungskante
+
+                                                       35
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+                                                       36
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+                                                       37
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt                         Version 1.0
+
+Mission: Eroberung
+
+Hintergrundgeschichte:
+
+Die Clan Geisterb�ren sind weiterhin im Vorteil. Sie treten zum Angriff an und
+
+versuchen wichtige Verwaltungsgeb�ude der Freien Republik zu erobern.
+
+Dauer der Mission            Max. 8 Runden oder bis einer der Spieler seine
+
+                                    Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite             Clan Geisterb�ren: 300 PV
+
+(ggf. Wert�nderung durch            Freie Republik: 300 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative       W�rfel- Auswirkung
+
+(1D6 Wurf des Spielers    ergebnis
+
+der die vorherige Mission 1         Keine Auswirkungen
+
+gewonnen hatte)           2         +1 bei jedem Initiativwurf
+
+                          3         Keine Auswirkungen
+
+                          4         +1 bei jedem
+
+                          5         Keine Auswirkungen
+
+                          6         Der Spieler darf +30 PV ins
+
+                                    Feld f�hren
+
+Hinweise zur                        Layouttyp: Stadt
+
+Spielfl�chengestaltung Das Gefecht findet innerhalb einer Stadt statt. D.h.
+
+(Siehe dazu auch das         Viele Geb�ude und Stra�en. Wenig Wald.
+
+Kartenlayout)             Der Spieler in der Rolle der Freien Republik platziert
+
+                             zus�tzlich 3 Geb�ude in der H�lfte des Clans (Im
+
+                          Bereich 10 Zoll von der Mittelinie hin zur Kante des
+
+                                                 Clans).
+
+                          Die Geb�ude haben einen CF/Strukturwert von 12 und
+
+                                    eine Gewichtskapazit�t von 5.
+
+                             Siehe dazu die Missionssonderregel ,,Angriff (1)".
+
+Siegbedingungen Clan         Steht eine Einheit im direkten Kontakt zu einem
+
+Geisterb�ren              Verwaltungsgeb�ude (und keine gegnerische Einheit),
+
+                             dann gilt dieses als erobert. Sobald am Ende einer
+
+                          Runde alle drei Verwaltungsgeb�ude erobert sind, hat
+
+                          Clan Geisterb�ren die Mission gewonnen. Oder wenn
+
+                             nach der achten Runden der Clan mehr
+
+                             Verwaltungsgeb�ude erobert, hat als die Freie
+
+                                            Republik.
+
+Siegbedingungen Freie Mindestens ein Verwaltungsgeb�ude ist unter Kontrolle
+
+Republik Rasalhaag        der Freien Republik (Freie Republik kann Geb�ude
+
+                             erobern/zur�ckerobern) und min. 40% der
+
+                             Claneinheiten sind zerst�rt oder zum R�ckzug
+
+                                            gezwungen.
+
+Einheitenaufstellung         Die Clan-Einheiten marschieren �ber deren
+
+Clan Geisterb�ren                   Aufstellungskante ein.
+
+Einheitenaufstellung         Die Einheiten der Freie Republik Rasalhaag
+
+Freie Republik               marschieren �ber deren Aufstellungskante ein.
+
+Rasalhaag
+
+                                                       38
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt                   Version 1.0
+
+Kartenlayout ,,Eroberung"
+
+                                               Min. 44 Zoll
+
+Min. 34 Zoll
+           Clan Geisterb�ren- Aufstellungskante
+
+                                             Mittelkant
+                                                 e
+
+                                                                                                                       Freie Republik- Aufstellungskante
+
+max. 10                                                      Verwaltungsgeb�ude
+Zoll
+
+                                                       39
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt                             Version 1.0
+
+Mission: Bergung (Capture the Flag)
+
+Hintergrundgeschichte:
+
+Ein Aufkl�rungsflieger wurde hinter den feindlichen Linien abgeschossen. Der Pilot
+
+ist verletzt (kann sich nichts selbst bewegen) und wartet auf seine Rettung. Er hat
+
+wichtige Aufkl�rungsinformationen f�r die Freie Republik bei sich.
+
+Dauer der Mission            Max. 8 Runden oder bis einer der Spieler seine
+
+                                    Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite
+
+(ggf. Wert�nderung durch                    250 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative       W�rfel- Auswirkung
+
+(1D6 Wurf des Spielers    ergebnis
+
+der die vorherige Mission 1         Keine Auswirkungen.
+
+gewonnen hatte)           2         +1 bei jedem Initiativwurf in den
+
+                                    ersten zwei Runden
+
+                          3         Keine Auswirkungen
+
+                          4         +1 bei jedem Initiativwurf in den
+
+                                    ersten vier Runden
+
+                          5         Keine Auswirkungen
+
+                          6         Der Spieler darf +30 PV ins Feld
+
+                                    f�hren (d.h. 280 PV-Gesamt)
+
+Hinweise zur                         Layouttyp: Stadt
+
+Spielfl�chengestaltung Das Gefecht findet innerhalb einer Stadt statt. D.h.
+
+(Siehe dazu auch das             Viele Geb�ude und Stra�en. Wenig Wald.
+
+Kartenlayout)             Der Pilot (Marker) wird im Bereich von 10 Zoll um die
+
+                                 Mittellinie vom Spieler des Clans positioniert
+
+Siegbedingungen Clan         Der Pilot konnte hat nicht die Aufstellungszone der
+
+Geisterb�ren                        Freien Republik erreicht.
+
+Siegbedingungen Freie Der Pilot wurde zu den eigenen Linien zur�ckgebracht.
+
+Republik Rasalhaag        Siehe dazu die Missionssonderregeln ,,Capture the
+
+                          Flag"
+
+Einheitenaufstellung             Die Clan-Einheiten marschieren �ber deren
+
+Clan Geisterb�ren                    Aufstellungskante ein.
+
+(Siehe dazu auch das         100 PV der Einheiten betreten in Runde 1 die
+
+Kartenlayout)                Spielfl�che. Die restlichen Einheiten treffen als
+
+                                 Verst�rkung ein. Verst�rkungswert = 10.
+
+                          Siehe dazu die Missionssonderregel ,,Verst�rkung".
+
+Einheitenaufstellung      Die Einheiten der Freien Republik marschieren �ber
+
+Freie Republik                      deren Aufstellungskante ein.
+
+Rasalhaag                    150 PV der Einheiten betreten in Runde 1 die
+
+(Sieh dazu auch das          Spielfl�che. Die restlichen Einheiten treffen als
+
+Kartenlayout)                    Verst�rkung ein. Verst�rkungswert = 12.
+
+                          Siehe dazu die Missionssonderregel ,,Verst�rkung".
+
+                                                       40
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt                             Version 1.0
+
+Kartenlayout ,,Bergung"
+
+                         Min. 44 Zoll
+
+Min. 34 Zoll
+           Freie Republik- Aufstellungskante
+
+                                         Mittelkant
+                                            e
+
+                                                                                                                       Clan Geisterb�ren- Aufstellungskante
+
+1 Zoll                   Min. 10 Zoll
+
+Der Pilot ist im Bereich von 10 Zoll um die Mittellinie positioniert.
+
+                                                       41
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt                        Version 1.0
+
+Mission: Durchbruch
+
+Hintergrundgeschichte:
+
+Die Einheiten der Freien Republik starten einen Durchbruchsversuch zum
+
+Hauptquartier des Clans.
+
+Dauer der Mission          Max. 8 Runden oder bis einer der Spieler seine
+
+                              Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite       200 PV Clan Geisterb�ren
+
+(ggf. Wert�nderung durch   150 PV Freie Republik Rasalhaag
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative         W�rfel-              Auswirkung
+(1D6 Wurf des Spielers     ergebnis
+der die vorherige Mission                   Keine Auswirkungen
+gewonnen hatte)                 1    +1 bei jedem Initiativwurf in den
+                                2
+
+                                            ersten beiden Runden
+
+                           3                Keine Auswirkungen
+
+                           4         +1 bei jedem Initiativwurf in den
+
+                                            ersten vier Runden
+
+                           5                Keine Auswirkungen
+
+                           6         Der Spieler darf +20 PV ins Feld
+
+                                            f�hren
+
+Hinweise zur                         Layouttyp: Landschaft
+
+Spielfl�chengestaltung     Das Gefecht findet innerhalb einer landschaftlich
+
+(Siehe dazu auch das       gepr�gten Gegend statt. D.h. Wald, H�gel, freie
+
+Kartenlayout)              Wiesen pr�gen die Spielfl�che. Es gibt aber auch
+
+                           kleinere Geb�udeansammlungen auf der Spielfl�che.
+
+Siegbedingungen Clan Min. 50% der Einheiten der Freien Republik zerst�ren
+
+Geisterb�ren                  oder zum R�ckzug gezwungen.
+
+Siegbedingungen Freie Min. 30% der eigenen Einheiten (gemessen am PV-
+
+Republik Rasalhaag         Wert) �ber die Clan-Aufstellungskante bewegt.
+
+Einheitenaufstellung       Die Einheiten des Clan Geisterb�ren werden im
+
+Clan Geisterb�ren          Bereich +/- 5 Zoll um die Mittellinie aufgestellt.
+
+(Siehe dazu auch das
+
+Kartenlayout)
+
+Einheitenaufstellung       Die Einheiten der Freien Republik marschieren �ber
+
+Freie Republik                deren Aufstellungskante ein.
+
+Rasalhaag
+
+(Sieh dazu auch das
+
+Kartenlayout)
+
+                                                       42
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt                                Version 1.0
+
+Kartenlayout ,,Durchbruch "                                    Mittelkan
+                                                                  t e
+                                                   Min. 44 Zoll
+
+Min. 34 Zoll                                Clan Geisterb�ren-            Clan Geisterb�ren-Kante
+          Freie Republik-Aufstellungskante      Aufstellungszone
+
+                                            max. 5             max. 5
+                                                               Zoll
+                                            Zoll
+
+                                                       43
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt                           Version 1.0
+
+Mission: Zerst�rung
+
+Hintergrundgeschichte:
+
+Die Einheiten der Freien Republik Rasalhaag r�sten sich zu einem letzten Kampf.
+
+Mit einem letzten Schlag soll die Clan Invasion endg�ltig gestoppt, und der Clan
+
+Geisterb�ren vom Planten vertrieben werden.
+
+Dauer der Mission            Max. 8 Runden oder bis einer der Spieler seine
+
+                                    Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite             Clan Geisterb�ren 250 PV
+
+(ggf. Wert�nderung durch     Freie Republik Rasalhaag: 300 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative       W�rfel- Auswirkung
+
+(1D6 Wurf des Spielers    ergebnis
+
+der die vorherige Mission 1         Keine Auswirkungen
+
+gewonnen hatte)           2         +1 bei jedem Initiativwurf f�r
+
+                                    den Spieler in den ersten drei
+
+                                    Runden
+
+                          3         Keine Auswirkungen
+
+                          4         +1 bei jedem Initiativwurf f�r
+
+                                    den Spieler in den ersten f�nf
+
+                                    Runden
+
+                          5         Keine Auswirkungen
+
+                          6         Der Spieler darf +20 PV ins
+
+                                    Feld f�hren
+
+Hinweise zur                        Layouttyp: Urbanes Gel�nde
+
+Spielfl�chengestaltung Das Gefecht findet innerhalb einer bewohnten Gegend
+
+(Siehe dazu auch das         statt. D.h. Wald, H�gel, freie Wiesen inkl. einiger
+
+Kartenlayout)                       Geb�ude pr�gen die Spielfl�che.
+
+Siegbedingungen Clan Mindestens 50% der Clan-Einheiten sind nicht zerst�rt
+
+Geisterb�ren                 oder zum R�ckzug gezwungen und der VIP-
+
+                          BattleMech wurde nicht zerst�rt oder zum R�ckzug
+
+                                             gezwungen
+
+Siegbedingungen Freie Mindestens 50% der Clan-Einheiten sind zerst�rt oder
+
+Republik Rasalhaag        zum R�ckzug gezwungen. Oder mindestens 50% der
+
+                             Clan-Einheiten sind zerst�rt oder zum R�ckzug
+
+                          gezwungen und der VIP-Mech wurde dabei zerst�rt.
+
+Einheitenaufstellung      Die Einheiten der Clan Geisterb�ren marschieren �ber
+
+Clan Geisterb�ren                   deren Aufstellungskante ein.
+
+(Siehe dazu auch das      Der Clan-Spieler bestimmt �ffentlich einen BattleMech
+
+Kartenlayout)                als VIP-BattleMech, den er besch�tzen muss.
+
+Einheitenaufstellung         Die Einheiten der Freien Republik Rasalhaag
+
+Freie Republik               marschieren �ber deren Aufstellungskante ein
+
+Rasalhaag Einheiten
+
+(Sieh dazu auch das
+
+Kartenlayout)
+
+                                                       44
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt                    Version 1.0
+
+Kartenlayout ,,Zerst�rung"
+
+                                                Min. 44 Zoll
+
+Min. 34 Zoll
+           Freie Republik- Aufstellungskante
+
+                                         Mittelkant
+                                             e
+
+                                                                                                                       Clan Geisterb�ren- Aufstellungskante
+
+                                                       45
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+                                                       46
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+7. Stichwortverzeichnis und Bildquellen
+
+PV: Point Value. St�rke der eingesetzten Einheit. Steht links oben auf dem Sheet der
+Einheit-
+
+CM: Regelbuch BattleTech Alpha Strike: Commander`s Edition
+n/a: Steht f�r not available (nicht verf�gbar)
+1D6 bzw. 1W6: Gew�rfelt wird mit einem W�rfel der sechs Seiten hat (1 bis 6)
+2D6 bzw. 2W6: Gew�rfelt wird mit zwei W�rfel, von denen jeder sechs Seiten hat (1
+bis 6)
+LOS: Line of Sight (Sichtlinie)
+Bildquellen
+Mit Hilfe von k�nstlicher Intelligenz generierte Bilder und eigene Aufnahmen. (Bilder
+ohne Beschriftung)
+Weitere Bilder wurden durch die Strategiespielefreunde Bad Emstal e.V. und den
+Discordnutzer Xinthius bereitgestellt.
+
+8. Impressum
+
+S�ren Spieckermann
+Stauferstrasse 26
+74523 Schw�bisch Hall
+E-Mail: soeren.spieckermann@web.de
+https:\\mechstrategen.de
+
+                                                       47
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+9. Anhang: Layouttypen
+
+Layouttyp Stadt
+
+                             Abbildung 3: Stadt Bildquelle: Strategiespielefreunde Bad Emstal e.V.
+
+                                                       48
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+                             Abbildung 4: Stadt Bildquelle: Strategiespielefreunde Bad Emstal e.V.
+
+                                                       49
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+Layouttyp Landschaft
+
+                        Abbildung 5: Landschaft: Bildquelle: Strategiespielefreunde Bad Emstal e.V.
+
+                                                       50
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+                        Abbildung 6: Landschaft: Bildquelle: Strategiespielefreunde Bad Emstal e.V.
+
+                                                       51
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+Layouttyp Urbanes Gel�nde
+
+                    Abbildung 7: Urbanes Gel�nde: Bildquelle: Strategiespielefreunde Bad Emstal e.V.
+
+                                                       52
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+                                         Abbildung 8: Urbanes Gel�nde: Bildquelle: Xinthius
+
+                                                       53
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt                  Version 1.0
+
+10. Anhang: Quick Sheets
+
+                       Kampagnenregeln
+
+                                                     Allgemein
+
+                             Alle Einheiten unterliegen generell der Regel ,,Forced Withdrawal
+           Alle Piloten starten in die erste Mission der Kampagne mit einem maximalen Skillwert von 4.
+
+Innerhalb einer Mission kann max. eine Einheit mit dem Skill von 1 und zwei Einheiten mit dem Skill von 2
+  eingesetzt werden. Alle anderen Einheiten m�ssen einen Skillwert von 3 oder mehr (schlechter) haben
+
+                          Jeder Spieler startet mit sechs (6) Reparaturkits in die Kampagne.
+
+                                                Wetter
+
+Das Wetter wird vor jeder Mission ausgew�rfelt
+
+W�rfelwert                                      Auswirkung
+
+2 oder 3    Pechschwarze Nacht mit Gewittersturm. LOS max. 6 Zoll - Nur short
+                          range Angriffe oder indirektes Feuer m�glich
+
+4 oder 5                       Nacht, Schneesturm. LOS max. 16 Zoll
+5 oder 6                                 Nebel. LOS max. 24 Zoll
+7 oder 8
+8 oder 9    D�mmerung, Morgengrauen, Regen (sintflutartig): LOS max. 30 Zoll
+>9                           Regen, Schneeschauer: LOS max. 42 Zoll
+                              Normales Tageslicht LOS max. 120 Zoll
+
+                                                       54
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Kampf um Damian- Kampagnenheft, Fanprodukt  Version 1.0
+
+            �berleben von Einheiten
+
+   Alle Einheiten, welche in einer Mission zerst�rt werden, m�ssen ein ,,�berlebenswurf" f�r den Piloten
+                                          absolvieren. Mit einem W6 wird gew�rfelt.
+
+W�rfelwert  Auswirkung
+
+1 Pilot t�dlich verwundet. Die Einheit hat im n�chsten Einsatz (siehe
+                                     Reparatur von Einheiten) wieder den Skill von 4
+
+            Pilot verwundet. In der n�chsten Mission, in der die Einheit zum Einsatz
+
+            kommt, muss ein Ersatzpilot mit dem Skill 4 die Einheit steuern (oder mit
+
+6           dem aktuellen Wert, wenn die Einheit einen Skillwert von >4 hatte). Erst in
+
+            der �bern�chsten Mission hat die Einheit wieder ihren urspr�nglichen
+
+            Piloten mit dessen Skillwert.
+
+2 bis 5     Keine Auswirkungen auf den Piloten. Er konnte sich erfolgreich aus der
+                                           zerst�rten Einheit retten
+
+            Erfahrung
+
+   Jede Einheit, welche nicht zerst�rt wurde, und die mindestens eine gegnerische Einheit in der Mission
+                          zerst�rt hat, f�hrt einen ,,Erfahrungswurf" mit zwei W6 W�rfeln aus.
+
+W�rfelwert  Auswirkung
+
+3 bis 11    Skill Level bleibt konstant (kein Erfahrungsgewinn)
+
+2 oder 12   Skill Level der Einheit erh�ht sich ab der n�chsten Mission um +1
+
+Es k�nnen max. zwei Einheiten je Spieler und Mission eine Skill-Level Erh�hung erringen. Der jeweilige Spieler muss
+                         entscheiden in welcher Einheitenreihenfolge er die Erfahrungsw�rfe durchf�hrt.
+
+                                           Reparatur von Einheiten
+
+   Alle Einheiten, welche in einer Mission zerst�rt werden, k�nnen f�r die n�chste Mission
+   der Kampagne nicht genutzt werden (keine Feldreparatur m�glich). Nach einer Mission
+
+                         ,,Pause" sind die Einheiten dann wieder einsatzbereit.
+
+   Besch�digte Einheiten sind zu Beginn der n�chsten Mission wieder voll einsatzbereit.
+
+     Alle Einheiten, welche in einer Mission durch eine Munitionsexplosion oder durch
+Cockpittreffer zerst�rt werden (Kritische Treffer), k�nnen f�r die n�chste zwei Mission der
+
+                 Kampagne nicht genutzt werden (keine Feldreparatur m�glich).
+ o F�r Fahrzeuge bei den kritischen Treffern f�r ,,Munitionsexplosion" oder ,,Crew Killed".
+
+             Nach zwei Missionen ,,Pause" sind die Einheiten wieder einsatzbereit.
+
+  Eine zerst�rte Einheit kann durch das Verwenden eines ,,Reparaturkits" am Ende der
+Mission sofort wieder f�r die n�chste Mission einsatzbereit gemacht werden. Die Anzahl
+
+      der noch verf�gbaren Reparaturkits des Spielers verringert sich dadurch um 1.
+
+                                                       55
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.

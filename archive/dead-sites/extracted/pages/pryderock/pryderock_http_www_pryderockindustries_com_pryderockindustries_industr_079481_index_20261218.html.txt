@@ -1,0 +1,87 @@
+SOURCE: http://www.pryderockindustries.com/pryderockindustries/industries/croutoncommand/OAOR.html
+WAYBACK CAPTURE: 20050330232911
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_pryderockindustries_industr_079481_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/pryderockindustries/industries/croutoncommand/OAOR.html
+
+The Outworlds Alliance
+ALPHERATZ - Days to Jump Point: 4
+Alliance Defenders Limited
+LCT-1V Locust (BattleMech)
+STG-3R Stinger (BattleMech)
+WSP-1A Wasp (BattleMech)
+MLN-1B Merlin (BattleMech)
+Name | Component | Typical Use |
+Bergan VII | Chassis | Locust |
+Earthwerks STG | Chassis | Stinger |
+1A Type 3 | Chassis | Wasp |
+Heavy Star QAT-4 | Chassis | Merlin |
+Chilton 360 | Jump Jets | Stinger; Wasp |
+* The OR index states that the Chilton 360 jump jets are produced
+here
+Arenthir Electronics
+Name | Component | Typical Use |
+Garret T10B | Communications System | To Alpheratz (ADL) for Locust; To Alpheratz (ADL) for Stinger; To Alpheratz (ADL) for Wasp |
+Garret Type 4 | Communications System | To Mitchella (UOC) for Hunter; To Mitchella (UOC) for Vedette |
+O/P AIR500 | Communications System | To Ramora (UOC) for Seydlitz; To Ramora (UOC) for Lightning |
+O/P 911 | Targeting/Tracking System | To Alpheratz (ADL) for Locust; To Alpheratz (ADL) for Stinger; To Alpheratz (ADL) for Wasp |
+O/P 2000JSA | Targeting/Tracking System | To Mitchella (UOC) for Hunter; To Mitchella (UOC) for Vedette |
+O/P 3000 | Targeting/Tracking System | To Ramora (UOC) for Seydlitz; To Ramora (UOC) for Lightning |
+LUSHANN - Days to Jump Point: 3
+Lushann Industrials Limited
+Name | Component | Typical Use |
+Diverse Optics Type 2 | Medium Laser | To Alpheratz (ADL) for Locust; To Alpheratz (ADL) for Stinger; To Alpheratz (ADL) for Wasp;
+To Ramora (UOC) for Lightning |
+Lushann Redbeam | Large Laser | To Ramora (UOC) for Seydlitz |
+Zippo | Flamer | To Alpheratz (ADL) for Merlin; To Mitchella (UOC) for Hunter |
+MITCHELLA - Days to Jump Point: 9
+United Outworlders Corporation
+Hunter (Tracked Vehicle)
+Vedette (Tracked Vehicle)
+Name | Component | Typical Use |
+Doombud | LRM-20 | Hunter |
+Bical | SRM-2 | To Alpheratz (ADL) for Wasp |
+PRAXTON - Days to Jump Point: 3
+Praxton Fusion Products Limited
+Name | Component | Typical Use |
+Nissan 120 | Fusion Engine | To Alpheratz (ADL) for Stinger; To Alpheratz (ADL) for Wasp |
+Nissan 160 | Fusion Engine | To Alpheratz (ADL) for Locust |
+Nissan 175 | Fusion Engine | To Mitchella (UOC) for Hunter |
+Nissan 180 | Fusion Engine | To Ramora (UOC) for Seydlitz |
+Nissan 200 | Fusion Engine | To Ramora (UOC) for Lightning |
+* The correct engine rating for the Hunter is 175, and the correct
+engine rating for the Seydlitz is 180.
+RAMORA - Days to Jump Point: 9
+United Outworlders Corporation
+SYD-21 Seydlitz (Aerospace Fighter)
+LTN-G15 Lightning (Aerospace Fighter)
+Name | Component | Typical Use |
+Shipil 15 | Frame | Seydlitz |
+? (Lightning Frame) | Frame | Lightning |
+Armstrong J11 | AC/5 | To Mitchella (UOC) for Vedette |
+Armstrong Requiem | AC/20 | Lightning |
+Armstrong MiniGun | Machine Gun | To Alpheratz (ADL) for Locust; To Alpheratz (ADL) for Stinger; To Mitchella (UOC) for Vedette |
+* There are now apparently two aerospace figher production facilities on the planet Ramora.
+The United Outworlders Corporation weapons plant is the original, but a new facility also
+now exists, the product of collaberation between the Draconis Combine and the
+Outworlds Alliance . No information is available describing which fighter designs
+are produced there, but newer, advanced models such as the Sai are a possibility.
+These factories also manufacture repair parts for Dropships and Jumpships.
+SEVON - Days to Jump Point: 3
+Alliance Motors Limited
+Name | Component | Typical Use |
+AML 250 | I.C.E. | To Mitchella (UOC) for Vedette |
+Alliance Mining and Geology
+Name | Component | Typical Use |
+StarSlab/1 | Armor | To Alpheratz (ADL) for Locust; To Alpheratz (ADL) for Stinger; To Alpheratz (ADL) for Wasp |
+StarSlab/5.5 | Armor | To Mitchella (UOC) for Hunter |
+StarSlab/6 | Armor | To Mitchella (UOC) for Vedette |
+IMPORTS
+Name | Component | Typical Use |
+Pitban 240 | Fusion Engine | From Dunianshire / MC (MMM) to Alpheratz (OA) for Merlin
+Pitban LFT-50 | Jump Jets | From Dunianshire / MC (MMM) to Alpheratz (OA) for Merlin
+Longanecker PlastiSteel | Armor | From Hesperus II / LA (DI) to Alpheratz (OA) for Merlin
+Magestrix Alpha | Communications System | From Dunianshire / MC (MMM) to Alpheratz (OA) for Merlin
+Magestrix Gamma | Targeting/Tracking System | From Dunianshire / MC (MMM) to Alpheratz (OA) for Merlin
+Martell Model 5 | Medium Laser | From Canopus IV / MC (MMM) to Alpheratz (OA) for Merlin
+Magna Hellstar | PPC | From Taurus / TC (Mag) to Alpheratz (OA) for Merlin
+Holly | LRM-5 | From Dunianshire / MC (MMM) to Alpheratz (OA) for Merlin

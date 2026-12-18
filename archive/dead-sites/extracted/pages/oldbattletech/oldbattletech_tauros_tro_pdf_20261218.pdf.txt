@@ -1,0 +1,156 @@
+SOURCE: https://oldbattletech.de/img/mfg/tauros_tro.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_tauros_tro_pdf_20261218.pdf
+TITLE: tauros_tro.pdf (Old BattleTech FanMech file)
+
+{|}~ �
+
+���� ���������� ��������� �������
+
+Type/Model:    Tauros TRS-1
+Tech:          Inner Sphere / 3050
+Config:        Quad BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          70 tons
+
+Chassis:       Titan Super TZ-7EA Endo Steel
+
+Power Plant:   280 VOX Fusion
+
+Walking Speed: 43,2 km/h
+
+Maximum Speed: 64,8 km/h
+
+Jump Jets:     None
+
+Jump Capacity: 0 meters
+
+Armor:         Leviathon Plus Standard
+
+Armament:
+
+2 Donal PPCs
+
+2 Starflash Medium Pulse Lasers
+
+1 Guardian Interface Model 2B Guardian ECM
+
+1 Deadeye-10 LRM 10
+
+Manufacturer:  Taurus Territorial Industries
+
+Location:      Taurus / TC (TTI)
+
+Communications System:    O/P 3000 COMSET
+
+Targeting & Tracking System: O/P 1560 IMTS
+
+Overview
+Das Design des Tauros �hnelt dem Goliath hat aber nicht die Nahkampfschw�chen des
+�berschweren Mechs. Die grundlegenden Design�berlegungen der Konstrukteure des Tauros als
+Vierbeiner kamen relativ leicht, da sich die Geschichte des Taurus Konkordats sich auf seine guten
+Panzereins�tze erinnerte.
+Ein vierbeiniger Mech ist in seiner Bewegung flexibler als ein Panzer, daf�r wurde das Schussfeld
+nun eingegrenzt. Der Tauros wurde als mobiler Waffenturm angedacht, der durch gute altbekannte
+Langreichweitenwaffen seine Hauptaufgabe als Verteidigungseinheit klar beweist. Die
+Nahkampfbewaffnung ist gegen schnelle Einheiten gedacht, die diese Plattformen schnell
+unterlaufen wollen.
+Durch seinen einfachen Standartreaktor ist der Mech auch schwer auszuschalten und leichter zu
+warten. Als Hilfe gegen die modernen Zielerfassungsger�te wurde eine ECM Anlage eingebaut.
+
+Variants
+Als Variante ist in der �berlegung die PPKs gegen ER-PPKs auszutauschen, wobei zus�tzliche
+Doppelw�rmetauscher eingebaut werden m�ssten und eine XL-Reaktor, welche die Endostruktur
+nicht mehr praktikabel machen w�rde.
+Dieses wird aber zu einigen umbauten an den Beinen kommen, da die mittleren Pulslaser in die
+vorderen Beine verlagert werden m�ssten, dieses ist bei den Konstrukteuren nicht favorisiert.
+Zum einen da die ER-PPKs sehr teuer in der Anschaffung und im Unterhalt sind, zum anderen
+besteht dabei die Gefahr, da� das Stierdesign durch die Umbauten verloren gehen k�nne.
+Es wurden auch �berlegungen ge�u�ert ein MASC System einzubauen, um flexibeler zu sein oder
+auch Sprungd�sen, aber diese �berlegungen waren sehr theoretischer Natur da gro�e
+Umbauma�nahmen am Grunddesign n�tig w�ren.
+
+
+Deployment
+Dieser Mech wurde ausschlie�lich f�r das Taurus Konkordat entworfen und wird auch nur in diesem
+gebaut und ausgeliefert.
+
+
+{|}~ ����                                                � Type: Tauros TRS-1
+                                                            Mass: 70 tons
+
+       ����������         ���������      �������          Tech & Era: Inner Sphere / 3050
+                                                          Config & Rules: Quad 'Mech / Level 2
+
+                                                          Movement: Walk: 4 Run: 6 Jump: 0
+
+Design Status: VALIDATED
+
+                                                                                                                        Cost
+
+Description                                                  Crits  Tons                                                C-Bills
+
+Mass:                         70 tons                               70,00
+                                                                     3,50
+Internal Structure:           Endo Steel (115 pts)           14                                                           112.000
+                                                                    16,00                                               1.306.667
+Engine:                       280 VOX Fusion                 6       2,00
+                                                                     3,00                                                   72.000
+Total Heat Sinks:             12 Double                      3       3,00                                                 900.000
+                                                                       ,00                                                390.000
+Gyro:                         Standard                       4         .00                                                140.000
+
+Cockpit, Life Support, Sensors: Standard Cockpit             5                                                              81.200
+
+Myomer:                       Standard Strength              0
+
+Leg Act: Hip + UpLeg + LowLeg + Foot                         16
+
+Armor: Standard ( 233 total armor pts )                      0      15,00                                               150.000
+
+                          Internal          Armor Points
+
+             Location:    Points                L / R
+
+                   Head:  3                     9
+
+Center Torso F(R):        22                    33 (11)
+
+Left/Right Torso F(R):    15 / 15           22 (8) / 22 (8)
+
+Front Left/Right Leg:     15 / 15               30 / 30
+
+Rear Left/Right Leg:      15 / 15               30 / 30
+
+Weapons & Equipment
+
+# Type                    Loc Heat Ammo
+
+1 PPC                     RT          10                     3      7,00                                                200.000
+
+1 Medium Pulse Laser      RT             4                   1      2,00                                                60.000
+
+1 PPC                     LT          10                     3      7,00                                                200.000
+
+1 Medium Pulse Laser      LT             4                   1      2,00                                                60.000
+
+1 Guardian ECM            LT             0                   2      1,50                                                200.000
+
+1 LRM 10                  CT             4      36           5      8,00                                                190.000
+
+'Mech Size Cost Multiplier (Total Cost x ,70):               0                 0                                        2.843.307
+
+TOTALS: Combat Heat: 34 ( 24 Heat Avail )                    63     70,00 T 6.905.174
+
+                                                                                   ( 3 Left ) ( ,00 Left )              C-Bills
+             Battle Value: 1.337 (5.164,68 C-Bills per BV)
+         Weapon Value: 1.915 / 1.915 (R = 1,43 / 1,43)
+       Damage Factors: SRDmg = 19, MRDmg = 17, LRDmg = 7
+            BattleForce2: MP = 4, Armor/Structure = 6/5, Point Value = 13
+
+                                 Class = MH, Damage PB/M/L = 4/3/2, Overheat = 1
+                                 Specials: ecm
+
+                                     Printed by HeavyMetal Pro V5.03,RCW Enterprises. Copyright � 2002 of WizKids, LLC
+                                         BattleTech�, 'Mech� and BattleMech� are registered trademarks of WizKids, LLC

@@ -1,0 +1,216 @@
+SOURCE: https://oldbattletech.de/img/downloads/szenarien/selbstju.zip
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_selbstju_zip_20261218.zip
+TITLE: selbstju.zip (Old BattleTech scenario)
+
+ZIP archive with 45 entries:
+  VERT-10.PCX (199768 bytes)
+  VERT-11.PCX (194663 bytes)
+  VERT-12.PCX (185706 bytes)
+  ANGR-01.PCX (211874 bytes)
+  ANGR-02.PCX (200392 bytes)
+  ANGR-03.PCX (207356 bytes)
+  ANGR-04.PCX (195316 bytes)
+  ANGR-05.PCX (199614 bytes)
+  ANGR-06.PCX (195230 bytes)
+  ANGR-07.PCX (203490 bytes)
+  ANGR-08.PCX (201661 bytes)
+  ANGR-09.PCX (204998 bytes)
+  ANGR-10.PCX (195327 bytes)
+  ANGR-11.PCX (223495 bytes)
+  ANGR-12.PCX (204656 bytes)
+  ANGR-13.PCX (196355 bytes)
+  ANGR-14.PCX (199660 bytes)
+  ANGR-15.PCX (195845 bytes)
+  ANGR-16.PCX (193820 bytes)
+  LIESMICH.DOC (26624 bytes)
+  LIESMICH.TXT (4326 bytes)
+  SELBSTJU.DOC (64000 bytes)
+  SELBSTJU.TXT (18633 bytes)
+  SZ-KARTE.PCX (58441 bytes)
+  VERST-01.PCX (203793 bytes)
+  VERST-02.PCX (194152 bytes)
+  VERST-03.PCX (204749 bytes)
+  VERST-04.PCX (194694 bytes)
+  VERST-05.PCX (202226 bytes)
+  VERST-06.PCX (202049 bytes)
+  VERST-07.PCX (190631 bytes)
+  VERST-08.PCX (197165 bytes)
+  VERST-09.PCX (195489 bytes)
+  VERST-10.PCX (194134 bytes)
+  VERST-11.PCX (185888 bytes)
+  VERST-12.PCX (191666 bytes)
+  VERT-01.PCX (194978 bytes)
+  VERT-02.PCX (197104 bytes)
+  VERT-03.PCX (194155 bytes)
+  VERT-04.PCX (196704 bytes)
+  VERT-05.PCX (193933 bytes)
+  VERT-06.PCX (194852 bytes)
+  VERT-07.PCX (197100 bytes)
+  VERT-08.PCX (195202 bytes)
+  VERT-09.PCX (195429 bytes)
+
+--- Preview: LIESMICH.TXT ---
+
+                BATTLETECH-SZENARIO: SELBSTJUSTIZ
+
+
+VORWORT
+
+Das vollst„ndige Datenpaket SELBSTJU.EXE enth„lt die folgenden Dateien:
+
+- LIESMICH.DOC/.TXT (Vorwort und Erl„uterungen)
+- SELBSTJU.DOC/.TXT (Szenariobeschreibung "Selbstjustiz")
+- SZ-KARTE.PCX (Darstellung der Szenariokarte)
+- ANGR-01.PCX (Datenblatt Daishi PRIME)
+- ANGR-02.PCX (Datenblatt Ryoken D)
+- ANGR-03.PCX (Datenblatt Gladiator A)
+- ANGR-04.PCX (Datenblatt Loki B)
+- ANGR-05.PCX (Datenblatt Mad Cat A)
+- ANGR-06.PCX (Datenblatt Fenris C)
+- ANGR-07.PCX (Datenblatt Masakari C)
+- ANGR-08.PCX (Datenblatt Loki PRIME)
+- ANGR-09.PCX (Datenblatt Night Gyr C)
+- ANGR-10.PCX (Datenblatt Loki C)
+- ANGR-11.PCX (Datenblatt Clan-StandardgefechtsrЃstungen)
+- ANGR-12.PCX (Datenblatt Masakari A)
+- ANGR-13.PCX (Datenblatt Ryoken B)
+- ANGR-14.PCX (Datenblatt Mad Cat A)
+- ANGR-15.PCX (Datenblatt Thor C)
+- ANGR-16.PCX (Datenblatt Vulture C)
+- VERT-01.PCX (Datenblatt STH-1D Stealth)
+- VERT-02.PCX (Datenblatt BSW-X1 Bushwacker)
+- VERT-03.PCX (Datenblatt CN9-D Centurion)
+- VERT-04.PCX (Datenblatt TBT-7M Trebuchet)
+- VERT-05.PCX (Datenblatt NGS-4S Nightsky)
+- VERT-06.PCX (Datenblatt GRF-3M Griffin)
+- VERT-07.PCX (Datenblatt DV-7D Dervish)
+- VERT-08.PCX (Datenblatt HCT-5S Hatchetman)
+- VERT-09.PCX (Datenblatt PXH-3D Phoenix Hawk)
+- VERT-10.PCX (Datenblatt LNX-9C Lynx)
+- VERT-11.PCX (Datenblatt GRF-3M Griffin)
+- VERT-12.PCX (Datenblatt ASN-23 Assassin)
+- VERST-01.PCX (Datenblatt SD1-O Sunder PRIME)
+- VERST-02.PCX (Datenblatt DRG-5K Grand Dragon)
+- VERST-03.PCX (Datenblatt AS7-K Atlas)
+- VERST-04.PCX (Datenblatt QKD-5M Quickdraw)
+- VERST-05.PCX (Datenblatt KIM-2A Komodo)
+- VERST-06.PCX (Datenblatt KIM-2A Komodo)
+- VERST-07.PCX (Datenblatt RTX-1OE Raptor)
+- VERST-08.PCX (Datenblatt JM6-DD J„gerMech)
+- VERST-09.PCX (Datenblatt KTO-2O Kintaro)
+- VERST-10.PCX (Datenblatt PXH-3K Phoenix Hawk)
+- VERST-11.PCX (Datenblatt ASN-23 Assassin)
+- VERST-12.PCX (Datenblatt WTH-2 Whitworth)
+
+Alle Datenbl„tter der in diesem Szenario verwendeten Einheiten liegen dem
+Datenpaket als fertig ausgefЃllte PCX-Graphikdateien bei, die vor dem
+Spiel nur noch ausgedruckt werden mЃssen. Desweiteren ben”tigen Sie die
+GEOTECH-Kartensets I, II und III. Zum Spielen wird die BattleTech-
+Regelstufe 2 verwendet.
+Bitte beachten Sie auch noch die folgenden Erl„uterungen zu den
+Datenbl„ttern.
+
+DIE BATTLEMECH-/FAHRZEUG-DATENBLЋTTER
+
+Die fertig ausgefЃllten Datenbl„tter sind als PCX-Graphikdateien mit einer
+Aufl”sung von 640 x 870 bei 16 Farben (Graustufen) angelegt. Die relativ
+geringe Aufl”sung und Farbanzahl wurde fЃr diese Graphikdateien gew„hlt,
+um die DatenЃbertragung des Pakets wegen des (im Vergleich zu
+hochaufl”senden Graphiken) geringeren Datenumfangs m”glichst rasch und
+problemlos zu gestalten.
+
+Die Datenbl„tter selbst entsprechen weitestgehend der Ѓblichen BattleTech-
+Norm, sind jedoch um einige Details erg„nzt worden:
+
+Sie werden entdecken, daб die Munition der verschiedenen Waffensysteme auf
+den Datenbl„ttern direkt unterhalb des entsprechenden GeschЃtzes zusammen
+mit der Trefferzonenangabe in Form abkreuzbarer Punkte (ganz „hnlich wie
+bei den Panzerungspunkten) vermerkt wurde. Wir hoffen, daб Ihnen diese Art
+und Weise der Munitionsabrechnung entgegenkommt.
+Diese besondere Art der Munitionsverwaltung „ndert aber natЃrlich nichts
+an der Regel, nach der eine Waffe aus beliebigen Munitionskammern
+nachgeladen werden kann, solange es sich nur um den richtigen Munitionstyp
+handelt.
+
+Desweiteren werden sie den sogenannten "Rundenz„hler" bemerken, der Ihnen
+als kleine Spielhilfe dienen mag. In der Bewegungsphase jeder Runde k”nnen
+Sie nun das K„stchen mit der jeweiligen Bewegungsart der Einheit ankreuzen
+(G=Gehen, L=Laufen, S=Springen fЃr BattleMechs; bzw.
+E=Einsatzgeschwindigkeit, H=H”chstgeschwindigkeit fЃr Fahrzeuge), und
+gleich daneben auch noch die Anzahl der zurЃckgelegten Felder verzeichnen
+- beide Informationen werden in der Waffeneinsatzphase ja wieder ben”tigt.
+Auбerdem haben wir bei jedem Rundeneintrag einen kleinen Freiraum
+gelassen, um dort die W„rmeentwicklung nachhalten zu k”nnen.
+
+Wir hoffen, Sie finden diese kleinen Ged„chtnisstЃtzen nЃtzlich.
+
+Viel Spaб beim Spielen!
+                            Ihre BattleTech-Redaktion von FANPRO
+
+
+--- Preview: SELBSTJU.TXT ---
+
+SELBSTJUSTIZ
+
+"Rache ist ein Form der Selbstjustiz, die um so h„rter vom Gesetz bek„mpft
+werden sollte, je mehr sich die Natur des Menschen ihr zuneigt."
+    - Francis Bacon
+
+Sie liefen. Chu-sa Onoyoko Akagis Sunder fЃhrte die Kompanie von Odins
+Zuflucht herab, wo der Rest des 3. Benjamin und die Proserpina-Husaren die
+verbliebenen 4. Parder-Dragoner niedermachten. Chu-sa Akagi hatte der
+Einheit bereits 3052 angeh”rt, als das 3. Benjamin durch die Clans von
+Asgard vertrieben worden war. Sie konnte sich nur noch allzu gut an den
+letzten Monat vor dem RЃckzug erinnern, in denen sie durch die H”lle
+gegangen war.
+    "Vergelte Gleiches mit Gleichem." sagte sie zu sich selbst, wobei ein
+dЃnnes L„cheln Ѓber ihr Gesicht huschte.
+    Ein Trin„rstern der Clans war aus der Zuflucht entkommen und hatte
+sich hinab auf die Ragnar”k-Ebenen begeben; h”chstwahrscheinlich, um einen
+vorher vereinbarten Treffpunkt zu erreichen, oder ein versteckt gehaltenes
+LandungsSchiff. Akagis Kompanie hatte zwar die Verfolgung aufgenommen, bis
+jetzt jedoch noch nicht zu der fliehenden Parder-Einheit aufschlieбen
+k”nnen. Akagis Scanner zeigt nun an, daб der Feindverband sich im Kampf
+mit einer SBVS-Einheit befand, bei der es sich dem Taktikcomputer nach um
+einen Verband der Davion Heavy Guards handelte. Akagis Streitmacht holte
+rasch auf, bis sie nur noch 500 Meter entfernt und den Blicken der Parder
+durch einen kleinen HЃgel entzogen war.
+    Die Einheit kannte den Angriffsplan - konzentriertes Feuer auf die
+gr”бten Clan-Mechs, vorzugsweise mit Energiewaffen, um Munition zu sparen.
+    "Packt sie Euch" rief Akagi Ѓber Funk, und sofort stЃrzte sich das 3.
+Benjamin in den Kampf. "Befehlslanze - mit mir. Nehmt den Daishi!"
+    Ein Feuerhagel ergoб sich Ѓber die massige Maschine, die prompt ins
+Taumeln geriet. Das 3. Benjamin stЃrmte vor, wobei einige den HЃgel
+Ѓberquerten und andere ihn umrundeten. Der Daishi bemЃhte sich, wieder in
+eine aufrechte Position zu gelangen, doch ein zweite Salve zerschmetterte
+ihn f”rmlich, fuhr in seinen bereits besch„digten RЃcken und vernichtete
+entscheidende Bordsysteme. Das deformierte Wrack stЃrzte zu Boden.
+    Die Parder wendeten sich der neuen Bedrohung zu, und wahre Str”me von
+GeschЃtzfeuer sprangen den VSDK-Truppen entgegen. Miyajimas Grand Dragon
+fiel, nachdem er vom Gaussgeschoб eines Loki mit nur einem einzigen Schuб
+enthauptet worden war. Der Clan-Mech Ѓberlebte nicht lange genug, um noch
+einmal feuern zu k”nnen.
+    Einige Dutzend Meter zu Akagis Rechten verlor Chu-i Tohjohs Kintaro
+einen Arm. Mit dem dann noch verbliebenen anderen Arm seines Mechs fЃhrte
+er daraufhin einen spektakul„ren Nahkampfangriff durch, der einen Clan-
+Gladiator auбer Gefecht setzte. Akagi konnte gerade noch schnell genug an
+die Seite des Kintaro eilen, um die angeschlagene Maschine vor dem Angriff
+zweier Parder-Masakaris zu schЃtzen. Ihr Sunder erbebte unter dem Angriff
+der beiden feindlichen Mechs, konnte sich aber auf den Beinen halten.
+Akagi erwiderte das Feuer mit ihrer Autokanone und den Lasern.
+    Dann erhob sich ein Stealth aus allen Rohren feuernd Ѓber die
+Baumwipfel und verzierte die Flanke eines der Masakaris mit
+Einschlagskratern. Die Davions gingen zum Gegenangriff Ѓber, so daб der
+Clan-Feind in die Zange genommen werden konnte. Er besaб nicht einmal den
+Hauch einer Chance.
+
+
+SITUATION
+
+Ragnar”k-Ebenen, Asgard
+Nebelparder-Besatzungszone
+29. Mai 3059
+    Zwei Bataillone des 3. Benjmain-Regiments fЃhrten den Angriff auf
+Asgard an und stellten auf diese Weise ihre Ehre wieder her, nachdem sie
+sieben Jahre zuvor auf dieser Welt zusammengeschossen und 

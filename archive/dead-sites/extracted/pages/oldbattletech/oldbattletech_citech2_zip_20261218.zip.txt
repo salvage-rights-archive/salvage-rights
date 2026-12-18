@@ -1,0 +1,197 @@
+SOURCE: https://oldbattletech.de/img/downloads/szenarien/citech2.zip
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_citech2_zip_20261218.zip
+TITLE: citech2.zip (Old BattleTech scenario)
+
+ZIP archive with 13 entries:
+  CT-S2-V3.PCX (191437 bytes)
+  LIESMICH.TXT (2952 bytes)
+  SPIELPLA.PCX (80071 bytes)
+  CITECH-2.TXT (3552 bytes)
+  CT-S2-A1.PCX (189828 bytes)
+  CT-S2-A2.PCX (193906 bytes)
+  CT-S2-A3.PCX (188724 bytes)
+  CT-S2-A4.PCX (185137 bytes)
+  CT-S2-A5.PCX (178200 bytes)
+  CT-S2-A6.PCX (168813 bytes)
+  CT-S2-A7.PCX (236319 bytes)
+  CT-S2-V1.PCX (204155 bytes)
+  CT-S2-V2.PCX (206310 bytes)
+
+--- Preview: LIESMICH.TXT ---
+
+
+
+                 CITYTECH - DER ERSTE KONTAKT - SZENARIO 2
+
+
+VORWORT
+
+Das vollst„ndige Datenpaket CITECH-2.EXE enth„lt die folgenden Dateien:
+
+  ->  LIESMICH.TXT (Vorwort und Erl„uterungen)
+  ->  CITECH-2.TXT (Szenariobeschreibung "H„userkampf")
+
+  ->  SPIELPLA.PCX (Darstellung des Szenario-Spielplans)
+  ->  CT-S2-A1.PCX (BattleMech-Datenblatt)
+  ->  CT-S2-A2.PCX (BattleMech-Datenblatt)
+  ->  CT-S2-A3.PCX (BattleMech-Datenblatt)
+  ->  CT-S2-A4.PCX (BattleMech-Datenblatt)
+  ->  CT-S2-A5.PCX (Fahrzeug-Datenblatt)
+  ->  CT-S2-A6.PCX (Fahrzeug-Datenblatt)
+  ->  CT-S2-A7.PCX (Infanterie-Datenblatt)
+  ->  CT-S2-V1.PCX (BattleMech-Datenblatt)
+  ->  CT-S2-V2.PCX (BattleMech-Datenblatt)
+  ->  CT-S2-V3.PCX (BattleMech-Datenblatt)
+
+Alle Datenbl„tter der in diesem Szenario verwendeten Einheiten liegen dem
+Datenpaket als fertig ausgefЃllte PCX-Graphikdateien bei, die vor dem
+Spiel nur noch ausgedruckt werden mЃssen. Desweiteren ben”tigen Sie eine
+der beiden BattleTech-Karten aus der CITYTECH-Box.
+Bitte beachten Sie auch noch die folgenden Erl„uterungen zu den
+Datenbl„ttern.
+
+
+DIE BATTLEMECH-/FAHRZEUG-DATENBLЋTTER
+
+Die fertig ausgefЃllten Datenbl„tter sind als PCX-Graphikdateien mit einer
+Aufl”sung von 640 x 875 bei 16 Farben (Graustufen) angelegt. Die relativ
+geringe Aufl”sung und Farbanzahl wurde fЃr diese Graphikdateien gew„hlt,
+um die DatenЃbertragung des Pakets wegen des (im Vergleich zu
+hochaufl”senden Graphiken) geringeren Datenumfangs m”glichst rasch und
+problemlos zu gestalten.
+
+Die Datenbl„tter selbst entsprechen weitestgehend der Ѓblichen BattleTech-
+Norm, sind jedoch um einige Details erg„nzt worden:
+
+Sie werden entdecken, daб die Munition der verschiedenen Waffensysteme auf
+den Datenbl„ttern direkt unterhalb des entsprechenden GeschЃtzes zusammen
+mit der Trefferzonenangabe in Form abkreuzbarer Punkte (ganz „hnlich wie
+bei den Panzerungspunkten) vermerkt wurde. Wir hoffen, daб Ihnen diese Art
+und Weise der Munitionsabrechnung entgegenkommt.
+Diese besondere Art der Munitionsverwaltung „ndert aber natЃrlich nichts
+an der Regel, nach der eine Waffe aus beliebigen Munitionskammern
+nachgeladen werden kann, solange es sich nur um den richtigen Munitionstyp
+handelt.
+
+Desweiteren werden sie den sogenannten "Rundenz„hler" bemerken, der Ihnen
+als kleine Spielhilfe dienen mag. In der Bwegungsphase jeder Runde k”nnen
+Sie nun das K„stchen mit der jeweiligen Bewegungsart der Einheit ankreuzen
+(G=Gehen, L=Laufen, S=Springen fЃr BattleMechs; bzw.
+E=Einsatzgeschwindigkeit, H=H”chstgeschwindigkeit fЃr Fahrzeuge),
+und gleich daneben auch noch die Anzahl der zurЃckgelegten Hexe
+verzeichnen - beide Informationen werden in der Waffeneinsatzphase ja
+wieder ben”tigt. Auбerdem haben wir bei jedem Rundeneintrag einen kleinen
+Freiraum gelassen, um dort die W„rmeentwicklung nachhalten zu k”nnen.
+
+Wir hoffen, Sie finden diese kleinen Ged„chtnisstЃtzen nЃtzlich.
+
+
+--- Preview: CITECH-2.TXT ---
+
+CITYTECH - DER ERSTE KONTAKT - SZENARIO 2
+
+Dieses speziell zu Benutzung mit der CITYTECH-Box entwickelten
+Brettspiel-Szenario schildern ausschnittsweise die
+Auseinandersetzung um den Planeten Black Earth, nachdem er zu
+Beginn der zweiten Eroberungsphase im Mai 3050 von der
+Gerfalken Galaxie des Clans Jadefalken angegriffen wurde. Zu
+der Zeit wurde der Planet von Elementen der Ersten Grabwanderer
+und der Siebzehnten Skye Regimentskampfgruppe (RKG) verteidigt.
+
+
+SZENARIO 2: HЋUSERKAMPF
+
+Das nun folgenden zweite Szenario befasst sich mit dem
+Schicksal der drei anderen Mechs der Delta Nova, die zur
+gleichen Zeit, als ihr AnfЃhrer in einen Hinterhalt ger„t,
+gerade in die kleine Siedlung vor dem Raumhafen eindringen...
+
+
+SITUATION
+
+Der kommandierende Offizier der Verteidiger von Black Earth
+hatte sich entschlossen, die angreifenden Clans bereits
+m”glichst weit im Vorfeld des einzigen Raumhafens des Planeten
+abzufangen. Das kleine St„dtchen Winforth war bereits ger„umt
+worden, bevor die Angreifer der Gerfalken-Galaxie sich
+n„herten, doch als vorgeschobene Beobachter drei einzelne Clan-
+Mechs in der Siedlung meldeten, entschloб man sich, noch einmal
+ein gemischtes Kontingent von Einheiten der 17. Skye RKG
+dorthin zu entsenden - immer in der Hoffnung, daб man in der
+relativen Beengtheit der Straбen einer Stadt bessere Chancen
+gegen einen Gegner hat, der auf dem freien Felde kaum zu
+schlagen ist.
+
+
+SPIELVORBEREITUNGEN
+
+Verwenden Sie eine einzelne CITYTECH-Karte (SPIELPLA.PCX).
+Belegen Sie den asphaltierten Teil der Karte gleichm„бig und
+nach Belieben mit den Geb„uden, die der CITYTECH-Box beiliegen;
+allerdings dЃrfen keine HD-Geb„ude verwendet werden. Achten Sie
+darauf, das kein Geb„ude ein Hex mit einem anderen Geb„ude
+darin berЃhrt, um eine leichte Bebauung innerhalb der Siedlung
+zu simulieren.
+
+
+ANGREIFER
+
+Die Angreifer bestehen aus Elementen der 17. Skye
+Regimentskampfgruppe:
+
+Gruppe 1
+Leutnant Natasia Tadaki,
+     GRF-1N GRIFFIN (BordschЃtze 4, Mechpilot 5)
+Mechkrieger Tim,
+     PXH-1 PHOENIX HAWK (BordschЃtze 4, Mechpilot 5)
+Mechkrieger Wolf,
+     STG-3R STINGER (BordschЃtze 3, Mechpilot 4)
+Mechkrieger Cameron,
+     WSP-1A WASP (BordschЃtze 4, Mechpilot 5)
+
+Gruppe 2
+1 CONDOR, Schwerer Schwebepanzer (BordschЃtze 4, Fahrer 5)
+1 VEDETTE, mittelschwerer Panzer (BordschЃtze 4, Fahrer 5)
+1 DEMOLISHER, Schwerer Panzer (BordschЃtze 4, Fahrer 5)
+1 HETZER, SturmgeschЃtz (BordschЃtze 4, Fahrer 5)
+5 ZЃge MASCHINENGEWEHR-MOTORISIERTE INFANTERIE
+
+Aufstellung
+Die Gruppen 1 und 2 kommen in der ersten Runde des Spiels Ѓber
+einander gegenЃberliegende Seiten der Karte ins Spiel. Der
+Angreifer muб dem Verteidiger vor dem AuswЃrfeln der Initiative
+fЃr die erste Spielrunde die von ihm ausgew„hlten Eintritts-
+Seiten und zugeh”rigen Gruppen benennen.
+
+
+VERTEIDIGER
+
+Die Verteidiger sind die drei restlichen Mechs der Delta Nova
+des 305. Angriffs-Sternhaufens:
+
+Mechkrieger DeWayne,
+     MAD CAT (Prim„r) (BordschЃtze 3, Mechpilot 4)
+Mechkrieger Briggur,
+     BLACK HAWK (Prim„r) (BordschЃtze 3, Mechpilot 4)
+Mechkrieger Flavus,
+     ULLER (Prim„r) (BordschЃtze 3, Mechpilot 4)
+
+Aufstellung
+Die Clans stellen sich zuerst auf. Sie mЃssen ihre
+Startpositionen so w„hlen, daб sie sich auf dem asphaltierten
+Bereich der Karte befinden.
+
+
+SIEGBEDINGUNGEN
+
+Es gewinnt die Seite, der es gelingt, s„mtliche Einheiten des
+Gegners zu vernichten.
+
+
+SONDERREGELN
+
+Die Clans spielen in diesem Szenario nach den Regeln der
+Ehrenstufe 2.
+
+

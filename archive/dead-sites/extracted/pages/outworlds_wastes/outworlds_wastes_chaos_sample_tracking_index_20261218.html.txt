@@ -1,0 +1,495 @@
+SOURCE: https://outworlds-chaos.jeremylt.org/sample-tracking.html
+LIVE FETCH: 20261218 UTC
+FILE: pages/outworlds_wastes/outworlds_wastes_chaos_sample_tracking_index_20261218.html
+TITLE: Outworlds Wastes: Chaos Campaign: sample tracking page
+
+1 Introduction
+2 Background
+3 Force Construction
+4 Force Maintenance
+5 DropShip
+Customization
+6 Event Play
+7 League Play
+8 Tracks
+9 Renorsal Reversal
+10 Outworlds
+Wastes Maps
+11 Sample Tracking
+12 Sample Forces
+13 Force BV Adjustments
+14 Combat
+Vehicle Primer
+15 References
+16 Downloads
+[ Last Section ][ Home ][ Next Section ]
+11 Sample Tracking
+11.1 Event Play Force Roster
+11.2 League Play Force Roster
+11.3 DropShip Customization
+11.1 Event Play Force Roster
+| | | | | | |
+Bay
+|
+Unit
+|
+Pilot
+|
+Gunnery
+|
+Piloting
+|
+BV
+|
+PV
+|
+| | | | | | |
+|
+’Mechs (1 per bay)
+| | | | | | |
+1
+|
+|
+|
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+3
+|
+|
+|
+|
+|
+|
+|
+4
+|
+|
+|
+|
+|
+|
+|
+5
+|
+|
+|
+|
+|
+|
+|
+6
+|
+|
+|
+|
+|
+|
+|
+| | | | | | |
+|
+Combat Vehicles (2 per bay)
+| | | | | | |
+1
+|
+|
+|
+|
+|
+|
+|
+1
+|
+|
+|
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+3
+|
+|
+|
+|
+|
+|
+|
+3
+|
+|
+|
+|
+|
+|
+|
+| | | | | | |
+|
+ProtoMechs (5 per bay)
+| | | | | | |
+1
+|
+|
+|
+|
+|
+|
+|
+1
+|
+|
+|
+|
+|
+|
+|
+1
+|
+|
+|
+|
+|
+|
+|
+1
+|
+|
+|
+|
+|
+|
+|
+1
+|
+|
+|
+|
+|
+|
+|
+| | | | | | |
+|
+Infantry/Battle Armor (15 tons per bay)
+| | | | | | |
+1
+|
+|
+|
+|
+|
+|
+|
+1
+|
+|
+|
+|
+|
+|
+|
+1
+|
+|
+|
+|
+|
+|
+|
+| | | | | | |
+| |
+Total Bays (8 max)
+| |
+Total BV/PV
+| | | | | | |
+11.2 League Play Force Roster
+| | | | | | |
+Bay
+|
+Unit
+|
+Pilot
+|
+Gunnery
+|
+Piloting
+|
+BV
+|
+PV
+|
+| | | | | | |
+|
+’Mechs (1 per bay)
+| | | | | | |
+1
+|
+|
+|
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+3
+|
+|
+|
+|
+|
+|
+|
+4
+|
+|
+|
+|
+|
+|
+|
+5
+|
+|
+|
+|
+|
+|
+|
+6
+|
+|
+|
+|
+|
+|
+|
+| | | | | | |
+|
+Combat Vehicles (2 per bay)
+| | | | | | |
+1
+|
+|
+|
+|
+|
+|
+|
+1
+|
+|
+|
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+3
+|
+|
+|
+|
+|
+|
+|
+3
+|
+|
+|
+|
+|
+|
+|
+| | | | | | |
+|
+ProtoMechs (5 per bay)
+| | | | | | |
+1
+|
+|
+|
+|
+|
+|
+|
+1
+|
+|
+|
+|
+|
+|
+|
+1
+|
+|
+|
+|
+|
+|
+|
+1
+|
+|
+|
+|
+|
+|
+|
+1
+|
+|
+|
+|
+|
+|
+|
+| | | | | | |
+|
+Infantry/Battle Armor (15 tons per bay)
+| | | | | | |
+1
+|
+|
+|
+|
+|
+|
+|
+1
+|
+|
+|
+|
+|
+|
+|
+1
+|
+|
+|
+|
+|
+|
+|
+| | | | | | |
+| |
+Total Bays (8 max)
+| |
+Total BV/PV
+| | | | | | |
+11.3 DropShip Customization
+| |
+Dropship Name
+|
+| |
+|
+| |
+Dropship Upgrades
+|
+Level
+|
+Category
+|
+| |
+|
+’Mech Maintenance
+|
+| |
+|
+Ground Combat Vehicle Maintenance
+|
+| |
+|
+VTOL Combat Vehicle Maintenance
+|
+| |
+|
+Aerospace Unit Maintenance
+|
+| |
+|
+ProtoMech Maintenance
+|
+| |
+|
+Machine Shop
+|
+| |
+|
+Medical Bay
+|
+| |
+|
+Infantry Quarters
+|
+| |
+|
+Simulators
+|
+| |
+|
+Bay Configuration Limits
+|
+|
+Limits exchanged:
+|
+|
+|
+|
+Limits exchanged:
+|
+|
+|
+|
+Limits exchanged:
+|
+|
+|
+| |
+[ Last Section ][ Home ][ Next Section ]

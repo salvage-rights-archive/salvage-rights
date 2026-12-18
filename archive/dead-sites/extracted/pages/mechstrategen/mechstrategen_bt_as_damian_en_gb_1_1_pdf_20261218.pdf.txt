@@ -1,0 +1,2146 @@
+SOURCE: https://mechstrategen.de/wp-content/uploads/2025/12/BT_AS_damian-en-GB_1_1.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/mechstrategen/mechstrategen_bt_as_damian_en_gb_1_1_pdf_20261218.pdf
+TITLE: Battle for Damian - Campaign Booklet (MechStrategen)
+
+Clan Ghost Bear vs. the Elite of the Free Republic of
+
+                                                   1
+
+                                Unofficial fan product by S�ren Spieckermann
+       All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+Change history
+
+Version  Date        Change
+  1.0    22 August   Initial version
+         2025
+  1.0    14. Nov.    Translation
+         2025
+  1.1    18.12.2025  Corrections
+
+                                             2
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+Table of contents
+
+1. Acknowledgements ............................................................................................ 5
+2. Introduction ........................................................................................................ 6
+
+       The background story: Operation "The Battle for Damian"................................. 6
+       Why this campaign is perfect for beginners........................................................ 8
+       Highlights of the campaign: ................................................................................ 9
+       Who is "Battle for Damian" suitable for?............................................................. 9
+3. Campaign Rules................................................................................................11
+       Unit selection.....................................................................................................11
+       Campaign rules .................................................................................................11
+       Map size........................................................................................................... 13
+       Missions ........................................................................................................... 14
+       Draw - Tactical Victory ..................................................................................... 14
+       Duration of a mission ....................................................................................... 14
+       Unit deployment ............................................................................................... 14
+       Playing surface design ..................................................................................... 14
+4. Campaign tree.................................................................................................. 16
+5. Rule adjustments & optional rules .................................................................... 17
+       Special mission rules ....................................................................................... 18
+6. Mission descriptions ......................................................................................... 22
+       Mission: Ambush .............................................................................................. 22
+       Mission: Defence.............................................................................................. 24
+       Mission: Destroy supplies................................................................................. 26
+       Mission: Attack (1) ............................................................................................ 29
+       Mission: Reconnaissance................................................................................. 31
+       Mission: Attack (2) ............................................................................................ 34
+       Mission: Conquest............................................................................................ 37
+       Mission: Capture the Flag ................................................................................ 39
+       Mission: Breakthrough ..................................................................................... 42
+       Mission: Destruction ......................................................................................... 44
+7. Index and image sources ................................................................................. 47
+8. Imprint .............................................................................................................. 47
+
+                                                        3
+
+                                      Unofficial fan product by S�ren Spieckermann
+            All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+9. Appendix: Layout types .................................................................................... 48
+10. Appendix: Quick Sheets................................................................................. 54
+
+                                             4
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+1. Acknowledgements
+
+A big thank you to the Bad Emstal Strategy Game Club for their support (especially
+with the images) and inspiration in creating this campaign description.
+Another thank you goes to the members of the Discord server "BattleTech DE", who
+contributed significantly to the success of this project with their expertise, creative
+suggestions and enthusiasm in countless discussions.
+Your support shows how strong the Battletech community is and how it grows
+together. Thank you for being part of this project and bringing it to life!
+Best regards
+S�ren Spieckermann
+
+                                                        5
+
+                                      Unofficial fan product by S�ren Spieckermann
+            All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+2. Introduction
+
+Battle for Damian - Campaign Scenario for Battletech Alpha Strike
+
+A beginner's adventure in the era of the Clan invasion
+
+Are you Battletech fans looking to make the leap from classic single battles to an
+exciting campaign? Then the "Battle for Damian" scenario is just right for you! This
+campaign scenario for Battletech Alpha Strike, specially developed for beginners,
+takes you into the merciless conflicts of the Clan Invasion - a time when intrigue,
+strategic manoeuvres and explosive battles were the order of the day.
+
+The background story: Operation "The Battle for Damian"
+
+The year is 3052. The Clan Invasion War is raging, and the Clans continue their
+unstoppable advance into the Inner Sphere. After the recent battles for Tukayyid, in
+which the Clans suffered heavy losses, the Free Republic of Rasalhaag is weakened
+but not broken. One of the most hotly contested planets in this conflict is Damian, a
+resource-rich world near the border with the territories controlled by Clan Ghost Bear.
+Conquered by Clan Ghost Bear in 3050, resistance still remains on the planet.
+
+Damian, once a peaceful colonial world with a mix of agricultural and industrial
+settlements, is strategically invaluable. Its mines supply the rare metal boranite, which
+is essential for the production of modern weapons and mech technology. The Clan
+Ghost Bear, in search of honour and expansion, has set its sights on this vital world -
+and the Bear's claws are ready to strike.
+
+The Ghost Bear's goal
+
+Clan Ghost Bear has regrouped after Tukayyid and is counting on a precision strike to
+finally conquer Damian and use it as a supply base for future invasions. The Great
+Council of Clans has designated the complete conquest of the planet as a key priority
+in order to secure supply routes and further weaken the presence of the Free Republic
+of Rasalhaag. The invasion in 3050 had only partially conquered the world.
+
+Star Colonel Torin Tseng, a rising commander of the Ghost Bears, leads the invasion
+force. Torin is known for his tactical brilliance and focus on discipline, which fits
+perfectly with the clan's ethos. He sees Damian not only as a strategic target, but also
+as an opportunity to restore the clan's honour after the setbacks on Tukayyid.
+
+                                             6
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+The Planet Damian
+
+Damian is a cold, harsh world whose dense forests, frozen lakes and rugged mountain
+ranges make any military operation a challenge. The capital, Gr�fjell, a fortified
+industrial centre, lies in a valley surrounded by snow-capped mountains. There, the
+Free Republic has stationed one of its most valuable units: the 3rd Hussar Company.
+
+The Hussars are known for their resilience and ability to bring even overwhelming
+opponents to their knees. With experienced mech pilots and state-of-the-art machines,
+they represent the Republic's hope against the seemingly unstoppable Clans.
+
+The Battle for Damian
+
+On the morning of 15 November 3052, the Ghost Bear Clan descends from orbit above
+Damian. Their drop ships land in perfect formation and deploy OmniMechs such as the
+Mad Dog (Vulture), Dire Wolf (Daishi) and Timber Wolf (Mad Cat). Within hours, the
+Clans secure several outposts. But the Ghost Bears underestimate the determination
+of the 3rd Hussar Company.
+
+The Ghost Bears are convinced that they can take Damian completely in a lightning
+attack. The invasion in 3050 had only limited local success. Star Colonel Torin Tseng
+personally leads his elite troops and challenges the Hussar commanders to a formal
+Trial of Possession. But Major Helga Kaarina of the Hussars rejects the challenge and
+declares that Damian will be defended not by honour, but by blood.
+
+The Ghost Bears are forced to capture Damian in open combat. What was planned as
+a simple blitzkrieg develops into a bloody war of attrition that tests the tactical and
+technical skills of both sides.
+
+The defenders' strategy
+
+The Hussars rely on guerrilla tactics and use Damian's natural environment to their
+advantage. In the planet's narrow valleys and forests, they set up ambushes to slow
+down the clans. Their Griffin, Shadow Hawk and Catapult mechs are optimised for their
+environment and ideal for hit-and-run attacks.
+
+Major Helga Kaarina leads her troops with unparalleled boldness. She knows that
+reinforcements from the nearby Jarett system are on their way, but the Hussars must
+hold out for at least a week to allow the 3rd Rasalhaag Guard to arrive. Every hour
+they gain means hope for Damian.
+
+                                                        7
+
+                                      Unofficial fan product by S�ren Spieckermann
+            All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+The Ghost Bears' counterattack
+The Ghost Bears rely on their technical superiority and discipline. OmniMechs such as
+the Kodiak, the clan's trademark, carry out brutal attacks and tear holes in the Hussars'
+defensive lines. But Damian's magnetic storms and the planet's unpredictable
+geography make it difficult even for the Ghost Bears to advance.
+
+Star Colonel Torin Tseng realises that he must regain the initiative before the
+Rasalhaag reinforcements arrive. In a daring move, he orders a direct attack on
+Gr�fjell, regardless of the losses. Torin himself pilots his personalised Dire Wolf and
+leads the attack.
+
+The turning point
+On the seventh day of the conflict, the battle for Gr�fjell escalates. The Ghost Bears
+advance with full force, but the Hussars have one last plan. Major Kaarina leads a
+surprise attack on the clans' supply lines, while the city's defenders desperately fend
+off the main attacks. The Hussars succeed in severely damaging Torin's command unit,
+but the losses on both sides are devastating.
+
+In a final duel, Torin Tseng and Helga Kaarina face each other. Her Warhammer takes
+on his Dire Wolf, while the battle rages around them. Both warriors fight with everything
+they have, but ultimately Kaarina manages to destroy Torin's mech. The Star Colonel
+survives, seriously injured, but the loss of his mech forces the Ghost Bears to retreat.
+
+Aftermath
+The Battle of Damian is a Pyrrhic victory for the Free Republic of Rasalhaag. The 3rd
+Hussars Company has suffered heavy losses, but it has held the planet and stopped
+the advance of Clan Ghost Bear.
+
+For the Ghost Bears, the retreat is a bitter defeat that gnaws at their pride. But they
+vow to return one day to bring Damian under their control. For the people of Damian,
+however, the name "Wolves of Rasalhaag" becomes a symbol of resistance and hope.
+
+Why this campaign is perfect for beginners
+
+"Battle for Damian" was specially designed to introduce new players to campaigns in
+the Battletech universe. It's not just about connected battles, but also about the exciting
+dynamics of strategic decisions and evolving storylines. Unlike the other two
+
+                                                        8
+
+                                      Unofficial fan product by S�ren Spieckermann
+            All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+campaigns, "The Battle for Brixtania" and "Broken Sword", the campaign elements
+have been expanded even further.
+
+Highlights of the campaign:
+
+Interconnected missions: Instead of isolated battles, players experience a continuous
+storyline in which their victories and defeats influence the course of the campaign.
+
+Simple rules for beginners: The campaign uses the Alpha Strike rules, which enable
+fast and dynamic games.
+
+Focus on factions: Players take on the roles of the Clans or defenders of the Free
+Republic - each with unique objectives, challenges and strategies.
+
+Tactical depth: Each mission presents unique challenges and requires players to adapt
+to changing conditions. Planning, risk-taking and wise use of resources are the keys
+to success.
+
+Who is "Battle for Damian" suitable for?
+
+Beginners: Those who have only experienced Battletech in single battles will
+experience the fascination of connected campaigns for the first time here.
+
+Experienced players: Even veterans who want to introduce new players to the universe
+will find this campaign offers the perfect balance of accessibility and tactical depth.
+Players can also expand the campaign themselves with additional rules.
+
+Groups with limited time: Thanks to the modular structure of the campaign, missions
+can be played flexibly - whether in one large session or spread over several evenings.
+
+The battle begins: Will you save the planet, or is it doomed?
+
+This campaign is intended for BattleTech Alpha Strike Quick Rules. It has been
+supplemented with some optional rules from Commander's Edition Version 7 and
+campaign rules.
+
+                                             9
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+Each gaming group is free to deviate from these rules and, for example, play according
+to the expanded rules of the Commander's Edition. The campaign is not designed as
+a tournament campaign, but is intended to give players the opportunity to play a few
+interesting rounds of Battletech Alpha Strike.
+
+The campaign is deliberately kept simple. The campaign elements are somewhat more
+developed than in the first campaigns, "Battle for Brixtania" and "Broken Sword". For
+example, units destroyed in one mission cannot be used again directly in the next
+mission and must be repaired.
+
+The campaigns are suitable for playing with pure Battlemecheinheiten units as well as
+mixed units (Battlemechs plus vehicles, VTOLs and infantry).
+
+The campaign is set during the Clan Invasion (3050 - 3061).
+
+Players have the option of competing as Clan Ghost Bears or units of the Free
+Republic. However, the correct colour scheme of the units is not important.
+
+For example, if someone has painted their units in Davion colours, they can of course
+use them.
+
+                                            10
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+3. Campaign Rules
+
+Unit selection
+
+The campaign includes different types of missions. In each mission, units up to a
+certain total PV value can be led into battle.
+
+Before each mission, each player selects the units they want to use in that mission
+from their unit pool. The mission limit (total VP value) for the player's side must not be
+exceeded. Players are free to use less than the VP specified in the mission.
+
+It is recommended that each player use a unit pool with a total PV value of 500 PV. For
+example, one or two "extended companies" (12-16 BattleMechs plus vehicles/infantry
+per company).
+
+The campaign is set in the Clan Invasion era (3050-3062), which should be taken into
+account when selecting units for the unit pool. The "Master Unit List"
+(http://masterunitlist.info/) provides assistance with this.
+
+Players should only field units that are available in their time period and fit their faction.
+
+However, any other time period may be played upon agreement between the players.
+Alternatively, units may be selected freely, based solely on their PV values.
+
+All units have a skill value of 4 in the standard rules and start the first mission
+undamaged.
+
+Campaign rules
+
+General
+
+    � All units are generally subject to the "Forced Withdrawal" rule, unless otherwise
+         specified in the mission description.
+
+    � All pilots start the first mission of the campaign with a maximum skill value of 4.
+    � Within a mission, a maximum of one unit with a skill level of 1 and two units with a
+
+         skill level of 2 can be deployed. All other units must have a skill level of 3 or lower.
+    � Each player starts the campaign with six (6) repair kits. Repair kits can be used at the
+
+         end of each mission to repair destroyed units so that they are ready for use in the next
+         mission.
+
+Weather
+
+Before each mission, but after the players have announced their unit line-up for the
+mission, the environmental conditions (weather/time of day) for the mission are
+determined by rolling the dice. These environmental conditions influence the maximum
+line of sight (LOS) that is possible. The LOS is generally blocked for units that are
+further away. Two D6 dice are rolled for the environmental conditions.
+
+                                            11
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product                  Version 1.0
+
+Dice value      Effect
+2 or 3          Pitch-black night with thunderstorm. LOS max. 6 inches -
+                only short-range attacks or indirect fire possible
+4 or 5          Night, snowstorm. LOS max. 16 inches
+5 or 6          Fog. LOS max. 24 inches
+7 or 8          Twilight, dawn, rain (torrential): LOS max. 30 inches
+8 or 9          Rain, snow showers: LOS max. 42 inches
+>9              Normal daylight LOS max. 120 inches
+
+It is recommended that the player who lost the previous mission always rolls the dice
+to determine the environmental conditions.
+
+Optional rule:
+
+Environmental conditions do not affect the hit roll (ATTACK MODIFIERS). Optionally,
+the following hit modifiers can be used:
+
+Dice value                           Additional attack modifier
+Pitch-black night with thunderstorm  +2
+Night, snowstorm                     +1
+Fog                                  +1
+Twilight, dawn, rain (torrential)    +1
+Rain, snow showers                   +0
+Normal daylight                      +0
+
+Survival of units and experience
+
+� All units destroyed in a mission must make a "survival roll" for the pilot. Roll a D6.
+
+o With a value of 1 (one), the (Mech) pilot has been fatally wounded. In the next
+
+mission (see Repairing Units), the unit will once again have a skill of 4 (or the
+
+current value if the unit had a skill value of >4 when it was destroyed).
+
+o With a value of 6 (six), the pilot has been wounded. In the next mission in which
+
+the unit is deployed, a replacement pilot with a skill of 4 must control the unit
+
+(or with the current value if the unit had a skill value of >4). Only in the mission
+
+after that will the unit have its original pilot with his skill value again.
+
+o A dice roll of 2 to 5 has no effect on the pilot. He was able to successfully escape
+
+from the destroyed unit.
+
+� At the end of a mission, units that have not been destroyed can gain experience. Each
+
+unit that has not been destroyed and has destroyed at least one enemy unit in the mission
+
+performs an "experience roll" with two D6 dice.
+
+The following rules apply:
+
+Dice roll       Effect
+
+3 to 11         Skill level remains constant (no experience gain)
+
+2 or 12         Skill level of the unit increases by +1 from the next mission
+
+                onwards
+
+A maximum of two units per player and mission can gain a skill level increase. The
+
+respective player must decide in which order of units they will roll for experience. Once
+
+                                            12
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product                              Version 1.0
+
+two of a player's units have gained a skill level increase, the experience rolls for that
+player are finished.
+Example: An ARC-6R (Archer), LCT-1V (Locust), STK-3H (Stalker) and a WHM-6D
+(Warhammer) survived and destroyed at least one enemy. Player A now makes an
+experience roll for all these units. He determines the following order:
+
+    � Selected order: ARC, STK, WHM and then LCT
+             o He rolls a 2 for the ARC. This unit receives +1 skill rating
+             o For the STK, he rolls a 7. This unit gains no experience
+             o For the WHM, he rolls a 12. This unit receives +1 skill rating
+             o This means he has reached the maximum of 2 skill upgrades. He cannot
+                  roll for experience for the LCT.
+
+Note: The skill rating increase also changes the unit's PV rating. This may cause the
+unit pool to exceed the 500 PV limit during the campaign. This is permissible. However,
+the changed PV rating must be taken into account for a single mission and its PV limit.
+
+Repairing units
+
+� All units that are destroyed in a mission cannot be used for the next mission in the
+
+campaign (no field repairs possible). After a mission "break", the units are then ready
+
+for action again.
+
+� Damaged units are fully operational again at the start of the next mission.
+
+� All units destroyed in a mission by an ammunition explosion or cockpit hit (critical hits)
+
+cannot be used for the next two missions of the campaign (no field repairs possible).
+
+After two "break" missions, the units are ready for action again.
+
+o For vehicles, critical hits are "ammunition explosion" or "crew killed".
+
+� A destroyed unit can be made ready for the next mission immediately by using a "repair
+
+kit" at the end of the mission. This reduces the number of repair kits still available to
+
+the player by 1. If a player has no repair kits left, this option is not available.
+
+� Optional rule for damaged units: Units that have lost all armour points and at least one
+
+structure point in combat (but have not been destroyed) make a "repair roll" with two
+
+D6 dice.
+
+The following rules apply:
+
+Dice value Effect
+
+2 to 7             All structure points and half of the armour are repaired until
+
+                   the start of the next mission. If the unit is not used in the next
+
+                   mission, it is completely repaired.
+
+8 or higher The unit is completely repaired and is available for the next
+
+                   mission with full structure and armour points.
+
+Map size
+
+The usual map size for missions is 44 x 34 inches (approx. 111 cm x 86 cm). This size
+corresponds to two Battletech neoprene maps placed side by side (each measuring
+34 x 22 inches). However, other map sizes can also be used. The layout specifications
+in the respective mission must then be adjusted accordingly. The author of the
+campaign prefers to play on a 180 cm x 120 cm playing surface.
+
+                                                       13
+
+                                      Unofficial fan product by S�ren Spieckermann
+            All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+Missions
+
+The campaign is divided into different missions. Depending on the outcome of a
+mission, you follow the campaign tree to the next mission.
+
+Before the start of each mission (with the exception of the first mission), a 1D6 roll (a
+six-sided die) is made by the player who successfully completed the previous mission
+(see also "Tie - Tactical Victory"). The result determines further mission characteristics.
+This "momentum" roll is intended to simulate the player who was successful in the
+previous mission having an advantage and the "campaign initiative". This "campaign
+initiative" rule does not apply to the first mission of the campaign.
+
+Draw - Tactical Victory
+
+If neither player can achieve their victory condition within the mission duration, the
+battle is considered a draw. In order to still determine a "winner" (for the campaign
+initiative roll), the PV values of the destroyed units per player are added together. The
+player who has destroyed more of the opponent's PV is the tactical winner of the
+mission. If both players have destroyed the same amount of the opponent's PV, a roll
+of 2D6 decides the tactical winner. The player with the higher dice roll wins. If both
+players roll the same number, the roll is repeated.
+
+Duration of a mission
+
+Unless otherwise specified, a mission lasts a maximum of 8 rounds.
+
+Unit deployment
+
+The player who lost the initiative roll in round 1 deploys their first unit first. The other
+units are then deployed alternately. (Standard deployment rule from Alpha Strike)
+
+Playing surface design
+
+In Alpha Strike, the available playing area is usually selected by mutual agreement
+between both players. However, it is also possible to roll dice to determine who sets
+up the terrain. To do this, each player rolls two six-sided dice (2D6). The player who
+rolls the lower number places the terrain on the playing field (observe the mission
+rules!). The winner chooses which side to start from.
+
+The mission descriptions specify a layout type for the playing area. The following
+layout types are available:
+
+    � City
+    � Countryside
+    � Urban terrain
+
+                                            14
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product              Version 1.0
+
+Sample images for each layout type are provided in the appendix. These sample
+images are for rough guidance only and illustrate what the terrain should look like.
+
+Image1 : Battletech AlphaStrike game situation. Image source:
+Xinthius
+
+                                            15
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+4. Campaign tree                Victory for the Ghost Bear
+                                Clan
+      Victory Free Republic of
+      Rasalhaag
+
+        Defence                 Attack (1)                  Conquest
+
+Ambush
+
+                                                            Recovery      Destruction
+
+        Destroy                 Reconnaissance
+        supplies
+                                   Attack (2)
+                                                            Breakthrough
+
+                                                                            16
+
+                                                         Unofficial fan product by S�ren Spieckermann
+                                All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+5. Rule adjustments & optional rules
+
+These rules are intended to ensure that the campaign can be played quickly and
+within a framework that fits the story. Of course, you can deviate from them or add
+additional rules from the CM rulebook.
+
+Force Building (CM: Page 110)
+
+This rule is optional: please discuss with your opponent whether to use the special
+rules for star/lance formations.
+
+Multiple Attack Rolls (CM pages 174, 175)
+
+A separate roll of 2D6 is made for each damage point.
+
+Special Command Abilities (CM page 76 ff.)
+
+Special Abilities of units may be used. However, some of the special abilities only
+make sense if other optional rules are also applied. E.g. LRM/SRM in use with the
+rules for different types of ammunition. Special abilities that are generally useful and
+should be used are: CAR, CASE, CASEII, IF, FLK, REAR, HAT, OMNI, MEL, MEC,
+OVL, IT, TUR and ENE.
+
+Special Pilot Abilities, Special Command Abilities and Formation Bonus Abilities are
+not applicable. However, these can be used by agreement.
+
+Forced Withdrawal (CM pages 126/127)
+
+In general, the forced withdrawal rule applies to clan units in every battle. The units of
+the Free Republic are fighting for their survival and are not subject to this rule.
+In the event of a forced withdrawal, every unit must retreat from the playing field at
+maximum speed (the unit does not have to sprint, but may do so if desired) when it
+has only half of its internal structure points remaining. The remaining half of the
+internal structure is rounded down when determining the remaining internal structure.
+So a Vulture Prime with 3 internal structure points must only retreat when it has lost 2
+internal structure points, not when it loses its first point.
+
+Unit withdrawal
+
+If a player realises that they can no longer win, or if they want to avoid unnecessary
+losses, they can withdraw units. To do this, they move the unit over any edge of the
+playing field and thus off the map. A unit that has left the playing field in this way
+cannot return within the same mission. Leaving the map without abandoning the
+mission (e.g. to save a unit from destruction) is not permitted (except for the Force
+Withdrawal rule). If a player withdraws, they must announce this before the
+Movement phase. From this point on ( ), all of their units must withdraw from the
+playing field in accordance with the "Forced Withdrawal" rules.
+
+                                                       17
+
+                                      Unofficial fan product by S�ren Spieckermann
+            All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+Units that have been withdrawn in this way are counted as units that have been
+forced to withdraw by "Forced Withdrawal" for the purposes of the mission's victory
+conditions.
+
+Skill Value (CM page 29)
+
+All units have a skill value of 4 or higher at the start of the campaign. This default
+setting can be changed by agreement. Please note: Changing a unit's skill value also
+changes the unit's PV value!
+
+Units can gain skill value improvements (experience) during the course of the
+campaign. (see chapter Campaign Rules)
+
+                      2 : Battletech AlphaStrike game situation. Image source: Strategiespielfreunde Bad Emstal
+                      e.V.
+
+Special mission rules
+
+Some missions have additional mission rules. These are explained in more detail
+here.
+Defence (e.g. landing zones or supply depots)
+If at the end of a round at least one unit of a player is within a terrain (and no other
+enemy unit), then the terrain is considered "held" for that round. A player is
+considered to be within the terrain if at least half of their playing piece's base is on
+
+                                                       18
+
+                                      Unofficial fan product by S�ren Spieckermann
+            All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+the terrain. The area of the terrain can be determined by an objective marker (e.g. a
+printed circle/rectangle with a diameter/edge length of x inches) or by the terrain
+model itself.
+
+Reconnaissance (e.g. scouting buildings to identify an observation post)
+
+If, at the end of a round, at least one unit of the player who wants to scout is within 2
+inches of the building, the building is considered "scouted". The other player then
+announces before the next round what type of building it is (e.g. whether it is one of
+the supply bases or not).
+
+Attack (1) / Attack (2)
+
+Buildings that represent a mission objective (e.g. supply buildings) can be destroyed.
+(All other buildings and terrain structures by agreement. The game can then be
+played according to the rules of the Commander's Edition, which allows buildings to
+be destroyed). Each building has a structure value (CF value) described in the
+mission. If a building is attacked, the same rules apply as for an attack on another
+unit. Since the building does not move, a TMM of 0 applies to the building. If the
+structure value has fallen to 0 or less as a result of attacks, the building is considered
+destroyed.
+
+A building is also destroyed if one or more units are placed on the building whose
+size (size value on the unit card) exceeds the weight capacity of the building.
+
+For example, a medium building with a weight capacity of 4. There are two
+BattleMechs on the building at the end of the movement phase. One BattleMech has
+a size of 3, the other a size of 2 (= total 5; and that is greater than the weight capacity
+(4) of the building).
+
+The Alpha Strike Buildings Table can be used for structure values and weight
+capacities.
+
+Reinforcements
+
+                                                       19
+
+                                      Unofficial fan product by S�ren Spieckermann
+            All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+A certain number of BattleMechs/vehicles represent reinforcements that are on their
+way. These reinforcements only arrive after a certain amount of time. The time is
+indicated by a reinforcement value (e.g. 15). At the end of each round, the player
+expecting reinforcements rolls 2D6 and subtracts the rolled value from the
+reinforcement value. If the reinforcement value falls to 0 or below, the reinforcements
+are considered to have arrived and can be placed on the map at the player's
+deployment edge in the following round.
+
+Example: Reinforcement value: 15
+
+    � Reinforcement roll after round 1: 2D6 = 9 Remaining reinforcement value 6 (15-
+         9=6). Reinforcements have not yet arrived.
+
+    � Reinforcement roll after round 2: 2D6 = 4 Remaining reinforcement value 2 (6-
+         4=2). Reinforcements have not yet arrived.
+
+    � Reinforcement roll after round 3: 2D6 = 7 Remaining reinforcement value -5 (2-7=-
+         5). Reinforcements have arrived and will enter the playing area in round 4.
+
+Rescue / Capture the Flag
+
+In a "Capture the Flag" rescue mission, an object must be brought from the enemy's
+territory to your own territory. To do this, a unit must run to the object (direct base
+contact) and remain there at the end of the round. The unit may not carry out any
+weapon attacks during the round. Only then is the item considered to have been
+picked up. This unit must then run back to its own deployment zone. Once it reaches
+the zone, the item is considered to have been successfully returned. If the unit that
+picked up the item is destroyed on the way back, the item remains where it is and
+can be picked up by another unit.
+
+                                            20
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+                                            21
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product                 Version 1.0
+
+6. Mission descriptions
+
+Mission: Ambush
+
+Background story:
+
+The defending 3rd Hussar Company of the Free Republic has lured a unit of the
+
+Clan out of the city and is now attacking it in a pincer ambush.
+
+Duration of the mission Max. 8 rounds or until one of the players has achieved
+
+                              their victory condition.
+
+Usable PV per side
+
+(value may change due                              350 PV
+
+to campaign initiative roll)
+
+Campaign initiative                                n/a
+
+(1D6 roll by the player
+
+who won the previous
+
+mission)
+
+Notes on game board           Layout type: Landscape
+
+design                        The battle takes place in a scenic area. This means
+
+(See also the map layout) that forests, hills and open meadows characterise the
+
+                              playing area. However, there are also small clusters of
+
+                              buildings on the playing area.
+
+                              Important: The area of the centre line (10 inches to
+
+                              the left and right of it) represents an unvegetated
+
+                              plain. No houses or forests/mountains are allowed
+
+                              in this area.
+
+Victory conditions Clan At least 50% (measured by the PV value of the units)
+
+Ghost Bears                   of your own units are not destroyed or forced to retreat.
+
+Victory conditions Free At least 50% (measured by the PV value of the units)
+
+Republic of Rasalhaag         of the clan units are destroyed or forced to retreat.
+
+Unit deployment Ghost The clan's units are deployed within +/- 5 inches of the
+
+Bear Clan                                          centre line.
+
+(See also the map layout) The retreat edge for clan units is represented by the
+
+                              two long edges of the map.
+
+Unit deployment Free          The Free Republic of Rasalhaag units march in via
+
+Republic of Rasalhaag         their two deployment edges.
+
+(See also the map layout)
+
+                                            22
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product                                Version 1.0
+
+Map layout "Ambush"                                               Centre
+                                                                     edg e
+                                                    Min. 44 inches
+
+Min. 34 inches                                               Clan Ghost Bears        Free Republic of Rasalhaag - Deployment Edge
+                                                                deployment zone
+               Free Republic of Rasalhaag - Deployment edge
+
+                                                             Max. 5 Max. 5
+
+                                                             inches inches
+
+                                            23
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product                          Version 1.0
+
+Mission: Defence
+
+Background story:
+
+The clan units survived the ambush. Now the Free Republic is attacking a clan
+
+communications base.
+
+Duration of mission           Max. 8 rounds or until one of the players has achieved
+
+                                              their victory condition.
+
+Usable PV per side
+
+(value may change due                              300 PV
+
+to campaign initiative roll)
+
+Campaign initiative           Dice Effect
+
+(1D6 roll by the player       result
+
+who won the previous          1       No effect
+
+mission)                      2       +1 to every initiative roll for
+
+                                      the clan player in the first two
+
+                                      rounds
+
+                              3       No effect
+
+                              4       +1 to every initiative roll for
+
+                                      the clan player in the first four
+
+                                      rounds
+
+                              5       No effect
+
+                              6       The clan player may bring
+
+                                      +30 PV into play (i.e. 320 PV
+
+                                      total)
+
+Notes on game board                           Layout type: Landscape
+
+design                        The battle takes place in a scenic area. This means
+
+(See also the card layout) that forests, hills and open meadows characterise the
+
+                              playing area. However, there are also small clusters of
+
+                                      buildings on the playing area.
+
+                              Three communication buildings are placed within 2
+
+                                              inches of the centre line.
+
+                              Communication buildings have the following building
+
+                              characteristics (medium military building): CF value
+
+                                      (structure points): 8 / Weight capacity: 4
+
+Victory conditions Clan At least two of the three communication buildings are
+
+Ghost Bears                                      not destroyed.
+
+Victory conditions Free At least two communication facility buildings have been
+
+Republic of Rasalhaag                              destroyed.
+
+Unit deployment Ghost The clan's units are deployed in the clan half of the
+
+Bear Clan                             playing area up to the centre line.
+
+(See also the map layout)
+
+Unit deployment Free The Free Republic units march in via their deployment
+
+Republic of Rasalhaag                              edge.
+
+(See also the map layout)
+
+                                            24
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product              Version 1.0
+                                                   Communication building
+Map layout "Defence"
+
+Min. 34 inchesMin. 44 inches
+
+          Free Republic deployment edge
+
+                                      Centre
+                                          edg e
+                                                           Clan Ghost Bear
+                                                               Deployment Zone
+                                                                       Ghost Bears Clan Edge
+
+Max. 2  max. 2
+inches  inches
+
+                                            25
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product                           Version 1.0
+
+Mission: Destroy supplies
+
+Background story:
+
+The clan units were ambushed and destroyed. The Free Republic units are taking
+
+advantage of this and are now attacking the clan's supply base. The clans are
+
+outnumbered but have called for reinforcements.
+
+Duration of mission           Max. 8 rounds or until one of the players has achieved
+
+                                              their victory condition.
+
+Available VP per side
+
+(value may change due                              250 PV
+
+to campaign initiative roll)
+
+Campaign initiative           Dice Effect
+
+(1D6 roll by the player       result
+
+who won the previous          1       No effect
+
+mission)                      2       +1 on every initiative roll
+
+                              3       No effect
+
+                              4       +1 to every initiative roll
+
+                              5       No effect
+
+                              6       The player may bring +50 PV
+
+                                      into the field (i.e. 300 PV
+
+                                      total)
+
+Notes on game board                   Layout type: Urban terrain
+
+design                        The battle takes place within a populated area. This
+
+(See also the map layout) means that the playing area features woods, hills, open
+
+                                      meadows and a few buildings.
+
+                              Three supply buildings are placed within 2 inches of
+
+                                                 the centre line.
+
+                                 The buildings have the following characteristics
+
+                              (medium military building): CF value (structure points):
+
+                                              8 / weight capacity: 4
+
+Victory conditions Clan          At least two of the three supply buildings are not
+
+Ghost Bears                                        destroyed.
+
+Victory conditions Free At least two supply buildings have been destroyed.
+
+Republic of Rasalhaag
+
+Unit deployment Ghost The clan's units are deployed in the clan half of the
+
+Bear Clan                             playing area up to the centre line.
+
+(See also the map layout) Only 100 VP (of the possible 250 VP) are available for
+
+                                              deployment in round 1.
+
+                              The remaining 150 VP are on their way as
+
+                              reinforcements. See the special mission rule
+
+                              "Reinforcements". The reinforcements arrive after a
+
+                              reinforcement value of 18.
+
+Unit list Free Republic The Free Republic units march in via their deployment
+
+of Rasalhaag                                       edge.
+
+(See also the map layout)
+
+                                            26
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product              Version 1.0
+                                                   Supply building
+Map layout "Destroy Supplies"
+
+Min. 34 inchesMin. 44 inches
+
+          Free Republic Deployment Edge
+
+                                      Centre
+                                          edg e
+                                                           Clan Ghost Bears
+                                                               Deployment Zone
+                                                                       Clan Ghost Bears Edge
+
+Max. 2  max. 2
+inches  inches
+
+                                            27
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+                                            28
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product                    Version 1.0
+
+Mission: Attack (1)
+
+Background story:
+
+The Clan Ghost Bears continue to have the upper hand. They launch an attack and
+
+attempt to take out an important command post of the Free Republic.
+
+The Free Republic units are slightly outnumbered.
+
+Duration of mission           Max. 8 rounds or until one of the players has achieved
+
+                                           their victory condition.
+
+Usable PV per side                    Clan Ghost Bears: 280 PV
+
+(value may change due                      Free Republic: 230 PV
+
+to campaign initiative roll)
+
+Campaign initiative           Dice Effect
+
+(1D6 roll by the player       result
+
+who won the previous          1       No effect
+
+mission)                      2       +1 on every initiative roll
+
+                              3       No effect
+
+                              4       +1 to every
+
+                              5       No effect
+
+                              6       The player may bring +20 PV
+
+                                      into the field
+
+Notes on game board                   Layout type: Landscape
+
+design                        The battle takes place in a scenic area. This means
+
+(See also the card layout) that forests, hills and open meadows characterise the
+
+                                 playing area. There are only a few small additional
+
+                                                      buildings.
+
+                              The player in the role of the Free Republic places an
+
+                                 additional 1 building in their deployment zone (10
+
+                                 inches from the edge towards the centre line).
+
+                                 The building has a CF/Structure value of 5 and a
+
+                                           weight capacity of 2.
+
+                                 See the special mission rule "Attack (1)" for more
+
+                                                      information.
+
+Victory Conditions Clan               The command post is destroyed
+
+Ghost Bears
+
+Victory Conditions Free The command post has survived OR 70% of the clan
+
+Republic of Rasalhaag units (measured by PV value) have been destroyed or
+
+                                      forced to retreat (force withdrawal).
+
+Unit deployment Clan             The clan units march in via their deployment edge.
+
+Ghost Bears
+
+(See also the map layout)
+
+Unit deployment Free          The units of the Free Republic of Rasalhaag march in
+
+Republic of Rasalhaag                 via their deployment edge.
+
+(See also the map layout)
+
+Map layout "Attack (1)"
+
+                                                       29
+
+                                      Unofficial fan product by S�ren Spieckermann
+            All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product              Version 1.0
+                                               Min. 44 inches
+
+Min. 34 inches
+           Clan Ghost Bears Deployment Edge
+
+                                         Centre
+                                            edg e
+
+                                                                                                                       Free Republic deployment edge
+
+Command Post                                                   Max. 10
+                                                               inches
+
+                                            30
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product                          Version 1.0
+
+Mission: Reconnaissance
+
+Background story:
+
+The units of the Free Republic of Rasalhaag launch a reconnaissance mission to
+
+explore the Ghost Bear Clan's observation posts and secure important data.
+
+Duration of mission           Max. 8 rounds or until one of the players has achieved
+
+                                              their victory condition.
+
+Usable VP per side
+
+(value may change due                              250 PV
+
+to campaign initiative roll)
+
+Campaign initiative           Dice Effect
+
+(1D6 roll by the player       result
+
+who won the previous          1       No effect
+
+mission)                      2       +1 to every initiative roll for
+
+                                      the player
+
+                              3       No effect
+
+                              4       +1 to every initiative roll for
+
+                                      the player
+
+                              5       No effect
+
+                              6       The player may bring +20 PV
+
+                                      into the field (i.e. 270 PV
+
+                                      total)
+
+Notes on game board                           Layout type: Landscape
+
+design                        The battle takes place in a virtually uninhabited area.
+
+(See also the card layout) This means that the playing area is characterised by
+
+                              forests, hills and open meadows. There are only a few
+
+                                              small additional buildings.
+
+                                 The player in the role of the clan units places 5
+
+                              buildings on the central part of the map, 3 of which are
+
+                              secretly noted as observation posts. The other player
+
+                              is not allowed to know which three of the five buildings
+
+                                      are observation posts at the beginning.
+
+                              Each observation post has a CF/structure value of 3
+
+                                      and a weight capacity of 0.
+
+                                 See the special mission rules "Attack" and
+
+                                 "Reconnaissance" for more information.
+
+Victory conditions Clan At least two observation posts are not destroyed at the
+
+Ghost Bears                   end of the mission, or 70% of the Free Republic has
+
+                                      been destroyed or forced to retreat.
+
+Victory conditions for At least two of the three secret observation posts must
+
+the Free Republic of          be scouted and destroyed. (Destroying them from a
+
+Rasalhaag                     distance without scouting them is not considered
+
+                              destruction!) See the special mission rule
+
+                              "Reconnaissance" for more information.
+
+Unit deployment Clan The Clan Ghost Bears units march in via their
+
+Ghost Bears                   deployment edge.
+
+Unit deployment Free The Free Republic of Rasalhaag units march in over
+
+Republic of Rasalhaag their deployment edge.
+
+                                            31
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+                                            32
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product        Version 1.0
+Map layout "Reconnaissance"
+
+Min. 34 inches                                        G
+           Free Republic edge                         B
+
+                                         CentreG   G
+                                            Edge
+B                                                  B
+                                                                                                                       Clan Ghost Bears - Deployment Edge
+         G
+         B
+
+                                                   G
+                                                   B
+
+Max. 15     Max. 15
+inches      inches
+
+Bases can be placed freely (within the +/- 15-inch
+zone from the centre line)
+
+                                            33
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product                      Version 1.0
+
+Mission: Attack (2)
+
+Background story:
+
+The Free Republic units are driving the Clan forces before them. However, in order
+
+to regain the initiative, the Clan forces are now launching a counterattack. The Free
+
+Republic units are taken by surprise and engage in battle.
+
+Duration of the mission Max. 8 rounds or until one of the players has achieved
+
+                                           their victory condition.
+
+Usable PV per side                         Free Republic: 290 PV
+
+(value may change due                 Ghost Bear Clan: 250 PV
+
+to campaign initiative roll)
+
+Campaign initiative           Dice Effect
+
+(1D6 roll by the player       result
+
+who won the previous          1       80 PV of the Clan units do not
+
+mission)                              arrive on the battlefield (Clan
+
+                                      deployment edge) until the
+
+                                      start of round 3.
+
+                              2       +1 to every initiative roll
+
+                              3       No effect
+
+                              4       +1 to every initiative roll
+
+                              5       No effect
+
+                              6       The player may bring +20 PV
+
+                                      into the field.
+
+Notes on game board                   Layout type: Urban terrain
+
+design                        The battle takes place within a populated area. This
+
+(See also the map layout)        means that the playing area is characterised by
+
+                                 forests, hills, open meadows and many buildings.
+
+Victory conditions Clan            Destroy at least 70% of the Free Republic of
+Ghost Bears                                 Rasalhaag or force it to retreat
+Victory conditions for
+the Free Republic of          Destroy at least 60% of the Ghost Bear Clan units or
+Rasalhaag                                          force them to retreat.
+Unit deployment Clan
+Ghost Bears                       The units march in via their deployment edge.
+(See also the map layout)
+Unit deployment Free             The units march in over their deployment edge.
+Republic of Rasalhaag
+(See also the map layout)
+
+                                            34
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+Map layout "Attack (2)"
+
+                         Min. 44 inches
+
+Min. 34 inches
+           Free Republic - Deployment Edge
+
+                                         Centre
+                                            edg e
+
+                                                                                                                       Clan Ghost Bear deployment edge
+
+                                            35
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+                                            36
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product                    Version 1.0
+
+Mission: Conquest
+
+Background story:
+
+The Clan Ghost Bears continue to have the upper hand. They are preparing to
+
+attack and attempt to capture important administrative buildings of the Free
+
+Republic.
+
+Duration of the mission Max. 8 rounds or until one of the players has achieved
+
+                                           their victory condition.
+
+Usable PV per side                    Clan Ghost Bears: 300 PV
+
+(value may change due                      Free Republic: 300 PV
+
+to campaign initiative roll)
+
+Campaign initiative           Dice Effect
+
+(1D6 roll by the player       result
+
+who won the previous          1       No effect
+
+mission)                      2       +1 on every initiative roll
+
+                              3       No effect
+
+                              4       +1 to every
+
+                              5       No effect
+
+                              6       The player may bring +30 PV
+
+                                      into the field
+
+Notes on game board                              Layout type: City
+
+design                        The battle takes place within a city. This means there
+
+(See also the card layout)       are many buildings and streets and little forest.
+
+                              The player in the role of the Free Republic places an
+
+                              additional 3 buildings in the clan's half (in the area 10
+
+                              inches from the centre line to the edge of the clan).
+
+                              The buildings have a CF/structure value of 12 and a
+
+                                           weight capacity of 5.
+
+                                 See the special mission rule "Attack (1)" for more
+
+                                                      information.
+
+Victory conditions Clan          If a unit is in direct contact with an administrative
+
+Ghost Bears                   building (and no enemy unit), it is considered captured.
+
+                              Once all three administrative buildings are captured at
+
+                              the end of a round, Clan Ghost Bears wins the mission.
+
+                                 Or if, after the eighth round, the clan has captured
+
+                              more administrative buildings than the Free Republic.
+
+Victory conditions Free At least one administrative building is under the control
+
+Republic of Rasalhaag            of the Free Republic (the Free Republic can
+
+                              capture/recapture buildings) and at least 40% of the
+
+                                 clan units are destroyed or forced to retreat.
+
+Unit deployment Clan             The clan units march in via their deployment edge.
+
+Ghost Bears
+
+Unit deployment Free          The units of the Free Republic of Rasalhaag march in
+
+Republic of Rasalhaag                 via their deployment edge.
+
+                                            37
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+Map layout "Conquest"
+
+                       Min. 44 inches
+
+Min. 34 inches
+           Clan Ghost Bear Deployment Edge
+
+                                             Centre
+                                                 edg e
+
+                                                                                                                       Free Republic deployment edge
+
+                       Max. 10                     Administration building
+                       inches
+
+                                            38
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product                      Version 1.0
+
+Mission: Capture the Flag
+
+Background story:
+
+A reconnaissance aircraft was shot down behind enemy lines. The pilot is injured
+
+(unable to move) and is waiting to be rescued. He has important reconnaissance
+
+information for the Free Republic.
+
+Duration of mission           Max. 8 rounds or until one of the players has achieved
+
+                                      their victory condition.
+
+Available PV per side
+
+(value may change due                              250 PV
+
+to campaign initiative roll)
+
+Campaign initiative           Dice    Effect
+
+(1D6 roll by the player       result
+
+who won the previous          1       No effect.
+
+mission)                      2       +1 to every initiative roll in the first
+
+                                      two rounds
+
+                              3       No effect
+
+                              4       +1 to every initiative roll in the first
+
+                                      four rounds
+
+                              5       No effect
+
+                              6       The player may bring +30 PV into the
+
+                                      field (i.e. 280 PV total)
+
+Notes on game board                           Layout type: City
+
+design                        The battle takes place within a city. This means there
+
+(See also the card layout)       are many buildings and streets and little forest.
+
+                              The pilot (marker) is positioned within 10 inches of the
+
+                                      centre line by the clan player.
+
+Victory conditions Clan          The pilot was unable to reach the Free Republic's
+
+Ghost Bears                           deployment zone.
+
+Victory conditions for           The pilot has been returned to his own lines.
+
+the Free Republic of          See the special mission rules "Capture the Flag"
+
+Rasalhaag
+
+Unit Deployment Clan             The clan units march in via their deployment edge.
+
+Ghost Bears                   100 VP of the units enter the playing area in round 1.
+
+(See also the map layout)        The remaining units arrive as reinforcements.
+
+                                      Reinforcement value = 10.
+
+                              See the special mission rule "Reinforcements" for
+
+                                              more information.
+
+Unit deployment Free             The units of the Free Republic march in over their
+
+Republic of Rasalhaag                 deployment edge.
+
+(See also the map layout) 150 VP of units enter the playing area in round 1. The
+
+                                    remaining units arrive as reinforcements.
+
+                                      Reinforcement value = 12.
+
+                              See the special mission rule "Reinforcements" for
+
+                                              more information.
+
+                                            39
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+                                            40
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product             Version 1.0
+
+Map layout "Rescue"
+
+                     Min. 44 inches
+
+Min. 34 inches
+           Free Republic - Deployment Edge
+
+                                         Centre
+                                            edg e
+
+                                                                                                                       Clan Ghost Bears - Deployment Edge
+
+1 inch               Min. 10
+                     inches
+
+The pilot is positioned within 10 inches of the centre line.
+
+                                                    41
+
+                                 Unofficial fan product by S�ren Spieckermann
+        All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product                         Version 1.0
+
+Mission: Breakthrough
+
+Background story:
+
+The Free Republic units launch an attempt to break through to the clan's
+
+headquarters.
+
+Duration of the mission Max. 8 rounds or until one of the players has achieved
+
+                                      their victory condition.
+
+Usable PV per side                    200 PV Clan Ghost Bears
+
+(value may change due         150 PV Free Republic of Rasalhaag
+
+to campaign initiative roll)
+
+Campaign initiative           Dice                      Effect
+(1D6 roll by the player       result
+who won the previous                                  No effect
+mission)                         1    +1 to every initiative roll in the first
+                                 2
+
+                                                   two rounds
+
+                              3                    No effect
+
+                              4       +1 to every initiative roll in the first
+
+                                                   four rounds
+
+                              5                    No effect
+
+                              6       The player may bring +20 PV into
+
+                                                   the field.
+
+Notes on game board                   Layout type: Landscape
+
+design                        The battle takes place in a scenic area. This means
+
+(See also the card layout) that forests, hills and open meadows characterise the
+
+                              playing area. However, there are also small clusters of
+
+                                      buildings on the playing area.
+
+Victory conditions Clan Destroy at least 50% of the Free Republic's units or
+
+Ghost Bears                           force them to retreat.
+
+Victory conditions for Move at least 30% of your own units (measured by PV
+
+the Free Republic of          value) across the clan deployment edge.
+
+Rasalhaag
+
+Unit deployment Clan          The units of the Ghost Bear Clan are deployed within
+
+Ghost Bears                           +/- 5 inches of the centre line.
+
+(See also the map layout)
+
+Unit list Free Republic       The units of the Free Republic march in from their
+
+of Rasalhaag                          deployment edge.
+
+(See also the map layout)
+
+                                            42
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product                          Version 1.0
+
+Map layout "Breakthrough"                                        Centre
+                                                                    lin e
+                                                   Min. 44 inches
+
+Min. 34 inches                           Clan Ghost Bears                            Clan Ghost Bears edge
+          Free Republic deployment edge     Deployment Zone
+
+                                         Max. 5                  Max. 5
+                                                                 inches
+                                         inches
+
+                                            43
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product                       Version 1.0
+
+Mission: Destruction
+
+Background story:
+
+The units of the Free Republic of Rasalhaag are preparing for a final battle. With
+
+one last strike, the Clan invasion is to be stopped once and for all, and the Clan
+
+Ghost Bears driven from the planet.
+
+Mission duration              Max. 8 rounds or until one of the players has achieved
+
+                                              their victory condition.
+
+Usable PV per side                    Ghost Bear Clan 250 PV
+
+(value may change due                 Free Republic of Rasalhaag: 300 PV
+
+to campaign initiative roll)
+
+Campaign initiative           Dice Effect
+
+(1D6 roll by the player       result
+
+who won the previous          1       No effect
+
+mission)                      2       +1 to every initiative roll for
+
+                                      the player in the first three
+
+                                      rounds
+
+                              3       No effect
+
+                              4       +1 to every initiative roll for
+
+                                      the player in the first five
+
+                                      rounds
+
+                              5       No effect
+
+                              6       The player may bring +20 PV
+
+                                      into the field
+
+Notes on game board                   Layout type: Urban terrain
+
+design                        The battle takes place within a populated area. This
+
+(See also the map layout)        means that the playing area is characterised by
+
+                                 forests, hills, open meadows and a few buildings.
+
+Victory conditions Clan At least 50% of the clan units are not destroyed or
+
+Ghost Bears                   forced to retreat, and the VIP BattleMech has not been
+
+                                      destroyed or forced to retreat.
+
+Victory conditions for At least 50% of the Clan units are destroyed or forced
+
+the Free Republic of             to retreat. Or at least 50% of the Clan units are
+
+Rasalhaag                        destroyed or forced to retreat and the VIP Mech is
+
+                                      destroyed in the process.
+
+Unit deployment Clan             The Clan Ghost Bear units march in via their
+
+Ghost Bears                                      deployment edge.
+
+(See also the map layout) The Clan player publicly designates a BattleMech as
+
+                                      the VIP BattleMech that he must protect.
+
+Unit deployment Free          The units of the Free Republic of Rasalhaag march in
+
+Republic of Rasalhaag                 over their deployment edge
+
+Units
+
+(See also the map layout)
+
+                                                   44
+
+                                Unofficial fan product by S�ren Spieckermann
+       All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+Map layout "Destruction"
+
+                          Min. 44 inches
+
+Min. 34 inches
+           Free Republic - Deployment Edge
+
+                                         Centre
+                                             edg e
+
+                                                                                                                       Clan Ghost Bear deployment edge
+
+                                            45
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+                                            46
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+7. Index and image sources
+
+PV: Point Value. Strength of the unit deployed. Located at the top left of the unit
+sheet.
+
+CM: Rulebook BattleTech Alpha Strike: Commander's Edition
+n/a: Stands for not available
+1D6 or 1W6: Rolled with a six-sided die (1 to 6)
+2D6 or 2W6: Two six-sided dice (1 to 6) are rolled
+LOS: Line of Sight
+Image sources
+Images generated using artificial intelligence and our own photographs. (Images
+without captions)
+Additional images were provided by the Bad Emstal Strategy Game Club and Discord
+user Xinthius.
+
+8. Imprint
+
+S�ren Spieckermann
+Stauferstrasse 26
+74523 Schw�bisch Hall
+Email: soeren.spieckermann@web.de
+https:\\mechstrategen.de
+
+                                                       47
+
+                                      Unofficial fan product by S�ren Spieckermann
+            All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+9. Appendix: Layout types
+
+Layout type: City
+
+                 Image3 : City Image source: Strategiespielfreunde Bad Emstal e.V.
+
+                                            48
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+                Image4 : City Image source: Strategiespielefreunde Bad Emstal e.V.
+
+                                            49
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+Layout type: Landscape
+
+           Image5 : Landscape: Image source: Strategiespielefreunde Bad Emstal e.V.
+
+                                            50
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+           Image6 : Landscape: Image source: Strategiespielefreunde Bad Emstal e.V.
+
+                                            51
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+Layout type: Urban terrain
+
+         Image7 : Urban terrain: Image source: Strategiespielefreunde Bad Emstal e.V.
+
+                                            52
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+                              Image8 : Urban terrain: Image source: Xinthius
+
+                                            53
+
+                         Unofficial fan product by S�ren Spieckermann
+All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product                   Version 1.0
+
+10. Appendix: Quick Sheets
+
+                         Campaign rules
+
+                                                       General
+
+                               All units are generally subject to the "Forced Withdrawal" rule.
+                    All pilots start the first mission of the campaign with a maximum skill value of 4.
+
+Within a mission, a maximum of one unit with a skill value of 1 and two units with a skill value of 2 may be
+                              deployed. All other units must have a skill value of 3 or less.
+
+                                 Each player starts the campaign with six (6) repair kits.
+
+            Weather
+
+The weather is determined by rolling the dice before each mission.
+
+Dice value  Effect
+
+2 or 3      Pitch-black night with thunderstorm. LOS max. 6 inches - only short-
+                                range attacks or indirect fire possible
+
+4 or 5              Night, snowstorm. LOS max. 16 inches
+5 or 6                       Fog. LOS max. 24 inches
+7 or 8
+8 or 9      Twilight, dawn, rain (torrential): LOS max. 30 inches
+>9                Rain, snow showers: LOS max. 42 inches
+                     Normal daylight LOS max. 120 inches
+
+                                                    54
+
+                                 Unofficial fan product by S�ren Spieckermann
+        All rights to Battletech and all related terms are owned by The Topps Company, Inc.
+
+
+Battle for Damian - Campaign booklet, fan product  Version 1.0
+
+            Survival of units
+
+         All units that are destroyed in a mission must make a "survival roll" for the pilot. Roll a D6.
+
+Dice value  Effect
+
+1 Pilot fatally wounded. The unit will have a skill of 4 again in the next mission
+                                                      (see Repairing Units).
+
+                         Pilot wounded. In the next mission in which the unit is deployed, a
+6 replacement pilot with a skill of 4 must control the unit (or with the current
+
+                  value if the unit had a skill value of >4). Only in the mission after that will the
+                                   unit have its original pilot with his skill value again.
+
+2 to 5      No effect on the pilot. He was able to successfully escape from the
+                                              destroyed unit.
+
+            Experience
+
+Each unit that was not destroyed and destroyed at least one enemy unit in the mission performs an
+                                           "experience roll" with two D6 dice.
+
+Dice value  Effect
+
+3 to 11     Skill level remains constant (no experience gain)
+
+2 or 12     Skill level of the unit increases by +1 from the next mission onwards
+
+A maximum of two units per player and mission can gain a skill level increase. The respective player must decide in
+                                             which order of units they will roll for experience.
+
+                                                Repairing units
+
+    All units that are destroyed in a mission cannot be used for the next mission in the
+campaign (no field repairs possible). After a mission "break", the units are then ready for
+
+                                                    use again.
+
+         Damaged units are fully operational again at the start of the next mission.
+
+ All units destroyed in a mission by an ammunition explosion or cockpit hit (critical hits)
+  cannot be used for the next two missions of the campaign (no field repairs possible).
+
+           o For vehicles, critical hits are "ammunition explosion" or "crew killed".
+                After two "break" missions, the units are ready for action again.
+
+A destroyed unit can be made ready for the next mission immediately by using a "repair
+kit" at the end of the mission. This reduces the number of repair kits still available to the
+
+                                                  player by 1.
+
+                                                     55
+
+                                  Unofficial fan product by S�ren Spieckermann
+         All rights to Battletech and all related terms are owned by The Topps Company, Inc.

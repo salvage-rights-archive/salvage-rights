@@ -1,0 +1,112 @@
+SOURCE: https://oldbattletech.de/img/mfg/taurus_tro.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_taurus_tro_pdf_20261218.pdf
+TITLE: taurus_tro.pdf (Old BattleTech FanMech file)
+
+TAU 1-A Taurus
+
+Chassis: Chariot Type II                        Channel
+Power Plant: GM 300 XL
+Cruising Speed: 43
+Maximum Speed: 64,5
+Jump Jets: none
+
+  Jump Capacity: none
+Armor: Starshield A
+Armament:
+
+  1 ER Large Laser
+  1 LB 10-X AC
+  2 Streak SRM 6s
+  2 Medium Pulse Lasers
+Manufacturer: Taurus Territorial Industries
+  Primary Factory: Taurus
+Communications System: Omicron 4002 Networking
+Targeting and Tracking System: TRSS Eagle Eye
+
+Overview:
+      The TAU 1-A is the first mech that is constructed and build by
+
+  the Taurus Concordat. The Capellan Confederation supply Taurus
+  Territorial Industries with armor, engine and the primary wappons.
+  The communications, target and tracking systems and SRM would be
+  delivered from the House Kurita.
+
+Capabilities:
+      The LBX AC and ER-Largelaser would be able to open the fire on
+
+  distance. The whole power is in action at moderate range, with his
+  very good heatmanagment in can be fired all weapons over long time.
+  Again the Clans the chassis is improved with Ferro-Fibrous armor.
+
+Deployment:
+      At time the only Taurus is known is the prototyp at Taurus
+
+  Territorial Industries, because this there's no experience about the
+  fighting strength. The Concordat is proude about the TAU 1-A and
+  confident in the strength of this Mech.
+
+
+TAU 1-A Taurus
+
+Technology Base: - Inner Sphere - Level 2
+
+Equipment                                       Mass
+
+Internal Structure:                                7,5
+
+Engine:              300 XL                        9,5
+
+Walking MP:              4
+
+Running MP:              6
+
+Jumping MP:              0
+
+Heat Sinks:          15(30) - Double                    5
+
+Gyro:                                           3
+
+Cockpit:                                        3
+
+Armor Factor:           231 - Ferro-Fibrous             13
+
+               Internal      Armor
+                             Value
+               Structure
+                               9
+Head                 3            35
+                                  11
+Center Torso            23      24
+                                  8
+Center Torso(rear)
+                                24
+R/L Torso            16         32
+
+R/L Torso(rear)
+
+R/L Arm              12
+
+R/L Leg              16
+
+Weapons and Ammo                 Location           Critical Tonnage
+ER Large Laser                                           5
+Streak SRM 6                 LA              2
+Streak SRM 6 Ammo                                      4,5
+Streak SRM 6                 LT              2      1 1
+Streak SRM 6 Ammo
+LB 10-X AC                            LT               4,5
+LB 10-X AC Ammo - Cluster                           1 1
+LB 10-X AC Ammo - Slug       RT              2
+Medium Pulse Laser                                     11
+Medium Pulse Laser                    RT              1 1
+                                                      1 1
+                             RA              6     1 2
+                                                   1 2
+                                      RA
+
+                                      RA
+
+                                 CT
+
+                                 CT

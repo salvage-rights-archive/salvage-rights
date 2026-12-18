@@ -1,0 +1,87 @@
+SOURCE: https://oldbattletech.de/img/mfg/tauros_bv_berechnung.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_tauros_bv_berechnung_pdf_20261218.pdf
+TITLE: tauros_bv_berechnung.pdf (Old BattleTech FanMech file)
+
+BATTLE VALUE CALCULATION FOR Tauros TRS-1
+                                           VALIDATED Design
+
+       DEFENSIVE BATTLE RATING CALCULATION:
+
+Total Armor Factor x 2                                              233 x 2 = 466
+                                                             115 x 1,5 = 172,5
+Total Internal Structure Points x 1,5
+                                                                                          70
+Total 'Mech Tonnage
+                                                                                  61
+Defensive Weapons:                     Heat:                                              61
+
+1 Guardian ECM                           0                                     --------
+                                                                                    769,5
+Total BV of all Defensive Equipment
+
+20 points per ton of explosive ammo in Center Torso,                     3 x 20 = 60
+   Head or Legs, or elsewhere unprotected by CASE           (34 - 24) x 5 = 50
+                                                           --------------------
+(Max. potential Heat Points - Heat Sink Capacity) x 5
+                                                                                         110
+
+                                                                                                            769,5
+
+                                                                                                                 -110
+
+                                                                                                            ----------
+
+At a full Run of 6, Movement Modifier is + 2                                                                659,5
+
+Multiply by Defensive Movement Factor of 1,2                                                                x 1,2
+
+                                                                                                            ----------
+
+DEFENSIVE BATTLE RATING =                                                                                   791,4
+
+----------------------------------------------------------------------------
+
+       OFFENSIVE BATTLE RATING CALCULATION:
+
+Offensive Weapons:                     Heat:
+
+1 PPC                                    10                                                                 176
+
+1 Medium Pulse Laser                     4                                                                  48
+
+1 PPC                                    10                                                                 176
+
+1 Medium Pulse Laser                     4                                                                  48
+
+1 LRM 10 + 3 T ammo                      4             90 + 3 x 11 = 123
+
+                                         + 2 Running Heat                                                   --------
+
+Base Weapon Battle Rating                34 Max Heat Points                                                      571
+
+Adjust Base Weapon Battle Rating for 'Mech's Heat Efficiency
+
+X = (Total Heat Sinks x Base Weapon Battle Rating) / Max Heat   Points
+                                                                34 = 403,0588
+                                              (24 x 571) /      / 2 = 83,9706
+                                                                --------------
+Y = (Base Weapon Battle Rating - X) / 2       (571 - 403,0588)
+                                                                     = 487,0294
+Modified Weapon Battle Rating = X + Y
+
+Calculate Speed Factor                                                                                      6+0= 6
+Add Running MP + Jumping MP
+
+Speed Factor (based on table or calculation) =                                                                     1,12
+Offensive Battle Rating = Modified Battle Rating x Speed Factor                                             545,4729
+
+                                                                                         487,0294 x 1,12 =
+
+OFFENSIVE BATTLE RATING =                                                                                   545,4729
+
+----------------------------------------------------------------------------
+
+Total BV = Defensive BV + Offensive BV:       791,4 + 545,4729 = 1336,8729
+
+TOTAL BATTLE VALUE FOR 'MECH                                                                                = 1.337

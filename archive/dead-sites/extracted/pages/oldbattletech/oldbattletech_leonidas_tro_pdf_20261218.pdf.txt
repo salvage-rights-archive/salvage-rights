@@ -1,0 +1,257 @@
+SOURCE: https://oldbattletech.de/img/mfg/leonidas_tro.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_leonidas_tro_pdf_20261218.pdf
+TITLE: leonidas_tro.pdf (Old BattleTech FanMech file)
+
+LED-9T Leonidas
+
+Masse: 75 Tonnen
+Rumpf: TTI ProtoType E
+Reaktor: GM 375 XL
+Einsatzgeschwindigkeit: 54 km/h, 64,8 km/h mit Dreifachmyomer
+H�chstgeschwindigkeit: 86 km/h, 97,2 km/h mit Dreifachmyomer
+Sprungd�sen: Keine
+
+   Sprungreichweite: Keine
+Panzerung: Durallex Eisenfaser mit CASE
+Bewaffnung:
+
+     1 TTI Raging Bull Klasse 10 Ultra-Autokanone
+     4 Diverse Optics mittelschwere Extremreichweitenlaser
+     1 Pinard Reaper Blitz-KSR 4
+     1 Beil
+Hersteller: Taurus Territorial Industries
+   Hauptherstellungsort: Taurus
+Funksystem: Neil 9000-A
+Zielerfassungssystem: RCA Instatrac Mark XII
+
+�BERSICHT
+
+Der 14. November 3064 war ein historisches Datum f�r das Tauruskonkordat, als es, zusammen mit Blakes Wort und
+ComStar, Mitglied auf Probe des neugegr�ndeten Sternenbunds wurde. Hatte sich das Konkordat doch einst geweigert
+dem urspr�nglichen Sternenbund beizutreten und mit jahrelangen und verlustreichen K�mpfen in den
+Vereinigungskriegen daf�r zahlen m�ssen. Auch wenn diese Ereignisse Jahrhunderte zur�ckliegen haben sie sich
+dennoch ins kollektive Ged�chtnis dieser Nation eingebrannt und sind nie ganz vergessen worden.
+Umso schwieriger war es f�r Protektor Grover Shraplen die taurische Bev�lkerung von der Richtigkeit eines Beitritts zum
+neuen Sternenbund zu �berzeugen. Geschickt verwiesen Lobbyisten von Taurus Territorial Industries auf den Erfolg den
+ein symboltr�chtiger BattleMech haben kann, wie der des Enforcer III der Vereinigten Sonnen.
+Erschwerend kam noch hinzu, dass insbesondere die technologische Ausstattung des Milit�rs alles andere als
+befriedigend war und, so die Argumentation, das Konkordat neben den anderen Mitgliedsstaaten des Sternenbundes als
+geradezu hinterw�ldlerisch erscheinen k�nnte. Ob es nun den geschickten Lobbyisten von TTI zu verdanken ist, oder
+Protektor Shraplens Wunsch zwei Fliegen mit einer Klappe zu schlagen - am 19. Dezember 3064 wurde Projekt
+,,Stampede" vollst�ndig reaktiviert und das Budget drastisch erh�ht.
+Als sich in den 3030er einige lyranische S�ldner den taurischen Streitkr�ften anschlossen, brachten sie einen v�llig
+neuen BattleMech mit - den HCT-3F Hatchetman. Der damalige Protektor Thomas Calderon erteilte daraufhin TTI den
+Auftrag dieses bemerkenswerte und effektive Modell f�r das Milit�r nachzubauen. Vielf�ltige Schwierigkeiten, zum
+grossteil finanzieller Natur, verz�gerten immer wieder das Projekt, so dass erst 3054 die Produktion des eigenen
+taurischen Hatchetman anlief. Leider hatte zu diesem Zeitpunkt die Technologie in der Inneren Sph�re durch die Daten
+aus dem Helm-Kernspeicher und die Erfahrungen der Clan-Invasion einem unglaublichen Sprung nach vorn gemacht.
+Somit
+hatte das Milit�r des Konkordats zwar endlich ein neues Mech-Modell, aber trotzdem immer noch kein wirklich
+konkurrenzf�higes. Die Ingenieure bei Taurus Territorial Industries erkannten, dass sie viel langfristiger planen mussten
+und nach m�hevollen und langwierigen Diskussionen initiierte das Management schlie�lich das Projekt ,,Stampede".
+Bereits im Jahre 3019 war ein ein taurischer Farmer auf Celeano �ber die �berreste eines Sternenbunddepots gestolpert
+und die dort entdeckten Maultier-Transportschweber waren sofort in die Streitkr�fte integriert worden. Der Fund des
+Depots wurde auf Anordnung von Thomas Calderon geheim gehalten, doch ist mittlerweile bekannt das den Tauriern
+dadurch eine Reihe von technologischen Neuentwicklungen gelang. Denn es hatten sich nicht nur einige Fahrzeuge und
+fortschrittliche Waffen in dem Depot gefunden, sondern auch umfassende technische Daten. Insbesondere diese
+Sternenbund-Daten waren f�r das Stampede-Projekt von entscheidender Bedeutung. Thomas Calderons ber�chtigte
+Furcht vor einem Angriff der Vereinigten Sonnen machte die �berzeugungsarbeit leicht und schnell hatte man
+umfassenden Zugriff auf diese Daten und zus�tzliche finanzielle Unterst�tzung.
+Das Hauptziel von Projekt ,,Stampede" war ein m�glichst schneller Fortschritt auf milit�rtechnologischem Gebiet bei
+rascher Produktionsaufnahme und Einsatztauglichkeit. Der aus den besten Technikern, Ingenieuren und
+Wissenschaftlern des Konkordats zusammengesetzte think tank teilte daf�r drei verschiedene und nebeneinander
+arbeitende Teams ein. Das Design- und Planungsteam hatte die Aufgabe Mech-Chassis f�r die neuen Technologien zu
+entwerfen und gleichzeitig die vorhandenen Produktionsst�tten und -abl�ufe zu optimieren und f�r die Neuerungen
+vorzubereiten. Diese Aufgabe erwies sich als besonders aufwendig, weil h�ufig Ergebnisse der anderen beiden Teams
+einen vollst�ndigen Neuanfang erforderten.
+Das Forschungsteam gliederte sich in zwei Untergruppen. W�hrend in der einen die f�higsten Leute unter Zuhilfenahme
+der Sternenbunddaten an neuen Entwicklungen arbeiteten und die nur vereinzelt vorhandenen Muster von
+Sternenbundtechnologie analysierten, hatte die g�nzlich anders zusammengesetzte, inoffiziell Beschaffungsteam
+genannte, Gruppe den Auftrag Exemplare und Informationen der fortschrittlichtsten Technologien zu erlangen.
+
+                                                                          1
+
+
+Obwohl vermutlich nicht alle Methoden des Beschaffungsteams v�llig legal waren, stammt die meiste milit�rische
+Hardware zum �berwiegenden Teil von der S�ldnerwelt Outreach und wurde dort offen als Ersatzteile eingekauft. Auf
+diesem Wege sollen sogar Muster von Clan-Technologie Einzug ins Konkordat gehalten haben.
+Das dritte Team sollte schlie�lich ein Problem l�sen, dass nur indirekt mit fortschrittlicher Technik zu tun hatte. Die
+vorhandenen Produktionskapazit�ten des Konkordats waren bereits ausgesch�pft und die n�tigen Unsummen f�r den
+Neubau ganzen Fabriken waren schlichtweg nicht vorhanden. Die ungew�hnliche L�sung bestand schlie�lich in Team
+Drei, dem Solaristeam. Praktisch seit Entstehen der Mech-Spiele auf Solaris VII haben sich dort kleinere Werkst�tten
+und Mechkrieger-St�lle mit Eigenbauten einen Namen gemacht. Diese speziell f�r die Mech-Duelle konzipierten
+BattleMechs entstehen h�ufig beinahe in reiner Handarbeit und die St�ckzahlen sind entsprechend gering. Trotzdem ist
+es einigen Fabriken gelungen, gemessen an ihrer geringen Gr��e, beachtliche Ergebnisse zu erzielen. Die Techs, aus
+denen sich das Solaristeam ausschlie�lich zusammensetzte, sollten Anstellungen bei den bekanntesten dieser Hersteller
+suchen und sich dort deren Produktionsmethoden aneignen, die g�nzlich ohne automatisierte Bandstrassen
+auskommen.
+Erste Erfolge von Projekt ,,Stampede" waren in den fr�hen 3040ern die Herstellung von Eisenfaserpanzerung und 3054
+die Aufnahme der Produktion von Blitz-Raketentechnologie. Obwohl diese Erfolge, und die noch in der Entwicklung
+befindlichen anderen Projekte, �berzeugten, wurde ,,Stampede" 3056 fast v�llig eingestellt. Die Kosten liefen immer mehr
+aus dem Ruder und der neue Protektor Jeffrey Calderon investierte diese Summen lieber in die neuen gemeinsamen
+Kolonisationsprojekte mit dem Magistrat Canopus. Da ,,Stampede" jedoch so geheim gewesen war, dass man die daf�r
+ben�tigten Mittel im Staatshaushalt unten vielen verschiedenen Posten verschleiert aufgef�hrt hatte, versiegten die
+Gelder nicht v�llig. Taurus Territorial Industries tat sein �brigens dazu, um diese vielversprechende Quelle nicht g�nzlich
+versiegen zu lassen, auch wenn die Aktivit�ten allgemein stark zur�ckgefahren und die des Beschaffungsteams sogar
+v�llig eingestellt wurden.
+Der Vertrag von Taurus mit dem Magistrat Canopus gipfelte 3062 schlie�lich mit dem Beitritt der Konf�deration Capella
+in die Trinity-Allianz und f�hrte zum, durch die Capellaner finanzierten, Bau der MechWerke auf Detroit. War das auch
+f�r das Taurus Konkordat allgemein begr��enswert, so sah man bei TTI zuallererst blo� einen weiteren Konkurrenten mit
+der fortschrittlichen Technologie der Konf�deration. Projekt ,,Stampede" geno� wieder h�here Aufmerksamkeit und wurde
+st�rker forciert.
+So war man schlie�lich bei Taurus Territorial Industries bereit einen neuen modernen BattleMech zu entwickeln, der den
+Stolz und die St�rke des Konkordats verk�rpern und die anderen Nationen im Sternenbund beeindrucken sollte. Nach nur
+8 Monaten Entwicklungszeit (hierbei handelt es sich allerdings um die offiziellen Angaben von TTI) wurde den taurischen
+Streitkr�ften die erste Lanze BattleMechs vom Typ LED-9T Leonidas �bergeben. Ein in so kurzer Zeit entworfenes
+Design hat normalerweise naturgem�� etliche Schw�chen und noch nicht ausgemerzte Fehler, doch entspricht die
+tats�chliche Entwicklungszeit des Leonidas eher zehn Jahren, so dass derartige Bef�rchtungen in diesem Fall
+unangebracht erscheinen. Obwohl kaum mehr als eine grobe Entwurfsskizze auf dem Rei�brett, standen wesentliche
+Grundz�ge des Mechs bereits 3055 fest und so stammt auch der Name noch von Thomas Calderon pers�nlich. Inspiriert
+durch die uralte Sage eines heldenhaften Kampfes einer deutlich unterlegen Gruppe furchtloser K�mpfer gegen einen
+�berm�chtigen Gegner, Thomas glaubte hier Parallelen zwischen dem Konkordat und den Vereinigten Sonnen zu sehen,
+benannte er den Mech nach dem Anf�hrer dieser tapferen Krieger Leonidas. Es existiert sogar das Ger�cht, dass die
+Namensgebung f�r das zuk�nftige Aush�ngeschild der Taurischen Verteidigungsstreitkr�fte seine letzte Amtshandlung
+vor seiner Absetzung gewesen sein soll.
+
+EIGENSCHAFTEN
+
+Der lange Weg bis zur Aufnahme der Produktion stellte eine enorme Kraftanstrengung f�r das Konkordat dar.
+Insbesondere weil s�mtliche Komponenten des LED-9T Leonidas aus taurischer Herstellung stammen sollten. Offiziell
+wird an dieser Linie auch weiterhin festgehalten, doch erscheint es fraglich ob dies auch wirklich den Tatsachen
+entspricht. Wahrscheinlicher ist es, dass das Konkordat zwar das n�tige Wissen dazu hat, aufgrund der beschr�nkten
+Kapazit�ten jedoch zumindest zur Zeit noch Reaktoren und Dreifachmyomere von der Konf�deration Capella bezieht.
+Die Daten f�r die Herstellung gro�er extraleichter Fusionsreaktoren d�rften sicherlich aus dem Sternenbunddepot auf
+Celeano stammen, doch bei der sogenannten 3X-Faser handelt es sich um eine, zu Sternenbundzeiten noch unbekannte,
+Neuentwicklung. Unbest�tigten Ger�chten zufolge soll das n�tige Wissen hierf�r den Tauriern von den urspr�nglichen
+Erfindern dieser dreimal st�rkeren Myomermuskeln, den Vereinigten Sonnen n�mlich, angeboten worden sein, um dem
+Konkordat den Betritt in den Sternenbund zu vers��en (und den Capellanern, die diese Technologie gestohlen haben,
+eins auszuwischen). Wie dem auch sei, die Verwendung dieser verbesserten Myomermuskeln l�sst den Leonidas aus
+der Masse der meisten schweren BattleMechs herausragen. Sie verleihen dem Mech nicht nur eine h�here
+Geschwindigkeit wenn sie aufgeheizt sind, sondern erh�hen das Schadenspotential des Kampfbeils betr�chtlich. Die vier
+mittelschweren ER-Laser des Leonidas sorgen nicht nur f�r eine beachtliche Schlagkraft wenn sie gleichzeitig abgefeuert
+werden, sondern auch f�r ein rasches Aufheizen der Myomermuskulatur. Hauptwaffe des LED-9T ist aber die
+neuentwickelte Raging Bull Ultra-Autokanone/10. Taurus Territorial Industries gelang, dank Informationen aus alten
+Sternenbunddaten, eine Kopie der Imperator Automatic Ultra-10, die vom Beschaffungsteam in der Liga Freier Welten
+besorgt wurde, herzustellen. Die beachtliche Schlagkraft dieser Waffe macht den Leonidas selbst f�r Clan-BattleMechs
+zu einer ernsten Bedrohung. Ebenso schlagkr�ftig, und insbesondere f�r die nahkampfverabscheuenden Clanner ebenso
+bedrohlich, ist jedoch das Kampfbeil in der linken Hand des Mechs. Nach den positiven Erfahrungen der taurischen
+Streitkr�fte mit dem lyranischen Hatchetman wurde die Idee einen schweren BattleMech mit einem Beil auszustatten
+au�erordentlich begr��t. Die lange Reihe beilbewaffneter Mechs verschiedener anderer H�user, inklusive Blakes Wort
+
+                                                                          2
+
+
+Buccaneer und ComStars BL-8-KNT Black Knight-Variante, best�tigte nur die Richtigkeit dieser Entscheidung. Im
+Gegensatz zu den meisten anderen dieser Mechs musste man beim Leonidas jedoch auf Sprungd�sen verzichten, da er
+mit einem Gewicht von 75 Tonnen einfach zu schwer war. Die hohe Geschwindigkeit zu der der LED-9T dank seines
+leistungsstarken Fusionsreaktors f�hig ist, gleicht dieses Manko jedoch wieder aus. Zus�tzliche Schlagkraft f�r den
+Nahkampf bietet au�erdem noch die neue munitionseffiziente Pinard Blitz-Kurzstreckenraktenlafette.
+Obwohl bereits in Kompaniest�rke an die Truppe ausgeliefert, wird der Leonidas noch nicht auf einer automatisierten
+Bandstra�e produziert. TTI arbeitet allerdings mit Hochdruck am Bau einer neuen Produktionslinie.
+Solange werden die einzelnen Mechs nach wie vor nach der ,,Solaris-Methode" gebaut. Dieser Herstellungsprozess
+basiert auf den Erfahrungen des Solaristeams, dessen einzelne Mitglieder teilweise fast 20 Jahre in den diversen
+BattleMech-St�llen und Werkst�tten der Spielwelt als Techs gearbeitet haben. So wird dann auch jedes einzelne Mech-
+Chassis von einem fest zugewiesenen Team gebaut, w�hrend einzelne komplexere Komponenten von spezialisierten
+Team angefertigt werden. Diese ungew�hnliche Arbeitsweise funktioniert mittlerweile recht gut und verh�ltnism��ig
+schnell. Allerdings unterscheiden sich die Mechs der einzelnen Bauteams teilweise minimal von einander. So werden
+zum Beispiel Systemverbindungen und Energieleitungen mitunter unterschiedlich verlegt, was bei sp�terer Wartung und
+Reparatur im Feld bei den Techs f�r Verwirrung sorgen k�nnte.
+
+EINSATZ
+
+Der LED-9T Leonidas ist noch viel zu neu und in noch zu geringen St�ckzahlen ausgeliefert worden um in echte Gefechte
+verwickelt worden zu sein, zumal bisher alle Maschinen ausschlie�lich auf der Hauptwelt Taurus stationiert wurden.
+Trotzdem l�sst sich die Einsatztauglichkeit anhand der vielen Simulationen w�hrend der Entwicklungsphase relativ gut
+beurteilen und die Ergebnisse stellten sowohl Milit�rs wie Techniker mehr als zufrieden. Das mit abnehmender
+Entfernung zum Ziel zunehmende Schadenspotential im Allgemeinen und die brutale Vernichtungskraft des Kampfbeils
+im Besonderen hat unz�hligen simulierten schweren BattleMechs ein schnelles Ende bereitet. Wegen mangelnder Daten
+konnten zwar keine Gefechte gegen Clan-Maschinen simuliert werden, doch ist man bei Taurus Territorial Industries
+zuversichtlich auch diese technisch �berlegenden Gegner schlagen zu k�nnen.
+Ungeachtet der guten Bezahlung f�r die erfahrenen Techs des Solaristeams haben sich einige von ihnen, insbesondere
+solche die viele Jahre auf der Spielwelt verbracht haben, dazu entschlossen zum aufregenderen Leben dort
+zur�ckzukehren. Anstatt nun den Verlust guter Techs einfach hinzunehmen hat man sich bei TTI dazu entschlossen
+einen eigenen Stall auf Solaris aufzubauen. Das Taurian Solaris Team, kurz TST, soll dar�ber hinaus einen der ersten
+Leonidas-Prototypen f�r den Einsatz in den Arenen erhalten. Im Gegenzug verpflichtet sich TST weiterhin wertvolle
+Daten f�r TTI zu sammeln, sowie Muster experimenteller Waffentechnologie zu liefern mit der viele BattleMechs auf
+Solaris ausger�stet sind. Da die ersten Prototypen des LED-9T mit speziellen diagnostischen Systemen ausgestattet
+wurden wie sie auch bei den Spielen zum Einsatz kommen, ist der Mech bestens f�r die K�mpfe dort geeignet. Als
+Mechpilot hat sich der 56j�hrige Paul Augagneur, dienst�ltester Testpilot von TTI, freiwillig gemeldet. Ungeachtet seines
+Alters bewei�t Augagneur nach wie vor bemerkenswertes Geschick an den Kontrollen eines BattleMechs. Seine Vorliebe
+f�r den Nahkampf und seine langj�hrige Erfahrung mit Kampfbeilen aus seiner Milit�rzeit als Pilot eines Hatchetman
+scheinen die besten Vorraussetzungen f�r einen erfolgreichen Einsatz des Leonidas auf Solaris.
+
+VARIANTEN
+
+Offizielle Varianten des Leonidas existieren zur Zeit keine, allerdings wurden bereits im fr�hen Prototypenstadium
+alternative Konfigurationen ausprobiert. Nicht nur um die M�glichkeiten des Mechs zu Erweitern, sondern auch um ihn
+besser an die begrenzten Ressourcen und Produktionskapazit�ten anpassen zu k�nnen.
+Prototyp Nummer Vier trug anstelle der Autokanone zwei Partikelprojektorkanonen im rechten Arm und zus�tzlich jeweils
+eine Splitterkapsel zur Infanterieabwehr in jedem Bein. Obwohl durchaus schlagkr�ftig wurde diese Bewaffnung wieder
+verworfen.
+Weitaus vielversprechender sind die Konfigurationen der Prototypen Sieben, Acht und Neun. Bei Nummer Sieben wurde
+die Eisenfaserpanzerung durch 14 Tonnen der neuen capellanischen Stealth-Panzerung ersetzt und daf�r im Gegenzug
+auf die Raketenlafette verzichtet. Dar�ber hinaus konnte der Munitionsvorrat der Autokanone um eine Tonne erh�ht
+werden. Diese effektive Version erfordert zur Zeit allerdings den Import der ausschlie�lich von Hellespont Industries auf
+Sian hergestellten Tarn-Panzerung, die von den Tauriern nicht selbst hergestellt werden kann. M�glicherweise werden
+trotzdem einige wenige dieser Modelle speziell f�r Eliteeinheiten angefertigt werden. Die Aufnahme einer
+Serienproduktion ist derzeit nicht vorgesehen, da alle Komponenten des Leonidas im Konkordat hergestellt werden
+sollen.
+Die Prototypen Nummer Acht und Neun sind die Version, die h�chstwahrscheinlich als erste neben dem Standardmodell
+in Serie gebaut werden d�rfte. Allein die Tatsache, dass von diesem Modell bereits zwei einsatzf�hige Maschinen
+existieren, belegt dies. Die Klasse 10 Ultra-Autokanone wird hierbei gegen eine LB-X-Autokanone der Klasse 20 mit drei
+Tonnen Munition ausgetauscht. Dieser Ver�nderung f�llt auch die Raketenlafette zum Opfer, daf�r sitzt allerdings ein
+leichter ER-Laser im R�cken des Mechs. 14 Tonnen Standardpanzerung geben diesem Modell den selben starken
+R�stungsschutz wie die 12,5 Tonnen Eisenfaser des LED-9T. Noch ist das Konkordat nicht in der Lage eigene LB20-X
+Autokanonen herzustellen, so dass bisher das capellanische Modell von Shengli Arms, welches auch beim Yu Huang
+zum Einsatz kommt, verwendet wurde.
+
+                                                                          3
+
+
+Typ: Leonidas LED-9T
+Technologie: Innere Sph�re
+Tonnage: 75
+
+Ausstattung         375 XL  Gewicht (t)
+Interne Struktur:    5(6)        7,5
+Reaktor:              8(9)       19,5
+                     0
+   BP Gehen:                     0
+   BP Laufen:      10 (20)       3
+   BP Sprung:                    3
+W�rmetauscher:     224           12,5
+Gyroskop:
+Cockpit:
+Panzerwert:
+
+Kopf:                       Interne   Panzer-
+Torso Mitte:                Struktur   wert
+Torso Mitte (hinten):
+Lk/Rt Torso                     3         9
+Lk/Rt Torso (hinten):         23       34
+Lk/Rt Arm:                               11
+Lk/Rt Bein:                   16       23
+                                         8
+                              12       23
+                              16       31
+
+Bewaffnung und Munition     Zone Zeilen Tonnen
+
+AK/10-Ultra                 RA        7        13
+Munition (AK) 20
+4x ER-M-Laser               RT        2        2
+Blitz-KSR 4
+Munition (B-KSR) 25         LT        4        4
+Beil
+CASE                        TM 1               3
+
+                            RT        1        1
+
+                            LA        5        5
+
+                            RT        1        0,5
+
+� Sven Fuhrken
+
+                                                                          4

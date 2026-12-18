@@ -1,0 +1,85 @@
+SOURCE: https://oldbattletech.de/img/mfg/commodore_tro.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_commodore_tro_pdf_20261218.pdf
+TITLE: commodore_tro.pdf (Old BattleTech FanMech file)
+
+CDR-X1 COMMODORE                                      sollte. Mit der Katastrophe von 3066 - der Sezession  endg�ltig zuverl�ssig hergestellt werden k�nnen. Sie
+                                                      des Calderon Protectorates, sowie der Aufgabe der     erlauben ein erhebliches Gewichtsersparnis im
+Mass: 40 tons                                         New Colony Regions - wurde dieses Projekt umso        Vergleich zum Marshal.
+Chassis: Earthwork MHL-LT                             wichtiger: zwar wurde der Marshal f�r den Einsatz
+Power Plant: Nissan 200                               in diesen Gebieten gebaut, jedoch ist die Mech nach             Neben den Raketenwerfern wird die
+Cruising Speed: 54 kph                                dem h�chsten Rang der Konkordat-Armee benannt.        restliche Bewaffnung durch die Realit�t des
+Maximum Speed: 86 kph                                                                                       Peripherie-Daseins gepr�gt: um die n�tzliche Hand
+Jump Jets: Rawlings 40                                          Um diesen symbolischen Wert des             herum sind vier mittelschwere Laser gruppiert, die
+Jump Capacity: 150 meters                             nationalen Zusammenhaltes zu unterstreichen, sollte   eine vern�nftige Durchschlagskraft darstellen. Ein
+Armor: Durallex Medium Ferro-Fibrous                  die Maschine den Namen Comptroller, die rechte        oftmals mit Infernos geladener KSR-Werfer und ein
+Armament:                                             Hand eines Marshals, erhalten. Es l�sst R�ckschl�sse  Maschinengewehr sind gegen Piraten und Guerillas
+10 Pontiac Nu-Glo Rocket Launcher 10s                 auf menschliche Pragmatik zu, dass w�hrend des        gleicherma�en wichtig. Diese Waffen benutzen
+4 Diverse Optics Type 18 Medium Lasers                Entwicklungsprozesses der unhandliche Name auf        dieselben Montagepunkte im Torso wie der Marshal.
+1 Marklin Mini SRM-2 Rack                             den viel einfacheren Begriff des Commodores
+2 Sperry Browning Machine Guns                        ge�ndert wurde - die Marineversion des Ranges!                  So soll die gesamte Maschine wie ihre
+Manufacturer: Taurus Technical Industries                                                                   Schwestermech komplett im Konkordat hergestellt
+Primary Factory: Taurus                               M�glichkeiten                                         werden k�nnen.
+Communications System: Neil 9000-A                              Der CDR-X1 Commodore ist eine relativ
+Targeting and Tracking System: Octagon Tartrac                                                              Einsatz
+System D                                              leichte Maschine, die jedoch eine sehr hohe                     Der Commodore hat seine Testphase
+                                                      kurzfristige Schlagkraft auf mittlerer Reichweite
+�bersicht                                             besitzt. Grund daf�r ist der riesige Raketenwerfer,   erfolgreich abgeschlossen, die ersten Lieferungen an
+          Das Jahr 3064 sollte in Erinnerung bleiben  der im linken Arm ruht, wof�r sogar die Hand in       Einheiten werden Anfang 3068 erwartet. Dort soll er
+                                                      dem Glied aufgegeben wurde. Die Raketenwerfer         dann in Kampflanzen sowie zur Unterst�tzung von
+als der Zeitpunkt, an dem mit dem Taurus-Konkordat    sorgten im Eroberungszug der Marianischen             konventionellen Einheiten dienen.
+der erste Peripherie-Staat dem neuen Sternenbund      Hegemonie f�r solche Furore, dass das Konkordat im
+beitrat. Jedoch war der Zustand der Taurischen        Zuge der Zusammenarbeit am Schwebepanzer              Varianten
+Streitkr�fte sehr durchwachsen: im Allgemeinen        Gladius auch die Produktionsrechte f�r die neue                 Obwohl der Commodore noch keinen
+hinkte die Technologie Jahrzehnte hinter den anderen  (aber einfache) Waffe forderte. Nach dem Anubis ist
+Mitgliedsstaaten hinterher, und doch waren die        der Commodore die erste Neuentwicklung welche         Einsatz gesehen hat, wurde von vornherein eine
+neuen Milit�rprojekte des Konkordats seit Grover      die Werfer einsetzt.                                  Variante vorgesehen: in einem komplett anderen
+Shraplens Machtantritt im Jahre 3061 so                                                                     rechten Arm werden mittelschwere Laser und Hand
+�berambitioniert gewesen, dass diese die                        Aber eben aus dem Anubis-Debakel wurde      durch einen schweren Impulslaser ersetzt. Ein
+Staatswirtschaft innerhalb weniger Jahre              eine Lektion gelernt: die Mech musste kosteng�nstig   weiterer Raketenwerfer tritt anstelle der KSR; die
+vollkommen �berlastet hatten.                         bleiben. So wurde eine leichte Basiskonstruktion      Maschinengewehre sowie die sperrige
+                                                      gew�hlt - der leicht erh�ltliche und g�nstige Nissan  Munitionszufuhr entfallen. Zwar wurde der andere
+          Um ein Zeichen der unabh�ngigen St�rke zu   200 erzielt so trotzdem eine ausreichende             Arm schon entwickelt, doch soll dieses Modell erst
+setzen, beauftragte Shraplen noch 3064 Taurus         Geschwindigkeit. Panzerschablonen des Marshals        Probeweise eingesetzt werden. Bei positiver
+Technical Industries mit dem Bau einer                wurden verwendet (Ferrofibrit ist der eine moderne    Resonanz ist eine Produktion des CDR-X2
+mittelschwere Mech, die den Marshal erg�nzen          Werkstoff der im Konkordat schon fr�h erh�ltlich      vorgesehen
+                                                      war), ebenso die Sprund�sen. Die gro�e Neuerung
+                                                      stellen die doppelten W�rmet�uscher dar, welche
+
+
+Type: CDR-X1 Commodore
+Technology Base: Inner Sphere
+Tonnage: 40
+
+Equipment               5         200       Mass
+Internal Structure:     8                     4
+Engine:                 5         10 [20]    8.5
+
+          Walking MP:  Internal   134         0
+          Running MP:  Structure  Armor       2
+          Jumping MP:  3          Value       3
+Heat Sinks:            12         8          7.5
+Gyro:                             17
+Cockpit:               10         5         Tonnage
+Armor Factor:                     16          4
+                       6          4           5
+Head                   10         12          1
+Center Torso                      20          1
+Center Torso (rear)                          .5
+R/L Torso                         Critical   .5
+R/L Torso (rear)                    4        .5
+R/L Arm                            10         1
+R/L Leg                             1         1
+                                    1        .5
+Weapons                Location     1
+and Ammo                 RA         1
+4 Medium Lasers          LA         1
+10 RL 10s                RT         2
+SRM 2                    LT         2
+Ammo (SRM) 50            LT         1
+Machine Gun              LT
+Ammo (MG) 100            LT
+CASE                     RT
+Jump Jets                LT
+Jump Jets                CT
+Jump Jet

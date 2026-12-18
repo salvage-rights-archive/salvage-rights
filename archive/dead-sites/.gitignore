@@ -64,3 +64,12 @@ pages/solaris7_pl/*.pdf
 pages/solaris7_pl/*.docx
 pages/solaris7_pl/*.zip
 pages/unmech3/*.zip
+# Pass 10 more independent sources (2026-12-18): raw binaries stay local; HTML pages tracked.
+pages/victorypoint/*
+!pages/victorypoint/*.html
+pages/colbosch/*
+!pages/colbosch/*.html
+pages/francisco_duarte/*
+!pages/francisco_duarte/*.html
+pages/oldbattletech/*.zip
+pages/oldbattletech/*.pdf

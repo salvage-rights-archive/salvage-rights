@@ -1,0 +1,90 @@
+SOURCE: http://www.pryderockindustries.com/pryderockindustries/industries/3067/GBDOR.html
+WAYBACK CAPTURE: 20161223022532
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_pryderockindustries_industr_11cc2a_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/pryderockindustries/industries/3067/GBDOR.html
+
+The Ghost Bear Dominion
+ALSHAIN - Days to Jump Point: 9
+Bergan Industries
+Ursus (BattleMech - Clan)
+Name | Component | Typical Use |
+Bergan XIV | Chassis | Ursus |
+Nissan 200 | Fusion Engine | Ursus |
+StarSlab/1 | Armor | To Alshain (JES) & Spittal (BB) for Tracked APC; To Alshain (JES) for Wheeled APC |
+StarSlab/6 | Armor | To Alshain (JES) for Hetzer |
+Garret T10B | Communications System | Ursus |
+Martell | Medium Laser | To Alshain (JES) for Skulker |
+SperryBrowning | Machine Gun | To Alshain (JES) for Tracked APC; To Alshain (JES) for Wheeled APC; To Alshain (JES) for Scorpion |
+* According to the fluff text for the Ursus in TR 3060, the light 'Mech production lines of the
+Bergan Industries plant here (meaning the Locust line, presumably) have been converted to
+manfuacture this burly defensive 'Mech. Some of the 'Mechs more advanced components, weapons
+in particular, must be built at the Ghost Bear's modular production facilities. Where these have
+been established is not known.
+Joint Equipment Systems
+Tracked APC (Tracked Vehicle)
+Wheeled APC (Wheeled Vehicle)
+Skulker (Wheeled Vehicle)
+Scorpion (Tracked Vehicle)
+Hetzer (Wheeled Vehicle)
+LRM Carrier (Tracked Vehicle)
+SRM Carrier (Tracked Vehicle)
+Name | Component | Typical Use |
+GM 40 | I.C.E. | Wheeled APC |
+GM 60 | I.C.E. | Tracked APC |
+GM 100 | I.C.E. | Scorpion |
+GM Classic 120 | I.C.E. | Skulker |
+GM 140 | I.C.E. | Hetzer |
+GM 180 | I.C.E. | LRM Carrier; SRM Carrier |
+* OR states that this factory is kept open "reluctantly" by the Ghost Bears. Perhaps these
+vehicles are used, like those manufactured on Spittal, as training targets. The Ghost Bears
+lack a source for the Inner Sphere spec LRM-20 and SRM-6 launchers, and so the LRM and SRM
+carriers are not built completely.
+SPITTAL - Days to Jump Point: 3
+Benson an Bjorn
+Tracked APC (Tracked Vehicle)
+Scorpion (Tracked Vehicle)
+Vedette (Tracked Vehicle)
+Axel Mark I (Tracked Vehicle)
+Axel Mark II (Tracked Vehicle)
+Name | Component | Typical Use |
+Locom-Pack 60 | I.C.E. | Tracked APC |
+Locom-Pack 100 | I.C.E. | Scorpion |
+Locom-Pack 250 | I.C.E. | Vedette |
+Locom-Pack 260 | I.C.E. | Axel Mark I; Axel Mark II |
+* Apparently, the Ghost Bears manufacture these I.C.E. equipped vehicles for target practice.
+It is a shame, the depths to which the proud Ghost Bear warriors will stoop to when they are
+sufficiently bored. The Axel Mark I and II tanks listed above are supposed to be I.C.E.
+equipped renditions of the Rommel and Patton tanks. The heavier internal combustion engine
+requires that these vehicles shed quite a bit of armor protection, and since no secondary
+armament was produced in the FRR for them (meaning the small laser and flamer,) then I assumed
+that these items were stripped from the designs as well, leaving only the autocannons and LRM-5
+launcher.
+TRONDHEIM - Days to Jump Point: 8
+Amau Electronics
+Name | Component | Typical Use |
+Neil 500+ | Communications System | To Alshain (JES) & Spittal (BB) for Tracked APC; To Alshain (JES) for Wheeled APC; To Alshain (JES) for Skulker; To Alshain (JES) & Spittal (BB) for Scorpion; To Alshain (JES) for Hetzer; To Spittal (BB) for Vedete; To Alshain (JES) for LRM Carrier; To Alshain (JES) for SRM Carrier; To Spittal (BB) for Axel Mark I; To Spittal (BB) for Axel Mark II |
+Neil 9000 | Communications System | To Satalice / WC-OZ (GKTE) for Archer |
+Sipher CommCon SCU-4 | Communications System | To Satalice / WC-OZ (GKTE) for Panther; To Satalice / WC-OZ (GKTE) for Phoenix Hawk |
+RCA Econotrac | Targeting/Tracking System | To Alshain (JES) & Spittal (BB) for Tracked APC; To Alshain (JES) for Wheeled APC; To Alshain (JES) for Skulker; To Alshain (JES) & Spittal (BB) for Scorpion; To Alshain (JES) for Hetzer; To Spittal (BB) for Vedete; To Alshain (JES) for LRM Carrier; To Alshain (JES) for SRM Carrier; To Spittal (BB) for Axel Mark I; To Spittal (BB) for Axel Mark II |
+RCA Instatrac Mark VI | Targeting/Tracking System | To Satalice / WC-OZ (GKTE) for Phoenix Hawk; To Alshain (BI) for Ursus |
+RCA Instatrac Mark XII | Targeting/Tracking System | To Satalice / WC-OZ (GKTE) for Panther; To Satalice / WC-OZ (GKTE) for Archer |
+RCA/Dynatec Artemis IV | Artemis IV FCS | To Satalice / WC-OZ (GKTE) for Panther; To Satalice / WC-OZ (GKTE) for Archer |
+IMPORTS
+Name | Component | Typical Use |
+ProtecTech Light | Armor | From Rasalhague / WC-OZ (RAW) to Alshain (JES) for Skulker; From Rasalhague / WC-OZ (RAW) to Alshain (JES) & Spittal (BB) for Scorpion; From Rasalhague / WC-OZ (RAW) to Alshain (JES) for LRM Carrier; From Rasalhague / WC-OZ (RAW) to Alshain (JES) for SRM Carrier |
+ProtecTech 6 | Armor | From Rasalhague / WC-OZ (RAW) to Spittal (BB) for Vedette |
+ProtecTech 8 | Armor | From Rasalhague / WC-OZ (RAW) to Spittal (BB) for Axel Mark I; From Rasalhague / WC-OZ (RAW) to Spittal (BB) for Axel Mark II |
+Defiance Type J | AC/5 | From Kirchbach / WC-OZ (SHI) to Alshain (JES) & Spittal (BB) for Scorpion; From Kirchbach / WC-OZ (SHI) to Spittal (BB) for Vedette |
+Defiance Killer Type T | AC/10 | From Kirchbach / WC-OZ (SHI) to Spittal (BB) for Axel Mark II |
+Defiance 'Mech Hunter | AC/20 | From Kirchbach / WC-OZ (SHI) to Alshain (JES) for Hetzer; From Kirchbach / WC-OZ (SHI) to Spittal (BB) for Axel Mark I |
+ScatterGun Light | Machine Gun | From Kirchbach / WC-OZ (SHI) to Spittal (BB) for Tracked APC; From Kirchbach / WC-OZ (SHI) to Spittal (BB) for Scorpion; From Kirchbach / WC-OZ (SHI) to Spittal (BB) for Vedette |
+Coventry Five-Tube | LRM-5 | From Kirchbach / WC-OZ (SHI) to Spittal (BB) for Axel Mark I; From Kirchbach / WC-OZ (SHI) to Spittal (BB) for Axel Mark II |
+UNKNOWN
+Name | Component | Typical Use |
+Compound A2F Ferro-Fibrous | Armor / FF - Clan | To Alshain (BI) for Ursus |
+? (ECM Suite) | ECM Suite - Clan | To Alshain (BI) for Ursus |
+Series 2a | ER Medium Laser - Clan | To Alshain (BI) for Ursus |
+Series 7K | ER Large Laser - Clan | To Alshain (BI) for Ursus |
+Kolibri Delta Series | Medium Pulse Laser - Clan | To Alshain (BI) for Ursus |
+Type X | LRM-10 - Clan | To Alshain (BI) for Ursus |
+Type VI | SRM-6 - Clan | To Alshain (BI) for Ursus |

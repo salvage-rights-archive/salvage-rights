@@ -1,0 +1,548 @@
+SOURCE: http://www.pryderockindustries.com/pryderockindustries/industries/croutoncommand/DCOR.html
+WAYBACK CAPTURE: 20050323214222
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_pryderockindustries_industr_56018f_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/pryderockindustries/industries/croutoncommand/DCOR.html
+
+The Draconis Combine
+AL NA'IR - Days to Jump Point: 21
+Scarborough Manufacturers
+Hover APC (Hovercraft)
+Heavy Hover APC (Hovercraft)
+Pegasus (Hovercraft) - "Al Na'ir" variant
+Saladin (Hovercraft)
+Saracen (Hovercraft)
+Scimitar (Hovercraft)
+Maxim (Hovercraft) - "Al Na'ir" variant
+Name | Component | Typical Use |
+ConLee 60 | I.C.E. | Hover APC |
+ConLee 75 | I.C.E. | Heavy Hover APC |
+ConLee 105 | I.C.E. | Saladin; Saracen; Scimitar |
+PowerTech 165 HighLift | I.C.E. | Maxim |
+Scarborough 140 | Fusion Engine | Pegasus |
+Protec 12 Ferro-Fibrous | Armor / FF | Pegasus; Maxim; To Northwind / NH (CW) & Proserpina (BE) for Schiltron |
+ProtecTech 4 | Armor | Hover APC; Heavy Hover APC; Saladin |
+ProtecTech 7 | Armor | Saracen; Scimitar |
+Scarborough Talky-1 | Communications System | Hover APC; Heavy Hover APC; Saracen |
+Scarborough Talky-2 | Communications System | Saladin; Scimitar; Maxim |
+Scarborough Talky-3 | Communications System | Pegasus |
+Scarborough Assault-1 | Targeting/Tracking System | Saladin |
+Scarborough Tracky-1 | Targeting/Tracking System | Hover APC; Heavy Hover APC; Saracen; Maxim |
+Scarborough Tracky-2 | Targeting/Tracking System | Scimitar |
+Scarborough Tracky-3 | Targeting/Tracking System | Pegasus |
+Scarborough Original 5 | AC/5 | Scimitar |
+Scarborough Original 20 | AC/20 | Saladin |
+Yori 'Mech Works
+AS7-K Atlas (BattleMech)
+Name | Component | Typical Use |
+Foundation Type 10X | Chassis | Atlas |
+Vlar 300 XL | Fusion Engine / XL | To Quentin (IW) for Tessen; To Quentin (IW) for Shugenja; Atlas & to Quentin (IW) for Atlas |
+Yori Flyswatter | Anti-Missile System | To Luthien (LAW) for Komodo; To Talon / FS (KI) for Penetrator; Atlas & to Quentin (IW) for Atlas |
+ALTAIR - Days to Jump Point: 10
+Kurita Combine Munitions Corporation
+F-100A Riever (Aerospace Fighter)
+Chimeisho (Jumpship)
+Name | Component | Typical Use |
+Interstar Heavy | Frame | Riever |
+? | Kearny-Fuchida Drive | Chimeisho |
+? | Lithium-Fusion Battery | Chimeisho |
+Neil 4000 | Communications System | To Schuyler (WE) for Sai; Riever |
+Chichester ASR 26 | Targeting/Tracking System | To Schuyler (WE) for Sai; Riever |
+AVON - Days to Jump Point: 6
+Matabushi, Incorporated
+Union (Dropship)
+Overlord (Dropship)
+Name | Component | Typical Use |
+Star League V250 | Interplanetary Drive | Union |
+Star League V450 | Interplanetary Drive | Overlord |
+CHATHAM - Days to Jump Point: 9
+Stellar Trek
+Merchant (Jumpship)
+Invader (Jumpship)
+Star Lord (Jumpship)
+Name | Component | Typical Use |
+K-F Mark V | Kearny-Fuchida Drive | Merchant |
+K-F Mark VIIa | Kearny-Fuchida Drive | Invader |
+K-F Mark VIII a-1 | Kearny-Fuchida Drive | Star Lord |
+* According to Jumpships and Dropships , the Star Lord is produced here, rather than the
+Monolith jumpship listed in Objective Raids.
+Tomori Trans Industrial
+Vengeance (Dropship)
+Rose (Dropship)
+Name | Component | Typical Use |
+Warrior-ATP | Interplanetary Drive | Vengeance |
+? | Interplanetary Drive | Rose |
+* In TR 3057, the text for the Rose class dropship does not provide a manufacturer. Since TTI
+did not already have a new design, I chose to place the Rose here.
+Wakazashi Enterprises
+LCF-R16KR Lucifer II (Aerospace Fighter)
+SL-17R Shilone (Aerospace Fighter)
+Name | Component | Typical Use |
+Wakazashi III LCF | Frame | Lucifer II |
+Wakazashi III | Frame | Shilone |
+Manatwist 260 XL | Fusion Engine / XL | Lucifer II |
+Shinobi 260 | Fusion Engine | Shilone |
+Manatwist 300 | Fusion Engine | To Altair (KCMC) for Riever |
+Shinobi 320 | Fusion Engine | To Dover (WE) for Slayer |
+DIERON - Days to Jump Point: ?
+Terada
+Inazuma (Combat Jumpship)
+Tatsumaki (Combat Jumpship)
+Kyushu (Combat Jumpship)
+Name | Component | Typical Use |
+? | Interplanetary Drive | Inazuma |
+? | Interplanetary Drive | Tatsumaki |
+? | Interplanetary Drive | Kyushu |
+? | Compact K-F Drive | Inazuma |
+? | Compact K-F Drive | Tatsumaki |
+? | Compact K-F Drive | Kyushu |
+? | Lithium-Fusion Battery | Inazuma |
+? | Lithium-Fusion Battery | Tatsumaki |
+? | Lithium-Fusion Battery | Kyushu |
+DOVER - Days to Jump Point: 9
+Hinsdale Elec
+Nagumo (Dropship)
+Condor (Dropship)
+Name | Component | Typical Use |
+Pitban 1350-XRB | Interplanetary Drive | Condor |
+? | Interplanetary Drive | Nagumo |
+Wakazashi Enterprises
+SL-15R Slayer (Aerospace Fighter)
+Name | Component | Typical Use |
+Wakazashi V | Frame | Slayer |
+HACHIMAN - Days to Jump Point: 7
+Tanadi Computers
+Name | Component | Typical Use |
+Colmax 90 | Communications System | To Nirasaki (MC) for Hatamoto-Chi |
+Cat's Eyes 5 | Targeting/Tracking System | To Luthien (DM) for Kabuto; To Luthien (DM) for Hitman; To Tok Do (AW) for Panther; To Quentin (IW) for Shugenja; To Luthien (LAW) for Charger; To Quentin (IW) for Tai-sho; To Quentin (IW) for Naginata |
+Eagle Eye 400 XX | Targeting/Tracking System | To Luthien (LAW) for Wolf Trap |
+Eagle Eye 410 XX | Targeting/Tracking System | To Luthien (LAW) for Komodo |
+Eagle Eye B-18 | Targeting/Tracking System | To Tematagi / FWL (NFPL) for Bishamon |
+Eagle Eye SY10-10 | Targeting/Tracking System | To Luthien (LAW) for Daimyo; To Luthien (LAW) for Grand Dragon |
+Tanadi VersaTrack/L | Targeting/Tracking System | To Luthien (LAW-OMPF) for Blackjack; To Luthien (LAW-OMPF) for Black Hawk-KU; To Luthien (LAW-OMPF) for Avatar; To Luthien (LAW-OMPF) for Sunder |
+Tanadi VersaTrack/R | Targeting/Tracking System | To Luthien (LAW-OMPF) for Raptor; To Luthien (LAW-OMPF) for Owens; To Luthien (LAW-OMPF) for Strider; To Luthien (LAW-OMPF) for Firestarter |
+Tanadi Artemis IV | Artemis IV FCS | To Luthien (DM) for Hitman; To Tok Do (AW) for Panther; To Luthien (LAW) for Charger; To Quentin (IW) for Naginata; To Luthien (BIV) & Proserpina (BE) for Tokugawa; To Schuyler (WE) for Sai |
+Forward-1 | Target Acquisition Gear | To Luthien (DM) for Hitman; To Luthien (LAW-OMPF) for Owens; To Luthien (LAW) for Komodo; To Quentin (IW) for Tessen; To Midway (TBM) for Maelstrom; To Al Na'ir (SM) for Pegasus; To Al Na'ir (SM) for Maxim |
+HUN HO - Days to Jump Point: ?
+LexaTech Industries
+MR-V2 Cerberus (BattleMech)
+Name | Component | Typical Use |
+TermoElectron II | Chassis | Cerberus |
+O/P 3000 OSJ | Communications System | Cerberus |
+O/P PulseTrack III | Targeting/Tracking System | Cerberus |
+SperryBrowning | Machine Gun | To Robinson / FS (RSBW) for Sentry; To Robinson / FS (RSBW) for Watchman; To Grumium / FRR (GC) for Viking; Cerberus; To New Samarkand (NSM) for Behemoth |
+IRECE (Clan Nova Cat) - Days to Jump Point: 12
+Irece Alpha
+Nova Cat (OmniMech - Clan)
+Name | Component | Typical Use |
+Mynx Type Heavy Endo Steel | Chassis / ES - Clan | Nova Cat |
+Consolidated Fusion 280 XL | Fusion Engine / XL - Clan | Nova Cat |
+Alpha Compound Plate | Armor | Nova Cat |
+JNE Integrated | Communications System | Nova Cat |
+Build 2 CAT TTS | Targeting/Tracking System | Nova Cat |
+KESSEL - Days to Jump Point: 7
+Diverse Optics Incorporated
+Name | Component | Typical Use |
+Diverse Optics Type 20 | Medium Laser | To Midway (TBM) for Lynx; To Luthien (LAW) for Daikyu; To Vega (CMRF) for No-Dachi; To
+Luthien (LAW) for O-Bakemono; To Chatham (WE) for Shilone; To Dover (WE) for Slayer |
+Diverse Optics Type 30 | Large Laser | To Midway (TBM) for Lynx; To Quentin (IW) for Shugenja; To Chatham (WE) for Shilone |
+Diverse Optics Type 30X | ER Large Laser | To Chatham (WE) for Lucifer II |
+Diverse Optics Type 10P | Small Pulse Laser | To Chatham (WE) for Lucifer II |
+Diverse Optics Type 20P | Medium Pulse Laser | To Quentin (IW) for Tessen; To Luthien (BIV) & Proserpina (BE) for Tokugawa; To Luthien (BIV) for Tokugawa-A4; To Chatham (WE) for Lucifer II |
+* According to TR 3025, the Shilone uses the "Diverse Optics Type 10" large laser, and not the
+the "Type 30" listed in Objective Raids (though naming it "Type 30" would be more logical.)
+LUTHIEN - Days to Jump Point: 8
+BBP Industries
+Intruder (Dropship)
+Okinawa (Dropship)
+Triumph (Dropship)
+Excalibur (Dropship)
+BattleSat (Space Station)
+Name | Component | Typical Use |
+Delano 1070 | Interplanetary Drive | Triumph |
+GE 2080-II | Interplanetary Drive | Excalibur |
+Movem-XL Drive | Interplanetary Drive | Intruder |
+? | Interplanetary Drive | Okinawa |
+Buda Imperial Vehicles
+Heavy Wheeled APC (Wheeled Vehicle)
+Mobile HQ (Wheeled Vehicle) - "Daimyo"
+Coolant Truck (Wheeled Vehicle) - "135-K Lifesaver"
+Tokugawa (Wheeled Vehicle)
+Tokugawa-A4 (Wheeled Vehicle)
+Name | Component | Typical Use |
+Tamia 100 | I.C.E. | Heavy Wheeled APC; Coolant Truck |
+Magna 130 | Fusion Engine | Mobile HQ |
+Nissan 220 | Fusion Engine | Tokugawa & to Proserpina (BE) for Tokugawa; Tokugawa-A4 |
+StarSlab/2 | Armor | Tokugawa & to Proserpina (BE) for Tokugawa; Tokugawa-A4 |
+StarSlab/3 | Armor | To Luthien (LAW) for O-Bakemono; Heavy Wheeled APC; Coolant Truck |
+StarSlab/4 | Armor | Mobile HQ |
+StarSlab CASE | CASE | To Luthien (LAW) for O-Bakemono |
+Dragon's Breath | Vehicle Flamer | Coolant Truck |
+Ayukawa "Slapper" | SRM-6 | Tokugawa & to Proserpina (BE) for Tokugawa |
+Diplan 'Mechyards (Diplan Luthien Corporation)
+KB0-7A Kabuto (BattleMech)
+HM-1 Hitman (BattleMech)
+Name | Component | Typical Use |
+Chariot Type 1a Endo Steel | Chassis / ES | Kabuto |
+Chariot Type 1 Endo Steel | Chassis / ES | Hitman |
+? (2 ton MASC) | MASC System | Hitman |
+Diplan Beagle | Beagle Active Probe | Hitman; To Luthien (LAW-OMPF) for Owens; To Quentin (IW) for Gunslinger |
+Argra 3L | Medium Laser | Hitman |
+Diplan M3 | Medium Laser | To Kathil / FS (GM) for Stealth; To Irian / FWL (IBMU) for Tempest; To Luthien (BIV) for Mobile HQ |
+Thunderstroke-L | LRM-5 | Hitman |
+* According to TR 3055, the HM-1 Hitman is manufactured on the planet Ozawa. There is a
+fundamental problem with this in that the Hitman is a Kurita 'Mech and Ozawa is a planet in
+Federated Commonwealth space. However, the fluff text for the Jenner in TR 3025 provides a
+handy solution. It states that Diplan 'Mechyards of Ozawa has (or at least had) a subsidiary
+located on the planet Luthien, called Diplan Luthien Corporation. This is where Jenner chassis
+built on Ozawa were shipped for final assembly, and so it can be reasoned that, with expansion,
+the Diplan Luthien Corporation facilities may be capable of manufacturing a 'Mech from the
+ground up.
+Luthien Armor Works
+JR7-K Jenner (BattleMech)
+DMO-1K Daimyo (BattleMech)
+WFT-1 Wolf Trap (BattleMech)
+KIM-2 Komodo (BattleMech)
+DRG-5K Grand Dragon (BattleMech)
+QKD-5K Quickdraw (BattleMech)
+DAI-01 Daikyu (BattleMech)
+CGR-3K Charger (BattleMech)
+OBK-M10 O-Bakemono (BattleMech)
+MAL-1R Mauler (BattleMech)
+Name | Component | Typical Use |
+Alshain Class 48 | Chassis | Jenner |
+Alshain Type 59-40M | Chassis | Daimyo |
+Alshain Class 580 Endo Steel | Chassis / ES | Wolf Trap |
+Alshain Type Chi | Chassis | Komodo |
+Alshain Type 56-60H | Chassis | Grand Dragon |
+Technicron Type E | Chassis | Quickdraw |
+Luthien DAI Endo Steel | Chassis / ES | Daikyu |
+Alshain Class 92 | Chassis | Charger |
+Alshain Class 92b | Chassis | O-Bakemono |
+Alshain Class 101 | Chassis | Mauler |
+Leenex 140 | Fusion Engine | To Tok Do (AW) for Panther |
+Leenex 140 XL | Fusion Engine / XL | To Luthien (DM) for Kabuto |
+Nissan 200 | Fusion Engine | Daimyo |
+VOX 225 XL | Fusion Engine / XL | Komodo |
+Magna 245 | Fusion Engine | Jenner |
+GM 270 XL | Fusion Engine / XL | To Luthien (LAW-OMPF) for Firestarter; Wolf Trap; Mauler |
+Vlar 300 | Fusion Engine | Quickdraw |
+Hermes 320 XL | Fusion Engine / XL | O-Bakemono |
+Magna 350 XL | Fusion Engine / XL | Daikyu; To Vega (CMRF) for No-Dachi |
+Hermes 360 XL | Fusion Engine / XL | Grand Dragon; To Luthien (LAW-OMPF) for Sunder |
+LTV 400 XL | Fusion Engine / XL | Charger |
+Chilton 460 | Jump Jets | To Luthien (LAW-OMPF) for Black Hawk-KU; Quickdraw |
+Icarus 81 | Jump Jets | To Luthien (LAW-OMPF) for Firestarter; Komodo; To Luthien (LAW-OMPF) for Blackjack |
+Lexington Ltd. Lifters | Jump Jets | Jenner; To Tok Do (AW) for Panther; To Midway (TBM) for Lynx; Charger; To Quentin (IW) for Victor |
+Shigunga | Arrow IV Artillery | O-Bakemono; To Luthien (BIV) for Tokugawa-A4 |
+Shigunga | LRM-10 | Wolf Trap; To Al Na'ir (SM) for Saracen; To Proserpina (BE) for Manticore |
+Shigunga | LRM-15 | Mauler; To Grumium / FRR (GC) for Viking |
+Shigunga | LRM-20 | Charger; To Grumium / FRR (GC) for Viking; To Al Na'ir (YMW) & Quentin (IW) for Atlas; To Chatham (WE) for Lucifer II; To Chatham (WE) for Shilone |
+Shigunga | MRM-10 | Retrofits |
+Shigunga | MRM-20 | To Tematagi / FWL (NFPL) for Bishamon; To Vega (CMRF) for No-Dachi |
+Shigunga | MRM-30 | To Quentin (IW) for Shugenja; To Quentin (IW) for Akuma |
+Shigunga | MRM-40 | To Northwind / NH (CW) for Black Watch |
+Luthien Armor Works - OmniMech Production Facility
+RTX1-O Raptor (OmniMech)
+OW-1 Owens (OmniMech)
+SR1-O Strider (OmniMech)
+FS9-O Firestarter (OmniMech)
+BJ2-O Blackjack (OmniMech)
+BHKU-O Black Hawk-KU (OmniMech)
+AV1-O Avatar (OmniMech)
+SD1-O Sunder (OmniMech)
+Name | Component | Typical Use |
+? (Raptor ES Chassis) | Chassis / ES | Raptor |
+? (Owens Chassis) | Chassis | Owens |
+? (Strider Chassis) | Chassis / ES | Strider |
+? (Firestarter ES Chassis) | Chassis / ES | Firestarter |
+? (Blackjack ES Chassis) | Chassis / ES | Blackjack |
+? (Black Hawk-KU Chassis) | Chassis | Black Hawk-KU |
+? (Avatar Chassis) | Chassis | Avatar |
+? (Sunder Chassis) | Chassis | Sunder |
+Omni 175 XL | Fusion Engine / XL | Raptor |
+Nissan 200 XL | Fusion Engine / XL | Blackjack |
+VOX 280 XL | Fusion Engine / XL | Owens; Avatar |
+* In TR 3058, in the intruductory paragraph to the Inner Sphere BattleMechs section, it states
+that the Draconis Combine OmniMechs are "being built in a new high-security facility operated
+by Luthien Armor Works..." This indicates that the production lines are separate from the main
+Luthien manufacturing site(s). I assumed that this was a final assembly plant, with most
+components shipped in from other factories, though I did include those fusion engines not
+produced elsewhere.
+Matabushi Computing Equipment
+Name | Component | Typical Use |
+Sipher CommCon SCU-4 | Communications System | To Luthien (DM) for Kabuto; To Luthien (DM) for Hitman; To Tok Do (AW) for Panther |
+Sipher CommSys 1 | Communications System | To Luthien (BIV) for Mobile HQ; To Luthien (BIV) for Coolant Truck; To Luthien (BIV) & Proserpina (BE) for Tokugawa; To Luthien (BIV) for Tokugawa-A4; To Northwind / NH (CW) & Proserpina (BE) for Schiltron |
+Sipher CommSys 3 | Communications System | To Luthien (LAW) for Grand Dragon |
+Sipher CommSys 4 | Communications System | To Luthien (LAW) for Daimyo |
+Sipher OmniComm 5C | Communications System | To Luthien (LAW-OMPF) for Raptor; To Luthien (LAW-OMPF) for Owens; To Luthien (LAW-OMPF) for Strider; To Luthien (LAW-OMPF) for Firestarter |
+Sipher OmniComm 8D | Communications System | To Luthien (LAW-OMPF) for Blackjack; To Luthien (LAW-OMPF) for Black Hawk-KU; To Luthien (LAW-OMPF) for Avatar; To Luthien (LAW-OMPF) for Sunder |
+Sipher Security Plus | Communications System | To Keystone / FWL (EI) for Jackal; To Luthien (LAW) for Jenner; To Luthien (LAW) for Wolf Trap; To Luthien (LAW) for Komodo; To Luthien (LAW) for Daikyu; To Luthien (LAW) for Charger; To Luthien (LAW) for O-Bakemono; To Quentin (IW) for Victor; To Quentin (IW) for Akuma; To Luthien (LAW) for Mauler; To Al Na'ir (YMW) & Quentin (IW) for Atlas |
+Matabushi Sentinel | Targeting/Tracking System | To Luthien (LAW) for Jenner; To Marduk (Vic) for Griffin; To Marduk (Vic) for Wolverine; To Luthien (LAW) for Quickdraw; To Luthien (LAW) for Daikyu; To Talon / FS (KI) for Penetrator; To Luthien (LAW) for O-Bakemono; To Quentin (IW) for Victor; To Quentin (IW) for Akuma; To Luthien (LAW) for Mauler; To Al Na'ir (YMW) & Quentin (IW) for Atlas |
+Matabushi Coordinator | C3 Command Unit | To Quentin (IW) for Shugenja; To Quentin (IW) for Tai-sho; To Quentin (IW) for Naginata; To Northwind / NH (CW) & Proserpina (BE) for Schiltron |
+Matabushi Citizen | C3 Slave Unit | To Luthien (LAW-OMPF) for Owens; To Northwind / NH (CW) for Black Watch |
+Matabushi Guardian | Guardian ECM Suite | To Luthien (DM) for Hitman; To Luthien (LAW) for Komodo; To Quentin (IW) for Gunslinger; To Northwind / NH (CW) & Proserpina (BE) for Schiltron |
+MARDUK - Days to Jump Point: 6
+Victory - (Norse BattleMech Works)
+GRF-1DS Griffin (BattleMech)
+WVR-7K Wolverine (BattleMech)
+Name | Component | Typical Use |
+Earthwerks GRF | Chassis | Griffin |
+Crucis-A | Chassis | Wolverine |
+Nissan 275 XL | Fusion Engine / XL | Griffin; To Midway (TBM) for Lynx; Wolverine |
+Norse Industries 3S | Jump Jets | Griffin; Wolverine |
+Norse Industries 7S | Jump Jets | To Quentin (IW) for Marauder; To Quentin (IW) for Gunslinger |
+Starshield | Armor | To Luthien (LAW-OMPF) for Blackjack; To Luthien (LAW) for Grand Dragon |
+Starshield A | Armor | To Luthien (DM) for Kabuto; To Luthien (DM) for Hitman; To Luthien (LAW) for Daikyu; Griffin; Wolverine; To Vega (CMRF) for No-Dachi |
+Starshield Ferro-Fibrous | Armor / FF | To Luthien (LAW) for Daimyo; To Luthien (LAW) for Quickdraw |
+Starshield Light | Armor | To Luthien (LAW-OMPF) for Raptor; To Luthien (LAW-OMPF) for Owens; To Loxley / LA (NSTI) for Spector; To Luthien (LAW-OMPF) for Strider |
+Starshield CASE | CASE | To Luthien (LAW-OMPF) for Strider; Griffin; To Luthien (LAW) for Grand Dragon; To Luthien (LAW) for Daikyu |
+Neil 6000 | Communications System | Griffin; Wolverine |
+Victory 23R | Medium Laser | To Luthien (LAW) for Jenner; To Luthien (LAW) for Daimyo; To Luthien (LAW) for Wolf Trap; To Luthien (LAW) for Komodo; To Luthien (LAW) for Grand Dragon; To Luthien (LAW) for Quickdraw; To Luthien (LAW-OMPF) for Avatar; To Quentin (IW) for Gunslinger; To Quentin (IW) for Akuma; To Proserpina (BE) for Manticore |
+Victory Nickel Alloy | ER Large Laser | To Midway (TBM) for Maelstrom; To Luthien (LAW) for Mauler; To Al Na'ir (YMW) & Quentin (IW) for Atlas |
+Victory Throb | Small Pulse Laser | Wolverine |
+Victory Heartbeat | Medium Pulse Laser | Wolverine; To Midway (TBM) for Maelstrom; To Quentin (IW) for Marauder; To Luthien (LAW) for Charger; To Quentin (IW) for Victor; To Quentin (IW) for Gunslinger; To Quentin (IW) for Akuma; To Al Na'ir (YMW) & Quentin (IW) for Atlas; To Al Na'ir (SM) for Pegasus |
+Victory Drumbeat | Large Pulse Laser | Griffin; Wolverine; To Quentin (IW) for Marauder |
+Telos DecaCluster | LRM-10 | To Luthien (LAW) for Grand Dragon |
+Telos ScoreShot | LRM-20 | Griffin |
+Telos Four-Shot | SRM-4 | To Luthien (LAW) for Jenner; To Tok Do (AW) for Panther; To Luthien (LAW) for Quickdraw; To Vega (CMRF) for No-Dachi; To Quentin (IW) for Victor; To Proserpina (BE) for Bulldog |
+Telos-6 | SRM-6 | Wolverine; To Al Na'ir (SM) for Maxim |
+* According to the OR index, the Nissan 275 XL fusion engine is produced here.
+MIDWAY - Days to Jump Point: ?
+Midway Shipyards
+Inazuma (Combat Jumpship)
+Kyushu (Combat Jumpship)
+Kirishima (Combat Jumpship)
+Kaga (Combat Jumpship)
+Name | Component | Typical Use |
+? | Interplanetary Drive | Inazuma |
+? | Interplanetary Drive | Kyushu |
+? | Interplanetary Drive | Kirishima |
+? | Interplanetary Drive | Kaga |
+? | Compact K-F Drive | Inazuma |
+? | Compact K-F Drive | Kyushu |
+? | Compact K-F Drive | Kirishima |
+? | Compact K-F Drive | Kaga |
+? | Lithium-Fusion Battery | Inazuma |
+? | Lithium-Fusion Battery | Kyushu |
+? | Lithium-Fusion Battery | Kirishima |
+? | Lithium-Fusion Battery | Kaga |
+Telfar BattleMechs
+LNX-9Q Lynx (BattleMech)
+MTR-5P Maelstrom (BattleMech)
+Name | Component | Typical Use |
+RAMTech QWT | Chassis | Lynx |
+Norse TRA34 Heavy | Chassis | Maelstrom |
+NEW SAMARKAND - Days to Jump Point: 12
+New Samarkand Metals
+Demolisher (Tracked Vehicle)
+Schrek (Tracked Vehicle)
+Behemoth (Tracked Vehicle)
+Name | Component | Typical Use |
+GM R200 | I.C.E. | Behemoth |
+GM SuperLoad 240 | I.C.E. | Demolisher |
+GoreTex 240 | Fusion Engine | Schrek |
+ArcShield Maxi I | Armor | Demolisher |
+ArcShield Maxi II | Armor | To Proserpina (BE) for Manticore; Behemoth |
+ArcShield VII Mk 5 | Armor | Schrek |
+New Samarkand Royal FF | Armor / FF | To Luthien (LAW) for Jenner; To Luthien (LAW) for Charger; To Luthien (LAW) for Mauler |
+New Samarkand CASE | CASE | To Luthien (LAW) for Jenner; To Luthien (LAW) for Charger; To Luthien (LAW) for Mauler |
+Duoteck 100 | Communications System | To Chatham (WE) for Lucifer II; To Chatham (WE) for Shilone |
+Olmstead 30 | Communications System | Behemoth |
+Olmstead 3000 | Communications System | Schrek |
+Omicron 1500 | Communications System | Demolisher |
+Sony MSF-21 | Communications System | To Kathil / FS (GM), Midway (TBM) & Solaris VII / LA (NSTI) for Maelstrom; To Dover (WE) for Slayer |
+Cirxese BallistaCheck with
+Cirxese RockeCheck | Targeting/Tracking System | To Midway (TBM) for Maelstrom; Behemoth |
+Omicron VII | Targeting/Tracking System | Demolisher |
+Omicron IX | Targeting/Tracking System | Schrek |
+Radcom T11 | Targeting/Tracking System | To Dover (WE) for Slayer |
+RCA Instatrac Mark XI | Targeting/Tracking System | To Chatham (WE) for Lucifer II; To Chatham (WE) for Shilone |
+Magna Hellstar | PPC | Schrek |
+SarLon MaxiCannon | AC/10 | Behemoth |
+185 mm ChemJet Gun | AC/20 | Demolisher |
+LongFire V | LRM-5 | To Luthien (LAW) for Daikyu; To Al Na'ir (SM) for Maxim; Behemoth |
+* According to the OR index, the Sony MSF communications system and the Radcom T11 and RCA
+Instatrac Mark XI targeting and tracking systems used by the Lucifer II, Shilone, and Slayer
+aerospace fighters are produced on New Samarkand. No location is given for the Duoteck 100 com
+sys, but since it is used by the Lucifer II and Shilone, it might as well go here with the
+targeting system used by those fighters.
+New Samarkand Shipyards
+Yamato (Combat Jumpship)
+Name | Component | Typical Use |
+? | Interplanetary Drive | Yamato |
+? | Compact K-F Drive | Yamato |
+? | Lithium-Fusion Battery | Yamato |
+NIRASAKI - Days to Jump Point: ?
+Maltex Corporation
+HTM-27T Hatamoto-Chi (BattleMech)
+Name | Component | Typical Use |
+Earthwerks VOL Endo Steel | Chassis / ES | Hatamoto-Chi |
+Pitban 285 | Fusion Engine | To Quentin (IW) for Naginata |
+Pitban 320 | Fusion Engine | Hatamoto-Chi; To Quentin (IW) for Victor |
+Mitchell Argon | Armor | To Luthien (LAW-OMPF) for Avatar; Hatamoto-Chi; To Luthien (LAW-OMPF) for Sunder |
+Mitchell CASE | CASE | To Luthien (LAW-OMPF) for Avatar; Hatamoto-Chi |
+Tiegart | PPC | Hatamoto-Chi; To Proserpina (BE) for Manticore |
+Tiegart Magnum | ER PPC | To Midway (TBM) for Lynx; To Outreach / WD (BHI) for Gallowglas; To Midway (TBM) for Maelstrom; To Schuyler (WE) for Sai |
+Bical | SRM-6 | Hatamoto-Chi; To Proserpina (BE) for Manticore; To New Samarkand (NSM) for Behemoth; To Schuyler (WE) for Sai; To Chatham (WE) for Lucifer II; To Altair (KCMC) for Riever |
+* Like the Hitman, the HTM-27T Hatamoto-Chi is manufactured on the wrong side of the
+Kurita-Davion border. TR 3050 states that Errai is the planet on which the Maltex Corporation
+facility is located, and this is affirmed by the TR info of a few other 'Mechs formerly produced
+by the same company. However, the Hatamoto-Chi is as "Kuritan" as 'Mechs get, and it was
+designed and entered production a full decade prior to the Clan invasion (in 3039,) at a time
+when relations between the Draconis Combine and Federated Commonwealth were anything but
+cordial. Therefore, it is impossible for the Hatamoto-Chi plant to be located on the
+Davion-held world of Errai. I moved the factory just one jump across the border, to the
+industrialized Combine planet of Nirasaki.
+PROSERPINA - Days to Jump Point: 4
+Bulldog Enterprises
+Heavy Tracked APC (Tracked Vehicle)
+Engineering Vehicle (Tracked Vehicle)
+Bulldog (Tracked Vehicle)
+Manticore (Tracked Vehicle)
+Tokugawa (Wheeled Vehicle)
+Schiltron (Wheeled Vehicle)
+Name | Component | Typical Use |
+Bulldog 100 | I.C.E. | Heavy Tracked APC |
+Bulldog 240 | I.C.E. | Engineering Vehicle; Bulldog |
+DAV 220 XL | Fusion Engine / XL | Schiltron & to Northwind / NH (CW) for Schiltron |
+Bulldog | Armor | Heavy Tracked APC; Engineering Vehicle; Bulldog |
+OP/R Janxiir | Communications System | Manticore |
+Xilex-2000 | Communications System | Heavy Tracked APC; To Luthien (BIV) for Heavy Wheeled APC; Engineering Vehicle; Bulldog |
+TargiTrack 717 | Targeting/Tracking System | Manticore; Tokugawa & to Luthien (BIV) for Tokugawa; To Luthien (BIV) for Tokugawa-A4; Schiltron & to Northwind / NH (CW) for Schiltron |
+Xilex-2000 | Targeting/Tracking System | Heavy Tracked APC; To Luthien (BIV) for Heavy Wheeled APC; Bulldog |
+Bulldog | Large Laser | Bulldog |
+Bulldog Minigun | Machine Gun | To Al Na'ir (SM) for Hover APC; Heavy Hover APC; Heavy Tracked APC; To Luthien (BIV)
+for Heavy Wheeled APC; To Al Na'ir (SM) for Maxim; Bulldog |
+Guided Technologies
+Name | Component | Typical Use |
+Guided Technologies | SRM-2 | To Vega (CMRF) for No-Dachi; To Al Na'ir (SM) for Saracen; To Al Na'ir (SM) for Scimitar; To
+Terra / WB (MV) for Prowler; To New Samarkand (NSM) for Behemoth |
+NCK "Thornbush" | SRM-4 | To Chatham (WE) for Shilone |
+Guided Technologies 2nd Gen | Streak SRM-2 | To Quentin (IW) for Marauder; To Al Na'ir (SM) for Maxim |
+Guided Technologies 2nd Gen | Streak SRM-4 | To Luthien (DM) for Kabuto; To Quentin (IW) for Akuma |
+Guided Technologies 2nd Gen | Streak SRM-6 | To Quentin (IW) for Akuma |
+QANDAHAR - Days to Jump Point: 8
+Dow-Nexus Fusion Products
+Name | Component | Typical Use |
+GM 210 XL | Fusion Engine / XL | To Luthien (DM) for Hitman |
+GM 240 | Fusion Engine | To Luthien (LAW-OMPF) for Strider; To Proserpina (BE) for Manticore |
+GM 270 | Fusion Engine | To Quentin (IW) for Akuma; To Grumium / FRR (GC) for Viking |
+GM 270 XL | Fusion Engine / XL | To Orestes / FRR (OM) for Beowulf |
+GM 300 XL | Fusion Engine / XL | To Luthien (LAW-OMPF) for Black Hawk-KU; To Quentin (IW) for Marauder |
+GM 375 XL | Fusion Engine / XL | To Midway (TBM) for Maelstrom |
+GM 380 XL | Fusion Engine / XL | To Hun Ho (LTI) for Cerberus |
+QUENTIN - Days to Jump Point: 3
+Independence Weaponry
+TSN-1C Tessen (BattleMech)
+JM6-D3 JagerMech III (BattleMech)
+MAD-5D Marauder (BattleMech)
+SJA-7D Shugenja (BattleMech)
+VTR-9K Victor (BattleMech)
+GUN-2ERD Gunslinger (BattleMech)
+TSH-7S Tai-sho (BattleMech)
+AKU-1X Akuma (BattleMech)
+NG-C3A Naginata (BattleMech)
+AS7-K Atlas (BattleMech)
+Name | Component | Typical Use |
+? (for Tessen) | Chassis / ES | Tessen |
+Kallon Type XIV Endo Steel | Chassis / ES | JagerMech III |
+GM Marauder | Chassis | Marauder |
+Alshain Type Heavy Chi | Chassis | Shugenja |
+Alshain Class 920 Endo Steel | Chassis / ES | Victor |
+Star League XT | Chassis | Gunslinger; Tai-sho |
+Foundation AKU Endo Steel | Chassis / ES | Akuma |
+Alshain Class 101a | Chassis | Naginata |
+Foundation Type 10X | Chassis | Atlas |
+Strand 255 | Fusion Engine | Tai-sho |
+VOX 255 XL | Fusion Engine / XL | Gunslinger |
+VOX 325 XL | Fusion Engine / XL | JagerMech III |
+Durallex Ferro-Fibrous | Armor / FF | Tessen; Shugenja; Tai-sho |
+Durallex Heavy | Armor | Marauder; Victor |
+Durallex Nova | Armor | To Luthien (LAW-OMPF) for Firestarter; To Luthien (LAW-OMPF) for Black Hawk-KU |
+Durallex Special Heavy | Armor | Gunslinger; Akuma; Naginata; Atlas & to Al Na'ir (YMW) for Atlas |
+Durallex Special Medium | Armor | To Luthien (LAW) for Wolf Trap |
+Durallex CASE | CASE | To Luthien (LAW) for Wolf Trap; Tessen; Marauder; Victor; Tai-sho; Naginata; Atlas |
+Garret T11-A | Communications System | To Vega (CMRF) for No-Dachi; Marauder |
+Garret T12E | Communications System | To Luthien (LAW) for Quickdraw |
+Garret T12-S | Communications System | JagerMech III |
+Garret T-19F | Communications System | Shugenja |
+Garret T19-G | Communications System | Gunslinger; Tai-sho; Naginata |
+Garret T-22 | Communications System | Tessen |
+Garret D2j | Targeting/Tracking System | To Nirasaki (MC) for Hatamoto-Chi |
+Garret D2J(I) | Targeting/Tracking System | Tessen |
+Garret D5j | Targeting/Tracking System | To Vega (CMRF) for No-Dachi; Marauder; Gunslinger |
+Garret T11fc | Targeting/Tracking System | JagerMech III |
+* I don’t think upgrading this JagerMech factory to produce JM6-D3s is going to score any points
+for Victor Steiner-Davion among his own people.
+SCHUYLER - Days to Jump Point: 4
+Dharma HyperSpace
+Scout (Jumpship)
+Name | Component | Typical Use |
+K-F Mark IIb | Kearny-Fuchida Drive | Scout |
+Galileo Instruments
+Achilles (Dropship)
+Monarch (Dropship)
+Behemoth (Dropship)
+Name | Component | Typical Use |
+Xevex-12s | Interplanetary Drive | Achilles |
+Marly 750 | Interplanetary Drive | Monarch |
+Sunburst M-200L Megadrive | Interplanetary Drive | Behemoth |
+Wakazashi Enterprises
+S-4 Sai (Aerospace Fighter)
+Name | Component | Typical Use |
+Wakazashi X | Frame | Sai |
+Shinobi 240 XL | Fusion Engine / XL | Sai |
+TOGURA - Days to Jump Point: ?
+Stellar Trek
+Kirishima (Combat Jumpship)
+Name | Component | Typical Use |
+? | Interplanetary Drive | Kirishima |
+? | Compact K-F Drive | Kirishima |
+? | Lithium-Fusion Battery | Kirishima |
+TOK DO - Days to Jump Point: 5
+Alshain Weapons
+PNT-10K Panther (BattleMech)
+Name | Component | Typical Use |
+Alshain 560-Carrier Endo Steel | Chassis / ES | Panther |
+Maxmillian 42 | Armor | Panther |
+Maxmillian CASE | CASE | Panther |
+Lord's Light 2 | ER PPC | Panther; To Inarcs / LA (BBML) for Talon; To Luthien (LAW) for Daimyo; To Quentin (IW) for Tessen; To Luthien (LAW) for Grand Dragon; To Luthien (LAW) for Daikyu; To Vega (CMRF) for No-Dachi; To Quentin (IW) for Marauder; To Quentin (IW) for Shugenja; To Quentin (IW) for Tai-sho; To Quentin (IW) for Akuma; To Quentin (IW) for Naginata |
+* The OR index states that the Panther's Maximillian 42 armor is produced here.
+VEGA - Days to Jump Point: 27
+Cosby Myomer Research Firm - (Cosby BattleMech Research Firm)
+NDA-1K No-Dachi (BattleMech)
+Name | Component | Typical Use |
+Foundation CMRFa7 ES | Chassis / ES | No-Dachi |
+? (Triple Strenth Myomer) | Triple Strength Myomer | No-Dachi |
+? (3.5 ton Sword) | Sword | No-Dachi |
+IMPORTS
+Name | Component | Typical Use |
+Aldis Heavy Ferro-Fibrous | Armor / FF | From Terra / WB (AI) to Hun Ho (LTI) for Cerberus |
+Kallon Royalstar | Armor | From Talon / FS (KI) to Midway (TBM) for Lynx |
+Kallon Royalstar Heavy | Armor | From Talon / FS (KI) to Midway (TBM) for Maelstrom |
+Kallon Unity Weave FF | Armor / FF | From Talon / FS (KI) to Quentin (IW) for JagerMech III |
+Valiant Lamellor | Armor | From Robinson / FS (VS) to Luthien (LAW) for Komodo |
+Lynx-shur | Communications System | From New Avalon / FS (CE) to Midway (TBM) for Lynx |
+Cyclops Multi-Tasker 10 | Targeting/Tracking System | From Coventry / LA (CMW) to Midway (TBM) for Lynx |
+Wunderland Beagle | Beagle Active Probe | From Ozawa / FS (WE) to Al Na'ir for (SM) Pegasus |
+? | Improved C3 Computer | From Orestes / FRR (OM) to Quentin (IW) for Tessen |
+? | Improved Narc Beacon | From Orestes / FRR (OM) to Quentin (IW) for Tessen |
+ChisComp 32 | Small Laser | From New Avalon / FS (ABM) to Midway (TBM) for Maelstrom; From New Avalon / FS (ABM) to Luthien (LAW) for O-Bakemono |
+Defiance B3S | Small Laser | From Hesperus II / LA (DI) to Quentin (IW) for Gunslinger |
+Intek | Medium Laser | From New Syrtis / FS (JI) to Quentin (IW) for JagerMech III |
+Blankenburg | Medium Pulse Laser | From Orestes / FRR (OM) to Hun Ho (LTI) for Cerberus |
+Johnston Parti-Cannon | PPC | From New Syrtis / FS (JI) to Quentin (IW) for JagerMech III |
+Hotshot | Flamer | From Coventry / LA (CMW) to Luthien (LAW-OMPF) for Firestarter |
+Imperator Smoothie-2 | AC/2 | From Atreus / FWL (IAW) to Luthien (LAW) for Mauler |
+Imperator Zeta-a | AC/20 | From Atreus / FWL (IAW) to Altair (KCMC) for Riever |
+Imperator Code Red | LB 10-X AC | From Atreus / FWL (IAW) to Luthien (LAW) for Wolf Trap; From Atreus / FWL (IAW) to Quentin (IW) for Akuma; From Atreus / FWL (IAW) to Luthien (BIV) & Proserpina (BE) for Tokugawa; From Atreus / FWL (IAW) to Dover (WE) for Slayer |
+Mydron Model D-rf | Ultra AC/2 | From Gulkana / FS (YWF) to Quentin (IW) for JagerMech III |
+Imperator Ultra-5 | Ultra AC/5 | From Atreus / FWL (IAW) to Luthien (LAW) for Daikyu |
+Imperator Automatic Ultra-10 | Ultra AC/10 | From Atreus / FWL (IAW) to Quentin (IW) for Tai-sho |
+Dragon's Fire | Gauss Rifle | From Atreus / FWL (IAW) to Quentin (IW) for Victor; From Atreus / FWL (IAW) to
+Quentin (IW) for Gunslinger; From Atreus / FWL (IAW) to Quentin (IW) & Al Na'ir (YMW) for Atlas |
+Grizzard Model 200 | Gauss Rifle | From New Earth / LA (YWS) to Hun Ho (LTI) for Cerberus |
+McArthur | Anti-Missile System | From New Earth / LA (YWS) to Hun Ho (LTI) for Cerberus |
+Coventry Star Fire | LRM-15 | From Coventry / LA (CMW) to Quentin (IW) for Naginata |
+Shannon SH-60 | SRM-6 | From Wallis / FWL (RI) to Luthien (LAW) for Daimyo |
+Valiant Pilum | SRM-6 | From Robinson / FS (VS) to Al Na'ir (SM) for Pegasus |

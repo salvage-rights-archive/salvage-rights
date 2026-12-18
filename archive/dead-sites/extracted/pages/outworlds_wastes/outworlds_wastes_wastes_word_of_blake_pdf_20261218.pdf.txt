@@ -1,0 +1,666 @@
+SOURCE: https://raw.githubusercontent.com/Eudicods/outworlds-wastes/rules-pdf/word-of-blake.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/outworlds_wastes/outworlds_wastes_wastes_word_of_blake_pdf_20261218.pdf
+TITLE: Outworlds Wastes: word-of-blake.pdf
+
+3                                          100
+5                                          Inner Sphere
+3                                          Standard
+300 Compact                                Juggernaut
+
+                                                (hexes)
+
+      ER PPC                LA 15 10 [DE]  -- 7 14 23                            2*        LT(C)      CT(C)                    RT(C)
+                            RA 15 10 [DE]  -- 7 14 23                                                                            RL
+      ER PPC                LT 4 6 [P]     --2 4 6                               3         LL         RA                        RA
+-2 Medium Pulse Laser       RT 4 6 [P]     --2 4 6                                                                              RA
+-2 Medium Pulse Laser       RT 4 6 [P]     --2 4 6                               4         LA         RA                         RL
+-2 Medium Pulse Laser       HD 4 6 [P]     --2 4 6                                                                               RT
+-2 Medium Pulse Laser       HD 2 3 [DE]    --2 4 5                               5         LA         RL                        CT
+                            CT 2 3 [P,AI]  --1 2 3                                                                               LT
+      ER Small Laser        LT -- [E]      ---- -- 6                             6         LL         RT                        LA
+-2 Small Pulse Laser        CT -- [E]      ---- -- --                                                                            LL
+                                                                                 7         LT         CT                        HD
+      ECM Suite (Guardian)
+                                                                                 8         CT         LT
+      C3i
+                                                                                 9         RT         LL
+
+                                                                                 10        RA         LA
+
+Total Heat (Dissipation): 50 (34)                                                11        RL         LA
+
+                                                                                 12        HD         HD
+
++3 Punch                    LA -- 5        ---- -- --                            *A result of 2 may inict a critical hit.
++3 Punch                    RA -- 5        ---- -- --
+-2 Kick                     -- -- 20       ---- -- --
+Vs Death From Above         -- -- 30       ---- -- --
+Vs Charge                   -- -- 10/hex   ---- -- --
+-1 Push                     -- ----        ---- -- --
+
+Quirks: Command Mech, Improved Communications, Improved Sensors, Bad Reputation  1 LT  LA         RT  LL                   RL  RL
+(Inner Sphere), Bad Reputation (Clan)
+                                                                                 2 LT  LT         RT  LL                   RL  RL
+
+                                                                                 3 CT CT          CT  LL                   RL  RL
+
+2105                                                                             4 LA  RT         RA  LL                   LL  RL
+
+                                                                                 5 LA RA          RA  LL                   LL  RL
+
+                                                                                 6 HD HD          HD  LL                   LL  RL
+
+                                                                                                                                                                                       Overow
+
+Roll Again                                                                             Roll Again                                      Heat                      Double  Heat Sinks:
+                                                                                                                                      Level*                                  17 (34)
+Endo Steel                                                                             Endo Steel                                                     Effects
+Endo Steel                                                                             Endo Steel                                       30    Shutdown
+Endo Steel                                                                             Endo Steel                                       28    Ammo Exp, avoid on 8+
+Endo Steel                                                                             Endo Steel                                       26    Shutdown, avoid on 10+
+Endo Steel                                                                             Endo Steel                                       25    -5 Movement Points
+Roll Again                                                                             Roll Again                                       24    +4 Modier to Fire
+Roll Again                                                                             Roll Again                                       23    Ammo Exp, avoid on 6+
+Roll Again                                                                             Roll Again                                       22    Shutdown, avoid on 8+
+                                                                                       Roll Again                                       20    -4 Movement Points
+Endo Steel                                                                                                                              19    Ammo Exp, avoid on 4+
+Endo Steel                                                                             Endo Steel                                       18    Shutdown, avoid on 6+
+                                                                                       Endo Steel                                       17    +3 Modier to Fire
+                                                                                                                                        15    -3 Movement Points
+                                                                                                                                        14    Shutdown, avoid on 4+
+                                                                                                                                        13    +2 Modier to Fire
+                                                                                                                                        10    -2 Movement Points
+                                                                                                                                         8    +1 Modier to Fire
+                                                                                                                                         5    -1 Movement Points
+
+
+                5                        45
+                8                        Inner Sphere
+                0                        Standard
+                225 Light                Sniper
+
+                                              (hexes)
+
+ER Large Laser         LT 12 8 [DE]      -- 7 14 19             2*    LT(C) CT(C) RT(C)                        1
+ER Large Laser         RT 12 8 [DE]      -- 7 14 19
+Streak SRM 2           LT 2 2/Msl [M,C]  --3 6 9                3     LRL         RFL                     RRL  1
+Streak SRM 2           RT 2 2/Msl [M,C]  --3 6 9
+Streak SRM 2           HD 2 2/Msl [M,C]  --3 6 9                4     LFL         RFL                     RFL  1
+C3i                    CT -- [E]         ---- -- --
+                                                                5     LFL         RRL                     RFL  1
+
+                                                                6     LRL         RT                      RRL  1
+
+                                                                7     LT          CT                      RT   1
+
+                                                                8     CT          LT                      CT   2
+
+Total Heat (Dissipation): 30 (20)                               9     RT          LRL                     LT   2
+
+                                                                10    RFL         LFL                     LFL  2
+
+                                                                11    RRL         LFL                     LRL  2
+
+                                                                12    HD          HD                      HD   2
+
+                                                                *A result of 2 may inict a critical hit.
+
+-2 Kick                -- --9            ---- -- --
+Vs Charge              -- -- 4.5/hex     ---- -- --
+
+Ammo: (Streak SRM 2) 50                                         1 LT LFL/LRL RT        LFL RFL/RRL RFL
+Quirks: Directional Torso Mount, Bad Reputation (Inner Sphere)                         LFL RFL/RRL RFL
+                                                                2 LT  LT   RT          LFL RFL/RRL RFL
+                                                                                       LRL LFL/LRL RRL
+                                                                3 CT CT    CT          LRL LFL/LRL RRL
+                                                                                       LRL LFL/LRL RRL
+           1256                                                 4 LFL RT   RFL
+
+                                                                5 LRL RFL/RRL RRL
+
+                                                                6 HD HD    HD
+
+                                                                                                                                                                   Overow
+
+           Endo Steel                                                 Endo Steel
+           Endo Steel                                                 Endo Steel
+
+           Endo Steel                                                                                              Heat                      Double  Heat Sinks:
+           Endo Steel                                                                                             Level*                                  10 (20)
+           Endo Steel                                                                                                             Effects
+           Endo Steel                                                 Roll Again                                    30    Shutdown
+           Endo Steel                                                 Roll Again                                    28    Ammo Exp, avoid on 8+
+           Endo Steel                                                 Roll Again                                    26    Shutdown, avoid on 10+
+           Roll Again                                                                                               25    -5 Movement Points
+                                                                      Endo Steel                                    24    +4 Modier to Fire
+           Endo Steel                                                 Endo Steel                                    23    Ammo Exp, avoid on 6+
+           Endo Steel                                                                                               22    Shutdown, avoid on 8+
+                                                                                                                    20    -4 Movement Points
+                                                                                                                    19    Ammo Exp, avoid on 4+
+                                                                                                                    18    Shutdown, avoid on 6+
+                                                                                                                    17    +3 Modier to Fire
+                                                                                                                    15    -3 Movement Points
+                                                                                                                    14    Shutdown, avoid on 4+
+                                                                                                                    13    +2 Modier to Fire
+                                                                                                                    10    -2 Movement Points
+                                                                                                                     8    +1 Modier to Fire
+                                                                                                                     5    -1 Movement Points
+
+
+                  7                                   30
+                  11                                  Inner Sphere
+                  0                                   Standard
+                                                      Striker
+                   210 Light
+                                                           (hexes)
+
+      TAG                    HD -- [E]                -- 5 9 15                   2*        LT(C)      CT(C)                    RT(C)
+-1 ER Medium Laser           LT 5 5 [DE]              -- 4 8 12                                                                   RL
+-1 ER Medium Laser           RT 5 5 [DE]              -- 4 8 12                   3         LL         RA                        RA
+-1 ER Small Laser            RA 2 3 [DE]              --2 4 5                                                                    RA
+-1 ER Small Laser            RA 2 3 [DE]              --2 4 5                     4         LA         RA                         RL
+-1 ER Small Laser            RA 2 3 [DE]              --2 4 5                                                                     RT
+                             RT -- 1 [DB,PB,AI,X,OS]  --0 -- --                   5         LA         RL                        CT
+      Anti-BattleArmor Pods                                                                                                       LT
+      (B-Pods)               LA -- [E]                ---- -- 4                   6         LL         RT                        LA
+      Active Probe (Beagle)  LT -- [E]                ---- -- --                                                                  LL
+      C3i                    RT -- [E]                ---- -- 6                   7         LT         CT                        HD
+      ECM Suite (Guardian)   RT -- [E]                ---- -- --
+      Targeting Computer                                                          8         CT         LT
+
+                                                                                  9         RT         LL
+
+                                                                                  10        RA         LA
+
+                                                                                  11        RL         LA
+
+Total Heat (Dissipation): 16 (20)                                                 12        HD         HD
+
+                                                                                  *A result of 2 may inict a critical hit.
+
+      Punch                  LA -- 3                  ---- -- --                  1 LT  LA         RT  LL                   RL  RL
++1 Punch                     RA -- 3                  ---- -- --
+-2 Kick                      -- --6                   ---- -- --
+Vs Charge                    -- -- 3/hex              ---- -- --
+-1 Push                      -- ----                  ---- -- --
+
+Quirks: Improved Communications, Improved Sensors, Bad Reputation (Inner Sphere)  2 LT  LT         RT  LL                   RL  RL
+
+                                                                                  3 CT CT          CT  LL                   RL  RL
+
+             944                                                                  4 LA  RT         RA  LL                   LL  RL
+
+                                                                                  5 LA RA          RA  LL                   LL  RL
+
+                                                                                  6 HD HD          HD  LL                   LL  RL
+
+                                                                                                                                                                                        Overow
+
+                                          Roll Again
+
+             Light Ferro-Fibrous                                                        Endo Steel
+             Light Ferro-Fibrous                                                        Endo Steel
+             Roll Again                                                                 Endo Steel
+                                                                                        Endo Steel
+                                                                                        Endo Steel
+                                                                                        Endo Steel
+
+                                                                                                                                        Heat                      Double  Heat Sinks:
+                                                                                                                                       Level*                                  10 (20)
+                                                                                                                                                       Effects
+             Endo Steel                                                                 Endo Steel                                       30    Shutdown
+             Endo Steel                                                                 Endo Steel                                       28    Ammo Exp, avoid on 8+
+             Endo Steel                                                                 Endo Steel                                       26    Shutdown, avoid on 10+
+             Endo Steel                                                                 Endo Steel                                       25    -5 Movement Points
+                                                                                        Light Ferro-Fibrous                              24    +4 Modier to Fire
+             Light Ferro-Fibrous                                                                                                         23    Ammo Exp, avoid on 6+
+             Light Ferro-Fibrous                                                        Light Ferro-Fibrous                              22    Shutdown, avoid on 8+
+                                                                                        Light Ferro-Fibrous                              20    -4 Movement Points
+                                                                                                                                         19    Ammo Exp, avoid on 4+
+                                                                                                                                         18    Shutdown, avoid on 6+
+                                                                                                                                         17    +3 Modier to Fire
+                                                                                                                                         15    -3 Movement Points
+                                                                                                                                         14    Shutdown, avoid on 4+
+                                                                                                                                         13    +2 Modier to Fire
+                                                                                                                                         10    -2 Movement Points
+                                                                                                                                          8    +1 Modier to Fire
+                                                                                                                                          5    -1 Movement Points
+
+
+             7 [8]                           35
+            11 [12]                          Inner Sphere
+                                             Standard
+               0                             Striker
+                245 XL
+                                                  (hexes)
+
+     Snub-Nose PPC      RT 10 10/8/5 [DE,V]  -- 9 13 15                2*        LT(C)      CT(C)                    RT(C)
+     ER Medium Laser    LA 5 5 [DE]          -- 4 8 12                                                                 RL
+     ER Medium Laser    LA 5 5 [DE]          -- 4 8 12                 3         LL         RA                        RA
+     ER Medium Laser    LA 5 5 [DE]          -- 4 8 12                                                                RA
+     ER Small Laser     HD 2 3 [DE]          --2 4 5                   4         LA         RA                         RL
+-2 Retractable Blade    RA -- 4 [8]          ---- -- --                                                                RT
+     C3i                CT -- [E]            ---- -- --                5         LA         RL                        CT
+                                                                                                                       LT
+                                                                       6         LL         RT                        LA
+                                                                                                                       LL
+                                                                       7         LT         CT                        HD
+
+                                                                       8         CT         LT
+
+Total Heat (Dissipation): 27 (20)                                      9         RT         LL
+
+                                                                       10        RA         LA
+
+     Punch              LA -- 4 [8]          ---- -- --                11        RL         LA
+                        RA -- 4 [8]          ---- -- --
+     Punch              -- -- 7 [14]         ---- -- --                12        HD         HD
+-2 Kick                 -- -- 7 [14]         ---- -- --
+-1 Club                 -- -- 3.5/hex        ---- -- --                *A result of 2 may inict a critical hit.
+Vs Charge               -- ----              ---- -- --
+-1 Push
+
+Quirks: Bad Reputation (Inner Sphere), Bad Reputation (Clan), Exposed  1 LT  LA         RT  LL                   RL  RL
+Actuators
+                                                                       2 LT  LT         RT  LL                   RL  RL
+
+                                                                       3 CT CT          CT  LL                   RL  RL
+
+            1241                                                       4 LA  RT         RA  LL                   LL  RL
+
+                                                                       5 LA RA          RA  LL                   LL  RL
+
+                                                                       6 HD HD          HD  LL                   LL  RL
+
+                                                                                                                                                                             Overow
+
+                                       Roll Again
+
+            Triple Strength Myomer                                           Triple Strength Myomer
+            Triple Strength Myomer                                           Triple Strength Myomer
+            Roll Again                                                       Roll Again
+            Roll Again                                                       Roll Again
+            Roll Again                                                       Roll Again
+
+                                                                             Endo Steel                                      Heat                      Double  Heat Sinks:
+                                                                             Endo Steel                                     Level*                                  10 (20)
+                                                                             Endo Steel                                                     Effects
+            Endo Steel                                                       Endo Steel                                       30    Shutdown
+            Endo Steel                                                       Endo Steel                                       28    Ammo Exp, avoid on 8+
+            Endo Steel                                                       Triple Strength Myomer                           26    Shutdown, avoid on 10+
+            Endo Steel                                                       Roll Again                                       25    -5 Movement Points
+            Endo Steel                                                                                                        24    +4 Modier to Fire
+            Triple Strength Myomer                                           Endo Steel                                       23    Ammo Exp, avoid on 6+
+                                                                             Endo Steel                                       22    Shutdown, avoid on 8+
+            Endo Steel                                                                                                        20    -4 Movement Points
+            Endo Steel                                                                                                        19    Ammo Exp, avoid on 4+
+                                                                                                                              18    Shutdown, avoid on 6+
+                                                                                                                              17    +3 Modier to Fire
+                                                                                                                              15    -3 Movement Points
+                                                                                                                              14    Shutdown, avoid on 4+
+                                                                                                                              13    +2 Modier to Fire
+                                                                                                                              10    -2 Movement Points
+                                                                                                                               8    +1 Modier to Fire
+                                                                                                                               5    -1 Movement Points
+
+
+   8                                         20
+12 [16]                                      Inner Sphere
+                                             Standard
+   0                                         Scout
+    160 Fusion
+                                                  (hexes)
+ER Medium Laser                 RA 5 5 [DE]       -- 4 8 12   2*        LT(C)      CT(C)                    RT(C)
+  Modular Weapon                HD 2 3 [DE]                                                                   RL
+                                LT -- [E]         --2 4 5     3         LL         RA                        RA
+ER Small Laser                                                                                               RA
+  Modular Weapon                                  ---- -- --  4         LA         RA                         RL
+                                                                                                              RT
+C3i                                               ---- -- --  5         LA         RL                        CT
+                                                  ---- -- --                                                  LT
+                                                  ---- -- --  6         LL         RT                        LA
+                                                  ---- -- --                                                  LL
+Total Heat (Dissipation): 7 (10)                  ---- -- --  7         LT         CT                        HD
+                                                  ---- -- --
+                                                              8         CT         LT
+
+                                                              9         RT         LL
+
+                                                              10        RA         LA
+
+     Punch                      LA -- 2                       11        RL         LA
+     Punch                      RA -- 2
+-2 Kick                         -- --4                        12        HD         HD
+-1 Club                         -- --4
+Vs Charge                       -- -- 2/hex                   *A result of 2 may inict a critical hit.
+-1 Push                         -- ----
+                                                              1 LT  LA         RT  LL                   RL  RL
+      Quirks: Easy to Maintain
+                                                              2 LT  LT         RT  LL                   RL  RL
+           510
+                                                              3 CT CT          CT  LL                   RL  RL
+
+                                                              4 LA  RT         RA  LL                   LL  RL
+
+                                                              5 LA RA          RA  LL                   LL  RL
+
+                                                              6 HD HD          HD  LL                   LL  RL
+
+                                                                                                                                                                  Overow
+
+Endo Steel                                   Roll Again             Endo Steel                                      Heat                           Heat Sinks:
+Endo Steel                                                          Endo Steel                                     Level*                                     10
+Endo Steel                                                          Endo Steel                                                     Effects
+Endo Steel                                                          Endo Steel                                       30    Shutdown
+Endo Steel                                                          Endo Steel                                       28    Ammo Exp, avoid on 8+
+Endo Steel                                                          Endo Steel                                       26    Shutdown, avoid on 10+
+Endo Steel                                                          Endo Steel                                       25    -5 Movement Points
+Roll Again                                                                                                           24    +4 Modier to Fire
+                                                                    Ferro-Fibrous                                    23    Ammo Exp, avoid on 6+
+Ferro-Fibrous                                                       Ferro-Fibrous                                    22    Shutdown, avoid on 8+
+Ferro-Fibrous                                                       Ferro-Fibrous                                    20    -4 Movement Points
+Ferro-Fibrous                                                       Ferro-Fibrous                                    19    Ammo Exp, avoid on 4+
+Ferro-Fibrous                                                       Ferro-Fibrous                                    18    Shutdown, avoid on 6+
+Ferro-Fibrous                                                       Ferro-Fibrous                                    17    +3 Modier to Fire
+Ferro-Fibrous                                                       Ferro-Fibrous                                    15    -3 Movement Points
+Ferro-Fibrous                                                       Roll Again                                       14    Shutdown, avoid on 4+
+Roll Again                                                          Roll Again                                       13    +2 Modier to Fire
+Roll Again                                                          Roll Again                                       10    -2 Movement Points
+Roll Again                                                          Roll Again                                        8    +1 Modier to Fire
+                                                                    Roll Again                                        5    -1 Movement Points
+
+
+                9                      20
+                14                     Inner Sphere
+                0                      Standard
+                                       Striker
+                 180 XL
+                                            (hexes)
+ER Medium Laser           LA 5 5 [DE]                                     2*        LT(C)      CT(C)                    RT(C)
+ER Medium Laser           LA 5 5 [DE]       -- 4 8 12                                                                     RL
+ER Medium Laser           RA 5 5 [DE]       -- 4 8 12                     3         LL         RA                        RA
+ER Medium Laser           RA 5 5 [DE]       -- 4 8 12                                                                    RA
+C3i                       CT -- [E]         -- 4 8 12                     4         LA         RA                         RL
+                                            ---- -- --                                                                    RT
+                                                                          5         LA         RL                        CT
+                                                                                                                          LT
+                                                                          6         LL         RT                        LA
+                                                                                                                          LL
+Total Heat (Dissipation): 20 (20)                                         7         LT         CT                        HD
+
+                                                                          8         CT         LT
+
+                                                                          9         RT         LL
+
+                                                                          10        RA         LA
+
++1 Punch                  LA -- 2      ---- -- --                         11        RL         LA
++1 Punch                  RA -- 2      ---- -- --
+-2 Kick                   -- --4       ---- -- --                         12        HD         HD
+Vs Charge                 -- -- 2/hex  ---- -- --
+-1 Push                   -- ----      ---- -- --                         *A result of 2 may inict a critical hit.
+
+Quirks: Improved Communications, Narrow/Low Prole, Bad Reputation (Inner  1 LT  LA         RT  LL                   RL  RL
+Sphere)
+                                                                          2 LT  LT         RT  LL                   RL  RL
+
+                                                                          3 CT CT          CT  LL                   RL  RL
+
+           869                                                            4 LA  RT         RA  LL                   LL  RL
+
+                                                                          5 LA RA          RA  LL                   LL  RL
+
+                                                                          6 HD HD          HD  LL                   LL  RL
+
+                                                                                                                                                                                Overow
+
+                                       Ferro-Fibrous
+
+           Ferro-Fibrous                                                        Endo Steel
+           Ferro-Fibrous                                                        Endo Steel
+           Ferro-Fibrous                                                        Endo Steel
+           Ferro-Fibrous                                                        Endo Steel
+           Ferro-Fibrous                                                        Endo Steel
+           Ferro-Fibrous                                                        Endo Steel
+           Ferro-Fibrous                                                        Endo Steel
+
+                                                                                                                                Heat                      Double  Heat Sinks:
+                                                                                                                               Level*                                  10 (20)
+                                                                                                                                               Effects
+           Ferro-Fibrous                                                        Endo Steel                                       30    Shutdown
+           Ferro-Fibrous                                                        Endo Steel                                       28    Ammo Exp, avoid on 8+
+           Ferro-Fibrous                                                        Endo Steel                                       26    Shutdown, avoid on 10+
+                                                                                Endo Steel                                       25    -5 Movement Points
+           Ferro-Fibrous                                                        Endo Steel                                       24    +4 Modier to Fire
+           Ferro-Fibrous                                                        Endo Steel                                       23    Ammo Exp, avoid on 6+
+                                                                                                                                 22    Shutdown, avoid on 8+
+                                                                                Endo Steel                                       20    -4 Movement Points
+                                                                                Ferro-Fibrous                                    19    Ammo Exp, avoid on 4+
+                                                                                                                                 18    Shutdown, avoid on 6+
+                                                                                                                                 17    +3 Modier to Fire
+                                                                                                                                 15    -3 Movement Points
+                                                                                                                                 14    Shutdown, avoid on 4+
+                                                                                                                                 13    +2 Modier to Fire
+                                                                                                                                 10    -2 Movement Points
+                                                                                                                                  8    +1 Modier to Fire
+                                                                                                                                  5    -1 Movement Points
+
+
+                  6                              85                                                        HE - High Explosive
+                  9                              Inner Sphere                                              LG - Laser Guided
+          340 XL                                 Standard                                                  C - Cluster
+                                                 Dogghter                                                  RL - Rocket Launcher
+
+    1  ER Large Laser [DE]     LWG 12  (1-6) (7-12) (13-20) (21-25)
+    1  ER Large Laser [DE]     RWG 12
+vs 1   Large VSP Laser [P,V]   NOS 10   8 8 8--
+vs 1   Large VSP Laser [P,V]   NOS 10   8 8 8--
+vs 1   Medium VSP Laser [P,V]  NOS 7    10 7 -- --
+-2 1   Medium Pulse Laser [P]  AFT 4    10 7 -- --
+-2 1   Medium Pulse Laser [P]  AFT 4    7 ------
+    1  ER Small Laser [DE]     AFT 2    6 ------
+                                        6 ------
+                                        3 ------
+
+Total Heat (Dissipation): 61 (40)
+
+Fuel Points: 400
+Features Small Cockpit
+
+       2058 (1871)
+
+                                                                                                                   Overow
+
+Avionics  +1 +2 +5                 Engine        24D                  Heat   Effects       Double Heat Sinks:
+FCS       +2 +4 D                  Landing Gear                 +5   Level*                               20 (40)
+Sensors   +1 +2 +5                 Life Support                 +2
+                                                                       30    Shutdown
+                                                                       28
+                                                                       27    Ammo Exp avoid on 8+
+                                                                       26
+                                                                       25    Pilot damage, avoid on 9+
+
+                                                                       24    Shutdown, avoid on 10+
+                                                                       23
+                                                                       22    Random Movement,
+                                                                       21
+                                                                       20    avoid on 10+
+                                                                       19
+                                                                       18    +4 Modier to Fire
+                                                                       17
+                                                                       15    Ammo Exp avoid on 6+
+                                                                       14
+                                                                       13    Shutdown, avoid on 8+
+                                                                       10
+                                                                        8    Pilot damage, avoid on 6+
+                                                                        5
+                                                                             Random Movement, avoid on 8+
+
+                                                                             Ammo Exp avoid on 4+
+
+                                                                             Shutdown, avoid on 6+
+
+                                                                             +3 Modier to Fire
+
+                                                                             Random Movement, avoid on 7+
+
+                                                                             Shutdown, avoid on 4+
+
+                                                                             +2 Modier to Fire
+
+                                                                             Random Movement, avoid on 6+
+
+                                                                             +1 Modier to Fire
+
+                                                                             Random Movement, avoid on 5+
+
+
+                 1  3 [DE]  3                                                        0
+                                                                                     +2
+1 ER Small Laser            --24 5                                                   +5
+1 Battle Claw               ------ --                                                +7
+
+                                       Mimetic     Ambusher     513 (466)
+                                                                                                                                                    +2
+                                                    1
+                                                    2                                                                                               +5
+                                                    2
+2                   1       1                   1   3        2
+                                                    3
+3                   1       1                   2   3        2
+                                                    3
+4                   1       1                   2   4        3
+                                                    4
+5                   1       2                   2   5        3
+                                                    5
+6                   1       2                   2            4
+
+7                   1       2                   3            4
+
+8                   2       2                   3            4                      +0 +0 +0 +0 +1 +2
+
+9                   2       2                   3            5                      +0 +0 +0 +1 +2 +3
+
+10                  2       3                   3            5
+
+11                  2       3                   4            6                      +0 +0 +1 +2 +3 +4
+
+12                  2       3                   4            6 +0 +1 +2 +3 +4 +5
+
+                                                                                    +1 +2 +3 +4 +5 +6
+
+                                                                                    +2 +3 +4 +5 +6 +7
+
+                                                                Claws with magnets   -1
+
+                                                                                                                            -2
+                                                                                                                            -4
+                                                                                                                            -2
+                                                                *Modiers are cumulative
+
+                                                                        Head                 Head
+                                                                Rear Center Torso    Front Right Torso
+                                                                 Rear Right Torso    Rear Center Torso
+                                                                Front Right Torso     Rear Right Torso
+                                                                                     Front Right Torso
+                                                                     Right Arm       Front Center Torso
+                                                                Front Center Torso    Front Left Torso
+                                                                                       Rear Left Torso
+                                                                      Left Arm       Rear Center Torso
+                                                                 Front Left Torso     Front Left Torso
+                                                                  Rear Left Torso
+                                                                Rear Center Torso            Head
+
+                                                                        Head
+
+                                                                     Right Torso                                                                        Right Side
+                                                                     Left Torso                                                                         Right Side
+                                                                Right Torso (rear)                                                                      Left Side
+                                                                 Left Torso (rear)                                                                      Left Side
+                                                                Center Torso (rear)
+                                                                    Center Torso                                                                           Rear
+                                                                                                                                                           Rear
+
+                                                                                   Right Side (Unit 1/Unit 2)
+                                                                                   Right Side (Unit 1/Unit 2)
+                                                                                    Left Side (Unit 1/Unit 2)
+                                                                                    Left Side (Unit 1/Unit 2)
+
+                                                                                       Rear (Unit 1/Unit 2)
+                                                                                       Rear (Unit 1/Unit 2)
+                                                                *Unit 1 and Unit 2 represent two battle armor units.
+
+
+                 3             0                                                                            0
+                                                                                                            +2
+1 SRM 5 (OS) (Body)    2/Msl [M,C,S] -- 3 6 9                                                               +5
+1 Light Recoiless Rie                                                                                       +7
+1 Vibro-Claw           2 [DB,AI] -- 2 4 6
+1 Searchlight [BA]                                                                                          +2
+                            ------ --                                                                       +5
+
+                       [E]  ------ --
+
+                                               Stealth (Basic)      Ambusher      437
+
+2   1                  1    1     1            2  3             5   6         8   10
+
+3   1                  1    2     2            2  3             5   6         8   10
+
+4   1                  1    2     2            3  4             6   9         10  12
+
+5   1                  2    2     3            3  6             9   12        16  18
+
+6   1                  2    2     3            4  6             9   12        16  18
+
+7   1                  2    3     3            4  6             9   12        16  18
+
+8   2                  2    3     3            4  6             9   12        16  18                       +0 +0 +0 +0 +1 +2
+                                                                                                           +0 +0 +0 +1 +2 +3
+9   2                  2    3     4            5  8             12  16        21  24                       +0 +0 +1 +2 +3 +4
+                                                                                                           +0 +1 +2 +3 +4 +5
+10  2                  3    3     4            5  8             12  16        21  24                       +1 +2 +3 +4 +5 +6
+                                                                                                           +2 +3 +4 +5 +6 +7
+11  2                  3    4     5            6  10            15  20        25  30
+
+12  2                  3    4     5            6  10            15  20        25  30
+
+                                                                                       Claws with magnets   -1
+
+                                                                                                                                                   -2
+                                                                                                                                                   -4
+                                                                                                                                                   -2
+                                                                                       *Modiers are cumulative
+
+                                                                                               Head                 Head
+                                                                                       Rear Center Torso    Front Right Torso
+                                                                                        Rear Right Torso    Rear Center Torso
+                                                                                       Front Right Torso     Rear Right Torso
+                                                                                                            Front Right Torso
+                                                                                            Right Arm       Front Center Torso
+                                                                                       Front Center Torso    Front Left Torso
+                                                                                                              Rear Left Torso
+                                                                                             Left Arm       Rear Center Torso
+                                                                                        Front Left Torso     Front Left Torso
+                                                                                         Rear Left Torso
+                                                                                       Rear Center Torso            Head
+
+                                                                                               Head
+
+                                                                                            Right Torso                                                Right Side
+                                                                                            Left Torso                                                 Right Side
+                                                                                       Right Torso (rear)                                              Left Side
+                                                                                        Left Torso (rear)                                              Left Side
+                                                                                       Center Torso (rear)
+                                                                                           Center Torso                                                   Rear
+                                                                                                                                                          Rear
+
+                                                                                                          Right Side (Unit 1/Unit 2)
+                                                                                                          Right Side (Unit 1/Unit 2)
+                                                                                                           Left Side (Unit 1/Unit 2)
+                                                                                                           Left Side (Unit 1/Unit 2)
+
+                                                                                                              Rear (Unit 1/Unit 2)
+                                                                                                              Rear (Unit 1/Unit 2)
+                                                                                       *Unit 1 and Unit 2 represent two battle armor units.

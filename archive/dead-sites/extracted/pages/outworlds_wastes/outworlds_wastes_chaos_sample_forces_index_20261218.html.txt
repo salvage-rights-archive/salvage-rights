@@ -1,0 +1,4510 @@
+SOURCE: https://outworlds-chaos.jeremylt.org/sample-forces.html
+LIVE FETCH: 20261218 UTC
+FILE: pages/outworlds_wastes/outworlds_wastes_chaos_sample_forces_index_20261218.html
+TITLE: Outworlds Wastes: Chaos Campaign: sample forces page
+
+1 Introduction
+2 Background
+3 Force Construction
+4 Force Maintenance
+5 DropShip
+Customization
+6 Event Play
+7 League Play
+8 Tracks
+9 Renorsal Reversal
+10 Outworlds
+Wastes Maps
+11 Sample Tracking
+12 Sample Forces
+13 Force BV Adjustments
+14 Combat
+Vehicle Primer
+15 References
+16 Downloads
+[ Last Section ][ Home ][ Next Section ]
+12 Sample Forces
+12.1 ilClan Era
+12.2 Dark Age Era
+12.3 Blakist Jihad Era
+12.4 Civil War Era
+12.5 Clan Invasion Era
+12.6 Succession Wars Eras
+Additional sample initial forces are provided below. These forces can be used as given or modified as desired to suit the
+lore and composition of forces that commanders want to run.
+This is a comunity contributed list of forces. To suggest a force for this list, email outworlds-wastes@jeremylt.org .
+12.1 ilClan Era
+12.1.1 Fox Patrol - ilClan Era Mercenary Force
+Fox Patrol is an ilClan era mercenary force lead by Captain Katie Ferraro. This list pairs the Fox Patrol with local militia
+combined arms units to create an Outworlds Wastes force list.
+Fox Patrol
+| | | | | | |
+Bay
+|
+Unit
+|
+Pilot
+|
+Gunnery
+|
+Piloting
+|
+BV
+|
+PV
+|
+| | | | | | |
+|
+’Mechs
+| | | | | | |
+1
+|
+Kit Fox Prime
+|
+Capt. Katie
+Ferraro
+|
+4
+|
+5
+|
+1,085
+|
+26
+|
+2
+|
+Quickdraw QKD-5M
+|
+Sgt. Arkee
+Colorado
+|
+4
+|
+5
+|
+1,237
+|
+31
+|
+3
+|
+Ion Sparrow Prime
+|
+Sgt. Evan Huxley
+|
+4
+|
+4
+|
+885
+|
+30
+|
+4
+|
+Marauder MAD-3R
+|
+Rhiannon
+Ramirez
+|
+3
+|
+5
+|
+1,363
+|
+35
+|
+5
+|
+Griffin GRF-2N
+|
+Dexter Nicks
+|
+4
+|
+5
+|
+1,606
+|
+38
+|
+| | | | | | |
+|
+Combat Vehicles
+| | | | | | |
+1
+|
+Warrior H-8
+|
+|
+4
+|
+5
+|
+419
+|
+20
+|
+1
+|
+Warrior H-8
+|
+|
+4
+|
+5
+|
+419
+|
+20
+|
+2
+|
+Heavy Hover APC, LRM
+|
+|
+4
+|
+5
+|
+284
+|
+14
+|
+2
+|
+Heavy Hover APC, LRM
+|
+|
+4
+|
+5
+|
+284
+|
+14
+|
+3
+|
+Heavy Tracked APC, SRM
+|
+|
+4
+|
+5
+|
+266
+|
+11
+|
+3
+|
+Heavy Tracked APC, SRM
+|
+|
+4
+|
+5
+|
+266
+|
+11
+|
+4
+|
+Long Tom LT-MOB-25
+|
+|
+4
+|
+5
+|
+835
+|
+37
+|
+4
+|
+Padilla Tube Artillery
+|
+|
+4
+|
+5
+|
+592
+|
+29
+|
+5
+|
+Gun Trailer, Thumper
+|
+|
+4
+|
+5
+|
+265
+|
+13
+|
+| | | | | | |
+|
+Infantry/Battle Armor
+| | | | | | |
+1
+|
+IS Std BA, Laser
+|
+|
+4
+|
+5
+|
+231
+|
+14
+|
+1
+|
+IS Std BA, Laser
+|
+|
+4
+|
+5
+|
+231
+|
+14
+|
+1
+|
+IS Std BA, Magnetic
+|
+|
+4
+|
+5
+|
+209
+|
+13
+|
+2
+|
+Foot Platoon, Rifle
+|
+|
+4
+|
+5
+|
+90
+|
+7
+|
+2
+|
+Foot Platoon, Rifle
+|
+|
+4
+|
+5
+|
+90
+|
+7
+|
+2
+|
+Foot Platoon, Rifle
+|
+|
+4
+|
+5
+|
+90
+|
+7
+|
+| | | | | | |
+12
+|
+Total Bays
+|
+|
+|
+|
+|
+|
+|
+Total BV
+|
+|
+|
+|
+10,747
+|
+|
+|
+Total PV
+|
+|
+|
+|
+|
+391
+|
+| | | | | | |
+ilClan Mercenary Force - Fox Patrol
+12.1.2 The Generalists - ilClan Era Inner Sphere General Force
+This force is not based upon the lore for a specific faction. The units in this force are available to any Inner Sphere faction or
+Mercenaries in the ilClan era. This force can be customized as desired to fit any faction by changing units or
+variants.
+Note: All of the minis for these units can be found in the BattleTech Beginner Box and BattleTech: Mercenaries box
+sets.
+For the BattleTech Beginner Box, Second Edition , exchange the Wolverine WVR-9R for a Vindicator variant such as the
+VND-4L, available to Mercenaries, the Capellan Confederation, the Magistracy of Canopus, and the Duchy of Andurien.
+Note that most Vindicator variants are primarily available to these factions.
+Mercenaries
+| | | | | | |
+Bay
+|
+Unit
+|
+Pilot
+|
+Gunnery
+|
+Piloting
+|
+BV
+|
+PV
+|
+| | | | | | |
+|
+’Mechs
+| | | | | | |
+1
+|
+Quickdraw QKD-5Mr
+|
+Jane Doe
+|
+3
+|
+5
+|
+1,471
+|
+33
+|
+2
+|
+Griffin GRF-3N
+|
+Tom Smith
+|
+4
+|
+5
+|
+1,560
+|
+34
+|
+3
+|
+Wolverine WVR-9R
+|
+Dick Smith
+|
+4
+|
+4
+|
+1,481
+|
+39
+|
+4
+|
+Chameleon CLN-8V
+|
+Harry Smith
+|
+4
+|
+5
+|
+1,426
+|
+32
+|
+| | | | | | |
+|
+Combat Vehicles
+| | | | | | |
+1
+|
+Maxim Heavy Hover, BA
+Factory
+|
+|
+4
+|
+5
+|
+794
+|
+36
+|
+1
+|
+Maxim Heavy Hover, BA
+Factory
+|
+|
+4
+|
+5
+|
+794
+|
+36
+|
+2
+|
+Galleon Light Tank
+GAL-102
+|
+|
+4
+|
+5
+|
+651
+|
+31
+|
+2
+|
+Long Tom LT-MOB-25F
+|
+|
+4
+|
+5
+|
+726
+|
+37
+|
+3
+|
+Sniper Artillery
+|
+|
+4
+|
+5
+|
+895
+|
+38
+|
+3
+|
+Gun Trailer, Thumper
+|
+|
+4
+|
+5
+|
+265
+|
+13
+|
+| | | | | | |
+|
+Infantry/Battle Armor
+| | | | | | |
+1
+|
+IS Standard BA, Magnetic
+|
+|
+4
+|
+5
+|
+209
+|
+13
+|
+1
+|
+IS Standard BA, Magnetic
+|
+|
+4
+|
+5
+|
+209
+|
+13
+|
+1
+|
+IS Standard BA, Magnetic
+|
+|
+4
+|
+5
+|
+209
+|
+13
+|
+2
+|
+IS Standard BA, Magnetic
+|
+|
+4
+|
+5
+|
+209
+|
+13
+|
+| | | | | | |
+9
+|
+Total Bays
+|
+|
+|
+|
+|
+|
+|
+Total BV
+|
+|
+|
+|
+10,899
+|
+|
+|
+Total PV
+|
+|
+|
+|
+|
+381
+|
+| | | | | | |
+ilClan Inner Sphere General Force - The Generalists
+12.2 Dark Age Era
+12.2.1 Swordsworn - Dark Age Era Republic of the Sphere Force
+The Swornsworn is a faction that broke away from the Republic of the Sphere following the collapse of the HPG network.
+Baronetess Janja and Baronetess Orianne formed this company of mixed forces as part of the Swordsworn to support Duke
+Sandoval’s bid for power while also strengthening their own position.
+Submitted By: Ian T
+Swordsworn
+| | | | | | |
+Bay
+|
+Unit
+|
+Pilot
+|
+Gunnery
+|
+Piloting
+|
+BV
+|
+PV
+|
+| | | | | | |
+|
+’Mechs
+| | | | | | |
+1
+|
+Atlas III AS7-D3
+|
+Baronetess Janja
+Castillon
+|
+3
+|
+5
+|
+2,564
+|
+58
+|
+2
+|
+Hatchetman HCT-5DD
+|
+Lt. Max Anouih
+|
+4
+|
+4
+|
+1,112
+|
+27
+|
+3
+|
+Heavy Lifter HCL-1M
+|
+Sgt. Janja Travers
+|
+4
+|
+5
+|
+915
+|
+23
+|
+4
+|
+Harvester HVR-199M-A
+|
+Sgt. Ai Cadieux
+|
+4
+|
+5
+|
+605
+|
+12
+|
+5
+|
+Burrower DTM-1M
+|
+Sgt. Brooke Savoy
+|
+4
+|
+5
+|
+556
+|
+18
+|
+| | | | | | |
+|
+Combat Vehicles
+| | | | | | |
+1
+|
+Tribune Mobile HQ
+|
+Baronetess
+Orianne Anouih
+|
+4
+|
+5
+|
+424
+|
+24
+|
+1
+|
+Balac Strike VTOL,
+Spotter
+|
+|
+4
+|
+5
+|
+943
+|
+34
+|
+2
+|
+Zibbler Fast Strike Tank A
+|
+|
+4
+|
+5
+|
+664
+|
+28
+|
+2
+|
+Zibbler Fast Strike Tank A
+|
+|
+4
+|
+5
+|
+664
+|
+28
+|
+3
+|
+Long Tom LT-MOB-25F
+|
+|
+4
+|
+5
+|
+726
+|
+37
+|
+3
+|
+Padilla Tube Artillery
+|
+|
+4
+|
+5
+|
+592
+|
+29
+|
+4
+|
+Gun Trailer, Thumper
+|
+|
+4
+|
+5
+|
+265
+|
+13
+|
+| | | | | | |
+|
+Infantry/Battle Armor
+| | | | | | |
+1
+|
+Grenadier II BA D
+|
+|
+4
+|
+5
+|
+377
+|
+17
+|
+1
+|
+Purifier Adaptive BA, Laser
+|
+|
+4
+|
+5
+|
+269
+|
+19
+|
+2
+|
+Motorized Platoon, SRM
+|
+|
+4
+|
+5
+|
+79
+|
+10
+|
+2
+|
+Motorized Platoon, SRM
+|
+|
+4
+|
+5
+|
+79
+|
+10
+|
+| | | | | | |
+11
+|
+Total Bays
+|
+|
+|
+|
+|
+|
+|
+Total BV
+|
+|
+|
+|
+10,815
+|
+|
+|
+Total PV
+|
+|
+|
+|
+|
+387
+|
+| | | | | | |
+Dark Age Republic of the Sphere Force - Swordsworn
+12.3 Blakist Jihad Era
+12.3.1 9th Division Eyes of Time III-alpha - Blakist Jihad Era Word of Blake Force
+The 9th Division is known for sending a large number of smaller units to conceal the true strength of their forces. Eyes of
+Time III-alpha is tasked with searching for old Star League Defense Force caches. They rely upon their C3I systems to
+enhance their combat capabilities.
+Submitted By: Ian T
+Word of Blake
+| | | | | | | | |
+Bay
+|
+Unit
+|
+Pilot
+|
+Gunnery
+|
+Piloting
+|
+BV
+|
+PV
+|
+| | | | | | | | |
+|
+’Mechs
+| | | | | | | | |
+1
+|
+Archangel C-ANG-OD
+|
+Precentor Vin
+Ludovisi
+|
+3
+|
+5
+|
+2,105
+|
+58
+|
+2
+|
+Blue Flame BLF-21
+|
+Adept Brom
+Orsini
+|
+4
+|
+4
+|
+1,256
+|
+34
+|
+3
+|
+Malak C-MK-OC
+|
+Adept Angua
+Ottoboni
+|
+4
+|
+5
+|
+944
+|
+40
+|
+4
+|
+Gurkha GUR-8G
+|
+Adept Petra Sarto
+|
+4
+|
+5
+|
+1,241
+|
+37
+|
+5
+|
+Mercury MCY-102
+|
+Adept Rosemary
+Braschi
+|
+4
+|
+5
+|
+510
+|
+24
+|
+6
+|
+Red Shift RDS-3A
+|
+Adept Seiji
+Lambertini
+|
+4
+|
+5
+|
+869
+|
+25
+|
+| | | | | | | | |
+|
+Aerospace Fighters
+| | | | | | | | |
+1
+|
+Striga S-STR-OB
+|
+Adept Bergoglio
+|
+4
+|
+5
+|
+1,871
+|
+49
+|
+2
+|
+Shade S-HA-OB
+|
+Adept Kirchner
+|
+4
+|
+5
+|
+1,209
+|
+29
+|
+| | | | | | | | |
+|
+Infantry/Battle Armor
+| | | | | | | | |
+1
+|
+Purifier Adaptive BA, Laser
+|
+|
+4
+|
+5
+|
+466
+|
+19
+|
+2
+|
+Se’irim Medium BA
+|
+|
+4
+|
+5
+|
+79
+|
+17
+|
+| | | | | | | | |
+11
+|
+Total Bays
+|
+|
+|
+|
+|
+|
+|
+Total BV
+|
+|
+|
+|
+10,952
+|
+|
+|
+Total PV
+|
+|
+|
+|
+|
+332
+|
+| | | | | | | | |
+Blakist Jihad Word of Blake Force - 9th Division Eyes of Time III-alpha
+12.3.2 Lost Deep Septs - Blakist Jihad Era Society Force
+https://www.sarna.net/wiki/The_Society was very interested in caches of scientific equipment from the Star League era in
+the Outlands Wastes.
+The force primarily consisted of second line BattleMechs and older Battle Armor suits with solahma warriors, but Society
+leadership included one advanced OmniMech and several of their best ProtoMech designs. The Society did not have sufficient
+resources to support this reconnaissance mission, so the Lost Deep Septs were expected to resupply and repair with whatever
+they could find and steal in the Outworlds Wastes.
+The Society
+| | | | | | |
+Bay
+|
+Unit
+|
+Pilot
+|
+Gunnery
+|
+Piloting
+|
+BV
+|
+PV
+|
+| | | | | | |
+|
+’Mechs
+| | | | | | |
+1
+|
+Septicemia B
+|
+Christy
+|
+4
+|
+5
+|
+1,310
+|
+49
+|
+2
+|
+Griffin IIC 2
+|
+Albane
+|
+4
+|
+5
+|
+1,516
+|
+30
+|
+3
+|
+Clint IIC
+|
+Chloe
+|
+4
+|
+5
+|
+1,395
+|
+25
+|
+4
+|
+Locust IIC
+|
+Tibby
+|
+4
+|
+5
+|
+1,100
+|
+42
+|
+5
+|
+Jenner IIC
+|
+Edwena
+|
+4
+|
+5
+|
+1,047
+|
+29
+|
+6
+|
+Mercury MCY-99
+|
+Barret
+|
+4
+|
+5
+|
+586
+|
+22
+|
+| | | | | | |
+|
+ProtoMechs
+| | | | | | |
+1
+|
+Boggart
+|
+Harper
+|
+3
+|
+4
+|
+538
+|
+10
+|
+1
+|
+Roc
+|
+Kevin
+|
+4
+|
+5
+|
+336
+|
+12
+|
+1
+|
+Minotaur Z
+|
+Jerico
+|
+4
+|
+5
+|
+295
+|
+11
+|
+1
+|
+Hobgoblin
+|
+Bernd
+|
+4
+|
+5
+|
+272
+|
+11
+|
+1
+|
+Basilisk (Quad)
+|
+Nadine
+|
+4
+|
+5
+|
+258
+|
+12
+|
+| | | | | | |
+|
+Combat Vehicles
+| | | | | | |
+1
+|
+Long Tom LT-MOB-25
+|
+|
+4
+|
+5
+|
+835
+|
+37
+|
+1
+|
+Thor Artillery (Clan)
+|
+|
+4
+|
+5
+|
+830
+|
+29
+|
+| | | | | | |
+|
+Infantry/Battle Armor
+| | | | | | |
+1
+|
+Salamander BA Sqd3
+|
+|
+4
+|
+5
+|
+191
+|
+16
+|
+1
+|
+Elemental BA, Headhunter
+Sqd3
+|
+|
+4
+|
+5
+|
+155
+|
+15
+|
+1
+|
+Elemental BA, Headhunter
+Sqd3
+|
+|
+4
+|
+5
+|
+155
+|
+15
+|
+| | | | | | |
+9
+|
+Total Bays
+|
+|
+|
+|
+|
+|
+|
+Total BV
+|
+|
+|
+|
+10,819
+|
+|
+|
+Total PV
+|
+|
+|
+|
+|
+365
+|
+| | | | | | |
+Blakist Jihad Society Force - Lost Deep Septs
+12.4 Civil War Era
+12.4.1 Far Watch Binary, Alpha Galaxy - Civil War Era Wolf in Exile Force
+Clan Wolf in Exile struggled to maintain their touman given the limited resources available to them in the Arc-Royal Defense
+Cordon. The possibility of replenishing the touman with Star League equipment from caches in Outworlds Wastes proved too
+tempting.
+Far Watch Binary was formed from a handful of best warriors from Alpha Galaxy . The command star is modeled after
+the old Star League air lance formation favored by Clan Wolf, and the the binary is completed with a star of
+Elementals.
+Note: All of the ’mech minis for these units can be found in the Alpha Strike box set.
+Clan Wolf in Exile
+| | | | | | |
+Bay
+|
+Unit
+|
+Pilot
+|
+Gunnery
+|
+Piloting
+|
+BV
+|
+PV
+|
+| | | | | | |
+|
+’Mechs
+| | | | | | |
+1
+|
+Warhawk B
+|
+Star Captain
+Billon Kell
+|
+3
+|
+4
+|
+2,320
+|
+52
+|
+2
+|
+Pouncer E
+|
+Carlisa
+|
+4
+|
+5
+|
+1,632
+|
+35
+|
+3
+|
+Nova D
+|
+Tami
+|
+4
+|
+5
+|
+1,450
+|
+29
+|
+4
+|
+Fire Moth A
+|
+Oswald
+|
+4
+|
+5
+|
+639
+|
+20
+|
+| | | | | | |
+|
+Aerospace Fighters
+| | | | | | |
+1
+|
+Avar C
+|
+|
+4
+|
+5
+|
+1,747
+|
+36
+|
+2
+|
+Bashkir C
+|
+|
+4
+|
+5
+|
+1,312
+|
+32
+|
+| | | | | | |
+|
+Infantry/Battle Armor
+| | | | | | |
+1
+|
+Elemental BA, Laser
+|
+|
+4
+|
+5
+|
+447
+|
+19
+|
+1
+|
+Elemental BA, Laser
+|
+|
+4
+|
+5
+|
+447
+|
+19
+|
+1
+|
+Elemental BA, MG
+|
+|
+4
+|
+5
+|
+404
+|
+19
+|
+2
+|
+Elemental BA, MG
+|
+|
+4
+|
+5
+|
+404
+|
+19
+|
+| | | | | | |
+8
+|
+Total Bays
+|
+|
+|
+|
+|
+|
+|
+Total BV
+|
+|
+|
+|
+10,698
+|
+|
+|
+Total PV
+|
+|
+|
+|
+|
+280
+|
+| | | | | | |
+Civil War Wolf in Exile Force - Far Watch Binary, Alpha Galaxy
+12.4.2 8th Dongel Guards, Alpha Galaxy - Civil War Lyran Alliance Force
+The Dongel Guards remained some of the most loyal units of the Lyran Alliance during the FedCom Civil War. Absorbing
+the Eight Federated Commonwealth RCT allowed the 8th Donegal Guards to detach an augmented lance for a special
+reconnaissance mission for the Archon.
+The Military Intelligence Division found reports of Star League caches in the Outworlds Wastes region to be unlikely;
+however, the proximity of that region to the Allied forces and the Federated Suns meant the rumors had to be
+explored.
+The unit relies upon traditional Lyran tactics of using slow, heavily armored units to anchor their attacks while light
+units flank and reach objectives.
+Note: All of the ’mech minis for these units can be found in the Alpha Strike box set.
+Lyran Alliance
+| | | | | | |
+Bay
+|
+Unit
+|
+Pilot
+|
+Gunnery
+|
+Piloting
+|
+BV
+|
+PV
+|
+| | | | | | |
+|
+’Mechs
+| | | | | | |
+1
+|
+Atlas C
+|
+Hauptmann
+Markus Mandel
+|
+3
+|
+5
+|
+2,340
+|
+55
+|
+2
+|
+Archer ARC-6S
+|
+Lt. Kristina Stern
+|
+4
+|
+5
+|
+1,694
+|
+43
+|
+3
+|
+Blackjack BJ-2
+|
+Sgt. Levin Hausler
+|
+4
+|
+5
+|
+1,148
+|
+30
+|
+4
+|
+Locust C
+|
+Sgt. Knut Enns
+|
+4
+|
+4
+|
+672
+|
+23
+|
+| | | | | | |
+|
+Combat Vehicles
+| | | | | | |
+1
+|
+Karnov UR Transport, BA
+|
+|
+4
+|
+5
+|
+499
+|
+19
+|
+1
+|
+Kestral VTOL, MedEvac
+|
+|
+4
+|
+5
+|
+126
+|
+11
+|
+2
+|
+SturmFeur, Heavy Gauss
+|
+|
+4
+|
+5
+|
+1,711
+|
+40
+|
+2
+|
+Long Tom LT-MOB-25
+|
+|
+4
+|
+5
+|
+835
+|
+37
+|
+3
+|
+Ballista Artillery
+|
+|
+4
+|
+5
+|
+531
+|
+24
+|
+3
+|
+Thumper Artillery
+|
+|
+4
+|
+5
+|
+568
+|
+22
+|
+| | | | | | |
+|
+Infantry/Battle Armor
+| | | | | | |
+1
+|
+Fenrir BA, MPL
+|
+|
+4
+|
+5
+|
+304
+|
+17
+|
+1
+|
+Rottweiler BA
+|
+|
+4
+|
+5
+|
+209
+|
+17
+|
+2
+|
+IS Standard BA, SSR
+|
+|
+4
+|
+5
+|
+311
+|
+15
+|
+2
+|
+IS Standard BA, Laser
+|
+|
+4
+|
+5
+|
+311
+|
+14
+|
+| | | | | | |
+9
+|
+Total Bays
+|
+|
+|
+|
+|
+|
+|
+Total BV
+|
+|
+|
+|
+10,920
+|
+|
+|
+Total PV
+|
+|
+|
+|
+|
+367
+|
+| | | | | | |
+Civil War Lyran Alliance Force - 8th Dongel Guards
+12.4.3 2nd Knights of the Inner Sphere - Civil War Era Free Worlds League Force
+The search for Star League technology in the Outworlds Wastes caught the attention of the Knights of the Inner Sphere.
+Concerned about the possibility of brutal conflict over these valuable resources, the 2nd Knights of the Inner Sphere detached
+a lance and supporting assets to the region.
+The 2nd Knights of the Inner Sphere specialized in small unit tactics and brought hovercraft and Battle Armor, including
+stealth Battle Armor, to augment their BattleMech lance. The bulk of these forces focus on speed or stealth over direct
+conflict, leaving Sir Jaxson’s Warhammer to be the heavy hitter of the force.
+Note: All of the ’mech minis for these units can be found in the Alpha Strike box set.
+Free Worlds League
+| | | | | | |
+Bay
+|
+Unit
+|
+Pilot
+|
+Gunnery
+|
+Piloting
+|
+BV
+|
+PV
+|
+| | | | | | |
+|
+’Mechs
+| | | | | | |
+1
+|
+Warhammer WHM-8D
+|
+Capt. Jaxson
+Attwood
+|
+3
+|
+4
+|
+1,744
+|
+43
+|
+2
+|
+Wraith TR2
+|
+Lt. Adeyn
+Ljunggren
+|
+4
+|
+5
+|
+1,485
+|
+38
+|
+3
+|
+Phoenix Hawk PXH-3M
+|
+Sgt. Dezi Stacy
+|
+4
+|
+5
+|
+1,307
+|
+27
+|
+4
+|
+Wasp WSP-3M
+|
+Sgt. Duncan Ikin
+|
+4
+|
+5
+|
+394
+|
+12
+|
+| | | | | | |
+|
+Combat Vehicles
+| | | | | | |
+1
+|
+Maxim Heavy Hover, BA
+Factory
+|
+|
+4
+|
+5
+|
+794
+|
+36
+|
+1
+|
+Maxim Heavy Hover, BA
+Factory
+|
+|
+4
+|
+5
+|
+794
+|
+36
+|
+2
+|
+Galleon Light Tank
+GAL-102
+|
+|
+4
+|
+5
+|
+651
+|
+31
+|
+2
+|
+Galleon Light Tank
+GAL-102
+|
+|
+4
+|
+5
+|
+651
+|
+31
+|
+3
+|
+Long Tom LT-MOB-25
+|
+|
+4
+|
+5
+|
+835
+|
+37
+|
+3
+|
+Ballista Artillery
+|
+|
+4
+|
+5
+|
+531
+|
+24
+|
+4
+|
+Thumper Artillery
+|
+|
+4
+|
+5
+|
+568
+|
+22
+|
+| | | | | | |
+|
+Infantry/Battle Armor
+| | | | | | |
+1
+|
+Phalanx BA A
+|
+|
+4
+|
+5
+|
+292
+|
+15
+|
+1
+|
+Longinus BA, Laser
+|
+|
+4
+|
+5
+|
+247
+|
+15
+|
+1
+|
+Longinus BA, MG
+|
+|
+4
+|
+5
+|
+215
+|
+14
+|
+2
+|
+Achileus Light BA, Laser
+|
+|
+4
+|
+5
+|
+205
+|
+15
+|
+| | | | | | |
+10
+|
+Total Bays
+|
+|
+|
+|
+|
+|
+|
+Total BV
+|
+|
+|
+|
+10,713
+|
+|
+|
+Total PV
+|
+|
+|
+|
+|
+396
+|
+| | | | | | |
+Civil War Free Worlds League Force - 2nd Knights of the Inner Sphere
+12.5 Clan Invasion Era
+12.5.1 1st Somerset Strikers - Clan Invasion Era Mercenary Force
+1st Somerset Strikers is an irregular Federated Commonwealth unit containing both Federated Commonwealth and Draconis
+Combine personnel. A popular propaganda holovid show detailed the exploits of the 1st Somerset Strikers. This list adds
+some Inner Sphere Battle Armor to their roster, which was developed in part with technical data on Elemental Battle Armor
+captured by the 1st Somerset Strikers.
+Note: All of the ’mech minis for these units can be found in the BattleTech: Somerset Strikers ForcePack .
+1st Somerset Strikers
+| | | | | | |
+Bay
+|
+Unit
+|
+Pilot
+|
+Gunnery
+|
+Piloting
+|
+BV
+|
+PV
+|
+| | | | | | |
+|
+’Mechs
+| | | | | | |
+1
+|
+Axman AXM-3S
+|
+Maj. Adam
+Steiner
+|
+3
+|
+4
+|
+1,659
+|
+32
+|
+2
+|
+Mauler MAL-2R
+|
+Capt. Zachary
+Hawkins
+|
+4
+|
+5
+|
+1,586
+|
+42
+|
+3
+|
+Bushwacker BSW-X2
+|
+Capt. Valten
+Ryder
+|
+4
+|
+5
+|
+1,193
+|
+28
+|
+4
+|
+Wolfhound WLF-1
+|
+Lt. Ciro Ramirez
+|
+4
+|
+5
+|
+949
+|
+28
+|
+5
+|
+Hatamoto-Chi HTM-27T
+|
+Franklin
+Sakamoto
+|
+4
+|
+5
+|
+1,607
+|
+39
+|
+| | | | | | |
+|
+Aerospace Fighters
+| | | | | | |
+1
+|
+Corsair CSR-V12
+|
+Cadet Katiara
+Kylie
+|
+4
+|
+5
+|
+1,190
+|
+35
+|
+2
+|
+Shilone SL-17
+|
+|
+4
+|
+5
+|
+1,230
+|
+33
+|
+| | | | | | |
+|
+Combat Vehicles
+| | | | | | |
+1
+|
+Karnov UR, 3055
+|
+|
+4
+|
+5
+|
+152
+|
+12
+|
+1
+|
+Karnov UR, 3055
+|
+|
+4
+|
+5
+|
+152
+|
+12
+|
+2
+|
+Karnov UR, 3055
+|
+|
+4
+|
+5
+|
+152
+|
+12
+|
+2
+|
+Karnov UR, 3055
+|
+|
+4
+|
+5
+|
+152
+|
+12
+|
+| | | | | | |
+|
+Infantry/Battle Armor
+| | | | | | |
+1
+|
+IS Std BA, Laser
+|
+|
+4
+|
+5
+|
+231
+|
+14
+|
+1
+|
+IS Std BA, Laser
+|
+|
+4
+|
+5
+|
+231
+|
+14
+|
+1
+|
+IS Std BA, Laser
+|
+|
+4
+|
+5
+|
+231
+|
+14
+|
+2
+|
+IS Std BA, Laser
+|
+|
+4
+|
+5
+|
+231
+|
+14
+|
+| | | | | | |
+11
+|
+Total Bays
+|
+|
+|
+|
+|
+|
+|
+Total BV
+|
+|
+|
+|
+10,946
+|
+|
+|
+Total PV
+|
+|
+|
+|
+|
+367
+|
+| | | | | | |
+Clan Invasion Mercenary Force - 1st Somerset Strikers
+12.5.2 Deep Probe Nova, Epsilon Galaxy - Clan Invasion Era Era Jade Falcon Force
+A pet project of Loremaster Kael Pershaw, Deep Probe Nova was detached from Epsilon Galaxy for reconnaissance into the
+Outworlds Wastes region. They were tasked with locating SLDF caches in the region based upon rumors collected by the
+Jade Falcon Watch. This unit suffered minor combat losses in route to the Outworlds Wastes and is currently an
+understrength Nova with an aerospace point for support.
+Note: All of the ’mech and Battle Armor minis for these units can be found in the BattleTech: Clan Invasion box
+set.
+Clan Jade Falcon
+| | | | | | |
+Bay
+|
+Unit
+|
+Pilot
+|
+Gunnery
+|
+Piloting
+|
+BV
+|
+PV
+|
+| | | | | | |
+|
+’Mechs
+| | | | | | |
+1
+|
+Timber Wolf B
+|
+Star Captain Lisa
+Clees
+|
+3
+|
+4
+|
+2,224
+|
+48
+|
+2
+|
+Mongrel C
+|
+Kandi
+|
+4
+|
+5
+|
+1,465
+|
+36
+|
+3
+|
+Nova D
+|
+Gae
+|
+4
+|
+5
+|
+1,450
+|
+29
+|
+4
+|
+Puma E
+|
+Doran
+|
+4
+|
+5
+|
+1,272
+|
+31
+|
+| | | | | | |
+|
+Aerospace Fighters
+| | | | | | |
+1
+|
+Sulla B
+|
+|
+4
+|
+5
+|
+1,801
+|
+35
+|
+2
+|
+Vandal B
+|
+|
+4
+|
+5
+|
+878
+|
+35
+|
+| | | | | | |
+|
+Infantry/Battle Armor
+| | | | | | |
+1
+|
+Elemental BA, Laser
+|
+|
+4
+|
+5
+|
+447
+|
+19
+|
+1
+|
+Elemental BA, Laser
+|
+|
+4
+|
+5
+|
+447
+|
+19
+|
+1
+|
+Elemental BA, MG
+|
+|
+4
+|
+5
+|
+404
+|
+19
+|
+2
+|
+Elemental BA, MG
+|
+|
+4
+|
+5
+|
+404
+|
+19
+|
+| | | | | | |
+8
+|
+Total Bays
+|
+|
+|
+|
+|
+|
+|
+Total BV
+|
+|
+|
+|
+10,688
+|
+|
+|
+Total PV
+|
+|
+|
+|
+|
+290
+|
+| | | | | | |
+Clan Invasion Jade Falcon Force - Deep Probe Nova, Epsilon Galaxy
+12.6 Succession Wars Eras
+12.6.1 Gray Death Legion - Succession Wars Renaissance Era Mercenary Force
+The Gray Death Legion is a combined arms focused mercenary unit frequently in the employ of the Lyran Commonwealth.
+This list is for the Grey Death Legion on Verthandi, which predates their discovery of the Helm Memory
+Core.
+Submitted By: Peter Martin
+Gray Death Legion
+| | | | | | |
+Bay
+|
+Unit
+|
+Pilot
+|
+Gunnery
+|
+Piloting
+|
+BV
+|
+PV
+|
+| | | | | | |
+|
+’Mechs
+| | | | | | |
+1
+|
+Shadowhawk SHD-2H
+|
+Cpt. Grayson
+’Death’ Carlyle
+|
+3
+|
+4
+|
+1,064
+|
+30
+|
+2
+|
+Wolverine WVR-6R
+|
+Delmar Clay
+|
+4
+|
+5
+|
+1,101
+|
+30
+|
+3
+|
+Locust LCT-1V
+|
+Lori Kalmar
+|
+4
+|
+5
+|
+432
+|
+21
+|
+4
+|
+Rifleman RFL-3N
+|
+Davis McCall
+|
+4
+|
+5
+|
+1,039
+|
+26
+|
+5
+|
+Stinger STG-3G
+|
+Hassan Ali Khaled
+|
+4
+|
+5
+|
+497
+|
+14
+|
+6
+|
+Wasp WSP-1A
+|
+Piter Debrowski
+|
+4
+|
+5
+|
+384
+|
+14
+|
+7
+|
+Wasp WSP-1A
+|
+Jaleg Yorulis
+|
+4
+|
+5
+|
+384
+|
+14
+|
+| | | | | | |
+|
+Aerospace Fighters
+| | | | | | |
+1
+|
+Chippewa CHP-W5
+|
+Sue Ellen Klein
+|
+4
+|
+5
+|
+1,520
+|
+37
+|
+2
+|
+Chippewa CHP-W5
+|
+Jeffrie Sherman
+|
+4
+|
+5
+|
+1,520
+|
+37
+|
+| | | | | | |
+|
+Combat Vehicles
+| | | | | | |
+1
+|
+Galleon Light Tank
+GAL-100
+|
+|
+4
+|
+5
+|
+309
+|
+13
+|
+1
+|
+Galleon Light Tank
+GAL-100
+|
+|
+4
+|
+5
+|
+309
+|
+13
+|
+2
+|
+APC, Hover
+|
+|
+4
+|
+5
+|
+102
+|
+25
+|
+2
+|
+APC, Hover
+|
+|
+4
+|
+5
+|
+102
+|
+25
+|
+3
+|
+Long Tom LT-MOB-25F
+|
+|
+4
+|
+5
+|
+726
+|
+37
+|
+3
+|
+Ballista Artillery
+|
+|
+4
+|
+5
+|
+531
+|
+24
+|
+4
+|
+Thumper Artillery
+|
+|
+4
+|
+5
+|
+568
+|
+22
+|
+| | | | | | |
+|
+Infantry/Battle Armor
+| | | | | | |
+1
+|
+Foot Platoon, Flamer
+|
+|
+4
+|
+5
+|
+74
+|
+8
+|
+1
+|
+Foot Platoon, MG
+|
+|
+4
+|
+5
+|
+84
+|
+7
+|
+| | | | | | |
+14
+|
+Total Bays
+|
+|
+|
+|
+|
+|
+|
+Total BV
+|
+|
+|
+|
+10,746
+|
+|
+|
+Total PV
+|
+|
+|
+|
+|
+364
+|
+| | | | | | |
+Renaissance Mercenary Force - Gray Death Legion
+12.6.2 Alliance Grenadiers Wastes Jagers - Renaissance Era Outworlds Alliance Force
+The Outworlds Wastes Jagers are a detached unit from the Alliance Grenadiers tasked with sweeping the Outworlds Wastes
+for pirate activity. Used to long deployments with limited logistics support, this unit was a natural choice for seeking Star
+League Defense Force caches in the Outworlds Wastes.
+The Jagers rely upon Mountain Wolf BattleMech’s new Merlins to shore up their force of light mechs that the Outworlds
+Alliance is able to produce. Aerospace fighters, VTOLs, and HALO troops augment these ’mechs, in line with the Outworld
+Alliance’s expertise in aerospace combat.
+Outworlds Alliance
+| | | | | | |
+Bay
+|
+Unit
+|
+Pilot
+|
+Gunnery
+|
+Piloting
+|
+BV
+|
+PV
+|
+| | | | | | |
+|
+’Mechs
+| | | | | | |
+1
+|
+Merlin MLN-1A
+|
+Section Leader
+Aviana Woolf
+|
+3
+|
+4
+|
+1,217
+|
+31
+|
+2
+|
+Merlin MLN-1A
+|
+Supervisor Irving
+Tailor
+|
+4
+|
+5
+|
+1,217
+|
+31
+|
+3
+|
+Locust LCT-3V
+|
+Preceptor Luke
+Lynwood
+|
+4
+|
+5
+|
+490
+|
+19
+|
+4
+|
+Locust LCT-1V
+|
+Preceptor Garrick
+Glenn
+|
+4
+|
+5
+|
+432
+|
+18
+|
+5
+|
+Stinger STG-3G
+|
+Preceptor
+Courteney Castle
+|
+4
+|
+5
+|
+497
+|
+14
+|
+6
+|
+Stinger STG-3R
+|
+Preceptor Pam
+Tupper
+|
+4
+|
+5
+|
+359
+|
+14
+|
+7
+|
+Wasp WSP-1A
+|
+Preceptor Willy
+Rose
+|
+4
+|
+5
+|
+384
+|
+14
+|
+8
+|
+Wasp WSP-1A
+|
+Preceptor Clive
+Miles
+|
+4
+|
+5
+|
+384
+|
+14
+|
+| | | | | | |
+|
+Aerospace Fighters
+| | | | | | |
+1
+|
+Shilone SL-17
+|
+Supervisor Piers
+Key
+|
+4
+|
+5
+|
+1,230
+|
+33
+|
+2
+|
+Lightning LTN-G15
+|
+Preceptor Aliah
+Oliverson
+|
+4
+|
+5
+|
+1,057
+|
+34
+|
+| | | | | | |
+|
+Combat Vehicles
+| | | | | | |
+1
+|
+Warrior Attack Helicopter
+H-7C
+|
+|
+4
+|
+5
+|
+446
+|
+20
+|
+1
+|
+Warrior Attack Helicopter
+H-7A
+|
+|
+4
+|
+5
+|
+292
+|
+15
+|
+2
+|
+Karnov UR Transport
+|
+|
+4
+|
+5
+|
+125
+|
+11
+|
+2
+|
+Karnov UR Transport
+|
+|
+4
+|
+5
+|
+125
+|
+11
+|
+3
+|
+Long Tom LT-MOB-25
+|
+|
+4
+|
+5
+|
+835
+|
+37
+|
+3
+|
+Ballista Artillery
+|
+|
+4
+|
+5
+|
+531
+|
+24
+|
+4
+|
+Thumper Artillery
+|
+|
+4
+|
+5
+|
+568
+|
+22
+|
+| | | | | | |
+|
+Infantry/Battle Armor
+| | | | | | |
+1
+|
+HALO Paratrooper
+|
+|
+4
+|
+5
+|
+110
+|
+11
+|
+1
+|
+HALO Paratrooper
+|
+|
+4
+|
+5
+|
+110
+|
+11
+|
+1
+|
+HALO Paratrooper
+|
+|
+4
+|
+5
+|
+110
+|
+11
+|
+| | | | | | |
+15
+|
+Total Bays
+|
+|
+|
+|
+|
+|
+|
+Total BV
+|
+|
+|
+|
+10,519
+|
+|
+|
+Total PV
+|
+|
+|
+|
+|
+395
+|
+| | | | | | |
+Renaissance Outworlds Alliance Force - Alliance Grenadiers Wastes Jagers
+12.6.3 The Youngbloods - Succession Wars Renaissance Era Mercenary Force
+The world of Sterope is one of the jewels of the Taurian Concordat. With the Taurian military spread thin,
+the nobility of the world took it upon themselves to create their own defense force; the Noble’s Regiment.
+In an attempt to expand the Regiment, the nobility funded a small mechwarrior training academy on the
+world.
+Unfortunately, this brought the attention of a large pirate band which came to raid the campus for parts and munitions.
+Determined to defend their students, the handful of grizzled TDF veterans serving as instructors mounted up. As they moved
+to head off the invaders, they ordered the students to evacuate to shelters.
+Those students, however, were determined Taurians. Hearing that the instructors were in a desperate
+fight, they rushed to the hangers and mounted up in every piece of equipment that moved to join the fray.
+Ultimately, the pirates were forced to retreat but only after the last of the instructors and half the cadets had been
+killed.
+In the aftermath of the fight, the local populace considered the cadets to be heroes. They had acted in the finest tradition
+of the Noble’s Regiment and faced a threat to the world.
+However, they had also disobeyed orders. Millions of C-bills worth of academy property were destroyed. Lawyers argued
+that the actions of the students forced the instructors to sacrifice themselves to protect them. Regardless of the support of
+the civilian population, the cadets were found guilty of a myriad of crimes and expelled from the academy and the armed
+forces.
+The majority of the cadets, infuriated at this response to their actions, decided they would take their chances as
+mercenaries rather than stay on Sterope. They plotted to steal the equipment they had used to defend the academy. After
+securing a DropShip through the good graces of people of the world, the cadets snuck into the equipment
+hanger.
+They were shocked to discover not a single sentry guarding the hanger and none of the equipment was properly locked
+down. Even the hanger doors had been left unlocked. The staff of the academy could not officially support their students...
+but they could make sure there was no resistance to their plan...
+Note: All of the ’mech minis for these units can be found in the BattleTech: A Game of Armored Combat box
+set.
+Submitted By: Dusty ’Star Colonel’ Guerra
+Mercenaries
+| | | | | | |
+Bay
+|
+Unit
+|
+Pilot
+|
+Gunnery
+|
+Piloting
+|
+BV
+|
+PV
+|
+| | | | | | |
+|
+’Mechs
+| | | | | | |
+1
+|
+Thunderbolt TDR-5S
+|
+Capt. Kasdan
+Young
+|
+3
+|
+5
+|
+1,335
+|
+36
+|
+2
+|
+Wolverine WVR-6R
+|
+Lt. Rhys
+McKenna
+|
+4
+|
+4
+|
+1,101
+|
+30
+|
+3
+|
+Phoenix Hawk PXH-1
+|
+Sgt. Tori Black
+|
+4
+|
+5
+|
+1,041
+|
+26
+|
+4
+|
+Catapult CPLT-C1
+|
+Cpl. Jennifer
+Guerrero
+|
+4
+|
+5
+|
+1,399
+|
+32
+|
+5
+|
+Shadow Hawk SHD-2H
+|
+Cpl. Guy LeBlanc
+|
+4
+|
+5
+|
+1,064
+|
+30
+|
+6
+|
+Commando COM-2D
+|
+Cpl. Zuri Adamu
+|
+4
+|
+5
+|
+541
+|
+17
+|
+7
+|
+Locust LCT-3V
+|
+Cpl. Bikram
+Ansari
+|
+4
+|
+5
+|
+490
+|
+19
+|
+| | | | | | |
+|
+Combat Vehicles
+| | | | | | |
+1
+|
+Bulldog Medium Tank
+|
+|
+4
+|
+5
+|
+605
+|
+17
+|
+1
+|
+Vedette Medium Tank
+|
+|
+4
+|
+5
+|
+475
+|
+16
+|
+2
+|
+Maxim Heavy Hover
+Transport
+|
+|
+4
+|
+5
+|
+764
+|
+29
+|
+2
+|
+Long Tom LT-MOB-25
+|
+|
+4
+|
+5
+|
+835
+|
+37
+|
+3
+|
+Ballista Artillery
+|
+|
+4
+|
+5
+|
+531
+|
+24
+|
+3
+|
+Thumper Artillery
+|
+|
+4
+|
+5
+|
+568
+|
+22
+|
+| | | | | | |
+|
+Infantry/Battle Armor
+| | | | | | |
+1
+|
+Foot Platoon, Rifle
+|
+|
+4
+|
+5
+|
+90
+|
+7
+|
+1
+|
+Jump Platoon, SRM
+|
+|
+4
+|
+5
+|
+77
+|
+9
+|
+1
+|
+Jump Platoon, SRM
+|
+|
+4
+|
+5
+|
+77
+|
+9
+|
+| | | | | | |
+11
+|
+Total Bays
+|
+|
+|
+|
+|
+|
+|
+Total BV
+|
+|
+|
+|
+10,993
+|
+|
+|
+Total PV
+|
+|
+|
+|
+|
+360
+|
+| | | | | | |
+Renaissance Mercenary Force - Youngbloods
+12.6.4 17th Avalon Hussars Combat Command Echo - Succession Wars LosTech Era Federated Suns
+Force
+This irregular command was detached for special assignment from the 17th Avalon Hussars . Built as a fast reaction force to
+be deployed where House Davion needed extra firepower without mobilizing an entire regiment, they are a small,
+self-contained unit.
+Captain Clair ’Monty’ Montgomery is a graduate of Warrior’s Hall on New Syrtis. The son of minor nobility, he is
+known as a bit of a dandy with a flair for inspirational speeches and a love of berets. His spirited defense of a
+forward position drew the attention of Marshal Addley Verner. The same defense also cost Monty his family
+Crusader.
+Believing the AFFS needs more officers like Montgomery, Verner saw to it that Monty was rewarded an appropriate
+replacement; a Battlemaster BLR-1D. He was also detached from the 17th as the CO of Combat Command
+Echo.
+While Monty looks the part and now has the mech of a commander, it remains an open question if Monty’s inspired
+defense was tactical genius or merely incredible luck.
+Submitted By: Dusty ’Star Colonel’ Guerra
+Federated Suns
+| | | | | | |
+Bay
+|
+Unit
+|
+Pilot
+|
+Gunnery
+|
+Piloting
+|
+BV
+|
+PV
+|
+| | | | | | |
+|
+’Mechs
+| | | | | | |
+1
+|
+Battlemaster BLR-1D
+|
+Cpt. Claire
+’Monty’
+Montgomery
+|
+3
+|
+4
+|
+1,522
+|
+40
+|
+2
+|
+Wolverine WVR-6R
+|
+Lt. Andrea
+Neilson
+|
+4
+|
+5
+|
+1,101
+|
+30
+|
+3
+|
+Enforcer ENF-4R
+|
+SSgt. Reginald
+Owens
+|
+4
+|
+5
+|
+1,032
+|
+25
+|
+4
+|
+Javelin JVN-10N
+|
+Sgt. Kashvi Singh
+|
+4
+|
+5
+|
+594
+|
+19
+|
+5
+|
+Dervish DV-6M
+|
+Cpl. Lorraine
+LeClerc
+|
+4
+|
+5
+|
+1,146
+|
+30
+|
+6
+|
+Blackjack BJ-1
+|
+Cpl. Vincent
+Toyama
+|
+4
+|
+5
+|
+949
+|
+26
+|
+7
+|
+Locust LCT-1V
+|
+Cpl. Edmond
+Kline
+|
+4
+|
+5
+|
+432
+|
+21
+|
+| | | | | | |
+|
+Combat Vehicles
+| | | | | | |
+1
+|
+Hunter Light Tank, LRM15
+|
+|
+4
+|
+5
+|
+599
+|
+17
+|
+1
+|
+Pegasus Scout Hover Tank
+|
+|
+4
+|
+5
+|
+152
+|
+25
+|
+2
+|
+Heavy Hover APC
+|
+|
+4
+|
+5
+|
+188
+|
+11
+|
+2
+|
+Heavy Hover APC
+|
+|
+4
+|
+5
+|
+188
+|
+11
+|
+3
+|
+Warrior H-7
+|
+|
+4
+|
+5
+|
+295
+|
+15
+|
+3
+|
+Warrior H-7
+|
+|
+4
+|
+5
+|
+295
+|
+15
+|
+4
+|
+Long Tom LT-MOB-25
+|
+|
+4
+|
+5
+|
+835
+|
+37
+|
+4
+|
+Ballista Artillery
+|
+|
+4
+|
+5
+|
+531
+|
+24
+|
+5
+|
+Thumper Artillery
+|
+|
+4
+|
+5
+|
+568
+|
+22
+|
+| | | | | | |
+|
+Infantry/Battle Armor
+| | | | | | |
+1
+|
+Jump Platoon, SRM
+|
+|
+4
+|
+5
+|
+77
+|
+9
+|
+1
+|
+Jump Platoon, Flamer
+|
+|
+4
+|
+5
+|
+71
+|
+8
+|
+1
+|
+Foot Platoon, MG
+|
+|
+4
+|
+5
+|
+84
+|
+7
+|
+| | | | | | |
+13
+|
+Total Bays
+|
+|
+|
+|
+|
+|
+|
+Total BV
+|
+|
+|
+|
+10,999
+|
+|
+|
+Total PV
+|
+|
+|
+|
+|
+390
+|
+| | | | | | |
+LosTech Federated Suns Force - 17th Avalon Hussars Combat Command Echo
+12.6.5 3rd Confederation Reserve Cavalry Tan’s Company - Succession Wars LosTech Era Capellan Confederation
+Force
+The 3rd Confederation Reserve Cavalry is a curious combination of older veterans and newly minted green MechWarriors.
+The unit is an opportunity to get new MechWarriors some experience under the supervision of the veterans. It is usually
+deployed with another command, always with a line unit in command.
+To further this goal of building experience, a detachment has been deployed in raiding and recon missions under the
+command of Sao-Wei Tan.
+Liu Tan is a rare officer in the Confederation. He sees his nation as it is but also sees what it could be. Young, brilliant
+and well respected, Liu was the natural choice to command. Though only a recent graduate of Sarna Martial Academy, he
+was a standout tactician in mobile combat.
+True to Capellan doctrine, the detachment utilizes a heavy contingent of conventional forces.
+Submitted By: Dusty ’Star Colonel’ Guerra
+Capellan Confederation
+| | | | | | |
+Bay
+|
+Unit
+|
+Pilot
+|
+Gunnery
+|
+Piloting
+|
+BV
+|
+PV
+|
+| | | | | | |
+|
+’Mechs
+| | | | | | |
+1
+|
+Crusader CRD-3L
+|
+Sao-Wei Liu Tan
+|
+4
+|
+5
+|
+1,297
+|
+34
+|
+2
+|
+Vindicator VND-1R
+|
+Si-ben-bing Erica
+Xiong
+|
+4
+|
+5
+|
+1,024
+|
+27
+|
+3
+|
+Phoenix Hawk PXH-1
+|
+San-ben-bing Su
+Wei
+|
+4
+|
+5
+|
+1,041
+|
+26
+|
+4
+|
+Clint CLNT-2-3T
+|
+Yi-si-ben-bing
+Marius Vaun
+|
+4
+|
+5
+|
+770
+|
+21
+|
+5
+|
+Cicada CDA-2A
+|
+San-ben-bing
+Serge Rostov
+|
+4
+|
+5
+|
+659
+|
+22
+|
+| | | | | | |
+|
+Combat Vehicles
+| | | | | | |
+1
+|
+Condor Heavy Hover Tank,
+Liao
+|
+|
+4
+|
+5
+|
+765
+|
+32
+|
+1
+|
+Condor Heavy Hover Tank,
+Liao
+|
+|
+4
+|
+5
+|
+765
+|
+32
+|
+2
+|
+Vedette Medium Tank, Liao
+|
+|
+4
+|
+5
+|
+495
+|
+16
+|
+2
+|
+Vedette Medium Tank, Liao
+|
+|
+4
+|
+5
+|
+495
+|
+16
+|
+3
+|
+Hetzer Assault Gun
+|
+|
+4
+|
+5
+|
+574
+|
+15
+|
+3
+|
+Hetzer Assault Gun
+|
+|
+4
+|
+5
+|
+574
+|
+15
+|
+4
+|
+Heavy Wheeled APC
+|
+|
+4
+|
+5
+|
+189
+|
+8
+|
+4
+|
+APC Wheeled MG
+|
+|
+4
+|
+5
+|
+172
+|
+8
+|
+5
+|
+Long Tom LT-MOB-25
+|
+|
+4
+|
+5
+|
+835
+|
+37
+|
+5
+|
+Ballista Artillery
+|
+|
+4
+|
+5
+|
+531
+|
+24
+|
+6
+|
+Thumper Artillery
+|
+|
+4
+|
+5
+|
+568
+|
+22
+|
+| | | | | | |
+|
+Infantry/Battle Armor
+| | | | | | |
+1
+|
+Foot Platoon, Rifle
+|
+|
+4
+|
+5
+|
+90
+|
+7
+|
+1
+|
+Foot Platoon, Flamer
+|
+|
+4
+|
+5
+|
+74
+|
+8
+|
+2
+|
+Motorized Platoon, SRM
+|
+|
+4
+|
+5
+|
+79
+|
+10
+|
+| | | | | | |
+13
+|
+Total Bays
+|
+|
+|
+|
+|
+|
+|
+Total BV
+|
+|
+|
+|
+10,997
+|
+|
+|
+Total PV
+|
+|
+|
+|
+|
+380
+|
+| | | | | | |
+LosTech Capellan Confederation Force - 3rd Confederation Reserve Cavalry Tan’s Company
+12.6.6 3rd Dieron Regulars Spears of Nobutsuna - Early Succession Wars Era Draconis Combine Force
+The Draconis Combine has long been known for the skill of its duelists, both in Kenjutsu and in mech combat. Much to the
+chagrin of the vaunted Star League Defense Force, the Combine warriors often proved their equal in one on one combat if not
+their better.
+Warfare is on the horizon and the Coordinator knows it. The collapse of the Star League is inevitable and he has
+authorized his warlords to create small recon and raiding units. It is his belief such units will be an invaluable tool to keep
+the Dragon’s enemies off balance while gathering useful data on their capabilities.
+The “Spears of Nobutsuna” are a contingent of the 3rd Dieron Regulars . Led by Ise Shinkuro, the grandson of a noted
+duelist, they take their name from Kamiizumi Nobutsuna, the reputed founder of the Shinkage-ryu style of swordsmanship.
+Ise Shinkuro is a practitioner, as are several other members of the unit.
+In marked contrast to most of the Dieron Regulars, the Spears contain members from the Azami people as
+well as the Rasalhague population. Of note, Shinkuro recruited members of the Arkab Legion to pilot the
+company’s hovercraft. Despite their difference in class and rank Shinkuro is often seen in the Azami crew’s
+company, in deep discussions about philosophy and swordsmanship. Several of the Azami are practiced in the
+scimitar.
+Submitted By: Dusty ’Star Colonel’ Guerra
+Draconis Combine
+| | | | | | |
+Bay
+|
+Unit
+|
+Pilot
+|
+Gunnery
+|
+Piloting
+|
+BV
+|
+PV
+|
+| | | | | | |
+|
+’Mechs
+| | | | | | |
+1
+|
+Warhammer WHM-6Rk
+|
+Tai-i Ise Shinkuro
+|
+3
+|
+4
+|
+1,621
+|
+42
+|
+2
+|
+Wolverine WVR-6K
+|
+Chu-i Mori
+Takekage
+|
+4
+|
+5
+|
+1,248
+|
+35
+|
+3
+|
+Kintaro KTO-19
+|
+Gunsho Katakura
+Kira
+|
+4
+|
+5
+|
+1,160
+|
+36
+|
+4
+|
+Dragon DRG-1N
+|
+Go-cho
+Matsudaira
+Motoyasu
+|
+4
+|
+5
+|
+1,125
+|
+32
+|
+5
+|
+Stinger STG-3Gb
+|
+Go-cho Sven
+Agnarsson
+|
+4
+|
+5
+|
+674
+|
+22
+|
+6
+|
+Locust LCT-1Vb
+|
+Go-cho Miyoshi
+Jackson
+|
+4
+|
+5
+|
+642
+|
+23
+|
+| | | | | | |
+|
+Aerospace Fighters
+| | | | | | |
+1
+|
+Trident TRN-3T
+|
+Chu-i Mariko
+Saburo
+|
+4
+|
+5
+|
+374
+|
+24
+|
+| | | | | | |
+|
+Combat Vehicles
+| | | | | | |
+1
+|
+Sabaku Kaze Scout Tank
+|
+|
+4
+|
+5
+|
+997
+|
+38
+|
+1
+|
+Sabaku Kaze Scout Tank
+|
+|
+4
+|
+5
+|
+997
+|
+38
+|
+2
+|
+Heavy Hover APC
+|
+|
+4
+|
+5
+|
+188
+|
+11
+|
+2
+|
+Long Tom LT-MOB-25
+|
+|
+4
+|
+5
+|
+835
+|
+37
+|
+3
+|
+Thumper Artillery
+|
+|
+4
+|
+5
+|
+568
+|
+22
+|
+| | | | | | |
+|
+Infantry/Battle Armor
+| | | | | | |
+1
+|
+Foot Platoon, Rifle
+|
+|
+4
+|
+5
+|
+90
+|
+7
+|
+1
+|
+Foot Platoon, Rifle
+|
+|
+4
+|
+5
+|
+90
+|
+7
+|
+| | | | | | |
+11
+|
+Total Bays
+|
+|
+|
+|
+|
+|
+|
+Total BV
+|
+|
+|
+|
+10,609
+|
+|
+|
+Total PV
+|
+|
+|
+|
+|
+374
+|
+| | | | | | |
+Early Succession Wars Draconis Combine Force - 3rd Dieron Regulars Spears of Nobutsuna
+[ Last Section ][ Home ][ Next Section ]

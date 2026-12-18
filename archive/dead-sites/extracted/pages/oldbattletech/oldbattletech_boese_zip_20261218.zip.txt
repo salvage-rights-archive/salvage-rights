@@ -1,0 +1,205 @@
+SOURCE: https://oldbattletech.de/img/downloads/szenarien/boese.zip
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_boese_zip_20261218.zip
+TITLE: boese.zip (Old BattleTech scenario)
+
+ZIP archive with 27 entries:
+  VERT-10.PCX (195565 bytes)
+  VERT-11.PCX (198534 bytes)
+  VERT-12.PCX (186330 bytes)
+  ANGR-01.PCX (196293 bytes)
+  ANGR-02.PCX (205098 bytes)
+  ANGR-03.PCX (196389 bytes)
+  ANGR-04.PCX (199982 bytes)
+  ANGR-05.PCX (194713 bytes)
+  ANGR-06.PCX (194648 bytes)
+  ANGR-07.PCX (200114 bytes)
+  ANGR-08.PCX (189488 bytes)
+  ANGR-09.PCX (195358 bytes)
+  ANGR-10.PCX (191696 bytes)
+  BOESE.DOC (58368 bytes)
+  BOESE.TXT (11022 bytes)
+  LIESMICH.DOC (37376 bytes)
+  LIESMICH.TXT (3759 bytes)
+  SZ-KARTE.PCX (89140 bytes)
+  VERT-01.PCX (200554 bytes)
+  VERT-02.PCX (199599 bytes)
+  VERT-03.PCX (196091 bytes)
+  VERT-04.PCX (188411 bytes)
+  VERT-05.PCX (203946 bytes)
+  VERT-06.PCX (199296 bytes)
+  VERT-07.PCX (197741 bytes)
+  VERT-08.PCX (190042 bytes)
+  VERT-09.PCX (199504 bytes)
+
+--- Preview: BOESE.TXT ---
+
+B™SE љBERRASCHUNG
+
+    Proctor: Denkt dran, Leute, wir haben keine Ahnung, wer sich sonst
+noch hier im Dschungel herumtreibt. Werft erst einen Blick auf eure IFFs,
+bevor ihr das Feuer er”ffnet, weil auch noch ein paar Ritter vom dritten
+Bat hier in diesem Gebiet sein k”nnten. Die haben sich Ѓber die ganze
+Gegend verteilt, obwohl eigentlich keiner so weit hier drauбen sein
+sollte. Checkt das einfach noch mal ab, bevor ihr losballert ...
+
+    Chachor: Kapitan, meine Ortung zeigt mehrere Kontakte in etwa 120
+Metern Entfernung an ... sieht nach Elementaren aus, aber mit sehr
+merkwЃrdigen Werten ...
+
+    Proctor: Dame, ziehen Sie sich zurЃck und warten Sie auf uns - wir
+sind schon auf dem Weg.
+
+    Chachor: Best„tigt, Kapitan. Moment - ich kann sie jetzt sehen ...
+was zum Teufel ist das? Kapitan, ich habe hier so eine Art Superelementar
+vor mir. Ich ziehe mich -
+
+    Proctor: Dame? (Lange Pause) Dame? Also gut, Ritter, rЃckt vor und
+achtet mir vor allem auf diese Dinger - was auch immer sie sein m”gen!
+
+
+SITUATION
+Shikari-Dschungel, Huntress, Kerensky-Sternhaufen, Clan-Raum
+12. M„rz 3060
+
+    Nach einem relativ problemlosen Flug zur Angriffszone landete ein von
+Kolonel Sir Paul Masters kommandierter gemischter Verband aus Rittern der
+Inneren Sph„re und Kingstons Legion„ren ganz in der N„he der Stadt New
+Andery. Die LandungsSchiffe gingen in einem Dschungelgebiet knapp ”stlich
+ihres Ziels nieder - einem Ausbildungszentrum fЃr Nebelparder-Kadetten.
+Die SBVS-Kr„fte vermochten die Parder-Kadetten mЃhelos zu Ѓberw„ltigten
+und eliminierten sie rasch, wobei sie nur wenige eigene Verluste erlitten.
+    Schon bald darauf melden Vorposten der Infanterie allerdings das
+AnrЃcken einer Clan-Streitmacht. Als Gegenmaбnahme befahl Masters den
+Legion„ren, Verteidigungspositionen im Dschungel zu beziehen, wobei die
+Ritter mit einer Flankenbewegung die Nebelparder einschlieбen sollten,
+sobald diese auf die Legion„re gestoбen waren. UnglЃcklicherweise
+scheiterte dieser Plan in dem Augenblick, als ein weiterer, gr”бerer
+Verband der Clans das 3. Bataillon der Ritter angriff, wodurch Masters
+gezwungen wurde, mehrere Kompanien seiner restlichen beiden Bataillone zur
+UnterstЃtzung des Dritten zu entsenden. Diese Verst„rkungen sollten dann
+auf etwas treffen, das sie sowohl schockierte als auch abstieб, denn hier
+wurde ein weiteres Geheimnis der Nebelparder enthЃllt ...
+
+
+SPIELVORBEREITUNGEN
+    Legen Sie die BattleTech-Spielpl„ne auf die in der Graphikdatei SZ-
+KARTE.PCX gezeigte Weise aus. Hierzu ben”tigen Sie die Spielpl„ne
+"Feuchtgebiet" (River Delta/Drainage Basin #2) und "Dichter Wald 2" (Heavy
+Forest #2) aus GEOTECH III.
+
+ANGREIFER
+    Angreifer sind Elemente der Iron Guard-Galaxis, 33.
+AngriffsSternhaufen
+
+BefehlsTrin„rstern, Bravo-BefehlsStern
+    Sterncaptain Dani Wimmer (Pilot 2, SchЃtze 2), Vulture
+    MechKrieger Jas Furey (Pilot 2, SchЃtze 3), Black Hawk
+    MechKrieger Renata (Pilot 3, SchЃtze 3), Black Hawk A
+    MechKrieger Alexi (Pilot 2, SchЃtze 3), Ryoken
+    MechKrieger Darius (Pilot 3, SchЃtze 2), Koshi
+
+ProtoMech-Bin„rstern, Alpha-Stern
+    Strahl 1 (SchЃtze 3), 2 Harpies, Gorgon, 2 Minotaurs
+    Strahl 2 (SchЃtze 3), 2 Centaurs, Roc, 2 Gorgons
+    Strahl 3 (SchЃtze 2), 5 Rocs
+    Strahl 4 (SchЃtze 4), 2 Hydras, 2 Rocs, Gorgon
+    Strahl 5 (SchЃtze 3), 3 Sirens, 2 Satyrs
+
+Aufstellung
+    Der Angreifer stellt zuerst auf, wobei seine Einheiten das Szenario
+in einer Entfernung von maximal 10 Hexen vom ”stlichen Kartenrand
+beginnen. Eine frei w„hlbare Anzahl von ProtoMechs darf dabei vor
+Spielbeginn nach den Regeln fЃr Versteckte Einheiten (BRW, S. 88) in
+Stellung gebracht werden.
+
+VERTEIDIGER
+    Verteidiger ist die 2. Kompanie, 2. Bataillon der 1. Ritter der
+Inneren Sph„re
+
+Alpha-Lanze
+    Kapitan Dame Annalise Proctor (Pilot 3, SchЃtze 2), P1B Perseus
+    Oberleutenient Sir Charles Murray (Pilot 3, SchЃtze 2),
+        ALB-3U Albatross
+    Sir Harry Bertram (Pilot 4, SchЃtze 2), WVR-7M Wolverine
+    Dame Lydia Chachor (Pilot 3, SchЃtze 2), MON-66 Mongoose
+
+Bravo-Lanze
+    Oberleutenient Sir Carl Ostenson (Pilot 2, SchЃtze 3), AWS-9M Awesome
+    Sir John Lorek (Pilot 4, SchЃtze 2), ALB-3U Albatross
+    Dame Marcie Kane (Pilot 2, SchЃtze 2), FS9-OB Firestarter
+    Sir Ralph Murdock (Pilot 3, SchЃtze 2), HER-5S Hermes II
+
+Charlie-Lanze
+    Oberleutenient Dame Donna Carr (Pilot 3, SchЃtze 2), MAD-5M Marauder
+    Sir Robert Holmes (Pilot 4, SchЃtze 3), GLT-5M Guillotine
+    Sir Austin Boyle, (Pilot 3, SchЃtze 3), BJ2-OC Blackjack
+    Sir Jarvis Muto (Pilot 3, SchЃtze 3), THE-N Thorn
+
+Aufstellung
+    Die Ritter der Inneren Sph„re kommen in der Bewegungsphase der 1.
+Runde Ѓber den westlichen Kartenrand ins Spiel.
+
+
+SIEGESBEDINGUNGEN
+    Das Szenario ist beendet, wenn eine Partei entweder zerst”rt oder zum
+RЃckzug gezwungen wurde - oder aber, sobald der letzt verbliebene SBVS-
+Mech die Karte Ѓber den ”stlichen Rand verlassen hat. Sobald eine dieser
+Bedingungen erfЃllt wurde, werden die Siegespunkte, die von den
+Nebelpardern durch die von ihnen verursachten Sch„den gewonnen wurden,
+zusammengez„hlt und mit der Tabelle "Ausmaб des Sieges" ausgewertet.
+
+Aktion                                    Siegespunkte
+Pro zerst”rtem Innere Sph„re-Mech                 10
+Pro zum RЃckzug gezwungenem Innere Sph„re-Mech        6
+
+                    Ausmaб des Sieges
+
+    Gesamtpunktzahl        Ergebnis
+    100 oder mehr         љberw„ltigender Sieg der Clans
+    86 bis 99            Eindeutiger Sieg der Clans
+    75 bis 85            Knapper Sieg der Clans
+    60 bis 74            Unentschieden
+    45 bis 59            Knapper Sieg der Inneren Sph„re
+    21 bis 44            Eindeutiger Sieg der Inneren Sph„re
+    20 oder weniger        љberw„ltigender Sieg der Inneren Sph„re
+
+
+
+SONDERREGELN
+    FЃr dieses Szenario gelten die folgenden Sonderregeln.
+
+Erzwungener RЃckzug
+    Alle Einheiten, die aufgrund erlittener Sch„den kampfunf„hig werden
+(siehe unten), mЃssen einen erzwungenen RЃckzug antreten. Zu diesem Zweck
+muб eine solche Einheit so rasch wie m”glich Ѓber einen bestimmten Rand
+der Karte das Spiel verlassen. Eine mit MASC ausgestattete Einheit ist
+nicht automatisch gezwungen, ihr MASC auch fЃr einen erzwungen RЃckzug
+einzusetzen.
+In diesem Szenario mЃssen sich kampfunf„hige Einheiten der SBVS Ѓber den
+westlichen Kartenrand zurЃckziehen, w„hrend Einheiten der Nebelparder das
+Spiel bei einem erzwungen RЃckzug Ѓber den ”stlichen Kartenrand verlassen
+mЃssen.
+Einheiten, die gegenw„rtig einen erzwungenen RЃckzug durchfЃhren, dЃrfen
+w„hrenddessen keine Nahkampfangriffe gegen feindliche Einheiten ausfЃhren.
+Innere Sph„re-Einheiten dЃrfen jedoch Schuбwaffenangriffe auf feindliche
+Einheiten ausfЃhren, die sich im frontalen Schuбfeld ihrer Waffen und
+zugleich zwischen der sich zurЃckziehenden Einheit und dem von ihr
+angestrebten Kartenrand befinden. Clan-Einheiten, die sich gerade auf
+einen erzwungenen RЃckzug befinden, dЃrfen nur dann schieбen, wenn sie
+auch selbst beschossen werden und unterliegen dabei denselben
+Einschr„nkungen wie Einheiten aus der Inneren Sph„re. Einheiten, die sich
+auf einem erzwungenen RЃckzug befinden, dЃrfen keine Torsodrehungen
+ausfЃhren.
+In Bezug auf einen erzwungenen RЃckzug definiert sich der Begriff
+"kampfunf„hig" wie folgt:
+    - Ein BattleMech oder OmniMech gilt als kampfunf„hig, sobald eine
+seiner Torsoseiten zerst”rt wurde, er 2 Reaktor-Treffer oder 1 Gyroskop-
+Treffer erlitten hat, s„mtliche Waffen verloren hat oder sein Pilot 4 oder
+mehr Verwundungen erlitten hat.
+    - Ein Mech, der seine gesamte Bewaffnung verloren hat und sich
+auбerdem nicht mehr bewegen kann, wird als zerst”rt betrachtet. (Der Pilot
+eines zerst”rten Mechs kann sich wie Ѓblich mittels seines Schleudersitzes
+retten.)
+    - Eine munitionsabh„ngige Waffe gilt auch dann als zerst”rt, sobald
+sie Ѓber keinerlei Munition me

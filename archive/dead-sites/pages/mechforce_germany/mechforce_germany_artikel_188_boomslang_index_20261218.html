@@ -1,0 +1,782 @@
+<!doctype html>
+<html lang='de'>
+
+<head>
+<meta http-equiv='content-type' content='text/html; charset=iso-8859-1'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='robots' content='INDEX,FOLLOW'>
+<meta name='page-type' content='MechForce Germany e.V.'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='keywords' content='BattleTech,MechForce,Deutschland,Wargaming,BattleMechs,'>
+<meta name='description' content='Die Homepage des BattleTech Verein MechForce Germany e.V.'>
+<meta name='author' content='Markus Kerlin'>
+<link rel='SHORTCUT ICON' href='img/favicon.ico'>
+<link rel='apple-touch-icon' href='img/apple-touch-icon.png'>
+<link rel='shortcut icon' href='img/android-icon.png' sizes='192x192'>
+<title>MechForce Mech: Boomslang (2023) - MechForce Germany e.V.</title>
+<style>
+
+*, *:before, *:after {
+-moz-box-sizing: border-box;
+-webkit-box-sizing: border-box;
+box-sizing: border-box;
+}
+
+
+html, body {
+font-family: arial;
+font-size:62.5%;
+line-height:1.5;
+font-weight:normal;
+height:100%;
+}
+
+body {
+font-size:1.6rem;
+margin: 0 auto;color:#4f4f4f;
+}
+
+
+h1, h2, h3, h4, h5 {color:#000;
+font-family: arial;
+font-weight:normal;
+}
+
+h1 {
+font-size:3.2rem;
+line-height: 3.5rem;
+margin-top: 0rem;
+margin-bottom: 4.5rem;
+letter-spacing:.0rem;
+}
+
+h2 {
+font-size:2.5rem;
+line-height: 3rem;
+margin-top: 1rem;
+margin-bottom: 4.5rem;
+letter-spacing:0rem;
+}
+
+h3 {
+font-size:1.9rem;
+line-height: 2.3rem;
+margin-top: 1rem;
+margin-bottom:2.5rem;
+letter-spacing:0rem;
+}
+
+
+a {background-color:transparent;
+color:#3f3f3f;
+text-decoration: underline;
+}
+
+a:hover  {color:#3f3f3f;
+background-color:transparent;
+text-decoration:none;
+}
+
+
+
+pre {white-space:pre-wrap;position:relative;
+font-size:1.5rem;
+padding:0rem 1rem 2rem 1rem;
+color:#000;
+background:#EAECFF;
+font-family: arial;
+margin:0 auto;
+margin-bottom:2rem;
+text-align:center;
+border:dashed 0.1rem black;
+}
+
+
+pre .extra {display:inline-block;position:absolute;left:-1.5rem;top:1.5rem;font-size:1.8rem;
+color:#fff;font-weight:bold;background:#525054;padding:0 .5rem;
+transform:rotate(-45deg);
+}
+
+
+#back {
+margin:0 auto;
+width:100%;
+padding:0rem 0;
+background:#000;
+}
+
+#haupt {box-shadow:0rem 0rem .2rem #4F4F4F;
+border: solid 1rem #fff;
+margin:0 auto;
+width:100%;
+padding:0rem;
+}
+
+img {max-width: 100%;display:block;
+margin:0 auto;
+height: auto;
+font-family: arial;
+}
+
+.box {display:inline-block;
+width:100%;
+padding:.2rem;
+text-align:left;vertical-align:top;
+margin:0rem -.22rem 0rem -.22rem ;/* ausgleich ( minus-margin) fÃ¼r INLINE-BLOCK-WHITESPACE-BUG*/
+}
+
+.bilder .box-1_of_1 ,
+.bilder .box-1_of_2 ,
+.bilder .box-1_of_3,
+.bilder .box-1_of_4,
+.bilder .box-1_of_5 {width:100%; }
+
+.rechts {
+float: right;
+}
+
+.kopf-main {
+padding:0;
+margin:0 auto;
+}
+
+.kopf {display:table;
+width:100%;
+background:#fff;/* IE9*/
+margin: 0 auto;
+padding:0;
+}
+
+.kopfbox-1a  {
+padding:1rem ;
+display:block;
+text-align:center;
+}
+
+.kopfbox-1b  {
+display:block;text-align:center;
+padding:1rem;
+}
+
+.name {display:block;
+font-family: arial;
+font-size:2.6rem;
+line-height:2.8rem;
+
+letter-spacing:0.2rem;
+color:#000;
+}
+
+
+.kopf .icon-liste i {
+font-size:1.5rem;
+line-height:1.5rem;
+height:1.5rem;
+width:1.5rem;
+color:#66827E;
+margin:.2rem;
+}
+
+.kopf .icon-liste ul {
+padding:0;
+margin:0;
+}
+
+.kopf .icon-liste li {display:inline;
+padding:0;
+margin:.5rem
+}
+
+.logo-main {
+padding:0;
+margin:0 auto;
+background-image:url(img/bannermobile.jpg);
+background-position: 50% 50%;
+background-repeat:no-repeat;
+/* background-size:cover; */
+background-position: center;
+aspect-ratio: 1000 / 250;
+background-color: white;
+}
+
+.logo {display:table;width:100%;
+margin: 0 auto;
+padding:0;
+}
+
+.logobox-1a  {
+padding:2rem ;
+display:none;text-align:center;
+}
+
+.logobox-1b  {min-height:32rem;
+padding:1rem 1rem 1rem 1rem;
+display:block;text-align:right;
+}
+
+.seitentitel { background:black;color:white;display:inline-block;
+padding:.5rem 1rem .5rem .6rem;
+margin-bottom:1rem;
+}
+
+
+.content-main {width:100%;
+padding: 0;
+margin:0;
+}
+
+.content {display:table;width:100%;
+background:#fff;
+margin: 0 auto;
+padding:0;
+}
+
+.contentbox-1a {display:inline-block;text-align:left;
+background:#f7f7f7;/* IE9 */
+background:linear-gradient( #f9f9f9 10%, #fff 30%  ,#fff , #fff 70%,  #f9f9f9 100%);
+padding:4rem 2rem ;
+}
+
+.contentbox-1b  {display:inline-block;text-align:left;
+background:white;
+padding:4rem 2rem ;
+}
+
+.fotostrecke  {font-size:1.4rem;
+display: block;text-align:center;
+margin:1rem 0;
+padding:0rem 0rem ;
+}
+
+
+.menu2 ,
+.menu2  ul,
+.menu2  li {
+margin: 0;
+padding: 0;
+border: 0;
+}
+
+.menu2  {width:100%; }
+
+.menu2 ul { display:block;
+text-align:left;padding-left:2.2rem;
+}
+
+.menu2 li {
+width:100%;
+list-style-type: square;
+}
+
+.menu2 a {
+display : inline;
+width : 100%;
+text-align:left;
+color:#000;
+text-decoration: none;
+padding:.2rem;
+}
+
+.menu2 a:hover {
+color:#000;
+text-shadow:none;
+text-decoration: underline;
+}
+
+
+
+.fusstop-main {display:table;width:100%;
+padding:0;
+margin:0 auto;
+color:#fff;
+font-size:1.5rem;
+line-height:1.7rem;
+}
+
+.fusstop {display:table;width:100%;
+background:#4f4343;
+margin: 0 auto;
+padding:0 ;
+background-image:url(../img/bg.jpg);
+background-position:50% 50%;
+background-repeat:no-repeat;
+background-size:cover;
+}
+
+.fusstopbox-1a  {display:block;
+background:rgba(23, 12, 18, 0.57);
+text-align:center;
+padding:3rem 1rem ;
+}
+
+.fusstopbox-1b  {
+display:none;
+text-align:center;
+padding:3rem 1rem;
+}
+
+
+
+.fusstopbox-1a .icon-liste ul {
+padding:0rem;
+margin:0;
+}
+
+.fusstopbox-1a .icon-liste li {list-style:none;
+padding:0rem;
+margin:0;
+}
+
+.fusstopbox-1a .icon-liste i {
+width:3rem;
+line-height:2.4rem;
+color:#fff;
+text-shadow: 0 -1px 1px #104B10, 0 1px 1px #104B10;
+}
+
+.fusstopbox-1a .icon-liste a {
+width:3rem;
+line-height:4rem;
+color:#fff;
+text-shadow: 0 -1px 1px #104B10, 0 1px 1px #104B10;
+}
+
+
+.fuss-main {color:#000;background:#fff;/* IE9*/
+background:linear-gradient(to bottom , #fff, #efefef, #fff );
+margin:0 auto;
+}
+
+.fuss {display:table;width:100%;
+margin: 0rem auto;
+padding: 0rem;
+}
+
+.fuss-main a {
+text-decoration:none;
+}
+
+.fussbox-1a  {display:block;
+padding:4rem .5rem 0rem .5rem ;
+}
+
+.fussbox-1b  {display:block;
+text-align:center;
+padding:0rem .5rem 4rem .5rem ;
+}
+
+.fussname {display:block;
+font-family: arial;
+text-align:center;
+padding:.5rem;
+font-size:1.2rem;
+line-height:1.5rem;
+letter-spacing:0.1rem;
+color:#000;
+}
+
+
+@media (min-width: 360px) {
+
+
+}
+
+@media (min-width: 480px) {
+
+}
+
+
+@media (min-width: 580px) {
+
+html {font-size:70%;}
+
+#back { padding:2rem 2rem; }
+
+}
+
+
+@media (min-width: 640px) {
+
+.kopf {height:10rem; }
+
+.kopfbox-1a  {width:65%;
+display:table-cell;vertical-align:bottom;
+}
+
+.kopfbox-1b  {background:rgba(23, 12, 18, 0.57);;
+width:35%;
+display:table-cell;vertical-align:bottom;
+}
+
+.bilder .box-1_of_2  {width: 50%; }
+.bilder .box-1_of_3  {width: 33.33%;  }
+.bilder .box-1_of_4  {width: 50%; }
+
+}
+
+
+@media (min-width: 760px) {
+
+.kopfbox-1a  {text-align:right; }
+
+.seitentitel { display:none }
+
+.logo { height:30rem; }
+
+.logobox-1a  {width:65%;
+display:table-cell;vertical-align:middle; }
+
+.logobox-1b  {width:35%;
+display:table-cell;vertical-align:middle;
+background:rgba(23, 12, 18, 0.6); }
+
+.contentbox-1a  {width:65%;padding:4rem 1rem 4rem 3rem ;
+display:table-cell;vertical-align:top; }
+
+.contentbox-1b  {width:35%;padding:3rem 1rem 2rem 2rem ;
+display:table-cell;vertical-align:top;
+font-size:1.3rem; }
+
+.contentbox-1b h3 {
+font-size:1.6rem;
+line-height: 1.9rem; }
+
+.fusstopbox-1a  {width:65%;
+display:table-cell;vertical-align:middle; }
+
+.fusstopbox-1b  {width:35%;
+display:table-cell;vertical-align:middle; }
+
+.fusstop {height:20rem; }
+
+.logo-main { background-image:url(img/banner.jpg); }
+}
+
+
+@media (min-width: 960px) {
+
+html {font-size:80%; }
+
+.kopfbox-1a , .logobox-1a , .contentbox-1a,.fusstopbox-1a  {width:70%; }
+.kopfbox-1b , .logobox-1b , .contentbox-1b,.fusstopbox-1b  {width:30%; }
+
+}
+
+
+
+@media (min-width: 1280px) {
+
+#haupt {width:90%; }
+
+}
+
+
+@media (min-width: 1400px) {
+
+#haupt {width:85%; }
+
+.bilder .box-1_of_4  {width: 25%; }
+
+}
+
+
+@media (min-width: 1650px) {
+
+#haupt {width:1600px; }
+
+}
+
+
+#menu1 {width :100%;
+margin:0;
+background:rgba(23, 12, 18, 0.9);
+}
+
+#menu1 ul {display:inline-block;
+text-align:center;
+margin:0;
+padding:0;width:100%
+}
+
+#menu1 li {list-style-type : none;
+margin:0rem;
+padding:0 0rem 0 0;
+}
+
+#menu1 li a {display:block;
+text-align:left;
+text-decoration : none;
+font-size:1.4rem;
+letter-spacing:.1rem;
+padding:.4rem 1rem .4rem 1rem ;
+margin: 0;
+color:#fff  ;
+}
+
+#menu1 li a:hover {
+color:#fff;text-decoration:underline;
+}
+
+#menu1   a  {
+color:#fff;
+text-decoration:underline;
+}
+
+#menu1   #aktuell a:after {display:inline-block;
+font-family: arial;
+font-weight: 900;
+color:#FFFFFF;
+padding-left:1rem;
+content: "\25C0";
+}
+
+
+label {display:inline-block;
+color:#fff;
+background:#A42629;
+cursor:pointer;
+padding:.5rem 1rem .5rem .6rem;
+margin-bottom:1rem;
+}
+
+#menu1 {visibility:hidden;
+transition:all 2s;opacity:0;
+}
+
+input[type=checkbox]{
+display: none;
+}
+
+input[type=checkbox]:checked ~ #menu1  {
+visibility:visible;opacity:1
+}
+
+
+@media (min-width: 480px) {
+
+#menu1 li a {width:30rem; }
+
+}
+
+@media (min-width: 760px) {
+
+#menu1  {background:transparent; }
+
+#menu1 li a {width:100%; }
+
+
+label {display: none; }
+
+#menu1 {visibility:visible;opacity:1; }
+
+
+}
+
+.rimg {
+        float: right;
+        border: 1px solid #cccccc;
+        padding:3px;
+        margin:10px;
+  	text-align: center;
+        background-color:#FFFFFF;
+}
+
+.limg {
+        float: left;
+        border: 1px solid #cccccc;
+        padding:3px;
+        margin:10px;
+  	text-align: center;
+        background-color:#FFFFFF;
+}
+
+.hovereffekt:hover {
+  border-color: black;
+  border: 1px;
+  border-style: outset;
+}
+
+.formfehler {
+  color: red;
+}
+
+
+</style>
+
+</head>
+<body id='top'>
+<a name='oben'></a>
+
+<div id='back'><div id='haupt'>
+<div class='logo-main'>
+<div class='logo'><div class='logobox-1a'>&nbsp;</div><div class='logobox-1b'>
+<input type='checkbox' id='checkbox_toggle'><span class='seitentitel'>Der Verein</span><label for='checkbox_toggle'>&#9776 Men&uuml;</label>
+<div id='menu1'><ul>
+<li><a  href='index.php'>Aktuelles</a></li>
+<li><a  href='artikel.php?id=2'>BattleTech</a></li>
+<li id='aktuell'><a  href='artikel.php?id=3'>Der Verein</a></li>
+<li><a  href='artikel.php?id=4'>Chapter</a></li>
+<li><a  href='artikel.php?id=170'>Chapterliste</a></li>
+<li><a  href='artikel.php?id=171'>Chapterranking</a></li>
+<li><a  href='artikel.php?id=5'>Chapterfight-Protokoll</a></li>
+<li><a  href='artikel.php?id=6'>Downloads</a></li>
+<li><a  href='https://easyverein.com/public/MFGeV/'>Mitgliederlogin</a></li>
+</ul></div>
+</div></div></div>
+<div class='content-main'><div class='content'>
+<div class='contentbox-1a'>
+<div class='rechts'><i><a href='https://www.mechforce.de'>Start</a> &gt;&gt; <a href='artikel.php?id=3'>Der Verein "MechForce Germany e.V."</a>
+ &gt;&gt; <a href='artikel.php?id=188'>MechForce Mech: Boomslang (2023)</a>
+</i></div><br /><br />
+<h1>MechForce Mech: Boomslang (2023)</h1>
+Am 19. Januar 2023 veröffentlicht Markus "Dockfighter" Geiger auf Youtube ein Video von dem Erstellen eines 3D-Modells, dem späteren Boomslang. Auf dieses Video verlinkte er von seinem Facebookaccount aus.<br /><br />
+
+Auf diesen Beitrag reagierte das ehemalige Vorstandsmitglied Thorsten "Elfe" Elfers und nahm Kontakt auf. Aus diesem Kontakt entstand "spontan" der MechForce Mech "Boomslang".<br /><br />
+
+<div class="bilder">
+<div class="box box-1_of_1"><a href="pic/artikel/057.jpg"><img src="pic/artikel/057a.jpg" title="" alt="" border="1" width="350" height="183"></a></div>
+<span class="fotostrecke"><i>3D Modell als Screenshot aus dem Video.</i></span>
+</div><br />
+
+
+<b>Grundlegende Infos grob zusammengefasst</b><br />
+Der Mech wurde von Markus erstellt und im nachhinein von der MechForce in einem Konstrukionswettbewerb (2023) durch einen Record Sheet gewürdigt.<br />
+Hierbei gewann die Variante "Boomslang BOG-1A" als 75 Tonnen ClanMech mit drei Plasmakanonen und zwei mittlere Pulselaser den Wettbewerb.<br /><br />
+
+Im Rahmen der Super Major 2024 erschien zusätzlich neben einem 3D-Druck auch ein Alpha Strike Record Sheet, welches als Paket weitergegeben wurde.<br /><br />
+
+<div class="bilder">
+<div class="box box-1_of_1"><a href="pic/artikel/056.jpg"><img src="pic/artikel/056a.jpg" title="" alt="" border="1" width="350" height="350"></a></div>
+<span class="fotostrecke"><i>Promopaket mit Figur, Flyer und AS Record Sheet.</i></span>
+</div><br />
+
+Neben diesem Modell gibt es auch eine Variante als Zinnmodell in deutlich kleinerer Auflage.<br /><br /><br />
+
+<b>Bilder der Figuren</b><br /><br />
+
+<div class="bilder">
+<div class="box box-1_of_2"><a href="pic/artikel/053.jpg"><img src="pic/artikel/053a.jpg" title="" alt="" border="1" width="350" height="374"></a></div>
+<div class="box box-1_of_2"><a href="pic/artikel/054.jpg"><img src="pic/artikel/054a.jpg" title="" alt="" border="1" width="350" height="344"></a></div>
+</div><br />
+<div class="bilder">
+<div class="box box-1_of_2"><a href="pic/artikel/048.jpg"><img src="pic/artikel/048a.jpg" title="" alt="" border="1" width="350" height="350"></a></div>
+<div class="box box-1_of_2"><a href="pic/artikel/055.jpg"><img src="pic/artikel/055a.jpg" title="" alt="" border="1" width="350" height="263"></a></div>
+</div><br />
+<div class="bilder">
+<div class="box box-1_of_2"><a href="pic/artikel/049.jpg"><img src="pic/artikel/049a.jpg" title="" alt="" border="1" width="350" height="257"></a></div>
+<div class="box box-1_of_2"><a href="pic/artikel/052.jpg"><img src="pic/artikel/052a.jpg" title="" alt="" border="1" width="350" height="162"></a></div>
+</div><br /><br />
+
+
+
+<b>Konstruktionswettbewerb</b><br />
+Am 09.04.2023 wurde ein Konstruktionswettbewerb für einen Record Sheet gestartet. Einsendeschluss war Ende April 2023.<br />
+Alle relevanten Angaben finden sich in der folgenden damals veröffentlichten Grafik.<br /><br />
+
+<div class="bilder">
+<div class="box box-1_of_1"><a href="pic/artikel/050.jpg"><img src="pic/artikel/050a.jpg" title="" alt="" border="1" width="350" height="350"></a></div>
+<span class="fotostrecke"><i>Zu sehen unter anderem ein 3D-Druck und ein Zinnmodell im Vergleich.</i></span>
+</div><br />
+
+Am 01.05.2023 wurde bekannt gegeben, das es rund 30x Einsendungen gab von folgenden Personen: Alex aka Ulghash, Andi aka Drussaxt, Chief, Dark Star, Finnern, Frank S, KaiNer, Max, Memo, Milambar, Musashi, Phobos, Rocky, Tallassia, Thori, Tysker und Womba.<br /><br />
+
+In der Folge wurde eine Vorauswahl durch ein Gremium, in dem unter anderem der Designer Markus teilnahm, getroffen und zu Abstimmung gebracht. Das Ergebnis der Abstimmung sieht man auf folgendem Bild:<br /><br />
+
+<div class="bilder">
+<div class="box box-1_of_1"><a href="pic/artikel/051.jpg"><img src="pic/artikel/051a.jpg" title="" alt="" border="1" width="350" height="128"></a></div>
+<span class="fotostrecke"><i>Deutlicher Sieger wurde der BOG-1A von Tysker.</i></span>
+</div><br /><br />
+
+
+<b>Record Sheets</b><br />
+Kurz darauf wurde ein erster Record Sheet veröffentlicht (siehe das folgende Bild).<br /><br />
+<div class="bilder">
+<div class="box box-1_of_1"><a href="pic/artikel/058.png"><img src="pic/artikel/058a.png" title="" alt="" border="1" width="350" height="457"></a></div>
+<span class="fotostrecke"><i>Als PDF unten die aktuellste Version runterladbar.</i></span>
+</div><br />
+
+Für das Promopaket bei den Super Major 2024 erschien eine gedruckte Karte für Alpha Strike. Ersteller war Mike Wilke.<br />
+<div class="bilder">
+<div class="box box-1_of_1"><a href="pic/artikel/059.jpg"><img src="pic/artikel/059a.jpg" title="" alt="" border="1" width="350" height="230"></a></div>
+<span class="fotostrecke"><i>Vorderseite mit den Daten.<br />Auch hier unten bei Downloads als PDF zum ausdrucken.</i></span>
+</div><br />
+<div class="bilder">
+<div class="box box-1_of_1"><a href="pic/artikel/060.jpg"><img src="pic/artikel/060a.jpg" title="" alt="" border="1" width="350" height="535"></a></div>
+<span class="fotostrecke"><i>Rückseite mit kurze Info zum Boomslang und zum Promopaket.</i></span>
+</div><br />
+
+<br /><br />
+
+
+<b>3D-Druck Modell</b><br />
+Für die Super Major wurde damals 500x Modelle durch Imprintium produziert. Leider hat sich herausgestellt, das die 3D-Figur sehr empfindlich in der Handhabung und beim Transport war.<br /><br />
+Sehr viele wurde im Rahmen der Promopakete verteilt. Die restlichen, zumeist defekten, Figuren wurden 2024 entsorgt.<br /><br /><br />
+
+
+<b>Noch kein Technical Readout</b><br /><br />
+Leider fehlt dem Boomslang noch die wesentlichen Aspekte eines Technical Readout wie zb. eine Hintergrundgeschichte, die Auflistung, usw..<br /><br />
+
+Der AK Chapter und Ranking sieht diesbezüglich einen Missstand, welcher in der Zukunft (2027) beseitigt werden muss. Wer sich daran beteiligen mag, kann sich gerne an den AK Chapter und Ranking wenden.<br /><br /><br />
+
+
+<b>Downloads</b><br />
+<ul>
+<li><a href="pic/downloads/MechForceMech_Boomslang.pdf">Boomslang als PDF</a></li>
+<li><a href="pic/downloads/MechForceMech_Boomslang_RS.pdf">CBT Record Sheet des Boomslang als PDF</a></li>
+<li><a href="pic/downloads/MechForceMech_Boomslang_RS_AS.pdf">AS Record Sheet des Boomslang als PDF</a></li>
+</ul><br />
+
+
+<b>Links</b><br />
+<ul>
+<li><a href="https://3dartlab.de/">https://3dartlab.de/</a></li>
+<li><a href="https://www.youtube.com/watch?v=-_Ux6DHzo3U">https://www.youtube.com/watch?v=-_Ux6DHzo3U</a> - Youtube Video </li>
+</ul><br />
+
+<br /><br /><center><i>Ersterstellung am 13.10.2026. Letztes Update am 22.10.2026.</i></center><br /><hr />
+<div class='rechts'><br /><br /><a href='#oben'>Zum Anfang</a></div>
+</div>
+<div class='contentbox-1b'>
+<center><b>[ <a href='artikel.php?id=3#mitgliedwerden'>Werde Mitglied der MechForce!</a> ]</b></center><br />
+<b>Veranstaltungen:</b><br />
+<a href='index.php?event=36'>08.01.27: Szenario 2027</a><br />
+<a href='index.php?event=37'>09.01.27: Weltenwanderer Con</a><br />
+<a href='index.php?event=38'>09.01.27: Grave Digger Con 10</a><br />
+- <a href='index.php?alleevents=ja'><i>alle Events in einer Liste</i></a> - <br /><br />
+<b>Die letzten Nachrichten:</b><br />
+<a href='index.php?id=22'>16.12.26: JahresMech 2026 - Letzte Chance</a><br />
+<a href='index.php?id=21'>02.10.26: Die Geschichte des Golem (Aufruf)</a><br />
+<a href='index.php?id=20'>24.09.26: Umfrageauswertung</a><br />
+<br />
+<b>Die neuesten Artikel:</b><br />
+<a href='artikel.php?id=189'>22.10.26: 2027 JahresMech "Archangel"</a><br />
+<a href='artikel.php?id=188'>13.10.26: MechForce Mech: Boomslang (2023)</a><br />
+<a href='artikel.php?id=187'>13.10.26: 2025 Messe Essen Promofigur "Deimos"</a><br />
+<br />
+<br /><div class='bilder'>
+<div class='box box-1_of_3'><a href='https://discord.gg/48gSzTT7xX'><img src='img/discord.gif' alt='MechForce Germany auf Discord' title='MechForce Germany auf Discord' border='0' width='50' height='50'></a></div>
+<div class='box box-1_of_3'><a href='https://www.facebook.com/mechforce.germany/'><img src='img/facebook.gif' alt='MechForce Germany auf Facebook' title='MechForce Germany auf Facebook' border='0' width='50' height='50'></a></div>
+<div class='box box-1_of_3'><a href='https://www.instagram.com/mechforce_germany/'><img src='img/instagram.png' alt='MechForce Germany auf Instagram' title='MechForce Germany auf Instagram' border='0' width='50' height='50'></a></div>
+</div>
+<br /><br /><b>Partner der MechForce:</b><br /><div class='bilder'>
+<div class='box box-1_of_1'><a href='https://scifi-trader.net/'><img src='img/partner_04.jpg' alt='Scifi-Trader | Der Battletech Shop Nummer 1' title='Scifi-Trader | Der Battletech Shop Nummer 1' border='0' width='159' height='111'></a></div>
+<div class='box box-1_of_1'><a href='https://imprintium.de/de/'><img src='img/partner_01.jpg' alt='Imprintium - Inh. Thorsten Zwarg' title='Imprintium - Inh. Thorsten Zwarg' border='0' width='159' height='32'></a></div>
+<div class='box box-1_of_1'><a href='https://www.instagram.com/painted_troll_/reels/'><img src='img/partner_02.jpg' alt='Painted Troll' title='Painted Troll' border='0' width='159' height='159'></a></div>
+<div class='box box-1_of_1'><a href='https://www.benad3d.de/'><img src='img/partner_05.jpg' alt='BenAD 3D' title='BenAD 3D' border='0' width='159' height='111'></a></div>
+<div class='box box-1_of_1'><a href='https://www.catalystgamelabs.com/'><img src='img/partner_03.jpg' alt='Catalyst Game Labs' title='Catalyst Game Labs' border='0' width='159' height='93'></a></div>
+</div>
+</div>
+</div></div>
+<div class='fusstop-main'>
+<div style='display:table;width:100%;background:#4f4343;margin: 0 auto;padding:0 ;background-image:url(img/banner.jpg);background-position:50% 50%;background-repeat:no-repeat;background-size:cover;'>
+<div class='fusstopbox-1a'><div class='icon-liste'>
+<ul>
+<li>&copy; seit 1997 MechForce Germany e.V.</li>
+<li><a href='artikel.php?id=1'>Impressum</a></li>
+</ul>
+</div></div>
+<div class='fusstopbox-1b'>&nbsp;</div>
+</div></div>
+</div></div>
+</body>
+</html>

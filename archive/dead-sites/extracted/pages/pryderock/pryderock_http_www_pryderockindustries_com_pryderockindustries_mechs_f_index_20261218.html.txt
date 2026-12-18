@@ -1,0 +1,226 @@
+SOURCE: http://www.pryderockindustries.com/pryderockindustries/mechs/flashman_fls_pr1.html
+WAYBACK CAPTURE: 20040919123622
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_pryderockindustries_mechs_f_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/pryderockindustries/mechs/flashman_fls_pr1.html
+
+BattleMech Technical Readout
+Type/Model: |
+Flashman FLS PR1 |
+Tech: |
+Mixed Tech / 3061 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 3, Modified design |
+|
+|
+Mass: |
+75 tons |
+Chassis: |
+FLS/HV PR1 Standard (IS) |
+Power Plant: |
+375 General Motors XL Fusion (IS) |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+None |
+Jump Capacity:    |
+0 meters |
+Armor Type: |
+Rock Hard Mark 1 Standard |
+Armament:
+3 Selitex Radionic Large Lasers (IS)
+5 Farstar-C ER Medium Lasers (C)
+1 Buzzsaw Anti-Missile System (IS)
+1 Zippo Mark X Flamer (IS)
+Manufacturer:    Pryde Rock Industries
+Communications System:    Rock Talk 10
+Targeting & Tracking System: Rock Trac 10
+Overview:
+Shown to observers mere days after the first Viking came off the line in May of 3061, this 'Mech is very similar to all earlier Flashmans. The Eleventh 'Mech of the Dirty Dozen, it is the last refit job of this first batch that PRI is planning. Everything the engineers learned in these massive rebuilding campaigns then went into trying to figure out how to make the Serra-Pryde PR3 class 'Mech a reality.
+Capabilities:
+The only true difference between this version of the Flashman and her earlier cousins is the removal of her old Ichiba 3000 laser arrays in favor of the new FarStar-C laser systems. This gives the Flashman increased range and damage profiles, but unfortunately results in heat going through the roof when the FarStars are fired in tandem with the Selitex large lasers.
+Most pilots tend to fire the FarStars because they generate less heat for the damage they do and have the same reach as the larger lasers, but this tends to make the techs rather annoyed since it is harder to maintain those special lasers. So many pilots who wish to stay in their techs good graces at least TRY to live on the Selitex's slightly better punch-through capability. Unless they are in a real bind and need all the firepower they can manage.
+Deployment
+Like most Comstar production, Flashmen are sent to the Republic and to the ComGuard, though information trails suggest that the prototype served in a Terra's Pryde company flying Star League colors in the Lyran Alliance as peace keepers before a very nasty battle broke out. Information has become very sketchy about this unit since the end of the Civil War, but we believe it returned to Pryde Rock.
+Type/Model: |
+Flashman FLS PR1 |
+Mass: |
+75 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+114 pts Standard (IS) |
+0 |
+7.50 |
+Engine: |
+375 XL |
+12 |
+19.50 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+15 Double (IS) [30] |
+0 |
+5.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors:
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA, R: Sh+UA+LA |
+14 |
+.00 |
+Armor Factor: |
+(IS) |
+0 |
+13.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+23 |
+25 |
+|
+Center Torso (Rear): |
+|
+16 |
+|
+L/R Side Torso: |
+16 |
+22/22 |
+|
+L/R Side Torso (Rear): |
+|
+10/10 |
+|
+L/R Arm: |
+12 |
+24/24 |
+|
+L/R Leg: |
+16 |
+27/27 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Large Laser (IS) |
+RA |
+8 |
+|
+2 |
+5.00 |
+1 ER Medium Laser (C) |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 Large Laser (IS) |
+LA |
+8 |
+|
+2 |
+5.00 |
+1 ER Medium Laser (C) |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser (C) |
+RT |
+5 |
+|
+1 |
+1.00 |
+1 Anti-Missile System (IS) |
+RT |
+1 |
+12 |
+2 |
+1.50 |
+(Ammo Loc: 1 RT)
+1 ER Medium Laser (C) |
+LT |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser (C) |
+LT(R) |
+5 |
+|
+1 |
+1.00 |
+1 Large Laser (IS) |
+CT |
+8 |
+|
+2 |
+5.00 |
+1 Flamer (IS) |
+HD |
+3 |
+|
+1 |
+1.00 |
+TOTALS: |
+|
+53 |
+|
+49 |
+75.00 |
+Crits & Tons Left: |
+|
+|
+|
+29 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+18,181,625 C-Bills |
+Battle Value: |
+1,617 |
+Cost per BV: |
+11,244.05 |
+Weapon Value: |
+2,490 / 2,490 (Ratio = 1.54 / 1.54) |
+Damage Factors:    |
+SRDmg = 34; MRDmg = 20; LRDmg = 2 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 5/3 |
+|
+Damage PB/M/L: 5/3/-,    Overheat: 2 |
+|
+Class: MH,    Point Value: 16 |

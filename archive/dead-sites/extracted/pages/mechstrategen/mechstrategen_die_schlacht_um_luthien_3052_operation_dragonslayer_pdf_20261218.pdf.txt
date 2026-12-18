@@ -1,0 +1,689 @@
+SOURCE: https://mechstrategen.de/wp-content/uploads/2025/12/die-schlacht-um-luthien-3052-operation-dragonslayer.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/mechstrategen/mechstrategen_die_schlacht_um_luthien_3052_operation_dragonslayer_pdf_20261218.pdf
+TITLE: Die Schlacht um Luthien (3052) - Operation Dragonslayer (MechStrategen)
+
+Die Schlacht um
+Luthien (3052)
+
+                                                 O Oppeerraattiioonn D Drraaggoonnssllaayyeerr
+                                 EEiinn SSzzeennaarriiooppaakkeett zzuum m N Naacchhssppiieelleenn
+
+    S�ren Spieckermann / Mechstrategen.de
+
+
+Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+Inhaltsverzeichnis
+
+Was sind Mechstrategen-Szenarien?               2
+Einleitung                                      4
+Geschichte                                      4
+Szenario�bersicht                               9
+Generelle Hinweise zu den Missionen             9
+Mission 1: Landung auf den Tairakana-Ebenen  11
+Mission 2: Verteidigung von Shaidan Basin    13
+Mission 3: Kampf um die Waseda Hills         15
+Mission 4: Letzter Kampf im Kado-guchi
+Valley                                       19
+Siegbedingung                                21
+Nachwor t                                    21
+Erg�nzungen und weiterf�hrende
+Infor mationen                               22
+
+            Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                                               Seite 1
+
+
+      Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+Was sind Mechstrategen-Szenarien?
+
+Szenarien von Mechstrategen.de sind thematisch verbundene Missionen, die gemeinsam eine
+historische oder erz�hlerische Episode aus dem BattleTech-Universum abbilden. Jede Missionsreihe
+basiert auf realen oder �berlieferten Kon ikten, Schlachten und Ereignissen der Inneren Sph�re oder der
+Clans, und erm�glicht es Spielgruppen, diese legend�ren Momente auf dem Spieltisch nachzuerleben.
+
+Ein Szenario-Paket besteht dabei aus mehreren, inhaltlich zusammenh�ngenden Missionen, die in einer
+festen Reihenfolge gespielt werden. Jede Mission ist eigenst�ndig gestaltet - mit klar de nierten
+Zielen, Aufstellungsregeln, Siegbedingungen und Empfehlungen f�r die Gestaltung des Spielfelds. Die
+Ergebnisse einzelner Missionen haben keine direkten Auswirkungen auf die darauffolgenden Missionen.
+Damit bleibt jede Partie in sich abgeschlossen, w�hrend die Reihe als Ganzes eine zusammenh�ngende
+Geschichte erz�hlt. So entsteht ein ie�endes Spielerlebnis, das erz�hlerische Tiefe mit taktischer
+Vielfalt verbindet.
+
+Szenarien vs. Kampagnen
+
+Im Gegensatz dazu stehen die Kampagnen von Mechstrategen. W�hrend Szenarien eine festgelegte
+Abfolge ohne Wechselwirkungen bieten, sind Kampagnen offene Spielsysteme: Die Reihenfolge der
+Missionen ist dort durch Ereignisse im Spielverlauf bestimmt. Der Ausgang einer Mission hat direkte
+Auswirkungen auf die n�chste - beispielsweise auf verf�gbare Ressourcen, Einheiten oder strategische
+Optionen.
+
+Kampagnen simulieren damit eine fortlaufende Kriegssituation mit langfristigen Konsequenzen und
+strategischem Tiefgang.
+
+                    Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                                                          Seite 2
+
+
+      Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+Ziel der Mechstrategen-Szenarien
+
+Die Szenarien von Mechstrategen richten sich sowohl an Einsteiger als auch an erfahrene
+Kommandanten, die historische Schlachten des BattleTech-Universums mit Alpha Strike-Regeln
+nachspielen m�chten - sei es im Rahmen eines Clubabends, eines Events oder eines
+Wochenendprojekts.
+Jedes Szenario-Paket bietet: Eine spielbare Nacherz�hlung bekannter Schlachten oder Kon ikte,
+Ausgewogene Missionen mit klaren taktischen Herausforderungen, Eine steigernde Intensit�t von
+Mission zu Mission (z. B. steigende PV oder gr��ere Spielfelder), und Empfehlungen, wie das
+Schlachtfeld thematisch passend gestaltet werden kann.
+So entstehen kompakte, erz�hlerische Mini-Kampagnen, die ohne Verwaltungsaufwand gespielt werden
+k�nnen - ideal f�r alle, die in die Geschichte des 31. Jahrhunderts eintauchen und zugleich schnelle,
+fokussierte Spiele erleben m�chten.
+
+                    Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                                                          Seite 3
+
+
+      Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+Einleitung
+
+Im Jahr 3052 f�llt der Schatten der Clans �ber die Welt Luthien, Hauptstadt des Drakonis-Kombinat. Die
+Clans Smoke Jaguar und Nova Cat landen mit f�nf Galaxien, um das Herz von House Kurita zu
+vernichten.
+Doch Theodore Kurita ruft nicht nur seine besten Regimenter, sondern auch legend�re S�ldnereinheiten
+wie die Wolf's Dragoons und Kell Hounds zur Verteidigung.
+Diese vier Missionen erlauben es, zentrale Gefechte der Schlacht von Luthien nachzuspielen. Jede
+Mission ist eigenst�ndig spielbar, kann aber auch als fortlaufende Mini-Kampagne genutzt werden.
+
+Geschichte
+
+Die Schlacht um Luthien, die vom 4. bis 6. Januar 3052 stattfand, war eine der gr��ten und
+entscheidendsten Auseinandersetzungen w�hrend der Clan-Invasion. Unter der Clan-Bezeichnung
+Operation DRAGONSLAYER versuchte eine kombinierte Streitmacht aus Clan Smoke Jaguar und Clan
+Nova Cat, die Hauptwelt des Drakonis-Kombinats zu erobern. Der Angriff wurde nicht nur aus
+strategischen Erw�gungen, sondern auch aus Rachegel�sten und dem Neid der Smoke Jaguars auf die
+Erfolge anderer Clans motiviert.
+
+                    Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                                                          Seite 4
+
+
+      Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+Die Verteidigung Luthien, meisterhaft orchestriert von Kanrei Theodore Kurita, war gepr�gt von zwei
+historischen Entwicklungen: erstens der ersten gro�en milit�rischen Kooperation zwischen den
+Erzfeinden Haus Kurita und Haus Davion und zweitens dem entscheidenden Einsatz von Elite-
+S�ldnereinheiten, namentlich Wolf's Dragoons und den Kell Hounds. Ein strategischer Fehler der Clans
+w�hrend des claninternen Bietprozesses um den Planeten, der zu einer massiven Reduzierung ihrer
+Luft- und Raumunterst�tzung f�hrte, verschaffte den Verteidigern einen entscheidenden Vorteil.
+
+                    Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                                                          Seite 5
+
+
+      Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+Die Planung des Angriffs war von interner Clan-Politik gepr�gt:
+
+               Der Bietprozess: Galaxy Commander Dorian Wirth von den Smoke Jaguars trat gegen Khan
+               Severen Leroux von den Nova Cats um das Kommando an. Wirth gewann das Bieten mit einem
+               riskanten Man�ver: Er bot an, Luthien mit nur drei Kampfgalaxien und drei Luft- und Raumclustern
+               zu erobern, verzichtete aber auf jegliche Unterst�tzung durch die JumpShips der Flotte. Dies
+               zwang Leroux, sein eigenes Gebot drastisch zu reduzieren und auf die H�lfte seiner Luft- und
+               Raumj�gerunterst�tzung zu verzichten - ein Schritt, der den Verteidigern einen entscheidenden
+               taktischen Vorteil verschaffen sollte.
+               Strategische Debatte: Khan Leroux bef�rwortete einen chirurgischen Pr�zisionsschlag gegen die
+               Imperial City, um das Kommando der Verteidiger auszuschalten. Dorian Wirth argumentierte
+               dagegen, da dies den Kurita-Truppen erlauben w�rde, ihre Kr�fte zu konzentrieren. Er favorisierte
+               einen Angriff auf breiter Front, um die Verteidiger zu �berdehnen. Der endg�ltige Plan war ein
+               Kompromiss: Der Hauptangriff sollte auf die Hauptstadt zielen, w�hrend simultane Angriffe auf
+               sekund�re Ziele die Verst�rkung der Verteidiger verhindern sollten.
+               Verzicht auf das Batchall: Die Clans verzichteten auf ein formelles Batchall (die traditionelle
+               Herausforderung zum Kampf), mit der Begr�ndung, das Kombinat habe sich auf Wolcott als
+               unehrenhaft erwiesen. Dies beraubte die Clans jedoch wertvoller Informationen �ber die
+               Zusammensetzung und St�rke der verteidigenden Streitkr�fte.
+Die Verteidigungsvorbereitungen Luthien Unter der F�hrung von Kanrei Theodore Kurita bereitete sich
+das Draconis-Kombinat akribisch auf die Verteidigung vor.
+
+                    Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                                                          Seite 6
+
+
+      Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+               Fr�hwarnung: Ende November erhielt Theodore Kurita durch eine Quelle bei ComStar (oder durch
+               gezielte Desinformation der Clans) Kenntnis von dem bevorstehenden Angriff auf Luthien. �
+               Mobilisierung: Kurita berief ein Notfalltreffen der auf Luthien stationierten
+               Regimentskommandeure ein. Es wurde entschieden, keine Truppen von anderen Planeten
+               abzuziehen, um den Druck auf die von den Clans besetzten Welten aufrechtzuerhalten. Luthien
+               sollte sich mit den vorhandenen Kr�ften verteidigen.
+               Historische Allianz: In einem beispiellosen Schritt schickte Theodore Kurita am 27. November
+               3051 eine o zielle Hilfsanfrage an Hanse Davion, den Anf�hrer des verfeindeten Vereinigten
+               Commonwealth.
+               Einsatz von S�ldnern: Nach rei icher �berlegung stimmte Davion zu und bat zwei seiner
+               vertrauensw�rdigsten S�ldnereinheiten - die Wolf's Dragoons unter Jaime Wolf und die Kell
+               Hounds unter Morgan Kell - um Unterst�tzung. Beide Einheiten verlegten umgehend ihre
+               gesamten Streitkr�fte nach Luthien. Zus�tzlich schloss sich Jason Youngblood mit seiner
+               S�ldnereinheit, den Crescent Hawks, an und beendete damit seine pers�nliche Fehde mit dem
+               Haus Kurita.
+Die Schlacht gipfelte in einem �berw�ltigenden Sieg f�r die Innere Sph�re, der eine der wenigen gro�en
+Niederlagen f�r die Clans vor der Schlacht von Tukayyid darstellte. Obwohl der Sieg errungen wurde,
+waren die Verluste auf beiden Seiten extrem hoch. Die erfolgreiche Verteidigung festigte nicht nur die
+Allianz gegen die Clans, sondern f�hrte auch zur Lockerung von Koordinator Takashi Kuritas
+ber�chtigtem "Tod den S�ldnern"-Befehl, was die entscheidende Rolle der S�ldner im �berlebenskampf
+der Inneren Sph�re anerkannte.
+
+                    Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                                                          Seite 7
+
+
+      Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+Ergebnis und Nachwirkungen
+
+Die Schlacht endete mit einem katastrophalen Misserfolg f�r die Clans und einem hart erk�mpften Sieg
+f�r die Innere Sph�re. Das Kado-guchi-Tal war zu einer Todeszone geworden, �bers�t mit Hunderten von
+brennenden 'Mech-Wracks.
+
+Verluste:
+
+               Clans: Die Verluste waren verheerend. Nur 40 % der beiden Nova-Cat-Galaxien waren nach der
+               Schlacht noch einsatzf�hig. Weniger als die H�lfte der Smoke-Jaguar-Krieger kehrte zu ihren
+               DropShips zur�ck.
+               S�ldner: Die S�ldnereinheiten zahlten einen hohen Preis. Wolf's Dragoons wurden von f�nf auf
+               zweieinhalb Regimenter reduziert. Die Kell Hounds verf�gten nur noch �ber etwas mehr als zwei
+               Bataillone. Die Crescent Hawks verloren viele Veteranen.
+               Drakonis-Kombinat: Die sechs Hauptregimenter des Kombinats erlitten ebenfalls Verluste von
+               rund 50 %.
+Politische und strategische Konsequenzen:
+
+               Die Niederlage war ein schwerer Schlag f�r das Prestige der Clans und eine ihrer bedeutendsten
+               Niederlagen vor der Schlacht von Tukayyid.
+               Koordinator Takashi Kurita ehrte Jason Youngblood von den Crescent Hawks pers�nlich mit der
+               Bushido-Klinge und beendete damit ihre lange Feindschaft.
+               Aufgrund der entscheidenden Rolle, die die S�ldner bei der Verteidigung spielten, wurde Takashi
+               Kuritas "Tod den S�ldnern"-Befehl gelockert, was eine neue �ra der Zusammenarbeit einleitete.
+
+                    Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                                                          Seite 8
+
+
+   Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+Szenario�bersicht
+
+Mission Ort          Fokus                   Empfohlene  Empfohlene
+                                             PV          Spielfeldgr��e
+
+1  Tairakana         Landung & Br�ckenkopf   200-250 PV 180�120 cm
+
+   Plains
+
+2  Shaidan Basin     Br�cken & Verteidigung  250-300 PV 180�120 cm
+
+3  Waseda Hills      H�henkampf              300-350 PV 180�120 cm
+
+4  Kado-guchi        R�ckzugsgefecht &       350-400 PV 180�120 cm
+
+   Valley            Entscheidung
+
+Generelle Hinweise zu den Missionen
+
+Aufstellung der Einheiten
+
+Zu Beginn wird ausgew�rfelt, wer zuerst seine Aufstellungszone w�hlen darf. Der Mitspieler hat dann
+
+die gegen�berliegende kurze Kante des Spielfeldes. Ausnahme ist Mission 4, wo der Clan-Spieler seine
+
+Einheiten in der Mitte aufstellt.
+
+Verwendetes Regelset
+
+Gespielt werden kann nach den BattleTech Alpha Strike Quick Rules oder nach den Regeln der
+
+Commander`s Edition
+
+               Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+   Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                                                  Seite 9
+
+
+      Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+Schadensw�rfel
+
+Ich pers�nlich bevorzuge die Methode "MULTIPLE ATTACK ROLLS". Es kann aber auch gerne jede
+andere Form gew�hlt werden.
+
+                    Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                                                         Seite 10
+
+
+      Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+Mission 1: Landung auf den Tairakana-Ebenen
+
+Datum: 4. Januar 3052 22:30 Uhr
+
+Ort: Tairakana Plains, nahe Basin Lake
+
+Typ: Angriff / Br�ckenkopf errichten
+
+Hintergrund
+
+Die ersten DropShips der Clans landen in den Tairakana-Ebenen. Eine Kombination aus Rauch,
+Tr�mmern und Abwehrfeuer macht die Landung gef�hrlich. Die Verteidiger des Drakonis-Kombinats
+versuchen verzweifelt, die Landungszonen zu sprengen, bevor die Clans Fu� fassen k�nnen.
+
+Aufstellung (�ber die kurze Kante des Spielfeldes)
+
+- Empfohlene PV je Seite: 200 - 250 PV
+
+- Angreifer: Clan Smoke Jaguar oder Nova Cat . Aufstellung �ber eine der kurzen Kanten des Spielfelds
+
+- Verteidiger: Drakonis-Kombinat / Kell Hounds Vorhut. Aufstellung �ber die den
+Clans gegen�berliegende kurze Kante des Spielfeldes
+
+- Aufbau: Offenes Gel�nde mit vereinzelten W�ldern, kleinen H�geln und wenigen Geb�uden.
+
+- Spielfeld: 180�120 cm. In der Spielfeldmitte sind zwei Landezonen (Marker mit je 8 Zoll Durchmesser)
+markiert. Landezonen sind offenes Gel�nde (d.h. kein Geb�ude, Wald etc. darf sich in der Landezone
+be nden)
+
+                    Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                                                         Seite 11
+
+
+Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+Missionsziele              Bedingungen                                                  Sieg-
+                                                                                        punkte
+  Ziel                     Jede Seite: Am Ende von Runde 6 mindestens eine              3
+  Br�ckenkopf sichern      Landungszone unter Kontrolle sein
+                                                                                        2
+  Aufkl�rung durchf�hren   Jede Seite: 50 % der feindlichen Einheiten zerst�rt
+                           oder zum R�ckzug gezwungen                                   1
+  Verteidiger: Zerst�rung
+  verhindern               Mind. f�nf eigene Einheit in jeder Runde aktiv auf
+                           dem Spielfeld
+Sonderregeln
+
+- Zeitlimit: 6 Runden.
+
+-Forced withdrawal-Regel: Ein Einheit, welche die gesamte Panzerung und die H�lfte ihrer
+Strukturpunkte verloren hat, muss sich zur�ckziehen. Eine Einheit, die einen erzwungenen R�ckzug
+durchf�hrt, muss sich in Richtung ihrer Heimatgrenze bewegen. Muss jedoch keine Spr�ngen oder
+Sprints aufwenden. Sie kann sich auch r�ckw�rts bewegen, wenn der kontrollierende Spieler dies
+w�nscht.
+
+- Landezonen: Kontrolliert, wenn 2+ befreundete Einheiten innerhalb der Landezone stehen und keine
+Feindeinheiten sich in der Landezone be nden.
+
+- Wettereffekt: Leichter Rauch/Nebel - alle Fernkampfangriffe �ber 24 Zoll erhalten +1
+Treffermodi kator zus�tzlich.
+
+            Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                                              Seite 12
+
+
+      Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+Mission 2: Verteidigung von Shaidan Basin
+
+Datum: 5. Januar 3052 9:00 Uhr
+Ort: Shaidan Basin, westlicher Abschnitt des Shaidan Rivers
+Typ: Defensive / Zerst�rung verhindern
+
+Hintergrund
+
+Die Clan-Sto�truppen r�cken �ber das Shaidan Basin vor, um den Weg zur Imperial City zu �ffnen.
+Zwei wichtige Br�cken �ber den Fluss sind die letzten R�ckzugswege der Drakonis-Kombinats-
+Verteidiger.
+Nur wer sie h�lt - oder zerst�rt - kontrolliert das Schlachtfeld.
+
+Aufstellung (�ber die kurze Kante des Spielfeldes)
+
+- Empfohlene PV je Seite: 250 - 300 PV
+- Angreifer: Smoke Jaguar. Aufstellung �ber eine kurze Kante des Spielfelds
+- Verteidiger: Drakonis-Einheiten + lokale Miliz. Aufstellung Im Bereich zwischen Fluss und
+Aufstellungszone Clans. Mindestabstand zum Flu� 5 Zoll. Zu einer Br�cke min. 10 Zoll.
+- Spielfeld: 180�120 cm mit Fluss (mind. 8 Zoll breit) und zwei Br�cken �ber den Fluss.
+
+                    Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                                                         Seite 13
+
+
+       Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+Missionsziele
+
+Ziel                  Bedingungen                                                         Sieg-
+                                                                                          punkte
+
+Br�ckenkopf           F�r jede intakte Br�cke, die am Spielende von Clan-Einheiten        2 je
+sichern (Clan)        kontrolliert wird (Einheit in Basekontakt, kein Feind in Kontakt).  Br�cke
+
+Vormarsch             F�r jede zerst�rte Br�cke (verhindert den Clan-Vormarsch auf        2 je
+stoppen (Kurita)      Imperial City).                                                     Br�cke
+
+Feind                 Mehr als 50 % der feindlichen Einheiten vernichtet                  2
+
+zur�ckdr�ngen
+
+Verteidiger:          Mind. 3 Einheiten erfolgreich �ber die Br�cke auf die andere        2
+
+R�ckzug sichern       Flussseite evakuiert und Einheiten sind nach Runde 8 nicht
+
+                      zerst�rt
+
+Sonderregeln
+
+Zeitlimit: 8 Runden.
+
+Br�ckenstruktur: 14 Strukturpunkte. F�r die Br�cke gilt ein TMM von -2. (und nicht von -4 wie sonst f�r
+immobile Strukturen/Einheiten)
+
+Forced withdrawal-Regel: Ein Einheit welche die gesamte Panzerung und die H�lfte ihrer Strukturpunkte
+verloren hat, muss sich zur�ckziehen. Eine Einheit, die einen erzwungenen R�ckzug durchf�hrt, muss
+sich in Richtung ihrer Heimatgrenze bewegen. Muss jedoch keine Spr�ngen oder Sprints aufwenden. Sie
+kann sich auch r�ckw�rts bewegen, wenn der kontrollierende Spieler dies w�nscht.
+
+                   Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+       Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                                                     Seite 14
+
+
+      Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+Mission 3: Kampf um die Waseda Hills
+
+Datum: 5. Januar 3052 13:00
+Ort: Waseda Hills, �stlich der Imperial City
+Typ: Kontrolle strategischer H�hen
+
+Hintergrund
+
+W�hrend sich die Hauptstreitkr�fte um die Imperial City formieren, sto�en Clan Nova Cat �ber die
+Waseda Hills vor.
+Nur wer die Anh�hen h�lt, kontrolliert das Schlachtfeld und den Himmel �ber Luthien.
+
+Aufstellung
+
+- Empfohlene PV je Seite: 300 - 350 PV
+- Angreifer: Clan Nova Cat. Aufstellung �ber eine kurze Kante des Spielfelds.
+- Verteidiger: Draconis-Kombinat + Wolf's Dragoons. Aufstellung �ber die den Clans gegen�berliegende
+kurze Kante des Spielfeldes
+- Gel�nde: H�gelketten, Waldzonen, Radarstation/Geb�ude auf einem zentralen H�gel.
+
+                    Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                                                         Seite 15
+
+
+Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+Missionsziele                           Bedingungen                              Sieg-
+                                                                                 punkte
+  Ziel
+
+Strategische H�he halten                Kontrolle des zentralen H�gels am Ende   3
+
+                                        von Runde 8
+
+Verteidiger: Zerst�rung der Radarstation Radarstation am Ende von Runde 8 nicht  2
+
+verhindern                              zerst�rt
+
+Angreifer: Zerst�rung der Radarstation  Radarstation am Ende von Runde 8         2
+
+                                        zerst�rt
+
+Flanken verteidigen                     Mind. 30 % der eigenen Truppen           1
+
+                                        �berleben
+
+Sonderregeln
+
+- Radarstation: 14 Strukturpunkte. F�r die Radarstation gilt ein TMM von -2. (und nicht von -4 wie sonst
+
+f�r immobile Strukturen/Einheiten)
+
+- Zeitlimit: 8 Runden.
+
+-Forced withdrawal-Regel: Ein Einheit welche die gesamte Panzerung und die H�lfte ihrer Strukturpunkte
+verloren hat, muss sich zur�ckziehen. Bei einem erzwungenen R�ckzug m�ssen besch�digte Einheiten
+sich vom Schlachtfeld zur�ckziehen. Eine Einheit, die einen erzwungenen R�ckzug durchf�hrt, muss
+sich in Richtung ihrer Heimatgrenze bewegen. Muss jedoch keine Spr�ngen oder Sprints aufwenden. Sie
+kann sich auch r�ckw�rts bewegen, wenn der kontrollierende Spieler dies w�nscht.
+
+            Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                                              Seite 16
+
+
+      Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+- Wettermodi kator: Nebel - alle Fernkampfangriffe �ber 24 Zoll erhalten +1 Treffermodi kator
+zus�tzlich.
+- Reserve-Einheiten: Ab Runde 2 (Ende Runde 2 wird zum ersten Mal gew�rfelt)) darf jede Seite eine
+zus�tzliche Einheiten (max. 80 PV) an einem beliebigen Spielfeldrand einsetzen. Ob die Reserve in der
+Runde eintrifft entscheidet ein 1W6 W�rfelwurf. Bei einem Wert >=3 trifft die Reserve ein. Die Reserve
+trifft jedoch sp�testens Ende Runde 4 ein und steht damit in Runde 5 zur Verf�gung.
+
+                    Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                                                         Seite 17
+
+
+Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+            Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                                              Seite 18
+
+
+      Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+Mission 4: Letzter Kampf im Kado-guchi Valley
+
+Datum: 18. Januar 3052
+
+Ort: Kado-guchi Valley, n�rdlich der Imperial City
+
+Typ: Einkesselung / R�ckzug
+
+Hintergrund
+
+Die Clans sind geschlagen, aber noch nicht gebrochen. Im Kado-guchi Valley versuchen die Reste der
+Smoke Jaguars und Nova Cats, ihren R�ckzug zu decken. Die Drakonis-Kombinats-Truppen und ihre
+S�ldner wollen sie endg�ltig vernichten.
+
+Aufstellung
+
+- Empfohlene PV je Seite: 350 - 400 PV
+
+- Angreifer: Drakonis-Kombinat + Mercenaries (z. B. Kell Hounds, Wolf's Dragoons).
+
+- Verteidiger: Reste von Clan Smoke Jaguar & Clan Nova Cat
+
+- Einkesselung (Aufstellung): Clans beginnen im Zentrum der Karte (+/- 10 Zoll um die Mittelachse des
+Spielfeldes), Drakonis-Kombinat/Mercs auf den beiden gegen�berliegenden Seiten (kurze Seiten des
+Spielfeldes).
+
+- Gel�nde: Breite T�ler, W�lder, vereinzelte H�henz�ge und Engstellen. Zwei Geb�ude
+(Nachschubdepots) im Zentrum der Karte platziert.
+
+                    Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                                                         Seite 19
+
+
+      Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+Missionsziele
+
+Ziel                     Bedingungen                                                   Sieg-
+                                                                                       punkte
+Angreifer: Clan-R�ckzug  Mind. 70 % der feindlichen Einheiten vernichtet               4
+verhindern
+                         Mind. 30 % eigener PV verl�sst Spielfeld �ber die             4
+Verteidiger: Durchbruch  Aufstellungszone des Gegners
+schaffen (Clan)                                                                        2
+
+Versorgung sichern       Kontrolle �ber mindestens eines der zwei
+                         Nachschubdepots
+
+Sonderregeln
+
+- Initiativvorteil: Drakonis-Kombinat erh�lt +1 Initiative in den ersten zwei Runden.
+
+- Zeitlimit: 8 Runden.
+
+-Nachschubdepot: Kontrolliert, wenn eine befreundete Einheiten im Basekontakt stehen (und keine
+Feinde ebenfalls in Basekontakt sind).
+
+                  Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+      Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                                                    Seite 20
+
+
+      Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+Siegbedingung
+
+Wenn alle vier Missionen als Kampagne gespielt werden, gilt:
+Wer nach vier Missionen die meisten Gesamtsiegpunkte hat, gewinnt die Schlacht von Luthien
+
+Nachwort
+
+Dieses Missionspaket ist eine umfassende Hommage an eines der legend�rsten und spannendsten
+Gefechte im weitreichenden BattleTech-Universum. Es eignet sich hervorragend f�r Spielgruppen, Clubs
+sowie verschiedene Events und bietet eine beeindruckende taktische Vielfalt - von spannenden
+Invasionseins�tzen bis hin zu strategischen R�ckzugsgefechten, die die Strategief�higkeiten und
+taktischen �berlegungen der Spieler auf die Probe stellen und sie herausfordern.
+
+                                                    Ehre dem Drachen - und m�ge deine Lanze Luthien verteidigen!
+
+                    Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                                                         Seite 21
+
+
+      Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+Erg�nzungen und weiterf�hrende Informationen
+
+Geschichte auf Sarna: https://www.sarna.net/wiki/Battle_of_Luthien_(3052)
+Farbschemas: https://camospecs.com/
+Master Unit List f�r Einheitenkarten: http://masterunitlist.info/
+Alpha Strike Quick Start Rules: https://battletech.com/wp-
+content/uploads/2025/07/Alpha%20Strike%20Quick%20Start%20Rules%202019-08.pdf
+Jeffs BattleTech Tools - List builder: https://jeffs-bt-tools.github.io/battletech-tools/alpha-strike
+
+                    Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                                                         Seite 22
+
+
+      Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+Impressum
+
+Titel des Buches: Die Schlacht um Luthien (3052) -Operation Dragonslayer
+Autor: S�ren Spieckermann
+Herausgeber: S�ren Spieckermann
+Kontakt: Stauferstrasse 26, 74523 Schw�bisch Hall, Germany / Telefon: 0172 308 32 88
+Webseite: https://mechstrategen.de
+Layout, Satz & Gestaltung: S�ren Spieckermann
+Bildmaterial: KI-generierte Illustrationen (erstellt mit Unterst�tzung von OpenAI / DALL�E) sowie ggf.
+eigene Gra ken und Tabellen
+Urheberrechtshinweis: � 2025 S�ren Spieckermann
+Alle Rechte vorbehalten. Dieses Werk ist urheberrechtlich gesch�tzt. Jede Verwertung au�erhalb der
+engen Grenzen des Urheberrechtsgesetzes ist ohne Zustimmung des Autors unzul�ssig und strafbar.
+Dies gilt insbesondere f�r Vervielf�ltigungen, �bersetzungen, Mikrover lmungen sowie die
+Einspeicherung und Verarbeitung in elektronischen Systemen.
+Haftungsausschluss: Alle Inhalte wurden sorgf�ltig recherchiert und nach bestem Wissen erstellt. Der
+Autor �bernimmt jedoch keine Haftung f�r die Vollst�ndigkeit, Richtigkeit oder Aktualit�t der Angaben.
+Kontaktadresse nach EU-Produktsicherheitsverordnung: soeren.spieckermann@web.de
+
+                    Die Schlacht um Luthien (3052) -Operation Dragonslayer
+
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                                                         Seite 23
+
+
+   Die Schlacht um
+   Luthien (3052) -
+
+     Operation...
+
+Im Jahr 3052 wird Luthien, die Hauptstadt des Drakonis-Kombinat, von den Clans
+Smoke Jaguar und Nova Cat angegriffen, die mit einer �berw�ltigenden
+Streitmacht ins Feld ziehen, um House Kurita zu vernichten.
+Doch ein vereinter Widerstand, angef�hrt von legend�ren S�ldnereinheiten,
+verwandelt die Schlacht in einen Wendepunkt der Clan-Invasion, der die Allianzen
+in der Inneren Sph�re f�r immer ver�ndert.
+"Das Gefecht um Luthien - Operation Dragonslayer" bietet vier spannende
+Missionen, die es Spielern erm�glichen, diese entscheidenden K�mpfe
+nachzuspielen und die Geschicke der Verteidiger oder Angreifer zu lenken.

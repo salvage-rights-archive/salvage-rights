@@ -1,0 +1,1041 @@
+SOURCE: https://raw.githubusercontent.com/Eudicods/outworlds-wastes/rules-pdf/somerset-strikers.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/outworlds_wastes/outworlds_wastes_wastes_somerset_strikers_pdf_20261218.pdf
+TITLE: Outworlds Wastes: somerset-strikers.pdf
+
+4                               65
+            6                               Inner Sphere
+            4                               Standard
+            260 Light                       Skirmisher
+
+                                                 (hexes)
+
+LB 20-X AC           CT/RT 6 20 [DB,C/F/S]  -- 4 8 12
+                                            -- 4 8 12
+ER Medium Laser      LA 5 5 [DE]            -- 4 8 12
+                                            -- 4 8 12
+ER Medium Laser      LA 5 5 [DE]            ---- -- --    2*    LT(C) CT(C) RT(C)                           6
+                                            ---- -- 6
+ER Medium Laser      LA 5 5 [DE]            ---- -- --    3     LL  RA                              RL      6
+
+-1 Hatchet           RA -- 13               ---- -- --    4     LA  RA                              RA      9
+                                            ---- -- --
+ECM Suite (Guardian) LT -- [E]              ---- -- --    5     LA  RL                              RA      12
+                                            ---- -- --
+                                            ---- -- --    6     LL  RT                              RL      12
+                                            ---- -- --
+Full Head Eject System -- -- [E]                          7     LT  CT                              RT      12
+
+                                                          8     CT  LT                              CT      12
+
+Total Heat (Dissipation): 21 (20)                         9     RT  LL                              LT      16
+
+                                                          10    RA  LA                              LA      16
+
++1 Punch             LA -- 7                              11    RL  LA                              LL      20
+                     RA -- 7
+     Punch           -- -- 13                             12    HD  HD                              HD      20
+-2 Kick              -- -- 20
+Vs Death From Above  -- -- 6.5/hex                        *A result of 2 may inict a critical hit.
+Vs Charge            -- ----
+-1 Push
+
+Ammo: (LB 20-X Cluster) 10, (LB 20-X) 10                  1 LT  LA  RT         LL                       RL     RL
+Quirks: Protected Actuators
+                                                          2 LT  LT  RT         LL                       RL     RL
+
+                                                          3 CT CT   CT         LL                       RL     RL
+
+            1649                                          4 LA  RT  RA         LL                       LL     RL
+
+                                                          5 LA RA   RA         LL                       LL     RL
+
+                                                          6 HD HD   HD         LL                       LL     RL
+
+                                                                                                                                                                    Overow
+
+                                          Ferro-Fibrous
+
+            Ferro-Fibrous                                       Ferro-Fibrous                                       Heat                      Double  Heat Sinks:
+            Ferro-Fibrous                                       Ferro-Fibrous                                      Level*                                  10 (20)
+            Ferro-Fibrous                                       Ferro-Fibrous                                                      Effects
+            Ferro-Fibrous                                       Ferro-Fibrous                                        30    Shutdown
+            Ferro-Fibrous                                                                                            28    Ammo Exp, avoid on 8+
+            Ferro-Fibrous                                                                                            26    Shutdown, avoid on 10+
+                                                                                                                     25    -5 Movement Points
+                             (CASE)                                                                                  24    +4 Modier to Fire
+                                                                                                                     23    Ammo Exp, avoid on 6+
+            CASE                                                                                                     22    Shutdown, avoid on 8+
+            Ferro-Fibrous                                                                                            20    -4 Movement Points
+            Ferro-Fibrous                                                                                            19    Ammo Exp, avoid on 4+
+            Ferro-Fibrous                                                                                            18    Shutdown, avoid on 6+
+                                                                                                                     17    +3 Modier to Fire
+                                                                                                                     15    -3 Movement Points
+                                                                                                                     14    Shutdown, avoid on 4+
+                                                                                                                     13    +2 Modier to Fire
+                                                                                                                     10    -2 Movement Points
+                                                                                                                      8    +1 Modier to Fire
+                                                                                                                      5    -1 Movement Points
+
+
+           3                                        90
+           5                                        Inner Sphere
+           0                                        Standard
+           270 Fusion                               Juggernaut
+
+                                                         (hexes)
+
+Ultra AC/2                LT 1      2/Sht [DB,R/C]  3 8 17 25      2* LT(C) CT(C) RT(C) 1                           3
+
+  Stabilized Weapon       LT 1      2/Sht [DB,R/C]  3 8 17 25      3     LL      RA      RL                  1      3
+Ultra AC/2
+                          RT 1      2/Sht [DB,R/C]  3 8 17 25      4     LA      RA      RA                  1      4
+  Stabilized Weapon
+Ultra AC/2                RT 1      2/Sht [DB,R/C]  3 8 17 25      5     LA      RL      RA                  1      6
+
+  Stabilized Weapon       LT 4      1/Msl [M,C,S]   6 7 14 21      6     LL      RT      RL                  1      6
+Ultra AC/2                RT 4      1/Msl [M,C,S]   6 7 14 21
+                          LA 5      5 [DE]          -- 4 8 12      7     LT      CT      RT                  1      6
+  Stabilized Weapon       LA 5      5 [DE]          -- 4 8 12
+LRM 10                    RA 5      5 [DE]          -- 4 8 12      8     CT      LT      CT                  2      6
+LRM 10                    RA 5      5 [DE]          -- 4 8 12
+ER Medium Laser                                                    9     RT      LL      LT                  2      8
+ER Medium Laser                                     ---- -- --
+ER Medium Laser                                     ---- -- --     10    RA      LA      LA                  2      8
+ER Medium Laser                                     ---- -- --
+                                                    ---- -- --     11    RL      LA      LL                  2      10
+                                                    ---- -- --
+                                                                   12    HD      HD      HD                  2      10
+
+Total Heat (Dissipation): 36 (24)                                  *A result of 2 may inict a critical hit.
+
++1 Punch                  LA -- 9                                  1 LT      LA      RT  LL                     RL  RL
++1 Punch                  RA -- 9
+-2 Kick                   -- -- 18
+Vs Charge                 -- -- 9/hex
+-1 Push                   -- ----
+
+Ammo: (Ultra AC/2) 90, (LRM 10) 24                                 2 LT      LT      RT  LL                     RL  RL
+
+                                                                   3 CT CT           CT  LL                     RL  RL
+
+           1586                                                    4 LA      RT      RA  LL                     LL  RL
+
+                                                                   5 LA RA           RA  LL                     LL  RL
+
+                                                                   6 HD HD           HD  LL                     LL  RL
+
+                                                                                                                                                                         Overow
+
+                                                    Roll Again
+
+           Ferro-Fibrous                                                 Ferro-Fibrous
+           Ferro-Fibrous                                                 Ferro-Fibrous
+           Ferro-Fibrous                                                 Ferro-Fibrous
+           Ferro-Fibrous                                                 Ferro-Fibrous
+
+                            (CASE)                                                           (CASE)
+
+                                                    Ferro-Fibrous        CASE                                            Heat                      Double  Heat Sinks:
+                                                    Ferro-Fibrous        Ferro-Fibrous                                  Level*                                  12 (24)
+                                                                                                                                        Effects
+           CASE                                                          Ferro-Fibrous                                    30    Shutdown
+           Ferro-Fibrous                                                 Roll Again                                       28    Ammo Exp, avoid on 8+
+                                                                                                                          26    Shutdown, avoid on 10+
+           Ferro-Fibrous                                                                                                  25    -5 Movement Points
+           Roll Again                                                                                                     24    +4 Modier to Fire
+                                                                                                                          23    Ammo Exp, avoid on 6+
+                                                                                                                          22    Shutdown, avoid on 8+
+                                                                                                                          20    -4 Movement Points
+                                                                                                                          19    Ammo Exp, avoid on 4+
+                                                                                                                          18    Shutdown, avoid on 6+
+                                                                                                                          17    +3 Modier to Fire
+                                                                                                                          15    -3 Movement Points
+                                                                                                                          14    Shutdown, avoid on 4+
+                                                                                                                          13    +2 Modier to Fire
+                                                                                                                          10    -2 Movement Points
+                                                                                                                           8    +1 Modier to Fire
+                                                                                                                           5    -1 Movement Points
+
+
+            5                                  55
+            8                                  Inner Sphere
+            0                                  Standard
+            275 XL                             Skirmisher
+
+                                                    (hexes)
+
+     LRM 5                 LA 2 1/Msl [M,C,S]  6 7 14 21     2*    LT(C) CT(C) RT(C)                           1
+     LRM 5                 LT 2 1/Msl [M,C,S]  6 7 14 21
+     LRM 5                 LT 2 1/Msl [M,C,S]  6 7 14 21     3     LL  RA                              RL      2
+     AC/10                 RA 3 10 [DB,S]      -- 5 10 15
+-2 Medium Pulse Laser      CT 4 6 [P]          --2 4 6       4     LA  RA                              RA      2
+-2 Medium Pulse Laser      CT 4 6 [P]          --2 4 6
+     Machine Gun           LT -- 2 [DB,AI]     --1 2 3       5     LA  RL                              RA      3
+     Machine Gun           RT -- 2 [DB,AI]     --1 2 3
+                                                             6     LL  RT                              RL      3
+                                               ---- -- --
+                                               ---- -- --    7     LT  CT                              RT      3
+                                               ---- -- --
+                                               ---- -- --    8     CT  LT                              CT      3
+                                               ---- -- --
+                                                             9     RT  LL                              LT      4
+
+Total Heat (Dissipation): 17 (20)                            10    RA  LA                              LA      4
+
+                                                             11    RL  LA                              LL      5
+
+                                                             12    HD  HD                              HD      5
+
++1 Punch                   LA -- 6                           *A result of 2 may inict a critical hit.
+                           RA -- 6
+     Punch                 -- -- 11
+-2 Kick                    -- -- 5.5/hex
+Vs Charge                  -- ----
+-1 Push
+
+Ammo: (MG) 100, (AC/10) 10, (LRM 5) 24                       1 LT  LA  RT         LL                       RL     RL
+Quirks: Narrow/Low Prole
+                                                             2 LT  LT  RT         LL                       RL     RL
+
+                                                             3 CT CT   CT         LL                       RL     RL
+
+            1193                                             4 LA  RT  RA         LL                       LL     RL
+
+                                                             5 LA RA   RA         LL                       LL     RL
+
+                                                             6 HD HD   HD         LL                       LL     RL
+
+                                                                                                                                                                       Overow
+
+                                          Roll Again
+
+            Ferro-Fibrous                                          Ferro-Fibrous
+            Ferro-Fibrous                                                              (CASE)
+            Roll Again
+            Roll Again
+            Roll Again
+            Roll Again
+            Roll Again
+            Roll Again
+
+                             (CASE)
+
+                                                                                                                       Heat                      Double  Heat Sinks:
+                                                                                                                      Level*                                  10 (20)
+                                                                                                                                      Effects
+            CASE                                                   CASE                                                 30    Shutdown
+            Ferro-Fibrous                                          Ferro-Fibrous                                        28    Ammo Exp, avoid on 8+
+            Ferro-Fibrous                                          Ferro-Fibrous                                        26    Shutdown, avoid on 10+
+            Ferro-Fibrous                                          Ferro-Fibrous                                        25    -5 Movement Points
+            Ferro-Fibrous                                          Ferro-Fibrous                                        24    +4 Modier to Fire
+                                                                   Ferro-Fibrous                                        23    Ammo Exp, avoid on 6+
+            Ferro-Fibrous                                                                                               22    Shutdown, avoid on 8+
+            Roll Again                                             Ferro-Fibrous                                        20    -4 Movement Points
+                                                                   Roll Again                                           19    Ammo Exp, avoid on 4+
+                                                                                                                        18    Shutdown, avoid on 6+
+                                                                                                                        17    +3 Modier to Fire
+                                                                                                                        15    -3 Movement Points
+                                                                                                                        14    Shutdown, avoid on 4+
+                                                                                                                        13    +2 Modier to Fire
+                                                                                                                        10    -2 Movement Points
+                                                                                                                         8    +1 Modier to Fire
+                                                                                                                         5    -1 Movement Points
+
+
+                 6                             35
+                 9                             Inner Sphere
+                 0                             Standard
+                 210 Fusion                    Striker
+
+Large Laser             RA 8 8 [DE]                 (hexes)
+
+Medium Laser            LT 3 5 [DE]                 -- 5 10 15
+                                                    --3 6 9
+Medium Laser            RT 3 5 [DE]                 --3 6 9     2*        LT(C)       CT(C)                   RT(C)
+                                                    --3 6 9                                                     RL
+Medium Laser            CT 3 5 [DE]                 --3 6 9     3         LL          RA                       RA
+                                                    ---- -- --                                                 RA
+                                                                4         LA          RA                        RL
+                                                    ---- -- --                                                  RT
+Medium Laser (R)        CT 3 5 [DE]                 ---- -- --  5         LA          RL                       CT
+                                                    ---- -- --                                                  LT
+Full Head Eject System -- -- [E]                    ---- -- --  6         LL          RT                       LA
+                                                    ---- -- --                                                  LL
+                                                                7         LT          CT                       HD
+
+                                                                8         CT          LT
+
+Total Heat (Dissipation): 20 (10)                               9         RT          LL
+
+                                                                10        RA          LA
+
+                                                                11        RL          LA
+
+                                                                12        HD          HD
+
+     Punch              LA -- 4                                 *A result of 2 may inict a critical hit.
++1 Punch                RA -- 4
+-2 Kick                 -- --7                                  1 LT  LA          RT  LL                  RL  RL
+Vs Charge               -- -- 3.5/hex
+-1 Push                 -- ----
+
+Quirks: Easy to Maintain, Good Reputation (1)                   2 LT  LT          RT  LL                  RL  RL
+
+                                                                3 CT CT           CT  LL                  RL  RL
+
+            949                                                 4 LA  RT          RA  LL                  LL  RL
+
+                                                                5 LA RA           RA  LL                  LL  RL
+
+                                                                6 HD HD           HD  LL                  LL  RL
+
+                                                                                                                                                                    Overow
+
+                                               Roll Again
+
+            Roll Again                                                Roll Again
+            Roll Again                                                Roll Again
+            Roll Again                                                Roll Again
+            Roll Again                                                Roll Again
+            Roll Again                                                Roll Again
+            Roll Again                                                Roll Again
+            Roll Again                                                Roll Again
+            Roll Again
+
+            Roll Again                                                Roll Again                                      Heat           Effects         Heat Sinks:
+            Roll Again                                                Roll Again                                     Level*  Shutdown                           10
+            Roll Again                                                Roll Again                                             Ammo Exp, avoid on 8+
+            Roll Again                                                Roll Again                                       30    Shutdown, avoid on 10+
+            Roll Again                                                Roll Again                                       28    -5 Movement Points
+            Roll Again                                                Roll Again                                       26    +4 Modier to Fire
+            Roll Again                                                Roll Again                                       25    Ammo Exp, avoid on 6+
+            Roll Again                                                Roll Again                                       24    Shutdown, avoid on 8+
+            Roll Again                                                Roll Again                                       23    -4 Movement Points
+            Roll Again                                                Roll Again                                       22    Ammo Exp, avoid on 4+
+            Roll Again                                                Roll Again                                       20    Shutdown, avoid on 6+
+                                                                                                                       19    +3 Modier to Fire
+            Roll Again                                                Roll Again                                       18    -3 Movement Points
+                                                                                                                       17    Shutdown, avoid on 4+
+                                                                                                                       15    +2 Modier to Fire
+                                                                                                                       14    -2 Movement Points
+                                                                                                                       13    +1 Modier to Fire
+                                                                                                                       10    -1 Movement Points
+                                                                                                                        8
+                                                                                                                        5
+
+
+            4                                80
+            6                                Inner Sphere
+            0                                Standard
+            320 Fusion                       Brawler
+
+                                                  (hexes)
+
+PPC               LA 10 10 [DE]              3 6 12 18     2*    LT(C) CT(C) RT(C)                           2
+PPC               RA 10 10 [DE]              3 6 12 18
+SRM 6             LT 4 2/Msl [M,C,S]         --3 6 9       3     LL  RA                              RL      2
+
+  Modular Weapon  RT 4 2/Msl [M,C,S]         --3 6 9       4     LA  RA                              RA      3
+SRM 6
+                                             ---- -- --    5     LA  RL                              RA      3
+  Modular Weapon                             ---- -- --
+                                             ---- -- --    6     LL  RT                              RL      4
+                                             ---- -- --
+                                             ---- -- --    7     LT  CT                              RT      4
+
+                                                           8     CT  LT                              CT      4
+
+Total Heat (Dissipation): 28 (18)                          9     RT  LL                              LT      5
+
+                                                           10    RA  LA                              LA      5
+
++1 Punch          LA -- 8                                  11    RL  LA                              LL      6
+     Punch        RA -- 8
+                  -- -- 16                                 12    HD  HD                              HD      6
+-2 Kick           -- -- 8/hex
+Vs Charge         -- ----                                  *A result of 2 may inict a critical hit.
+-1 Push
+
+Ammo: (SRM 6) 30                                           1 LT  LA  RT  LL                              RL     RL
+Quirks: Barrel Fists (LA), Easy to Maintain
+                                                           2 LT  LT  RT  LL                              RL     RL
+
+                                                           3 CT CT   CT  LL                              RL     RL
+
+            1607                                           4 LA  RT  RA  LL                              LL     RL
+
+                                                           5 LA RA   RA  LL                              LL     RL
+
+                                                           6 HD HD   HD  LL                              LL     RL
+
+                                                                                                                                                                   Overow
+
+                                             Endo Steel
+
+            Endo Steel                       Endo Steel          Endo Steel                                          Heat                           Heat Sinks:
+            Endo Steel                       Endo Steel          Endo Steel                                         Level*                                     18
+            Endo Steel                                           Endo Steel
+            Endo Steel                                           Endo Steel                                           30            Effects
+            Endo Steel                                           Endo Steel                                           28    Shutdown
+            Endo Steel                                                                                                26    Ammo Exp, avoid on 8+
+                                                                                     (CASE)                           25    Shutdown, avoid on 10+
+                             (CASE)                                                                                   24    -5 Movement Points
+                                                                 CASE                                                 23    +4 Modier to Fire
+            CASE                                                 Roll Again                                           22    Ammo Exp, avoid on 6+
+            Roll Again                                           Roll Again                                           20    Shutdown, avoid on 8+
+            Roll Again                                           Roll Again                                           19    -4 Movement Points
+            Roll Again                                           Roll Again                                           18    Ammo Exp, avoid on 4+
+            Roll Again                                           Roll Again                                           17    Shutdown, avoid on 6+
+            Roll Again                                           Roll Again                                           15    +3 Modier to Fire
+            Roll Again                                           Roll Again                                           14    -3 Movement Points
+            Roll Again                                                                                                13    Shutdown, avoid on 4+
+                                                                                                                      10    +2 Modier to Fire
+                                                                                                                       8    -2 Movement Points
+                                                                                                                       5    +1 Modier to Fire
+                                                                                                                            -1 Movement Points
+
+
+                                                                                                          HE - High Explosive
+                                                                                                          LG - Laser Guided
+                                                                                                          C - Cluster
+                                                                                                          RL - Rocket Launcher
+
+                  6                              50
+                  9                              Inner Sphere
+          200 Fusion                             Standard
+                                                 Dogghter
+
+1 ER Large Laser [DE]       NOS 12  (1-6) (7-12) (13-20) (21-25)
+1 ER Large Laser [DE]       NOS 12
+1 Medium Laser [DE]         LWG 3    8 8 8--
+1 Medium Laser [DE]         RWG 3    8 8 8--
+1 Small Laser [DE]          NOS 1    5 ------
+1 Small Laser [DE]          NOS 1    5 ------
+1 Small Laser [DE]          AFT 1    3 ------
+1 Small Laser [DE]          AFT 1    3 ------
+                                     3 ------
+                                     3 ------
+
+Total Heat (Dissipation): 34 (32)
+
+Fuel Points: 400
+
+       1330
+
+                                                                                                                  Overow
+
+Avionics          +1 +2 +5         Engine        24D                 Heat   Effects       Double Heat Sinks:
+FCS               +2 +4 D          Landing Gear                 +5  Level*                               16 (32)
+Sensors           +1 +2 +5         Life Support                 +2
+                                                                      30    Shutdown
+                                                                      28
+                                                                      27    Ammo Exp avoid on 8+
+                                                                      26
+                                                                      25    Pilot damage, avoid on 9+
+
+                                                                      24    Shutdown, avoid on 10+
+                                                                      23
+                                                                      22    Random Movement,
+                                                                      21
+                                                                      20    avoid on 10+
+                                                                      19
+                                                                      18    +4 Modier to Fire
+                                                                      17
+                                                                      15    Ammo Exp avoid on 6+
+                                                                      14
+                                                                      13    Shutdown, avoid on 8+
+                                                                      10
+                                                                       8    Pilot damage, avoid on 6+
+                                                                       5
+                                                                            Random Movement, avoid on 8+
+
+                                                                            Ammo Exp avoid on 4+
+
+                                                                            Shutdown, avoid on 6+
+
+                                                                            +3 Modier to Fire
+
+                                                                            Random Movement, avoid on 7+
+
+                                                                            Shutdown, avoid on 4+
+
+                                                                            +2 Modier to Fire
+
+                                                                            Random Movement, avoid on 6+
+
+                                                                            +1 Modier to Fire
+
+                                                                            Random Movement, avoid on 5+
+
+
+             10                               30                   Co-Pilot Hit               +1 Pilot Hit                                        +2
+             15                               Inner Sphere
+                                              Standard             Modier to all skill rolls                       Modier to Driving skill rolls
+                 VTOL                         None
+                 160 ICE
+                                                   (hexes)
+Machine Gun               RS 2 [DB,AI]                             Flight Stabilizer*                              +3 Engine Hit
+Machine Gun               LS 2 [DB,AI]             --1 2 3
+                                                   --1 2 3
+
+                                                                   Sensor Hits                                    +1 +2 +3 D
+
+                                                                                              Stabilizers
+
+                                                                   Front                      Left                                Right
+
+                                                                   Rear
+
+                                                                   *Move at Cruising speed only
+
+Ammo: (MG) 200
+Features Infantry Compartment (7 tons)
+Quirks: VTOL Rotor Arrangement (Dual Rotors)
+
+        152
+
+               Front (critical)                 Rear (critical)       Side (critical)
+                   Rotors                           Rotors               Rotors
+                    Turret                           Turret               Turret
+                                                   Left Side              Front
+                 Right Side                           Rear                 Side
+                     Front                            Rear                 Side
+                     Front                            Rear
+                     Front                         Right Side        Side (critical)*
+                                                    Rotors                 Rear
+                  Left Side                         Rotors
+                   Rotors                                                Rotors
+                   Rotors                     Rotors (critical)*         Rotors
+             Rotors (critical)*                                    Rotors (critical)*
+
+* A result of 2 or 12 (or an 8 if the attack strikes the side) may inict a critical hit on the VTOL. For each such attack, apply                                                               None
+damage normally to the armor in that section. The attacking player then immediately rolls once on the VTOL Combat Vehicle                                                              All except Punch
+Critical Hits Table, below.                                                                                                                                                              All except Kick
+                                                                                                                                                                             Club and Physical Weapons Only
+ Damage Value / 10 (round up); see Rotor Hits, p. 197, Total Warfare. Additionally, damage to rotors slows down the
+VTOL. Each hit reduces the VTOL's Cruising MP by 1, meaning that the controlling player must also recalculate Flank MP;                                                                        None
+multiply the new Cruising MP by 1.5 and round up. As with all damage, such movement penalties do not apply until the end
+of the phase in which the damage occurred.
+
+ If the VTOL has no turret, a turret strike hits Rotors
+
+                 No Critical Hit                  No Critical Hit                    No Critical Hit                                                     No Critical Hit         No Critical Hit
+                   Copilot Hit                Weapon Malfunction                  Cargo/Infantry Hit                                                     Rotor Damage               Stabilizer
+                                                                                 Weapon Malfunction                                                      Rotor Damage              Turret Jam
+             Weapon Malfunction                Cargo/Infantry Hit                                                                                        Rotor Damage
+                    Stabilizer                       Stabilizer                         Stabilizer                                                    Flight Stabilizer Hit  Weapon Malfunction
+                     Sensors                                                      Weapon Destroyed                                                    Flight Stabilizer Hit       Turret Locks
+                     Pilot Hit                 Weapon Destroyed
+                                                     Engine Hit                          Sensors                                                           Engine Hit         Weapon Destroyed
+              Weapon Destroyed                                                       Ammunition**                                                      RotorsDestroyed           Ammunition**
+                   Crew Killed                  RotorsDestroyed                                                                                                                Turret Blown Off
+                                                    Fuel Tank*                         Fuel Tank*
+
+             *Only if the VTOL has an ICE engine. For VTOLs with fusion engines, treat this result as Engine Hit.
+             ** If the VTOL carries no ammunition, treat this result as Weapon Destroyed.
+
+
+             10                               30                   Co-Pilot Hit               +1 Pilot Hit                                        +2
+             15                               Inner Sphere
+                                              Standard             Modier to all skill rolls                       Modier to Driving skill rolls
+                 VTOL                         None
+                 160 ICE
+                                                   (hexes)
+Machine Gun               RS 2 [DB,AI]                             Flight Stabilizer*                              +3 Engine Hit
+Machine Gun               LS 2 [DB,AI]             --1 2 3
+                                                   --1 2 3
+
+                                                                   Sensor Hits                                    +1 +2 +3 D
+
+                                                                                              Stabilizers
+
+                                                                   Front                      Left                                Right
+
+                                                                   Rear
+
+                                                                   *Move at Cruising speed only
+
+Ammo: (MG) 200
+Features Infantry Compartment (7 tons)
+Quirks: VTOL Rotor Arrangement (Dual Rotors)
+
+        152
+
+               Front (critical)                 Rear (critical)       Side (critical)
+                   Rotors                           Rotors               Rotors
+                    Turret                           Turret               Turret
+                                                   Left Side              Front
+                 Right Side                           Rear                 Side
+                     Front                            Rear                 Side
+                     Front                            Rear
+                     Front                         Right Side        Side (critical)*
+                                                    Rotors                 Rear
+                  Left Side                         Rotors
+                   Rotors                                                Rotors
+                   Rotors                     Rotors (critical)*         Rotors
+             Rotors (critical)*                                    Rotors (critical)*
+
+* A result of 2 or 12 (or an 8 if the attack strikes the side) may inict a critical hit on the VTOL. For each such attack, apply                                                               None
+damage normally to the armor in that section. The attacking player then immediately rolls once on the VTOL Combat Vehicle                                                              All except Punch
+Critical Hits Table, below.                                                                                                                                                              All except Kick
+                                                                                                                                                                             Club and Physical Weapons Only
+ Damage Value / 10 (round up); see Rotor Hits, p. 197, Total Warfare. Additionally, damage to rotors slows down the
+VTOL. Each hit reduces the VTOL's Cruising MP by 1, meaning that the controlling player must also recalculate Flank MP;                                                                        None
+multiply the new Cruising MP by 1.5 and round up. As with all damage, such movement penalties do not apply until the end
+of the phase in which the damage occurred.
+
+ If the VTOL has no turret, a turret strike hits Rotors
+
+                 No Critical Hit                  No Critical Hit                    No Critical Hit                                                     No Critical Hit         No Critical Hit
+                   Copilot Hit                Weapon Malfunction                  Cargo/Infantry Hit                                                     Rotor Damage               Stabilizer
+                                                                                 Weapon Malfunction                                                      Rotor Damage              Turret Jam
+             Weapon Malfunction                Cargo/Infantry Hit                                                                                        Rotor Damage
+                    Stabilizer                       Stabilizer                         Stabilizer                                                    Flight Stabilizer Hit  Weapon Malfunction
+                     Sensors                                                      Weapon Destroyed                                                    Flight Stabilizer Hit       Turret Locks
+                     Pilot Hit                 Weapon Destroyed
+                                                     Engine Hit                          Sensors                                                           Engine Hit         Weapon Destroyed
+              Weapon Destroyed                                                       Ammunition**                                                      RotorsDestroyed           Ammunition**
+                   Crew Killed                  RotorsDestroyed                                                                                                                Turret Blown Off
+                                                    Fuel Tank*                         Fuel Tank*
+
+             *Only if the VTOL has an ICE engine. For VTOLs with fusion engines, treat this result as Engine Hit.
+             ** If the VTOL carries no ammunition, treat this result as Weapon Destroyed.
+
+
+             10                               30                   Co-Pilot Hit               +1 Pilot Hit                                        +2
+             15                               Inner Sphere
+                                              Standard             Modier to all skill rolls                       Modier to Driving skill rolls
+                 VTOL                         None
+                 160 ICE
+                                                   (hexes)
+Machine Gun               RS 2 [DB,AI]                             Flight Stabilizer*                              +3 Engine Hit
+Machine Gun               LS 2 [DB,AI]             --1 2 3
+                                                   --1 2 3
+
+                                                                   Sensor Hits                                    +1 +2 +3 D
+
+                                                                                              Stabilizers
+
+                                                                   Front                      Left                                Right
+
+                                                                   Rear
+
+                                                                   *Move at Cruising speed only
+
+Ammo: (MG) 200
+Features Infantry Compartment (7 tons)
+Quirks: VTOL Rotor Arrangement (Dual Rotors)
+
+        152
+
+               Front (critical)                 Rear (critical)       Side (critical)
+                   Rotors                           Rotors               Rotors
+                    Turret                           Turret               Turret
+                                                   Left Side              Front
+                 Right Side                           Rear                 Side
+                     Front                            Rear                 Side
+                     Front                            Rear
+                     Front                         Right Side        Side (critical)*
+                                                    Rotors                 Rear
+                  Left Side                         Rotors
+                   Rotors                                                Rotors
+                   Rotors                     Rotors (critical)*         Rotors
+             Rotors (critical)*                                    Rotors (critical)*
+
+* A result of 2 or 12 (or an 8 if the attack strikes the side) may inict a critical hit on the VTOL. For each such attack, apply                                                               None
+damage normally to the armor in that section. The attacking player then immediately rolls once on the VTOL Combat Vehicle                                                              All except Punch
+Critical Hits Table, below.                                                                                                                                                              All except Kick
+                                                                                                                                                                             Club and Physical Weapons Only
+ Damage Value / 10 (round up); see Rotor Hits, p. 197, Total Warfare. Additionally, damage to rotors slows down the
+VTOL. Each hit reduces the VTOL's Cruising MP by 1, meaning that the controlling player must also recalculate Flank MP;                                                                        None
+multiply the new Cruising MP by 1.5 and round up. As with all damage, such movement penalties do not apply until the end
+of the phase in which the damage occurred.
+
+ If the VTOL has no turret, a turret strike hits Rotors
+
+                 No Critical Hit                  No Critical Hit                    No Critical Hit                                                     No Critical Hit         No Critical Hit
+                   Copilot Hit                Weapon Malfunction                  Cargo/Infantry Hit                                                     Rotor Damage               Stabilizer
+                                                                                 Weapon Malfunction                                                      Rotor Damage              Turret Jam
+             Weapon Malfunction                Cargo/Infantry Hit                                                                                        Rotor Damage
+                    Stabilizer                       Stabilizer                         Stabilizer                                                    Flight Stabilizer Hit  Weapon Malfunction
+                     Sensors                                                      Weapon Destroyed                                                    Flight Stabilizer Hit       Turret Locks
+                     Pilot Hit                 Weapon Destroyed
+                                                     Engine Hit                          Sensors                                                           Engine Hit         Weapon Destroyed
+              Weapon Destroyed                                                       Ammunition**                                                      RotorsDestroyed           Ammunition**
+                   Crew Killed                  RotorsDestroyed                                                                                                                Turret Blown Off
+                                                    Fuel Tank*                         Fuel Tank*
+
+             *Only if the VTOL has an ICE engine. For VTOLs with fusion engines, treat this result as Engine Hit.
+             ** If the VTOL carries no ammunition, treat this result as Weapon Destroyed.
+
+
+             10                               30                   Co-Pilot Hit               +1 Pilot Hit                                        +2
+             15                               Inner Sphere
+                                              Standard             Modier to all skill rolls                       Modier to Driving skill rolls
+                 VTOL                         None
+                 160 ICE
+                                                   (hexes)
+Machine Gun               RS 2 [DB,AI]                             Flight Stabilizer*                              +3 Engine Hit
+Machine Gun               LS 2 [DB,AI]             --1 2 3
+                                                   --1 2 3
+
+                                                                   Sensor Hits                                    +1 +2 +3 D
+
+                                                                                              Stabilizers
+
+                                                                   Front                      Left                                Right
+
+                                                                   Rear
+
+                                                                   *Move at Cruising speed only
+
+Ammo: (MG) 200
+Features Infantry Compartment (7 tons)
+Quirks: VTOL Rotor Arrangement (Dual Rotors)
+
+        152
+
+               Front (critical)                 Rear (critical)       Side (critical)
+                   Rotors                           Rotors               Rotors
+                    Turret                           Turret               Turret
+                                                   Left Side              Front
+                 Right Side                           Rear                 Side
+                     Front                            Rear                 Side
+                     Front                            Rear
+                     Front                         Right Side        Side (critical)*
+                                                    Rotors                 Rear
+                  Left Side                         Rotors
+                   Rotors                                                Rotors
+                   Rotors                     Rotors (critical)*         Rotors
+             Rotors (critical)*                                    Rotors (critical)*
+
+* A result of 2 or 12 (or an 8 if the attack strikes the side) may inict a critical hit on the VTOL. For each such attack, apply                                                               None
+damage normally to the armor in that section. The attacking player then immediately rolls once on the VTOL Combat Vehicle                                                              All except Punch
+Critical Hits Table, below.                                                                                                                                                              All except Kick
+                                                                                                                                                                             Club and Physical Weapons Only
+ Damage Value / 10 (round up); see Rotor Hits, p. 197, Total Warfare. Additionally, damage to rotors slows down the
+VTOL. Each hit reduces the VTOL's Cruising MP by 1, meaning that the controlling player must also recalculate Flank MP;                                                                        None
+multiply the new Cruising MP by 1.5 and round up. As with all damage, such movement penalties do not apply until the end
+of the phase in which the damage occurred.
+
+ If the VTOL has no turret, a turret strike hits Rotors
+
+                 No Critical Hit                  No Critical Hit                    No Critical Hit                                                     No Critical Hit         No Critical Hit
+                   Copilot Hit                Weapon Malfunction                  Cargo/Infantry Hit                                                     Rotor Damage               Stabilizer
+                                                                                 Weapon Malfunction                                                      Rotor Damage              Turret Jam
+             Weapon Malfunction                Cargo/Infantry Hit                                                                                        Rotor Damage
+                    Stabilizer                       Stabilizer                         Stabilizer                                                    Flight Stabilizer Hit  Weapon Malfunction
+                     Sensors                                                      Weapon Destroyed                                                    Flight Stabilizer Hit       Turret Locks
+                     Pilot Hit                 Weapon Destroyed
+                                                     Engine Hit                          Sensors                                                           Engine Hit         Weapon Destroyed
+              Weapon Destroyed                                                       Ammunition**                                                      RotorsDestroyed           Ammunition**
+                   Crew Killed                  RotorsDestroyed                                                                                                                Turret Blown Off
+                                                    Fuel Tank*                         Fuel Tank*
+
+             *Only if the VTOL has an ICE engine. For VTOLs with fusion engines, treat this result as Engine Hit.
+             ** If the VTOL carries no ammunition, treat this result as Weapon Destroyed.
+
+
+1                          3                                                                   0
+
+                                                                                               +2
+
+1 Small Laser      3 [DE]  --12 3                                                              +5
+
+1 Battle Claw -- -- -- -- +7
+
+                                   Standard (Basic)     Ambusher     231
+
+                                                                                               +2
+
+                                                                                               +5
+
+               2              1                      1            1
+
+               3              1                      1            2
+
+               4              1                      1            2
+
+               5              1                      2            2
+
+               6              1                      2            2
+
+               7              1                      2            3
+
+               8              2                      2            3                           +0 +0 +0 +0 +1 +2
+                                                                                              +0 +0 +0 +1 +2 +3
+               9              2                      2            3                           +0 +0 +1 +2 +3 +4
+                                                                                              +0 +1 +2 +3 +4 +5
+               10             2                      3            3                           +1 +2 +3 +4 +5 +6
+                                                                                              +2 +3 +4 +5 +6 +7
+               11             2                      3            4
+
+               12             2                      3            4
+
+                                                                          Claws with magnets   -1
+
+                                                                                                                                      -2
+                                                                                                                                      -4
+                                                                                                                                      -2
+                                                                          *Modiers are cumulative
+
+                                                                                  Head                 Head
+                                                                          Rear Center Torso    Front Right Torso
+                                                                           Rear Right Torso    Rear Center Torso
+                                                                          Front Right Torso     Rear Right Torso
+                                                                                               Front Right Torso
+                                                                               Right Arm       Front Center Torso
+                                                                          Front Center Torso    Front Left Torso
+                                                                                                 Rear Left Torso
+                                                                                Left Arm       Rear Center Torso
+                                                                           Front Left Torso     Front Left Torso
+                                                                            Rear Left Torso
+                                                                          Rear Center Torso            Head
+
+                                                                                  Head
+
+                                                                               Right Torso                                                Right Side
+                                                                               Left Torso                                                 Right Side
+                                                                          Right Torso (rear)                                              Left Side
+                                                                           Left Torso (rear)                                              Left Side
+                                                                          Center Torso (rear)
+                                                                              Center Torso                                                   Rear
+                                                                                                                                             Rear
+
+                                                                                             Right Side (Unit 1/Unit 2)
+                                                                                             Right Side (Unit 1/Unit 2)
+                                                                                              Left Side (Unit 1/Unit 2)
+                                                                                              Left Side (Unit 1/Unit 2)
+
+                                                                                                 Rear (Unit 1/Unit 2)
+                                                                                                 Rear (Unit 1/Unit 2)
+                                                                          *Unit 1 and Unit 2 represent two battle armor units.
+
+
+1                          3                                                                   0
+
+                                                                                               +2
+
+1 Small Laser      3 [DE]  --12 3                                                              +5
+
+1 Battle Claw -- -- -- -- +7
+
+                                   Standard (Basic)     Ambusher     231
+
+                                                                                               +2
+
+                                                                                               +5
+
+               2              1                      1            1
+
+               3              1                      1            2
+
+               4              1                      1            2
+
+               5              1                      2            2
+
+               6              1                      2            2
+
+               7              1                      2            3
+
+               8              2                      2            3                           +0 +0 +0 +0 +1 +2
+                                                                                              +0 +0 +0 +1 +2 +3
+               9              2                      2            3                           +0 +0 +1 +2 +3 +4
+                                                                                              +0 +1 +2 +3 +4 +5
+               10             2                      3            3                           +1 +2 +3 +4 +5 +6
+                                                                                              +2 +3 +4 +5 +6 +7
+               11             2                      3            4
+
+               12             2                      3            4
+
+                                                                          Claws with magnets   -1
+
+                                                                                                                                      -2
+                                                                                                                                      -4
+                                                                                                                                      -2
+                                                                          *Modiers are cumulative
+
+                                                                                  Head                 Head
+                                                                          Rear Center Torso    Front Right Torso
+                                                                           Rear Right Torso    Rear Center Torso
+                                                                          Front Right Torso     Rear Right Torso
+                                                                                               Front Right Torso
+                                                                               Right Arm       Front Center Torso
+                                                                          Front Center Torso    Front Left Torso
+                                                                                                 Rear Left Torso
+                                                                                Left Arm       Rear Center Torso
+                                                                           Front Left Torso     Front Left Torso
+                                                                            Rear Left Torso
+                                                                          Rear Center Torso            Head
+
+                                                                                  Head
+
+                                                                               Right Torso                                                Right Side
+                                                                               Left Torso                                                 Right Side
+                                                                          Right Torso (rear)                                              Left Side
+                                                                           Left Torso (rear)                                              Left Side
+                                                                          Center Torso (rear)
+                                                                              Center Torso                                                   Rear
+                                                                                                                                             Rear
+
+                                                                                             Right Side (Unit 1/Unit 2)
+                                                                                             Right Side (Unit 1/Unit 2)
+                                                                                              Left Side (Unit 1/Unit 2)
+                                                                                              Left Side (Unit 1/Unit 2)
+
+                                                                                                 Rear (Unit 1/Unit 2)
+                                                                                                 Rear (Unit 1/Unit 2)
+                                                                          *Unit 1 and Unit 2 represent two battle armor units.
+
+
+1                          3                                                                   0
+
+                                                                                               +2
+
+1 Small Laser      3 [DE]  --12 3                                                              +5
+
+1 Battle Claw -- -- -- -- +7
+
+                                   Standard (Basic)     Ambusher     231
+
+                                                                                               +2
+
+                                                                                               +5
+
+               2              1                      1            1
+
+               3              1                      1            2
+
+               4              1                      1            2
+
+               5              1                      2            2
+
+               6              1                      2            2
+
+               7              1                      2            3
+
+               8              2                      2            3                           +0 +0 +0 +0 +1 +2
+                                                                                              +0 +0 +0 +1 +2 +3
+               9              2                      2            3                           +0 +0 +1 +2 +3 +4
+                                                                                              +0 +1 +2 +3 +4 +5
+               10             2                      3            3                           +1 +2 +3 +4 +5 +6
+                                                                                              +2 +3 +4 +5 +6 +7
+               11             2                      3            4
+
+               12             2                      3            4
+
+                                                                          Claws with magnets   -1
+
+                                                                                                                                      -2
+                                                                                                                                      -4
+                                                                                                                                      -2
+                                                                          *Modiers are cumulative
+
+                                                                                  Head                 Head
+                                                                          Rear Center Torso    Front Right Torso
+                                                                           Rear Right Torso    Rear Center Torso
+                                                                          Front Right Torso     Rear Right Torso
+                                                                                               Front Right Torso
+                                                                               Right Arm       Front Center Torso
+                                                                          Front Center Torso    Front Left Torso
+                                                                                                 Rear Left Torso
+                                                                                Left Arm       Rear Center Torso
+                                                                           Front Left Torso     Front Left Torso
+                                                                            Rear Left Torso
+                                                                          Rear Center Torso            Head
+
+                                                                                  Head
+
+                                                                               Right Torso                                                Right Side
+                                                                               Left Torso                                                 Right Side
+                                                                          Right Torso (rear)                                              Left Side
+                                                                           Left Torso (rear)                                              Left Side
+                                                                          Center Torso (rear)
+                                                                              Center Torso                                                   Rear
+                                                                                                                                             Rear
+
+                                                                                             Right Side (Unit 1/Unit 2)
+                                                                                             Right Side (Unit 1/Unit 2)
+                                                                                              Left Side (Unit 1/Unit 2)
+                                                                                              Left Side (Unit 1/Unit 2)
+
+                                                                                                 Rear (Unit 1/Unit 2)
+                                                                                                 Rear (Unit 1/Unit 2)
+                                                                          *Unit 1 and Unit 2 represent two battle armor units.
+
+
+1                          3                                                                   0
+
+                                                                                               +2
+
+1 Small Laser      3 [DE]  --12 3                                                              +5
+
+1 Battle Claw -- -- -- -- +7
+
+                                   Standard (Basic)     Ambusher     231
+
+                                                                                               +2
+
+                                                                                               +5
+
+               2              1                      1            1
+
+               3              1                      1            2
+
+               4              1                      1            2
+
+               5              1                      2            2
+
+               6              1                      2            2
+
+               7              1                      2            3
+
+               8              2                      2            3                           +0 +0 +0 +0 +1 +2
+                                                                                              +0 +0 +0 +1 +2 +3
+               9              2                      2            3                           +0 +0 +1 +2 +3 +4
+                                                                                              +0 +1 +2 +3 +4 +5
+               10             2                      3            3                           +1 +2 +3 +4 +5 +6
+                                                                                              +2 +3 +4 +5 +6 +7
+               11             2                      3            4
+
+               12             2                      3            4
+
+                                                                          Claws with magnets   -1
+
+                                                                                                                                      -2
+                                                                                                                                      -4
+                                                                                                                                      -2
+                                                                          *Modiers are cumulative
+
+                                                                                  Head                 Head
+                                                                          Rear Center Torso    Front Right Torso
+                                                                           Rear Right Torso    Rear Center Torso
+                                                                          Front Right Torso     Rear Right Torso
+                                                                                               Front Right Torso
+                                                                               Right Arm       Front Center Torso
+                                                                          Front Center Torso    Front Left Torso
+                                                                                                 Rear Left Torso
+                                                                                Left Arm       Rear Center Torso
+                                                                           Front Left Torso     Front Left Torso
+                                                                            Rear Left Torso
+                                                                          Rear Center Torso            Head
+
+                                                                                  Head
+
+                                                                               Right Torso                                                Right Side
+                                                                               Left Torso                                                 Right Side
+                                                                          Right Torso (rear)                                              Left Side
+                                                                           Left Torso (rear)                                              Left Side
+                                                                          Center Torso (rear)
+                                                                              Center Torso                                                   Rear
+                                                                                                                                             Rear
+
+                                                                                             Right Side (Unit 1/Unit 2)
+                                                                                             Right Side (Unit 1/Unit 2)
+                                                                                              Left Side (Unit 1/Unit 2)
+                                                                                              Left Side (Unit 1/Unit 2)
+
+                                                                                                 Rear (Unit 1/Unit 2)
+                                                                                                 Rear (Unit 1/Unit 2)
+                                                                          *Unit 1 and Unit 2 represent two battle armor units.

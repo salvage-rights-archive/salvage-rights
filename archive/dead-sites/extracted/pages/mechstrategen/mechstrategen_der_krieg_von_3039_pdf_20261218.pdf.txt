@@ -1,0 +1,825 @@
+SOURCE: https://mechstrategen.de/wp-content/uploads/2026/07/der-krieg-von-3039.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/mechstrategen/mechstrategen_der_krieg_von_3039_pdf_20261218.pdf
+TITLE: Der Krieg von 3039 (MechStrategen)
+
+Der Krieg
+von 3039
+
+                      Unvorstellbarer Krieg und Intrigen
+                   Ein Szenariopaket zum Nachspielen
+
+   S�ren Spieckermann
+     mechstrategen.de
+
+
+                    Der Krieg von 3039
+
+                    Inhaltsverzeichnis
+
+Was sind Mechstrategen-Szenarien?             2
+
+Der Krieg von 3039                            4
+
+Szenario�bersicht                             11
+
+Generelle Hinweise zu den Missionen           12
+
+Mission 1 - Operation Bulldog's Bite          13
+
+Mission 2 - Stahl im Nebel                    15
+
+Mission 3 - Feuer �ber Dieron                 17
+
+Mission 4 - Ehre und Schatten                 19
+
+Mission 5 - Der R�ckzug von Benjamin          21
+
+Szenariosieg                                  23
+
+Erg�nzungen und weiterf�hrende Informationen  23
+
+                             Der Krieg von 3039
+� 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                      offiziell von Catalyst Game Labs.
+
+                                               Seite 1
+
+
+                      Der Krieg von 3039
+
+Was sind Mechstrategen-Szenarien?
+
+Szenarien von Mechstrategen.de sind thematisch verbundene Missionen, die gemeinsam eine historische oder
+erz�hlerische Episode aus dem BattleTech-Universum abbilden. Jede Missionsreihe basiert auf realen oder
+�berlieferten Kon ikten, Schlachten und Ereignissen der Inneren Sph�re oder der Clans, und erm�glicht es
+Spielgruppen, diese legend�ren Momente auf dem Spieltisch nachzuerleben.
+
+Ein Szenario-Paket besteht dabei aus mehreren, inhaltlich zusammenh�ngenden Missionen, die in einer festen
+Reihenfolge gespielt werden. Jede Mission ist eigenst�ndig gestaltet - mit klar de nierten Zielen, Aufstellungsregeln,
+Siegbedingungen und Empfehlungen f�r die Gestaltung des Spielfelds. Die Ergebnisse einzelner Missionen haben
+keine direkten Auswirkungen auf die darauffolgenden Missionen. Damit bleibt jede Partie in sich abgeschlossen,
+w�hrend die Reihe als Ganzes eine zusammenh�ngende Geschichte erz�hlt. So entsteht ein ie�endes Spielerlebnis,
+das erz�hlerische Tiefe mit taktischer Vielfalt verbindet.
+
+Szenarien vs. Kampagnen
+
+Im Gegensatz dazu stehen die Kampagnen von Mechstrategen. W�hrend Szenarien eine festgelegte Abfolge ohne
+Wechselwirkungen bieten, sind Kampagnen offene Spielsysteme: Die Reihenfolge der Missionen ist dort durch
+Ereignisse im Spielverlauf bestimmt. Der Ausgang einer Mission hat direkte Auswirkungen auf die n�chste -
+beispielsweise auf verf�gbare Ressourcen, Einheiten oder strategische Optionen.
+
+Kampagnen simulieren damit eine fortlaufende Kriegssituation mit langfristigen Konsequenzen und strategischem
+Tiefgang.
+
+                                      Der Krieg von 3039
+        � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                              offiziell von Catalyst Game Labs.
+
+                                                          Seite 2
+
+
+                      Der Krieg von 3039
+
+Ziel der Mechstrategen-Szenarien
+
+Die Szenarien von Mechstrategen richten sich sowohl an Einsteiger als auch an erfahrene Kommandanten, die
+historische Schlachten des BattleTech-Universums mit Alpha Strike-Regeln nachspielen m�chten - sei es im Rahmen
+eines Clubabends, eines Events oder eines Wochenendprojekts.
+Jedes Szenario-Paket bietet: Eine spielbare Nacherz�hlung bekannter Schlachten oder Kon ikte, Ausgewogene
+Missionen mit klaren taktischen Herausforderungen, Eine steigernde Intensit�t von Mission zu Mission (z. B.
+steigende PV oder gr��ere Spielfelder), und Empfehlungen, wie das Schlachtfeld thematisch passend gestaltet
+werden kann.
+So entstehen kompakte, erz�hlerische Mini-Kampagnen, die ohne Verwaltungsaufwand gespielt werden k�nnen -
+ideal f�r alle, die in die Geschichte des 31. Jahrhunderts eintauchen und zugleich schnelle, fokussierte Spiele erleben
+m�chten.
+
+                                      Der Krieg von 3039
+        � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                              offiziell von Catalyst Game Labs.
+
+                                                          Seite 3
+
+
+                      Der Krieg von 3039
+
+Der Krieg von 3039
+
+Einleitung
+
+Epoche: Nachfolgekriege
+Zeitraum: 3039-3040
+Kon iktparteien:
+- Angreifer: F�derierte Sonnen / Lyranische Allianz - Vereintes Commonwealth (FedCom)
+- Verteidiger: Draconis-Kombinat
+Der Krieg von 3039 war ein ehrgeiziger Versuch der neu gegr�ndeten F�derierten Commonwealth, verlorene Welten
+aus dem Ersten Nachfolgekrieg zur�ckzuerobern. Trotz technischer �berlegenheit und ehrgeiziger Pl�ne geriet die
+Offensive bald ins Stocken - erbitterte K�mpfe von Kentares bis Proserpina folgten.
+Diese f�nf Missionen bilden typische Schlachten aus dem Kon ikt ab - von der ersten Offensive bis zum R�ckzug in
+die Defensive.
+
+                                      Der Krieg von 3039
+        � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                              offiziell von Catalyst Game Labs.
+
+                                                          Seite 4
+
+
+                      Der Krieg von 3039
+
+Geschichte
+
+Der Krieg von 3039, der vom 16. April 3039 bis zum 19. Januar 3040 andauerte, war eine gro�angelegte Invasion des
+Drakonis Kombinats durch das neu gegr�ndete Vereinte Commonwealth, einer Allianz aus den Vereinigten Sonnen
+und dem Lyranischen Commonwealth.
+
+Angef�hrt von Hanse Davion, zielte die Offensive darauf ab, den Erfolg des Vierten Nachfolgekrieges zu wiederholen
+und das Kombinat entscheidend zu schw�chen. Obwohl die erste Welle der Invasion erfolgreich war und �ber drei�ig
+Welten eroberte, scheiterte die Offensive letztlich an mehreren Faktoren: dem unerwartet starken Widerstand der
+Drakonis Kombinats , internen Rivalit�ten innerhalb des Kombinat-Kommandos, die von Theodore Kurita �berwunden
+wurden, und vor allem an einer brillanten und gewagten Gegenoffensive. Theodore Kuritas Strategie, die in der
+Operation OROCHI gipfelte - einer T�uschungsoperation, die eine massive Invasion des Commonwealth-Raums
+vort�uschte -, f�hrte zur Unentschlossenheit des FedCom-Oberkommandos und einem allgemeinen R�ckzugsbefehl.
+
+Der Krieg endete mit minimalen territorialen Ver�nderungen, aber weitreichenden strategischen Konsequenzen,
+darunter die beschleunigte milit�rische Integration des Vereinten Commonwealth und die Wiederherstellung des
+Ansehens des Hauses Kurita.
+
+Hintergrund und Vorbereitungen
+
+Motivationen und Herausforderungen des Vereinten Commonwealth
+
+Nach dem entscheidenden Sieg �ber die Konf�deration Capella im Vierten Nachfolgekrieg beabsichtigte der Erste
+Prinz Hanse Davion, einen �hnlichen Schlag gegen das Draconis-Kombinat zu f�hren. Die Umsetzung dieses Plans
+verz�gerte sich jedoch aufgrund mehrerer Faktoren:
+
+� Politische Instabilit�t: Die Allianz zwischen den H�usern Davion und Steiner war noch jung und wurde durch
+Sezessionsbewegungen in beiden Reichen herausgefordert.
+
+                                      Der Krieg von 3039
+        � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                              offiziell von Catalyst Game Labs.
+
+                                                          Seite 5
+
+
+                      Der Krieg von 3039
+
+� Gr�ndung der Freien Republik Rasalhaag: Theodore Kurita schuf einen neutralen Pufferstaat, indem er abtr�nnigen
+Grenzwelten die Freiheit gew�hrte. Dies zwang auch Haus Steiner, umstrittene Welten an den neuen Staat abzutreten,
+wodurch ihre Gewinne aus dem vorherigen Krieg zunichte gemacht wurden. Die Gr�ndung der Republik f�hrte zudem
+zu Unabh�ngigkeitsbestrebungen in der Skye-Mark des Lyranischen Commonwealth.
+Vorbereitungen des Draconis-Kombinats
+Theodore Kurita erkannte einen Angriff des Vereinten Commonwealth als logische Konsequenz des Vierten
+Nachfolgekrieges und traf umfassende Vorbereitungen:
+� Allianzen: Er schmiedete ein B�ndnis mit ComStar, das eine Vereinigung der Inneren Sph�re unter dem Banner des
+Vereinten Commonwealth ablehnte, sowie mit den Yakuza-Clans, die als "Geisterregimenter" agierten.
+� Milit�rische Erholung: Das Kurita-Milit�r erholte sich wesentlich schneller als erwartet von den Verlusten des Vierten
+Nachfolgekrieges und des Ronin-Krieges.
+
+Der Schattenkrieg mit ComStar
+
+Die wachsende Erkenntnis, dass ComStar das Kurita Kombinat mit nachrichtendienstlichen Informationen versorgte,
+veranlasste Hanse Davion zur Einleitung der "Operation Flush". Dies l�ste einen verdeckten Krieg zwischen ComStars
+ROM und den Geheimdiensten des Vereinten Commonwealth aus. Dieser Kon ikt band erhebliche Ressourcen, die f�r
+die bevorstehende Invasion h�tten genutzt werden k�nnen, und trug zum letztendlichen Scheitern des Krieges bei. Er
+zwang das Commonwealth zudem, sich verst�rkt auf das "Black Box"-Kommunikationsnetzwerk zu verlassen, das
+jedoch vom Draconis-Kombinat kompromittiert worden war, nachdem mehrere Ger�te erbeutet wurden.
+
+                                      Der Krieg von 3039
+        � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                              offiziell von Catalyst Game Labs.
+
+                                                          Seite 6
+
+
+                      Der Krieg von 3039
+
+Der Kriegsverlauf: Phase Eins (April - Juni 3039)
+
+Der Invasionsbeginn
+Obwohl es keine strategische �berraschung gab, erzielte das Vereinte Commonwealth durch den Einsatz
+kommerziell-milit�rischer Kommandoschaltungen zur verdeckten Truppenaufstellung einen taktischen
+�berraschungseffekt. Als casus belli dienten die gewaltsamen Ma�nahmen des Draconis-Kombinats zur
+Unterdr�ckung von Protesten auf ehemals von Davion kontrollierten Welten - Proteste, die von der Allianz selbst
+angestiftet worden waren. Am 16. April 3039 begann die Invasion o ziell.
+Die erste Welle traf das Draconis-Kombinat unvorbereitet. Acht Welten wurden in der Anfangsphase angegriffen,
+haupts�chlich im Milit�rdistrikt Dieron. Bis Ende Mai kontrollierte oder belagerte die Steiner-Davion-Allianz �ber
+drei�ig Welten des Draconis-Kombinat. Das Kurita-Kommando war durch den Schock des Angriffs und interne
+Kon ikte zwischen Traditionalisten und Reformern gel�hmt.
+
+                                      Der Krieg von 3039
+        � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                              offiziell von Catalyst Game Labs.
+
+                                                          Seite 7
+
+
+                      Der Krieg von 3039
+
+Die Vier Hauptoffensiven der FedCom
+Die Invasion war in vier Hauptvorst��e gegliedert, die jeweils auf unterschiedliche Milit�rdistrikte des Draconis-
+Kombinats abzielten.
+
+                 Operation WINTERSCHNEE (Commonwealth-Vorsto�)
+                 Unter dem Kommando von General Nondi Steiner zielte diese Operation darauf ab, den Dieron-Distrikt vom Rest
+                 des Draconis-Kombinats zu isolieren. Der Vorsto� erfolgte ausschlie�lich aus dem Gebiet des Commonwealth.
+                 Operation STURMHAMMER (Dieron-Vorsto�)
+                 Unter Feldmarschall Vanessa Bisla sollte dieser Vorsto� die Isolation des Dieron-Distrikts vervollst�ndigen. Er
+                 bestand haupts�chlich aus S�ldnereinheiten.
+                 Operation GAHERIS (Benjamin-Vorsto�)
+                 Unter Feldmarschall James Sandoval sollten Operation Kurita-Truppen im Benjamin-Distrikt binden.
+                 Operation LAUNCELOT (Galedon-Vorsto�)
+                 Obwohl dies der am schw�chsten ausgestattete Vorsto� war, wurde er von Feldmarschall Ardan Sortek, einem
+                 engen Vertrauten Hanse Davions, kommandiert. Der Vorsto� der Armed Forces of the Federated Suns (AFFS)
+                 in den Galedon Military District war die am wenigsten wichtige der vier Operationen.
+
+                                      Der Krieg von 3039
+        � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                              offiziell von Catalyst Game Labs.
+
+                                                          Seite 8
+
+
+                      Der Krieg von 3039
+
+Der Wendepunkt: Phase Zwei und der Gegenangriff des
+Draconis-Kombinats (Juli - Dezember 3039)
+
+Theodore Kuritas Gegenoffensive
+Kurz bevor die zweite Welle der FedCom-Invasion beginnen konnte, startete Theodore Kurita seinen umfassenden
+Gegenangriff. Ein Schl�sselereignis war der Fallschirmangriff von DEST-Spezialeinheiten auf das Hauptquartier der
+Operation WINTERSCHNEE auf Vega am 12. Juli. General Nondi Steiner wurde schwer verwundet, wodurch die
+gesamte LCAF-Front f�hrungslos und gel�hmt war. Gleichzeitig starteten Kurita-Truppen und vom ISF inspirierte
+Aufst�nde Angriffe auf k�rzlich eroberte Welten in allen vier Sektoren.
+Operation OROCHI: Die Meisterhafte T�uschung
+Das Herzst�ck der Gegenoffensive war die Operation OROCHI, eine gewagte T�uschungsoperation, die von Theodore
+Kurita pers�nlich angef�hrt wurde.
+
+                 Ziel: Die FedCom-F�hrung davon zu �berzeugen, dass das Draconis-Kombinat stark genug sei, um sowohl
+                 seine Grenzen zu verteidigen als auch eine gro�angelegte Invasion des Commonwealth-Raums durchzuf�hren.
+                 Methode: Zehn Bataillone 'Mechs f�hrten koordinierte Tiefenangriffe auf zehn Welten des Vereinten
+                 Commonwealth durch. Diese Angriffe waren so konzipiert, dass sie wie Vorst��e ganzer Regimenter auf dem
+                 Weg zur wichtigen Fabrikwelt Robinson aussahen.
+                 Logistik: Der Erfolg der Operation hing von einem Netzwerk von zwangsverp ichteten Handelssprungschiffen
+                 ab, die mehrheitlich Yakuza-Clans geh�rten und eine Versorgungslinie durch unbewohnte Systeme bildeten.
+
+                                      Der Krieg von 3039
+        � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                              offiziell von Catalyst Game Labs.
+
+                                                          Seite 9
+
+
+                      Der Krieg von 3039
+
+Die Reaktion der FedCom und der R�ckzug
+
+Die Gegenoffensive und insbesondere die scheinbare Invasion durch Operation OROCHI �berraschten das FedCom-
+Oberkommando v�llig. Hanse Davion reagierte unentschlossen auf die scheinbar endlosen Reserven des Draconis-
+Kombinats.
+
+                 Befehlskette: Zwei Wochen nach dem "Go"-Befehl f�r die zweite Welle wurde ein Gegenbefehl zum Stopp aller
+                 Operationen erteilt.
+                 R�ckzug: Am 5. Oktober erlie� Hanse Davion den allgemeinen R�ckzugsbefehl f�r alle Einheiten aus dem
+                 Draconis-Kombinats.
+Erst nach dem R�ckzug wurde das Ausma� von Theodore Kuritas Bluff erkannt. Die Chance, das Draconis-Kombinat
+zu vernichten, war vertan.
+
+Nachwirkungen und Verm�chtnis
+
+Am 19. Januar 3040 wurden die Exeter-Abkommen unterzeichnet, die die Feindseligkeiten o ziell beendeten.
+
+Territoriale und strategische Konsequenzen
+
+                 Territoriale Ver�nderungen: Die Ver�nderungen waren minimal. Die F�deration gewann Cylene, Lima, Royal,
+                 Murchison, Markab, Skat und McComb. Das Kombinat eroberte Fomalhaut, Saffel und Quentin.
+                 Vereintes Commonwealth: Das Scheitern des Krieges beschleunigte die Integration der Milit�rs von LCAF und
+                 AFFS in die Armed Forces of the Federated Commonwealth (AFFC). Auch die Geheimdienste wurden unter
+                 einem gemeinsamen Sekretariat koordiniert.
+                 Draconis Kombinat:Der Sieg stellte die Ehre des Hauses Kurita wieder her und verbesserte sein Ansehen. Die
+                 Beziehung zwischen Theodore Kurita und seinem Vater, Koordinator Takashi Kurita, festigte sich. Die
+                 Eroberung von Quentin mit seiner Victor-Produktionslinie war ein bedeutender symbolischer und materieller
+                 Gewinn. Die Operation OROCHI hatte jedoch verheerende Auswirkungen auf die Wirtschaft des Kombinats, die
+                 Jahre zur Erholung ben�tigte.
+
+                                      Der Krieg von 3039
+        � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                              offiziell von Catalyst Game Labs.
+
+                                                         Seite 10
+
+
+                          Der Krieg von 3039
+
+Szenario�bersicht
+
+Mission  Ort /     Fokus                     Empfohlene  Empfohlene
+         Planet                              PV          Spielfeldgr��e
+
+1        Kentares  Operation Bulldog's Bite  250-300 PV  180�120 cm
+
+         IV
+
+2        Proserpina Stahl im Nebel           275-325 PV  180�120 cm
+
+3        Dieron    Feuer �ber Dieron         300-350 PV  180�120 cm
+
+4        Kessel    Ehre und Schatten         200-250 PV  180�120 cm
+
+5        Benjamin  Der R�ckzug von           325-375 PV  180�120 cm
+
+                   Benjamin
+
+Generelle Hinweise zu den Missionen
+
+Missionsziele
+
+Ist bei einem Missionsziel das Wort "Verteidiger" oder "Angreifer" in der spalte "Ziel" zus�tzlich zum Zielnamen
+
+genannt, dann kann dieses missionsziel nur von dem Verteidiger bzw. Angreifer erreicht werden.
+
+Aufstellung der Einheiten
+
+Zu Beginn wird ausgew�rfelt wer zuerst seine Aufstellungszone (Spielfeldkante) ausw�hlen darf. Der Mitspieler hat
+dann automatische die gegen�berliegende kurze Kante des Spielfeldes. Ausnahme ist die Mission 4. Hier stellt der
+Clan-Spieler seine Einheiten in der Mitte des Spielfeldes auf. Der andere Spieler an den beiden kurzen Kanten des
+Spielfeldes.
+
+                                Der Krieg von 3039
+   � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                         offiziell von Catalyst Game Labs.
+
+                                                  Seite 11
+
+
+                      Der Krieg von 3039
+
+Verwendetes Regelset
+
+Gespielt werden kann nach den BattleTech Alpha Strike Quick Rules oder nach den Regeln der Commander`s Edition
+
+Schadensw�rfel
+
+Ich pers�nlich bevorzuge die Methode "MULTIPLE ATTACK ROLLS". Es kan naber auch gerne jede andere Form
+gew�hlt werden. Mehr Informationen dazu auf meinem Blogbeitrag "Schadensw�rfel in Battletech Alpha Strike".
+
+                                      Der Krieg von 3039
+        � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                              offiziell von Catalyst Game Labs.
+
+                                                         Seite 12
+
+
+                                   Der Krieg von 3039
+
+Mission 1 - Operation Bulldog's Bite
+
+Schauplatz: Kentares IV, 3039
+
+Missionsart: Angriff / Durchbruch
+
+Beteiligte: Davion Guards (Vereinten Commonwealth) vs. Dieron Regulars (Draconis Kombinat)
+
+Empfohlene Punktzahl: 250-300 PV
+
+Spielfeldgr��e: 180�120 cm
+
+Hintergrund
+
+Die Offensive beginnt. Die Davion Guards landen auf Kentares IV, um eine befestigte Verteidigungslinie der Dieron
+Regulars (Kurita) zu durchbrechen. Ihre Aufgabe: den Br�ckenkopf sichern, bevor schwere Unterst�tzung eintrifft.
+
+Missionsziele
+
+Ziel           Bedingungen                                                                  Sieg-
+                                                                                            punkte
+
+Angreifer:     Mindestens 50 % der Davion Guards m�ssen bis Runde 8 das                     3
+Durchbruch
+               Draconis Spielfeldende erreichen und die Karte dar�ber
+
+               verlassen.
+
+Kommandolanze  Zerst�rung der kompletten gegnerischen HQ-Einheit                            2
+
+zerst�ren      (Kommandolanze)
+
+Verteidiger:   Weniger als 20 % der Davion Guards erreichen bis Runde 8 das 2
+Verhinderung   Draconis Spielfeldende.
+
+                                   Der Krieg von 3039
+      � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                            offiziell von Catalyst Game Labs.
+
+                                                     Seite 13
+
+
+                      Der Krieg von 3039
+
+Aufstellung (�ber die kurze Kante des Spielfeldes)
+
+- Angreifer: Davion Guards . Aufstellung �ber eine der kurzen Kanten des Spielfelds
+- Verteidiger: - Dieron Regulars. Aufstellung �ber die den Davions gegen�berliegende kurze Kante des Spielfeldes
+
+Sonderregeln
+
+-Kommandolanze: Jeder Spieler bestimmt eine seiner Lanzen als Kommandolanze
+
+- Verst�rkung droht: In Runde 6 erscheinen auf einem zuf�lligen Spielfeldrand (ausw�rfeln) 1-2 zus�tzliche Kurita-
+Lanzen (100 PV Gesamtwert).
+
+-Forced withdrawal-Regel: Ein Einheit welche die gesamte Panzerung und die H�lfte ihrer Strukturpunkte verloren hat,
+muss sich zur�ckziehen. Bei einem erzwungenen R�ckzug m�ssen besch�digte Einheiten sich vom Schlachtfeld
+zur�ckziehen. Eine Einheit, die einen erzwungenen R�ckzug durchf�hrt, muss sich in Richtung ihrer Heimatgrenze
+bewegen. Muss jedoch keine Spr�ngen oder Sprints aufwenden. Sie kann sich auch r�ckw�rts bewegen, wenn der
+kontrollierende Spieler dies w�nscht.
+
+-Spieldauer: Maximal 8 Runden
+
+Spielfeldgestaltung
+
+Das Spielfeld zeigt ein breites Tal mit vereinzelten H�geln. Mit einer Stra�e entlang der Mitte (von kurzer zur kurzen
+Kante).
+
+- Zentrale Linie: 4-8 Geb�ude in der Mitte der Karte oder entlang der Strasse.
+
+- Seiten: Jeweils kleine W�lder und Tr�mmerfelder.
+
+                                      Der Krieg von 3039
+        � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                              offiziell von Catalyst Game Labs.
+
+                                                         Seite 14
+
+
+                                  Der Krieg von 3039
+
+Mission 2 - Stahl im Nebel
+
+Schauplatz: Proserpina, 3039
+
+Missionsart: Begegnungsgefecht
+
+Beteiligte: Crucis Lancers (Vereinten Commonwealth) vs. Proserpina Hussars (Draconis Kombinat)
+
+Empfohlene Punktzahl: 275-325 PV
+
+Spielfeldgr��e: 180�120 cm
+
+Hintergrund
+
+Ein n�chtlicher Aufkl�rungseinsatz ger�t au�er Kontrolle, als sich beide Seiten im Nebel begegnen. Chaos, Rauch und
+begrenzte Sicht dominieren das Gefecht.
+
+Missionsziele
+
+Ziel         Bedingungen                                                                        Sieg-
+                                                                                                punkte
+
+Ausschalten  Mehr Gegner vernichten als der Gegner eigene Einheiten                             3
+
+             zerst�rt (Gemessen an den PV-Punkten)
+
+Vernichtung  Alle gegnerischen Einheiten zerst�rt oder zum R�ckzug (Forced                      4
+
+             Withdrawal) gezwungen
+
+�berleben    Mindestens 40% der eigenen Einheiten haben �berlebt.                               2
+
+                                   Der Krieg von 3039
+      � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                            offiziell von Catalyst Game Labs.
+
+                                                     Seite 15
+
+
+                      Der Krieg von 3039
+
+Aufstellung (�ber die kurze Kante des Spielfeldes)
+
+- Angreifer: Crucis Lancers . Aufstellung �ber eine der kurzen Kanten des Spielfelds
+- Verteidiger: - Proserpina Hussars. Aufstellung �ber die den Davions gegen�berliegende kurze Kante des Spielfeldes
+
+Sonderregeln
+
+- Nebel & Rauch: Fernkampfangriffe �ber 24" erhalten +2 als Treffermodi kator.
+-Forced withdrawal-Regel: Ein Einheit welche die gesamte Panzerung und die H�lfte ihrer Strukturpunkte verloren hat,
+muss sich zur�ckziehen. Bei einem erzwungenen R�ckzug m�ssen besch�digte Einheiten sich vom Schlachtfeld
+zur�ckziehen. Eine Einheit, die einen erzwungenen R�ckzug durchf�hrt, muss sich in Richtung ihrer Heimatgrenze
+bewegen. Muss jedoch keine Spr�ngen oder Sprints aufwenden. Sie kann sich auch r�ckw�rts bewegen, wenn der
+kontrollierende Spieler dies w�nscht.
+-Spieldauer: Maximal 8 Runden
+
+Spielfeldgestaltung
+
+Ein leicht bewaldetes Gebiet mit vereinzelten Geb�uden und H�geln.
+- Zentral: Dichte Waldst�cke und einige wenige Ruinen / Geb�ude.
+- R�nder: 2-3 klare Schneisen mit weiten Sichtlinien.
+
+                                      Der Krieg von 3039
+        � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                              offiziell von Catalyst Game Labs.
+
+                                                         Seite 16
+
+
+                                  Der Krieg von 3039
+
+Mission 3 - Feuer �ber Dieron
+
+Schauplatz: Dieron, 3039
+
+Missionsart: Bodenoffensive
+
+Beteiligte: 5th Donegal Guards (Vereinten Commonwealth) vs. Benjamin Regulars (Drakonis Kombinat)
+
+Empfohlene Punktzahl: 300-350 PV
+
+Spielfeldgr��e: 180�120 cm
+
+Hintergrund
+
+W�hrend die Truppen der Lyraner in Dieron einmarschieren, versuchen die Kurita-Verteidiger, eine Nachschublinie zu
+halten.
+
+Missionsziele
+
+Ziel                         Bedingungen                                                           Sieg-
+                                                                                                   punkte
+
+Verteidiger: Nachschub       Mindestens 2 der 3 Nachschubdepots sind nicht                         3
+
+sichern                      zerst�rt
+
+Angreifer: Nachschub         Mindestens 2 der 3 Nachschubdepots sind zerst�rt                      3
+
+zerst�ren
+
+Schw�chung                   mindestens 50% der gegnerischen Einheiten (% von PV) 2
+                             sind zerst�rt
+
+                                   Der Krieg von 3039
+      � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                            offiziell von Catalyst Game Labs.
+
+                                                     Seite 17
+
+
+                      Der Krieg von 3039
+
+Aufstellung (�ber die kurze Kante des Spielfeldes)
+
+- Angreifer: 5th Donegal Guards . Aufstellung �ber eine der kurzen Kanten des Spielfelds
+- Verteidiger: - Benjamin Regulars. Aufstellung �ber die den Donegals gegen�berliegende kurze Kante des Spielfeldes
+
+Sonderregeln
+
+-Forced withdrawal-Regel: Ein Einheit welche die gesamte Panzerung und die H�lfte ihrer Strukturpunkte verloren hat,
+muss sich zur�ckziehen. Bei einem erzwungenen R�ckzug m�ssen besch�digte Einheiten sich vom Schlachtfeld
+zur�ckziehen. Eine Einheit, die einen erzwungenen R�ckzug durchf�hrt, muss sich in Richtung ihrer Heimatgrenze
+bewegen. Muss jedoch keine Spr�ngen oder Sprints aufwend. Sie kann sich auch r�ckw�rts bewegen, wenn der
+kontrollierende Spieler dies w�nscht.
+Nachschubdepots: 12 Strukturpunkte. F�r die Nachschubdepots gilt ein TMM von 0. (und nicht von -4 wie sonst f�r
+immobile Strukturen/Einheiten)
+-Spieldauer: Maximal 8 Runden
+
+Spielfeldgestaltung
+
+Ein industrielles Gebiet mit Depots, Fabriken und Stra�en.
+- Zentral: Drei markierte Nachschubpunkte/Nachschubgeb�ude (z. B. Containerfelder, Geb�ude oder Lagerhallen).
+
+                                      Der Krieg von 3039
+        � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                              offiziell von Catalyst Game Labs.
+
+                                                         Seite 18
+
+
+                      Der Krieg von 3039
+
+Mission 4 - Ehre und Schatten
+
+Schauplatz: Kessel, 3039
+Missionsart: Duell / Spezialmission
+Beteiligte: Second Donegal Guards (Vereinten Commonwealth) vs. Twelfth Sun Zhang (Drakonis Kombinat) - Elite-
+Lanzen beider Seiten
+Empfohlene Punktzahl: 200-250 PV
+Spielfeldgr��e: 180�120 cm
+
+Hintergrund
+
+Zwei gegnerische Elitekommandos treffen sich in einem zerst�rten Stadtgebiet. Alte Rechnungen sollen beglichen
+werden - nach samurai-�hnlichem Ehrenkodex.
+
+                                      Der Krieg von 3039
+        � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                              offiziell von Catalyst Game Labs.
+
+                                                         Seite 19
+
+
+               Der Krieg von 3039
+
+Missionsziele
+
+Ziel           Bedingungen                                                                           Sieg-
+                                                                                                     punkte
+
+Kommandolanze  Zerst�rung der kompletten gegnerischen HQ-Einheit                                     3
+
+zerst�ren      (Kommando Lanze)
+
+�berleben      �berlebe mit mindestens 40 % der eigenen Einheiten                                    2
+
+               (gemessen an der Gesamt-PV).
+
+Gezielte       Zerst�rung des Mechs des gegnerischen Kommandeurs                                     1
+Vernichtung
+
+Aufstellung (�ber die kurze Kante des Spielfeldes)
+
+- Angreifer Second Donegal Guards: Aufstellung �ber eine der kurzen Kanten des Spielfelds
+- VerteidigerTwelfth Sun Zhang : Aufstellung �ber die gegen�berliegende kurze Kante des Spielfeldes
+
+Sonderregeln
+
+- Spieldauer: Maximal 6 Runden
+- Ehrenkodex: Kein R�ckzug.
+- Kommandolanze: Jeder Spieler bestimmt eine seiner Lanzen als Kommandolanze
+-Kommandeur: Jeder Spieler bestimmt eine seiner Einheiten der Kommandolanze als Kommandeur
+
+Spielfeldgestaltung
+
+St�dtisches Gel�nde mit engen Stra�en und zerst�rten Geb�uden.
+
+- Zentral: Ruinen und Geb�ude
+- R�nder: Teilweise offenes Gel�nde. Wenig Wald und wenige Geb�ude
+
+                                   Der Krieg von 3039
+      � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                            offiziell von Catalyst Game Labs.
+
+                                                     Seite 20
+
+
+                      Der Krieg von 3039
+
+Mission 5 - Der R�ckzug von Benjamin
+
+Schauplatz: Benjamin, 3040
+Missionsart: Verteidigung / R�ckzug
+Beteiligte: Davion Assault Guards (Vereinten Commonwealth) vs. Benjamin Regulars (Draconis Kombinat)
+Empfohlene Punktzahl: 325-375 PV
+Spielfeldgr��e: 180 � 120 cm
+
+                                      Der Krieg von 3039
+        � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                              offiziell von Catalyst Game Labs.
+
+                                                         Seite 21
+
+
+                           Der Krieg von 3039
+
+Hintergrund
+
+Nach Monaten zerm�rbender K�mpfe ziehen sich die Davion-Truppen geordnet zur�ck. Die Benjamin Regulars wittern
+ihre Chance, um einen entscheidenden Schlag zu landen.
+
+Missionsziele
+
+Ziel          Bedingungen                                                                Sieg-
+                                                                                         punkte
+
+Angreifer:    Der Angreifer (Draconis K.) muss mindestens 60 % der                       3
+
+Vernichtung   R�ckzugseinheiten der Davion Assualt Guards vernichten.
+
+Verteidiger:  Mind. 40% (der PV) Davion Einheiten verlassen das Spielfeld �ber die 3
+Durchbruch    Aufstellungszonen (rechte oder linke) des Gegners
+
+Aufstellung (�ber die kurze Kante des Spielfeldes)
+
+- Angreifer Benjamin Regulars: Aufstellung �ber die beiden kurzen Kanten des Spielfelds
+- Verteidiger Davion Assault Guards: Aufstellung in der Mitte des Spielfeldes
+
+Sonderregeln
+
+-Spieldauer: Maximal 8 Runden
+- R�ckzug unter Beschuss: Ab Runde 5 erhalten alle Kurita-Einheiten einen Bonus von -1 auf die Angriffsw�rfe.
+
+Spielfeldgestaltung
+
+Ein verw�stetes Tal mit W�ldern, zerst�rten Geb�uden und Tr�mmern.
+
+- Zentral: Viele Tr�mmerhaufen (Rough Terrain, auch oft Sichtlinienblockierend) .
+
+                                   Der Krieg von 3039
+      � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                            offiziell von Catalyst Game Labs.
+
+                                                     Seite 22
+
+
+                      Der Krieg von 3039
+
+- R�nder: Evakuierungszonen (Missionsziel f�r Davion). Freies Feld mit kleinen Baumbest�nden
+
+Szenariosieg
+
+Die f�nf Missionen k�nnen einzeln gespielt oder als Mini-Kampagne verbunden werden.
+Die Seite mit mehr Gesamtpunkten nach allen Missionen gilt als Sieger der 3039er-Offensive.
+
+                                      Der Krieg von 3039
+        � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                              offiziell von Catalyst Game Labs.
+
+                                                         Seite 23
+
+
+                      Der Krieg von 3039
+
+Erg�nzungen und weiterf�hrende
+Informationen
+
+Geschichte auf Sarna: https://www.sarna.net/wiki/War_of_3039
+ Farbschemas: https://camospecs.com/
+ Master Unit List f�r Einheitenkarten: http://masterunitlist.info/
+ Alpha Strike Quick Start Rules: https://battletech.com/qsr/
+ Jeffs BattleTech Tools - List builder: https://jeffs-bt-tools.github.io/battletech-tools/alpha-strike
+
+- Historical: War of 3039 (zur Erweiterung des Geschichtshintergrundes) ==>Historical: War of 3039 - BattleTechWiki
+
+                                      Der Krieg von 3039
+        � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                              offiziell von Catalyst Game Labs.
+
+                                                         Seite 24
+
+
+                      Der Krieg von 3039
+
+Impressum
+
+Titel des Buches:Der Krieg von 3039
+Autor: S�ren Spieckermann
+Herausgeber: S�ren Spieckermann
+Kontakt: Stauferstrasse 26, 74523 Schw�bisch Hall, Germany / Telefon: 0172 308 32 88
+Webseite: https://mechstrategen.de
+Layout, Satz & Gestaltung: S�ren Spieckermann
+Bildmaterial: KI-generierte Illustrationen (erstellt mit Unterst�tzung von OpenAI / DALL�E) sowie ggf. eigene Gra ken
+und Tabellen
+Urheberrechtshinweis: � 2026 S�ren Spieckermann
+Alle Rechte vorbehalten. Dieses Werk ist urheberrechtlich gesch�tzt. Jede Verwertung au�erhalb der engen Grenzen
+des Urheberrechtsgesetzes ist ohne Zustimmung des Autors unzul�ssig und strafbar. Dies gilt insbesondere f�r
+Vervielf�ltigungen, �bersetzungen, Mikrover lmungen sowie die Einspeicherung und Verarbeitung in elektronischen
+Systemen.
+Haftungsausschluss: Alle Inhalte wurden sorgf�ltig recherchiert und nach bestem Wissen erstellt. Der Autor
+�bernimmt jedoch keine Haftung f�r die Vollst�ndigkeit, Richtigkeit oder Aktualit�t der Angaben.
+Kontaktadresse nach EU-Produktsicherheitsverordnung: soeren.spieckermann@web.de
+� 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                                      Der Krieg von 3039
+        � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht
+
+                              offiziell von Catalyst Game Labs.
+
+                                                         Seite 25
+
+
+  Der Krieg von 3039
+
+Im Jahr 3039 entfesselt das Vereinte Commonwealth eine ambiti�se Invasion des
+Draconis-Kombinats, doch unerwarteter Widerstand und interne Rivalit�ten
+gef�hrden den Erfolg.
+Theodore Kurita kontert mit der Operation OROCHI, einer ra nierten
+T�uschungsaktion, die die FedCom-Oberf�hrung in die Irre f�hrt und den Krieg in
+eine entscheidende Gegenoffensive verwandelt.
+W�hrend territorial kaum Ver�nderungen erwirkt werden, hat der Kon ikt
+weitreichende Folgen f�r die strategische Landschaft der Inneren Sph�re und das
+Ansehen des Hauses Kurita.

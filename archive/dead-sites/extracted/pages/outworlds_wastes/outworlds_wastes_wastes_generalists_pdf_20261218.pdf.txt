@@ -1,0 +1,921 @@
+SOURCE: https://raw.githubusercontent.com/Eudicods/outworlds-wastes/rules-pdf/generalists.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/outworlds_wastes/outworlds_wastes_wastes_generalists_pdf_20261218.pdf
+TITLE: Outworlds Wastes: generalists.pdf
+
+5                                                     60
+8                                                     Inner Sphere
+5                                                     Standard
+300 Fusion                                            Missile Boat
+
+                                                           (hexes)
+
+      LRM 10                LT 4 1/Msl [M,C,S]        6 7 14 21     2*    LT(C)       CT(C)                       RT(C)      3
+
+        w/Artemis IV        LA 5 5 [DE]               -- 4 8 12     3     LL          RA                          RL         3
+-1 ER Medium Laser          RA 5 5 [DE]               -- 4 8 12
+-1 ER Medium Laser          RT 3 5 [DE]               --3 6 9       4     LA          RA                          RA         4
+-1 Medium Laser (R)         RT 3 5 [DE]               --3 6 9
+-1 Medium Laser (R)         LT -- [E]                 ---- -- 6     5     LA          RL                          RA         6
+                            RT -- [E]                 ---- -- --
+      ECM Suite (Guardian)                                          6     LL          RT                          RL         6
+                                                      ---- -- --
+      Targeting Computer                              ---- -- --    7     LT          CT                          RT         6
+                                                      ---- -- --
+                                                      ---- -- --    8     CT          LT                          CT         6
+                                                      ---- -- --
+Total Heat (Dissipation): 20 (24)                     ---- -- --    9     RT          LL                          LT         8
+                                                      ---- -- --
+                                                                    10    RA          LA                          LA         8
+
+                                                                    11    RL          LA                          LL         10
+
+      Punch                 LA -- 6                                 12    HD          HD                          HD         10
+                            RA -- 6
+      Punch                 -- -- 12                                *A result of 2 may inict a critical hit.
+-2 Kick                     -- -- 12                                Artemis IV FCS: +2
+-1 Club                     -- -- 18
+Vs Death From Above         -- -- 6/hex
+Vs Charge                   -- ----
+-1 Push
+
+Ammo: (LRM 10 Artemis) 12                                           1 LT  LA          RT                      LL         RL      RL
+Quirks: Hyper-Extending Actuators, Exposed Actuators
+                                                                    2 LT  LT          RT                      LL         RL      RL
+
+                                                                    3 CT  CT          CT                      LL         RL      RL
+
+1471                                                                4 LA  RT          RA                      LL         LL      RL
+
+                                                                    5 LA  RA          RA                      LL         LL      RL
+
+                                                                    6 HD  HD          HD                      LL         LL      RL
+
+                                                                                                                                                                                      Overow
+
+                                                      Roll Again
+
+Ferro-Fibrous                                                             Ferro-Fibrous
+Ferro-Fibrous                                                             Ferro-Fibrous
+Ferro-Fibrous                                                             Ferro-Fibrous
+Ferro-Fibrous                                                             Ferro-Fibrous
+Ferro-Fibrous                                                             Ferro-Fibrous
+Ferro-Fibrous                                                             Ferro-Fibrous
+Ferro-Fibrous                                                             Ferro-Fibrous
+
+                 (CASE)
+
+                                                      Roll Again                                                                      Heat                      Double  Heat Sinks:
+                                                                                                                                     Level*                                  12 (24)
+                                                                          Roll Again                                                                 Effects
+CASE                                                                      Roll Again                                                   30    Shutdown
+Roll Again                                                                Roll Again                                                   28    Ammo Exp, avoid on 8+
+Roll Again                                                                Roll Again                                                   26    Shutdown, avoid on 10+
+Roll Again                                                                Roll Again                                                   25    -5 Movement Points
+                                                                          Roll Again                                                   24    +4 Modier to Fire
+Roll Again                                                                Roll Again                                                   23    Ammo Exp, avoid on 6+
+Roll Again                                                                                                                             22    Shutdown, avoid on 8+
+                                                                          Roll Again                                                   20    -4 Movement Points
+                                                                          Roll Again                                                   19    Ammo Exp, avoid on 4+
+                                                                                                                                       18    Shutdown, avoid on 6+
+                                                                                                                                       17    +3 Modier to Fire
+                                                                                                                                       15    -3 Movement Points
+                                                                                                                                       14    Shutdown, avoid on 4+
+                                                                                                                                       13    +2 Modier to Fire
+                                                                                                                                       10    -2 Movement Points
+                                                                                                                                        8    +1 Modier to Fire
+                                                                                                                                        5    -1 Movement Points
+
+
+              5                               55
+              8                               Inner Sphere
+              5                               Standard
+              275 Fusion                      Sniper
+
+                                                   (hexes)
+
+ER PPC                   RA  15 10 [DE]       -- 7 14 23
+                             4 1/Msl [M,C,S]  3 7 14 21
+Jettison-Capable Weapon
+
+Enhanced LRM 10          RT                                                        2*    LT(C)  CT(C)                            RT(C)      3
+
+w/Artemis IV                                                                       3     LL     RA                               RL         3
+
+                                                                                   4     LA     RA                               RA         4
+
+Total Heat (Dissipation): 19 (22)                                                  5     LA     RL                               RA         6
+
+                                                                                   6     LL     RT                               RL         6
+
+                                                                                   7     LT     CT                               RT         6
+
+     Punch               LA -- 6              ---- -- --                           8     CT     LT                               CT         6
+                         RA -- 6              ---- -- --
+     Punch               -- -- 11             ---- -- --                           9     RT     LL                               LT         8
+-2 Kick                  -- -- 11             ---- -- --
+-1 Club                  -- -- 17             ---- -- --                           10    RA     LA                               LA         8
+Vs Death From Above      -- -- 5.5/hex        ---- -- --
+Vs Charge                -- ----              ---- -- --                           11    RL     LA                               LL         10
+-1 Push
+                                                                                   12    HD     HD                               HD         10
+
+                                                                                   *A result of 2 may inict a critical hit.
+                                                                                   Artemis IV FCS: +2
+
+Ammo: (NLRM 10 Artemis) 24                                                         1 LT  LA     RT                           LL         RL      RL
+Quirks: Battle Fists (LA), Battle Fists (RA), Rugged (1 Point), Ubiquitous (Inner
+Sphere), Ubiquitous (Clans)                                                        2 LT  LT     RT                           LL         RL      RL
+
+                                                                                   3 CT  CT     CT                           LL         RL      RL
+
+        1560                                                                       4 LA  RT     RA                           LL         LL      RL
+
+                                                                                   5 LA  RA     RA                           LL         LL      RL
+
+                                                                                   6 HD  HD     HD                           LL         LL      RL
+
+                                                                                                                                                                                                     Overow
+
+                                        Roll Again
+
+        Endo Steel                                                                       Endo Steel
+        Endo Steel                                                                       Endo Steel
+        Endo Steel                                                                       Ferro-Fibrous
+        Endo Steel                                                                       Ferro-Fibrous
+        Ferro-Fibrous                                                                    Ferro-Fibrous
+        Ferro-Fibrous
+        Ferro-Fibrous
+        Roll Again
+
+                         (CASE II)
+
+        CASE II                         Roll Again                                                                                                   Heat                      Double  Heat Sinks:
+        Endo Steel                                                                                                                                  Level*                                  11 (22)
+        Endo Steel                                                                                                                                                  Effects
+        Endo Steel                                                                       Endo Steel                                                   30    Shutdown
+        Endo Steel                                                                       Endo Steel                                                   28    Ammo Exp, avoid on 8+
+        Ferro-Fibrous                                                                    Ferro-Fibrous                                                26    Shutdown, avoid on 10+
+        Ferro-Fibrous                                                                    Ferro-Fibrous                                                25    -5 Movement Points
+        Ferro-Fibrous                                                                    Ferro-Fibrous                                                24    +4 Modier to Fire
+                                                                                                                                                      23    Ammo Exp, avoid on 6+
+        Endo Steel                                                                       Endo Steel                                                   22    Shutdown, avoid on 8+
+        Ferro-Fibrous                                                                    Ferro-Fibrous                                                20    -4 Movement Points
+                                                                                                                                                      19    Ammo Exp, avoid on 4+
+                                                                                                                                                      18    Shutdown, avoid on 6+
+                                                                                                                                                      17    +3 Modier to Fire
+                                                                                                                                                      15    -3 Movement Points
+                                                                                                                                                      14    Shutdown, avoid on 4+
+                                                                                                                                                      13    +2 Modier to Fire
+                                                                                                                                                      10    -2 Movement Points
+                                                                                                                                                       8    +1 Modier to Fire
+                                                                                                                                                       5    -1 Movement Points
+
+
+              5                                 55
+              8                                 Inner Sphere
+              5                                 Standard
+              275 XL                            Skirmisher
+
+                                                     (hexes)
+
+Ultra AC/10              RA  4 10/Sht [DB,R/C]  -- 6 12 18
+
+Jettison-Capable Weapon      5 5 [DE]           -- 4 8 12
+                             4 2/Msl [M,C]      --3 6 9
+ER Medium Laser          HD                                                  2* LT(C) CT(C) RT(C) 1                           2
+
+Streak SRM 6             LT                                                  3     LL      RA      RL                  1      2
+
+                                                                             4     LA      RA      RA                  1      3
+
+Total Heat (Dissipation): 17 (20)                                            5     LA      RL      RA                  1      3
+
+                                                                             6     LL      RT      RL                  1      4
+
+     Punch               LA -- 6                ---- -- --                   7     LT      CT      RT                  1      4
+                         RA -- 6                ---- -- --
+     Punch               -- -- 11               ---- -- --                   8     CT      LT      CT                  2      4
+-2 Kick                  -- -- 11               ---- -- --
+-1 Club                  -- -- 17               ---- -- --                   9     RT      LL      LT                  2      5
+Vs Death From Above      -- -- 5.5/hex          ---- -- --
+Vs Charge                -- ----                ---- -- --                   10    RA      LA      LA                  2      5
+-1 Push
+                                                                             11    RL      LA      LL                  2      6
+
+                                                                             12    HD      HD      HD                  2      6
+
+                                                                             *A result of 2 may inict a critical hit.
+
+Ammo: (Streak SRM 6) 15, (Ultra AC/10) 20                                    1 LT      LA      RT  LL                     RL  RL
+
+Quirks: Command Mech, Extended Torso Twist, Improved Communications,         2 LT      LT      RT  LL                     RL  RL
+Protected Actuators, Ubiquitous (Inner Sphere), Ubiquitous (Clans), Cramped
+Cockpit                                                                      3 CT CT           CT  LL                     RL  RL
+
+1481                                                                         4 LA      RT      RA  LL                     LL  RL
+
+                                                                             5 LA RA           RA  LL                     LL  RL
+
+                                                                             6 HD HD           HD  LL                     LL  RL
+
+                                                                                                                                                                                   Overow
+
+Roll Again                              Roll Again                                 Roll Again                                      Heat                      Double  Heat Sinks:
+Roll Again                                                                                                                        Level*                                  10 (20)
+Roll Again                                                                         Roll Again                                                     Effects
+Roll Again                                                                         Roll Again                                       30    Shutdown
+Roll Again                                                                         Roll Again                                       28    Ammo Exp, avoid on 8+
+Roll Again                                                                         Roll Again                                       26    Shutdown, avoid on 10+
+Roll Again                                                                         Roll Again                                       25    -5 Movement Points
+Roll Again                                                                         Roll Again                                       24    +4 Modier to Fire
+                                                                                   Roll Again                                       23    Ammo Exp, avoid on 6+
+                 (CASE)                                                            Roll Again                                       22    Shutdown, avoid on 8+
+                                                                                   Roll Again                                       20    -4 Movement Points
+CASE                                                                                                                                19    Ammo Exp, avoid on 4+
+Roll Again                                                                                                                          18    Shutdown, avoid on 6+
+Roll Again                                                                                                                          17    +3 Modier to Fire
+Roll Again                                                                                                                          15    -3 Movement Points
+                                                                                                                                    14    Shutdown, avoid on 4+
+                                                                                                                                    13    +2 Modier to Fire
+                                                                                                                                    10    -2 Movement Points
+                                                                                                                                     8    +1 Modier to Fire
+                                                                                                                                     5    -1 Movement Points
+
+
+6                                         50
+9                                         Inner Sphere
+6                                         Standard
+300 XL                                    Striker
+
+      ER Large Laser     RA 12 8 [DE]          (hexes)     2*        LT(C)       CT(C)                   RT(C)
+-2 Medium X-Pulse Laser  LT 6 6 [P]                                                                        RL
+-2 Medium X-Pulse Laser  RT 6 6 [P]            -- 7 14 19  3         LL          RA                       RA
+-2 Medium X-Pulse Laser  RT 6 6 [P]            --3 6 9                                                    RA
+                         LA 3 5 [DE]           --3 6 9     4         LA          RA                        RL
+      Medium Laser       RA 3 5 [DE]           --3 6 9                                                     RT
+                         CT -- 2 [DB,AI]       --3 6 9     5         LA          RL                       CT
+      Medium Laser       CT -- 2 [DB,AI]       --3 6 9                                                     LT
+                                               --1 2 3     6         LL          RT                       LA
+      Machine Gun                              --1 2 3                                                     LL
+                                                           7         LT          CT                       HD
+      Machine Gun                              ---- -- --
+                                               ---- -- --  8         CT          LT
+                                               ---- -- --
+Total Heat (Dissipation): 36 (24)              ---- -- --  9         RT          LL
+                                               ---- -- --
+                                               ---- -- --  10        RA          LA
+                                               ---- -- --
+      Punch              LA -- 5                           11        RL          LA
+                         RA -- 5
+      Punch              -- -- 10                          12        HD          HD
+-2 Kick                  -- -- 10
+-1 Club                  -- -- 15                          *A result of 2 may inict a critical hit.
+Vs Death From Above      -- -- 5/hex
+Vs Charge                -- ----
+-1 Push
+
+Ammo: (MG) 100                                             1 LT  LA          RT  LL                  RL  RL
+Quirks: Distracting, Easy to Pilot
+                                                           2 LT  LT          RT  LL                  RL  RL
+
+                                                           3 CT CT           CT  LL                  RL  RL
+
+1426                                                       4 LA  RT          RA  LL                  LL  RL
+
+                                                           5 LA RA           RA  LL                  LL  RL
+
+                                                           6 HD HD           HD  LL                  LL  RL
+
+                                                                                                                                                                 Overow
+
+                                          Roll Again
+
+Roll Again                                                       Roll Again
+Roll Again                                                       Roll Again
+Roll Again                                                       Roll Again
+Roll Again                                                       Roll Again
+Roll Again                                                       Roll Again
+Roll Again
+Roll Again
+
+                 (CASE II)
+
+                                                                                                                 Heat                      Double  Heat Sinks:
+                                                                                                                Level*                                  12 (24)
+                                                                                                                                Effects
+CASE II                                                          Roll Again                                       30    Shutdown
+Roll Again                                                       Roll Again                                       28    Ammo Exp, avoid on 8+
+Roll Again                                                       Roll Again                                       26    Shutdown, avoid on 10+
+Roll Again                                                       Roll Again                                       25    -5 Movement Points
+Roll Again                                                       Roll Again                                       24    +4 Modier to Fire
+Roll Again                                                       Roll Again                                       23    Ammo Exp, avoid on 6+
+                                                                                                                  22    Shutdown, avoid on 8+
+                                                                                                                  20    -4 Movement Points
+                                                                                                                  19    Ammo Exp, avoid on 4+
+                                                                                                                  18    Shutdown, avoid on 6+
+                                                                                                                  17    +3 Modier to Fire
+                                                                                                                  15    -3 Movement Points
+                                                                                                                  14    Shutdown, avoid on 4+
+                                                                                                                  13    +2 Modier to Fire
+                                                                                                                  10    -2 Movement Points
+                                                                                                                   8    +1 Modier to Fire
+                                                                                                                   5    -1 Movement Points
+
+
+              8                              50                 Commander Hit +1 Driver Hit                                                        +2
+              12                             Inner Sphere
+                                             Standard           Modier to all skill rolls          Modier to Driving skill rolls
+                  Hover                      Striker
+                  165 ICE
+                                                  (hexes)
+
+LRM 5                      FR 1/Msl [M,C,S]  6 7 14 21          Turret Locked                                                      Engine Hit
+LRM 5                      FR 1/Msl [M,C,S]  6 7 14 21
+SRM 6                      TU 2/Msl [M,C,S]  --3 6 9            Sensor Hits                                                           +1 +2 +3 D
+Streak SRM 2               RS 2/Msl [M,C]    --3 6 9
+Streak SRM 2               LS 2/Msl [M,C]    --3 6 9            Motive System Hits                                                    +1 +2 +3
+Machine Gun                TU 2 [DB,AI]      --1 2 3
+Machine Gun                TU 2 [DB,AI]      --1 2 3                                       Stabilizers
+
+                                                                Front                      Left                                       Right
+                                                                Rear                       Turret
+
+vs Charge                  -- 5/hex          ---- -- --                2                   1                                       1            2
+
+                                                                       3                   1                                       2            2
+
+                                                                       4                   1                                       2            3
+
+Ammo: (LRM 5) 24, (MG) 200, (SRM 6) 15, (Streak SRM 2) 50              5                   1                                       3            3
+Features Infantry Compartment (4 tons)
+                                                                       6                   1                                       3            4
+
+                                                                       7                   1                                       3            4
+
+                                                                       8                   2                                       3            4
+
+794                                                                    9                   2                                       4            5
+
+                                                                       10                  2                                       4            5
+
+                                                                       11                  2                                       5            6
+
+                                                                       12                  2                                       5            6
+
+              Front (critical)               Rear (critical)     Side (critical)                                                                                 No Effect
+                   Front                           Rear               Side                                                                                       Minor damage; +1 modier to all Driving Skill Rolls
+                   Front                           Rear               Side                                                                                       Moderate damage; -1 Cruising MP, +2 modier to all
+                                                                     Front                                                                                       Driving Skill Rolls
+                Right Side                      Left Side              Side                                                                                      Heavy damage; only half Cruising MP (round fractions up),
+                    Front                          Rear                Side                                                                                      +3 modier to all Driving Skill Rolls
+                    Front                          Rear                                                                                                          Major damage; no movement for the rest of the game
+                    Front                          Rear         Side (critical)*                                                                                 Vehicle is immobile.
+                                                                      Rear
+                 Left Side                     Right Side            Turret                                                                  Hit from rear       +1  Tracked, Naval         +0
+                   Turret                         Turret             Turret
+                   Turret                         Turret                                                                                     Hit from the sides  +2  Wheeled                +2
+                                                                Turret (critical)
+              Turret (critical)              Turret (critical)
+
+                                                                                                                                                                     Hovercraft, Hydrofoil  +3
+
+                                                                                                                                                                     WiGE                   +4
+
+* A result of 2 or 12 (or an 8 if the attack strikes the side) may inict a critical hit on the vehicle. For each result of 2 or       *All movement and Driving Skill Roll penalties are cumulative. However, each Driving Skill Roll
+12 (or 8 for side attacks), apply damage normally to the armor in that section. The attacking player then automatically rolls         modier can only be applied once. For example, if a roll of 6-7 is made for a vehicle, inicting
+once on the Ground Combat Vehicle Critical Hits Table below (see Combat, p. 192, inTotal Warfare for more information).               a +1 modier, that is the only time that particular +1 can be applied; a subsequent roll of 6-7
+A result of 12 on the Ground Combat Vehicles Hit Location Table may inict critical hit against the turret; if the vehicle has         has no additional effect. This means the maximum Driving Skill Roll modier that can be
+no turret, a 12 indicates the chance of a critical hit on the side corresponding to the attack direction.                             inicted from the Motive System Damage Table is +6. If a unit's Cruising MP is reduced
+ The vehicle may suffer motive system damage even if its armor remains intact. Apply damage normally to the armor in                  to 0, it cannot move for the rest of the game, but is not considered an immobile target. In
+that section, but the attacking player also rolls once on the Motive System Damage Table at right (see Combat, p. 192, in             addition, all motive system damage takes effect at the end of the phase in which the damage
+Total Warfare for more information).                                                                                                  occurred. For example, if two units are attacking the same Combat Vehicle during the
+� Side hits strike the side as indicated by the attack direction. For example, if an attack hits the right side, all Side results     Weapon Attack Phase and the frst unit inicts motive system damage and rolls a 12, the -4
+strike the right side armor. If the vehicle has no turret, a turret hit strikes the armor on the side attacked.                       immobile target modier would not apply for the second unit. However, the -4 modier would
+                                                                                                                                      take effect during the Physical Attack Phase. If a hover vehicle is rendered immobile while
+                                                                                                                                      over a Depth 1 or deeper water hex, it sinks and is destroyed.
+
+                                     No Critical Hit                No Critical Hit                                                    No Critical Hit                   No Critical Hit
+                                        Driver Hit               Cargo/Infantry Hit                                                Weapon Malfunction                       Stabilizer
+                                                                Weapon Malfunction                                                                                         Turret Jam
+                                 Weapon Malfunction                                                                                 Cargo/Infantry Hit
+                                        Stabilizer                  Crew Stunned                                                          Stabilizer                 Weapon Malfunction
+                                         Sensors                       Stabilizer                                                                                         Turret Locks
+                                                                                                                                    Weapon Destroyed
+                                    Commander Hit                Weapon Destroyed                                                         Engine Hit                  Weapon Destroyed
+                                  Weapon Destroyed                     Engine Hit                                                                                        Ammunition**
+                                                                      Fuel Tank*                                                       Ammunition**                    Turret Blown Off
+                                       Crew Killed                                                                                       Fuel Tank*
+
+              *If Combat Vehicle has ICE engine only. If Combat Vehicle has a fusion engine, treat this result as Engine Hit.
+              ** If Combat Vehicle carries no ammunition, treat this result as Weapon Destroyed.
+
+
+              8                              50                 Commander Hit +1 Driver Hit                                                        +2
+              12                             Inner Sphere
+                                             Standard           Modier to all skill rolls          Modier to Driving skill rolls
+                  Hover                      Striker
+                  165 ICE
+                                                  (hexes)
+
+LRM 5                      FR 1/Msl [M,C,S]  6 7 14 21          Turret Locked                                                      Engine Hit
+LRM 5                      FR 1/Msl [M,C,S]  6 7 14 21
+SRM 6                      TU 2/Msl [M,C,S]  --3 6 9            Sensor Hits                                                           +1 +2 +3 D
+Streak SRM 2               RS 2/Msl [M,C]    --3 6 9
+Streak SRM 2               LS 2/Msl [M,C]    --3 6 9            Motive System Hits                                                    +1 +2 +3
+Machine Gun                TU 2 [DB,AI]      --1 2 3
+Machine Gun                TU 2 [DB,AI]      --1 2 3                                       Stabilizers
+
+                                                                Front                      Left                                       Right
+                                                                Rear                       Turret
+
+vs Charge                  -- 5/hex          ---- -- --                2                   1                                       1            2
+
+                                                                       3                   1                                       2            2
+
+                                                                       4                   1                                       2            3
+
+Ammo: (LRM 5) 24, (MG) 200, (SRM 6) 15, (Streak SRM 2) 50              5                   1                                       3            3
+Features Infantry Compartment (4 tons)
+                                                                       6                   1                                       3            4
+
+                                                                       7                   1                                       3            4
+
+                                                                       8                   2                                       3            4
+
+794                                                                    9                   2                                       4            5
+
+                                                                       10                  2                                       4            5
+
+                                                                       11                  2                                       5            6
+
+                                                                       12                  2                                       5            6
+
+              Front (critical)               Rear (critical)     Side (critical)                                                                                 No Effect
+                   Front                           Rear               Side                                                                                       Minor damage; +1 modier to all Driving Skill Rolls
+                   Front                           Rear               Side                                                                                       Moderate damage; -1 Cruising MP, +2 modier to all
+                                                                     Front                                                                                       Driving Skill Rolls
+                Right Side                      Left Side              Side                                                                                      Heavy damage; only half Cruising MP (round fractions up),
+                    Front                          Rear                Side                                                                                      +3 modier to all Driving Skill Rolls
+                    Front                          Rear                                                                                                          Major damage; no movement for the rest of the game
+                    Front                          Rear         Side (critical)*                                                                                 Vehicle is immobile.
+                                                                      Rear
+                 Left Side                     Right Side            Turret                                                                  Hit from rear       +1  Tracked, Naval         +0
+                   Turret                         Turret             Turret
+                   Turret                         Turret                                                                                     Hit from the sides  +2  Wheeled                +2
+                                                                Turret (critical)
+              Turret (critical)              Turret (critical)
+
+                                                                                                                                                                     Hovercraft, Hydrofoil  +3
+
+                                                                                                                                                                     WiGE                   +4
+
+* A result of 2 or 12 (or an 8 if the attack strikes the side) may inict a critical hit on the vehicle. For each result of 2 or       *All movement and Driving Skill Roll penalties are cumulative. However, each Driving Skill Roll
+12 (or 8 for side attacks), apply damage normally to the armor in that section. The attacking player then automatically rolls         modier can only be applied once. For example, if a roll of 6-7 is made for a vehicle, inicting
+once on the Ground Combat Vehicle Critical Hits Table below (see Combat, p. 192, inTotal Warfare for more information).               a +1 modier, that is the only time that particular +1 can be applied; a subsequent roll of 6-7
+A result of 12 on the Ground Combat Vehicles Hit Location Table may inict critical hit against the turret; if the vehicle has         has no additional effect. This means the maximum Driving Skill Roll modier that can be
+no turret, a 12 indicates the chance of a critical hit on the side corresponding to the attack direction.                             inicted from the Motive System Damage Table is +6. If a unit's Cruising MP is reduced
+ The vehicle may suffer motive system damage even if its armor remains intact. Apply damage normally to the armor in                  to 0, it cannot move for the rest of the game, but is not considered an immobile target. In
+that section, but the attacking player also rolls once on the Motive System Damage Table at right (see Combat, p. 192, in             addition, all motive system damage takes effect at the end of the phase in which the damage
+Total Warfare for more information).                                                                                                  occurred. For example, if two units are attacking the same Combat Vehicle during the
+� Side hits strike the side as indicated by the attack direction. For example, if an attack hits the right side, all Side results     Weapon Attack Phase and the frst unit inicts motive system damage and rolls a 12, the -4
+strike the right side armor. If the vehicle has no turret, a turret hit strikes the armor on the side attacked.                       immobile target modier would not apply for the second unit. However, the -4 modier would
+                                                                                                                                      take effect during the Physical Attack Phase. If a hover vehicle is rendered immobile while
+                                                                                                                                      over a Depth 1 or deeper water hex, it sinks and is destroyed.
+
+                                     No Critical Hit                No Critical Hit                                                    No Critical Hit                   No Critical Hit
+                                        Driver Hit               Cargo/Infantry Hit                                                Weapon Malfunction                       Stabilizer
+                                                                Weapon Malfunction                                                                                         Turret Jam
+                                 Weapon Malfunction                                                                                 Cargo/Infantry Hit
+                                        Stabilizer                  Crew Stunned                                                          Stabilizer                 Weapon Malfunction
+                                         Sensors                       Stabilizer                                                                                         Turret Locks
+                                                                                                                                    Weapon Destroyed
+                                    Commander Hit                Weapon Destroyed                                                         Engine Hit                  Weapon Destroyed
+                                  Weapon Destroyed                     Engine Hit                                                                                        Ammunition**
+                                                                      Fuel Tank*                                                       Ammunition**                    Turret Blown Off
+                                       Crew Killed                                                                                       Fuel Tank*
+
+              *If Combat Vehicle has ICE engine only. If Combat Vehicle has a fusion engine, treat this result as Engine Hit.
+              ** If Combat Vehicle carries no ammunition, treat this result as Weapon Destroyed.
+
+
+           7                                   30                   Commander Hit +1 Driver Hit                                                +2
+           11                                  Inner Sphere
+                                               Standard             Modier to all skill rolls          Modier to Driving skill rolls
+               Tracked                         Striker
+               210 Fusion
+                                                    (hexes)
+     Medium Laser           RS 5 [DE]                               Turret Locked                                                  Engine Hit
+     Medium Laser           LS 5 [DE]               --3 6 9
+-2 Medium Pulse Laser       TU 6 [P]                --3 6 9         Sensor Hits                                                    +1 +2 +3 D
+     Active Probe (Beagle)  FR [E]                  --2 4 6
+                                                    ---- -- 4       Motive System Hits                                             +1 +2 +3
+
+                                                                                               Stabilizers
+
+                                                                    Front                      Left                                Right
+                                                                    Rear                       Turret
+
+vs Charge                          -- 3/hex    ---- -- --
+
+Quirks: Ubiquitous (Inner Sphere)
+
+651
+
+                            Front (critical)   Rear (critical)       Side (critical)                                                                          No Effect
+                                 Front               Rear                 Side                                                                                Minor damage; +1 modier to all Driving Skill Rolls
+                                 Front               Rear                 Side                                                                                Moderate damage; -1 Cruising MP, +2 modier to all
+                                                                         Front                                                                                Driving Skill Rolls
+                              Right Side          Left Side                Side                                                                               Heavy damage; only half Cruising MP (round fractions up),
+                                  Front              Rear                  Side                                                                               +3 modier to all Driving Skill Rolls
+                                  Front              Rear                                                                                                     Major damage; no movement for the rest of the game
+                                  Front              Rear           Side (critical)*                                                                          Vehicle is immobile.
+                                                                          Rear
+                               Left Side         Right Side              Turret                                                           Hit from rear       +1  Tracked, Naval         +0
+                                 Turret             Turret               Turret
+                                 Turret             Turret                                                                                Hit from the sides  +2  Wheeled                +2
+                                                                    Turret (critical)
+                            Turret (critical)  Turret (critical)
+
+                                                                                                                                                                  Hovercraft, Hydrofoil  +3
+
+                                                                                                                                                                  WiGE                   +4
+
+* A result of 2 or 12 (or an 8 if the attack strikes the side) may inict a critical hit on the vehicle. For each result of 2 or    *All movement and Driving Skill Roll penalties are cumulative. However, each Driving Skill Roll
+12 (or 8 for side attacks), apply damage normally to the armor in that section. The attacking player then automatically rolls      modier can only be applied once. For example, if a roll of 6-7 is made for a vehicle, inicting
+once on the Ground Combat Vehicle Critical Hits Table below (see Combat, p. 192, inTotal Warfare for more information).            a +1 modier, that is the only time that particular +1 can be applied; a subsequent roll of 6-7
+A result of 12 on the Ground Combat Vehicles Hit Location Table may inict critical hit against the turret; if the vehicle has      has no additional effect. This means the maximum Driving Skill Roll modier that can be
+no turret, a 12 indicates the chance of a critical hit on the side corresponding to the attack direction.                          inicted from the Motive System Damage Table is +6. If a unit's Cruising MP is reduced
+ The vehicle may suffer motive system damage even if its armor remains intact. Apply damage normally to the armor in               to 0, it cannot move for the rest of the game, but is not considered an immobile target. In
+that section, but the attacking player also rolls once on the Motive System Damage Table at right (see Combat, p. 192, in          addition, all motive system damage takes effect at the end of the phase in which the damage
+Total Warfare for more information).                                                                                               occurred. For example, if two units are attacking the same Combat Vehicle during the
+� Side hits strike the side as indicated by the attack direction. For example, if an attack hits the right side, all Side results  Weapon Attack Phase and the frst unit inicts motive system damage and rolls a 12, the -4
+strike the right side armor. If the vehicle has no turret, a turret hit strikes the armor on the side attacked.                    immobile target modier would not apply for the second unit. However, the -4 modier would
+                                                                                                                                   take effect during the Physical Attack Phase. If a hover vehicle is rendered immobile while
+                                                                                                                                   over a Depth 1 or deeper water hex, it sinks and is destroyed.
+
+                                                   No Critical Hit      No Critical Hit                                                No Critical Hit                No Critical Hit
+                                                      Driver Hit     Cargo/Infantry Hit                                            Weapon Malfunction                    Stabilizer
+                                                                    Weapon Malfunction                                                                                  Turret Jam
+                                               Weapon Malfunction                                                                   Cargo/Infantry Hit
+                                                      Stabilizer        Crew Stunned                                                      Stabilizer              Weapon Malfunction
+                                                       Sensors             Stabilizer                                                                                  Turret Locks
+                                                                                                                                    Weapon Destroyed
+                                                  Commander Hit      Weapon Destroyed                                                     Engine Hit               Weapon Destroyed
+                                                Weapon Destroyed           Engine Hit                                                                                 Ammunition**
+                                                                          Fuel Tank*                                                   Ammunition**                 Turret Blown Off
+                                                     Crew Killed                                                                         Fuel Tank*
+
+           *If Combat Vehicle has ICE engine only. If Combat Vehicle has a fusion engine, treat this result as Engine Hit.
+           ** If Combat Vehicle carries no ammunition, treat this result as Weapon Destroyed.
+
+
+           7                                   30                   Commander Hit +1 Driver Hit                                                +2
+           11                                  Inner Sphere
+                                               Standard             Modier to all skill rolls          Modier to Driving skill rolls
+               Tracked                         Striker
+               210 Fusion
+                                                    (hexes)
+     Medium Laser           RS 5 [DE]                               Turret Locked                                                  Engine Hit
+     Medium Laser           LS 5 [DE]               --3 6 9
+-2 Medium Pulse Laser       TU 6 [P]                --3 6 9         Sensor Hits                                                    +1 +2 +3 D
+     Active Probe (Beagle)  FR [E]                  --2 4 6
+                                                    ---- -- 4       Motive System Hits                                             +1 +2 +3
+
+                                                                                               Stabilizers
+
+                                                                    Front                      Left                                Right
+                                                                    Rear                       Turret
+
+vs Charge                          -- 3/hex    ---- -- --
+
+Quirks: Ubiquitous (Inner Sphere)
+
+651
+
+                            Front (critical)   Rear (critical)       Side (critical)                                                                          No Effect
+                                 Front               Rear                 Side                                                                                Minor damage; +1 modier to all Driving Skill Rolls
+                                 Front               Rear                 Side                                                                                Moderate damage; -1 Cruising MP, +2 modier to all
+                                                                         Front                                                                                Driving Skill Rolls
+                              Right Side          Left Side                Side                                                                               Heavy damage; only half Cruising MP (round fractions up),
+                                  Front              Rear                  Side                                                                               +3 modier to all Driving Skill Rolls
+                                  Front              Rear                                                                                                     Major damage; no movement for the rest of the game
+                                  Front              Rear           Side (critical)*                                                                          Vehicle is immobile.
+                                                                          Rear
+                               Left Side         Right Side              Turret                                                           Hit from rear       +1  Tracked, Naval         +0
+                                 Turret             Turret               Turret
+                                 Turret             Turret                                                                                Hit from the sides  +2  Wheeled                +2
+                                                                    Turret (critical)
+                            Turret (critical)  Turret (critical)
+
+                                                                                                                                                                  Hovercraft, Hydrofoil  +3
+
+                                                                                                                                                                  WiGE                   +4
+
+* A result of 2 or 12 (or an 8 if the attack strikes the side) may inict a critical hit on the vehicle. For each result of 2 or    *All movement and Driving Skill Roll penalties are cumulative. However, each Driving Skill Roll
+12 (or 8 for side attacks), apply damage normally to the armor in that section. The attacking player then automatically rolls      modier can only be applied once. For example, if a roll of 6-7 is made for a vehicle, inicting
+once on the Ground Combat Vehicle Critical Hits Table below (see Combat, p. 192, inTotal Warfare for more information).            a +1 modier, that is the only time that particular +1 can be applied; a subsequent roll of 6-7
+A result of 12 on the Ground Combat Vehicles Hit Location Table may inict critical hit against the turret; if the vehicle has      has no additional effect. This means the maximum Driving Skill Roll modier that can be
+no turret, a 12 indicates the chance of a critical hit on the side corresponding to the attack direction.                          inicted from the Motive System Damage Table is +6. If a unit's Cruising MP is reduced
+ The vehicle may suffer motive system damage even if its armor remains intact. Apply damage normally to the armor in               to 0, it cannot move for the rest of the game, but is not considered an immobile target. In
+that section, but the attacking player also rolls once on the Motive System Damage Table at right (see Combat, p. 192, in          addition, all motive system damage takes effect at the end of the phase in which the damage
+Total Warfare for more information).                                                                                               occurred. For example, if two units are attacking the same Combat Vehicle during the
+� Side hits strike the side as indicated by the attack direction. For example, if an attack hits the right side, all Side results  Weapon Attack Phase and the frst unit inicts motive system damage and rolls a 12, the -4
+strike the right side armor. If the vehicle has no turret, a turret hit strikes the armor on the side attacked.                    immobile target modier would not apply for the second unit. However, the -4 modier would
+                                                                                                                                   take effect during the Physical Attack Phase. If a hover vehicle is rendered immobile while
+                                                                                                                                   over a Depth 1 or deeper water hex, it sinks and is destroyed.
+
+                                                   No Critical Hit      No Critical Hit                                                No Critical Hit                No Critical Hit
+                                                      Driver Hit     Cargo/Infantry Hit                                            Weapon Malfunction                    Stabilizer
+                                                                    Weapon Malfunction                                                                                  Turret Jam
+                                               Weapon Malfunction                                                                   Cargo/Infantry Hit
+                                                      Stabilizer        Crew Stunned                                                      Stabilizer              Weapon Malfunction
+                                                       Sensors             Stabilizer                                                                                  Turret Locks
+                                                                                                                                    Weapon Destroyed
+                                                  Commander Hit      Weapon Destroyed                                                     Engine Hit               Weapon Destroyed
+                                                Weapon Destroyed           Engine Hit                                                                                 Ammunition**
+                                                                          Fuel Tank*                                                   Ammunition**                 Turret Blown Off
+                                                     Crew Killed                                                                         Fuel Tank*
+
+           *If Combat Vehicle has ICE engine only. If Combat Vehicle has a fusion engine, treat this result as Engine Hit.
+           ** If Combat Vehicle carries no ammunition, treat this result as Weapon Destroyed.
+
+
+2                                  4                                                              0
+                                                                                                  +2
+1 Machine Gun (Medium)  2 [DB,AI]  --12 3                                                         +5
+1 Battle Claw           [E]        ------ --                                                      +7
+1 Magnetic Clamps [BA]             ------ --
+                                                                                                  +2
+                                              Advanced     Ambusher     205                       +5
+
+   2                                  1                 1            1
+                                                                     2
+   3                                  1                 1            2
+                                                                     2
+   4                                  1                 1            2
+                                                                     3
+   5                                  1                 2            3
+                                                                     3
+   6                                  1                 2            3
+                                                                     4
+   7                                  1                 2            4
+
+   8                                  2                 2                                        +0 +0 +0 +0 +1 +2
+                                                                                                 +0 +0 +0 +1 +2 +3
+   9                                  2                 2                                        +0 +0 +1 +2 +3 +4
+                                                                                                 +0 +1 +2 +3 +4 +5
+   10                                 2                 3                                        +1 +2 +3 +4 +5 +6
+                                                                                                 +2 +3 +4 +5 +6 +7
+   11                                 2                 3
+
+   12                                 2                 3
+
+                                                                             Claws with magnets   -1
+
+                                                                                                                                         -2
+                                                                                                                                         -4
+                                                                                                                                         -2
+                                                                             *Modiers are cumulative
+
+                                                                                     Head                 Head
+                                                                             Rear Center Torso    Front Right Torso
+                                                                              Rear Right Torso    Rear Center Torso
+                                                                             Front Right Torso     Rear Right Torso
+                                                                                                  Front Right Torso
+                                                                                  Right Arm       Front Center Torso
+                                                                             Front Center Torso    Front Left Torso
+                                                                                                    Rear Left Torso
+                                                                                   Left Arm       Rear Center Torso
+                                                                              Front Left Torso     Front Left Torso
+                                                                               Rear Left Torso
+                                                                             Rear Center Torso            Head
+
+                                                                                     Head
+
+                                                                                  Right Torso                                                Right Side
+                                                                                  Left Torso                                                 Right Side
+                                                                             Right Torso (rear)                                              Left Side
+                                                                              Left Torso (rear)                                              Left Side
+                                                                             Center Torso (rear)
+                                                                                 Center Torso                                                   Rear
+                                                                                                                                                Rear
+
+                                                                                                Right Side (Unit 1/Unit 2)
+                                                                                                Right Side (Unit 1/Unit 2)
+                                                                                                 Left Side (Unit 1/Unit 2)
+                                                                                                 Left Side (Unit 1/Unit 2)
+
+                                                                                                    Rear (Unit 1/Unit 2)
+                                                                                                    Rear (Unit 1/Unit 2)
+                                                                             *Unit 1 and Unit 2 represent two battle armor units.
+
+
+2                                  4                                                              0
+                                                                                                  +2
+1 Machine Gun (Medium)  2 [DB,AI]  --12 3                                                         +5
+1 Battle Claw           [E]        ------ --                                                      +7
+1 Magnetic Clamps [BA]             ------ --
+                                                                                                  +2
+                                              Advanced     Ambusher     205                       +5
+
+   2                                  1                 1            1
+                                                                     2
+   3                                  1                 1            2
+                                                                     2
+   4                                  1                 1            2
+                                                                     3
+   5                                  1                 2            3
+                                                                     3
+   6                                  1                 2            3
+                                                                     4
+   7                                  1                 2            4
+
+   8                                  2                 2                                        +0 +0 +0 +0 +1 +2
+                                                                                                 +0 +0 +0 +1 +2 +3
+   9                                  2                 2                                        +0 +0 +1 +2 +3 +4
+                                                                                                 +0 +1 +2 +3 +4 +5
+   10                                 2                 3                                        +1 +2 +3 +4 +5 +6
+                                                                                                 +2 +3 +4 +5 +6 +7
+   11                                 2                 3
+
+   12                                 2                 3
+
+                                                                             Claws with magnets   -1
+
+                                                                                                                                         -2
+                                                                                                                                         -4
+                                                                                                                                         -2
+                                                                             *Modiers are cumulative
+
+                                                                                     Head                 Head
+                                                                             Rear Center Torso    Front Right Torso
+                                                                              Rear Right Torso    Rear Center Torso
+                                                                             Front Right Torso     Rear Right Torso
+                                                                                                  Front Right Torso
+                                                                                  Right Arm       Front Center Torso
+                                                                             Front Center Torso    Front Left Torso
+                                                                                                    Rear Left Torso
+                                                                                   Left Arm       Rear Center Torso
+                                                                              Front Left Torso     Front Left Torso
+                                                                               Rear Left Torso
+                                                                             Rear Center Torso            Head
+
+                                                                                     Head
+
+                                                                                  Right Torso                                                Right Side
+                                                                                  Left Torso                                                 Right Side
+                                                                             Right Torso (rear)                                              Left Side
+                                                                              Left Torso (rear)                                              Left Side
+                                                                             Center Torso (rear)
+                                                                                 Center Torso                                                   Rear
+                                                                                                                                                Rear
+
+                                                                                                Right Side (Unit 1/Unit 2)
+                                                                                                Right Side (Unit 1/Unit 2)
+                                                                                                 Left Side (Unit 1/Unit 2)
+                                                                                                 Left Side (Unit 1/Unit 2)
+
+                                                                                                    Rear (Unit 1/Unit 2)
+                                                                                                    Rear (Unit 1/Unit 2)
+                                                                             *Unit 1 and Unit 2 represent two battle armor units.
+
+
+2                                  4                                                              0
+                                                                                                  +2
+1 Machine Gun (Medium)  2 [DB,AI]  --12 3                                                         +5
+1 Battle Claw           [E]        ------ --                                                      +7
+1 Magnetic Clamps [BA]             ------ --
+                                                                                                  +2
+                                              Advanced     Ambusher     205                       +5
+
+   2                                  1                 1            1
+                                                                     2
+   3                                  1                 1            2
+                                                                     2
+   4                                  1                 1            2
+                                                                     3
+   5                                  1                 2            3
+                                                                     3
+   6                                  1                 2            3
+                                                                     4
+   7                                  1                 2            4
+
+   8                                  2                 2                                        +0 +0 +0 +0 +1 +2
+                                                                                                 +0 +0 +0 +1 +2 +3
+   9                                  2                 2                                        +0 +0 +1 +2 +3 +4
+                                                                                                 +0 +1 +2 +3 +4 +5
+   10                                 2                 3                                        +1 +2 +3 +4 +5 +6
+                                                                                                 +2 +3 +4 +5 +6 +7
+   11                                 2                 3
+
+   12                                 2                 3
+
+                                                                             Claws with magnets   -1
+
+                                                                                                                                         -2
+                                                                                                                                         -4
+                                                                                                                                         -2
+                                                                             *Modiers are cumulative
+
+                                                                                     Head                 Head
+                                                                             Rear Center Torso    Front Right Torso
+                                                                              Rear Right Torso    Rear Center Torso
+                                                                             Front Right Torso     Rear Right Torso
+                                                                                                  Front Right Torso
+                                                                                  Right Arm       Front Center Torso
+                                                                             Front Center Torso    Front Left Torso
+                                                                                                    Rear Left Torso
+                                                                                   Left Arm       Rear Center Torso
+                                                                              Front Left Torso     Front Left Torso
+                                                                               Rear Left Torso
+                                                                             Rear Center Torso            Head
+
+                                                                                     Head
+
+                                                                                  Right Torso                                                Right Side
+                                                                                  Left Torso                                                 Right Side
+                                                                             Right Torso (rear)                                              Left Side
+                                                                              Left Torso (rear)                                              Left Side
+                                                                             Center Torso (rear)
+                                                                                 Center Torso                                                   Rear
+                                                                                                                                                Rear
+
+                                                                                                Right Side (Unit 1/Unit 2)
+                                                                                                Right Side (Unit 1/Unit 2)
+                                                                                                 Left Side (Unit 1/Unit 2)
+                                                                                                 Left Side (Unit 1/Unit 2)
+
+                                                                                                    Rear (Unit 1/Unit 2)
+                                                                                                    Rear (Unit 1/Unit 2)
+                                                                             *Unit 1 and Unit 2 represent two battle armor units.
+
+
+2                                  4                                                              0
+                                                                                                  +2
+1 Machine Gun (Medium)  2 [DB,AI]  --12 3                                                         +5
+1 Battle Claw           [E]        ------ --                                                      +7
+1 Magnetic Clamps [BA]             ------ --
+                                                                                                  +2
+                                              Advanced     Ambusher     205                       +5
+
+   2                                  1                 1            1
+                                                                     2
+   3                                  1                 1            2
+                                                                     2
+   4                                  1                 1            2
+                                                                     3
+   5                                  1                 2            3
+                                                                     3
+   6                                  1                 2            3
+                                                                     4
+   7                                  1                 2            4
+
+   8                                  2                 2                                        +0 +0 +0 +0 +1 +2
+                                                                                                 +0 +0 +0 +1 +2 +3
+   9                                  2                 2                                        +0 +0 +1 +2 +3 +4
+                                                                                                 +0 +1 +2 +3 +4 +5
+   10                                 2                 3                                        +1 +2 +3 +4 +5 +6
+                                                                                                 +2 +3 +4 +5 +6 +7
+   11                                 2                 3
+
+   12                                 2                 3
+
+                                                                             Claws with magnets   -1
+
+                                                                                                                                         -2
+                                                                                                                                         -4
+                                                                                                                                         -2
+                                                                             *Modiers are cumulative
+
+                                                                                     Head                 Head
+                                                                             Rear Center Torso    Front Right Torso
+                                                                              Rear Right Torso    Rear Center Torso
+                                                                             Front Right Torso     Rear Right Torso
+                                                                                                  Front Right Torso
+                                                                                  Right Arm       Front Center Torso
+                                                                             Front Center Torso    Front Left Torso
+                                                                                                    Rear Left Torso
+                                                                                   Left Arm       Rear Center Torso
+                                                                              Front Left Torso     Front Left Torso
+                                                                               Rear Left Torso
+                                                                             Rear Center Torso            Head
+
+                                                                                     Head
+
+                                                                                  Right Torso                                                Right Side
+                                                                                  Left Torso                                                 Right Side
+                                                                             Right Torso (rear)                                              Left Side
+                                                                              Left Torso (rear)                                              Left Side
+                                                                             Center Torso (rear)
+                                                                                 Center Torso                                                   Rear
+                                                                                                                                                Rear
+
+                                                                                                Right Side (Unit 1/Unit 2)
+                                                                                                Right Side (Unit 1/Unit 2)
+                                                                                                 Left Side (Unit 1/Unit 2)
+                                                                                                 Left Side (Unit 1/Unit 2)
+
+                                                                                                    Rear (Unit 1/Unit 2)
+                                                                                                    Rear (Unit 1/Unit 2)
+                                                                             *Unit 1 and Unit 2 represent two battle armor units.

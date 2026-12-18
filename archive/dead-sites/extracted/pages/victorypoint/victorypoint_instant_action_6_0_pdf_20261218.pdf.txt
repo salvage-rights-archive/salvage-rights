@@ -1,0 +1,869 @@
+SOURCE: https://victorypointproductions.neocities.org/PDFs/Instant_Action_6.0.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/victorypoint/victorypoint_instant_action_6_0_pdf_20261218.pdf
+TITLE: Instant Action 6.0 (Victory Point Productions)
+
+BATTLETECH
+INSTANT ACTION
+
+
+                   Contents
+
+Introduction ........................................................................................................................ 3
+How To Use This Supplement............................................................................................. 4
+Mission Matrix .................................................................................................................... 4
+Agendas ............................................................................................................................... 5
+Setup .................................................................................................................................... 6
+Missions............................................................................................................................... 6
+
+  Circle of Equals................................................................................................................. 6
+  Capture and Control ......................................................................................................... 7
+  Scanner Drop....................................................................................................................8
+  Death Before Dishonor..................................................................................................... 9
+  Take Intact...................................................................................................................... 10
+  King of the Hill ................................................................................................................ 11
+  Running Retreat ............................................................................................................. 12
+  Bombing Run ................................................................................................................. 13
+  One Man's Trash ............................................................................................................ 14
+  Scout Clash ..................................................................................................................... 15
+  High Risk Extraction ...................................................................................................... 16
+  Scan and Recover ............................................................................................................17
+  Hot Potato ...................................................................................................................... 18
+  Under No Circumstances ............................................................................................... 19
+  Get The Goods ................................................................................................................20
+Mercenary Campaign Integration..................................................................................... 21
+
+
+                 Introduction
+
+Instant Action is a supplement for the BattleTech: Core Rulebook intended to expand
+the Mission rules and add depth and variety to pickup play. The main feature is the
+Mission Matrix, used to select scenarios. These scenarios can also be used in a
+Mercenary Chaos Campaign like the ones in Hot Spots: Hinterlands or Hot Spots:
+Draconis Reach.
+CREDITS
+Created by Victory Point Productions
+Version: 6.0, August 2026
+Writing: Robert Anderson
+Editing and Layout: Matt Hopper
+
+    Vexry special thanks to everyone who helped playtest! Read, distribute, and enjoy!
+
+
+           How To Use This Supplement
+
+         To use the Mission Matrix, each player             For example, Bombing Run has the player
+privately chooses their Agenda from the following  who chose Destroy delivering a set of bombs to the
+list: Confront, Hold, Recon, Destroy, or           player who chose Hold. Both players choose their
+Salvage. These Agendas are your force's overall    Agendas in secret and reveal them simultaneously.
+goal in the battle you're fighting and will
+determine the general tone of the scenario you     TIP: When choosing Agendas, you can simply
+play. Five of the scenarios are symmetrical,       cover a die with your hand, using the numbers on
+resulting when both players choose the same        the table to determine which Agenda you're
+Agenda. The rest are asymmetrical scenarios,       representing. You could even randomly roll to
+which cast players in two separate roles based on  determine an Agenda if you want a surprise
+their Agenda choices.                              challenge. If so, reroll sixes to get a result between
+                                                   one and five.
+
+                         Mission Matrix
+
+           1-CONFRONT 2-HOLD                       3-RECON       4-DESTROY 5-SALVAGE
+
+1-CONFRONT Circle of Equals Capture and Control    Scanner Drop  Death Before   Take Intact
+                                                                 Dishonor
+
+2-HOLD     Capture and   King of the Hill Running Retreat        Bombing Run    One Man's
+           Control                                                              Trash
+
+3-RECON    Scanner Drop  Running                   Scout Clash   High Risk      Scan and
+                         Retreat                                 Extraction     Recover
+
+4-DESTROY  Death Before  Bombing Run               High Risk     Hot Potato     Under No
+           Dishonor                                Extraction                   Circumstances
+
+5-SALVAGE  Take Intact   One Man's                 Scan and      Under No       Get The Goods
+                         Trash                     Recover       Circumstances
+
+
+                     Agendas
+
+The five Agendas are intended to reflect your force's goal in the strategy surrounding the battle.
+            You're picking the reason you're fighting, rather than picking your objective.
+
+Confront                                               Destroy
+         Whether you're forcing the enemy off
+                                                                Keep it out of their hands at all costs.
+territory or trying to whittle them down, Confront     Destroy is focused on objective play, with an
+is about engaging them directly. You might not         emphasis on objectives that you don't want to
+simply be walking up to them - you could be lying      keep. Delivering bombs to a location, crushing
+in ambush, targeting a specific enemy                  other objectives underfoot, and otherwise
+commander, or trying to capture a valuable             wreaking havoc. Bring `Mechs with heavy armor
+installation - but Confront is about facing the        for reaching your destination, and hand actuators
+enemy head on.                                         to carry hazardous cargo.
+
+Hold                                                   Salvage
+         Hold is about keeping what you have and
+                                                                We're here for the paycheck, people, not
+breaking the enemy while you do it, involving          the politics. Salvage is critical on the battlefield,
+strategic choke points, important facilities, or       whether it's capturing parts of enemy `Mechs to
+valuable technology. You may or may not be             keep your own running or securing work sites for
+playing static defense, but you'll at least be on the  salvage crews. You can expect to be out to secure
+defensive, letting the enemy come to you.              valuables - whether by searching for them, taking
+                                                       them off the enemy, or holding them against a
+Recon                                                  push from hostiles. Bring `Mechs with hand
+         As they say, information is ammunition.       actuators - you'll want them.
+
+Recon missions take advantage of that -
+battlefield searches to identify a target, planting a
+beacon to summon heavy artillery fire, or
+lightning strikes to capture an identified objective.
+Electronic gear such as active probes, TAGs, and
+NARC beacon launchers will come into their own
+in some Recon missions.
+
+
+Setup
+
+         Instant Action is meant to be used with the           In addition, Instant Action makes use of
+Standard Missions from the BattleTech: Core           Roll-Offs. To Roll-Off, both players roll 2d6,
+Rulebook. To begin, follow the Standard Setup         rerolling ties, and the player with the higher total
+rules (pgs. 212-213). Like the Standard Missions,     wins. Some missions also use the center of the
+Instant Action is built around a game size of         map. In the fairly common case that the center is
+roughly Scale 3, or 6000 BV - but feel free to        actually on the exact line between two hexes, the
+adjust this based on the game you want to play.       player who sets up the map chooses which will be
+                                                      counted as the center for this scenario.
+         Instant Action makes use of Standard
+Deployment (pg. 213), Home Edge (pg. 223),                     Each mission also includes a set of
+Crippled (pg. 228), Forced Withdrawal (pg. 230),      modifications for Scale 1, intended to be used
+Objectives (pg. 231-233), and Scanning (pg. 233)      when the scenario is played at Scale 1 or any time
+rules from the BattleTech: Core Rulebook's            the game is played on a single mapsheet, as well as
+Missions chapter.                                     a Type. The Types correspond to the Tracks in
+                                                      BattleTech: Mercenaries campaigns. Each Instant
+         Many scenarios will make use of either the   Action scenario can be substituted for a Track of a
+Standard Setup and Deployment rules or a slightly     corresponding type in a campaign.
+modified version of them.
+
+                              Missions
+Circle of Equals
+
+[CONFRONT VS CONFRONT] / Type: Meeting Engagement
+
+"Attention! This is Star Colonel Aisa Thastus of the Jade Falcons. I claim these islands
+in the name of Khan Marthe Pryde. I bring to this Trial of Possession a full Binary of
+`Mechs."
+
+"This is Spectre One, commander. I refute your claim to this territory. I bring two
+Lances of warriors to end this struggle."
+
+"Two Lances against two Stars of Jade Falcons? You underestimate us!"
+
+"Do you wish to rebid your positions, Star Colonel?"
+
+"Neg! You will suffer for your insolence!"
+
+"Well bargained and done. Come and get me!"
+
+         MISSION BRIEF
+
+         Use Standard Setup and Standard Deployment. Both players' forces are subject to
+Forced Withdrawal.
+
+         VICTORY
+
+         The last player to have units on the field that are not destroyed, immobilized, or
+crippled is the winner. If both players reach this point at the same time, the result is a
+draw.
+
+         SCALE 1
+
+
+No modifications.
+
+     Capture and Control
+
+[CONFRONT VS HOLD] / Type: Assault, Defend, Pushback
+
+"Let them cross the river. Once they do, push them back - hard as you can. Shock and
+awe will do the real work. They still don't know we're here. Final checks, everyone.
+Boot up, and let's bag some kills."
+
+         MISSION BRIEF
+
+         The Hold player sets up the battlefield, then identifies the center and the two
+hexes equidistant between the center and the short edges of the map. Place an objective
+in each of these hexes. These objectives have Control Radius 1 (Core p. 232). After
+placing the objectives, the Confront player chooses one long map edge to be their home
+edge, and the Hold player receives the other map edge.
+
+         The Hold player sets up their units anywhere closer to their own map edge than
+to one of the objectives. The Confront player's units move onto the battlefield from their
+map edge during the first movement phase.
+
+         VICTORY
+
+         Starting in turn 3, the objectives can be controlled. From then on, each objective
+a player controls grants them 1 victory point at the end of each turn.
+
+         The game ends at the end of turn seven. The player with the most victory points is
+the winner.
+
+         SCALE 1
+
+         The game ends at the end of turn five instead of turn seven.
+
+
+Scanner Drop
+
+[CONFRONT VS RECON] / Type: Recon, Flank, Retreat
+
+         "The good news is the Mark 23 beacons are a lot stealthier than the last model.
+Once they've been planted, if the enemy doesn't keep perfect track of them, they'll never
+find them, and we'll get perfect target data. Bad news? We can't deploy them by air.
+One guess who's been picked to place them."
+
+         MISSION BRIEF
+
+    The Confront player begins by setting up the battlefield. The Recon player chooses a
+home map edge, while the Confront player's home is the opposite edge. Identify the
+following points on the map:
+
+    � The highest elevation on the map
+    � The lowest elevation on the map (If any depths below 0 are present, including
+
+         water)
+    � One "point of interest" on the map agreed on by both players (such as an
+
+         important building, unique terrain feature, or some other focal point)
+    � The first location in which a unit is destroyed during the battle (this will
+
+         obviously be identified during the battle itself)
+    � A secret location chosen by the recon player (who writes down the hex number or
+
+         an unambiguous description of the location). The Confront player doesn't know
+         this location until it's used, but it must be at least ten hexes from the Recon
+         player's home edge and at least six hexes from any other objective
+
+         In cases where multiple hexes are tied for highest and lowest elevation, players
+should agree on which hex should be treated as the highest and lowest. These should
+ideally be spread out from other points.
+
+         Both players' forces move onto the map during the first turn according to
+Standard Deployment (BattleTech Core Rulebook pg. 213). The Recon units use the
+Forced Withdrawal rules. At the end of any turn, a Recon unit which is not withdrawing
+may plant a beacon in any of the above points. If a Recon unit is equipped with Remote
+Sensor Dispensers, it may drop a beacon at any time during its movement, rather than
+at the end of its movement. If a Recon unit is equipped with a NARC launcher, its NARC
+beacons may be fired at the ground and count as sensor beacons for this purpose.
+
+         Confront units may Scan the beacons to destroy them. These beacons are
+destroyed once the Scanning process is complete (their systems are fully jammed and
+rendered useless). Recon units may then place another beacon in the same hex as a
+destroyed beacon.
+
+         VICTORY
+
+         At the end of each turn, the Recon player gains 1 victory point if there are more
+beacons in the listed hexes than beacon-less hexes. Otherwise, the Confront player gains
+1 victory point. The game ends at the end of turn 7. The player with the most victory
+points is the winner.
+
+         SCALE 1
+
+The "point of interest" and "secret location" locations are not used.
+
+
+Death Before Dishonor
+
+[CONFRONT VS DESTROY] / Type: Assault, Breakthrough, Pursuit
+
+"I'd rather see our standard tattered or burned than in the hands of a pirate. Move to
+intercept. I don't care how many of them you have to kill. I don't care how many of you
+come back alive. Do not let them get away with our colors. This is for the honor of the
+flag."
+
+         MISSION BRIEF
+
+         The Confront force has captured some crucial component of the Destroy player's
+honor - a copy of the Remembrance, a regimental standard, or an aristocrat's badge of
+office. The Confront player's objective is to escape the battlefield with this item, while
+the Destroy player's goal is to destroy the objective to keep it out of enemy hands.
+
+         The Destroy player sets up the battlefield. The Confront player chooses a short
+map edge to be their home edge, which they will be trying to escape towards. The
+Destroy player takes the opposite edge. All of the Confront player's units which are
+capable of carrying objectives begin the game carrying mobile objectives, and the
+Confront player secretly notes down which is the real objective, while the rest are
+decoys. The Confront player's goal is to deliver the real objective to their own map edge.
+The Confront player's units may move off their map edge during their movement phase,
+and do not count as destroyed while doing so.
+
+         The Confront player sets up all their units within eight hexes of the Destroy
+player's map edge. Then the Destroy player sets up half their units within three hexes of
+their own map edge. The rest will move onto the battlefield during the first turn, starting
+on either long map edge and at least five hexes from any of the Confront player's units.
+
+         Any time a unit carrying an objective falls, has its MP changed, is hit by a physical
+attack, or rolls on the motive crit check table, it drops the objective it's carrying in the
+hex immediately behind it. Destroy units which enter the same hex as a dropped
+objective may immediately check whether it's the real objective or a decoy. If it's a
+decoy, they drop it and it's removed from the game. If it's real, the Destroy unit may
+destroy it by spending 0 MP in its next movement phase and still holding the objective
+at the end of the game.
+
+         VICTORY
+
+         The Confront player wins if a unit escapes across their own map edge carrying the
+real objective. The Destroy player wins if the real objective is destroyed. If neither player
+wins by the end of turn eight, the game is a draw.
+
+         SCALE 1
+
+The game ends at the end of turn six instead of turn eight.
+
+
+     Take Intact
+
+[CONFRONT VS SALVAGE] / Type: Flank, Pushback
+
+         "Will you look at the specs on that bad boy. Everyone see them? That armor,
+those lasers...you know, I've been feeling the urge for a new ride. Not a scratch on it,
+everyone. Kill the rest, but we're taking this one home."
+
+         MISSION BRIEF
+
+         The Confront player must field test their most valuable unit, then extract it, while
+the Salvage player must capture it.
+
+         The Confront player sets up the map, and the Salvage player chooses any one
+map edge to be their home edge. The Confront player receives the opposite edge. Both
+players' forces move onto the map during the first turn according to Standard
+Deployment (BattleTech Core Rulebook pg. 213).
+
+         The Confront player chooses one of their units to be the Prize. This must be a
+`Mech or Vehicle. The Prize should be the most valuable or most technologically
+advanced unit in the force. Attacks against the Prize suffer a +1 penalty to their target
+number. All successful hits against the Prize automatically roll on the `Mech kick
+location table or the vehicle side hit table as appropriate. Note that this means if the
+prize has partial cover, attacks against it will have no effect. The prize's field testing gear
+is not watertight, and it may not enter depth 1 or deeper water hexes. If forced into
+them, it must move out of them as quickly as possible. Attacks which inflict no damage
+such as NARC beacons use the normal hit location table.
+
+         The Salvage player's units may not attack the Prize if another Confront unit is
+closer to the attacking unit than the Prize is, possible to hit, and not prone or crippled,
+as other units act to draw fire off the Prize. The Confront player's units use the Forced
+Withdrawal rules.
+
+         VICTORY
+
+         At the end of any turn, If the Prize has been immobilized, lost a leg, or reduced to
+0 MP, the Salvage player is the winner. If the Prize has inflicted critical hits on two
+enemy units or immobilized, destroyed, or crippled one enemy unit, the Confront player
+is the winner. If both happened in the same turn, or neither has happened by the end of
+turn 8, the game is a draw.
+
+         SCALE 1
+
+         The scenario ends at the end of turn 6 instead of eight.
+
+
+King of the Hill
+
+[HOLD VS HOLD] / Type: Meeting Engagement
+
+"Key terrain, my ass. The commander and his social general pals just want to have a
+picnic overlooking the valley, and the enemy happens to be obstructing the view."
+
+         MISSION BRIEF
+
+         Both players fight for control of the territory in the center of the map. Players
+Roll Off. The winner sets up the battlefield, while the loser chooses one map edge to be
+their map edge - their opponent takes the opposite edge. Identify the central hex. This
+hex and the six hexes immediately adjacent to it are the Control Zone. Both players use
+the Forced Withdrawal rules, but units in the Control Zone never withdraw.
+
+         Both players' forces move onto the map during the first turn according to
+Standard Deployment (BattleTech Core Rulebook pg. 213).
+
+         At the end of each turn, each player gains Victory Points for each unit in the
+control zone. Infantry and Battle Armor units do not contribute Victory Points. The
+number of Victory Points gained is determined by the unit's starting Walk/Cruise speed.
+Units with Walk/Cruise MP of 5 or higher grant two Victory Points, while units with
+Walk/Cruise MP of 4 or lower grant three Victory Points.
+
+         VICTORY
+
+         The game ends at the end of turn ten, or when all units have been destroyed or
+are retreating, whichever comes first. The player with the most Victory Points is the
+winner, and in the case of a tie the game is a draw.
+
+         SCALE 1
+
+The game ends at the end of turn eight instead of turn ten.
+
+
+Running Retreat
+
+[HOLD VS RECON] / Type: Pursuit, Retreat
+
+"Hey, lieutenant? I'm seeing something on the sensors, got a weird ping on the radar,
+and-- CONTACT! Fusion engine startup, woah, those are big signatures. We need to
+get out of here, no-- CONTACT! Another engine, starting up behind it! We need to push
+through!"
+
+         MISSION BRIEF
+
+         The Recon force has been caught on the way home by a patrol from the Hold
+force and has to cross the map to return to base.
+
+         First, the Hold player sets up the battlefield. Half their units, rounding down, are
+set up using Hidden Unit rules. (Core pg 230) Write down their position now. Then the
+Recon player chooses one short map edge to be their escape zone. During the first turn,
+the Recon units enter the map from the edge opposite their escape zone, while the Hold
+units which aren't hidden enter the map from the escape zone. The Hold player's hidden
+units are revealed at the beginning of turn four, if they aren't before then.
+
+         Recon units may scan the Hold units. Once they've scanned at least two thirds of
+the Hold units, they may start escaping by leaving the battlefield through the escape
+zone.
+
+         VICTORY
+
+         The game ends when all the Recon units have either left the battlefield, been
+destroyed, or been reduced to 0 MP. The Recon player wins if more than half their units
+by BV or PV have left the battlefield via the escape edge, while the Hold player wins if
+more than half the Recon units by BV or PV have been destroyed, immobilized, or
+reduced to 0 MP. If the result is exactly half, the game is a draw.
+
+         SCALE 1
+
+         Recon units may start leaving the battlefield once they've scanned at least half the
+Hold force, rather than two thirds.
+
+
+Bombing Run
+
+[HOLD VS DESTROY] / Type: Breakthrough, Defend
+
+"You take a standard shipping container, cram it with as much Class-E ordnance as it
+can hold, rig up a simple fuse, then coat the whole thing with grease. Now when a
+'Mech throws it, it should stick, hence, `sticky bomb.' Think of a better way to knock the
+engines off a dropship, I'm all ears."
+
+         MISSION BRIEF
+
+         The Destroy player is trying to deliver a set of bombs to the Hold player's map
+edge, while the Hold player works to intercept them.
+
+         The Hold player sets up the battlefield, and the Destroy player chooses one long
+map edge to be their home edge. The Hold player receives the other edge.
+
+         Each Destroy unit that can carry objectives starts the game carrying a mobile
+objective. These objectives are improvised mech-scale satchel charges. If a unit carrying
+an objective falls, it drops the objective in the hex immediately behind it. Destroy units
+can pick up these objectives as normal. Hold units can Scan a dropped objective to
+disable it safely, or can enter the same hex and attempt to disarm it quickly. To quickly
+disarm an objective, roll a pilot skill roll. Infantry succeed this roll automatically. A
+success indicates that the bomb has been disarmed. A failure prematurely detonates the
+bomb, inflicting 200 AE damage to everything in the same hex and 20 AE damage to
+everything in each adjacent hex.
+
+         When a Destroy unit with an objective is adjacent to the Hold player's map edge
+during the end phase, it may plant the bomb just off the map(possibly in a half hex). The
+unit can participate further in the rest of the battle, but the bomb is planted and cannot
+be interfered with further.
+
+         The Hold player's units are set up within four hexes of their map edge. The
+Destroy player's units move onto the map during the first turn.
+
+         VICTORY
+
+         The game ends at the end of turn seven. If the destroy player has delivered at
+least three quarters of their objectives to the map edge, they win. Otherwise, the Hold
+player wins.
+
+         SCALE 1
+
+         No changes.
+
+
+One Man's Trash
+
+[HOLD VS SALVAGE] / Type: Objective Raid, Strike
+
+"You know, I'm pretty sure I saw this on Solaris VII once..."
+
+         MISSION BRIEF
+
+         The Salvage player is trying to scan a set of scrap piles to recover a data core,
+while the Hold player tries to stop them.
+
+         The Hold player sets up the battlefield, placing six objectives on the map, at least
+three hexes from any map edge and three from each other. Then the Salvage player
+chooses one map edge to be their home edge, and the Hold player receives the opposite
+edge.
+
+         Both players' forces move onto the map during the first turn according to
+Standard Deployment (BattleTech Core Rulebook pg. 213).
+
+         One of the objectives is the data core, and the Salvage player must scan them in
+order to determine which is real. The first three objectives to be scanned are always
+duds. Remove them after scanning. After three objectives have been scanned, the info
+within those three makes it possible to identify the real core - randomly determine
+which of the remaining objectives is the data core. The data core then becomes a mobile
+objective (BattleTech Core Rulebook pg. 233) and the other two objectives are removed.
+
+         VICTORY
+
+         The game ends at the end of turn eight. If a Salvage unit is controlling the
+objective, the Salvage player is the winner. Otherwise, the Hold player is the winner.
+
+         SCALE 1
+
+         Only four scrap markers are set up instead of six, and the real core is revealed
+after two have been scanned. The game ends at the end of turn six instead of eight.
+
+
+Scout Clash
+
+[RECON VS RECON] / Type: Meeting Engagement, Recon, Flank, Pursuit
+
+         "Listen, it's stupid that a lance has to wander around a pitch-black jungle under
+radio silence. What are we even supposed to find with our scanners off? It's not like the
+enemy's going to just - what was that?"
+
+         MISSION BRIEF
+
+         Two teams of scouts under emissions control have wandered into each other in
+the dead of night at point blank range, and a firefight over recovering data breaks out.
+
+         Place an objective in the center of the map. Then, players roll off, and starting
+with the winner, take turns placing objectives until six have been placed including the
+central one. These objectives are not mobile, but can be scanned. Number the objectives
+1-6.
+
+         Neither player has a home edge in this scenario. Instead, after placing all Data
+Nodes, both players secretly write down the hexes their units start in, choosing any hex
+at least four hexes away from a Data Node. Players then reveal their choices
+simultaneously. If two players choose identical hexes, the unit belonging to the player
+who won the initial roll off is displaced into an adjacent hex, facing towards the unit
+which displaced it. Afterwards, the battle begins.
+
+         Whenever a unit scans a data node, record the number that unit scanned by
+writing it on its record sheet. Units that have scanned a data node may escape the
+battlefield by retreating off any map edge.
+
+         VICTORY
+
+         The game ends at the end of turn six. Once the game ends, both players check
+which of their units retreated and scanned data nodes. For each unique data node
+scanned among these units, players receive one victory point. For example, if a player
+had two units, one had scanned Node 1, and one had scanned node 1, 2, and 3, they
+would receive three victory points, as duplicates of the same node aren't valuable. The
+player with the most victory points wins, and the game is a draw in case of a tie.
+
+         SCALE 1
+
+         Only four nodes are placed instead of six.
+
+
+High Risk Extraction
+
+[RECON VS DESTROY] / Type: Strike, Recon
+
+"Sir, you know as well as I do what's going to happen to them if we leave them out
+here. There's not going to be a trial, there's not going to be a jury. They're going to take
+them out behind the chemical sheds and put one round each in the backs of their
+heads."
+
+         MISSION BRIEF
+
+         The Recon player must rescue a team of spies before the Destroy player can kill
+them.
+
+         The Destroy player sets up the battlefield, then secretly writes down six hexes
+which contain agents. Each agent must be at least four hexes from each other and from
+any map edge, may not be in water, and may only be in hexes between height sublevel 1
+and height 3. After the Destroy player has chosen the Spies' locations, the Recon player
+chooses any map edge to be their starting edge - the Destroy player takes the opposite.
+
+         Recon units begin set up in any hex within three hexes of their map edge. Destroy
+units will move onto the map during turn one from their home edge.
+
+         The Recon player locates Agents in the exact same manner as finding a hostile
+unit with the hidden unit rules. The Destroy player is responsible for tracking their
+locations and revealing them to the Recon player when appropriate. To represent the
+agents having encrypted emergency beacons, any Recon unit which doesn't have an
+active probe receives an active probe with a three-hex range. Once a Recon unit has
+located an agent, it is treated as a mobile objective. The Destroy player, who knows
+where the agents are, has the goal of killing them. The Destroy player may reveal the
+location of an agent if a Destroy unit is within 6 hexes of it at the end of a turn. If a
+Destroy unit begins its turn in the same hex as a revealed agent and does not move, the
+agent is killed. Infantry, Battle Armor, and Protomech units kill an agent simply by
+beginning their turn in the same hex - their smaller size makes them better able to hunt
+down and kill a hiding person. If the Recon player's units are carrying objectives, they
+may move off any map edge. After doing so, they may not return later in this game.
+
+         VICTORY
+
+         The game ends in a Recon victory when the Recon player has removed three
+agents from the map, or a Destroy victory when the Destroy player has killed four
+agents, whichever comes first. That player is the winner.
+
+         SCALE 1
+
+         The Destroy player only chooses four hexes to contain agents instead of six. The
+Recon player wins by removing two Agents before the Destroy player kills three.
+
+
+Scan and Recover
+
+[RECON VS SALVAGE] / Type: Recon, Objective Raid
+
+         "Now, according to our prisoner, they're here because of an ancient conspiracy
+that left centuries old data cores with near magical powers scattered across the sphere
+in a map leading to the location of an ancient `Mech with a `lava gun', and that's
+obviously bullshit, so we need to grab some intel on what's really going on..."
+
+         MISSION BRIEF
+
+         Possession is nine tenths of the law - but uploading your claim matters too. The
+Recon player must scan five objectives before the Salvage player runs away with four.
+
+         The Salvage player sets up the map. Starting with the Recon player, players take
+turns placing six mobile objectives on the map. Each must be at least six hexes from any
+map edge and at least three hexes from another objective. Then the Recon player picks
+any map edge to be the shared starting edge for both players. Both players' units will
+move onto the map from this edge during turn one according to standard deployment.
+
+         The recon player can scan objectives in this scenario. Neither side can pick up
+objectives until turn four begins. Once a salvage unit has picked up an objective, it can
+leave the game by any map edge but cannot return. If an objective has been picked up by
+a Salvage unit, it can still be scanned by the Recon unit until it has been carried off the
+battlefield.
+
+         VICTORY
+
+         The game ends when the Recon player has scanned five objectives, or the Salvage
+player has left the board with four, whichever comes first. If the Recon player scanned
+five objectives, they win, while if the Salvage player left with four, they win. Otherwise,
+the game ends at the end of Turn Nine, in which case if the Recon player has scanned at
+least four objectives, they win, and the Salvage player wins if they have left with at least
+three. Otherwise, the game is a draw.
+
+         SCALE 1
+
+         Only four objectives are placed. The Recon player must scan three before the
+Salvage player leaves with two.
+
+
+Hot Potato
+
+[DESTROY VS DESTROY] / Type: Meeting Engagement
+
+"TICK, TICK, TICK, TICK, TICK..."
+
+         MISSION BRIEF
+
+         Somebody set us up the bomb! Players must wrestle over a bomb that may
+detonate at any time.
+
+         Players roll initiative. The winner sets up the battlefield and places a mobile
+objective in the center of the battlefield. Starting with the loser of the roll off, players
+take turns placing their units in initiative order, anywhere on the map five hexes or
+further away from the objective and three hexes away from any other unit.
+
+         Only `Mech units may pick up the objective, and the objective cannot be
+deliberately set down. Instead, the objective can be transferred to another `Mech by
+making any physical attack except a kick, at which point it attaches to the new victim.
+After the first time the objective has been transferred to another unit, it is armed. At the
+end of each turn in which the objective is armed, but has not transferred to another unit,
+roll 1D6. On a 4 or higher, it explodes, inflicting 200 AE damage to every unit in the
+same hex as it and 20 AE damage to every unit in each adjacent hex.
+
+         VICTORY
+
+         At the end of turn seven, the bomb immediately explodes. The game ends at the
+end of any turn in which the bomb explodes. The owner of the unit holding the objective
+loses, and the other player wins. If the bomb is not armed by the end of turn seven, the
+game is a draw.
+
+         At the end of any other turn, if the owner of the unit holding the bomb has
+destroyed every other unit, they safely disarm the bomb and win.
+
+         SCALE 1
+
+         No modifications
+
+
+     Under No Circumstances
+
+[DESTROY VS SALVAGE] / Type: Objective Raid, Strike, Breakthrough
+
+"Anybody can get the goods. The hard part's getting away."
+
+"Uh-huh."
+
+"You plan a good enough getaway, you could steal Fort Cameron."
+
+"Fort Cameron's gone."
+
+"What did I tell you?"
+
+         MISSION BRIEF
+
+         The Destroy player must keep objectives out of enemy hands, while the Salvage
+player must carry them away.
+
+         The Destroy player sets up the battlefield, and the Salvage player chooses one
+map edge to be their home edge. Starting with the Destroy player, players take turns to
+place five mobile objectives on the battlefield. Each must be exactly equidistant between
+each player's map edge, at least five from the neutral map edge, and at least three hexes
+from any other objective.
+
+         Both players' forces move onto the map during the first turn according to
+Standard Deployment (BattleTech Core Rulebook pg. 213).
+
+         VICTORY
+
+         The Destroy player can destroy objectives by having a unit begin its move in the
+same hex as the objective and not move. Once an objective is destroyed, it is
+permanently removed from play. Once they've picked up an objective, the Salvage
+player's units can leave the board along any map edge, drop off their objectives, and
+return in the following movement phase by moving on from the same hex they left by.
+Once an objective has been dropped off, it is permanently removed from play.
+
+         The game ends at the end of Turn Eight, or once all objectives have been removed
+from play, whichever comes first. The Salvage player wins if they have dropped off at
+least three objectives, while the Destroy player wins if they have destroyed at least three.
+
+         SCALE 1
+
+         The game ends at the end of Turn Six instead of Turn Eight.
+
+
+Get The Goods
+
+[SALVAGE VS SALVAGE] / Type: Meeting Engagement, Objective Raid
+
+         "Alright everyone, we're low on parts. Command says they'll pay big money for
+any spare parts we can grab. And I know just the place to grab them. See that nice,
+shiny lance of enemy `Mechs across the field? That's our payday."
+
+         MISSION BRIEF
+
+         Desperate for parts and supplies, both players fight to capture enemy
+components.
+
+         Players roll off, and the player who wins sets up the battlefield. The loser chooses
+one map edge to be their home edge. The other player uses the opposite edge. Both
+players' forces are subject to Forced Withdrawal in this scenario. Both players' forces
+move onto the map during the first turn according to Standard Deployment (BattleTech
+Core Rulebook pg. 213).
+
+         Place one mobile objective in the center of the board. Each time a non-'Mech unit
+or a `Mech location is destroyed, place a mobile objective in the hex it was destroyed in.
+For limb destruction, place clubs instead. This means that a `Mech that's destroyed will
+place four clubs and one objective for each of its other locations all in the same hex.
+
+         Units carrying objectives or clubs sourced from `mech limbs may leave the
+battlefield via any map edge, and provided they're not in Forced Withdrawal, may
+return during the next turn's movement phase via the same hex they left through. When
+a unit leaves the map edge, its owner gains one victory point if it is carrying an objective,
+two if it's carrying a club sourced from a `mech limb.
+
+         VICTORY
+
+         At the end of turn eight, or after all units have been destroyed or forced to
+withdraw, the game ends. The player with the most victory points is the winner, and the
+game is a draw in case of a tie.
+
+         SCALE 1
+
+         No modifications.
+
+
+          Mercenary Campaign Integration
+
+               While Instant Action is intended for pickup games, it can also be used in the
+      Mercenary Chaos Campaign introduced in BattleTech: Mercenaries. There are two
+      methods detailed below. Whichever method you use, as Instant Action uses a simple
+      win/loss/draw rather than degrees of success, your combat pay is always 50% for a loss
+      or draw and 100% for a win.
+
+               The first method is to substitute Instant Action scenarios for the Tracks used in a
+      Mercenary Chaos Campaign. Each Instant Action scenario has a Type which shares the
+      name of the Tracks it can replace. For example, Bombing Run is a Breakthrough-type
+      scenario, so it can replace the Breakthrough track. Determining the role for each player
+      can occasionally require interpretation - as long as players agree, it should be easy.
+
+Type        Scenario
+
+Assault     Capture and Control, Death Before Dishonor
+
+Breakthrough Death Before Dishonor, Bombing Run, Under No Circumstances
+
+Defend      Bombing Run, Capture and Control
+
+Flank       Scanner Drop, Take Intact, Scout Clash
+
+Meeting     Circle of Equals, King of the Hill, Scout Clash, Hot Potato, Get The Goods
+Engagement
+
+Objective Raid One Man's Trash, Under No Circumstances, Scan and Recover, Get The Goods
+
+Pursuit     Running Retreat, Scout Clash, Death Before Dishonor
+
+Pushback    Capture and Control, Take Intact
+
+Recon       Scan and Recover, Scout Clash, Scanner Drop, High Risk Extraction
+
+Retreat     Scanner Drop, Running Retreat
+
+Strike      One Man's Trash, Bombing Run, High Risk Extraction, Under No Circumstances
+
+
+         In the second method, players can take on one of the following contracts, which
+can be played in any BattleTech: Mercenaries campaign. Use the random contract
+generation tables to determine the contract's Employer and System (see Hot Spots:
+Hinterlands, page 132). Instant Action supplies the scenarios used in the contracts. For
+all elements of the campaign besides scenario selection, follow the rules in BattleTech:
+Mercenaries, Hot Spots: Hinterlands, or Hot Spots: Draconis Reach.
+
+         Each contract progresses at one track per month and can be played against any
+other contract with the Type of Action: Instant. Do not roll on a Command
+Complications table; instead, the Command Rights in a BattleTech: Mercenaries
+campaign determine your possible Agenda choices:
+
+Independent: With Independent rights, your company may choose any Agenda freely.
+
+Liaison: With Liaison rights, roll 1d6 before each track. The corresponding Agenda
+may not be chosen, as the employer's liaison has taken it off the table for this
+engagement. Results of 6 have no effect.
+
+House: With House rights, roll 2d6 before each track. The corresponding agendas may
+not be chosen, except in the case of doubles, in which case the corresponding agenda
+must be chosen. Results of 6 have no effect.
+
+Integrated: With Integrated rights, roll 1d6 before each track. On a 1-5, you must
+choose the corresponding agenda, while on a 6 you may select the agenda of your choice.
+
+Contract Name     Open Warfare      Line Duty       Detached Service
+
+Location          [Various]         [Various]       [Various]
+
+Employer          [Various]         [Various]       [Various]
+
+Length of Action  3 Months          3 Months        3 Months
+
+Type of Action    Instant           Instant         Instant
+
+Base Pay          100% [7]          100% [7]        90% [6]
+
+Support           Straight/40% [3]  Battle/30% [9]  Straight/60% [4]
+
+Transportation    25% [6]           75% [8]         0% [5]
+
+Salvage Rights    50% [8]           20% [5]         80% [11]
+
+Command Rights    Liaison [8]       Integrated [3]  Independent [11]

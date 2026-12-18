@@ -1,0 +1,119 @@
+SOURCE: https://outworlds-chaos.jeremylt.org/background.html
+LIVE FETCH: 20261218 UTC
+FILE: pages/outworlds_wastes/outworlds_wastes_chaos_background_index_20261218.html
+TITLE: Outworlds Wastes: Chaos Campaign: background page
+
+1 Introduction
+2 Background
+3 Force Construction
+4 Force Maintenance
+5 DropShip
+Customization
+6 Event Play
+7 League Play
+8 Tracks
+9 Renorsal Reversal
+10 Outworlds
+Wastes Maps
+11 Sample Tracking
+12 Sample Forces
+13 Force BV Adjustments
+14 Combat
+Vehicle Primer
+15 References
+16 Downloads
+[ Last Section ][ Home ][ Next Section ]
+2 Background
+The Outworlds Alliance was founded in 2413 and largely enjoyed prosperity throughout the Star League Era. At the start
+of the Amaris Civil War in 2766, the Outworlds Alliance contained 135 major systems organized into 7 administrative
+districts. The Succession Wars that followed the fall of the Star League in 2780 were particularly difficult for the
+Outworlds Alliance, and they had to abandon systems that they no longer had the resources or infrastructure
+to support. By the end of the Third Succession War in 3025, the Outworlds Alliance only had 36 systems
+remaining.
+Clan Snow Raven began exploring the Periphery soon after the end of Operation REVIVAL in 3052. The
+Outworlds Alliance and Clan Snow Raven encountered each other and began developing mutual respect and a
+tentative alliance in 3064. Clan Snow Raven took refuge in the Outworlds Alliance following their abjuration
+from the Clan Homeworlds after the Wars of Reaving in 3075. In 3083, Clan Snow Raven and the Outworlds
+Alliance merged to form the Raven Alliance. By the ilClan Trial in 3151, the Raven Alliance contained 47
+systems.
+Most of these lost worlds form a region known as the Outworlds Wastes. The exact number of lost systems varies from era
+to era, but the Outworlds Alliance has abandoned approximately 90 systems. Many factions are eager to explore these
+systems in search of lost Star League technology or to take refuge from the political machinations of the Inner Sphere
+successor states.
+You command a combined arms force exploring the Outworlds Wastes for your faction and compete with other factions
+in the Outworlds Wastes to grow your force and recover lost technology. Common factions for the region
+include:
+Outworlds Alliance : A resourceful faction focused on reclaiming lost resources to support their remaining
+systems who was founded by frontier settlers and isolationists.
+Clan Snow Raven : An opportunistic and efficient clan, recently arrived from the Homeworlds, that is seeking
+to eek out an existence in the abandoned worlds of the Outworlds Alliance.
+Draconis Combine : A fiercely loyal and aggressive faction with a culture rooted in the code of the samurai
+and focused on honor and conquest.
+Federated Suns : A pragmatic faction balancing diplomacy and military action that is inspired by European
+knightly orders and chivalry.
+Mercenary groups : Flexible and opportunistic forces driven by profit, holding shifting allegiances, and
+inspired by historical mercenaries and free companies.
+Pirate gangs : Outlaws motivated by greed, power, and the freedom from any government oversight living
+under the code of might is right.
+Clan Dark Caste : Clan bandits, renegades, and malcontents doing what they must to survive while utilizing
+stolen or scavenged Clan equipment.
+These factions are the most prevalent in the region, but many other factions may be found in the Outworlds Wastes. You
+may pick the faction any find interesting.
+League organizers pick the current era for the league; organizers can select any era after the fall of the Star
+League. The era determines unit availability and the most common factions present in the Outworlds Wastes.
+The Outworlds Wastes offers a lot of narrative options; however league organizers can pick any location that
+is appropriate for their league. Commanders should ask the organizers which era and region their league is
+in.
+The general background, goals, and playstyles of the common factions in the Outworlds Wastes are outlined
+below. You may use these descriptions as inspiration for their forces but are not limited to the notes given
+here.
+Outworlds Alliance : The Outworlds Alliance has always prioritized survival over expansion, especially during and after
+the devastating Succession Wars. They now focus on reclaiming lost resources to support their struggling systems.
+Commanders from the Alliance are tasked with recovering critical supplies and technology to bolster their defense against
+external threats and internal collapse. Known for their pacifist roots, they often prefer defensive tactics and only striking
+when absolutely necessary.
+Playstyle : Focus on logistics, careful planning, and defensive positions rather than direct engagement. Ideal for
+commanders who enjoy longer-term strategies and avoiding unnecessary risks.
+Clan Snow Raven : Clan Snow Raven is driven by a desire to rebuild after its abjuration from the Clan Homeworlds and
+sees the Outworlds Wastes as a prime opportunity. They focus on claiming new systems to expand their influence and gather
+valuable Star League technology. Snow Raven commanders are highly disciplined and use air and space superiority to
+outmaneuver opponents, prioritizing the acquisition of territory and technology to fuel their efforts to solidify their
+position.
+Playstyle : High-tech and strategic, emphasizing mobility, air and space superiority, and tech acquisition. Perfect for
+commanders who enjoy a blend of aggressive expansion and tactical flexibility.
+Draconis Combine : Steeped in a warrior code inspired by samurai traditions, the Draconis Combine is driven by a
+fierce sense of honor. In the Outworlds Wastes, their mission is simple: conquer and claim LosTech to bolster their military
+strength. Combine commanders prioritize direct confrontation and see each battle as an opportunity to prove their worth.
+They view the Wastes as a battleground to extend their reach and crush opposition, especially from rival factions like the
+Federated Suns.
+Playstyle : Aggressive and honor-bound, favoring heavily armed forces and head-on confrontations. Best for commanders
+who enjoy straightforward combat and maintaining a strong offensive presence.
+Federated Suns : The Federated Suns, driven by their knightly traditions, see the Outworlds Wastes as an opportunity
+to bolster their interests. Their primary goals are to secure vital resources and prevent hostile factions, like the Draconis
+Combine, from gaining a foothold. Suns commanders are pragmatic, blending diplomacy with force and willing to negotiate
+to secure strategic advantages. In the Wastes, they’re known for their adaptability and readiness to seize opportunities to
+strengthen their position.
+Playstyle : Balanced and tactical with the flexibility to switch between diplomacy and military action. Ideal for
+commanders who enjoy a mix of negotiation and combat while focusing on securing objectives.
+Mercenary Groups : Mercenaries are drawn to the Outworlds Wastes for one reason: profit. These opportunistic groups
+are willing to work for the highest bidder and constantly shifting allegiances based on who offers the most C-bills. Mercenary
+commanders are flexible and resourceful, using whatever means necessary to achieve their goals. Whether hired to scout for
+LosTech or protect corporate interests, mercenaries thrive in the chaos of the Wastes, adapting quickly to ever-changing
+circumstances.
+Playstyle : Flexible and opportunistic, capable of switching tactics and allegiances on the fly. Ideal for commanders who
+enjoy a wide range of strategies and unpredictable engagements.
+Pirate Gangs : The lawless regions of the Outworlds Wastes are a haven for pirate gangs. These ruthless raiders strike
+quickly and without warning, plundering resources and tech from vulnerable forces. Pirates prefer hit-and-run tactics,
+avoiding drawn-out battles in favor of rapid strikes that leave their enemies reeling. They operate on the fringes, exploiting
+the lack of central authority and preying on isolated outposts. In the Wastes, pirate commanders thrive on chaos and the
+spoils of war.
+Playstyle : Fast and unpredictable, focusing on hit-and-run tactics and opportunistic strikes. Best for commanders who
+prefer guerrilla warfare and ambushing unsuspecting opponents.
+Clan Dark Caste : Outcasts from the rigid Clan structure, the Dark Caste is made up of warriors who have been
+shunned by their brethren. Now, they survive on the fringes of Clan society, scavenging for resources and using
+unconventional tactics to stay one step ahead of both Clans and Inner Sphere forces. In the Outworlds Wastes, Dark Caste
+commanders are desperate, using guerrilla warfare and sabotage to maintain their independence and scrape together the
+resources they need to survive.
+Playstyle : Desperate and unconventional, relying on sabotage, guerrilla tactics, and scavenging. Perfect for commanders
+who enjoy asymmetric warfare and surviving against the odds.
+[ Last Section ][ Home ][ Next Section ]

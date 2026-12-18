@@ -1,0 +1,200 @@
+SOURCE: https://oldbattletech.de/img/downloads/szenarien/sandhrst.zip
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_sandhrst_zip_20261218.zip
+TITLE: sandhrst.zip (Old BattleTech scenario)
+
+ZIP archive with 21 entries:
+  SNDH-V12.PCX (195979 bytes)
+  SPIELPLA.PCX (79354 bytes)
+  LIESMICH.TXT (3424 bytes)
+  SANDHRST.TXT (11316 bytes)
+  SNDH-A01.PCX (194417 bytes)
+  SNDH-A02.PCX (201737 bytes)
+  SNDH-A03.PCX (203893 bytes)
+  SNDH-A04.PCX (200728 bytes)
+  SNDH-A05.PCX (195412 bytes)
+  SNDH-A06.PCX (199885 bytes)
+  SNDH-V01.PCX (196641 bytes)
+  SNDH-V02.PCX (196531 bytes)
+  SNDH-V03.PCX (188686 bytes)
+  SNDH-V04.PCX (188707 bytes)
+  SNDH-V05.PCX (195457 bytes)
+  SNDH-V06.PCX (204844 bytes)
+  SNDH-V07.PCX (196843 bytes)
+  SNDH-V08.PCX (196700 bytes)
+  SNDH-V09.PCX (201378 bytes)
+  SNDH-V10.PCX (205124 bytes)
+  SNDH-V11.PCX (199795 bytes)
+
+--- Preview: LIESMICH.TXT ---
+
+
+                             SERVE TO LEAD
+
+
+VORWORT
+
+Das vollst„ndige Datenpaket SANDHRST.EXE enth„lt die folgenden Dateien:
+
+  ->  LIESMICH.TXT (Vorwort und Erl„uterungen)
+  ->  SANDHRST.TXT (Szenariobeschreibung "Serve To Lead")
+
+  ->  SPIELPLA.PCX (Darstellung der Szenariokarte)
+  ->  SNDH-A01.PCX (BattleMech-Datenblatt)
+  ->  SNDH-A02.PCX (BattleMech-Datenblatt)
+  ->  SNDH-A03.PCX (BattleMech-Datenblatt)
+  ->  SNDH-A04.PCX (BattleMech-Datenblatt)
+  ->  SNDH-A05.PCX (BattleMech-Datenblatt)
+  ->  SNDH-A06.PCX (BattleMech-Datenblatt)
+  ->  SNDH-V01.PCX (BattleMech-Datenblatt)
+  ->  SNDH-V02.PCX (BattleMech-Datenblatt)
+  ->  SNDH-V03.PCX (BattleMech-Datenblatt)
+  ->  SNDH-V04.PCX (BattleMech-Datenblatt)
+  ->  SNDH-V05.PCX (BattleMech-Datenblatt)
+  ->  SNDH-V06.PCX (BattleMech-Datenblatt)
+  ->  SNDH-V07.PCX (BattleMech-Datenblatt)
+  ->  SNDH-V08.PCX (BattleMech-Datenblatt)
+  ->  SNDH-V09.PCX (BattleMech-Datenblatt)
+  ->  SNDH-V10.PCX (BattleMech-Datenblatt)
+  ->  SNDH-V11.PCX (BattleMech-Datenblatt)
+  ->  SNDH-V12.PCX (BattleMech-Datenblatt)
+
+Das Szenario wird nach BattleTech-Standardregeln der Technologiestufe
+"Innere Sph„re 3058" gespielt. Alle Datenbl„tter der in diesem Szenario
+verwendeten Mechs liegen dem Datenpaket als fertig ausgefЃllte PCX-
+Graphikdateien bei, die vor dem Spiel nur noch ausgedruckt werden mЃssen.
+Desweiteren ben”tigen Sie BattleTech-Spielpl„ne aus den GEOTECH-Kartensets
+2 und 3, sowie Geb„ude aus der CITYTECH-Box.
+Bitte beachten Sie auch noch die folgenden Erl„uterungen zu den
+Datenbl„ttern.
+
+
+DIE BATTLEMECH-/FAHRZEUG-DATENBLЋTTER
+
+Die fertig ausgefЃllten Datenbl„tter sind als PCX-Graphikdateien mit einer
+Aufl”sung von 640 x 907 bei 16 Farben (Graustufen) angelegt. Die relativ
+geringe Aufl”sung und Farbanzahl wurde fЃr diese Graphikdateien gew„hlt,
+um die DatenЃbertragung des Pakets wegen des (im Vergleich zu
+hochaufl”senden Graphiken) geringeren Datenumfangs m”glichst rasch und
+problemlos zu gestalten.
+
+Die Datenbl„tter selbst entsprechen weitestgehend der Ѓblichen BattleTech-
+Norm, sind jedoch um einige Details erg„nzt worden:
+
+Sie werden entdecken, daб die Munition der verschiedenen Waffensysteme auf
+den Datenbl„ttern direkt unterhalb des entsprechenden GeschЃtzes zusammen
+mit der Trefferzonenangabe in Form abkreuzbarer Punkte (ganz „hnlich wie
+bei den Panzerungspunkten) vermerkt wurde. Wir hoffen, daб Ihnen diese Art
+und Weise der Munitionsabrechnung entgegenkommt.
+Diese besondere Art der Munitionsverwaltung „ndert aber natЃrlich nichts
+an der Regel, nach der eine Waffe aus beliebigen Munitionskammern
+nachgeladen werden kann, solange es sich nur um den richtigen Munitionstyp
+handelt.
+
+Desweiteren werden sie den sogenannten "Rundenz„hler" bemerken, der Ihnen
+als kleine Spielhilfe dienen mag. In der Bwegungsphase jeder Runde k”nnen
+Sie nun das K„stchen mit der jeweiligen Bewegungsart der Einheit ankreuzen
+(G=Gehen, L=Laufen, S=Springen fЃr BattleMechs; bzw.
+E=Einsatzgeschwindigkeit, H=H”chstgeschwindigkeit fЃr Fahrzeuge), und
+gleich daneben auch noch die Anzahl der zurЃckgelegten Hexe verzeichnen -
+beide Informationen werden in der Waffeneinsatzphase ja wieder ben”tigt.
+Auбerdem haben wir bei jedem Rundeneintrag einen kleinen Freiraum
+gelassen, um dort die W„rmeentwicklung nachhalten zu k”nnen.
+
+Wir hoffen, Sie finden diese kleinen Ged„chtnisstЃtzen nЃtzlich.
+
+
+--- Preview: SANDHRST.TXT ---
+
+                         SERVE TO LEAD
+
+    Soweit ich weiб, brach die Standleitung nach Hilton Head am sp„ten
+Nachmittag zusammen, und bereits wenige Augenblicke sp„ter erlitten unsere
+Computersysteme einen Crash. Als das System verrЃckt zu spielen begann,
+befand ich mich gerade mitten in einer Vorlesung fЃr Erstsemester. Nachdem
+ich kurz versucht hatte, das Problem selbst in den Griff zu bekommen,
+entlieб ich die Kadetten und machte mich auf dem Weg zum alten Bau, um
+einen der Techs zu holen.
+    Ich hatte vielleicht die H„lfte des Weges vom McKenna-Geb„ude zum
+alten College zurЃckgelegt, als ich das typische Ger„usche von
+Handfeuerwaffen vernahm. Mir war sofort klar, daб etwas wichtiges im Gange
+sein muбte. Als Pensionierte war ich allerdings in zivil und unbewaffnet,
+also wЃrde ich mich wohl kaum kopfЃber in ein Feuergefecht stЃrzen. Statt
+dessen lief ich zurЃck zum McKenna, um jemanden von der Sicherheit
+aufzutreiben.
+    Mein ehemaliger Rang erlaubte es mir, einen Trupp Soldaten sowie
+einen Satz Schutzkleidung und eine Waffe fЃr mich selbst zu ergattern.
+DrЃben beim Hauptgeb„ude war alles ganz ruhig, als wir dort eintrafen,
+also rЃckten wir vorsichtig vor. Ein junger Corporal namens Adams, der
+schon seit mehreren Jahre in Hereford stationiert war, fЃhrte das Team in
+das Geb„ude.
+    Der gesamte Befehlsstab - angefangen bei Pr„zentor Halderman - war
+tot. Wir entdeckten die Leichen einiger Unteroffiziere der Wache, allesamt
+mit schallged„mpften oder Laserwaffen ausgestattet. Die Ger„usche, die ich
+geh”rt hatte, stammten anscheinend vom Sicherheitspersonal, das diese
+Meuchelm”rder get”tete hatte.
+    Wir gingen der Sache auf dem Grund und fanden heraus, daб nur noch
+zwei FЃhrungsoffiziere am Leben waren - und beide geh”rten zur
+Versorgungsabteilung. Da ich nun mal die einzige Person vor Ort mit echter
+Kampferfahrung war, Ѓbernahm ich den Befehl Ѓber das Regiment und sicherte
+den StЃtzpunkt ab, bis Hilfe eintreffen konnte. Keiner von uns ahnte, was
+fЃr ein Sturm da heraufzog.
+    - Aus dem Tagebuch von Demipr„zentorin Sharon Gardbaum,
+      Befehlshabende Kommandantin, Sandhurst-Ausbildungsregiment
+
+
+SITUATION:
+MILITЋRISCHES HAUPTQUARTIER COMSTARS,
+MILITЋRAKADEMIE SANDHURST
+BERKSHIRE, BRITISCHE INSELN,
+1330 UHR, 1. MЋRZ 3058
+
+"Serve to Lead"
+    - Motto der K”niglichen Milit„rakademie Sandhurst
+
+    Bei der Schlacht von Terra geh”rte Sandhurst fЃr Blakes Wort zu den
+Prim„rzielen. Als Befehlszentrale fЃr die gesamten ComGuards beherbergte
+der StЃtzpunkt groбe Mengen an Material, aber auch Informationen von
+unsch„tzbarem Wert Ѓber die Truppenst„rke, Aufstellung, Einrichtungen und
+Ћhnliches der ComGuards.
+    Blakes Wort fЃhrte seinen Angriff auf Sandhurst in zwei Phasen durch.
+Am sp„ten Nachmittag des 28. Februars umgingen kleine Kommandotrupps die
+StЃtzpunktsicherung und drangen in das Hauptgeb„ude ein. Mit
+schallged„mpften Waffen t”teten sie nahezu den gesamte Befehlsstab der
+Basis. Den Attent„tern unterlief jedoch ein schwerwiegendes Vers„umnis,
+indem sie einen Angriff auf das Ausbildungspersonal in den umliegenden
+Geb„uden unterlieбen.
+    Bei der Mehrzahl dieser Ausbilder handelte es sich um
+Kriegsveteranen, von denen viele Ѓber Befehlserfahrung verfЃgten. Demi-
+pr„zentorin Sharon Gardbaum, ehemals Verbindungsoffizier auf Tharkad,
+Ѓbernahm den Befehl Ѓber das Ausbildungsregiment, das die einzige
+Verteidigung Sandhursts darstellte, w„hrend andere Ausbilder die
+Positionen der unteren Befehlsr„nge besetzten.
+    Als die Verteidiger von Sandhurst erkannten, daб Kr„fte von Blakes
+Wort sich auf einen Bodenangriff auf den StЃtzpunkt vorbereiteten, planten
+sie hastig einen RЃckzug. Dabei war ihnen allerdings klar, daб jeder
+RЃckzugsplan zum Scheitern verurteilt sein wЃrde, wenn es nicht gelang,
+die vorrЃckenden Angreifer zu verlangsamen ...
+
+
+SPIELVORBEREITUNGEN
+
+    Legen Sie die BattleTech-Spielpl„ne wie im Graphikfile SPIELPLA.PCX
+gezeigt aus. Sie ben”tigen hierzu die Spielpl„ne STADTRUINEN aus GEOTECH 1
+und HљGELLANDSCHAFT 1 aus GEOTECH 2. Der Verteidiger plaziert dann die
+unten aufgefЃhrten Geb„ude auf dem Spielplan STADTRUINEN.
+
+--------------------------------------------------------------------------
+                    SANDHURST-GEBЋUDE
+
+GEBЋUDETYP            HEXE
+Level 3 Mittelstark   1206, 1208
+Level 2 Hart          0203, 0306, 0315, 1110
+Level 1 Hart          1007, 1105
+Level 1 Hochdicht     0505, 0515
+
+--------------------------------------------------------------------------
+
+
+VERTEIDIGER
+

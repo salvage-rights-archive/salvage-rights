@@ -1,0 +1,489 @@
+SOURCE: http://www.pryderockindustries.com/pryderockindustries/industries/croutoncommand/CCOR.html
+WAYBACK CAPTURE: 20050323012220
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_pryderockindustries_industr_9e8230_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/pryderockindustries/industries/croutoncommand/CCOR.html
+
+The Capellan Confederation
+ARES - Days to Jump Point: 3
+Bergan Industries
+LCT-1L Locust (BattleMech)
+STG-3R Stinger (BattleMech)
+Name | Component | Typical Use |
+Bergan VII | Chassis | Locust |
+Earthwerks STG | Chassis | Stinger |
+LTV 120 | Fusion Engine | Stinger |
+LTV 160 | Fusion Engine | Locust |
+? (Triple Strength Myomer) | Triple Strength Myomer | Locust; To Capella (CMI) for Ti Ts'ang |
+Chilton 360 | Jump Jets | Stinger |
+Earthwerks Limited
+Union (Dropship)
+Kuan Ti (Dropship)
+Overlord (Dropship)
+Name | Component | Typical Use |
+Star League V250 | Interplanetary Drive | Union |
+? | Interplanetary Drive | Kuan Ti |
+Star League V450 | Interplanetary Drive | Overlord |
+Quikscell Company
+Tracked APC (Tracked Vehicle)
+Heavy Tracked APC (Tracked Vehicle)
+Scorpion (Tracked Vehicle)
+Bulldog (Tracked Vehicle)
+LRM Carrier (Tracked Vehicle)
+Manticore (Tracked Vehicle)
+SRM Carrier (Tracked Vehicle)
+Name | Component | Typical Use |
+SitiCide 60 | I.C.E. | Tracked APC |
+SitiCide 100 | I.C.E. | Heavy Tracked APC; Scorpion |
+InterComBust 180 | I.C.E. | LRM Carrier; SRM Carrier |
+Bulldog 240 | I.C.E. | Bulldog |
+Pitban 240 | Fusion Engine | Manticore |
+BETELGEUSE - Days to Jump Point: 2
+Aldis Industries
+Regulator (Hovercraft)
+Zhukov (Tracked Vehicle)
+Demolisher (Tracked Vehicle)
+Schrek (Tracked Vehicle)
+Behemoth (Tracked Vehicle)
+Name | Component | Typical Use |
+GM R200 | I.C.E. | Behemoth |
+GM 225 | I.C.E. | Zhukov |
+GM SuperLoad 240 | I.C.E. | Demolisher |
+GM 170 | Fusion Engine | Regulator |
+GoreTex 240 | Fusion Engine | Schrek |
+ArcShield Maxi I | Armor | Zhukov; Demolisher |
+ArcShield Maxi II | Armor | To Ares (QC) for Manticore; Behemoth |
+ArcShield VII Mk 5 | Armor | To Menke (MCTC) & St. Ives (HCI) for Emperor; Schrek |
+ArcShield VII Mk 6 | Armor | To Warlock (CMI) for Cossack |
+ArcShield CASE | CASE | To Menke (MCTC) & St. Ives (HCI) for Emperor |
+Olmstead 30 | Communications System | To Pinard / TC (PPL) for Plainsman; Zhukov; Behemoth |
+Olmstead 37 | Communications System | Regulator |
+Olmstead 3000 | Communications System | Schrek |
+Omicron 1500 | Communications System | Demolisher |
+Cirxese BallistaCheck with Cirxese RockeCheck | Targeting/Tracking System | Zhukov; Behemoth |
+Omicron VII | Targeting/Tracking System | Demolisher |
+Omicron IX | Targeting/Tracking System | Schrek |
+Virtutrak S1 | Targeting/Tracking System | Regulator |
+Magna Hellstar | PPC | Schrek |
+SarLon MaxiCannon | AC/10 | Zhukov; Behemoth |
+185 mm ChemJet Gun | AC/20 | Demolisher |
+Inokuma | Gauss Rifle | Regulator |
+LongFire V | LRM-5 | To Epsilon Eridani / CM (KW) for Lineholder; To Epsilon Eridani / CM (KW) for Blizzard; Behemoth |
+Harvester 2K | SRM-2 | Behemoth |
+Harvester 20K | SRM-6 | To Pinard / TC (PPL) for Plainsman; Zhukov; Behemoth |
+Firmir Weaponry
+Name | Component | Typical Use |
+Firmir LaserLite | Small Laser | Retrofits |
+Firmir Standard | Medium Laser | To Ares (BI) & Grand Base (EI) for Stinger; To Menke (MCTC) & St. Ives (HCI) for Emperor |
+Firmir MaxiLase | Large Laser | To Menke (MCTC) & St. Ives (HCI) for Emperor; To St. Ives (HCI) for Pillager; To Ares (QC) for Bulldog; To Epsilon Eridani / CM (KW) for Brutus |
+Magna 200P | Small Pulse Laser | Retrofits |
+Magna 400P | Medium Pulse Laser | To Outreach / WD (BHI) for Gallowglas; To Menke (MCTC) & St. Ives (HCI) for Emperor; To Outreach / WD (BHI) for Imp |
+Magna Firestar | ER PPC | To Outreach / WD (BHI) for Imp |
+BITHINIA - Days to Jump Point: 10
+Bithinian Ballistics
+Name | Component | Typical Use |
+Mydron Five | AC/5 | To Ares (QC) & Sian (HI) for Scorpion |
+Mydron Obliterator | AC/20 | To Sarna / SS (TA), St. Ives (TA) & Texlos (HCI) for Lightning; To Capella (CMI) for Transit |
+Mydron Excel | LB 2-X AC | Retrofits |
+Mydron Excel | LB 10-X AC | To Capella (CMI) for Snake; To Grand Base (EI) for Cataphract; To Menke (MCTC) & St. Ives (HCI) for Emperor |
+Mydron MiniGun | Machine Gun | To Ares (QC) & Sian (HI) for Scorpion; To Betelgeuse (AI) & Terra / WB (AI) for Behemoth |
+* The fluff text for the Men Shen in TR 3060 states that the OmniMech makes use of Capellan
+produced LB 2-X ACs, and I find that this factory is the most likely source for those
+autocannons.
+CAMPERTOWN - Days to Jump Point: ?
+Sacrado Industries
+Name | Component | Typical Use |
+O/P COM-211 | Communications System | To Corey (HI) for Catapult |
+O/P COM-500 | Communications System | To Corey (HI) for Huron Warrior |
+O/P COMNET 210A | Communications System | To Gibson / FWL (GFBM) for Toyama; To Gibson / FWL (GFBM) for Grand Crusader |
+O/P 1078 | Targeting/Tracking System | To Corey (HI) for Catapult |
+O/P FiberFeed 201 | Targeting/Tracking System | To Keystone / FWL (EI) for Grand Titan |
+O/P Scanoptics 400BP | Targeting/Tracking System | To Terra / WB (BT) for Grim Reaper |
+O/P Scanoptics Model 5 | Targeting/Tracking System | To Corey (HI) for Huron Warrior |
+O/P Artemis IV | Artemis IV FCS | To Gibson / FWL (GFBM) for Grand Crusader; To Keystone / FWL (EI) for Grand Titan |
+* The inset of page 98 of the BattleTech Compendium: the Rules of Warfare mentions an
+electronics manufacturer on the planet Campertown. The text states that this company, "Sacrando
+Industries," was developing new communications systems for the Federated Commonwealth. With the
+recapture of this planet, the Capellan Confederation now has access to this equipment. This was
+the ideal location for production of the O/P electronics systems used by the Huron Warrior
+BattleMech, which is coincidentally produced on another planet reclaimed by the CC. Since there
+is no factory producing O/P electronics systems in the Free Worlds League, this border world
+facility may logically export systems to that realm, and to Terra.
+CAPELLA - Days to Jump Point: 7
+Andurien Industries
+Avenger (Dropship)
+Triumph (Dropship)
+Excalibur (Dropship)
+Name | Component | Typical Use |
+Delano 1070 | Interplanetary Drive | Triumph |
+GM 9800i | Interplanetary Drive | Avenger |
+GM 48000 | Interplanetary Drive | Excalibur |
+* The original Jumpships and Dropships states that "Anduren Industries" produces the Avenger,
+Triumph, and Excalibur class dropships. The House Liao Sourcebook states that the headquarters
+for this company is located on the planet Wei. This means that the facilities producing these
+designs would most likely have fallen to the Federated Suns during the Fourth Succession War.
+Objective Raids lists these ships as instead being manufactured at Capella by the Jumpship
+manufacturer Rasphur-Owens Incorporated. As a compromise, I kept the production facilities at
+Capella, but used Andurien Industries as the manufacturer.
+Ceres Metals Industries
+SNK-1V Snake (BattleMech)
+VND-4L Vindicator (BattleMech)
+TSG-9H Ti Ts'ang (BattleMech)
+THR-1L Thunder (BattleMech)
+TR-10R Transit (Aerospace Fighter)
+Name | Component | Typical Use |
+Ceresplex IV | Chassis | Snake; Vindicator |
+Hollis Mark III | Chassis | Thunder |
+SL Special Endo Steel | Chassis / ES | Ti Ts'ang |
+Mujika Aerospace Type 18 | Frame | Transit |
+VOX 225 XL | Fusion Engine / XL | Snake, Vindicator |
+Ceres Motors 240 XL | Fusion Engine / XL | To Detroit / NCR (DCM) for Anubis |
+Rawlings 250 XL | Fusion Engine / XL | Transit |
+Magna 350 XL | Fusion Engine / XL | Thunder |
+Anderson Propulsion 21 | Jump Jets | To Corey (HI) for Catapult |
+Anderson Propulsion 30 | Jump Jets | Snake; Vindicator |
+Chevron I | Jump Jets | Ti Ts'ang |
+Durallex Heavy | Armor | Ti Ts'ang; To Corey (HI) for Catapult; Thunder; To St. Ives (HCI) & Styk / SC (TM) for Victor |
+Durallex CASE | CASE | To Corey (HI) for Catapult; Thunder; To St. Ives (HCI) & Styk / SC (TM) for Victor |
+Starshield | Armor | Snake |
+Starshield CASE | CASE | Snake |
+CeresCom Model 21-Rs | Communications System | Snake; Vindicator; Ti Ts'ang; Thunder |
+Ceres MaserCom 12 | Communications System | Transit |
+Ceres Metals Model 666 | Communications System | To Detroit / NCR (DCM) for Anubis; To Sian (HMW) for Raven; To Sian (HMW) for Sha Yu; To Sian (HMW) for Men Shen |
+Apple Churchill 2000 | Targeting/Tracking System | To Sian (HMW) for Raven; To Sian (HMW) for Sha Yu; To Sian (HMW) for Men Shen |
+C-Apple Churchill | Targeting/Tracking System | Vindicator; Ti Ts'ang; Thunder |
+Dwyerson Mark XII | Targeting/Tracking System | Snake; To Epsilon Eridani / CM (KW) for Brutus; Transit |
+Apple Churchill 442x TAG | Target Acquisition Gear | To Sian (HMW) for Raven; To Sian (HMW) for Sha Yu; Ti Ts'ang |
+Apple Churchill Beagle | Beagle Active Probe | To Sian (HMW) for Raven; To Sian (HMW) for Men Shen |
+Apple Churchill Guardian | Guardian ECM Suite | To Detroit / NCR (DCM) for Anubis; To Sian (HMW) for Raven; To Sian (HMW) for Sha Yu; Vindicator |
+Apple Churchill Guiding Light | NARC Missile Beacon | To Sian (HMW) for Raven |
+Ceres Arms | Medium Laser | To Northwind / NH (CW) for Crab; To Emris IV / FWL (SCI) for Longbow; To Ares (QC) for Manticore; Transit |
+Ceres Arms Model W | Medium Pulse Laser | Vindicator; To Grand Base (EI) for Cataphract; Thunder |
+Ceres Arms Smasher | PPC | To Ares (QC) for Manticore |
+Ceres Arms Warrior | ER PPC | Vindicator; To Grand Base (EI) for Cataphract; To Victoria (SA) for Yu Huang |
+Sian/Ceres Jaguar | LRM-5 | To Detroit / NCR (DCM) for Anubis; Vindicator; Thunder |
+? (4 ton Hatchet) | Hatchet | Ti Ts'ang |
+* While Objective Raids describes a technology upgrade to the Transit, no such modification
+can be found in the Aerotech 2 sourcebook. Objective Raids describes the upgrade to
+include a 250 rated extralight engine to increase thrust.
+Rashpur-Owens Incorporated
+Lung Wang (Dropship)
+Achilles (Dropship)
+Merchant (Jumpship)
+Invader (Jumpship)
+Monolith (Jumpship)
+Name | Component | Typical Use |
+Xevec-19 | Interplanetary Drive | Lung Wang |
+Xevex-12s | Interplanetary Drive | Achilles |
+K-F Mark V | K-F Drive | Merchant |
+K-F Mark VIIa | K-F Drive | Invader |
+K-F Mark X | K-F Drive | Monolith |
+COREY - Days to Jump Point: ?
+Hollis Incorporated
+HUR-WO-R4L Huron Warrior (BattleMech)
+CPLT-C5 Catapult (BattleMech)
+Name | Component | Typical Use |
+Geometric 590 Endo Class HC (Hard Core) Endo Steel | Chassis / ES | Huron Warrior |
+Hollis Mark II Endo Steel | Chassis / ES | Catapult |
+Magna 250 XL | Fusion Engine / XL | Huron Warrior |
+Magna 260 | Fusion Engine | Catapult |
+Martell | ER Large Laser | To Sian (HMW) for Sha Yu; Huron Warrior; To Victoria (SA) for Lao Hu |
+Martell | Medium Pulse Laser | Huron Warrior |
+GRAND BASE - Days to Jump Point: 7
+Earthwerks, Incorporated
+STG-3R Stinger (BattleMech)
+CTF-3L Cataphract (BattleMech)
+Name | Component | Typical Use |
+Earthwerks STG | Chassis | Stinger |
+Earthwerks CTF | Chassis | Cataphract |
+GM 120 | Fusion Engine | Stinger |
+GM 210 XL | Fusion Engine / XL | To Sian (HMW) for Raven |
+VOX 280 XL | Fusion Engine / XL | To Sian (HMW) for Sha Yu; Cataphract |
+VOX 330 XL | Fusion Engine / XL | To Sian (HMW) for Men Shen |
+? (3 ton MASC) | MASC System | To Sian (HMW) for Men Shen |
+? (4 ton MASC) | MASC System | Cataphract |
+Chilton 360 | Jump Jets | Stinger; To Victoria (SA) for Duan Gung |
+Riese-100 | Armor | Stinger & to Ares (BI) for Stinger |
+Riese-400 | Armor | Cataphract; To Sian (HMW) for Men Shen |
+Datacom 26 | Communications System | Stinger & to Ares (BI) for Stinger |
+Datacom 60 | Communications System | Cataphract |
+Dynatec 990 | Targeting/Tracking System | Stinger & to Ares (BI) for Stinger; To Victoria (SA) for Duan Gung; To Detroit / NCR (DCM) for Anubis |
+Dynatec Special | Targeting/Tracking System | To Victoria (SA) for Jinggau; Cataphract |
+LFN Linblad | Machine Gun | Stinger & to Ares (BI) for Stinger |
+INDICASS - Days to Jump Point: 5
+Ceres Metals Industries
+Swift Wind (Wheeled Vehicle)
+Wheeled APC (Wheeled Vehicle)
+Heavy Wheeled APC (Wheeled Vehicle)
+Galleon (Tracked Vehicle)
+Hetzer (Wheeled Vehicle)
+Name | Component | Typical Use |
+GM 40 | I.C.E. | Wheeled APC |
+GM 100 | I.C.E. | Heavy Wheeled APC |
+GM 140 | I.C.E. | Hetzer |
+GM 180 | I.C.E. | Galleon |
+GM 55 | Fusion Engine | Swift Wind |
+StarSlab/3 | Armor | Galleon |
+StarSlab/6 | Armor | Hetzer |
+StarSlab/9.5 Mk II | Armor | To St. Ives (HCI) for Pillager |
+CeresCom Model 8 | Communications System | Wheeled APC; Heavy Wheeled APC; Galleon; Hetzer |
+CeresCom Recon Model 12K | Communications System | To St. Ives (HCI) for Pillager; Swift Wind |
+Ceres Bullseye | Targeting/Tracking System | Wheeled APC; Heavy Wheeled APC; Galleon; Hetzer |
+Jackson Model 12 | Small Laser | To Warlock (CMI) for Cossack; Galleon |
+Crusher SH Cannon | AC/20 | Hetzer |
+SperryBrowning | Machine Gun | To Ares (BI) for Locust; Wheeled APC; Heavy Wheeled APC |
+MENKE - Days to Jump Point: 3
+Ceres Metals Industries
+Po (Tracked Vehicle)
+Name | Component | Typical Use |
+Ceres 240 | I.C.E. | Po |
+Starshield Type V | Armor | To Ares (QC) for Bulldog; Po |
+CeresCom Model 37-P | Communications System | To Ares (QC) for Bulldog; Po |
+Ceres/Maladev 3 | Targeting/Tracking System | To Ares (QC) for Bulldog; Po |
+Ceres Arms Model T | AC/10 | Po |
+Maxi Mini | Machine Gun | To Sian (HI) for Hover APC; To Ares (QC) for Tracked APC; To Sian (HI) for Heavy Hover APC; To Ares (QC) for Heavy Tracked APC; To Sian (HI) for Maxim; To Ares (QC) for Bulldog; Po |
+McCarron's Trading Company
+EMP-6A Emperor (BattleMech)
+Name | Component | Typical Use |
+Titan Super TZ-7EA | Chassis | Emperor |
+PlasmaStar 270 XL | Fusion Engine / XL | Emperor & to St. Ives (HCI) for Emperor |
+Telestar Model XTD-67A1 | Communications System | To St. Ives (HCI) & Styk / SC (TM) for Victor; Emperor & to St. Ives (HCI) for Emperor |
+Starlight Seeker LX-4K | Targeting/Tracking System | To St. Ives (HCI) & Styk / SC (TM) for Victor; Emperor & to St. Ives (HCI) for Emperor |
+Menke Armor and Armament
+Name | Component | Typical Use |
+StarSlab/1 | Armor | To Ares (BI) for Locust; To Indicass (CMI) for Swift Wind; To Indicass (CMI) for Wheeled APC; To Indicass (CMI) for Heavy Wheeled APC |
+Luxor Mobile Battery 1 | Arrow IV Artillery | To Corey (HI) for Catapult |
+FarFire Medium Missile Rack | LRM-10 | To Ares (QC) for Manticore |
+FarFire Maxi-Rack | LRM-20 | To Ares (QC) for LRM Carrier |
+Hovertec | SRM-2 | To Epsilon Eridani / CM (KW) for Brutus |
+Hovertec Quad | SRM-4 | To Ares (QC) for Bulldog |
+Hovertec | SRM-6 | To Ares (QC) for Manticore; To Ares (QC) for SRM Carrier; To Epsilon Eridani / CM (KW) for Brutus; To St. Ives (MAT) for Guardian |
+Hovertec | Streak SRM-2 | To Capella (CMI) for Snake |
+* The OR index states that the FarFire brand LRM-10 and LRM-20 racks are produced here
+NECROMO - Days to Jump Point: ?
+Necromo Shipyards
+Feng Huang (Combat Jumpship)
+Name | Component | Typical Use |
+? | Interplanetary Drive | To Tamarind / FWL (TM) for Impavido |
+? | Interplanetary Drive | Feng Huang |
+? | Compact K-F Drive | Feng Huang |
+? | Lithium-Fusion Battery | Feng Huang |
+SIAN - Days to Jump Point: 8
+Hellespont Industrials
+Hover APC (Hovercraft)
+Heavy Hover APC (Hovercraft)
+Scorpion (Tracked Vehicle)
+Pegasus (Hovercraft)
+Maxim (Hovercraft)
+Vedette (Tracked Vehicle) - "Sian" variant
+Name | Component | Typical Use |
+PowerTech 60 HighLift | I.C.E. | Hover APC |
+PowerTech 75 HighLift | I.C.E. | Heavy Hover APC |
+PowerTech 100 | I.C.E. | Scorpion |
+PowerTech 105 HighLift | I.C.E. | Pegasus |
+PowerTech 165 HighLift | I.C.E. | Maxim |
+Locom-Pack 250 | I.C.E. | Vedette |
+ProtecTech 3 | Armor | Hover APC; To Ares (QC) for Tracked APC; Heavy Hover APC; To Ares (QC) for Heavy Tracked APC; To Ares (QC) for LRM Carrier; To Ares (QC) for SRM Carrier |
+ProtecTech 4 | Armor | Scorpion & to Ares (QC) for Scorpion |
+ProtecTech 5 | Armor | Maxim |
+ProtecTech 6 | Armor | Pegasus |
+Sian/Ceres Jaguar | LRM-5 | Maxim |
+Sian/Ceres Lynx | SRM-2 | To Sian (HMW) for Wasp; Maxim |
+Harpoon-6 | SRM-6 | To Sian (HMW) for Raven; Pegasus; Maxim |
+Hellespont 'Mech Works
+WSP-1A Wasp (BattleMech)
+RVN-4L Raven (BattleMech)
+SYU-2B Sha Yu (BattleMech)
+MS1-O Men Shen (OmniMech)
+Name | Component | Typical Use |
+1A Type 3 | Chassis | Wasp |
+Hellespont Type R | Chassis | Raven |
+Hellespont Type T ES | Chassis / ES | Sha Yu |
+? (Men Shen ES Chassis) | Chassis / ES | Men Shen |
+Hermes 120 | Fusion Engine | Wasp |
+Hellespont Leaper | Jump Jets | Wasp; To Victoria (SA) for Jinggau |
+Hellespont Lite | Armor | Wasp |
+Hellespont Lite Ferro-Fibrous | Armor / FF | To Betelgeuse (AI) for Regulator; To Sian (HI) for Vedette |
+Hellespont Lite Stealth | Armor / Stealth | To Detroit / NCR (DCM) for Anubis; Raven; Sha Yu; To Capella (CMI) for Vindicator |
+Hellespont CASE | CASE | Raven; To Capella (CMI) for Vindicator |
+Hellespont TiteBeam | Communications System | Wasp |
+Radcom TXX | Targeting/Tracking System | Wasp |
+Diverse Optics Type 2 | Medium Laser | Wasp; To Sian (HI) for Pegasus |
+Saroyan Special Projects
+TR-13A Transgressor (Aerospace Fighter)
+Name | Component | Typical Use |
+Saroyan 13 | Frame | Transgressor |
+Rawlings 300 | Fusion Engine | Transgressor |
+Duoteck 95 | Communications System | Transgressor |
+Radcom T11 | Targeting/Tracking System | Transgressor |
+Kajuka Type 2 "Bright Blossom" | Medium Laser | Transgressor |
+ST. IVES - Days to Jump Point: 6
+Ceres Metals Industries
+BJ-3I Blackjack (BattleMech)
+Name | Component | Typical Use |
+GM BJ-I | Chassis | Blackjack |
+GM 180 | Fusion Engine | Blackjack |
+Anderson Propulsion 30 | Jump Jets | Blackjack; To Warlock (CMI) for Blackjack-O |
+Starshield | Armor | Blackjack; To Warlock (CMI) for Blackjack-O |
+CeresCom Model 21-Rs | Communications System | Blackjack; To Warlock (CMI) for Blackjack-O |
+C-Apple Churchill | Targeting/Tracking System | Blackjack; To Warlock (CMI) for Blackjack-O; To St. Ives (HCI) for Pillager |
+Ceres Arms | Medium Laser | Blackjack; To St. Ives (HCI) for Pillager; To Indicass (CMI) for Galleon |
+Ceres Arms Smasher | PPC | Blackjack |
+HildCo Interplanetary
+VTR-9K Victor (BattleMech)
+EMP-6A Emperor (BattleMech)
+PLG-3Z Pillager (BattleMech)
+Name | Component | Typical Use |
+Alshain Class 920 Endo Steel | Chassis / ES | Victor |
+Titan Super TZ-7EA | Chassis | Emperor |
+HildCo Heavy Type VIIQT | Chassis | Pillager |
+Vlar 300 XL | Fusion Engine / XL | Pillager |
+Pitban 320 | Fusion Engine | Victor & to Styk / SC (TM) for Victor |
+HildCo Model 10 | Jump Jets | To Son Hoa / LA (SCI) for Emperor; To Son Hoa / LA (SCI) for Highlander |
+HildCo Model 11c | Jump Jets | To Loxley / LA (NSTI) for Spector |
+HildCo Model 12 | Jump Jets | To New Avalon / FS (CE) for Valkyrie; To Robinson / FS (RSBW) for Sentry; To Robinson / FS (RSBW) for Watchman; To New Syrtis / FS (JI) for Axman; To Tikinov / FS (EI) for Cataphract; Victor & to Styk / SC (TM) for Victor; To Hesperus II / LA (DI) for Gunslinger |
+HildCo Model 13 | Jump Jets | To Hesperus II / LA (DI) for Nightsky; Pillager |
+Sutel Precision Line | Medium Pulse Laser | Victor & to Styk / SC (TM) for Victor |
+Holly | SRM-4 | Victor & to Styk / SC (TM) for Victor |
+Mujika Aerospace Technologies
+Guardian (Conventional Aircraft)
+Name | Component | Typical Use |
+Mujika Aerospace Type 4 | Frame | Guardian |
+Rawlings 140 Air Turbine | I.C.E. | Guardian |
+Tengo Aerospace
+F-10 Cheetah (Aerospace Fighter)
+TR-7 Thrush (Aerospace Fighter)
+LTN-G15 Lightning (Aerospace Fighter)
+Name | Component | Typical Use |
+Imstar 10/f | Frame | Cheetah |
+Mujika Aerospace Type 12 | Frame | Thrush |
+? (Lightning Frame) | Frame | Lightning |
+GM 200 | Fusion Engine | Lightning & to Texlos (HCI) for Lightning |
+GM 250 | Fusion Engine | Cheetah; Thrush |
+TEXLOS - Days to Jump Point: 3
+Texlos Miltronics
+Name | Component | Typical Use |
+Endicott Type 2 Maser | Communications System | To St. Ives (MAT) for Guardian |
+Endicott Type 22 Maser | Communications System | To Warlock (CMI) for Cossack; To Sarna / SS (TA) & St. Ives (TA) for Cheetah; To Sarna / SS (TA) & St. Ives (TA) for Thrush; To Sarna / SS (TA), St. Ives (TA) & Texlos (HCI) for Lightning |
+Dwyerson Mark XI | Targeting/Tracking System | To St. Ives (MAT) for Guardian; To Sarna / SS (TA) & St. Ives (TA) for Cheetah; To Sarna / SS (TA) & St. Ives (TA) for Thrush |
+Dwyerson Mark XII | Targeting/Tracking System | To Sarna / SS (TA), St. Ives (TA) & Texlos (HCI) for Lightning |
+Kajuka (Aerospace Division)
+Name | Component | Typical Use |
+Kajuka Type 1 "Stiletto" | Small Laser | To Sarna / SS (TA) & St. Ives (TA) for Cheetah |
+Kajuka Type 2 "Bright Blossom" | Medium Laser | To Warlock (CMI) for Cossack; To Sarna / SS (TA) & St. Ives (TA) for Cheetah; To Sarna / SS (TA) & St. Ives (TA) for Thrush; To Sarna / SS (TA), St. Ives (TA) & Texlos (HCI) for Lightning |
+HildCo Interplanetary
+LTN-G15 Lightning (Aerospace Figher)
+Name | Component | Typical Use |
+? (Lightning Frame) | Frame | Lightning |
+VICTORIA - Days to Jump Point: 3
+Shengli Arms
+D9-G9 Duan Gung (BattleMech)
+JN-G8A Jinggau (BattleMech)
+LHU-2B Lao Hu (BattleMech)
+Y-H9G Yu Huang (BattleMech)
+Name | Component | Typical Use |
+Chariot Type II Endo Steel | Chassis / ES | Duan Gung; Jinggau; Lao Hu; Yu Huang |
+Omni 175 XL | Fusion Engine / XL | Duan Gung |
+VOX 325 XL | Fusion Engine / XL | Jinggau |
+Hermes 360 XL | Fusion Engine / XL | To Capella (CMI) for Ti Ts'ang; Yu Huang |
+GM 375 XL | Fusion Engine / XL | Lao Hu |
+Rodan-90s | Jump Jets | Yu Huang |
+Star Shell Standard | Armor | Lao Hu; Yu Huang |
+Valiant DefCo | Armor | Duan Gung; Jinggau |
+Dian-bao Comms, heavily insulated | Communications System | Jinggau |
+Dian-bao Comms, Standard | Communications System | Duan Gung; Lao Hu; Yu Huang |
+Martell | Medium Laser | To Ares (BI) for Locust; Duan Gung; Yu Huang |
+Raker-IV | Medium Pulse Laser | Jinggau; Yu Huang |
+? | LB 20-X AC | Lao Hu; Yu Huang |
+Zhi-tong-yao | Gauss Rifle | Jinggau |
+Zeus | LRM-10 | Duan Gung; Yu Huang |
+Zeus | LRM-15 | Lao Hu |
+Ma Mien | Anti-Personnel Pod | To Stewart / FWL (CE) for Sirocco |
+Trellis Electronics
+Name | Component | Typical Use |
+Basix 200 | Communications System | To Ares (QC) & Sian (HI) for Scorpion |
+Communicator | Communications System | To Ares (QC) for LRM Carrier; To Ares (QC) for SRM Carrier |
+Exeter LongScan with ReconLook | Communications System | To Sian (HI) for Pegasus; To Sian (HI) for Maxim |
+Garret T10B | Communications System | To Ares (BI) for Locust |
+LongCom | Communications System | To Sian (HI) for Hover APC; To Ares (QC) for Tracked APC; To Sian (HI) for Heavy Hover APC; To Ares (QC) for Heavy Tracked APC |
+OP/R Janxiir | Communications System | To Ares (QC) for Manticore |
+FireScan with IndirecTrack | Targeting/Tracking System | To Ares (QC) for LRM Carrier; To Ares (QC) for SRM Carrier |
+O/P 911 | Targeting/Tracking System | To Ares (BI) for Locust; To Victoria (SA) for Lao Hu; To Victoria (SA) for Yu Huang |
+OptiSight-12 | Targeting/Tracking System | To Ares (QC) & Sian (HI) for Scorpion |
+OptiTrack Techniques | Targeting/Tracking System | To Sian (HI) for Hover APC; To Ares (QC) for Tracked APC; To Sian (HI) for Heavy Hover APC; To Ares (QC) for Heavy Tracked APC |
+Salamander Systems CommPhase Unit | Targeting/Tracking System | To Sian (HI) for Pegasus; To Sian (HI) for Maxim |
+TargiTrack 717 | Targeting/Tracking System | To Ares (QC) for Manticore |
+* Several electronic systems were added to compensate for the considerable number missing from OR.
+WARLOCK - Days to Jump Point: ?
+Ceres Metals Industries
+C-SK1 Cossack (BattleMech)
+BJ2-0 Blackjack (OmniMech)
+HEL-3D Helios (BattleMech)
+Name | Component | Typical Use |
+Taijian Series X Endo Steel | Chassis / ES | Cossack |
+? (Blackjack ES Chassis) | Chassis / ES | Blackjack-O |
+Overlord Mk. 3 Endo Steel | Chassis / ES | Helios |
+Hermes 120 XL | Fusion Engine / XL | Cossack |
+Nissan 200 XL | Fusion Engine / XL | Blackjack-O |
+Pitban 240 | Fusion Engine | Helios |
+Pitban LFT-50 | Jump Jets | To Menke (MCTC) & St. Ives (HCI) for Emperor |
+Pitban LFT-65 | Jump Jets | Cossack |
+Swingline X-1200 | Jump Jets | Helios |
+Taijian StarShield II | Armor | Helios |
+Taijian CASE | CASE | Helios |
+Ceres SuperComm 3 | Communications System | Helios |
+Wentland Cyber-Track | Targeting/Tracking System | Cossack |
+Wentland Giga-Track | Targeting/Tracking System | Helios |
+MilDouglas "Emperor Bones" | Gauss Rifle | Helios; To St. Ives (HCI) & Styk / SC (TM) for Victor; To St. Ives (HCI) for Pillager |
+MilDouglas "Duke" | SRM-6 | Cossack; Helios |
+* According to the fluff text for the Helios in TR 3060, the Blackjack OmniMech is produced here.
+IMPORTS
+Name | Component | Typical Use |
+Valiant Lamellor | Armor | From Kalidasa / FWL (KYWI) to Corey (HI) for Huron Warrior |
+ComStar Rover | Communications System | From Terra / WB (CF) to Sian (HI) for Vedette |
+ComStar Test-2 | Targeting/Tracking System | From Terra / WB (CF) to Sian (HI) for Vedette |
+Diverse Optics | ER Small Laser | From Irian / FWL (DOI) to Capella (CMI) for Ti Ts'ang |
+Diverse Optics | ER Medium Laser | From Irian / FWL (DOI) to Sian (HMW) for Raven; From Irian / FWL (DOI) to Sian (HMW) for Sha Yu; From Irian / FWL (DOI) to Capella (CMI) for Vindicator; From Irian / FWL (DOI) to Warlock (CMI) for Helios; From Irian / FWL (DOI) to Capella (CMI) for Ti Ts'ang; From Irian / FWL (DOI) to Corey (HI) for Catapult; From Irian / FWL (DOI) to Victoria (SA) for Jinggau |
+Diverse Optics Sunbeam | ER Large Laser | From Trellisane / FWL (GA) to Sian (SSP) for Transgressor |
+Kali Yama Big Bore | AC/20 | From Kalidasa / FWL (KYWI) to Capella (CMI) for Thunder |
+Imperator Ultra-5 | Ultra AC/5 | From Atreus / FWL (IAW) to Sian (HI) for Vedette |
+Grizzard Model 210 | Gauss Rifle | From New Earth / LA (YWS) to Corey (HI) for Huron Warrior |
+SARNA / Sarna Supremacy - Days to Jump Point: 9
+Tengo Aerospace
+F-10 Cheetah (Aerospace Fighter)
+TR-7 Thrush (Aerospace Fighter)
+LTN-G15 Lightning (Aerospace Fighter)
+Seeker (Dropship)
+Mule (Dropship)
+Mammoth (Dropship)
+Name | Component | Typical Use |
+Imstar 10/f | Frame | Cheetah |
+Mujika Aerospace Type 12 | Frame | Thrush |
+? (Lightning Frame) | Frame | Lightning |
+GM 200 | Fusion Engine | Lightning |
+GM 250 | Fusion Engine | Cheetah; Thrush |
+Bally Tech Super X40 | Interplanetary Drive | Mammoth |
+GE 2080 | Interplanetary Drive | Mule |
+Quad RanTech 720 | Interplanetary Drive | Seeker |
+IMPORTS
+Name | Component | Typical Use |
+Endicott Type 22 Maser | Communications System | From Texlos / CC (TM) to Sarna (TA) for Cheetah; From Texlos / CC (TM) to Sarna (TA) for Thrush; From Texlos / CC (TM) to Sarna (TA) for Lightning |
+Dwyerson Mark XI | Targeting/Tracking System | From Texlos / CC (TM) to Sarna (TA) for Cheetah; From Texlos / CC (TM) to Sarna (TA) for Thrush |
+Dwyerson Mark XII | Targeting/Tracking System | From Texlos / CC (TM) to Sarna (TA) for Lightning |
+Kajuka Type 1 "Stiletto" | Small Laser | From Texlos / CC (Kaj) to Sarna (TA) for Cheetah |
+Kajuka Type 2 "Bright Blossom" | Medium Laser | From Texlos / CC (Kaj) to Sarna (TA) for Cheetah; From Texlos / CC (Kaj) to Sarna (TA) for Thrush; From Texlos / CC (Kaj) to Sarna (TA) for Lightning |
+Mydron Obliterator | AC/20 | From Bithinia / CC (BB) to Sarna (TA) for Lightning |
+STYK / Styk Commonality - Days to Jump Point: 4
+Tao 'Mechworks
+VTR-9K Victor (BattleMech)
+Name | Component | Typical Use |
+Alshain Class 920 Endo Steel | Chassis / ES | Victor |
+IMPORTS
+Name | Component | Typical Use |
+Pitban 320 | Fusion Engine | From St. Ives / CC (HCI) to Styk (TM) for Victor |
+Durallex Heavy | Armor | From Capella / CC (CMI) to Styk (TM) for Victor |
+Durallex CASE | CASE | From Capella / CC (CMI) to Styk (TM) for Victor |
+Telestar Model XTD-67A1 | Communications System | From Menke / CC (MCTC) to Styk (TM) for Victor |
+Starlight Seeker LX-4K | Targeting/Tracking System | From Menke / CC (MCTC) to Styk (TM) for Victor |
+Sutel Precision Line | Medium Pulse Laser | From St. Ives / CC (HCI) to Styk (TM) for Victor |
+MilDouglas "Emperor Bones" | Gauss Rifle | From Warlock / CC (CMI) to Styk (TM) for Victor |
+Holly | SRM-4 | From St. Ives / CC (HCI) to Styk (TM) for Victor |

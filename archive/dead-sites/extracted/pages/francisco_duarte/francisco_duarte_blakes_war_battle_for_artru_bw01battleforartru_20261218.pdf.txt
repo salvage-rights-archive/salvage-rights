@@ -1,0 +1,997 @@
+SOURCE: https://francisco-duarte.itch.io/blakes-war-battle-for-artru
+LIVE FETCH: 20261218 UTC
+FILE: pages/francisco_duarte/francisco_duarte_blakes_war_battle_for_artru_bw01battleforartru_20261218.pdf
+TITLE: Blake's War: Battle for Artru - BW01BattleForArtru.pdf
+
+1
+
+
+Vindication!                                                              beams, red laser threads, and tracer rounds flared among the trees,
+                                                                          splintering trunks and setting vegetation ablaze.
+Hecatombe Mountains, Regis Roost
+Aurigan Coalition                                                         It would be a savage engagement, but Gabriel had no doubts. His side
+31, November, 3035                                                        had the better pilots, and their machines, in their simplicity, had the
+                                                                          ruggedness to carry the day. They would win--and free the civilians.
+As planned, each Vindicator moved around a side of the hill,
+emerging on the other side at roughly the same time to take their
+opposition by surprise. And opposition they found--Captain Gabriel
+Roque's sensors revealed the Phoenix Hawk they had spotted earlier,
+approaching from the north around a patch of trees. What concerned
+him most was the second `Mech, unidentified until now.
+
+His combat computer revealed the characteristic outline of a Rifleman
+- a humanoid body with twin gun mounts instead of arms. That was
+troubling. While the Hawk, at 45 tons, was roughly the same class as
+the Vindicators, with similar maneuverability and damage potential,
+the 60-ton RFL-3N was a far more dangerous proposition.
+
+There was no time to hesitate. Aurigan hostages were being guarded
+by those insurgent Mechwarriors, and his unit had a mission to
+complete.
+
+The Rifleman sidestepped behind another hill, prompting Gabriel to
+select his LRM launcher and hurl a volley of missiles over the peak
+and into the enemy Mech. At the same time, the second Vindicator
+was already exchanging fire with the Phoenix Hawk. Blue particle
+
+                                                                       2
+
+
+Acknowledgments                                                            Legal
+
+Works like this would be impossible without the help of many a             This work is not affiliated with Battletech, Lego, or any other
+person who contributed with their support, feedback, prompts, and so       construction bricks toys. This is a work of love by a fan for the fans.
+much more. To all of you, thank you so much.                               If I am asked to bring this down I will do so promptly and without a
+                                                                           fuss.
+On a more specific note I must also give my deep thanks to
+ThatBroDad, who has a been great source of advice and support to my        Battletech and all related properties belong to the respective owners.
+projects. He's also a talented game creator, so you should check his       If you love Battletech, support the creators. Buy the games, the
+work here: https://brodadbrickworks.itch.io/                               miniatures, the RPGs, and all the other stuff that makes us engage
+                                                                           with and love this setting. This document wouldn't be here without all
+I must also give my thanks to the Mechanical Frog. Not only has he         of that.
+been featuring my builds in his videos, but he has also been
+supportive of this silly endeavor of mine while being a general            Models and instructions made using Stud.io software
+awesome person who deserves your attention:
+https://www.youtube.com/@MechanicalFrog
+
+This extends to the wider Battletech community, for the great content,
+conversations, and decades of gaming. I hope you enjoy what I have
+for you.
+
+                                                                        3
+
+
+Table of Contents                                                                                Light BattleMechs..................................................................57
+                                                                                                 Guard GS-54...........................................................................58
+Foreword...................................................................................5     Hornet HNT-151.....................................................................60
+Battle for Artru.........................................................................6       Locust LCT-1V..................................................................,....62
+Combat doctrine during the Artru War.................................10                          Commando COM-2D..............................................................64
+Random Assignment Tables...................................................12                    Urbanmech UM-R60...............................................................66
+                                                                                                 Firestarter FS9-H.....................................................................68
+Combat Vehicles.....................................................................15           Toro TR-A-6............................................................................70
+Savannah Master Hovercraft...................................................16
+Utility Tractor..........................................................................17      Medium BattleMechs.............................................................73
+Hover APC..............................................................................18        Clint CNLT-2-3T....................................................................74
+Tracked APC...........................................................................20         Phoenix Hawk PXH-1............................................................76
+Wheeled Scout........................................................................22          Vindicator VDR-3R................................................................80
+Peregrine Attack VTOL..........................................................24                Griffin GRF-1N.......................................................................82
+Saladin Assault Hover Tank................................................,...26                 Shadow Hawk SHD-2H..........................................................85
+Saracen Medium Hover Tank.............................................,....28                    Wolverine WVR-6R................................................................88
+Scimitar Medium Hover Tank...........................................,.....30
+Engineering Vehicle.........................................................,......32            Heavy Battlemechs.................................................................91
+Predator Tank Destroyer (Original)...................................,.....34                    Champion CHP-2N.................................................................92
+Ballista Self-Propelled Artillery.....................................,........36                Rifleman RFL-3N...................................................................95
+LRM Carrier.....................................................................,......38        Catapult CPLT-C1..................................................................98
+Thumper Self-propelled Artillery....................................,.......40                   Thunderbolt TDR-6S.............................................................101
+Schreck PPC Carrier.......................................................,........43            Archer ARC-2S.....................................................................104
+
+Aerospace...............................................................................47       Assault BattleMechs.............................................................107
+Defender Medium Strike Fighter............................................48                     Victor VTR-9B......................................................................108
+Trident TRN-3T......................................................................50           Longbow LGB-7Q.................................................................111
+Lightning LTN-G15................................................................53              Stalker STK-3F......................................................................114
+                                                                                                 Highlander HGN-733............................................................118
+                                                                                                 Mackie MKS-6S....................................................................122
+
+                                                                                              4
+
+
+Foreword                                                                   Above all, this is a collection meant to be built, explored, and enjoyed.
+                                                                           Build the models, immerse yourself in the stories, and dive into the
+I first discovered BattleTech as a child, when my father bought me a       universe of BattleTech--and most importantly, have fun!
+few books to encourage my reading. Among them was the Gray
+Death Legion Trilogy, the only BattleTech novels translated into
+Portuguese. From the stompy robots to the human drama, the politics,
+and the historical depth of the setting, the universe immediately
+captured my imagination--and never let go.
+
+My brother and I began building Lego versions of the iconic
+BattleMechs, inventing stories for the pilots and battles. Inspired by
+strategy games and our love of storytelling, we even created an
+alternate universe (AU) loosely inspired by StarCraft and similar
+games--the origin of what I later called "Blake's War."
+
+For a decade, I stepped away from these toys--until I rediscovered
+them while exploring wargaming. Sharing my creations online
+quickly led to requests for instructions, which eventually became a
+blog where I posted new builds every other week--a practice I
+continue to this day. Over time, I realized these exercises could
+evolve into something larger. This book presents era-specific units,
+dozens of them, accompanied by glimpses into my BattleTech AU.
+
+This volume blends official lore with fan-made content. While it
+remains close to canonical BattleTech, it introduces original details
+that you can use in your games and campaigns. For official references,
+always consult published sources.
+
+                                                                        5
+
+
+Blake's War: Battle for Artru                                               Aurigan Coalition as a critical buffer against the Taurian Concordat,
+                                                                            the other major power in the region--particularly after Canopus
+A Dying Nation                                                              became embroiled in the disastrous Andurien Secession Crisis.
+                                                                            However, the continued unrest didn't help their plans and would
+By the mid-3030s, the Aurigan Coalition was a nation in crisis. Led         predictably destabilize the region further.
+by First Lady Kamea Arano, this small power on the "southern"
+Periphery had been founded little more than a century earlier, when         The Taurian Gambit
+local traders banded together under a common flag to protect their
+shared interests. However, the Coalition's decentralized government         While the Aurigans struggled to hold their nation together, the
+made it inherently unstable, resulting in repeated crises that hindered     Taurian Concordat faced its own troubles. Its proximity to the
+its development throughout most of its history.                             Federated Suns, one of the Inner Sphere's great powers, bred constant
+                                                                            paranoia over potential invasion from the "north." The Fourth
+An attempt by the Espinosa family to centralize authority and               Succession War (3028-3030) only intensified these fears. In alliance
+suppress dissent led to a bloody civil war in the 3020s, nearly tearing     with the Lyran Commonwealth, the Federated Suns had nearly
+the Coalition apart and drawing in neighboring powers.                      destroyed the Capellan Confederation, and the Taurians believed they
+                                                                            might be next.
+In the aftermath, Lady Arano faced the monumental task of rebuilding
+a shattered nation--restoring the economy, reestablishing                   Taurian intervention in the Aurigan Civil War had also proven
+infrastructure, and holding together a crumbling social and political       disastrous, costing lives and prestige. Many within the Concordat
+structure. Progress was slow, and widespread discontent grew. The           demanded retribution. Violence and instability spilling over from
+situation was made worse by Espinosa loyalists who continued to             Aurigan territory further aggravated tensions, as militias and terrorists
+wage a low-intensity insurgency through terrorism and guerrilla             crossed the border to raid Taurian worlds. Long-standing territorial
+warfare.                                                                    claims--many Aurigan worlds had once been part of the Concordat--
+                                                                            added yet another layer of resentment.
+To maintain control, Lady Arano enacted increasingly harsh laws,
+which in turn fueled further unrest. The Coalition's main ally, the         These factors convinced Protector Thomas Calderon that only a show
+Magistracy of Canopus, grew alarmed. The Canopians viewed the               of military force could reaffirm Taurian strength and deter future
+                                                                            aggression. The region had become a powder keg--one spark away
+                                                                            from ignition.
+
+                                                                         6
+
+
+The Border War                                                             Flashpoint in Artru
+
+For the militias seeking to overthrow the Arano regime, the situation      The Taurians had known of Star League-era installations on Artru
+was far from ideal. While Coromodir's government was weak, the             since the Aurigan Civil War. Their earlier intervention had been
+rebels were exhausted and fragmented, growing weaker by the day            partly motivated by the desire to seize such technology, but the
+and with little hope of decisive victory.                                  presumed destruction of Castle Nautilus dampened their interest--
+                                                                           until new intelligence suggested portions of the complex had survived.
+By early 3035, however, their fortunes changed. New supplies and
+war mat�riel began arriving from unknown supporters, revitalizing          Determined not to miss a second opportunity, the Concordat
+their campaign. Emboldened, the militias launched a series of raids on     organized a new expeditionary force, staging from Argos and
+both sides of the border to gather additional resources.                   advancing from the "south." They believed Artru was too remote for
+                                                                           the Aurigans to mount an effective defense.
+To the Taurians, these incursions were the final straw. In late 3035,
+Taurian forces initiated a concerted offensive along the border,           However, Lady Arano was fully aware of the site's value. Despite her
+seeking to destroy militia bases outright. With old grievances and         nation's difficulties, she had maintained a small research outpost on
+territorial ambitions still unresolved, the Concordat bypassed formal      Artru, and while tensions grew the planetary garrison had been
+diplomacy--demanding that the Aurigan government stand down and            reinforced with nearly all available 'Mech and elite armor units,
+allow Taurian occupation "until the insurgency was dealt with."            drawing support from Katinka.
+
+Lady Arano could not permit such a violation of sovereignty. The           Meanwhile, the militias had also anticipated the planet's importance.
+result was a series of confused, three-way engagements across Enkra,       Drawing on local pirates and smuggled equipment from Regis Roost,
+Umgard, Aea, and Qalzi. These clashes were generally small in              they assembled a sizable force of their own--mostly IndustrialMechs
+scale--battalion or even company-sized--but all sides were clearly         and refitted relics, but numerous nonetheless.
+conserving strength for what would soon become the main focus of
+the campaign: the frozen world of Artru, on the distant edge of the        When the Taurians arrived, they found Artru far from undefended.
+Periphery.                                                                 Forced to land in the planet's frozen wastelands, far from their main
+                                                                           objectives, they began a slow, grueling campaign across the icy fields.
+
+                                                                        7
+
+
+Five Months of Hell                                                        ComStar Involvement
+
+The Battle of Artru became a nightmare for all participants. Sub-zero      For a long while the entity responsible for communications within the
+temperatures doomed exposed infantry, while blizzards and                  Inner Sphere, ComStar, had imbued itself with theological undertones,
+collapsing ice caverns swallowed entire companies of armor                 venerating ancient technology and making slow, but steady efforts to
+and 'Mechs. Yet none of the factions could afford to withdraw,             rule over the rest of Humanity though the control of the media and
+forcing soldiers to fight on with dwindling resources.                     influencing Intelligence services of all nations. By the early 31st
+                                                                           century many among their ranks started to feel that this process was
+Casualties mounted daily. Gains were small and localized, most of the      far too slow and more radical measures had to be taken.
+times hardly justifying the cost. Reinforcements trickled in just fast
+enough to prolong the suffering, even as morale collapsed.                 This sect would become increasingly bellicose, eventually leading to
+                                                                           the creation of the Word of Blake splinter faction during the Clan
+Raiding escalated across the wider front. Taurian units struck Zangul,     Invasion. At this time, however, they still tried to use subterfuge and
+Smithon, Regis Roost, and Katinka, while Aurigan forces retaliated         in general work towards the betterment of ComStar at large.
+with raids on Brinton, Girondas, Paf, and even New Vandenberg itself.
+Border militias joined the chaos, attacking governmental facilities on     One of their strategies was to influence local governments to gain
+both sides, further destabilizing the region.                              control of Star League relics. They often withheld discoveries from
+                                                                           the First Circuit, revealing them only when politically convenient. A
+By mid-3036, it was unclear who--if anyone--was winning. The               short time prior to the Artru War this sect tried to use the Ronin War
+answer would soon cease to matter, as a fourth and unexpected player       to gain control of Star League installations within the Draconis
+revealed itself.                                                           Combine, but their gamble failed and now they saw Castle Nautilus as
+                                                                           their last chance to attain a victory at this time.
+
+                                                                           However, their failed gamble in Rasalhague drew the First Circuit's
+                                                                           attention towards their actions and, in the meanwhile, both Aurigan
+                                                                           and Taurian secret services had also been gathering information about
+                                                                           what they were up to.
+
+                                                                        8
+
+
+Showdown in Castle Nautilus                                                 A Nation's Death
+
+At the outset of the war, the Blakist-aligned ComStar cell dispatched       For the Aurigans, the war's end was nothing short of catastrophic.
+a contingent of ComGuards disguised as mercenaries. They seized the         Months of brutal campaigning had left their military shattered and
+Aurigan research facility on Artru and began fortifying the ruins,          demoralized. Most 'Mech regiments were destroyed, and the
+preparing for the chaos they knew was coming.                               survivors were broken in spirit.
+
+Throughout the early months of the campaign, these agents fed all           Although the Coalition hadn't been outright defeated, it did felt like it.
+factions misleading intelligence, stoking the fires of conflict. They       Riots erupted, citizens blamed the Arano government for
+had also been secretly funding the anti-Arano militias for years,           incompetence and needless bloodshed. Desertions followed as
+ensuring a state of perpetual instability that would make seizing Artru     disillusioned soldiers abandoned their posts. Many turned to
+easier.                                                                     mercenary work or piracy; others pledged allegiance to the Old
+                                                                            Families. One by one, those noble houses seceded from the Coalition.
+Their ultimate goal was to let the warring sides exhaust each other,        Within a few years, the Aurigan Coalition existed only in name.
+then present themselves as neutral mediators--"guardians" of Castle
+Nautilus and its treasures. From there, they intended to extend their       The remaining militias continued to fight sporadically, clinging to the
+reach throughout the southern Periphery.                                    dream of a reborn nation. Most were hunted down by newly formed
+                                                                            planetary militias, leaving only scattered pockets of resistance.
+But their scheme was discovered. Allied intelligence leaks and
+intercepted communications revealed their presence, prompting all           For the Taurian Concordat, the campaign yielded mixed results.
+major forces to converge on Castle Nautilus for a final, desperate          Though they suffered heavy losses, they managed to annex several
+battle.                                                                     independent worlds--small consolation for the blood spilled. The war
+                                                                            validated Thomas Calderon's paranoia and further fueled his
+The Showdown at Castle Nautilus was brutal and chaotic. The                 obsession with military buildup, diverting resources from every other
+disguised ComGuards fought with fanatical determination, buying             sector of Taurian society.
+time for their leaders to escape. Despite later efforts by ComStar
+proper, independent intelligence services, and bounty hunters, many         This would become the state of affairs until the Clan Invasion in 3050
+of these radicals evaded capture, resurfacing years later during the        forced everyone in the Inner Sphere to re-evaluate their policies,
+Word of Blake Schism.                                                       leading to wide-ranging changes even in the Periphery realms.
+
+                                                                         9
+
+
+Combat Doctrines of the Forces on Artru                                     On the ground, Aurigan commanders relied on combined-arms
+                                                                            operations, pairing mobile tanks with light and medium 'Mechs to
+As is often the case in conflicts of this kind, each faction on Artru       exploit flanks or execute limited counterattacks. In theory, these
+brought its own distinctive philosophy of warfare to the field. These       tactics offered flexibility and endurance. In practice, the Coalition's
+differences--reflected in equipment, organization, and tactical             shrinking logistical base and lack of trained replacements meant that
+doctrine--played a decisive role in shaping the character of the            every engagement drained their strength further.
+campaign. Interestingly, due to shared technology sources and past
+military exchanges, several of these doctrines bore striking                Taurian Concordat Doctrine
+similarities to forces active elsewhere in the wider Andurien conflict
+of the early 3030s.                                                         The Taurian Defense Force (TDF) approached warfare on Artru in its
+                                                                            characteristic fashion: direct, methodical, and brutally efficient.
+Aurigan Coalition Doctrine                                                  Taurian commanders favored mass and firepower over finesse,
+                                                                            preferring to grind down the opposition through overwhelming force
+By the time of the Artru campaign, the Aurigan Coalition had                rather than maneuver.
+committed nearly all of its remaining BattleMech assets in a desperate
+attempt to overwhelm its opponents through concentrated strength            Heavy armor formations formed the backbone of their expeditionary
+and mobility. The Aurigan Armed Forces emphasized long-range                forces, with main battle tanks supported by a smaller contingent of
+firepower and maneuver warfare, preferring to engage from a distance        assault and heavy BattleMechs. Their structure mirrored that of
+and withdraw before the enemy could retaliate effectively.                  contemporary Capellan Confederation units--robust, resilient, and
+                                                                            devastating in static engagements, but slower to adapt to fluid
+This approach was heavily influenced by Free Worlds League tactical         battlefield conditions.
+thought, especially in its emphasis on mixed-arms coordination and
+the preservation of scarce mat�riel. Aurigan 'Mech formations--often        The Taurians also employed significant artillery contingents,
+composed of aging Star League-era chassis or locally refitted               including towed and self-propelled pieces capable of saturating
+designs--were supported by fast armor columns and a modest but              enemy positions before a ground assault. Their aerospace wings,
+disciplined aerospace corps.                                                though limited in number, were often deployed in precision strike
+                                                                            roles to soften hardened targets or interdict enemy reinforcements.
+
+                                                                        10
+
+
+What the Taurians lacked in tactical mobility, they compensated for          ComGuard Contingent
+with discipline and sheer staying power. Their lines rarely broke, and
+once established, they were nearly impossible to dislodge.                   The ComGuard presence on Artru, later revealed to be aligned with
+                                                                             the radical splinter faction within ComStar, represented the most
+Anti-Arano Militias                                                          enigmatic force in the campaign. Officially, these troops were
+                                                                             "mercenary security detachments" hired to protect research operations.
+The Anti-Arano Militias--a loose coalition of dissidents, pirates, and       In reality, they were the vanguard of the covert effort to secure Castle
+opportunists--fielded a motley collection of forces that bore little         Nautilus and its Star League-era technology.
+resemblance to a conventional army. While their numbers were
+considerable, they possessed few true BattleMechs. Instead, they             ComGuard field units consisted primarily of XCT Marine platoons
+relied on large formations of light and medium vehicles, infantry, and       and heavy hovertank squadrons, supported by a limited number of
+improvised support weapons.                                                  covert BattleMech assets. Their tactics emphasized precision and
+                                                                             flexibility--rapid redeployment, electronic warfare, and localized
+Their strategy centered on achieving localized superiority through           counterstrikes designed to destabilize larger but less coordinated
+mobility and surprise. Without the means to dominate the entire              enemies.
+theater, militia commanders shuttled forces between hotspots,
+concentrating them for short bursts of overwhelming pressure before          Although small in number, these units were exceptionally well-trained
+dissolving back into the wilderness.                                         and disciplined. During the final stages of the campaign, ComGuard
+                                                                             forces demonstrated remarkable battlefield control, using superior
+This "swarm" tactic often succeeded in confusing both Aurigan and            communications and sensor networks to offset their numerical
+Taurian units, forcing them to divert resources to defend exposed            inferiority. Their presence--and the revelation of their true identity--
+flanks and rear areas. However, the militias' lack of a unified              would ultimately shift the conflict's balance and set the stage for the
+command structure and their dependence on captured or black-market           climactic battle at Castle Nautilus.
+equipment meant they could rarely sustain prolonged operations.
+
+Despite their limitations, these irregular forces proved a persistent
+nuisance throughout the campaign--particularly in the early months,
+when their familiarity with local terrain allowed them to strike supply
+lines and ambush isolated convoys with deadly effect.
+
+                                                                         11
+
+
+   Random Assingment Tables
+
+Arano Coalition
+
+Roll 1 - Infantry     2 - Vehicles             3 - Light and          4 - Heavy and     5 - Aerospace       6 - Common units
+                                               medium `Mechs          assault `Mechs
+2d6                                            Firestarter FS-9H      Orion ON-1K       Avenger (3816)      Combat Engineer
+                                                                                        Dropship
+2    Aerial Beast Infantry Striker Light Tank                                           Leopard (2537)      Trident TRN-3U
+                                                                                        Dropship
+3    Field Medic      Hetzer Wheeled           Wasp WSP-1A            Archer ARC-2R     Cheetah F-10        Heavy Tracked APC
+
+                      Assault Gun                                                       Angel Light Strike  Locust LCT-1M
+                                                                                        Fighter
+4    Jump Laser Infantry Scorpion Light        Commando COM- Thunderbolt TDR-           Trident TRN-3U      Savannah Master
+                                                                                                            Hovercraft
+                      Tank                     2D                     5S                Defender Medium     Foot Platoon (Rifle,
+                                                                                        Strike Fighter      Ballistic)
+5    Recon Infantry   Saladin Assault          Valkyrie VLK-QA Rifleman RFL-3N          Shilone SL-15       Jump Support
+                                                                                                            Infantry
+                      Hover Tank                                                        Eagle EGL-R6        Catapult CPLT-C1
+                                                                                        Stingray F-90       Defender Medium
+6    Combat Engineer  Heavy Tracked            Hornet HNT-151         Champion CHP-2N                       Strike Fighter
+                                                                                        Union (2708)        Shreck PPC Carrier
+                      APC                                                               Dropship
+                                                                                                            Sniper
+7    Foot Platoon (Rifle, Savannah Master Locust LCT-1M               Catapult CPLT-C1  Triumph (2593)
+                                                                                        Dropship
+     Ballistic)       Hovercraft
+
+8    Jump Support     Engineering              Phoenix Hawk PXH- Battlemaster BLR-
+
+     Infantry         Vehicle                  1                      1G
+
+9    Sniper           Shreck PPC Carrier Clint CNLT-2-3T Stalker STK-3F
+
+10 Anti-Mech Jump     Pike Support             Griffin GRF-1N         Longbow LGB-7Q
+
+     Infantry         Vehicle
+
+11 Hover Assault      Mobile Long Tom Wolverine WVR-6R Awesome AWS-8Q
+
+     Infantry         Artillery LT-MOB-
+
+                      25
+
+12 Halo Paratrooper   Manticore Heavy Shadow Hawk SHD- Mackie MSK-6S
+
+                      Tank                     2H
+
+                                                                  12
+
+
+Taurian Defense Force
+
+Roll 1 - Infantry       2 - Vehicles         3 - Light and        4 - Heavy and      5 - Aerospace       6 - Common units
+                                             medium `Mechs        assault `Mechs
+2d6                     Warrior Attack       Toro TR-A-6          Marauder MAD-3R
+                        Helicopter H-7
+2    Minesweeper        Saladin Assault                                              Trojan Dropship     Lightning LTN-G15
+                        Hover Tank
+     Infantry           Scimitar Medium
+                        Hover Tank
+3    Jump Platoon,      Ballista Self-       Wasp WSP-1A          Archer ARC-2S      Thrush TR-7         Ballista Self-
+                        Propelled Artillery                                                              Propelled Artillery
+     Taurian (Flamer)   Engineering                                                  Transit TR-10       Engineering Vehcile
+                        Vehicle (Flamer)                                                                 (Flamer)
+4    Recon Infantry     Wheeled Scout        UrbanMech UM-        Crusader CRD-3R    Meteor Heavy        Wheeled Scout
+                                             R60                                     Strike Fighter
+5    Beast Mounted      Predator Tank        Locust LCT-1V        Thunderbolt TDR-   Defender Medium     Foot Platoon,
+                        Destroyer                                 5S                 Strike Fighter      Taurian (Flamer)
+     Infantry           (Original)           Valkyrie VLK-QA      Champion CHP-2N    Lightning LTN-G15   Foot Platoon,
+                        LRM Carrier                                                                      Taurian (Rifle,
+6    SRM Foot Infantry                                                               Crane Medium        Ballistic)
+                        Manticore Heavy                                              Strike Fighter      Foot Platoon,
+7    Foot Platoon,      Tank                 Vindicator VND-1R Stalker STK-3F                            Taurian (SRM)
+
+     Taurian (Rifle,
+
+     Ballistic)
+
+8    Foot Platoon,                           Griffin GRF-1N       Battlemaster BLR-
+                                                                  1G
+     Taurian (SRM)
+
+9    Foot Platoon,                           Wolverine WVR-6R     Highlander HGN-    Transgressor TR-13  Predator Tank
+                                                                  733                                    Destroyer (Original)
+     Taurian (Flamer)                        Phoenix Hawk PHX-    Victor VTR-9B      Thunderbird TRB-    LRM Carrier
+                                             1                                       D36
+10 Foot Platoon,
+
+     Taurian (Rifle,
+
+     Energy)
+
+11 Jump Platoon,        Demolisher Heavy     Hunchback HBK-4G     Goliath GOL-1H     Overlord (2762)     Minesweeper
+                        Tank                 Scorpion SCP-1N      Atlas AS7-D        Dropship            Infantry
+     Taurian (SRM)      Shreck PPC Carrier                                           Dixon Law           Stalker STK-3F
+                                                                                     Enforcement
+12 XCT Marine                                                                        Airship
+
+                                                              13
+
+
+Anti-Arano Militias
+
+Roll 1 - Infantry     2 - Vehicles       3 - Light and        4 - Heavy and     5 - Aerospace     6 - Common units
+
+2d6                                      medium `Mechs        assault `Mechs    Vulture (Cargo)   VTOL Infantry
+                                                                                Dropship
+2    Beast Mounted    Hetzer Wheeled     Harvester Ant KIC- Champion CHP-2N                       Commando
+                                                                                Danais Dropship
+     Infantry         Assault Gun        3M-B Agromech                                            Heavy Hover APC
+                                                                                Seyldlitz SYD-21  (LRM)
+                                         MOD (LRM)                                                Guard GS-54
+                                                                                Trident TRN-3U
+3    Jump Platoon (SRM) Saladin Assault  UrbanMech UM- Archer ARC-2S                              Foot Platoon (SRM)
+                                                                                Guardian Fighter
+                      Hover Tank         R60                                                      Foot Platoon
+                                                                                Defender Medium   (Flamer)
+4    Combat Engineer  Peregrine Attack Dig King RCL-1M Rifleman RFL-3N          Strike Fighter    Field Gun Infantry
+                                                                                Meteor Heavy      Platoon (AC/10)
+                      VTOL               MiningMech MOD                         Strike Fighter    Scimitar Medium
+                                                                                Mechbuster        Hover Tank
+5    Recon Infantry   Saracen Medium Locust LCT-1V            Thunderbolt TDR-                    Peregrine Attack
+                                                                                Thunderbird TRB-  VTOL
+                      Hover Tank                              5S                D36
+                                                                                                  Pirate
+6    Foot Platoon (SRM) Heavy Hover APC Wasp WSP-1A           Heavy Forester    Seeker Dropship
+                                                                                                  Thumper Artillery
+                      (LRM)                                   HFL-1M MOD        Mule Dropship     Vehicle
+
+7    Foot Platoon     Scimitar Medium Guard GS-54             Scavenger SC-V-M
+
+     (Flamer)         Hover Tank                              MilitiaMech
+
+8    Field Gun Infantry Thumper Artillery Quasit QUA-51T      Stalker STK-3F
+
+     Platoon (AC/10)  Vehicle            MilitiaMech
+
+9    Pirate           Pike Support       Phoenix Hawk PHX- Victor VTR-9B
+
+                      Vehicle            1
+
+10 VTOL Infantry      Mobile Long Tom Clint CNLT-2-3T Banshee BNC-3E
+
+                      Artillery LT-MOB-
+
+                      25
+
+11 Commando           Demolisher Heavy Griffin GRF-1N         Longbow LGB-7Q
+
+                      Tank
+
+12 Heavy Mountain     Shreck PPC Carrier Blackjack BJ-1       Mackie MSK-6S
+
+     Infantry
+
+                                                          14
+
+
+Combat Vehicles
+
+                                                    15
+
+
+Savannah Master
+
+5ton Armored Car
+
+                                                                                                                          16
+
+
+Utility Tractor
+
+9ton Civilian Vehicle
+
+                                                                                                                          17
+
+
+Heavy Hover APC
+
+20ton Armored Personnel Carrier
+
+                                                                                                                          18
+
+
+19
+
+
+Heavy Tracked APC
+
+20ton Armored Personnel Carrier
+
+                                                                                                                          20
+
+
+21
+
+
+Wheeled Scout
+
+20ton Armored Car
+
+                                                                                                                          22
+
+
+23
+
+
+Peregrine
+
+30ton Attack VTOL
+
+                                                                                                                          24
+
+
+25
+
+
+Saladin
+
+35ton Assault Hovertank
+
+                                                                                                                          26
+
+
+27
+
+
+Saracen
+
+35ton Missile Hovertank
+
+                                                                                                                          28
+
+
+29
+
+
+Scimitar
+
+35ton Fast Hovertank
+
+                                                                                                                          30
+
+
+31
+
+
+Engineering Vehicle
+
+40ton Support Vehicle
+
+                                                                                                                          32
+
+
+33
+
+
+Predator
+
+45ton Assault Vehicle
+
+                                                                                                                          34
+
+
+35
+
+
+Ballista
+
+60ton Self-Propelled Artillery
+
+                                                                                                                          36
+
+
+37
+
+
+LRM Carrier
+
+60ton Fire Support Vehicle
+
+                                                                                                                          38
+
+
+39
+
+
+Thumper TAV-1
+
+60ton Self-Propelled Artillery
+
+                                                                                                                          40
+
+
+41
+
+
+42
+
+
+Shreck
+
+80ton Fire Support Vehicle
+
+                                                                                                                          43
+
+
+44
+
+
+45
+
+
+46
+
+
+Aerospace
+
+                                47
+
+
+Defender
+
+25ton Conventional Fighter
+
+                                                                                                                          48
+
+
+49
+
+
+Defender TRN-3T
+
+20ton Aerospace Fighter
+
+                                                                                                                          50
+
+
+51
+
+
+52
+
+
+Lightning LTN-G15
+
+50ton Strike Aerospace Fighter
+
+                                                                                                                          53
+
+
+54
+
+
+55
+
+
+56
+
+
+Light BattleMechs
+
+                                                    57
+
+
+Guard GS-54
+
+15ton MilitiaMech
+
+                                                                                                                          58
+
+
+59
+
+
+Hornet HNT-171
+
+20ton Urban Reconnaissance BattleMech
+
+                                                                                                                        60
+
+
+61
+
+
+Locust LCT-1V
+
+20ton Scout BattleMech
+
+                                                                                                                       62
+
+
+63
+
+
+Commando COM-2D
+
+25ton Harasser BattleMech
+
+                                                                                                                          64
+
+
+65
+
+
+UrbanMech UM-60
+
+30ton Urban Defense BattleMech
+
+                                                                                                                         66
+
+
+67
+
+
+Firestarter FS9-H
+
+35ton Anti-Infantry BattleMech
+
+                                                                                                                          68
+
+
+69
+
+
+Toro TR-A-6
+
+35ton Support BattleMech
+
+                                                                                                                          70
+
+
+71
+
+
+72
+
+
+Medium BattleMechs
+
+                                                              73
+
+
+Clint CNLT-2-3T
+
+40ton Scout BattleMech
+
+                                                                                                                          74
+
+
+75
+
+
+Phoenix Hawk PXH-1
+
+45ton Scout BattleMech
+
+                                                                                                                          76
+
+
+77
+
+
+78
+
+
+79
+
+
+Vindicator VND-1R
+
+45ton Brawler BattleMech
+
+                                                                                                                           80
+
+
+81
+
+
+Griffin GRF-1N
+
+55ton Fire-support BattleMech
+
+                                                                                                                          82
+
+
+83
+
+
+84
+
+
+Shadow Hawk SHD-2H
+
+55ton Scout BattleMech
+
+                                                                                                                          85
+
+
+86
+
+
+87
+
+
+Wolverine WVR-6R
+
+55ton Cavalry BattleMech
+
+                                                                                                                          88
+
+
+89
+
+
+90
+
+
+Heavy BattleMechs
+
+                                                        91
+
+
+Champion CHP-2N
+
+60ton Cavalry BattleMech
+
+                                                                                                                          92
+
+
+93
+
+
+94
+
+
+Rifleman RFL-3R
+
+60ton Anti-Aircraft BattleMech
+
+                                                                                                                          95
+
+
+96
+
+
+97
+
+
+Catapult CPLT-C1
+
+65ton Fire Support BattleMech
+
+                                                                                                                           98
+
+
+99
+
+
+100
+
+
+Thunderbolt TDR-5S
+
+65ton Assault BattleMech
+
+                                                                                                                          101
+
+
+102
+
+
+103
+
+
+Archer ARC-2S
+
+70ton Fire-support BattleMech
+
+                                                                                                                          104
+
+
+105
+
+
+106
+
+
+Assault BattleMechs
+
+                                                          107
+
+
+Victor VTR-9B
+
+80ton Urban Combat BattleMech
+
+                                                                                                                        108
+
+
+109
+
+
+110
+
+
+Longbow LGB-7Q
+
+85ton Fire-Support BattleMech
+
+                                                                                                                        111
+
+
+112
+
+
+113
+
+
+Stalker STK-3F
+
+85ton Fire-Support BattleMech
+
+                                                                                                                         114
+
+
+115
+
+
+116
+
+
+117
+
+
+Highlander HGN-733
+
+90ton Urban Assault BattleMech
+
+                                                                                                                         118
+
+
+119
+
+
+120
+
+
+121
+
+
+Mackie MSK-9H
+
+100ton Assault BattleMech - first of many
+
+                                                                                                                       122
+
+
+123
+
+
+124
+
+
+125
+
+
+126
+
+
+127
+
+
+128

@@ -12081,3 +12081,103 @@ DER VORstAND w�NsCht AllEN MItGlIEDERN,
 
                                                                        81
 
+## MechForce Mech: Boomslang (2023)
+
+- Local file: `pages/mechforce_germany/mechforce_germany_artikel_188_boomslang_index_20261218.html`
+- Source: https://mechforce.de/artikel.php?id=188
+- Live fetch: 20261218 UTC
+
+Der Verein ☰ Menü
+Aktuelles
+BattleTech
+Der Verein
+Chapter
+Chapterliste
+Chapterranking
+Chapterfight-Protokoll
+Downloads
+Mitgliederlogin
+Start >> Der Verein "MechForce Germany e.V."
+>> MechForce Mech: Boomslang (2023)
+MechForce Mech: Boomslang (2023)
+Am 19. Januar 2023 veröffentlicht Markus "Dockfighter" Geiger auf Youtube ein Video von dem Erstellen eines 3D-Modells, dem späteren Boomslang. Auf dieses Video verlinkte er von seinem Facebookaccount aus.
+Auf diesen Beitrag reagierte das ehemalige Vorstandsmitglied Thorsten "Elfe" Elfers und nahm Kontakt auf. Aus diesem Kontakt entstand "spontan" der MechForce Mech "Boomslang".
+3D Modell als Screenshot aus dem Video.
+Grundlegende Infos grob zusammengefasst
+Der Mech wurde von Markus erstellt und im nachhinein von der MechForce in einem Konstrukionswettbewerb (2023) durch einen Record Sheet gewürdigt.
+Hierbei gewann die Variante "Boomslang BOG-1A" als 75 Tonnen ClanMech mit drei Plasmakanonen und zwei mittlere Pulselaser den Wettbewerb.
+Im Rahmen der Super Major 2024 erschien zusätzlich neben einem 3D-Druck auch ein Alpha Strike Record Sheet, welches als Paket weitergegeben wurde.
+Promopaket mit Figur, Flyer und AS Record Sheet.
+Neben diesem Modell gibt es auch eine Variante als Zinnmodell in deutlich kleinerer Auflage.
+Bilder der Figuren
+Konstruktionswettbewerb
+Am 09.04.2023 wurde ein Konstruktionswettbewerb für einen Record Sheet gestartet. Einsendeschluss war Ende April 2023.
+Alle relevanten Angaben finden sich in der folgenden damals veröffentlichten Grafik.
+Zu sehen unter anderem ein 3D-Druck und ein Zinnmodell im Vergleich.
+Am 01.05.2023 wurde bekannt gegeben, das es rund 30x Einsendungen gab von folgenden Personen: Alex aka Ulghash, Andi aka Drussaxt, Chief, Dark Star, Finnern, Frank S, KaiNer, Max, Memo, Milambar, Musashi, Phobos, Rocky, Tallassia, Thori, Tysker und Womba.
+In der Folge wurde eine Vorauswahl durch ein Gremium, in dem unter anderem der Designer Markus teilnahm, getroffen und zu Abstimmung gebracht. Das Ergebnis der Abstimmung sieht man auf folgendem Bild:
+Deutlicher Sieger wurde der BOG-1A von Tysker.
+Record Sheets
+Kurz darauf wurde ein erster Record Sheet veröffentlicht (siehe das folgende Bild).
+Als PDF unten die aktuellste Version runterladbar.
+Für das Promopaket bei den Super Major 2024 erschien eine gedruckte Karte für Alpha Strike. Ersteller war Mike Wilke.
+Vorderseite mit den Daten.
+Auch hier unten bei Downloads als PDF zum ausdrucken.
+Rückseite mit kurze Info zum Boomslang und zum Promopaket.
+3D-Druck Modell
+Für die Super Major wurde damals 500x Modelle durch Imprintium produziert. Leider hat sich herausgestellt, das die 3D-Figur sehr empfindlich in der Handhabung und beim Transport war.
+Sehr viele wurde im Rahmen der Promopakete verteilt. Die restlichen, zumeist defekten, Figuren wurden 2024 entsorgt.
+Noch kein Technical Readout
+Leider fehlt dem Boomslang noch die wesentlichen Aspekte eines Technical Readout wie zb. eine Hintergrundgeschichte, die Auflistung, usw..
+Der AK Chapter und Ranking sieht diesbezüglich einen Missstand, welcher in der Zukunft (2027) beseitigt werden muss. Wer sich daran beteiligen mag, kann sich gerne an den AK Chapter und Ranking wenden.
+Downloads
+Boomslang als PDF
+CBT Record Sheet des Boomslang als PDF
+AS Record Sheet des Boomslang als PDF
+Links
+https://3dartlab.de/
+https://www.youtube.com/watch?v=-_Ux6DHzo3U - Youtube Video
+Ersterstellung am 13.10.2026. Letztes Update am 22.10.2026.
+Zum Anfang
+[ Werde Mitglied der MechForce! ]
+Veranstaltungen:
+08.01.27: Szenario 2027
+09.01.27: Weltenwanderer Con
+09.01.27: Grave Digger Con 10
+- alle Events in einer Liste -
+Die letzten Nachrichten:
+16.12.26: JahresMech 2026 - Letzte Chance
+02.10.26: Die Geschichte des Golem (Aufruf)
+24.09.26: Umfrageauswertung
+Die neuesten Artikel:
+22.10.26: 2027 JahresMech "Archangel"
+13.10.26: MechForce Mech: Boomslang (2023)
+13.10.26: 2025 Messe Essen Promofigur "Deimos"
+Partner der MechForce:
+© seit 1997 MechForce Germany e.V.
+Impressum
+
+## MechForce Mech Boomslang record sheet (Alpha Strike)
+
+- Local file: `pages/mechforce_germany/mechforce_germany_mechforcemech_boomslang_rs_as_pdf_20261218.pdf`
+- Source: https://mechforce.de/pic/downloads/MechForceMech_Boomslang_RS_AS.pdf
+- Live fetch: 20261218 UTC
+
+MechForce Mech Boomslang Alpha Strike Datenblatt
+
+Design der Karte: Mike Wilke
+Stand: 2024
+
+       MechForce Germany e.V. - c/o Markus Kerlin - Cesar- Klein-Ring 22 - 22309 Hamburg - info@mechforce.de
+                                                Vereinsregister VR 3709 - Amtsgericht Duisburg
+                                                                    www.mechforce.de
+                                                                                1
+
+## MechForce Mech Boomslang record sheet (Classic BattleTech)
+
+- Local file: `pages/mechforce_germany/mechforce_germany_mechforcemech_boomslang_rs_pdf_20261218.pdf`
+- Source: https://mechforce.de/pic/downloads/MechForceMech_Boomslang_RS.pdf
+- Live fetch: 20261218 UTC
+
+
+

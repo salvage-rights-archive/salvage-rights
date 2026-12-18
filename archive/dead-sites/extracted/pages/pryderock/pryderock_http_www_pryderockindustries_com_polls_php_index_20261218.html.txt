@@ -1,0 +1,16 @@
+SOURCE: http://www.pryderockindustries.com/polls.php
+WAYBACK CAPTURE: 20040906012208
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_polls_php_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/polls.php
+
+|
+|
+"The Best in BattleTech Programs"
+"When I was the Hell King, we'd feast on the souls of gluttons. It was like eating murder marinated in sin. It was bliss." - Black Mage - 8 Bit Theatre
+|
+PRI Pages
+|
+|
+PRI Polling Station
+Here is the official PRI Polling Station where I ask you what you think.
+Fatal error : Failed opening required '/home/pri/public_html/sympoll/booth.php' (include_path='.:/php/includes:/usr/share/php') in /home/virtual/site22/fst/var/www/html/polls.php on line 11

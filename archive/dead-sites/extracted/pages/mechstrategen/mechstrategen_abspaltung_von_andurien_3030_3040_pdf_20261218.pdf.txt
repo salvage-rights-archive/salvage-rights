@@ -1,0 +1,1044 @@
+SOURCE: https://mechstrategen.de/wp-content/uploads/2026/04/abspaltung-von-andurien-3030-3040.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/mechstrategen/mechstrategen_abspaltung_von_andurien_3030_3040_pdf_20261218.pdf
+TITLE: Abspaltung von Andurien (3030-3040) (MechStrategen)
+
+Abspaltung
+von Andurien
+(3030-3040)
+
+                                          Der Kampf um Andurien
+                           Ein Szenariopaket zum Nachspielen
+
+      S�ren Spieckermann /
+        Mechstrategen.de
+
+
+          Abspaltung von Andurien (3030-3040)
+
+                   Inhaltsverzeichnis
+
+Was sind Mechstrategen-Szenarien?                         3
+
+Abspaltung von Andurien (3030-3040)                       5
+
+Szenario�bersicht                                         16
+
+Generelle Hinweise zu den Missionen                       17
+
+Mission 1: Blitzangriff auf Palladaine                    18
+
+Mission 2: Schlacht bei Betelgeuse                        21
+
+Mission 3: Der Guerillakrieg in den Xanthe III Highlands  24
+
+Mission 4: Einnahme von Andurien Stadt                    27
+
+Szenariosieg                                              29
+
+Erg�nzungen und weiterf�hrende Informationen              30
+
+Nachwort                                                  30
+
+                   Abspaltung von Andurien (3030-3040)
+Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                   Labs.
+
+                                               Seite 1
+
+
+            Abspaltung von Andurien (3030-3040)
+
+RECHTLICHE HINWEISE / DISCLAIMER
+Dies ist ein ino zielles Fan-Projekt. Es ist nicht von The Topps Company, Inc. oder Catalyst Game Labs lizenziert,
+genehmigt oder unterst�tzt.
+BattleTech�, BattleMech�, 'Mech� und Alpha Strike� sind eingetragene Marken und/oder Warenzeichen von The
+Topps Company, Inc. in den Vereinigten Staaten und anderen L�ndern. Catalyst Game Labs ist ein Warenzeichen von
+InMediaRes Productions, LLC.
+Alle verwendeten Namen, Begriffe, Ereignisse und Fraktionen des BattleTech-Universums werden hier ausschlie�lich
+zu Unterhaltungszwecken und ohne gewinnorientierte Absicht verwendet.
+Eine Verletzung von Urheberrechten oder Markenrechten ist nicht beabsichtigt. Dieses Dokument wird kostenlos zur
+Verf�gung gestellt und darf nicht verkauft werden.
+LEGAL DISCLAIMER
+This is an uno cial fan project. It is not endorsed, sponsored, or licensed by The Topps Company, Inc. or Catalyst
+Game Labs.
+BattleTech, 'Mech, BattleMech, and Alpha Strike are trademarks and/or registered trademarks of The Topps Company,
+Inc. and/or Catalyst Game Labs. All rights reserved. Used without permission.
+This document is provided for free and may not be sold.
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                          Seite 2
+
+
+            Abspaltung von Andurien (3030-3040)
+
+Was sind Mechstrategen-Szenarien?
+
+Szenarien von Mechstrategen.de sind thematisch verbundene Missionen, die gemeinsam eine historische oder
+erz�hlerische Episode aus dem BattleTech-Universum abbilden. Jede Missionsreihe basiert auf realen oder
+�berlieferten Kon ikten, Schlachten und Ereignissen der Inneren Sph�re oder der Clans, und erm�glicht es
+Spielgruppen, diese legend�ren Momente auf dem Spieltisch nachzuerleben.
+
+Ein Szenario-Paket besteht dabei aus mehreren, inhaltlich zusammenh�ngenden Missionen, die in einer festen
+Reihenfolge gespielt werden. Jede Mission ist eigenst�ndig gestaltet - mit klar de nierten Zielen, Aufstellungsregeln,
+Siegbedingungen und Empfehlungen f�r die Gestaltung des Spielfelds. Die Ergebnisse einzelner Missionen haben
+keine direkten Auswirkungen auf die darauffolgenden Missionen. Damit bleibt jede Partie in sich abgeschlossen,
+w�hrend die Reihe als Ganzes eine zusammenh�ngende Geschichte erz�hlt. So entsteht ein ie�endes Spielerlebnis,
+das erz�hlerische Tiefe mit taktischer Vielfalt verbindet.
+
+Szenarien vs. Kampagnen
+
+Im Gegensatz dazu stehen die Kampagnen von Mechstrategen. W�hrend Szenarien eine festgelegte Abfolge ohne
+Wechselwirkungen bieten, sind Kampagnen offene Spielsysteme: Die Reihenfolge der Missionen ist dort durch
+Ereignisse im Spielverlauf bestimmt. Der Ausgang einer Mission hat direkte Auswirkungen auf die n�chste -
+beispielsweise auf verf�gbare Ressourcen, Einheiten oder strategische Optionen.
+
+Kampagnen simulieren damit eine fortlaufende Kriegssituation mit langfristigen Konsequenzen und strategischem
+Tiefgang.
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                          Seite 3
+
+
+            Abspaltung von Andurien (3030-3040)
+
+Ziel der Mechstrategen-Szenarien
+
+Die Szenarien von Mechstrategen richten sich sowohl an Einsteiger als auch an erfahrene Kommandanten, die
+historische Schlachten des BattleTech-Universums mit Alpha Strike-Regeln nachspielen m�chten - sei es im Rahmen
+eines Clubabends, eines Events oder eines Wochenendprojekts.
+Jedes Szenario-Paket bietet: Eine spielbare Nacherz�hlung bekannter Schlachten oder Kon ikte, Ausgewogene
+Missionen mit klaren taktischen Herausforderungen, Eine steigernde Intensit�t von Mission zu Mission (z. B.
+steigende PV oder gr��ere Spielfelder), und Empfehlungen, wie das Schlachtfeld thematisch passend gestaltet
+werden kann.
+So entstehen kompakte, erz�hlerische Mini-Kampagnen, die ohne Verwaltungsaufwand gespielt werden k�nnen -
+ideal f�r alle, die in die Geschichte des 31. Jahrhunderts eintauchen und zugleich schnelle, fokussierte Spiele erleben
+m�chten.
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                          Seite 4
+
+
+            Abspaltung von Andurien (3030-3040)
+
+Abspaltung von Andurien (3030-3040)
+
+                                                                                                                              Andurien Secession
+Epoche: Nachfolgekriege
+Kon ikt: Andurien Secession - der Aufstand des Herzogtums Andurien gegen die Free Worlds League, unterst�tzt von
+der Magistracy of Canopus, und schlie�lich die R�ckeroberung durch die Capellan Confederation und den
+Streitkr�ften der Freie-Welten-Liga.
+Dieses Paket enth�lt vier Szenarien aus unterschiedlichen Phasen des Kon ikts. Jede Mission kann einzeln gespielt
+werden, oder als fortlaufende Kampagne mit steigenden Punktwerten.
+
+Geschichte
+
+Die Andurien-Sezessionskrise (September 3030 - 3040) war ein zehnj�hriger Kon ikt, der mit der Abspaltung des
+Herzogtums Andurien von der Liga der Freien Welten begann. Unter der F�hrung von Dame Catherine Humphreys
+verb�ndete sich das Herzogtum mit dem Magistrat von Canopus und startete eine Invasion der durch den Vierten
+Nachfolgekrieg geschw�chten Kapellanischen Konf�deration. Die anf�ngliche Reaktion der Liga wurde durch einen
+Schlaganfall von Captain-General Janos Marik und eine daraus resultierende Nachfolgekrise gel�hmt, was den
+Invasoren fr�he Gewinne erm�glichte.
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                          Seite 5
+
+
+            Abspaltung von Andurien (3030-3040)
+
+Bis 3035 hatte die Kapellanische Konf�deration unter Kanzlerregentin Romano Liao die Invasoren jedoch erfolgreich
+zur�ckgeschlagen und die Vorkriegsgrenzen wiederhergestellt. Zu diesem Zeitpunkt begann die Liga der Freien
+Welten ihre eigene Kampagne zur R�ckeroberung der abtr�nnigen Provinz. Diese zweite Phase des Kon ikts war von
+erheblichen internen Machtk�mpfen innerhalb des Hauses Marik gepr�gt, einschlie�lich eines t�dlichen
+Bombenanschlags, der zur vor�bergehenden Macht�bernahme durch Duncan Marik f�hrte, und der dramatischen
+R�ckkehr des f�r tot gehaltenen Thomas Marik, der schlie�lich das Kommando �bernahm und die Sezession
+niederschlug.
+
+Der Kon ikt endete 3040 mit der vollst�ndigen Niederlage Anduriens. Trotz zehntausender Toter und immenser
+wirtschaftlicher Sch�den blieben die interstellaren Grenzen im Gro�en und Ganzen unver�ndert. Die wichtigsten
+strategischen Konsequenzen waren: die drastische Zentralisierung der milit�rischen und politischen Macht in der Liga
+der Freien Welten unter Thomas Marik; ein bedeutender Moralschub f�r die Kapellanische Konf�deration; der Verlust
+der Unabh�ngigkeit Anduriens und die Au �sung seines Milit�rs; und das erste erfolgreiche milit�rische Auftreten der
+Com Guards von ComStar, was deren Ansehen und zuk�nftige Einsatzm�glichkeiten steigerte.
+
+Leitfaden zu den wichtigsten Fraktionen
+
+1. Die Sezessionisten: Das Herzogtum Andurien
+
+Das Herzogtum Andurien war der Initiator des Kon ikts und strebte nach der Etablierung als eigenst�ndige Macht.
+
+Hauptakteurin: Dame Catherine Humphreys
+Dame Catherine Humphreys, die Herzogin von Andurien, war die treibende Kraft hinter der Sezession. Seit ihrer
+Macht�bernahme verfolgte sie eine strikt isolationistische Politik und nutzte j�hrlich den ,,Home Defense Act", um die
+andurischen Streitkr�fte der f�deralen Kontrolle der Freie-Welten-Liga zu entziehen und so die milit�rische Grundlage
+f�r ihre Unabh�ngigkeitsbestrebungen zu schaffen.
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                          Seite 6
+
+
+            Abspaltung von Andurien (3030-3040)
+
+Ziele und Motivation
+Die Ambitionen des Herzogtums lassen sich auf zwei Kernziele reduzieren:
+
+                 Unabh�ngigkeit: Das erkl�rte Ziel war die vollst�ndige Losl�sung von der Freie-Welten-Liga und die Gr�ndung
+                 eines souver�nen Nationalstaates. Dies wurde am 11. September 3030 durch die Annullierung des ,,Act of
+                 Incorporation" formalisiert.
+                 Expansion: Ein strategisches Ziel war die Eroberung von Territorien der benachbarten Konf�deration Capella,
+                 die durch die verheerenden Verluste im Vierten Nachfolgekrieg stark geschw�cht war. Dieses Vorhaben wurde
+                 durch eine geheime Allianz mit dem Magistrat von Canopus unter Magestrix Kyalla Centrella erm�glicht.
+Rolle im Kon ikt
+Andurien spielte die Rolle des Aggressors. Es initiierte die Krise durch die Sezession und startete zusammen mit
+seinem Verb�ndeten Canopus eine gro�angelegte Invasion der Konf�deration Capella. Trotz anf�nglicher Erfolge
+scheiterte ihre Offensive jedoch an logistischer �berdehnung und dem unerwartet z�hen Widerstand auf
+Schl�sselwelten wie Betelgeuse. Diese strategischen Fehleinsch�tzungen, gepaart mit der sp�teren Invasion durch
+die Freie-Welten-Liga, besiegelten das Schicksal der Sezession.
+Anduriens k�hner Griff nach Unabh�ngigkeit und Territorium traf auf den verzweifelten Widerstand einer Nation, die
+bereits am Rande des Zusammenbruchs stand: Der Konf�deration Capella.
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                          Seite 7
+
+
+            Abspaltung von Andurien (3030-3040)
+
+2. Die Verteidiger: Die Konf�deration Capella
+
+Die Konf�deration Capella sah sich unerwartet in einen Existenzkampf gegen die andurisch-kanopische Allianz
+verwickelt.
+
+Hauptakteurin: Kanzler-Regentin Romano Liao
+Romano Liao f�hrte die Konf�deration w�hrend dieser existenziellen Krise an. Obwohl sie eine Nation regierte, die
+durch den Vierten Nachfolgekrieg milit�risch und wirtschaftlich schwer angeschlagen war, gelang es ihr, einen
+effektiven und entschlossenen Widerstand gegen die Invasoren zu organisieren.
+
+                 �Ziele und Motivation: Die Ziele der Konf�deration waren eine direkte Reaktion auf die Invasion:
+                 �berleben: Das unmittelbare und wichtigste Ziel war die Abwehr der andurisch-kanopischen Invasion, um den
+                 vollst�ndigen Zusammenbruch des Staates zu verhindern.
+                 Vergeltung: Nachdem die Invasoren bis 3035 erfolgreich zur�ckgedr�ngt worden waren, verlagerte sich der
+                 Fokus auf Strafexpeditionen. Gezielte Angriffe auf die Heimatwelten von Andurien und Canopus sollten den
+                 Aggressoren eine unmissverst�ndliche Lektion erteilen.
+Rolle im Kon ikt
+Die Konf�deration Capella �bernahm die Rolle des widerstandsf�higen Verteidigers. Obwohl sie anfangs im Nachteil
+war, stoppte sie den Vormarsch der Invasoren, stellte bis 3035 ihre Vorkriegsgrenzen wieder her und ging sogar in die
+Gegenoffensive. Dieser Erfolg f�hrte zu einem enormen moralischen Aufschwung und einem Anstieg der Rekruten f�r
+die elit�ren Kriegerh�user, was einen wichtigen psychologischen Sieg darstellte.
+
+W�hrend die Konf�deration Capella um ihr �berleben k�mpfte, musste sich die Freie-Welten-Liga mit dem Verrat in
+ihren eigenen Reihen und einer schweren F�hrungskrise auseinandersetzen.
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                          Seite 8
+
+
+            Abspaltung von Andurien (3030-3040)
+
+3. Die Hegemonialmacht: Die Freie-Welten-Liga
+
+Die Freie-Welten-Liga, die nominelle Hegemonialmacht der Region, wurde durch die Sezession �berrascht und durch
+interne Querelen zun�chst handlungsunf�hig gemacht.
+
+Hauptakteure: Die Marik-F�hrung Die F�hrung der Liga war w�hrend der Krise durch einen turbulenten Wechsel
+gepr�gt:
+
+                 Captain-General Janos Marik: Der anf�ngliche Anf�hrer der Liga. Sein pl�tzlicher Schlaganfall kurz nach der
+                 Sezession f�hrte zu einer veritable Nachfolgekrise, als Duncan und Duggan Marik um die Kontrolle rangen und
+                 das Parlament im Patt verharrte, was eine sofortige milit�rische Reaktion verhinderte.
+                 Duncan Marik: Der kurzzeitige Nachfolger. Seine aggressive, aber schlecht koordinierte Milit�rkampagne
+                 gegen Andurien endete mit seinem eigenen Tod im Kampf auf Xanthe III, was seine impulsive F�hrung
+                 verdeutlichte.
+                 Thomas Marik: Der strategische Nachfolger. Er kehrte aus dem Exil zur�ck, beendete den Krieg durch eine
+                 Kombination aus diplomatischem Geschick und �berlegter milit�rischer Planung und nutzte die Krise, um die
+                 Macht des Captain-Generals nachhaltig zu st�rken.
+Ziele und Motivation
+Das prim�re Ziel der Freie-Welten-Liga war die Niederschlagung der Rebellion und die gewaltsame
+Wiedereingliederung des abtr�nnigen Herzogtums Andurien, um die territoriale Integrit�t der Nation zu wahren. Ein
+sekund�res, aber ebenso wichtiges Ziel von Thomas Marik war es, die Krise zu nutzen, um die Bundesregierung zu
+zentralisieren. Durch Gesetze wie das ,,Addendum to the Incorporation" schw�chte er gezielt die Macht der regionalen
+Provinzen.
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                          Seite 9
+
+
+            Abspaltung von Andurien (3030-3040)
+
+Rolle im Kon ikt
+Die Liga agierte als die "verlassene Hegemonialmacht". Ihre anf�ngliche Reaktion wurde durch die Nachfolgekrise
+nach Janos Mariks Schlaganfall v�llig gel�hmt. Erst ein Bombenanschlag auf Atreus im Jahr 3035, der Janos und
+Duggan Marik das Leben kostete und f�lschlicherweise Andurien angelastet wurde, lieferte Duncan Marik den
+Vorwand f�r eine Invasion. Nach dessen Tod �bernahm Thomas Marik das Kommando und f�hrte eine massive,
+methodische Milit�rkampagne, die von 3035 bis 3040 dauerte und mit der vollst�ndigen Eroberung und Besetzung
+Anduriens endete.
+
+Urspr�nge und Pr�ludium des Konflikts
+
+Historische Spannungen
+
+Die Wurzeln der Krise reichen weit in die Geschichte zur�ck. Das Herzogtum Andurien, regiert von der Familie
+Humphreys, hatte eine lange und kon iktreiche Beziehung sowohl zur Liga der Freien Welten unter Haus Marik als
+auch zur Kapellanischen Konf�deration unter Haus Liao. Andurien war in der Vergangenheit mehrfach umk�mpft, was
+zu anhaltendem Groll f�hrte. Die Beziehung zwischen den Humphreys und den Mariks war stets angespannt, was sich
+unter der Herrschaft von Dame Catherine Humphreys noch versch�rfte. Sie verfolgte eine strikt isolationistische
+Politik und nutzte j�hrlich das Heimatschutzgesetz (Home Defense Act), um die Streitkr�fte Anduriens der f�deralen
+Kontrolle zu entziehen.
+
+Ambitionen von Dame Catherine Humphreys
+
+Dame Catherine Humphreys hegte seit langem den Wunsch nach Unabh�ngigkeit f�r Andurien, ein Ziel, das durch
+Anton Mariks Revolte weiter be �gelt wurde. Nachdem sie vom F�rstentum Regulus abgewiesen wurde, suchte sie
+Unterst�tzung au�erhalb der Liga. Sie fand eine Verb�ndete in ihrer Freundin, Magestrix Kyalla Centrella vom
+Magistrat von Canopus, mit der sie ein geheimes Abkommen schloss, um gemeinsam eine neue Nation zu gr�nden.
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                         Seite 10
+
+
+            Abspaltung von Andurien (3030-3040)
+
+Der Ausl�ser: Nachwirkungen des Vierten Nachfolgekriegs
+
+Der Vierte Nachfolgekrieg (3028-3030) schw�chte die Kapellanische Konf�deration und den Draconis-Bund erheblich,
+w�hrend die Liga der Freien Welten relativ unversehrt blieb. Catherine Humphreys sah in der Schw�che der
+Konf�deration eine Gelegenheit und dr�ngte Captain-General Janos Marik, die Konf�deration anzugreifen, um, wie sie
+es formulierte, "ein krankes Tier von seinem Elend zu erl�sen". Nachdem ihre Forderungen im Parlament der Liga kein
+Geh�r fanden, verlor sie die Geduld. Am 11. September 3030 erkl�rte Dame Humphreys den Gr�ndungsakt der Liga
+f�r null und nichtig, erkl�rte die Unabh�ngigkeit des Herzogtums Andurien und verb�ndete sich formell mit dem
+Magistrat von Canopus. Nur zwei Tage sp�ter begannen ihre gemeinsamen Streitkr�fte die Invasion der
+Kapellanischen Konf�deration.
+
+Phase I: Die Andurien-Canopus-Invasion (3030-3035)
+
+Anf�ngliche Erfolge und L�hmung der Liga der Freien Welten
+
+Die Invasoren verfolgten unterschiedliche Strategien. Andurien zielte mit konzentrierten Angriffen auf
+Schl�sselwelten, um Milit�r, Wirtschaft und Moral der Kapellaner schnell zu brechen. Das Magistrat von Canopus
+hingegen versuchte, entlang einer breiten Front so viel Territorium wie m�glich zu erobern. Anfangs trafen die
+Angreifer auf vielen Welten auf minimalen Widerstand.
+
+Die Reaktion der Liga der Freien Welten wurde durch interne Krisen blockiert. Die Sezession f�hrte zun�chst zu einer
+Welle der Unterst�tzung f�r Haus Marik. Janos Marik nutzte dies, um mit dem "Internal Emergency Act of 3030" seine
+Macht zu konsolidieren und die Befugnisse der Regionalregierungen zur Kontrolle ihrer Truppen einzuschr�nken. Am
+22. Oktober 3030 erlitt Janos Marik jedoch einen schweren Schlaganfall, der ihn amtsunf�hig machte. Da kein Erbe
+ernannt war, brach ein monatelanger Machtkampf zwischen Duggan und Duncan Marik aus, der das Parlament l�hmte
+und eine milit�rische Reaktion der Liga verhinderte.
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                         Seite 11
+
+
+            Abspaltung von Andurien (3030-3040)
+
+Die kapellanische Gegenoffensive
+
+Ab 3032 begann sich das Blatt zu wenden. Dame Humphreys wurde zunehmend pessimistisch, da sie bereits zwei
+ihrer Kinder im Kampf verloren hatte. Die Bef�rchtungen einer kapellanischen Finte bewahrheiteten sich, als
+McCarron's Armored Cavalry ("Big MAC") bei Betelgeuse eintraf und die Belagerung der strategisch wichtigen Welt
+beendete. Die Kapellanische Konf�deration startete eine umfassende Gegenoffensive und eroberte nach und nach die
+verlorenen Welten zur�ck. Bis Mitte Februar 3035 waren die Grenzen wieder auf ihren Vorkriegsstand zur�ckgesetzt.
+Kanzlerregentin Romano Liao plante eine Stra nvasion Anduriens, wurde jedoch von der Liga der Freien Welten
+gewarnt, dass ein solcher Angriff als Invasion der Liga selbst betrachtet w�rde. Dennoch f�hrte sie symbolische
+�berf�lle auf die Hauptwelten von Andurien und Canopus durch, um die Reichweite des Hauses Liao zu
+demonstrieren.
+
+Politische Man�ver in der Liga
+
+W�hrend die Invasion der Kapellanischen Konf�deration lief, wurde die Nachfolgekrise in der Liga im Januar 3031
+gel�st. Thomas Marik, der jahrzehntelang bei ComStar gedient hatte, kehrte mit Beweisen f�r seinen legitimen
+Anspruch zur�ck und wurde vom Parlament zum Regenten ernannt. Er verfolgte eine abwartende Strategie, lie�
+Andurien sich im Kampf gegen die Kapellaner aufreiben und nutzte die Zeit, um seine eigene Machtbasis zu festigen
+und interne Unruhen auf Welten wie Wallacia und Kujari zu bew�ltigen.
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                         Seite 12
+
+
+            Abspaltung von Andurien (3030-3040)
+
+Phase II: Die R�ckeroberung durch die Liga der Freien
+Welten (3035-3040)
+
+Der Bombenanschlag auf Atreus und der Aufstieg Duncan Mariks
+
+Am 1. Juni 3035, kurz nachdem der inzwischen genesene Janos Marik sein Amt wieder aufgenommen hatte,
+explodierte w�hrend eines Strategietreffens auf Atreus eine Bombe. Janos und Duggan Marik wurden get�tet;
+Thomas Marik galt als vermisst und vermutlich tot. Duncan Marik, der bei der Explosion verletzt wurde, �berlebte und
+nutzte die Situation. Er schob die Schuld f�r den Anschlag Andurien zu und lie� sich am 18. Juni zum neuen Captain-
+General ernennen. Neun Tage sp�ter erkl�rte er die Zeit der Diplomatie f�r beendet und befahl die Invasion Anduriens.
+
+Die R�ckkehr von Thomas Marik und der Fall Duncans
+
+Die Invasion unter Duncan Marik stie� auf unerwartet harten Widerstand. Der Wendepunkt kam am 5. Dezember
+3036, als Thomas Marik lebend vor dem Parlament erschien. Er berichtete, von ComStar aus den Tr�mmern gerettet
+und auf Terra rehabilitiert worden zu sein. Entscheidend war seine Enth�llung, dass eine Untersuchung von ComStar
+keine Beteiligung Anduriens am Bombenanschlag ergeben hatte, was den Verdacht stark auf Duncan lenkte. Das
+Parlament setzte Duncan daraufhin ab und ernannte Thomas zum Captain-General. Duncan, der weiterhin das
+Kommando �ber die Invasionstruppen innehatte, startete einen verzweifelten Angriff auf Xanthe III, um seine Position
+zur�ckzugewinnen. Am 4. Februar 3037 wurde er bei dieser r�cksichtslosen Operation get�tet.
+
+Thomas Mariks methodische Kampagne
+
+Nachdem er pers�nlich das Kommando �bernommen und die Schlacht um Xanthe III gewonnen hatte, ordnete
+Thomas Marik eine Pause aller Offensivoperationen an. Er nutzte die Zeit, um seine politische Macht zu festigen und
+verabschiedete mit dem "Addendum to the Incorporation" weitreichende Gesetze, die das Heimatschutzgesetz au�er
+Kraft setzten und die milit�rische Macht stark zentralisierten. Anschlie�end begann er eine methodische, gut
+geplante Kampagne zur R�ckeroberung der abtr�nnigen Welten, eine nach der anderen, um Verluste zu minimieren.
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                         Seite 13
+
+
+            Abspaltung von Andurien (3030-3040)
+
+Die Schlacht um Andurien
+
+Im Jahr 3039 war Andurien isoliert. Verhandlungen unter der Vermittlung von ComStar scheiterten, da Andurien sich
+weigerte, Dame Humphreys und ihre F�hrung auszuliefern. Die Invasion des Planeten Andurien begann am 10. Juni
+3039 und entwickelte sich zu einer der gr��ten und blutigsten Schlachten des Kon ikts. Nach monatelangen
+schweren K�mpfen eroberte die Erste Marik-Miliz im Dezember den Humphreys-Palast. Catherine Humphreys wurde
+am 19. Dezember gefangen genommen und kapitulierte, um weiteres Blutvergie�en zu verhindern. Die letzten
+Widerstandsnester wurden im Januar 3040 befriedet.
+
+Nachwirkungen und strategische Konsequenzen
+
+Herzogtum Andurien
+
+Vollst�ndiger Verlust der Unabh�ngigkeit. Andurien wurde vor�bergehend unter f�derale Verwaltung gestellt. Das
+Milit�r (Defenders of Andurien) wurde aufgel�st und durfte nicht wieder aufgestellt werden. Haus Humphreys wurde
+erst 3048 wieder in seine Herrschaftsposition eingesetzt.
+
+Liga der Freien Welten
+
+Massive St�rkung der Zentralgewalt. Das "Addendum to the Incorporation" und der "Military Reorganization Act"
+machten die Streitkr�fte zu einem f�deralen Instrument, das dem Captain-General direkt unterstellt war und nicht
+mehr den Provinzen.
+
+Kapellanische Konf�deration
+
+Der erfolgreiche Abwehrkampf sorgte f�r einen dringend ben�tigten Moralschub nach den verheerenden Verlusten
+des Vierten Nachfolgekriegs. Insbesondere die Kriegerh�user (Warrior Houses) erlebten einen starken Zulauf an
+neuen Rekruten.
+
+Magistrat von Canopus
+
+Ein interner Machtwechsel verhinderte eine Strafaktion der Liga. Emma Centrella st�rzte ihre Mutter Kyalla,
+entschuldigte sich formell bei der Liga und zahlte erhebliche Reparationen.
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                         Seite 14
+
+
+            Abspaltung von Andurien (3030-3040)
+
+ComStar
+
+Die Krise markierte den ersten �ffentlichen Einsatz der Com Guards. Ihr Schutz ziviler Einrichtungen auf Andurien
+brachte der Organisation gro�es Lob ein und ebnete den Weg f�r eine breitere Stationierung ihrer milit�rischen Kr�fte
+in der Inneren Sph�re.
+
+Lehren aus dem Konflikt
+
+Aus dem Kon ikt lassen sich drei zentrale Lehren ziehen
+                 Der Preis der Unabh�ngigkeit: Anduriens Streben nach Freiheit f�hrte zum genauen Gegenteil. Anstatt
+                 Souver�nit�t zu erlangen, verlor das Herzogtum jegliche Autonomie und wurde einer direkten f�deralen
+                 Kontrolle unterworfen, die strenger war als je zuvor.
+                 Die St�rkung der Zentralmacht: Die Krise bot Thomas Marik die perfekte Gelegenheit, die dezentrale politische
+                 Struktur der Freie-Welten-Liga dauerhaft zu ver�ndern. Mit der Verabschiedung des ,,Addendum to the
+                 Incorporation" und des ,,Military Reorganization Act" zentralisierte er die milit�rische und politische Macht in
+                 den H�nden des Captain-Generals.
+                 Ein unerwarteter moralischer Sieg: Obwohl die Konf�deration Capella das Ziel eines opportunistischen Angriffs
+                 war, ging sie als einziger Teilnehmer mit einem klaren moralischen und psychologischen Sieg aus dem Kon ikt
+                 hervor. Dieser Erfolg trug ma�geblich zur Erholung der Nation nach den katastrophalen Verlusten des Vierten
+                 Nachfolgekriegs bei.
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                         Seite 15
+
+
+   Abspaltung von Andurien (3030-3040)
+
+Szenario�bersicht
+
+                                                       Empf.   Spielfeld-
+
+Mission Ort / Ereignis  Fokus                          Punktzahl (PV) gr��e
+
+1  Palladaine,          �berfall & schnelle Eroberung  200 PV  180 � 120 cm
+
+   Capellan
+
+   Confederation
+
+2  Betelgeuse,          Begegnungsgefecht &            250 PV  180 � 120 cm
+
+   Capellan             Festsetzung
+
+   Randgebiet
+
+3  Hochland von         Defensive, Hinterhalte &       300 PV  180 � 120 cm
+
+   Andurien             R�ckzugsm�glichkeiten
+
+4  Hauptstadt von       Gro�schlacht, Entscheidung     400 PV  180 � 120 cm
+
+   Andurien
+
+                      Abspaltung von Andurien (3030-3040)
+   Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                      Labs.
+
+                                                 Seite 16
+
+
+            Abspaltung von Andurien (3030-3040)
+
+Generelle Hinweise zu den Missionen
+
+Missionsziele
+
+Ist bei einem Missionsziel das Wort "Verteidiger" oder "Angreifer" in der spalte "Ziel" zus�tzlich zum Zielnamen
+genannt, dann kann dieses Missionsziel nur von dem Verteidiger bzw. Angreifer erreicht werden.
+
+Aufstellung der Einheiten
+
+Zu Beginn wird ausgew�rfelt wer zuerst seine Aufstellungszone (Spielfeldkante) ausw�hlen darf. Der Mitspieler hat
+dann automatische die gegen�berliegende kurze Kante des Spielfeldes. Ausnahme sind die Missionen in denen
+andere Aufstellungszonen genannt sind.
+
+Verwendetes Regelset
+
+Gespielt werden kann nach den BattleTech Alpha Strike Quick Rules oder nach den Regeln der Commander`s Edition
+
+Schadensw�rfel
+
+Ich pers�nlich bevorzuge die Methode "MULTIPLE ATTACK ROLLS". Es kan naber auch gerne jede andere Form
+gew�hlt werden. Mehr Informationen dazu auf meinem Blogbeitrag "Schadensw�rfel in Battletech Alpha Strike".
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                         Seite 17
+
+
+            Abspaltung von Andurien (3030-3040)
+
+Mission 1: Blitzangriff auf Palladaine
+
+Datum: Herbst 3030
+Ort: Palladaine, Capellan Confederation
+Typ: �berraschungsangriff / Eroberungspoint
+
+Hintergrund
+
+Nachdem Andurien und die Magistracy of Canopus sich vereint haben und ihre Sezession erkl�rt haben, startet der
+neue Staat eine Reihe schneller Angriffe auf Capellan Welten. Palladaine ist ein Ziel, um Kontrolle und moralischen
+Sieg zu erringen, bevor Capellan Reserven mobilisiert sind.
+
+Aufstellung (�ber die kurze Kante des Spielfeldes)
+
+- Angreifer: Andurien + Magistracy of Canopus. Aufstellung an einer der beiden kurzen Kanten des Spielfeldes
+- Verteidiger: Capellan Confederation Garnison. Aufstellung im Stadtzentrum bis hin zu der Stadtgrenze. Mindestens
+15 Zoll Abstand zur Aufstellungszone des Gegners
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                         Seite 18
+
+
+                    Abspaltung von Andurien (3030-3040)
+
+Missionsziele
+
+Ziel                           Bedingung                                                                Siegpun
+                                                                                                        kte
+Angreifer: Stadt sichern       Kontrolliert das Stadtzentrum am Ende von Runde 8.                       3
+                                                                                                        2
+Angreifer: Infrastruktur       Zerst�rt 2 Zielgeb�ude (Vorratslager / Comm-Station).
+zerst�ren                                                                                               3
+
+Verteidiger: Hoher             Schaltet mindestens 50% der angreifenden PV aus                          2
+Blutzoll                       (R�ckzug z�hlt als Verlust).
+
+Verteidiger: Infrastruktur     Mindestens 1 Zielgeb�ude ist am Ende von Runde 8
+sch�tzen                       intakt.
+
+Missionsregeln
+
+-Spieldauer: Maximal 8 Runden
+
+-Kontrolle Stadtzentrum: Addition der Gr��enwerte (Size) aller Einheiten einer Seite, welche sich im Stadtzentrum
+be nden. Der Spieler mit dem gr��eren Wert kontrolliert das Zentrum
+
+- �berraschung: Angreifer beginnt eine Runde mit +1 Bonus beim Initiativwurf, sofern mindestens einer seiner Einheit
+vollst�ndig au�erhalb einer Sichtlinie des Gegners startet.
+
+- Verst�rkung: Verteidiger erh�lt in Runde 4 eine Verst�rkung (Reserveeinheit) von 50 PV.
+
+- Aktionen im Morgengrauen: Fernkampf �ber 24 Zoll erh�lt einen zus�tzlichen Angriffsmodi kator von +1
+
+                         Abspaltung von Andurien (3030-3040)
+      Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                         Labs.
+
+                                                    Seite 19
+
+
+            Abspaltung von Andurien (3030-3040)
+
+-Forced withdrawal-Regel: Ein Einheit welche die gesamte Panzerung und die H�lfte ihrer Strukturpunkte verloren hat,
+muss sich zur�ckziehen. Bei einem erzwungenen R�ckzug m�ssen besch�digte Einheiten sich vom Schlachtfeld
+zur�ckziehen. Eine Einheit, die einen erzwungenen R�ckzug durchf�hrt, muss sich in Richtung ihrer Heimatgrenze
+bewegen. Muss jedoch keine Spr�ngen oder Sprints aufwend. Sie kann sich auch r�ckw�rts bewegen, wenn der
+kontrollierende Spieler dies w�nscht.
+
+Spielfeldgestaltung
+
+Ein gr��eres Dorf oder kleine Stadt mit folgendem Layout:
+- Zentrum: Stadtzentrum mit mehreren Geb�uden, enge Stra�en und Hauptgeb�ude (Town Hall oder Comm Station).
+- Seiten: Zwei Ausfallstra�en und landwirtschaftliche Felder mit Reihen von kleineren Geb�uden.
+- Randbereiche: Offene Fl�chen, eventuell H�gel oder Waldst�cke
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                         Seite 20
+
+
+            Abspaltung von Andurien (3030-3040)
+
+Mission 2: Schlacht bei Betelgeuse
+
+Datum: Sommer 3031
+Ort: Betelgeuse, Capellan Randgebiet
+Typ: Begegnungsschlacht / Festsetzung
+
+Hintergrund
+
+Nach anf�nglichen Erfolgen st��t Andurien+Canopus auf st�rkeren Widerstand, insbesondere bei Betelgeuse - einer
+Welt mit strategischer Bedeutung und Produktionskapazit�t. Capellan Kr�fte organisieren Gegenwehr, versuchen, den
+Vormarsch zu stoppen.
+
+Aufstellung (�ber die kurze Kante des Spielfeldes)
+
+- Angreifer: Andurien-Canopus Streitkr�fte. Aufstellung an einer der kurzen Kanten des Spielfeldes
+- Verteidiger: Capellan Confederation + lokale Garnisonen. Aufstellung: 50% der Einheiten Zentral in der
+Industriebereich, 50 % Aufstellung auf die dem Gegner gegen�berliegenden kurzen Kante des Spielfeldes
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                         Seite 21
+
+
+                   Abspaltung von Andurien (3030-3040)
+
+Missionsziele
+
+Ziel                           Bedingung                                           Siegpun
+                                                                                   kte
+
+Angreifer: Fabrik              Das Geb�ude ,,Fabrikanlage" hat 0 Strukturpunkte.   3
+
+zerst�ren
+
+Angreifer:                     Schaltet mindestens 50% der verteidigenden PV aus.  2
+Feindbindung
+
+Verteidiger: Produktion Das Geb�ude ,,Fabrikanlage" hat am Spielende mindestens 3
+
+retten                         1 Strukturpunkt
+
+Verteidiger:                   Schaltet mindestens 50% der angreifenden PV aus.    2
+Abwehrschlag
+
+Missionsregeln
+
+-Spieldauer: Maximal 8 Runden
+
+- Fabrik: Geb�ude mit 30 Strukturpunkten. F�r die Fabrik gilt ein TMM von -2. (und nicht von -4 wie sonst f�r immobile
+Strukturen/Einheiten)
+
+-Forced withdrawal-Regel: Ein Einheit welche die gesamte Panzerung und die H�lfte ihrer Strukturpunkte verloren hat,
+muss sich zur�ckziehen. Bei einem erzwungenen R�ckzug m�ssen besch�digte Einheiten sich vom Schlachtfeld
+zur�ckziehen. Eine Einheit, die einen erzwungenen R�ckzug durchf�hrt, muss sich in Richtung ihrer Heimatgrenze
+bewegen. Muss jedoch keine Spr�ngen oder Sprints aufwenden. Sie kann sich auch r�ckw�rts bewegen, wenn der
+kontrollierende Spieler dies w�nscht.
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                           Labs.
+
+                                                      Seite 22
+
+
+            Abspaltung von Andurien (3030-3040)
+
+Spielfeldgestaltung
+
+Ein industriell gepr�gtes Gebiet mit Mischung aus offenem Boden und befestigten Bereichen:
+- Zentral: 1x Fabrikgeb�ude (Missionsziel), Industriegeb�ude, B�rogeb�ude und Lagerhallen.
+- Seiten: Waldst�cke, H�gel zur Flanke.
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                         Seite 23
+
+
+            Abspaltung von Andurien (3030-3040)
+
+Mission 3: Der Guerillakrieg in den Xanthe III
+Highlands
+
+Datum: Mitte 3033
+Ort: Hochland und Gebirgspassagen von Xanthe III
+Typ: Defensive / Hinterhalte & R�ckzug
+
+Hintergrund
+
+Nachdem die Capellan Gegenoffensiven begonnen haben und Andurien in die Defensive gedr�ngt wird, weichen die
+verbliebenen Defensivkr�fte in die Xanthe III Highlands aus.
+
+Aufstellung (�ber die kurze Kante des Spielfeldes)
+
+- Verteidiger: Andurienische Streitkr�fte + lokale Milizen: Aufstellung �ber eine der kurzen Kanten des Spielfelds
+- Angreifer: Capellan Confederation: Aufstellung �ber die des Gegners gegen�berliegende kurze Kante des Spielfeldes
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                         Seite 24
+
+
+              Abspaltung von Andurien (3030-3040)
+
+Missionsziele
+
+Ziel          Bedingung                                                                  Sieg-
+                                                                                         punk
+                                                                                         te
+
+Angreifer:    Kontrolliert den Pass-Marker am Ende von Runde 8 (mehr PV in 6 Zoll        3
+
+Pass          Umkreis).
+
+sichern
+
+Angreifer:    Zerst�rt mindestens 60% der verteidigenden PV.                             2
+
+Keine
+
+Gefangenen
+
+Verteidiger:  Der Angreifer kontrolliert den Pass am Ende von Runde 8 nicht              3
+
+Guerilla-     (umk�mpft oder in Hand des Verteidigers).
+
+Taktik
+
+Verteidiger:  Mindestens 50% der eigenen Start-PV be nden sich am Ende von Runde         2
+
+Kr�fte        8 noch auf dem Feld (oder haben sich kontrolliert �ber die eigene Kante
+
+bewahren      zur�ckgezogen, falls vereinbart).
+
+Missionsregeln
+
+-Spieldauer: Maximal 8 Runden
+
+- Kontrollzone: Der Pass gilt als kontrolliert, wenn ein Spieler mehr PV innerhalb von 6 Zoll um den Mittelpunkt des
+Markers hat als der Gegner.
+
+                            Abspaltung von Andurien (3030-3040)
+         Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                       Seite 25
+
+
+            Abspaltung von Andurien (3030-3040)
+
+-Forced withdrawal-Regel: Ein Einheit welche die gesamte Panzerung und die H�lfte ihrer Strukturpunkte verloren hat,
+muss sich zur�ckziehen. Bei einem erzwungenen R�ckzug m�ssen besch�digte Einheiten sich vom Schlachtfeld
+zur�ckziehen. Eine Einheit, die einen erzwungenen R�ckzug durchf�hrt, muss sich in Richtung ihrer Heimatgrenze
+bewegen. Muss jedoch keine Spr�ngen oder Sprints aufwend. Sie kann sich auch r�ckw�rts bewegen, wenn der
+kontrollierende Spieler dies w�nscht.
+
+Spielfeldgestaltung
+
+Gro�es bergiges, raues Gel�nde:
+- Zentral: ein schmaler Gebirgspass (Objectiv marker mit 4 Zoll Durchmesser m�glichst in zentraler Stelle auf dem
+Spielfeld positionieren), Felsen, Klippen (Rough terrain) , Engstellen. Wenig Wald, keine Geb�ude
+- Flanken: Waldabschnitte oder bewaldete H�gel
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                         Seite 26
+
+
+            Abspaltung von Andurien (3030-3040)
+
+Mission 4: Einnahme von Andurien Stadt
+
+Datum: Winter 3039 / Anfang 3040
+Ort: Hauptstadt Andurien, letzte Bastion der Sezession
+Typ: Gro�angriff / Belagerung & Entscheidungsschlacht
+
+Hintergrund
+
+Die Free Worlds League f�hren die letzte Offensive gegen die Hauptstadt von Andurien. Es ist der Wendepunkt -
+entweder sie brechen den Widerstand oder die Sezession h�lt noch. Catherine Humphreys wird ins Visier genommen.
+Die Com Guards und B�rgerwehr spielen auch eine Rolle.
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                         Seite 27
+
+
+            Abspaltung von Andurien (3030-3040)
+
+Aufstellung
+
+- Angreifer: Freie-Welten-Liga kommt �ber eine kurze Kante des Spielfeldes
+- Verteidiger: Andurienische Streitkr�fte, lokale Verteidiger, Com Guards und B�rgerwehr. Aufstellung beliebig auf der
+Karte
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                         Seite 28
+
+
+                  Abspaltung von Andurien (3030-3040)
+
+Missionsziele
+
+Ziel              Bedingung                                                            Sieg-
+                                                                                       punkt
+                                                                                       e
+
+Angreifer:        Kontrolliert die Zone ,,Regierungsviertel" (de niert durch           3
+
+Regierungsviert Gel�nde/Stra�en) am Ende von Runde 8.
+
+el
+
+Angreifer:        Das Geb�ude ,,Herzoglicher Palast" wird zerst�rt (0 Struktur) ODER   2
+
+Palast st�rmen    Angreifer hat Basekontakt und keine Verteidiger sind in
+
+                  Basekontakt.
+
+Verteidiger: Die  Der Angreifer kontrolliert das Regierungsviertel am Ende von Runde   3
+
+Linie halten      8 nicht.
+
+Verteidiger:      Der ,,Herzogliche Palast" ist intakt und nicht in feindlicher Hand.  2
+
+Herzogin
+
+sch�tzen
+
+Verteidiger       Keine Einheit der Com Guards wird zerst�rt. (Nur anwendbar, wenn     1
+(Bonus):
+ComStar           sie erscheinen).
+
+Missionsregeln
+
+-Spieldauer: Maximal 8 Runden
+
+- Regierungsviertel: De nierter Bereich von ca. 12 x 12 Zoll (oder 30 x 30 cm) in der Mitte der Verteidiger-
+Aufstellungszone. Dieser Bereich sollte durch 3-4 gro�e Geb�ude (Strukturpunkte je Geb�ude 15-25) und offenes
+Gel�nde (Pl�tze/Parks) dazwischen gepr�gt sein. Missions-Relevanz: Um diese Zone zu kontrollieren, muss ein
+Spieler am Ende des Spiels mehr PV innerhalb dieser Grenzen haben als der Gegner.
+
+                         Abspaltung von Andurien (3030-3040)
+      Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                         Labs.
+
+                                                    Seite 29
+
+
+            Abspaltung von Andurien (3030-3040)
+
+-Herzoglicher Palast: Ein zentrale gelegenes Geb�ude im Regierungsviertel (Missionsziel). Platziere das einzelne,
+markante Geb�ude am Rand oder leicht au�erhalb des oben de nierten Regierungsviertels (damit man den Palast
+zerst�ren kann, ohne zwingend das ganze Viertel kontrollieren zu m�ssen, und umgekehrt)
+- Intervention: Ab Ende von Runde 3 wird gew�rfelt. Bei Erfolg erscheinen die Truppen zu Beginn von Runde 4 (damit
+sie noch Ein uss auf das Spiel haben). St�rke: Der Reservetrupp hat maximal 40 PV (ca. ein Level II), um die Balance
+zu wahren.
+
+Spielfeldgestaltung
+
+Stadtkarte mit breiten Stra�en, Regierungsviertel, dichten Geb�uden:
+- Zentral: Regierungsviertel (Missionszielgeb�ude), Palast, Rathaus, Verwaltungsgeb�ude, gro�e Pl�tze.
+- Umgebung: Wohnviertel mit schmalen Gassen, Kirchen, Parks, kleine Br�cken oder Wasserl�ufe.
+- Randbereiche: Au�enbezirke sind weniger dicht bebaut, mehr offene Fl�chen.
+
+Szenariosieg
+
+Die vier Missionen k�nnen einzeln gespielt oder als Mini-Kampagne verbunden werden.
+Die Seite mit mehr Gesamtpunkten nach allen Missionen gilt als Sieger der Abspaltung von Andurien (3030-3040).
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                         Seite 30
+
+
+            Abspaltung von Andurien (3030-3040)
+
+Erg�nzungen und weiterf�hrende
+Informationen
+
+Geschichte auf Sarna: Andurien Secession - BattleTechWiki
+ Farbschemas: https://camospecs.com/
+ Master Unit List f�r Einheitenkarten: http://masterunitlist.info/
+ Alpha Strike Quick Start Rules: https://battletech.com/wp-
+content/uploads/2025/07/Alpha%20Strike%20Quick%20Start%20Rules%202019-08.pdf
+ Jeffs BattleTech Tools - List builder: https://jeffs-bt-tools.github.io/battletech-tools/alpha-strike
+
+Nachwort
+
+Dieses Paket erlaubt es, die verschiedenen Phasen der Andurien Secession nachzuerleben - von der schnellen
+Invasion �ber Guerillataktiken bis zur entscheidenden Belagerung.
+M�ge jede Mission euch taktisch fordern und die Geschichten der Herzland-Provinzen lebendig machen.
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                         Seite 31
+
+
+            Abspaltung von Andurien (3030-3040)
+
+Impressum
+
+Titel des Buches: Abspaltung von Andurien (3030-3040)
+Autor: S�ren Spieckermann
+Herausgeber: S�ren Spieckermann
+Kontakt: Stauferstrasse 26, 74523 Schw�bisch Hall, Germany / Telefon: 0172 308 32 88
+Webseite: https://mechstrategen.de
+
+Layout, Satz & Gestaltung: S�ren Spieckermann
+
+Bildmaterial: KI-generierte Illustrationen (erstellt mit Unterst�tzung von OpenAI / DALL�E) sowie ggf. eigene Gra ken
+und Tabellen
+Urheberrechtshinweis: � 2026 S�ren Spieckermann
+Alle Rechte vorbehalten. Dieses Werk ist urheberrechtlich gesch�tzt. Jede Verwertung au�erhalb der engen Grenzen
+des Urheberrechtsgesetzes ist ohne Zustimmung des Autors unzul�ssig und strafbar. Dies gilt insbesondere f�r
+Vervielf�ltigungen, �bersetzungen, Mikrover lmungen sowie die Einspeicherung und Verarbeitung in elektronischen
+Systemen.
+Haftungsausschluss: Alle Inhalte wurden sorgf�ltig recherchiert und nach bestem Wissen erstellt. Der Autor
+�bernimmt jedoch keine Haftung f�r die Vollst�ndigkeit, Richtigkeit oder Aktualit�t der Angaben.
+Kontaktadresse nach EU-Produktsicherheitsverordnung: soeren.spieckermann@web.de
+� 2026 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
+
+                           Abspaltung von Andurien (3030-3040)
+        Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht offiziell von Catalyst Game
+
+                                            Labs.
+
+                                                         Seite 32
+
+
+    Abspaltung von
+      Andurien
+     (3030-3040)
+
+In "Abspaltung von Andurien (3030-3040)" erleben Spieler die dramatischen
+Kon ikte der Andurien-Sezessionskrise, in der das Herzogtum Andurien gegen die
+Free Worlds League aufbegehrt.
+Dieses Szenario-Paket bietet mehrere zusammenh�ngende Missionen, die von
+strategischen K�mpfen bis hin zu politischen Intrigen reichen, und erm�glicht eine
+fesselnde Mini-Kampagne ohne gro�en Verwaltungsaufwand.
+Tauchen Sie ein in die turbulente Geschichte des 31. Jahrhunderts und testen Sie
+Ihre taktischen F�higkeiten in packenden Schlachten.

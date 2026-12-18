@@ -1,0 +1,246 @@
+SOURCE: http://www.pryderockindustries.com/pryderockindustries/aerospace/hellcat_III_hct_pr1.html
+WAYBACK CAPTURE: 20040724050622
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_pryderockindustries_aerospa_e0bada_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/pryderockindustries/aerospace/hellcat_III_hct_pr1.html
+
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Hellcat III HCT-PR1 |
+Tech: |
+Mixed Tech / 3063 |
+Vessel Type: |
+Aerospace Fighter |
+Rules: |
+Level 3, Modified design |
+|
+|
+Mass: |
+50 tons |
+Mixed Tech / 3063: |
+Wakazashi IX |
+Power Plant: |
+Rawlings 250 XL Fusion
+(IS) |
+Safe Thrust: |
+7 |
+Maximum Thrust: |
+11 |
+Armor Type: |
+Rock Hard 3 (IS)Ferro-aluminum |
+Armament:
+1 Starslayer-C ER PPC (C)
+1 Rockhound Bloodhound Probe (IS)
+8 Farstar-C ER Medium Laser (C)
+Manufacturer:    Pryde Rock Industries
+Location:    Pryde Rock
+Communications System:    Rock Talk 15
+Targeting & Tracking System: Rock Trac 15 with Rockhound
+Overview:
+The Hellcat II was commissioned in 2710 for the Star League Defense Force, it had the position as a heavy scout that could normally outfight anything it couldn't outrun. When Pryde Rock finally began looking to replace losses incurred in their St. Ives Campaign and the Second Battle of Pryde Rock, the design for the Hellcat III came out of nowhere. Agents are attempting to track down its origin, but we have lost contact with three already. The design replaces the old Star League Beagle Active Probe with a new Rockhound Active Probe as Pryde Rock calls their version of the Bloodhound.
+The first Hellcat III came off the lines of PRI in April of 3063 and is the first aerospace design produced on Pryde Rock since Star League days when this facility produced Phoenix Hawk Land Air 'Mechs for use in the Terran Campaign. This a troubling developement.
+Capabilities:
+The Hellcat III carries slightly less armor than the Hellcat II, but mounts an XL engine that massively increases the amount of weaponry it can carry. In addition, two heatsinks have been added to the Hellcat III, and while replacing the engine they upgraded the system to use freezer heatsinks. A Starslayer-C Clan Equivalent Particle Cannon was added to the nose of the craft and is tied directly into the Rockhound Active Probe.
+Also, the old Diverse Optics/A Large Lasers were replaced with four Farstar-C Clan Equivalent Extended Range Medium Lasers, each one having the range of the old weapons and nearly as much firepower. Even after refitting the heatsinks to freezers though, this machine runs very hot after firing all weapons. Also, it lacks the rear-firing medium laser of the Hellcat II.
+The Rockhound Active Probe is the latest in detection equipment, can detect enemies 30 percent faster then a standard sensor suite and once identified, that target is permanently stored in its memory. Should the Rockhound meet the same target again, it will remember speed, damage, and even forcast a fighting style to the Hellcat III pilot much like the old Beagle Active Probes did. During off hours, the pilot can review any battle on the tactical display, modifying actions with a joystick. The Rockhound projects the tactical change and shows the results, making the Hellcat III a highly valuable trainer.
+In addition, the Talk & Trac 15 system makes this design a superior firing platform and command vehicle [+1 bonus to targeting and a +1 bonus to initiative if leading a squadron] and makes this design good in the multi-role Aerospace Superiority and Anti-Dropship roles that Pryde Rock is tasking it with.
+Variants:
+The Hellcat III is very similar to a design we have seen in action in the Chainlane Isles. Resources should be expended to find out if these people are in league with Pryde Rock or if this is an unrelated occurance.
+Deployment
+PRI appears to be building four of these machines a month, though most of them are being sent to Comstar and the Free Rasalhague Republic. We believe approximately one of them each month are remaining with Pryde Rock however, bolstering their defenses on planet at rate that is not appreciated.
+Class/Model/Name: |
+Hellcat III HCT-PR1 |
+Mass: |
+50 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+250 XL Fusion |
+6.50 |
+Engine Shielding: |
+|
+.00 |
+Structural Integrity: |
+7 |
+.00 |
+Safe Thrust: |
+7 |
+|
+Maximum Thrust: |
+11 |
+|
+Heat Sinks: |
+17 Double |
+7.00 |
+Fuel: |
+|
+6.00 |
+Cockpit & Attitude Thrusters: |
+|
+3.00 |
+Armor Factor: |
+206 Ferro-aluminum (IS) |
+11.50 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Standard Scale) |
+|
+|
+|
+|
+|
+Nose: |
+|
+70 |
+|
+|
+|
+|
+|
+Left / Right Wings: |
+51 / 51 |
+|
+|
+|
+|
+|
+Aft: |
+|
+34 |
+|
+|
+|
+|
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+1 ER PPC (C) |
+Nose |
+15 |
+15 |
+15 |
+-- |
+15 |
+6.00 |
+1 Bloodhound Probe (IS) |
+Nose |
+-- |
+-- |
+-- |
+-- |
+0 |
+2.00 |
+1 ER Medium Laser (C) |
+LW |
+7 |
+7 |
+-- |
+-- |
+5 |
+1.00 |
+1 ER Medium Laser (C) |
+RW |
+7 |
+7 |
+-- |
+-- |
+5 |
+1.00 |
+1 ER Medium Laser (C) |
+LW |
+7 |
+7 |
+-- |
+-- |
+5 |
+1.00 |
+1 ER Medium Laser (C) |
+RW |
+7 |
+7 |
+-- |
+-- |
+5 |
+1.00 |
+1 ER Medium Laser (C) |
+LW |
+7 |
+7 |
+-- |
+-- |
+5 |
+1.00 |
+1 ER Medium Laser (C) |
+RW |
+7 |
+7 |
+-- |
+-- |
+5 |
+1.00 |
+1 ER Medium Laser (C) |
+LW |
+7 |
+7 |
+-- |
+-- |
+5 |
+1.00 |
+1 ER Medium Laser (C) |
+RW |
+7 |
+7 |
+-- |
+-- |
+5 |
+1.00 |
+TOTALS: |
+|
+|
+|
+|
+|
+55 |
+50.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,290,042 C-Bills |
+Battle Value: |
+2,329 |
+Cost per BV: |
+3,130.12 |
+Weapon Value: |
+2,554 (Ratio = 1.10) |
+Damage Factors:     |
+SRDmg = 40; MRDmg = 32; LRDmg = 3; ERDmg = 0 |
+BattleForce2: |
+MP: 7N,    Armor/Structure: 5 / 0 |
+|
+Damage PB/M/L: 5/5/1,    Overheat: 2 |
+|
+Class: FM,    Point Value: 23 |
+|
+Specials: prb |

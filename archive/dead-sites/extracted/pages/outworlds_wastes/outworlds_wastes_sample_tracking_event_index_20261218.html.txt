@@ -1,0 +1,303 @@
+SOURCE: https://outworlds-wastes.jeremylt.org/sample-tracking-event.html
+LIVE FETCH: 20261218 UTC
+FILE: pages/outworlds_wastes/outworlds_wastes_sample_tracking_event_index_20261218.html
+TITLE: Outworlds Wastes: sample tracking event page
+
+1 Introduction
+2 Background
+3 Force Construction
+4 Force Management
+5 Scenarios
+6 Scenario
+Conversion
+7 Instant Action
+8 League Play
+9 Event Play
+10 Renorsal Reversal
+11 Outworlds
+Wastes Maps
+12 Sample Tracking
+13 Sample Event Tracking
+14 Sample Forces
+15 Force
+BV Adjustments
+16 Combat Vehicle Primer
+17 References
+18 Downloads
+[ Last Section ][ Home ][ Next Section ]
+13 Sample Event Tracking
+A Google Sheets with sample tracking is also avaliable here .
+| | | | | | |
+|
+Initial Force
+Bay
+|
+Unit
+|
+Pilot
+|
+Gunnery
+|
+Piloting
+|
+C-bills
+|
+BV
+|
+| | | | | | |
+1
+|
+|
+|
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+3
+|
+|
+|
+|
+|
+|
+|
+4
+|
+|
+|
+|
+|
+|
+|
+| | | | | | |
+|
+Total BV
+| | | | | | |
+|
+Force Management
+| | | | | | |
+|
+Starting C-bills
+| | | | | | |
+|
+Objectives
+| | | | | | |
+|
+Primary Objective
+|
+Secondary Objective
+| | | | | | |
+|
+Training
+|
+Pay 500,000 × BV skill multiplier difference, cannot exceed 2/3
+| | | | | | |
+1
+|
+|
+|
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+3
+|
+|
+|
+|
+|
+|
+|
+4
+|
+|
+|
+|
+|
+|
+|
+| | | | | | |
+|
+Maintenance (Replace, Repair, and Recruit)
+|
+Pay 50% cost if destroyed, 25% cost to repair internal damage
+|
+Pay 50% cost per troop killed
+| | | | | | |
+1
+|
+|
+|
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+3
+|
+|
+|
+|
+|
+|
+|
+4
+|
+|
+|
+|
+|
+|
+|
+| | | | | | |
+|
+Purchase
+|
+Pay cost to add to TOE
+| | | | | | |
+1
+|
+|
+|
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+| | | | | | |
+|
+Salvage
+|
+Pay 50% cost to add to TOE or sell to earn 25% cost
+| | | | | | |
+1
+|
+|
+|
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+| | | | | | |
+|
+Sell
+|
+Earn 50% cost
+| | | | | | |
+1
+|
+|
+|
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+|
+...
+| | | | | | |
+|
+Final C-bills
+| | | | | | |
+|
+Total C-bills
+| | | | | | |
+|
+Final Force
+Bay
+|
+Unit
+|
+Pilot
+|
+Gunnery
+|
+Piloting
+|
+C-bills
+|
+BV
+|
+| | | | | | |
+1
+|
+|
+|
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+3
+|
+|
+|
+|
+|
+|
+|
+4
+|
+|
+|
+|
+|
+|
+|
+| | | | | | |
+|
+Total BV (5,000 limit)
+| | | | | | |
+[ Last Section ][ Home ][ Next Section ]

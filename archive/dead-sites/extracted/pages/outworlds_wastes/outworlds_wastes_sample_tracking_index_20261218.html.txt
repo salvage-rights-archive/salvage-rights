@@ -1,0 +1,672 @@
+SOURCE: https://outworlds-wastes.jeremylt.org/sample-tracking.html
+LIVE FETCH: 20261218 UTC
+FILE: pages/outworlds_wastes/outworlds_wastes_sample_tracking_index_20261218.html
+TITLE: Outworlds Wastes: sample tracking page
+
+1 Introduction
+2 Background
+3 Force Construction
+4 Force Management
+5 Scenarios
+6 Scenario
+Conversion
+7 Instant Action
+8 League Play
+9 Event Play
+10 Renorsal Reversal
+11 Outworlds
+Wastes Maps
+12 Sample Tracking
+13 Sample Event Tracking
+14 Sample Forces
+15 Force
+BV Adjustments
+16 Combat Vehicle Primer
+17 References
+18 Downloads
+[ Last Section ][ Home ][ Next Section ]
+12 Sample Tracking
+12.1 Force Roster
+12.2 Logistics Tracking
+12.3 DropShip Customization
+12.4 Full DropShip Customization
+A Google Sheets with sample tracking is also avaliable here .
+12.1 Force Roster
+| | | | | | |
+Bay
+|
+Unit
+|
+Pilot
+|
+Gunnery
+|
+Piloting
+|
+C-bills
+|
+BV
+|
+| | | | | | |
+|
+’Mechs (1 per bay)
+| | | | | | |
+1
+|
+|
+|
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+3
+|
+|
+|
+|
+|
+|
+|
+4
+|
+|
+|
+|
+|
+|
+|
+5
+|
+|
+|
+|
+|
+|
+|
+6
+|
+|
+|
+|
+|
+|
+|
+7
+|
+|
+|
+|
+|
+|
+|
+8
+|
+|
+|
+|
+|
+|
+|
+9
+|
+|
+|
+|
+|
+|
+|
+10
+|
+|
+|
+|
+|
+|
+|
+11
+|
+|
+|
+|
+|
+|
+|
+12
+|
+|
+|
+|
+|
+|
+|
+| | | | | | |
+|
+Combat Vehicles (2 per bay)
+| | | | | | |
+1
+|
+|
+|
+|
+|
+|
+|
+1
+|
+|
+|
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+3
+|
+|
+|
+|
+|
+|
+|
+3
+|
+|
+|
+|
+|
+|
+|
+4
+|
+|
+|
+|
+|
+|
+|
+4
+|
+|
+|
+|
+|
+|
+|
+5
+|
+|
+|
+|
+|
+|
+|
+5
+|
+|
+|
+|
+|
+|
+|
+| | | | | | |
+|
+Aerospace (1 per bay)
+| | | | | | |
+1
+|
+|
+|
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+| | | | | | |
+|
+ProtoMechs (5 per bay)
+| | | | | | |
+1
+|
+|
+|
+|
+|
+|
+|
+1
+|
+|
+|
+|
+|
+|
+|
+1
+|
+|
+|
+|
+|
+|
+|
+1
+|
+|
+|
+|
+|
+|
+|
+1
+|
+|
+|
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+| | | | | | |
+|
+Infantry/Battle Armor (15 tons per bay)
+| | | | | | |
+1
+|
+|
+|
+|
+|
+|
+|
+1
+|
+|
+|
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+| | | | | | |
+| |
+Total Bays (15 max)
+| |
+Total BV
+| | | | | | |
+12.2 Logistics Tracking
+| |
+Item
+|
+C-bills
+|
+| |
+Starting Balance
+|
+| |
+|
+|
+| |
+Objectives
+|
+| |
+Primary Objective
+|
+|
+Secondary Objective
+|
+|
+Base Pay (if no objectives met)
+|
+|
+| |
+Training
+|
+Pay 500,000 × BV skill multiplier difference
+|
+| |
+1
+|
+|
+2
+|
+|
+3
+|
+|
+4
+|
+|
+5
+|
+|
+...
+|
+|
+| |
+Maintenance (Replace, Repair, and Recruit)
+|
+Pay 50% cost if destroyed, 25% cost to repair internal damage
+|
+Pay 50% cost per troop killed
+|
+| |
+1
+|
+|
+2
+|
+|
+3
+|
+|
+4
+|
+|
+5
+|
+|
+...
+|
+|
+| |
+Refits
+|
+Pay cost difference to change variants
+|
+| |
+1
+|
+|
+2
+|
+|
+3
+|
+|
+4
+|
+|
+5
+|
+|
+...
+|
+|
+| |
+Purchases
+|
+Pay cost to add to TOE
+|
+| |
+1
+|
+|
+2
+|
+|
+3
+|
+|
+...
+|
+|
+| |
+Salvage
+|
+Pay 50% cost to add to TOE or sell to earn 25% cost
+|
+| |
+1
+|
+|
+2
+|
+|
+3
+|
+|
+...
+|
+|
+| |
+Total
+|
+| |
+|
+|
+| |
+12.3 DropShip Customization
+| |
+Dropship Name
+|
+| |
+|
+| |
+Dropship Upgrades
+|
+Level
+|
+Category
+|
+| |
+|
+’Mech Maintenance
+|
+| |
+|
+Ground Combat Vehicle Maintenance
+|
+| |
+|
+VTOL Combat Vehicle Maintenance
+|
+| |
+|
+Aerospace Unit Maintenance
+|
+| |
+|
+ProtoMech Maintenance
+|
+| |
+|
+Machine Shop
+|
+| |
+|
+Medical Bay
+|
+| |
+|
+Infantry Quarters
+|
+| |
+|
+Simulators
+|
+| |
+|
+Bay Configuration Limits
+|
+|
+Limits exchanged:
+|
+|
+|
+|
+Limits exchanged:
+|
+|
+|
+|
+Limits exchanged:
+|
+|
+|
+| |
+12.4 Full DropShip Customization
+| | |
+Dropship Name
+|
+| | |
+|
+| | |
+Dropship Upgrades
+|
+Tons
+|
+Level
+|
+Category
+|
+| | |
+|
+|
+’Mech Maintenance
+|
+| | |
+|
+|
+Ground Combat Vehicle Maintenance
+|
+| | |
+|
+|
+VTOL Combat Vehicle Maintenance
+|
+| | |
+|
+|
+Aerospace Unit Maintenance
+|
+| | |
+|
+|
+ProtoMech Maintenance
+|
+| | |
+|
+|
+Machine Shop
+|
+| | |
+|
+|
+Medical Bay
+|
+| | |
+|
+|
+Infantry Quarters
+|
+| | |
+|
+|
+Simulators
+|
+| | |
+|
+|
+Unit Bay 1
+|
+| | |
+|
+|
+Unit Bay 2
+|
+| | |
+|
+|
+...
+|
+| | |
+|
+Total Tons
+|
+|
+| | |
+[ Last Section ][ Home ][ Next Section ]

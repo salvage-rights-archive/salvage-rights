@@ -1,0 +1,823 @@
+SOURCE: https://mechstrategen.de/wp-content/uploads/2026/05/die-schlacht-von-new-avalon.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/mechstrategen/mechstrategen_die_schlacht_von_new_avalon_pdf_20261218.pdf
+TITLE: Die Schlacht von New Avalon (MechStrategen)
+
+DIE FLAMMEN VON NEW
+         AVALON
+
+        D DIIEE SSC CH HLLA AC CH HTT V VO ON N N NEEW W A AV VA ALLO ON N ((33006666//6677))
+
+                       S�ren Spieckermann
+
+
+DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Inhaltsverzeichnis
+
+Vorwort des Autors                             2
+Was sind Mechstrategen-Szenarien?              3
+Die Schlacht von New Avalon (3066/67)          5
+Kon ikt�bersicht und beteiligte Kr�fte         5
+Phasen der Schlacht                            8
+Globale Kampagnenregeln                     12
+Mission 1: Der erste Schlag                 13
+Mission 2: Die Schlammschlacht in den
+Daring-Flussebenen                          16
+Mission 3: Das Albion-Ablenkungsman�ver     18
+Mission 4: H�userkampf am NAIS-Campus       21
+Mission 5: Die Belagerung des Mount Davion  24
+Nachwort & Danksagung                       27
+Impressum                                   29
+Weiterf�hrende In rmationen und Quellen     30
+
+DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                          Seite 1
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Vorwort des Autors
+
+Als Autor von Mechstrategen bin ich stets bestrebt, historische Kon ikte aus der Lore so pr�zise und
+spielbar wie m�glich zu gestalten. Ein echtes Szenario- oder Kampagnenbuch lebt nicht nur von seinen
+mechanischen Parametern wie Siegpunkten, unbarmherziger Downtime zerst�rter 'Mechs oder dem
+physikalischen Gewicht von Maschinen bei der Zonenkontrolle (SZ-Wert / Size). Es lebt vor allem von
+den Geschichten und Akteuren, die diese Schlachten pr�gen.
+Auf Wunsch der Community habe ich diese Ausgabe um umfassende Fraktions-Dossiers und eine
+erweiterte Lore erg�nzt. Vor den Toren von Avalon City standen sich nicht blo� gesichtslose Regimenter
+gegen�ber, sondern zutiefst gespaltene Einheiten, S�ldnerlegenden und fanatisierte Garden. Um dem
+Anspruch eines vollwertigen Szenariobuchs gerecht zu werden, listet diese Ausgabe nun in jeder
+einzelnen Missionsbeschreibung detailliert auf, welche Teilstreitkr�fte aufeinandertreffen und welche
+Motivation sie antreibt. Bereite Deine W�rfel vor und tauche ein in das logistische und strategische Herz
+des FedCom-B�rgerkriegs!
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                          Seite 2
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Was sind Mechstrategen-Szenarien?
+
+Szenarien von Mechstrategen.de sind thematisch verbundene Missionen, die gemeinsam eine
+historische oder erz�hlerische Episode aus dem BattleTech-Universum abbilden. Jede Missionsreihe
+basiert auf realen oder �berlieferten Kon ikten, Schlachten und Ereignissen der Inneren Sph�re oder der
+Clans, und erm�glicht es Spielgruppen, diese legend�ren Momente auf dem Spieltisch nachzuerleben.
+
+Ein Szenario-Paket besteht dabei aus mehreren, inhaltlich zusammenh�ngenden Missionen, die in einer
+festen Reihenfolge gespielt werden. Jede Mission ist eigenst�ndig gestaltet - mit klar de nierten
+Zielen, Aufstellungsregeln, Siegbedingungen und Empfehlungen f�r die Gestaltung des Spielfelds. Die
+Ergebnisse einzelner Missionen haben keine direkten Auswirkungen auf die darauffolgenden Missionen.
+Damit bleibt jede Partie in sich abgeschlossen, w�hrend die Reihe als Ganzes eine zusammenh�ngende
+Geschichte erz�hlt. So entsteht ein ie�endes Spielerlebnis, das erz�hlerische Tiefe mit taktischer
+Vielfalt verbindet.
+
+Szenarien vs. Kampagnen
+
+Im Gegensatz dazu stehen die Kampagnen von Mechstrategen. W�hrend Szenarien eine festgelegte
+Abfolge ohne Wechselwirkungen bieten, sind Kampagnen offene Spielsysteme: Die Reihenfolge der
+Missionen ist dort durch Ereignisse im Spielverlauf bestimmt. Der Ausgang einer Mission hat direkte
+Auswirkungen auf die n�chste - beispielsweise auf verf�gbare Ressourcen, Einheiten oder strategische
+Optionen.
+
+Kampagnen simulieren damit eine fortlaufende Kriegssituation mit langfristigen Konsequenzen und
+strategischem Tiefgang.
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                          Seite 3
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Ziel der Mechstrategen-Szenarien
+
+Die Szenarien von Mechstrategen richten sich sowohl an Einsteiger als auch an erfahrene
+Kommandanten, die historische Schlachten des BattleTech-Universums mit Alpha Strike-Regeln
+nachspielen m�chten - sei es im Rahmen eines Clubabends, eines Events oder eines
+Wochenendprojekts.
+Jedes Szenario-Paket bietet: Eine spielbare Nacherz�hlung bekannter Schlachten oder Kon ikte,
+Ausgewogene Missionen mit klaren taktischen Herausforderungen, Eine steigernde Intensit�t von
+Mission zu Mission (z. B. steigende PV oder gr��ere Spielfelder), und Empfehlungen, wie das
+Schlachtfeld thematisch passend gestaltet werden kann.
+So entstehen kompakte, erz�hlerische Mini-Kampagnen, die ohne Verwaltungsaufwand gespielt werden
+k�nnen - ideal f�r alle, die in die Geschichte des 31. Jahrhunderts eintauchen und zugleich schnelle,
+fokussierte Spiele erleben m�chten. Wer etwas in die Kampagnenregeln einsteigen will, kann dieses
+Szenario auch mit den darin enthaltenen Kampagnenregeln spielen.
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                          Seite 4
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Die Schlacht von New Avalon (3066/67)
+
+Die Schlacht von New Avalon (3066/67) markierte den entscheidenden Endpunkt des verheerenden
+B�rgerkriegs im Vereinigten Commonwealth (Federated Commonwealth Civil War). In einem Kon ikt,
+der fast ein Jahr andauerte - vom 30. Juni 3066 bis zum 20. April 3067 -, standen sich Streitkr�fte im
+Umfang von 17 Regimental Combat Teams (RCTs), sechs unabh�ngigen BattleMech-Regimentern und
+neun Kriegsschiffen gegen�ber. Mehr als eine halbe Million Soldaten, darunter MechKrieger, Luft- und
+Raumfahrtpiloten sowie Infanteristen, nahmen an den K�mpfen teil. Die Schlacht endete mit einem Sieg
+der Alliierten unter der F�hrung von Victor Steiner-Davion, was zum Sturz von Katherine Steiner-Davion
+und zur politischen Neuordnung der Nachfolgestaaten f�hrte.
+
+Kon ikt�bersicht und beteiligte Kr�fte
+
+Der FedCom-B�rgerkrieg riss tiefe Wunden in das Milit�rgef�ge der Inneren Sph�re. Auf New Avalon
+kulminierte dieser Hass in erbitterten Gefechten zwischen den Alliierten und den Loyalisten. Beide
+Seiten griffen auf erfahrene Truppenk�rper zur�ck, deren Ideale und Loyalit�ten auf eine harte Probe
+gestellt wurden.
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                          Seite 5
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+1. Die Alliierten (Victors Befreiungsstreitkr�fte)
+
+Die alliierten Truppen formierten sich um Prinz Victor Steiner-Davion und seine engsten Vertrauten. Sie
+verstanden sich als Befreier des Ersten Nachfolgestaates von der illegitimen und tyrannischen
+Herrschaft seiner Schwester Katherine.
+Ihre Reihen bestanden aus unersch�tterlichen Linienregimentern, panzerstarken Garden und
+hochkar�tigen S�ldnerverb�nden:
+
+               2. Robinson Rangers: Diese Elitetruppe stammt aus dem Draconis-M�rz und ist Herzog Tancred
+               Sandoval bedingungslos ergeben. Sie zeichnen sich durch aggressiven Offensivgeist aus.
+               10. Lyranische Garden: Victors pers�nliche, ehemalige Stammeinheit. Obwohl lyrischen
+               Ursprungs, folgten sie dem Prinzen treu in den Kampf gegen Katherines Regime und bilden das
+               qualitative R�ckgrat der schweren Vorst��e.
+               Outland Legion: Ein hochdekorierter, schlagkr�ftiger S�ldnerverband. Unter der direkten,
+               charismatischen F�hrung der inneren Sph�ren-Ikone Kai Allard-Liao operieren sie als extrem
+
+                  exible, unberechenbare Flankenstreitmacht.
+               2. Ceti Hussars: Eine hochgradig mobile, kombinierte Waffenbrigade der AFFC. Spezialisiert auf
+               blitzschnelle Vorst��e und das Aufreiben feindlicher Nachschublinien.
+               Davion Assault Guards: Die schwerste und am besten ausger�stete Speerspitze des Hauses
+               Davion. Wo diese Titanen aufmarschieren, erzittert der Boden. Sie kennen keinen R�ckzug.
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                          Seite 6
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+2. Die Loyalisten (Katherines Thronverteidiger)
+
+Die loyalistischen Truppen k�mpften im Namen der Archontin und Prinzessin-Regentin Katherine
+Steiner-Davion. Angetrieben von einem fehlgeleiteten Patriotismus, P ichtbewusstsein oder purem
+�berlebenswillen verteidigten sie verbissen jeden Zentimeter der Hauptwelt:
+
+               3. Robinson Rangers: Tragischerweise spaltete der B�rgerkrieg dieses stolze Regiment. W�hrend
+               die 2. Rangers rebellierten, blieben die 3. Rangers der amtierenden Krone treu und sahen sich
+               gezwungen, gegen ihre eigenen Br�der ins Feld zu ziehen.
+               17. Avalon Hussars & 5. Donegal Guards: Traditionelle Linienregimenter, die im Laufe des
+               jahrelangen B�rgerkriegs stark dezimiert wurden. Trotz schwerer Materialengp�sse k�mpften sie
+               mit dem Mut der Verzwei ung.
+               22. Avalon Hussars: Katherines unbarmherzige Eliteeinheit. Absolut loyal, diszipliniert und
+               ber�chtigt daf�r, Katherines radikalste Befehle ohne Z�gern in die Tat umzusetzen.
+               Remagan Crucis March Militia (CMM): Eine hastig mobilisierte, lokale Verteidigungs- und
+               Reservemiliz. Obwohl materiell unterlegen, nutzten sie ihre exzellente Ortskenntnis, um allierte
+               Vorst��e zu verlangsamen.
+               Com Guard (66. Division): Durch geheime politische Pakte und Katherines diplomatische Intrigen
+               an die Verteidigung gebunden. Die Truppen von ComStar agierten vor allem im urbanen Raum als
+               kaltbl�tige, methodische Taktiker.
+               Die Palastgarde: Die absolute, hochgradig fanatisierte Leibwache der Archontin. Sie besa�en
+               Zugriff auf die besten experimentellen Technologien und hielten die nalen Bastionen im Mount-
+               Davion-Komplex.
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                          Seite 7
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Phasen der Schlacht
+
+1. Auftakt und erste Landungen (Juni - Juli 3066)
+
+Die Alliierten nutzten die Welt Galax als Sprungbrett, um gestrandete Truppen wie die Davion Heavy
+Guard aufzunehmen. Am 30. Juni 3066 erreichten Tancred Sandovals Truppen New Avalon.
+
+               Erster Schlag: Ein Dutzend requirierter Conquistador-Landungsschiffe durchbrach die Blockade.
+               Rebellen auf dem Kontinent Rostock unterst�tzten die Landung, indem sie die
+               Luftraum�berwachung deaktivierten.
+               Brunswick-Einsatz: Marschall Mordecai Rand-Davion sicherte mit den 1st Crucis Lancers und
+               Teilen der Heavy Guard Landezonen auf Brunswick gegen konventionelle Infanterie- und
+               Fahrzeugbrigaden.
+               Zusammenf�hrung: Trotz Verlusten bei der Landung gelang es Ardan Sortek und Rand-Davion bis
+               zum 10. Juli, ihre Truppen zu vereinen und innerhalb von f�nf Wochen die Kontrolle �ber
+               Brunswick zu festigen.
+
+2. Die Raumschlacht (November 3066)
+
+Am 8. November 3066 kam es mit dem Eintreffen von Victor Steiner-Davion zur gr��ten Kriegsschiff-
+Begegnung der Inneren Sph�re seit dem Ersten Nachfolgekrieg.
+
+Alliierte Kriegsschiffe
+
+               FCS Melissa Davion (Avalon-Klasse)
+               FCS Admiral Corinne Donnings (Fox-Klasse)
+               FCS Kentares, Intrepid und Robinson (Fox-Klasse)
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                          Seite 8
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Loyalistenveteranen / Schiffe
+               FCS Lucien Davion (Avalon-Klasse)
+               FCS Alexander Davion (Avalon-Klasse)
+               FCS Antrim und Murmansk (Fox-Klasse)
+
+In einem Gefecht von weniger als einer Stunde wurden die Alexander Davion, die Admiral Corinne
+Donnings und die Kentares zerst�rt. Die Loyalisten-Schiffe Lucien und Antrim kapitulierten schlie�lich,
+w�hrend die Murmansk �ber einen nicht standardm��igen Sprungpunkt entkam.
+
+3. Bodenkrieg auf Brunswick und Rostock (Dezember 3066)
+
+Trotz milit�rischer �berlegenheit der Alliierten verz�gerte massiver ziviler Widerstand den Fortschritt.
+Sch�tzungsweise jeder f�nfte Zivilist leistete aktiven Widerstand gegen Victors Truppen, was die 23.
+Arcturan Guards fast vollst�ndig vernichtete.
+Schlacht in den Flood Plains: In den sonnenverbrannten Schlammebenen von Rostock kam es zu
+Fernkampfgefechten. Die Loyalisten verloren hier schwere Maschinen der 5. Donegal Guards und gro�e
+Teile der Infanterie, w�hrend die 17. Avalon Hussars versuchten, sich nach Albion abzusetzen.
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                          Seite 9
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+4. Die Entscheidung auf Albion und in Avalon City (M�rz -
+April 3067)
+
+Am 28. M�rz begann die Invasion der Insel Albion. Die Strategie sah Ablenkungsman�ver im S�den vor,
+um Einheiten wie die 22. Avalon Hussars zu binden, w�hrend Victor im Norden angriff.
+
+               Stadtkampf: Am 20. April drangen die Alliierten nach Avalon City vor. Es kam zu heftigen K�mpfen
+               um das NAIS-Gel�nde und den Davion-Palast.
+               Zerst�rung des NAIS-Kaders: W�hrend die 1. NAIS-Kadetten in den Campus einmarschierten,
+               wurden sie durch ein massives Artilleriefeuer vollst�ndig vernichtet.
+               Das Ende der K�mpfe: Katherine Steiner-Davion beobachtete vom Palast aus den gescheiterten
+               Versuch einer Kompanie der 22. Avalon Hussars, Victors Daishi auszuschalten. Ardan Sortek
+               opferte seinen Templar-Mech, um Victor zu sch�tzen, und el im Kampf. Am Ende des Tages
+               kontrollierten die Alliierten den Raumhafen und die strategischen Plateaus.
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                         Seite 10
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Politische Nachwirkungen
+
+Der Sieg der Alliierten f�hrte zum sofortigen Ende der Herrschaft von Katherine Steiner-Davion.
+         1. Regierungswechsel: Victor Steiner-Davion verzichtete auf den Thron und �bergab die Herrschaft
+               �ber das Vereinigte Sonnenreich an seine Schwester Yvonne. Jackson Davion wurde erneut zum
+               Marschall der Armeen ernannt.
+         2. Lyranische Allianz: Victor ernannte seinen Bruder Peter Steiner-Davion zum Erben der Lyranischen
+               Allianz und verk�ndete anschlie�end seinen R�cktritt.
+         3. Pers�nliche Konsequenzen: Tancred Sandoval machte Yvonne Steiner-Davion einen
+               Heiratsantrag.
+         4. Schicksal von Katherine: Yvonne verbannte Katherine aus dem Sonnenreich und stellte sie unter
+               Victors Aufsicht. Sie wurde zun�chst auf Arc-Royal inhaftiert, jedoch kurz darauf von Vlad Ward
+               entf�hrt und in die Besatzungszone des Clans Wolf gebracht.
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                         Seite 11
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Globale Kampagnenregeln
+
+Dieses Szenario bildet eine fortlaufende Erz�hlung �ber f�nf Missionen ab. Wenn Du und Deine
+Mitspieler das volle Erlebnis suchen, empfehle ich den Kampagnenmodus:
+
+         1. Der Armeepool (600 PV): Vor dem Start stellt jeder Spieler eine feste Gesamtliste von 600 PV
+               zusammen. Aus diesem gemeinsamen Pool m�ssen die Armeen f�r die einzelnen Missionen (M1
+               = 150 PV, M2 = 210 PV, M3 = 270 PV, M4 = 330 PV, M5 = 400 PV) rekrutiert werden.
+
+         2. Zerst�rung und Downtime (Werkstatt-Regel): Wird eine Einheit in einer Mission vollst�ndig
+               zerst�rt, muss sie in die Werkstatt. Sie ist f�r die direkt nachfolgende Mission gesperrt. Erst in
+               der �bern�chsten Mission steht sie vollst�ndig repariert wieder im Armeepool zur Verf�gung.
+
+         3. Notfallreparatursets: Jeder Spieler besitzt f�r das gesamte Szenario exakt 4 Notfallreparatursets.
+               In der Endphase einer Mission kann ein Set ausgegeben werden, um eine soeben zerst�rte Einheit
+               sofort wieder fahr- und kampfbereit zu machen. Diese Einheit �berspringt die Downtime komplett.
+
+         4. Das Taktische Gewicht: Bei Zonenkontrollen addieren die Spieler die Size-Werte (SZ) ihrer
+               funktionsf�higen Bodeneinheiten, die sich im Radius oder im Base-Kontakt des Ziels be nden
+               (Gr��e 1 = Leicht/Infanterie, 2 = Medium, 3 = Heavy, 4 = Assault). Die h�here Gesamtsumme
+               kontrolliert das Ziel. Bei Gleichstand bleibt die Zone umk�mpft.
+
+         5. Das Siegpunktsystem & Szenariogewinn: Die maximal erreichbaren Siegpunkte pro Spieler in jeder
+               Mission entsprechen 10 % des vorgegebenen PV-Wertes, aufgeteilt im Verh�ltnis 2:1 zwischen
+               Prim�r- und Sekund�rziel. Wer am Ende von Mission 5 die meisten Punkte hat, gewinnt das
+               Szenario.
+
+        . Das Standard-Spielfeld (180cmx120cm)-Layout (Himmelsrichtungen):
+
+                               Norden: Die obere, lange Kante (72 Zoll / 180 cm).
+                               S�den: Die untere, lange Kante (72 Zoll / 180 cm).
+                               Westen: Die linke, kurze Kante (48 Zoll / 120 cm).
+                               Osten: Die rechte, kurze Kante (48 Zoll / 120 cm).
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                         Seite 12
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Mission 1: Der erste Schlag
+
+Ort: Subkontinent Rostock, New Avalon | St�rke: 150 PV je Seite | Max. Punkte: 15 SP
+
+Geschichtlicher Hintergrund
+
+Am 30. Juni 3066 durchbrach die alliierte Flotte unter der F�hrung von Herzog Tancred Sandoval die
+Blockade von New Avalon. Die erste Landung wurde auf dem abgelegenen Subkontinent Rostock
+durchgef�hrt. Lokale Rebellengruppen und alliierte Sympathisanten sabotierten die
+Luftraum�berwachung, was den Truppen der 2. Robinson Rangers eine verdeckte Landung erlaubte. Die
+eigentlich den Sandovals treuen 3. Robinson Rangers verbleiben jedoch loyal zur Krone und r�ckten
+sofort aus, um den alliierten Br�ckenkopf abzuriegeln. Schnelle gepanzerte Einheiten stie�en vor, um
+die herannahenden Loyalisten vorzeitig zu blockieren.
+Beteiligte Armeefraktionen im Detail:
+
+               Alliierte Fraktion (150 PV): 2. Robinson Rangers. Eine Truppe aus schnellen, offensivstarken
+               leichten und mittleren 'Mechs, die versuchen, strategische Abwurfpunkte zu sichern und das
+               Gebiet aufzukl�ren.
+               Loyalistische Fraktion (150 PV): 3. Robinson Rangers. Eine Abfangstreitmacht aus Linientruppen,
+               die den Vormarsch ihrer rebellierenden Br�der im Keim ersticken wollen. Sie besitzen eine
+               disziplinierte, ausgewogene Komposition.
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                         Seite 13
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Missionsziele & Regelmechaniken
+
+          Alliierte Truppen:
+
+                               Prim�rziel: Sicherung von Vorr�ten (10 SP): Am Ende von Runde 5 in exakt 2 von 3
+                               markierten Abwurfzonen das h�chste Taktische Gewicht (SZ-Summe im 2-Zoll-Radius)
+                               halten.
+                               Sekund�rziel: Taktische Aufkl�rung (5 SP): Eine feindliche Heavy/Assault-Einheit mit einer
+                               eigenen schnellen Einheit (MV 10"+) einmalig auf kurze Distanz (0-6 Zoll) in direkter
+                               Sichtlinie scannen (kostet alle Waffenangriffe. Darf in der Runde des Scans kein Angriff
+                               durchf�hren).
+
+          Loyalistische Truppen:
+
+                               Prim�rziel: Verteidigung des Kommunikationsnetzes (10 SP): Den zentralen Funkturm ab
+                               Runde 3 f�r zwei aufeinanderfolgende Runden �ber das Taktische Gewicht kontrollieren
+                               (SZ-Summe im Base-Kontakt).
+                               Sekund�rziel: Gegenaufkl�rung (5 SP): Eine eigene Scout-Einheit oder Infanterie am Ende
+                               einer beliebigen Bewegungsphase komplett in die alliierte Aufstellungszone bringen und die
+                               Runde �berleben lassen.
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                         Seite 14
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Spielfeldgestaltung & Zonen
+
+               Spielfeldgr��e: Quadratisch, 4 x 4 Fu� (120 x 120 cm). Platziert 4-5 W�lder und 3 H�gel.
+               Aufstellungszonen: Alliierte im Westen (innerhalb von 6 Zoll zur linken Kante). Loyalisten im
+               Osten (innerhalb von 6 Zoll zur rechten Kante).
+
+          Objektplatzierung:
+
+                               Funkturm im exakten Zentrum (24" von allen Kanten).
+                              Abwurfmarker 1: 12" von Nord, 12" von West.
+                              Abwurfmarker 2: 3" s�dlich des Funkturms.
+                              Abwurfmarker 3: 12" von S�d, 12" von Ost.
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                         Seite 15
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Mission 2: Die Schlammschlacht in den Daring-
+Flussebenen
+
+Ort: Daring-Flussebenen, Rostock | St�rke: 210 PV je Seite | Max. Punkte: 21 SP
+
+Geschichtlicher Hintergrund
+
+"28.Dezember 3066": Das Kampfgeschehen verlagert sich in die Daring-Flussebenen, eine weite,
+staubige Schlammlandschaft ohne nat�rliche Deckung. Es entwickelte sich eine extreme
+Verfolgungsjagd �ber gro�e Distanzen. Die loyalistischen Truppen verloren fr�hzeitig ihre langsame
+Infanterie an die allierte Gefangenschaft und schwere Einheiten der 5. Donegal Guards wurden gestellt.
+Nur isolierte Reste der 17. Avalon Hussars hielten stand, w�hrend die alliierten Garden sie einkesselten.
+Beteiligte Armeefraktionen im Detail:
+
+               Alliierte Fraktion (210 PV): 10. Lyranische Garden & Outland Legion. J�gerlanzen mit exzellenten
+               Fernkampfeigenschaften unter dem Kommando von Kai Allard-Liao, die den iehenden
+               feindlichen Tross zerschlagen und die ungesch�tzten Flanken aufreiben wollen.
+               Loyalistische Fraktion (210 PV): 17. Avalon Hussars & Reste der 5. Donegal Guards. Eine schwer
+               angeschlagene Streitmacht, die unter hohem Druck versucht, wertvolle logistische
+               Nachschubfahrzeuge vor den alliierten Abfangj�gern in Sicherheit zu bringen.
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                         Seite 16
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Missionsziele & Regelmechaniken
+
+          Alliierte Truppen:
+
+                               Prim�rziel: Pilotenrettung (14 SP): Den 1-Zoll-Marker des abgest�rzten Piloten durch Base-
+                               Kontakt bergen und die Tr�gereinheit bis zum Spielende lebend sichern.
+                               Sekund�rziel: Taktische E zienz (7 SP): Die Schlacht so beenden, dass maximal 65 PV der
+                               eigenen gestarteten Armee komplett zerst�rt wurden.
+
+          Loyalistische Truppen:
+
+                               Prim�rziel: Nachschub-Eskorte (14 SP): Beide unbewaffneten Transportfahrzeuge (MV 6"G,
+                               A2, S2, gratis gestellt) erfolgreich �ber die �stliche Kante entkommen lassen (7 SP pro
+                               Fahrzeug).
+                               Sekund�rziel: Disziplinierter Hinterhalt (7 SP): In der ersten Runde das Feuer komplett
+                               zur�ckhalten, bis die Alliierten in einer Angriffsphase zuerst geschossen haben.
+
+Spielfeldgestaltung & Zonen
+
+               Spielfeldgr��e: Standard, 4 x 6 Fu� (120 x 180 cm). Offene Ebene, keine H�gel/W�lder, nur 4-5
+               Schlamml�cher (schwierig f�r Fahrzeuge) und 3 kleinere Geb�ude/Ruinen als Sichtschutz.
+               Aufstellungszonen: Alliierte an der n�rdlichen Kante (von Nordwestecke 36" nach Osten reichend,
+               Tiefe 6"). Loyalisten an der westlichen Kante (von S�dwestecke 24" nach Norden reichend, Tiefe
+               6").
+               Objektplatzierung: Pilot im Nordosten (12" von Nord, 54" von West). Fluchtroute ist die gesamte
+               �stliche Schmalkante.
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                         Seite 17
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Mission 3: Das Albion-Ablenkungsman�ver
+
+Ort: S�dlicher Zugang zu Albion Island | St�rke: 270 PV je Seite | Max. Punkte: 27 SP
+
+Geschichtlicher Hintergrund
+
+Ende M�rz 3067: Um den alliierten Hauptsto� von Victor Steiner-Davion aus dem Norden auf Albion
+Island vorzubereiten, f�hrten die Outland Legion und die 2. Ceti Hussars ein r�cksichtsloses
+Ablenkungsman�ver im S�den durch. Ihr Ziel war es, die m�chtige 22. Avalon Hussars zwingend an Ort
+und Stelle zu binden und eine Truppenverlegung zu blockieren.
+Beteiligte Armeefraktionen im Detail:
+
+               Alliierte Fraktion (270 PV): Outland Legion & 2. Ceti Hussars. Hochmobile, aggressive
+               Angriffsverb�nde mit einem hohen Anteil mittlerer und schwerer 'Mechs, die durch demonstrative
+               Angriffe die Aufmerksamkeit der loyalistischen F�hrung auf sich ziehen.
+               Loyalistische Fraktion (270 PV): 22. Avalon Hussars & Remagan Crucis March Militia (CMM).
+               Katherines disziplinierte Eliteeinheit unterst�tzt von lokalen Miliztruppen. Sie befestigen die
+               S�dgrenze und m�ssen den alliierten Br�ckenkopf am Fluss um jeden Preis blockieren.
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                         Seite 18
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Missionsziele & Regelmechaniken
+
+          Alliierte Truppen:
+
+                               Prim�rziel: Infrastruktur zerst�ren (18 SP): Alle 3 station�ren loyalistischen Gesch�tzt�rme
+                               (Gr��e 2, TMM 0, 4 Struktur) im Hinterland durch Fernbeschuss zerst�ren (6 SP pro Turm).
+                               Sekund�rziel: Taktischen Druck aufbauen (9 SP): Bis zum Ende von Runde 4 m�ssen
+                               mindestens zwei separate Lanzen mit mindestens 2 Einheiten die Fluss-Mittellinie
+                               �berschritten haben.
+
+          Loyalistische Truppen:
+
+                               Prim�rziel: Br�ckenkopf halten (18 SP): Die zentrale Br�cke am Ende der Runden 4, 5 und 6
+                               �ber das Taktische Gewicht kontrollieren (SZ-Summe auf/an der Br�cke). Jede erfolgreiche
+                               Runde bringt 6 SP.
+                               Sekund�rziel: Flankenwache (9 SP): Verhindern, dass im Laufe des Spiels eine alliierte
+                               Einheit das Spielfeld �ber die westliche (linke) L�ngskante verl�sst.
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                         Seite 19
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Spielfeldgestaltung & Zonen
+
+               Spielfeldgr��e: Standard, 4 x 6 Fu� (120 x 180 cm). Ein 4 Zoll breiter Fluss verl�uft horizontal
+               exakt auf der Mittellinie (24" von Nord/S�d). Eine 3 Zoll breite Br�cke steht im Zentrum.
+               Aufstellungszonen: Alliierte im Norden innerhalb von 6 Zoll zur oberen Kante. Loyalisten im S�den
+               innerhalb von 6 Zoll zur unteren Kante.
+
+          Objektplatzierung:
+
+                               Br�cke im Zentrum (24" Nord/S�d, 36" West/Ost).
+
+                     Drei Gesch�tzt�rme im S�den:
+
+                                             Turm 1: 12" von S�d, 18" von West.
+                                             Turm 2: 12" von S�d, 36" von West.
+                                             Turm 3: 12" von S�d, 54" von West.
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                         Seite 20
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Mission 4: H�userkampf am NAIS-Campus
+
+Ort: Avalon City, NAIS-Zentralcampus | St�rke: 330 PV je Seite | Max. Punkte: 33 SP
+
+Geschichtlicher Hintergrund
+
+Am 20. April 3067 erreichten die Alliierten Avalon City. Auf dem dicht bebauten Campusgel�nde des
+NAIS entbrennt ein brutaler H�userkampf. Ardan Sortek f�hrte die alliierten Verb�nde gegen die tief
+verschanzte 66. Division der Com Guards. Es herrschte strikter Befehl, den historischen "Peace Park" im
+Zentrum vor Zerst�rung zu bewahren. Als der allierte NAIS-Kader vorr�ckte, er�ffnen loyalistische
+Batterien ein m�rderisches, unkoordiniertes Artilleriefeuer, das den Kader komplett vernichtete.
+Beteiligte Armeefraktionen im Detail:
+
+               Alliierte Fraktion (330 PV): Ardan Sortek's Task Force, 10. Lyranische Garden & 2. Davion Guards.
+               Eine schwere Streitmacht aus bew�hrten Veteranen und Kampfpanzern, die sich Zimmer f�r
+               Zimmer durch das urbane Labyrinth vork�mpfen, um wertvolle Datenkerne zu sichern.
+               Loyalistische Fraktion (330 PV): Com Guard (66. Division). Methodisch agierende Truppen, die
+               �ber hervorragende urbane Kampff�higkeiten und verborgene Stellungen verf�gen. Sie nutzen
+               eigene Infanterieverb�nde zur Sicherung des Campus und leiten pr�zise Artillerieschl�ge.
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                         Seite 21
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Missionsziele & Regelmechaniken
+
+          Alliierte Truppen:
+
+                               Prim�rziel: Strategischer Datendiebstahl (22 SP): Eine eigene Einheit muss im Base-Kontakt
+                               mit dem Hauptrechner zwei aufeinanderfolgende Runden lang komplett station�r (MV 0,
+                               kein Feuern) Daten herunterladen.
+                               Sekund�rziel: Schutz der Kulturg�ter (11 SP): Die historische Bibliothek darf keinen
+                               Schaden nehmen (Wenn eine Einheit die Bibliothek als partielle Deckung nutzt, und ein
+                               Angriff auf diese Einheit nicht trifft, dann wird das Geb�ude besch�digen, wenn der
+                               Trefferwurf das Ziel um max. 2 W�rfelpunkte verfehlt hat).
+
+          Loyalistische Truppen:
+
+                               Prim�rziel: VIP-Evakuierung (22 SP): Das Informatiker-Team (Token startet im Labor) per
+                               Base-Kontakt aufnehmen, mit einer Transporteinheit zum Bunkereingang bringen und in der
+                               Endphase evakuieren.
+                               Sekund�rziel: Artilleriekoordination (11 SP): Drei erfolgreiche Off-Board-Artillerieangriffe
+                               (Schaden 2/1/1) im Laufe des Spiels ansagen und auf dem Spielfeld durchf�hren.
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                         Seite 22
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Spielfeldgestaltung & Zonen
+
+               Spielfeldgr��e: Standard, 4 x 6 Fu� (120 x 180 cm). Dichtes urbanes Netz aus 12-15 gro�en
+               Geb�uden (Stufen 2-4) und rechtwinkligen Stra�enkorridoren.
+               Aufstellungszonen: Alliierte im Westen (innerhalb von 8" zur linken Kante). Loyalisten im Osten
+               (innerhalb von 8" zur �stlichen Kante).
+
+          Objektplatzierung:
+
+                              Peace Park (Mitte): Frei �che von 12" bis 36" Nord/S�d und 24" bis 48" West/Ost.
+                              Hauptrechner (Norden): 12" von Nord, 36" von West.
+                              Bibliothek (Osten): 24" von Nord, 56" von West.
+                              Labor (Westen): 24" von Nord, 16" von West.
+                              Bunker (S�den): 38" von Nord, 36" von West.
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                         Seite 23
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Mission 5: Die Belagerung des Mount Davion
+
+Ort: Plateau des Davion-Palasts | St�rke: 400 PV je Seite | Max. Punkte: 40 SP
+
+Geschichtlicher Hintergrund
+
+Sp�tnachmittag des 20. April 3067: Katherines Herrschaft ist kollabiert, ihre verbliebenen Truppen
+halten nur noch das befestigte Hochplateau des Mount Davion mit dem Davion-Palast und dem
+milit�rischen Raumhafen. Katherine befahl der 22. Avalon Hussars einen fanatischen Sturmangriff auf
+Victors Daishi. Feldmarschall Ardan Sortek warf sich mit seinem Templar heldenhaft direkt in die
+Schusslinie und ng die verheerende Salve ab, wodurch Victor �berlebte.
+Beteiligte Armeefraktionen im Detail:
+
+               Alliierte Fraktion (400 PV): Prinz Victor Steiner-Davion, Davion Assault Guards, 2. Robinson
+               Rangers & 10. Lyranische Garden. Die absolute qualitative und quantitative Speerspitze der
+               alliierten Befreiungsbewegung. Sie bringen �berschwere Assault-'Mechs auf das Feld, um die
+               Tyrannei ein f�r alle Mal zu beenden.
+               Loyalistische Verteidiger (400 PV): Archontin Katherine Steiner-Davion, 22. Avalon Hussars &
+               Palastgarde. Die absolut treueste Leibwache der Herrscherin. Bis an die Z�hne mit
+               hochentwickelter, experimenteller Technologie bewaffnet, verschanzen sie sich hinter
+               Festungsmauern und Gr�ben.
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                         Seite 24
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Missionsziele & Regelmechaniken
+
+          Alliierte Truppen:
+
+                               Prim�rziel: Energieversorgung kappen (26 SP): Beide Generatorstationen an den Flanken
+                              durch einen erfolgreichen Physischen Angriff im Nahkampf (TMM 0) zerst�ren. Beschuss
+                               ist wirkungslos! (13 SP pro Generator).
+                               Sekund�rziel: Taktisches Prestige (14 SP): Am Ende der nalen Runde muss Victors
+                              pers�nlicher Daishi von allen �berlebenden alliierten Einheiten die geringste Zoll-Distanz
+                               zum Palasttor aufweisen.
+
+          Loyalistische Truppen:
+
+                               Prim�rziel: Datenl�schung im Raumhafen (26 SP): Das Kontrollzentrum des Raumhafens bis
+                               einschlie�lich Ende von Runde 5 �ber das Taktische Gewicht verteidigen (die loyalistische
+                               $\text{SZ}$-Summe am/im Geb�ude muss in jeder Runde h�her oder gleich hoch sein).
+                               Sekund�rziel: Kollateralschaden erzwingen (14 SP): Bei mindestens 5 alliierten 'Mechs der
+                               Heavy- oder Assault-Klasse im Laufe des Spiels die R�stungskreise (Armor) auf der
+                               Einheitenkarte vollst�ndig reduzieren.
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                         Seite 25
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Spielfeldgestaltung & Zonen
+
+               Spielfeldgr��e: Standard, 4 x 6 Fu� (120 x 180 cm). Das n�rdliche Drittel (0 bis 16 Zoll von der
+               Nordkante) bildet ein erh�htes Plateau (H�henstufe 3) mit zwei Auffahrtsrampen im Nordwesten
+               und Nordosten. Das s�dliche Tie and ist von Kratern �bers�t.
+               Aufstellungszonen: Alliierte im S�den (Tiefe von 10" ab der unteren Kante �ber die gesamte
+               Breite). Loyalisten oben auf dem Nordplateau (innerhalb von 8" zur n�rdlichen Kante).
+
+          Objektplatzierung:
+
+                              Palasttor: Mitte der n�rdlichen Kante (bei 36").
+                              Kontrollzentrum: Auf dem Plateau (8" s�dlich der Nordkante, 36" von West).
+                              Generator 1: Unten vor dem West-Aufstieg (24" von Nord, 6" von West).
+                              Generator 2: Unten vor dem Ost-Aufstieg (24" von Nord, 66" von West).
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                         Seite 26
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Nachwort & Danksagung
+
+Und damit schlie�t sich das Logbuch unserer Kampagne um New Avalon. Das Designen dieses Buches
+war f�r mich eine faszinierende Reise zur�ck in eines der spannendsten Kapitel der BattleTech-Historie.
+Mein Ziel als Autor von Mechstrategen war es, Dir ein Werkzeug an die Hand zu geben, das die dichte
+Lore der Inneren Sph�re nahtlos mit modernen, turniertauglichen Tabletop-Mechaniken verbindet.
+Durch die Hinzuf�gung der detaillierten Fraktions-Dossiers und die klare Zuordnung der Teilstreitkr�fte
+in jeder einzelnen Mission besitzt dieses Werk die Tiefe und den erz�hlerischen �berbau. Jedes Match
+f�hlt sich jetzt nicht mehr nur wie eine einfaches Spiel an, sondern wie ein echtes, dramatisches Kapitel
+dieses historischen Bruderzwists.
+Ich lade Dich herzlich dazu ein, Mir eigenen Schlachtberichte, denkw�rdige Z�ge und epische Last-
+Stand-Momente mit mir und der Community zu teilen. Schreibt mir, wie sich eure Armeepools
+geschlagen haben und ob Victor seinen Daishi sicher durch die Palasttore f�hren konnte. Ich
+ver�ffentliche das dann gerne auf dem Blog.
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                         Seite 27
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+RECHTLICHE HINWEISE / DISCLAIMER
+Dies ist ein ino zielles Fan-Projekt. Es ist nicht von The Topps Company, Inc. oder Catalyst Game Labs
+lizenziert, genehmigt oder unterst�tzt.
+BattleTech�, BattleMech�, 'Mech� und Alpha Strike� sind eingetragene Marken und/oder
+Warenzeichen von The Topps Company, Inc. in den Vereinigten Staaten und anderen L�ndern. Catalyst
+Game Labs ist ein Warenzeichen von InMediaRes Productions, LLC.
+Alle verwendeten Namen, Begriffe, Ereignisse und Fraktionen des BattleTech-Universums werden hier
+ausschlie�lich zu Unterhaltungszwecken und ohne gewinnorientierte Absicht verwendet.
+Eine Verletzung von Urheberrechten oder Markenrechten ist nicht beabsichtigt. Dieses Dokument wird
+kostenlos zur Verf�gung gestellt und darf nicht verkauft werden.
+LEGAL DISCLAIMER
+This is an uno cial fan project. It is not endorsed, sponsored, or licensed by The Topps Company, Inc.
+or Catalyst Game Labs.
+BattleTech, 'Mech, BattleMech, and Alpha Strike are trademarks and/or registered trademarks of The
+Topps Company, Inc. and/or Catalyst Game Labs. All rights reserved. Used without permission.
+This document is provided for free and may not be sold.
+Transparenzhinweis zur Nutzung von KI (gem�� EU AI Act):
+Die Inhalte dieses Blogs werden von mir pers�nlich konzipiert, recherchiert und inhaltlich festgelegt.
+Bei der sprachlichen Ausformulierung und Strukturierung der Texte nutze ich Unterst�tzung durch
+generative K�nstliche Intelligenz.
+Warum? Dies erm�glicht es mir, komplexe Sachverhalte pr�ziser aufzubereiten und den Fokus voll auf
+die inhaltliche Qualit�t und Recherche zu legen. Die redaktionelle Endkontrolle und Verantwortung f�r
+alle ver�ffentlichten Inhalte liegen allein bei mir.
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                         Seite 28
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Impressum
+
+Titel des Buches: DIE SCHLACHT VON NEW AVALON (3066/67)
+Autor: S�ren Spieckermann
+Herausgeber: S�ren Spieckermann
+Kontakt: Stauferstrasse 26, 74523 Schw�bisch Hall, Germany / Telefon: 0172 308 32 88
+Webseite: https://mechstrategen.de
+Layout, Satz & Gestaltung: S�ren Spieckermann
+Bildmaterial: KI-generierte Illustrationen (erstellt mit Unterst�tzung von OpenAI / DALL�E, Gemini 3)
+sowie ggf. eigene Gra ken und Tabellen. Die in diesem Dokument enthaltenen Illustrationen sind
+k�nstlerische Darstellungen und keine o ziellen Artworks der Rechteinhaber.
+Urheberrechtshinweis: � 2026 S�ren Spieckermann
+Alle Rechte vorbehalten. Dieses Werk ist urheberrechtlich gesch�tzt. Jede Verwertung au�erhalb der
+engen Grenzen des Urheberrechtsgesetzes ist ohne Zustimmung des Autors unzul�ssig und strafbar.
+Dies gilt insbesondere f�r Vervielf�ltigungen, �bersetzungen, Mikrover lmungen sowie die
+Einspeicherung und Verarbeitung in elektronischen Systemen.
+Haftungsausschluss: Alle Inhalte wurden sorgf�ltig recherchiert und nach bestem Wissen erstellt. Der
+Autor �bernimmt jedoch keine Haftung f�r die Vollst�ndigkeit, Richtigkeit oder Aktualit�t der Angaben.
+Kontaktadresse nach EU-Produktsicherheitsverordnung: soeren.spieckermann@web.de
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                         Seite 29
+
+
+          DIE SCHLACHT VON NEW AVALON (3066/67)
+
+Weiterf�hrende In rmationen und Quellen
+
+Zentrales Fan-Wiki f�r BattleTech: https://www.sarna.net/wiki/Main_Page
+O zielle Errata: https://battletech.com/errata/
+Farbschemas: https://camospecs.com/
+Master Unit List f�r Einheitenkarten: http://masterunitlist.info/
+Alpha Strike Quick Start Rules: https://battletech.com/wp-
+content/uploads/2025/07/Alpha%20Strike%20Quick%20Start%20Rules%202019-08.pdf
+Jeffs BattleTech Tools - List builder: https://jeffs-bt-tools.github.io/battletech-tools/alpha-strike
+Kartenbuilder: https://inkarnate.com/
+3D-Druckdateien f�r Geb�ude: https://thunderhead-studio.com/ oder https://hardwarestudios.co/
+
+                         DIE SCHLACHT VON NEW AVALON (3066/67)
+
+                                                         Seite 30
+
+
+DIE SCHLACHT VON
+   NEW AVALON
+      (3066/67)
+
+"DIE SCHLACHT VON NEW AVALON (3066/67)" entf�hrt die Spieler in das
+strategische Herz des FedCom-B�rgerkriegs, wo sie packende Missionen erleben,
+die auf historischen Kon ikten basieren.
+Mit detaillierten Fraktions-Dossiers und einer engen Verkn�pfung von Lore und
+Spielmechanik wird jede Schlacht zu einem dramatischen Kapitel des
+Bruderzwists im 31. Jahrhundert.
+Bereite dich auf intensive K�mpfe und taktische Herausforderungen vor, w�hrend
+du die legend�ren Momente der Inneren Sph�re nachspielst.

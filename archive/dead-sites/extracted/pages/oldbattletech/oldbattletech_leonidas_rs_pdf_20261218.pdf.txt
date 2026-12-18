@@ -1,0 +1,131 @@
+SOURCE: https://oldbattletech.de/img/mfg/leonidas_rs.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_leonidas_rs_pdf_20261218.pdf
+TITLE: leonidas_rs.pdf (Old BattleTech FanMech file)
+
+{|}~ �                                                                                                                                   ����� ����
+
+����������                                        ������                 �����                                           Type: Leonidas LED-9T
+                                                          Left                                                           Mass: 75 tons
+Status: VALIDATED                                       Torso REAR       Right
+                                                                         Torso                                           Movement Points: Tech, Config. & Level:
+����� �������
+                                                        (8)      Center    (8)                                           Walking: 5 [6] Inner Sphere
+                             Head
+                                                                 Torso    �                                              Running: 8 [9] Biped 'Mech
+
+                                                        �        (11)                                                    Jumping: 0       Level 2 / 3067
+
+           Left       (9)              Right            � �� �                                                           Weapons Inventory:          (hexes)
+
+           Torso   ���                 Torso            � ��� �                                                          Qty Type         Loc Ht Dmg Min ShtMed Lng
+                                        (23)                     ��
+�          (23)    ���                             �                                                                     1 Ultra AC/10    RA 4 10 - 6 12 18
+
+  �        � ��� �                                �          �    �      �                 Total Armor
+
+��         �                             �        ��         �           �                                               4 ER Medium Laser LT 5 5 - 4 8 12
+�            �                         �          �
+��         �                                �     ��                                       Pts = 224
+  �          �        ��                  �          �       ���
+��         ��      ���                 ��         ��                                                                     1 Streak SRM 4   CT 3 2/hit - 3 6 9
+           �          ��                �
+�               �  ���                 �          �          �           � Left                   Right
+�� �                 ��                   � ��
+ �         � ��� �                                �              � � � Torso Head Torso                                  1 Hatchet        LA 0 15
+                 � �� �
+��         � ��� �                                ��                                 (16)                     (16)
+             � �� �
+�          �� � ��                                 �                                       ��
+  �                  ��                           �                      �                                          �
+��              �     �                �           ��             �        �               �                        �
+                  ����                                                   �           �            �                   �
+     �                                            �                               ��                          ��
+��               ���                                ��                   � �� � � �� �                                   Ammo Type:       Rounds:    BV2:
+                   ���                                                            � � ��� � �                               Ultra AC/10      20        78
+                                                                         �           �  �  ��     �             �    �
+                   ���                                                            �    �                      �     �
+                                                                         �              �  ���    �                  �
+Left Arm �                                � Right Arm                    � � �� � �
+           ��         �                ��                                                  ���
+(23)                                              (23)                                                                   Streak SRM 4     25         10
+           �� � ��                                                       �           � �� �                          �
+           � ��� �                                                                         ���
+           ��                          ��                                �                 ��                        �   Total Heat Sinks: 10 Double (20)
+                                                        �� ��                              ���
+           � Center �                                                                      �� ��
+           ��                          ��                                Left � � � Right
+           � Torso �                                                                                                     ����������
+                                                                                        �         �
+           � � (34) � �                                 ����             Arm � � � � � Arm
+           �                           �                                                �         �                      Auto Eject:           Weapon Heat:
+           ��                          ��                                (12) � Center � (12)                                             Disabled (31)
+             �                           �              �� ��                                                                Operational
+           ��                          ��                                              �   Torso  �
+Left Leg �                             � Right Leg                                   �              �
+                                                                                        � (23) �
+    (31) � �                           � � (31)                                      �                        �
+           �                           �                                 Left �                   � Right
+           ��                          ��                                            �                        �
+           �                           �                                 Leg �                    � Leg                                  ������� ����
+           ��                          ��                                (16) �                               � (16)
+             �                           �                                              �         �
+           ��                          ��               Damage                       �                        �
+
+                                                        Transfer                        �         �
+
+                                                        Diagram Internal Structure (114 Pts)                             Name: _____________________________________
+                                                                                                                         Gunnery Skill: ________ Piloting Skill: ________
+           Left Arm                       �������� ��� ����� Right Arm
+                                                                                                                                 Hits Taken 1 2 3 4 5 6
+        1, Shoulder                                                      1, Shoulder                                     Consciousness # 3 5 7 10 11 Dead
+
+       2,  Upper Arm Actuator                   Head                          2,     Upper Arm Actuator                                  ���� �����
+           Lower Arm Actuator                                                        Lower Arm Actuator
+1-3 4,3,   Hand Actuator                       1, Life Support         1-3 4,3,      Ultra AC/10
+           Hatchet                             2, Sensors                            Ultra AC/10
+       5,  Hatchet                             3, Cockpit                     5,     Ultra AC/10
+       6,                                                                     6,
+
+       1,  Hatchet                             4, Roll Again                  1,     Ultra AC/10                         30 Shutdown
+       2,  Hatchet                             5, Sensors                     2,     Ultra AC/10                         29
+           Hatchet                             6, Life Support                       Ultra AC/10                         28 Ammo Explosion, avoid on 8+
+4-6 4,3,   Triple Strength                                             4-6 4,3,      Ultra AC/10                         27
+           Ferro-Fibrous                        Center Torso                         Triple Strength                     26 Shutdown, avoid on 10+
+       5,  Ferro-Fibrous                                                      5,     Ferro-Fibrous                       25 -5 Movement Points (-4 MP with TSM)
+       6,                                      1, XL Engine                   6,                                         24 +4 Modifier to Fire
+                                                                                                                         23 Ammo Explosion, avoid on 6+
+         Left Torso                           2,  XL Engine               Right Torso                                    22 Shutdown, avoid on 8+
+                                                  XL Engine                                                              21
+        1, XL Engine                   1-3 4,3,   Gyro                   1, XL Engine                                    20 -4 Movement Points (-3 MP with TSM)
+                                                                                                                         19 Ammo Explosion, avoid on 4+
+        2, XL Engine                           5, Gyro                   2, XL Engine                                    18 Shutdown, avoid on 6+
+                                                                                                                         17 +3 Modifier to Fire
+1-3 4,3,   XL Engine                          6,  Gyro                 1-3 4,3,      XL Engine                           16
+           ER Medium Laser                                                           Ammo (Ult AC/10) 10                 15 -3 Movement Points (-2 MP with TSM)
+       5,  ER Medium Laser                    1,  Gyro                        5,     Ammo (Ult AC/10) 10                 14 Shutdown, avoid on 4+
+       6,  ER Medium Laser                    2,  XL Engine                   6,     Ammo (Streak 4) 25                  13 +2 Modifier to Fire
+                                                  XL Engine                                                              12
+       1,  ER Medium Laser             4-6 4,3,   XL Engine                   1,     CASE                                11
+                                                                                                                         10 -2 Movement Points (-1 MP with TSM)
+        2, Ferro-Fibrous                       5, Streak SRM 4           2, Ferro-Fibrous                                9 TSM Activates, +1 Movement Point
+                                                                                                                         8 +1 Modifier to Fire
+4-6 4, Ferro-Fibrous 3, Ferro-Fibrous          6, Ferro-Fibrous        4-6 4, Ferro-Fibrous 3, Ferro-Fibrous             7
+                                                                                                                         6
+        5, Ferro-Fibrous                       Engine Hits   ���         5, Ferro-Fibrous                                5 -1 Movement Point
+        6, Ferro-Fibrous                          Gyro Hits  ��          6, Ferro-Fibrous                                4
+                                                             ��                                                          3
+         Left Leg                              Sensor Hits                Right Leg                                      2
+                                                                                                                         1
+        1, Hip                                 Life Support �            1, Hip                                          0
+
+        2, Upper Leg Actuator                 Battle Value: 1.852        2, Upper Leg Actuator
+        3, Lower Leg Actuator              Weapon Value: 2.046 / 1.944   3, Lower Leg Actuator
+        4, Foot Actuator                                                 4, Foot Actuator
+
+        5, Triple Strength                  Cost, C-Bills: 20.307.000    5, Triple Strength
+
+        6, Triple Strength                                               6, Triple Strength
+
+        Printed by ���������� ���. Copyright � 2007 RCW Enterprises. BattleTech�, 'Mech� and BattleMech� are trademarks of WizKids, Inc.
+                                                                    Permission to photocopy for personal use.

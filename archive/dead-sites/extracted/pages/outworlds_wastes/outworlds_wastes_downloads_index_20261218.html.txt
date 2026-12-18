@@ -1,0 +1,98 @@
+SOURCE: https://outworlds-wastes.jeremylt.org/downloads.html
+LIVE FETCH: 20261218 UTC
+FILE: pages/outworlds_wastes/outworlds_wastes_downloads_index_20261218.html
+TITLE: Outworlds Wastes: downloads page
+
+1 Introduction
+2 Background
+3 Force Construction
+4 Force Management
+5 Scenarios
+6 Scenario
+Conversion
+7 Instant Action
+8 League Play
+9 Event Play
+10 Renorsal Reversal
+11 Outworlds
+Wastes Maps
+12 Sample Tracking
+13 Sample Event Tracking
+14 Sample Forces
+15 Force
+BV Adjustments
+16 Combat Vehicle Primer
+17 References
+18 Downloads
+[ Last Section ][ Home ]
+18 Downloads
+18.1 Core Rules
+18.2 Scenario Packs
+18.3 Sample Forces
+18.4 GitHub
+18.1 Core Rules
+These rules may be downloaded in PDF format:
+BattleTech: Outworlds Wastes by JeremyLT
+League : Full league rules
+Quickstart : Quickstart league rules
+Event : Event rules
+Errata : Current errata
+Instant Action : Compatibility guide
+Outworlds Wastes: Chaos Campaign : Compatibility guide
+18.2 Scenario Packs
+The following narrative scenario packs are available:
+Renorsal : Scenario pack (Succession Wars or later)
+Linden : Scenario pack (Succession Wars or later)
+Antallos : Scenario pack (Blakist Jihad 3067)
+Interstellar Expeditions : Scenario pack (ilClan)
+The following event scenario packs are available:
+Combined Arms Trainer : Scenario pack , GM supplement (Succession Wars or later)
+Fox Patrol Origins : Scenario pack , GM supplement (ilClan)
+Death Kangaroos Origins : Scenario pack , GM supplement (Dark Age)
+Ghost Dogs Origins : Scenario pack , GM supplement (Dark Age)
+Gray Death Origins : Scenario pack , GM supplement (Succession Wars)
+Box Canyon : Scenario pack , GM supplement (ilClan)
+Rescue Mission : Scenario pack , GM supplement (ilClan)
+Local Contract : Scenario pack , GM supplement (ilClan)
+Raven Raid : Scenario pack , GM supplement (ilClan)
+Resupply : Scenario pack , GM supplement (Dark Age or later)
+The Legate : Scenario pack , GM supplement (Dark Age)
+Boarding Action : Scenario pack , GM supplement (Succession Wars or later)
+Pride Month 2024 : Scenario pack , GM supplement (Dark Age or later)
+Pride Month 2025 : Scenario pack , GM supplement (Dark Age or later)
+Pride Month 2026 : Scenario pack , GM supplement (Dark Age or later)
+18.3 Sample Forces
+The following sample narrative forces are available:
+ilClan Mercenary Force - Fox Patrol : Record Sheets , MekBay (Classic) , MekBay (Alpha Strike)
+ilClan Inner Sphere General Force - The Generalists : Record Sheets , MekBay (Classic) , MekBay (Alpha Strike)
+Dark Age Republic of the Sphere Force - Swordsworn : Record Sheets , MekBay (Classic) , MekBay (Alpha Strike)
+Blakist Word of Blake Force - 9th Division Eyes of Time III-alpha : Record Sheets , MekBay (Classic) , MekBay
+(Alpha Strike)
+Blakist Society Force - Lost Deep Septs : Lost Deep , MekBay (Classic) , MekBay (Alpha Strike)
+Civil War Wolf in Exile Force - Far Watch Binary, Alpha Galaxy : Record Sheets , MekBay (Classic) , MekBay
+(Alpha Strike)
+Civil War Lyran Alliance Force - 8th Dongel Guards : Record Sheets , MekBay (Classic) , MekBay (Alpha Strike)
+Civil War Free Worlds League Force - 2nd Knights of the Inner Sphere : Record Sheets , MekBay (Classic) ,
+MekBay (Alpha Strike)
+Clan Invasion Mercenary Force - 1st Somerset Strikers : Record Sheets , MekBay (Classic) , MekBay (Alpha
+Strike)
+Clan Invasion Jade Falcon Force - Deep Probe Nova, Epsilon Galaxy : Record Sheets , MekBay (Classic) , MekBay
+(Alpha Strike)
+Renaissance Mercenary Force - Gray Death Legion : Record Sheets , MekBay (Classic) , MekBay (Alpha Strike)
+Renaissance Outworlds Alliance Force - Alliance Grenadiers Wastes Jagers : Record Sheets , MekBay (Classic) ,
+MekBay (Alpha Strike)
+Renaissance Mercenary Force - Youngbloods : Record Sheets , MekBay (Classic) , MekBay (Alpha Strike)
+LosTech Federated Suns Force - 17th Avalon Hussars Combat Command Echo : Record Sheets , MekBay
+(Classic) , MekBay (Alpha Strike)
+LosTech Capellan Confederation Force - 3rd Confederation Reserve Cavalry Tan’s Company : Record Sheets ,
+MekBay (Classic) , MekBay (Alpha Strike)
+Early Succession Wars Draconis Combine Force - 3rd Dieron Regulars Spears of Nobutsuna : Record Sheets ,
+MekBay (Classic) , MekBay (Alpha Strike)
+The following sample ’origins’ event forces are available:
+ilClan Mercenary Force - Fox Patrol : Record Sheets , MekBay (Classic)
+Dark Age Mercenary Force - Death Kangaroos : Record Sheets , MekBay (Classic)
+Dark Age Mercenary Force - Ghost Dogs : Record Sheets , MekBay (Classic)
+Renaissance Mercenary Force - Gray Death Legion : Record Sheets , MekBay (Classic)
+18.4 GitHub
+The source files for BattleTech: Outworlds Wastes are on GitHub .
+[ Last Section ][ Home ]

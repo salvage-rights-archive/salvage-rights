@@ -1,0 +1,2453 @@
+SOURCE: https://mechstrategen.de/wp-content/uploads/2024/12/BT_AS_Schlacht_Brixtania.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/mechstrategen/mechstrategen_bt_as_schlacht_brixtania_pdf_20261218.pdf
+TITLE: Die Schlacht um Brixtania - Kampagnenheft (MechStrategen)
+
+1
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+�nderungshistorie
+
+Version  Datum       �nderung
+    0    25.11.2024  Initialversion
+    1    04.12.2024  Version 1.0
+  1.1    05.12.2024  Version 1.1 (Ver�ffentlichung)
+
+                                                       2
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+Inhaltsverzeichnis
+
+1. Danksagung .................................................................................................................................. 4
+2. Einleitung....................................................................................................................................... 5
+
+        Rahmengeschichte........................................................................................................................ 7
+3. Kampagnenregeln ......................................................................................................................... 9
+
+        Einheitenauswahl .......................................................................................................................... 9
+        Kartengr��e .................................................................................................................................. 9
+        Missionen ...................................................................................................................................... 9
+        Unentschieden - Taktischer Sieg ................................................................................................ 10
+        Dauer einer Mission .................................................................................................................... 10
+        Einheitenaufstellung .................................................................................................................... 10
+        Spielfl�chengestaltung ................................................................................................................ 10
+4. Kampagnenbaum ........................................................................................................................ 12
+5. Regelanpassungen & optionale Regeln ...................................................................................... 13
+        Missionssonderregeln ................................................................................................................. 14
+6. Missionsbeschreibungen............................................................................................................. 17
+        Mission: Erstes Treffen ................................................................................................................ 17
+        Mission: Aufkl�rung ..................................................................................................................... 19
+        Mission: Hold the line 1 ............................................................................................................... 22
+        Mission: Flankierung ................................................................................................................... 25
+        Mission: Nachschub zerst�ren 1 ................................................................................................. 27
+        Mission: Gegenangriff 1 .............................................................................................................. 29
+        Mission: Nachschub zerst�ren 2 ................................................................................................. 32
+        Mission: Zangenangriff ................................................................................................................ 34
+        Mission: Geordneter R�ckzug 1 .................................................................................................. 36
+        Mission: Orbitalabwurf ................................................................................................................. 39
+        Mission: Vernichtung 1 ................................................................................................................ 41
+        Mission: Hold the line 2 ............................................................................................................... 43
+        Mission: Verst�rkung ................................................................................................................... 45
+        Mission: Anschlag........................................................................................................................ 47
+        Mission: Vernichtung 2 ................................................................................................................ 49
+7. Stichwortverzeichnis und Bildquellen .......................................................................................... 51
+8. Impressum................................................................................................................................... 51
+9. Anhang: Layouttypen .................................................................................................................. 52
+
+                                                       3
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+1. Danksagung
+
+Ein herzliches Dankesch�n an die Strategiespielefreunde Bad Emstal e.V. f�r ihre
+Unterst�tzung (insb. der Bilder) und Inspiration bei der Erstellung dieser
+Kampagnenbeschreibung.
+Ebenso m�chte ich dem Discord-Nutzer Xinthius meinen Dank aussprechen. Deine
+Anregungen und Ideen haben ma�geblich dazu beigetragen, dieses Projekt zu
+realisieren.
+Ein weiterer Dank gilt auch den Mitgliedern des Discord-Servers "Battletech DE", die
+in zahllosen Diskussionen mit ihrer Expertise, ihren kreativen Vorschl�gen und ihrer
+Begeisterung entscheidend zum Gelingen beigetragen haben.
+Eure Unterst�tzung zeigt, wie stark die Battletech-Community zusammenh�lt und
+miteinander w�chst. Danke, dass ihr Teil dieses Projekts wart und es mit Leben
+gef�llt habt!
+Gru�
+S�ren Spieckermann
+
+                                                        4
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+2. Einleitung
+
+Schlacht um Brixtania - Kampagnen-Szenario f�r Battletech Alpha Strike
+
+Ein Einsteiger-Abenteuer in den sp�ten Nachfolgekriegen
+
+Ihr seid Battletech-Fans und m�chtet den Sprung von klassischen Einzelgefechten zu
+einer spannenden Kampagne wagen? Dann ist das neue Szenario ,,Schlacht um
+Brixtania" genau das Richtige f�r euch! Dieses speziell f�r Einsteiger entwickelte
+Kampagnenszenario f�r Battletech Alpha Strike f�hrt euch in die erbarmungslosen
+Konflikte der sp�ten Nachfolgekriege (Renaissance-�ra) - eine Zeit, in der Intrigen,
+strategische Man�ver und explosive Gefechte an der Tagesordnung waren.
+
+Die Rahmenhandlung: Ein Planet im Fokus der M�chte
+
+W�hrend die Capellanische Konf�deration unter Haus Liao ihren aggressiven Vorsto�
+in die Peripherie plant, ger�t der ressourcenreiche Planet Brixtania ins Zentrum des
+Konflikts. Diese kleine Kolonie nahe der Grenzen des Canopischen Imperiums besitzt
+nicht nur wirtschaftliche Bedeutung, sondern auch eine strategische Lage, die
+zuk�nftige Operationen in der Peripherie erleichtern k�nnte.
+
+Doch Brixtania ist nicht ungesch�tzt. Lokale Verteidigungskr�fte und S�ldnereinheiten
+stellen sich den Ambitionen der Capellaner entgegen. Was folgt, ist ein erbitterter
+Kampf um die Kontrolle des Planeten.
+
+Warum diese Kampagne perfekt f�r Einsteiger ist
+
+,,Schlacht um Brixtania" wurde speziell entwickelt, um neue Spieler an Kampagnen im
+Battletech-Universum heranzuf�hren. Dabei geht es nicht nur um
+zusammenh�ngende Gefechte, sondern auch um die spannende Dynamik
+strategischer Entscheidungen und sich entwickelnden Handlungsstr�ngen.
+
+Highlights der Kampagne:
+
+Zusammenh�ngende Missionen: Statt isolierter Gefechte erleben die Spieler eine
+fortlaufende Handlung, in der ihre Siege und Niederlagen den Verlauf der Kampagne
+beeinflussen.
+
+Einfache Regeln f�r den Einstieg: Die Kampagne nutzt die verschlankten Alpha Strike-
+Regeln, die schnelle und dynamische Spiele erm�glichen.
+
+Fraktionen im Fokus: Die Spieler schl�pfen in die Rollen von Angreifern der
+Capellanischen Konf�deration oder Verteidigern der Brixtania-Koalition - mit jeweils
+einzigartigen Zielen, Herausforderungen und Strategien.
+
+Taktische Tiefe: Jede Mission bringt einzigartige Herausforderungen mit sich und
+verlangt von den Spielern, sich auf wechselnde Bedingungen einzustellen. Planung,
+Risikobereitschaft und kluge Ressourcennutzung sind der Schl�ssel zum Erfolg.
+
+                                                       5
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+F�r wen eignet sich ,,Schlacht um Brixtania"?
+
+Einsteiger: Wer Battletech bisher nur aus Einzelgefechten kennt, wird hier erstmals die
+Faszination zusammenh�ngender Kampagnen erleben.
+
+Erfahrene Spieler: Auch Veteranen, die neue Spieler an das Universum heranf�hren
+m�chten, finden in dieser Kampagne die perfekte Balance aus Zug�nglichkeit und
+taktischer Tiefe. Die Spiler k�nnen die Kampagne auch um weitere Regeln
+selbstst�ndig erweitern.
+
+Gruppen mit begrenzter Zeit: Dank der modularen Struktur der Kampagne k�nnen
+Missionen flexibel gespielt werden - ob in einer gro�en Sitzung oder verteilt auf
+mehrere Abende.
+
+Die Schlacht beginnt: Wirst du Brixtania retten oder erobern?
+
+Das Battletech-Universum bietet unendliche M�glichkeiten f�r taktische Gefechte und
+fesselnde Geschichten. Mit ,,Schlacht um Brixtania" k�nnt ihr direkt in das Herz dieses
+faszinierenden Universums eintauchen - sei es als wagemutiger Verteidiger, der sein
+Zuhause sch�tzen will, oder als ehrgeiziger Angreifer, der bereit ist, alles zu riskieren,
+um den Sieg zu erringen.
+
+Teilt eure Erfahrungen, epische Momente und Wendungen der Kampagne mit uns in
+den Kommentaren! M�ge das bessere Haus triumphieren - oder der S�ldner, der am
+besten bezahlt wird.
+
+Battlemech an, Waffen bereit - die Schlacht beginnt!
+
+                                                       6
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+Diese Kampagne ist f�r Battletech Alpha Strike und den Quick-Start Rules gedacht.
+Erg�nzt um einige Optionale Regelungen und Kampagnenregeln.
+
+Es steht jeder Spielgruppe frei von diesen Regeln abzuweichen und z.B. nach den
+erweiterten Regeln der Commander`s Edition zu spielen. Die Kampagne ist nicht als
+Turnierkampagne aufgebaut, sondern soll Spielern die M�glichkeit geben ein paar
+interessante Runden Battletech Alpha Strike zu spielen.
+
+Die Kampagne ist bewusst einfach gehalten. Mechsch�den etc. werden nicht in das
+n�chste Gefecht �bertragen und es gibt auch keine ,,WarChest" die man in den
+Missionen verdienen kann, um dann seine Einheiten wieder f�r die n�chste Mission zu
+reparieren oder zu verbessern.
+
+Die Kampagnen eigenen sich f�r das Spielen mit reine Battlemecheinheiten wie auch
+f�r gemischte Einheiten (Battlemechs plus Fahrzeuge und Infanterie).
+
+Die Kampagne ist zeitlich im vierten Nachfolgekrieg (Late Succession War -
+Renaissance ; 3020 - 3049) angesiedelt.
+
+Die Spieler haben die M�glichkeit als Canopian Highlander oder Red Lancers
+anzutreten. Wobei es auf eine korrekte Farbgestaltung der Einheiten nicht ankommt.
+
+Wenn jemand z.B. seine Einheiten in Davion-Farben bemalt hat, kann er diese
+nat�rlich nutzen.
+
+Rahmengeschichte
+
+W�hrend der sp�ten Nachfolgekriege (- Renaissance-�ra), r�ckt die Capellanische
+Konf�deration unter der F�hrung von Haus Liao aggressiv in die Peripherie vor. Der
+strategisch wichtige Planet Brixtania, eine kleine, aber ressourcenreiche Kolonie nahe
+der canopischen Grenzen, ger�t ins Visier von Haus Liao. Die Kontrolle �ber den
+Planeten w�rde nicht nur die wirtschaftliche Macht der Capellaner st�rken, sondern
+auch eine strategische Ausgangsposition f�r zuk�nftige Operationen in der Peripherie
+sichern.
+
+Die Konfliktparteien
+
+Canopian Highlander
+
+Gegr�ndet nach dem Wiedervereinigungskrieg, erlangten die Highlanders schnell
+einen Ruf f�r ihre Abneigung gegen�ber den M�chten der Inneren Sph�re. Doch mit
+dem Aufstieg benachbarter unabh�ngiger Staaten, die zunehmend eine direkte
+Bedrohung f�r ihren Hauptauftraggeber, die Magistratur von Canopus, darstellten,
+wandelte sich ihr pauschaler Hass allm�hlich in eine leidenschaftliche Pro-Canopus-
+Haltung. Heute gelten die Highlanders als das �lteste S�ldnerkommando der
+Magistratur von Canopus und z�hlen zu den zuverl�ssigsten und angesehensten
+Einheiten in der gesamten Peripherie.
+
+Farbschema: https://camospecs.com/unit/canopian-highlanders/
+
+                                                        7
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+Die Red Lancers
+
+Die Red Lancers sind die beste Eliteeinheit der Capellanischen Konf�deration. Die
+Red Lancers, langj�hrige W�chter der capellanischen Thronwelt Sian, k�mpften
+tapfer und hartn�ckig bei der Verteidigung der Hauptstadt w�hrend wiederholter
+Angriffe und halfen dann den Verb�ndeten der Capellaner in der Magistratur, als
+Naomi Centrella nach Canopus zur�ckkehrte.
+
+Farbschema: https://camospecs.com/unit/red-lancers/
+
+Konflikt und Eskalation
+
+Der Kampf um Brixtania entwickelt sich zu einem erbitterten Bewegungskrieg.
+W�hrend die Red Lancers auf pr�zise Angriffe und brutale �berlegenheit setzen,
+greifen die Canopian Highlanders zu Guerillataktiken und Sabotage, um die
+Ressourcen der Angreifer zu ersch�pfen.
+
+Der Angriff
+
+Haus Liao entsendet die Red Lancers, eine gef�rchtete Elite-Einheit, um Brixtania
+schnell und effizient zu erobern. Mit ihrer Mischung aus schwer gepanzerten
+BattleMechs und taktischer Pr�zision starten die Red Lancers einen schnellen Angriff,
+der die Verteidigung von Brixtania ins Chaos st�rzt. Die Capellaner setzen alles daran,
+den Planeten in wenigen Wochen unter ihre Kontrolle zu bringen.
+
+Die Verteidiger
+
+Brixtania wird von den Canopian Highlanders verteidigt, einer erfahrenen
+S�ldnereinheit, die unter Vertrag des Magistrats von Canopus steht. Die Highlanders,
+bekannt f�r ihre Guerillataktiken, kennen das Gel�nde des Planeten gut und nutzen
+dieses Wissen, um den Vormarsch der Red Lancers zu verz�gern. Doch die
+�bermacht und der Druck durch die capellanische Kriegsmaschinerie setzen den
+Verteidigern stark zu.
+
+                                                       8
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+3. Kampagnenregeln
+
+Einheitenauswahl
+
+Die Kampagne beinhaltet unterschiedliche Missionsarten. In jeder Mission k�nnen
+Einheiten bis zu einem bestimmten PV-Gesamtwert in die Schlacht gef�hrt werden.
+
+Vor jeder Mission w�hlt jeder Spieler aus seinem Einheitenpool die Einheiten, welche
+er in dieser Mission nutzen will. Dabei darf das Missionslimit (PV-Gesamtwert) f�r die
+Seite des Spielers nicht �berschritten werden. Es steht einem Spieler frei auch weniger
+als in der Mission angegebenen PV zu nutzen.
+
+Es wird empfohlen je Spieler einen Einheitenpool mit einem PV-Gesamtwert von 500
+PV zu nutzen. Z.B. eine ,,erweiterte Kompanie". (12 -16 Battlemechs plus
+Fahrzeuge/Infanterie).
+
+Die Kampagne ist zeitlich im vierten Nachfolgekrieg (Late Succession War -
+Renaissance ; 3020 - 3049) angesiedelt, was bei der Einheitenauswahl f�r den
+Einheitenpool ber�cksichtigt werden sollte. Hilfestellung bietet dazu die ,,Master Unit
+List" (http://masterunitlist.info/). Nach Absprache der Spieler kann aber auch jede
+anderen Zeitperiode gespielt werden. Oder man w�hlt die Einheiten frei, und orientiert
+sich nur an den PV Werten.
+
+Alle Einheiten haben den Skill-Wert 4 und starten unbesch�digt in eine Mission.
+
+Optionale Regel: Alle Einheiten, welche in einer Mission durch eine Munitionsexplosion
+oder durch Cockpittreffer zerst�rt werden, k�nnen f�r die n�chste Mission der
+Kampagne nicht mehr genutzt werden (keine Feldreparatur m�glich). Nach einer
+Mission ,,Pause" sind die Einheiten dann wieder einsatzbereit.
+
+Kartengr��e
+
+Die �bliche Kartengr��e f�r die Missionen betr�gt 44 x 34 Zoll (ca. 111 cm x 86cm).
+Dieses Ma� entspricht zwei nebeneinandergelegten Battletech Neopren-Karten (diese
+sind jeweils 34 x 22 Zoll gro�). Es kann aber auch auf anderen Kartengr��en gespielt
+werden. Die Layoutvorgaben m�ssen dann entsprechend angepasst werden.
+
+Missionen
+
+Die Kampagne ist in verschiedene Missionen aufgeteilt. In Abh�ngigkeit des Ausgangs
+einer Mission folgt man dem Kampagnenbaum zur n�chsten Mission.
+
+Vor Beginn jeder Mission (mit Ausnahme der ersten Mission) wird ein 1D6 Wurf (Ein
+sechsseitiger W�rfel) von dem Spieler durchgef�hrt, welche die vorangegangene
+Mission erfolgreich absolviert hatte (siehe dazu auch ,,Unentschieden - Taktischer
+Sieg"). Anhand des Resultats ergeben sich weitere Missionseigenschaften. Dieser
+,,Momentum"-Wurf soll simulieren das der in der vorangegangenen Mission
+erfolgreiche Spieler gerade im Vorteil ist und die ,,Kampagneninitiative" hat. Bei der
+ersten Mission der Kampagne entf�llt diese ,,Kampagneninitiativ"-Regel.
+
+                                                       9
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+Unentschieden - Taktischer Sieg
+
+Kann keiner der Spieler innerhalb der Missionsdauer seine Siegbedingung erreichen,
+dann gilt das Gefecht als unentschieden. Um dennoch einen ,,Sieger" (f�r den
+Kampagneninitiativwurf) zu ermitteln werden die PV Werte der zerst�rten Einheiten je
+Spieler zusammengerechnet. Der Spieler welche mehr PV des Gegners zerst�rt hat
+ist der taktische Sieger der Mission. Haben beide Spieler gleich viel PV des Gegners
+zerst�rt, entscheidet ein Wurf 2D6 �ber den taktischen Sieger. Der Spieler mit dem
+h�heren W�rfelwert hat gewonnen. W�rfeln beide Spieler die gleiche Augenzahl, wird
+der Wurf wiederholt.
+
+Dauer einer Mission
+
+Sofern eine Mission nichts anderes angibt, geht eine Mission �ber max. 8 Runden.
+
+Einheitenaufstellung
+
+Der Spieler, welche den Initiativwurf der Runde 1 verloren hat, stellt zuerst seine erste
+Einheit. Es werden dann im Wechsel die weiteren Einheiten gestellt. (Standard
+Aufstellungsregel von Alpha Strike)
+
+Spielfl�chengestaltung
+
+Im Alpha-Strike-Spiel wird das verf�gbare Spielfl�che in der Regel im Einvernehmen
+von beiden Spielern ausgew�hlt. Es ist aber auch m�glich zu w�rfeln wer das
+Gel�nde aufbaut. Dazu wirft jeder Spieler zwei sechsseitige W�rfel (2D6). Der
+Spieler, der den niedrigeren Wert gew�rfelt hat, legt das Gel�nde auf das Spielfeld
+(Missionsregeln beachten!). Der Gewinner w�hlt aus, von welcher Seite aus er
+beginnt.
+
+In den Missionsbeschreibungen ist ein Layouttyp f�r die Spielfl�che angegeben. Es
+gibt folgende Layouttypen:
+
+    � Stadt
+    � Landschaft
+    � Urbanes Gel�nde
+
+                                                       10
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt                     Version 1.1
+
+F�r jeden Layouttyp sind Beispielbilder im Anhang vorhanden. Diese Beispielbilder
+dienen nur zur groben Orientierung und Veranschaulichung wie das Gel�nde
+beschaffen sein sollte.
+
+Abbildung 1: Battletech AlphaStrike Spielsituation. Bildquelle: Xinthius
+
+                                                       11
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+4. Kampagnenbaum
+
+                                                                                        12
+
+                                                                           Inoffizielles Fanprodukt von S�ren Spieckermann
+                                        Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+5. Regelanpassungen & optionale Regeln
+
+Force Building (CM: Seite 110)
+Diese Regel ist optional: Bitte sprecht mit dem Gegner ab, ob Stern-
+/Lanzenformationssonderregeln verwendet werden.
+Multiple Attack Rolls (CM Seite 174,175)
+F�r jeden Schadenspunkt wird ein separater Wurf mit 2D6 durchgef�hrt.
+Special Command Abilities (CM Seite 76 und folgende)
+Special Abilities der Einheiten k�nnen verwendet werden. Einige der Special Abilities
+ergeben aber nur Sinn, wenn auch weitere Optionale Regeln Anwendung finden. Z.B.
+LRM/SRM in Verwendung mit den Regeln f�r verschiedene Munitionsarten. Generell
+sinnvolle Special Abilities sind CASE, CASEII, IF, REAR und ENE.
+Special Pilot Abilities und Special und Command Abilities finden jedoch keine
+Anwendung. Nach Absprache k�nnen diese aber genutzt werden.
+Forced Withdrawal (Seite 126/127)
+Generell findet in jedem Gefecht die Forced Withdrawal Regelung Verwendung.
+Abweichend (bzw. genauere Spezifikation der Regel) von den genannten Regeln
+muss sich jede Einheit mit max. Geschwindigkeit vom Spielfeld zur�ckziehen (die
+Einheit muss aber nicht Sprinten, kann aber wenn gew�nscht). Weiterhin wird bei der
+Ermittlung der verbleibenden halben internen Struktur abgerundet. Also ein Vulture
+Prime mit 3 Punkten interner Struktur muss sich erst zur�ckziehen, wenn er 2 Punkte
+der internen Struktur verloren hat und nicht schon beim ersten verlorenen Punkt.
+Skill-Wert
+Alle Einheiten haben einen Skillwert von 4. Nach Absprache kann von dieser
+Vorgabe abgewichen werden. Achtung: Durch �nderung des Skill-Werts einer Einheit
+�ndert sich auch der PV-Wert der Einheit!
+
+                                                       13
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+                      Abbildung 2: Battletech AlphaStrike Spielsituation. Bildquelle: Strategiespielfreunde Bad
+                      Emstal e.V.
+
+Missionssonderregeln
+
+In einigen der Missionen gibt es zus�tzliche Missionsregeln. Diese sind hier n�her
+erl�utert.
+
+Gel�nde halten (z.B. Landezonen oder Nachschublager)
+
+Befindet sich am Ende einer Runde min. eine Einheit eines Spielers innerhalb eines
+Gel�ndes (und keine weitere feindliche Einheit), dann gilt das Gel�nde als in diese
+Runde ,,gehalten". Ein Spieler gilt innerhalb des Gel�ndes, wenn die Base seiner
+Spielfigur min. zur H�lfte auf dem Gel�nde steht.
+
+Geb�ude auskundschaften (z.B. um eine Nachschubbasis zu erkennen)
+
+Befindet sich am Ende einer Runde min. eine Einheit des Spielers der
+auskundschaften will innerhalb einer 6 Zoll Entfernung zum Geb�ude , dann gilt das
+Geb�ude als ,,aufgekl�rt". Der andere Spieler gibt dann vor der n�chsten Runde
+bekannt, welche Art von Geb�ude es ist (z.B. ob es eine der Nachschubbasen ist
+oder nicht).
+
+Geb�ude zerst�ren
+
+Geb�ude, welche ein Missionsziel darstellen (z.B. Nachschubgeb�ude), k�nnen
+zerst�rt werden. (alle anderen Geb�ude und Gel�ndestrukturen nicht). Jedes
+Geb�ude hat dazu einen Strukturwert der in der Mission beschrieben ist. Wird ein
+
+                                                       14
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+Geb�ude angegriffen wird nach den selben Regeln wie bei einem Angriff auf eine
+andere Einheit gespielt. Da sich das Geb�ude nicht bewegt gilt ein TMM f�r das
+Geb�ude von 0. Ist der Strukturwert durch Angriffe auf 0 oder weniger gesunken, gilt
+das Geb�ude als zerst�rt.
+
+Ein Geb�ude wird auch dann zerst�rt, wenn auf dem Geb�ude ein oder mehrere
+Einheiten platziert sind deren Gr��e zusammengerechnet den Strukturwert des
+Geb�udes �berschreiten.
+
+z.B. Strukturwert Geb�ude mit (restlichem) Strukturwert von 4. Es stehen zwei
+Battlemechs auf dem Geb�ude am Ende der Bewegungsphase. Der eine Battlemech
+hat die Gr��e 3, der andere die Gr��e 2 (=Summe 5 ; Und das ist gr��er als der
+Strukturwert (4) des Geb�udes).
+
+Orbitalabwurf
+
+Zu Beginn einer definierten Runde k�nnen Battlemechs (keine Fahrzeuge, Infanterie
+oder Luftfahrzeuge) per Orbitalabwurf von einem Landungsschiff auf dem
+Gefechtsfeld abgesetzt werden. Die Landezonen der Battlemechs auf der Karte,
+kann vom jeweiligen Spieler frei bestimmt werden (d.h. er kann diese frei auf der
+Karte positionieren). Die Landezone muss sich aber min. 6 Zoll von einer
+gegnerischen Einheit entfernt befinden.
+
+Nach der Landung k�nnen sich die gelandeten Einheiten in dieser Runde nicht
+bewegen (Stillstand). und auch keine Angriffe ausf�hren. Einheiten k�nnen NICHT im
+Wald und NICHT auf Geb�uden abgesetzt werden. Wird eine gerade abgeworfene
+Einheit angegriffen gilt ein TMM von +3 f�r dies Einheit.
+
+Verst�rkung
+
+Eine bestimmte Anzahl an Battlemechs/Fahrzeugen stellen Verst�rkungskr�fte dar
+die auf dem Anmarsch sind. Diese Verst�rkung trifft erst nach einer gewissen Zeit
+ein. Die Zeit ist dabei in einem Verst�rkungs-Wert angegeben (z.B. 15). Am Ende
+jeder Runde w�rfelt der Spieler, welcher die Verst�rkung erwartet, 2D6 und zieht den
+gew�rfelten Wert von dem Wert der Reserve ab. F�llt der Wert der Reserve auf 0
+oder darunter, gilt die Verst�rkung als eingetroffen und kann in der folgenden Runde
+auf der Karte an der Aufstellungskante des Spielers platziert werden.
+
+Beispiel: Verst�rkungswert: 15
+
+    � Verst�rkungswurf nach Runde 1: 2D6 = 9  Rest-Verst�rkungswert 6 (15-9=6).
+         Verst�rkung ist noch nicht eingetroffen.
+
+    � Verst�rkungswurf nach Runde 2: 2D6 = 4  Rest-Verst�rkungswert 2 (6-4=2).
+         Verst�rkung ist noch nicht eingetroffen.
+
+    � Verst�rkungswurf nach Runde 3: 2D6 = 7  Rest-Verst�rkungswert -5 (2-7=-5).
+         Verst�rkung ist eingetroffen und betritt in Runde 4 die Spielfl�che.
+
+                                                       15
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+Anschlag
+
+Zu Beginn der Mission wird eine oder mehrere Einheiten einer Seite als Prim�rziel
+definiert. Die Gegenseite gewinnt, wenn alle definierten Prim�rzieleinheiten der
+Gegenseite zerst�rt oder zum R�ckzug gezwungen sind.
+
+                                                       16
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt                Version 1.1
+
+6. Missionsbeschreibungen
+
+Mission: Erstes Treffen
+
+Hintergrundgeschichte:
+
+Das �berfallkommando der Red Lancers wurde im Hinterland eines Raumhafens
+
+mit Hilfe eines Orbitalabwurfs abgesetzt. Die Red Lancers m�ssen am Raumhafen
+
+weitere Landezonen sichern, um neue Einheiten und die Nachschubg�ter
+
+absetzen zu k�nnen. Der Raumhafen wird durch Einheiten der Canopian
+
+Highlander bewacht. Diese haben sich an strategisch g�nstigen Stellen im und um
+
+den Raumhafen positioniert.
+
+Dauer der Mission            Max. 8 Runden oder bis einer der Spieler seine
+
+                             Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite      250 PV
+
+Kampagneninitiative
+
+(1D6 Wurf des Spielers       Entf�llt
+
+der die vorherige Mission
+
+gewonnen hatte)
+
+Hinweise zur                 Layouttyp: Stadt
+
+Spielfl�chengestaltung       Die Spielfl�che sollte einen Raumhafen
+
+(Siehe dazu auch das       nachempfunden sein. D.h. urbanes Gel�nde mit (viele)
+
+Kartenlayout)                Geb�uden.
+
+                             Es werden drei Landezonen auf der Karte in der N�he
+
+                             der Kartenmitte (max. 10 Zoll entfernt von der
+
+                             Mittellinie) positioniert. Jede Landezone hat einen
+
+                             Durchmesser von 4 Zoll. Der Abstand zwischen zwei
+
+                             Landezonen sollte min. 6 Zoll betragen. Es wird
+
+                             empfohlen runden Kartons mit einem Durchmesser
+
+                             von 4 Zoll als Landezonenmarkierungen zu
+
+                             verwenden.
+
+Siegbedingungen Red Min 2 Landezonen erobern und 3 Runden gleichzeitig
+
+Lancers                      halten oder 2 Landezonen am Ende der Mission
+
+                             halten.
+
+Siegbedingungen              Min . 70% der Red Lancers zerst�ren oder zum
+
+Canopian Highlander          R�ckzug (Force withdraw) gezwungen.
+
+Einheitenaufstellung         Beliebige Aufstellung auf der Karte, aber min 16 Zoll
+
+Canopian Highlanders         von der Red Lancers-Aufstellungskante entfernt.
+
+(Siehe dazu auch das
+
+Kartenlayout)
+
+Einheitenaufstellung         Die Einheiten der Red Lancers marschieren �ber
+
+Red Lancers                  deren Aufstellungskante ein. (d.h. stehen zu Beginn
+
+(Sieh dazu auch das        der Runde 1 Zoll von der Kante entfernt auf der Karte).
+
+Kartenlayout)
+
+                                                       17
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt          Version 1.1
+
+Kartenlayout ,,Erstes Treffen"
+
+                                                 Min. 44 Zoll
+
+Min. 34 Zoll                L
+                            Z
+       Red Lancers-
+                                       MittellinieL
+                                                                          Canopian Highlander-ZoneZ
+
+Min. 16 Zoll  max. 10      L
+              Zoll         Z
+
+                       max. 10
+                       Zoll
+
+              Landezonen k�nnen frei gestellt werden (innerhalb der
+              +/- 10 Zoll-Zone von der Mittellinie). Abstand zwischen
+              zwei Landezonen ist min. 6 Zoll.
+
+                                                       18
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt               Version 1.1
+
+Mission: Aufkl�rung
+
+Hintergrundgeschichte:
+
+Die Red Lancers konnten die Landezonen nicht erobern. Sie haben sich in eine
+
+unbewohnte Gegend zur�ckgezogen und Nachschubbasen f�r Reparaturen und
+
+Aufmunitionieren eingerichtet. Die Canopian Highlanders verfolgen die Red
+
+Lancers und wollen deren improvisierten R�ckzugsbasen finden und zerst�ren.
+
+Dauer der Mission            Max. 8 Runden oder bis einer der Spieler seine
+
+                                    Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite
+
+(ggf. Wert�nderung durch                    250 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative       W�rfel- Auswirkung
+
+(1D6 Wurf des Spielers    ergebnis
+
+der die vorherige Mission 1         80 PV von den Red Lancers
+
+gewonnen hatte)                     Einheiten kommen erst in
+
+                                    Runde 2 auf dem
+
+                                    Schlachtfeld (Red-Lancers-
+
+                                    Aufstellungskante) an.
+
+                          2         +1 bei jedem Initiativwurf f�r
+
+                                    den Spieler der Canopian
+
+                                    Highlander in den ersten
+
+                                    beiden Runden
+
+                          3         Keine Auswirkungen
+
+                          4         +1 bei jedem Initiativwurf f�r
+
+                                    den Spieler der Canopian
+
+                                    Highlander in den ersten drei
+
+                                    Runden
+
+                          5         Keine Auswirkungen
+
+                          6         Der Spieler der Highlander
+
+                                    darf +20 PV ins Feld f�hren
+
+                                    (d.h. 270 PV Gesamt)
+
+Hinweise zur                        Layouttyp: Landschaft
+
+Spielfl�chengestaltung       Das Gefecht findet innerhalb einer nahezu
+
+(Siehe dazu auch das      unbewohnten Gegend statt. D.h. Wald, H�gel, freie
+
+Kartenlayout)                Wiesen pr�gen die Spielfl�che. Es gibt nur wenige
+
+                                    kleine zus�tzliche Geb�ude.
+
+                          Der Spieler in der Rolle der Red Lancers platziert 5
+
+                          Geb�ude auf dem Mittelteil der Karte, wovon er 3 als
+
+                          Nachschubbasen geheim notiert. Der andere Spieler
+
+                             darf zu Beginn nicht wissen, welche drei der f�nf
+
+                             Geb�ude die Nachschubbasen sind.
+
+                          Jede Nachschubbasis hat einen Strukturwert von 5.
+
+                             Siehe dazu die Missionssonderregel ,,Geb�ude
+
+                                            zerst�ren".
+
+Siegbedingungen Red          Min. zwei Nachschubbasen sind am Missionsende
+
+Lancers                   nicht zerst�rt oder 70% der Canopian Highlanders sind
+
+                             zerst�rt oder zum R�ckzug gezwungen worden.
+
+                                                       19
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+Siegbedingungen       Min. zwei der drei geheimen Nachschubbasen m�ssen
+Canopian Highlander   ausgekundschaftet und zerst�rt werden. (nur aus der
+                      Ferne zerst�ren ohne auskundschaften gilt nicht!)
+Einheitenaufstellung  Siehe dazu die Missionssonderregel ,,Geb�ude
+Canopian Highlanders  auskundschaften".
+(Siehe dazu auch das  Die Einheiten der Canopian Highlander marschieren
+Kartenlayout)         �ber deren Aufstellungskante ein. (d.h. stehen zu
+Einheitenaufstellung  Beginn der Runde 1 Zoll von der Kante entfernt auf der
+Red Lancers           Karte).
+(Sieh dazu auch das   Die Einheiten der Red Lancers marschieren �ber
+Kartenlayout)         deren Aufstellungskante ein. (d.h. stehen zu Beginn
+                      der Runde 1 Zoll von der Kante entfernt auf der Karte).
+
+                                                       20
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+Kartenlayout ,,Aufkl�rung"
+
+Min. 34 Zoll   G
+           Red Lancers- AufstellungskanteB
+
+                                         MittelkantGG
+                                            e
+B           B
+                                                                                                                       Canopian Highlander- Aufstellungskante
+         G
+         B
+
+            G
+            B
+
+max. 15     max. 15
+Zoll        Zoll
+
+Basen k�nnen frei aufgestellt werden (innerhalb der
++/- 15 Zoll-Zone von der Mittellinie)
+
+                                                       21
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt               Version 1.1
+
+Mission: Hold the line 1
+
+Hintergrundgeschichte:
+
+Die Red Lancers konnten die notwendigen Landezonen erobern und ihren
+
+Nachschub ausladen. Die Red Lancers r�cken nun schnell vor um das
+
+�berraschungsmoment weiter ausnutzen zu k�nnen. Sie versuchen dabei die
+
+Verteidigungslinie der Canopian Highlander zu durchbrechen um schnell in deren
+
+Hinterland zu gelangen. Die Canopian Highlander m�ssen die Red Lancers
+
+aufhalten um mehr Zeit f�r eine effektive Verteidigung zu gewinnen
+
+Dauer der Mission            Max. 8 Runden oder bis einer der Spieler seine
+
+                                    Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite
+
+(ggf. Wert�nderung durch            300 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative       W�rfel- Auswirkung
+
+(1D6 Wurf des Spielers    ergebnis
+
+der die vorherige Mission 1         Keine Auswirkungen
+
+gewonnen hatte)           2         +1 bei jedem Initiativwurf f�r
+
+                                    den Spieler der Red Lancers
+
+                                    in den ersten beiden Runden
+
+                          3         Keine Auswirkungen
+
+                          4         +1 bei jedem Initiativwurf f�r
+
+                                    den Spieler der Red Lancers
+
+                                    in den ersten vier Runden
+
+                          5         Keine Auswirkungen
+
+                          6         Der Spieler der Red Lancers
+
+                                    darf +20 PV ins Feld f�hren
+
+                                    (d.h. 320 PV Gesamt)
+
+Hinweise zur                        Layouttyp: Landschaft
+
+Spielfl�chengestaltung       Das Gefecht findet innerhalb einer landschaftlich
+
+(Siehe dazu auch das         gepr�gten Gegend statt. D.h. Wald, H�gel, freie
+
+Kartenlayout)                Wiesen pr�gen die Spielfl�che. Es gibt aber auch
+
+                          kleinere Geb�udeansammlungen auf der Spielfl�che.
+
+Siegbedingungen Red       Min. 50% der eigenen Einheiten �ber die Canopian
+
+Lancers                   Highlander-Aufstellungskante bewegt. Oder 70% der
+
+                             Canopian Highlanders zerst�rt oder zum R�ckzug
+
+                                    gezwungen.
+
+Siegbedingungen              Min . 60% der Red Lancers zerst�ren oder zum
+
+Canopian Highlander                 R�ckzug gezwungen.
+
+Einheitenaufstellung         Die Einheiten der Canopian Highlander werden im
+
+Canopian Highlanders         Bereich +/- 5 Zoll um die Mittellinie aufgestellt.
+
+(Siehe dazu auch das
+
+Kartenlayout)
+
+Einheitenaufstellung         Die Einheiten der Red Lancers marschieren �ber
+
+Red Lancers               deren Aufstellungskante ein. (d.h. stehen zu Beginn
+
+(Sieh dazu auch das       der Runde 1 Zoll von der Kante entfernt auf der Karte).
+
+Kartenlayout)
+
+                                                       22
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt          Version 1.1
+
+Kartenlayout ,,Hold the line 1"
+
+                                         Mittelkan
+                                            t e
+
+                                         Min. 44 Zoll
+
+Min. 34 Zoll                             Canopian Highlander-  Canopian Highlanderskante
+                                            Aufstellungszone
+          Red Lancers-Aufstellungskante
+
+                                max. 5 max. 5
+
+                                                Zoll Zoll
+
+                                                       23
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+                                                       24
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt               Version 1.1
+
+Mission: Flankierung
+
+Hintergrundgeschichte:
+
+Die Canopian Highlanders konnten die Red Lancers lokalisieren und deren
+
+Nachschub empfindlich reduzieren. Die Red Lancers haben sich auf feste
+
+Positionen zur�ckgezogen. Deren Flanken sind aber nur schwach gesch�tzt. Die
+
+Canopian Highlander versuchen nun die Gegner zu umgehen um in deren flanke
+
+zu gelangen um dann einen Zangenangriff ausf�hren zu k�nnen.
+
+Dauer der Mission            Max. 8 Runden oder bis einer der Spieler seine
+
+                                    Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite
+
+(ggf. Wert�nderung durch                     200 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative       W�rfel- Auswirkung
+
+(1D6 Wurf des Spielers    ergebnis
+
+der die vorherige Mission 1         Keine Auswirkungen
+
+gewonnen hatte)           2         +1 bei jedem Initiativwurf f�r
+
+                                    den Spieler der Canopian
+
+                                    Highlander in den ersten
+
+                                    beiden Runden
+
+                          3         Keine Auswirkungen
+
+                          4         +1 bei jedem Initiativwurf f�r
+
+                                    den Spieler der Canopian
+
+                                    Highlander in den ersten vier
+
+                                    Runden
+
+                          5         Keine Auswirkungen
+
+                          6         Der Spieler der Canopian
+
+                                    Highlander darf +20 PV ins
+
+                                    Feld f�hren (d.h. 220 PV
+
+                                    Gesamt)
+
+Hinweise zur                        Layouttyp: Landschaft
+
+Spielfl�chengestaltung       Das Gefecht findet innerhalb einer landschaftlich
+
+(Siehe dazu auch das         gepr�gten Gegend statt. D.h. Wald, H�gel, freie
+
+Kartenlayout)                Wiesen pr�gen die Spielfl�che. Es gibt aber auch
+
+                          kleinere Geb�udeansammlungen auf der Spielfl�che.
+
+Siegbedingungen Red       Min . 60% der Canopian Highlander zerst�ren oder
+
+Lancers                             zum R�ckzug gezwungen.
+
+Siegbedingungen           Min. 50% der eigenen Einheiten �ber die Red Lancers-
+
+Canopian Highlander Aufstellungskante bewegt. Oder 70% der Red Lancers
+
+                             zerst�rt oder zum R�ckzug gezwungen.
+
+Einheitenaufstellung      Die Einheiten der Canopian Highlander marschieren
+
+Canopian Highlanders         �ber deren Aufstellungskante ein. (d.h. stehen zu
+
+(Siehe dazu auch das      Beginn der Anfangsrunde 1 Zoll von der Kante entfernt
+
+Kartenlayout)                auf der Karte). D�rfen dabei aber entweder nur die
+
+                             linke oder die rechte H�lfte ihrer Aufstellungszone
+
+                                             verwenden.
+
+Einheitenaufstellung      50% der Einheiten (Gemessen am PV Wert) der Red
+
+Red Lancers               Lancers werden im Bereich +/- 5 Zoll um die Mittellinie
+
+                                                       25
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt          Version 1.1
+
+(Sieh dazu auch das                        aufgestellt (Aufstellungszone). Die anderen 50%
+Kartenlayout)                             kommen �ber die Red-Lancers-Aufstellungskante.
+                                         (d.h. stehen zu Beginn der Anfangsrunde, bis zu ein
+
+                                                Zoll von der Kante entfernt auf der Karte)
+
+Kartenlayout ,,Flankierung"                      Mittelkan
+                                                    t e
+
+                                         Min. 44 Zoll
+
+Min. 34 Zoll                             Red Lancers           Rechte H�lfte  Canopian Highlanders-Aufstellungskante
+          Red Lancers-Aufstellungskante     -Aufstellungszone
+                                                               Linke H�lfte
+
+                                         max. 5  max. 5
+                                         Zoll    Zoll
+
+                                                       26
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt                Version 1.1
+
+Mission: Nachschub zerst�ren 1
+
+ Hintergrundgeschichte:
+ Die Red Lancers konnten ihre Nachschubbasen halten und ihre Reserven landen.
+ Die Red Lancers greifen nun im Gegenzug die Nachschubwege der Canopian
+ Highlanders an. Die Canopian Highlander wurden von diesem Angriff �berrascht,
+ und eilen zu Ihren Nachschubbasen um diese zu Verteidigen.
+
+Dauer der Mission             Max. 8 Runden oder bis einer der Spieler seine
+Einsetzbare PV je Seite                    Siegbedingung erreicht hat.
+(ggf. Wert�nderung durch
+Kampagneninitiativwurf)                      250 PV
+Kampagneninitiative
+(1D6 Wurf des Spielers     W�rfel- Auswirkung
+der die vorherige Mission
+gewonnen hatte)            ergebnis
+
+Hinweise zur               1         Keine Auswirkungen
+Spielfl�chengestaltung
+(Siehe dazu auch das       2         +1 bei jedem Initiativwurf f�r
+Kartenlayout)
+                                     den Spieler der Red Lancers
+Siegbedingungen Red
+Lancers                              in den ersten drei Runden
+
+                           3         Keine Auswirkungen
+
+                           4         +1 bei jedem Initiativwurf f�r
+
+                                     den Spieler der Red Lancers
+
+                                     in den ersten 5 Runden
+
+                                     Runden
+
+                           5         Keine Auswirkungen
+
+                           6         Der Spieler der Red Lancers
+
+                                     darf +20 PV ins Feld f�hren
+
+                                     (d.h. 270 PV Gesamt)
+
+                                     Layouttyp: Landschaft
+
+                              Das Gefecht findet innerhalb einer landschaftlich
+
+                              gepr�gten Gegend statt. D.h. Wald, H�gel, freie
+
+                              Wiesen pr�gen die Spielfl�che. Es gibt nur wenige
+
+                                     kleine zus�tzliche Geb�ude.
+
+                              Der Spieler in der Rolle der Canopian Highlander
+
+                           platziert zus�tzlich 3 Geb�ude/Nachschubbasen auf
+
+                           dem Mittelteil der Karte (10 Zoll von der Mittelkante in
+
+                           Richtung der Canopian Highlander). Der min. Abstand
+
+                           zwischen zwei Nachschubbasen ist 6 Zoll. Die Orte der
+
+                              Nachschubbasen sind dem Gegner bekannt.
+
+                           Jede dieser Nachschubbasen hat einen Strukturwert
+
+                                             von 5.
+
+                              Siehe dazu die Missionssonderregel ,,Geb�ude
+
+                                             zerst�ren".
+
+                              Alle drei Nachschubbasen sind am Missionsende
+
+                              zerst�rt oder 70% der Canopian Highlanders sind
+
+                              zerst�rt oder zum R�ckzug gezwungen worden.
+
+                                                       27
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+Siegbedingungen       Min. eine Nachschubbasis am Ende der Mission nicht
+Canopian Highlander   zerst�rt, oder 70% der Red Lancers zerst�rt oder zum
+
+Einheitenaufstellung                        R�ckzug gezwungen.
+Canopian Highlanders   Die Einheiten der Canopian Highlander marschieren
+(Siehe dazu auch das
+Kartenlayout)            �ber deren Aufstellungskante ein. (d.h. stehen zu
+Einheitenaufstellung  Beginn der Runde 1 Zoll von der Kante entfernt auf der
+Red Lancers
+(Sieh dazu auch das                                   Karte).
+Kartenlayout)             Die Einheiten der Red Lancers marschieren �ber
+                        deren Aufstellungskante ein. (d.h. stehen zu Beginn
+                      der Runde 1 Zoll von der Kante entfernt auf der Karte).
+
+Kartenlayout ,,Nachschub zerst�ren 1"
+
+                      Min. 44 Zoll
+
+Min. 34 Zoll
+           Red Lancers- Aufstellungskante
+
+                                         Mittelkant
+                                            e
+
+                                                                                                                       Canopian Highlander- Aufstellungskante
+                                                       G
+                                                       B
+
+                                                 G
+                                                 B
+
+                                                    G
+                                                    B
+
+                                                                  max. 10
+                                                                  Zoll
+                    Nachschubbasen k�nnen frei gestellt werden
+                    (innerhalb der 10 Zoll-Zone von der Mittellinie in
+                    Richtung Canopian Highlander). Der min. Abstand
+                    zwischen zwei Nachschubbasen ist 6 Zoll.
+
+                                                       28
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt                 Version 1.1
+
+Mission: Gegenangriff 1
+
+ Hintergrundgeschichte:
+ Die Canopian Highlanders konnten ihre vorgeschobene Verteidigungslinie halten
+ und haben ihre Verteidigung organisiert. Um die Initiative zur�ckzugewinnen
+ starten die Canopian Highlander nun einen Gegenangriff um die Red Lancers in
+ die Defensive zu zwingen.
+
+Dauer der Mission             Max. 8 Runden oder bis einer der Spieler seine
+Einsetzbare PV je Seite                    Siegbedingung erreicht hat.
+(ggf. Wert�nderung durch
+Kampagneninitiativwurf)                      300 PV
+Kampagneninitiative
+(1D6 Wurf des Spielers     W�rfel- Auswirkung
+der die vorherige Mission
+gewonnen hatte)            ergebnis
+
+Hinweise zur               1         80 PV von den Red Lancers
+Spielfl�chengestaltung
+(Siehe dazu auch das                 Einheiten kommen erst in
+Kartenlayout)
+                                     Runde 3 auf dem
+
+                                     Schlachtfeld (Red-Lancers-
+
+                                     Aufstellungskante) an.
+
+                           2         +1 bei jedem Initiativwurf f�r
+
+                                     den Spieler der Canopian
+
+                                     Highlander in den ersten
+
+                                     beiden Runden
+
+                           3         Keine Auswirkungen
+
+                           4         +1 bei jedem Initiativwurf f�r
+
+                                     den Spieler der Canopian
+
+                                     Highlander in den ersten vier
+
+                                     Runden
+
+                           5         Keine Auswirkungen
+
+                           6         Der Spieler der Highlander
+
+                                     darf +20 PV ins Feld f�hren
+
+                                     (d.h. 270 PV Gesamt)
+
+                                     Layouttyp: Urbanes Gel�nde
+
+                           Das Gefecht findet innerhalb einer bewohnten Gegend
+
+                              statt. D.h. Wald, H�gel, freie Wiesen ink. einiger
+
+                                     Geb�ude pr�gen die Spielfl�che.
+
+Siegbedingungen Red          Min. 60% der Canopian Highlanders zerst�ren oder
+Lancers                                       zum R�ckzug gezwungen
+Siegbedingungen
+Canopian Highlander             Min . 70% der Red Lancers zerst�ren oder zum
+Einheitenaufstellung                             R�ckzug gezwungen.
+Canopian Highlanders
+(Siehe dazu auch das        Die Einheiten der Canopian Highlander marschieren
+Kartenlayout)                 �ber deren Aufstellungskante ein. (d.h. stehen zu
+
+                           Beginn der Runde 1 Zoll von der Kante entfernt auf der
+                                                           Karte).
+
+                                                       29
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt          Version 1.1
+
+Einheitenaufstellung     Die Einheiten der Red Lancers marschieren �ber
+Red Lancers             deren Aufstellungskante ein. (d.h. stehen zu Beginn
+(Sieh dazu auch das   der Runde 1 Zoll von der Kante entfernt auf der Karte).
+Kartenlayout)
+
+Kartenlayout ,,Gegenangriff 1"
+
+                                                 Min. 44 Zoll
+
+Min. 34 Zoll
+           Red Lancers- Aufstellungskante
+
+                                         Mittelkant
+                                            e
+
+                                                                                                                       Canopian Highlander- Aufstellungskante
+
+                                                       30
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+                                                       31
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt               Version 1.1
+
+Mission: Nachschub zerst�ren 2
+
+Hintergrundgeschichte:
+
+Die Red Lancers konnte die Verteidigungslinien der Canopian Highlanders
+
+durchbrechen und setzen ihren Vormarsch fort. Auf dem Weg durch eine Stadt
+
+werden verstreut ein paar Nachschublager der Canopian Highlander erkannt. Die
+
+Red Lancers lassen sich die Gelegenheit nicht entgehen und greifen diese Lager
+
+an.
+
+Dauer der Mission            Max. 8 Runden oder bis einer der Spieler seine
+
+                                    Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite
+
+(ggf. Wert�nderung durch            250 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative       W�rfel- Auswirkung
+
+(1D6 Wurf des Spielers    ergebnis
+
+der die vorherige Mission 1         Keine Auswirkungen
+
+gewonnen hatte)           2         +1 bei jedem Initiativwurf f�r
+
+                                    den Spieler der Red Lancers
+
+                                    in den ersten beiden Runden
+
+                          3         Keine Auswirkungen
+
+                          4         +1 bei jedem Initiativwurf f�r
+
+                                    den Spieler der Red Lancers
+
+                                    in den ersten vier Runden
+
+                          5         Keine Auswirkungen
+
+                          6         Der Spieler der Red Lancers
+
+                                    darf +20 PV ins Feld f�hren
+
+                                    (d.h. 270 PV Gesamt)
+
+Hinweise zur                        Layouttyp: Stadt
+
+Spielfl�chengestaltung Das Gefecht findet innerhalb einer Stadt statt. D.h.
+
+(Siehe dazu auch das         Viele Geb�ude und Stra�en. Wenig Wald.
+
+Kartenlayout)                Der Spieler in der Rolle der Canopian Highlander
+
+                          platziert zus�tzlich 3 Geb�ude/Nachschubbasen auf
+
+                          dem Mittelteil der Karte ( 15 Zoll von der Mittelkante in
+
+                             Richtung der Canopian Highlanders). Der mind.
+
+                          Abstand zwischen den Basen betr�gt 6 Zoll. Die Orte
+
+                             der Nachschubbasen sind dem Gegner bekannt.
+
+                          Jede dieser Nachschubbasen hat einen Strukturwert
+
+                                    von 5.
+
+                             Siehe dazu die Missionssonderregel ,,Geb�ude
+
+                                    zerst�ren".
+
+Siegbedingungen Red          Alle drei Nachschubbasen sind am Missionsende
+
+Lancers                      zerst�rt oder 70% der Canopian Highlanders sind
+
+                             zerst�rt oder zum R�ckzug gezwungen worden.
+
+Siegbedingungen           Min. eine Nachschubbasis am Ende der Mission nicht
+
+Canopian Highlander       zerst�rt, oder 70% der Red Lancers zerst�rt oder zum
+
+                                    R�ckzug gezwungen.
+
+Einheitenaufstellung      Die Einheiten der Canopian Highlander marschieren
+
+Canopian Highlanders         �ber deren Aufstellungskante ein. (d.h. stehen zu
+
+                                                       32
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+(Siehe dazu auch das  Beginn der Runde 1 Zoll von der Kante entfernt auf der
+Kartenlayout)                                         Karte).
+Einheitenaufstellung
+Red Lancers               Die Einheiten der Red Lancers marschieren �ber
+(Sieh dazu auch das     deren Aufstellungskante ein. (d.h. stehen zu Beginn
+Kartenlayout)         der Runde 1 Zoll von der Kante entfernt auf der Karte).
+
+Kartenlayout ,,Nachschub zerst�ren 2"
+
+                      Min. 44 Zoll
+
+Min. 34 Zoll                              G
+           Red Lancers- Aufstellungskante B
+
+                                         MittelkantG
+                                            eB
+
+                                                                                                                       Canopian Highlander- Aufstellungskante
+                                         G
+                                         B
+
+                                       max. 15
+                                       Zoll
+
+Nachschubbasen k�nnen frei gestellt werden
+(innerhalb der +10 Zoll-Zone von der Mittellinie in
+Richtung der Canopian Highlanders). Der mind.
+Abstand zwischen den Basen betr�gt 6 Zoll.
+
+                                                       33
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt                 Version 1.1
+
+Mission: Zangenangriff
+
+ Hintergrundgeschichte:
+ Die Canopian Highlanders konnten die Red Lancers umgehen. Sie bereiten einen
+ Hinterhalt vor um die Red Lancers in die Zange zu nehmen.
+
+Dauer der Mission             Max. 8 Runden oder bis einer der Spieler seine
+Einsetzbare PV je Seite                    Siegbedingung erreicht hat.
+(ggf. Wert�nderung durch
+Kampagneninitiativwurf)                      300 PV
+Kampagneninitiative
+(1D6 Wurf des Spielers     W�rfel- Auswirkung
+der die vorherige Mission
+gewonnen hatte)            ergebnis
+
+Hinweise zur               1         Keine Auswirkungen
+Spielfl�chengestaltung
+(Siehe dazu auch das       2         +1 bei jedem Initiativwurf f�r
+Kartenlayout)
+                                     den Spieler der Canopian
+
+                                     Highlander in den ersten
+
+                                     beiden Runden
+
+                           3         Keine Auswirkungen
+
+                           4         +1 bei jedem Initiativwurf f�r
+
+                                     den Spieler der Canopian
+
+                                     Highlander in den ersten vier
+
+                                     Runden
+
+                           5         Keine Auswirkungen
+
+                           6         Der Spieler der Highlander
+
+                                     darf +20 PV ins Feld f�hren
+
+                                     (d.h. 320 PV Gesamt)
+
+                                     Layouttyp: Urbanes Gel�nde
+
+                           Das Gefecht findet innerhalb einer bewohnten Gegend
+
+                              statt. D.h. Wald, H�gel, freie Wiesen ink. einiger
+
+                                     Geb�ude pr�gen die Spielfl�che.
+
+Siegbedingungen Red          Min. 80% der Canopian Highlanders zerst�ren oder
+Lancers                                       zum R�ckzug gezwungen
+Siegbedingungen
+Canopian Highlander            Min . 70% der Red Lancers zerst�ren oder zum
+Einheitenaufstellung                             R�ckzug gezwungen.
+Canopian Highlanders
+(Siehe dazu auch das        Die Einheiten der Canopian Highlander marschieren
+Kartenlayout)                 mit je 50% der Einheiten �ber die rechte und linke
+                             Kante der Canopian Highlander-Aufstellungskanten
+Einheitenaufstellung
+Red Lancers                 ein. Die Aufstellungskanten grenzen links und rechts
+(Sieh dazu auch das                     an die Kante der Red-Lancers an.
+Kartenlayout)
+                              Die Einheiten der Red Lancers marschieren �ber
+                             deren Aufstellungskante ein. (d.h. stehen zu Beginn
+                           der Runde 1 Zoll von der Kante entfernt auf der Karte).
+
+                                                       34
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt         Version 1.1
+
+Kartenlayout ,,Zangenangriff"
+
+                                                Min. 44 Zoll
+
+Canopian Highlander- Aufstellungskante
+
+Min. 34 Zoll
+           Red Lancers- Aufstellungskante
+
+                                         Mittelkant
+                                            e
+
+Canopian Highlander- Aufstellungskante
+
+                                                       35
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt                Version 1.1
+
+Mission: Geordneter R�ckzug 1
+
+Hintergrundgeschichte:
+
+Die Canopian Highlanders konnte die Red Lancers weitgehend aufhalten. Die Red
+
+Lancers erkennen die ausweglose Lage und ziehen sich zur�ck
+
+Dauer der Mission            Max. 8 Runden oder bis einer der Spieler seine
+
+                                    Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite
+
+(ggf. Wert�nderung durch            300 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative       W�rfel- Auswirkung
+
+(1D6 Wurf des Spielers    ergebnis
+
+der die vorherige Mission 1         Keine Auswirkungen
+
+gewonnen hatte)           2         +1 bei jedem Initiativwurf f�r
+
+                                    den Spieler der Red Lancer in
+
+                                    den ersten drei Runden
+
+                          3         Keine Auswirkungen
+
+                          4         +1 bei jedem Initiativwurf f�r
+
+                                    den Spieler der Red Lancer in
+
+                                    den ersten f�nf Runden
+
+                          5         Keine Auswirkungen
+
+                          6         Der Spieler der Red Lancer
+
+                                    darf +20 PV ins Feld f�hren
+
+                                    (d.h. 270 PV Gesamt)
+
+Hinweise zur                        Layouttyp: Urbanes Gel�nde
+
+Spielfl�chengestaltung Das Gefecht findet innerhalb einer bewohnten Gegend
+
+(Siehe dazu auch das         statt. D.h. Wald, H�gel, freie Wiesen ink. einiger
+
+Kartenlayout)                       Geb�ude pr�gen die Spielfl�che.
+
+Siegbedingungen Red         Min. 60% der Canopian Highlanders zerst�ren oder
+Lancers                         zum R�ckzug gezwungen. Oder min. 50% der
+                                Einheiten (Anzahl Mechs) �ber die Canopian
+Siegbedingungen                    Highlander- Aufstellungskante bewegen.
+Canopian Highlander            Min . 70% der Red Lancers zerst�ren oder zum
+Einheitenaufstellung                            R�ckzug gezwungen.
+Canopian Highlanders
+(Siehe dazu auch das       Die Einheiten der Canopian Highlander marschieren
+Kartenlayout)                �ber deren Aufstellungskante ein. (d.h. stehen zu
+Einheitenaufstellung
+Red Lancers               Beginn der Runde 1 Zoll von der Kante entfernt auf der
+(Sieh dazu auch das                                       Karte).
+Kartenlayout)
+                              Die Einheiten der Red Lancers marschieren �ber
+                            deren Aufstellungskante ein. (d.h. stehen zu Beginn
+                          der Runde 1 Zoll von der Kante entfernt auf der Karte).
+
+                                                       36
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt         Version 1.1
+
+Kartenlayout ,,Gegenangriff 1"
+
+                                                Min. 44 Zoll
+
+Min. 34 Zoll
+           Red Lancers- Aufstellungskante
+
+                                         Mittelkant
+                                            e
+
+                                                                                                                       Canopian Highlander- Aufstellungskante
+
+                                                       37
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+                                                       38
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt                   Version 1.1
+
+Mission: Orbitalabwurf
+
+Hintergrundgeschichte:
+
+Die Canopian Highlanders konnten die Red Lancers aufhalten und stark
+
+schw�chen. Sie starten einen letzten Gegenangriff um die Red Lancers endg�ltig
+
+vom Planeten zu vertreiben. Allerdings haben die Red Lancers mit einem
+
+�berraschenden Orbitalabwurf einen letzten Trumpf in den H�nden.
+
+Dauer der Mission          Max. 8 Runden oder bis einer der Spieler seine
+
+                                     Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite
+
+(ggf. Wert�nderung durch             350 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative        W�rfel-   Auswirkung
+
+(1D6 Wurf des Spielers     ergebnis
+
+der die vorherige Mission  1         Keine Auswirkungen
+
+gewonnen hatte)            2         +1 bei jedem Initiativwurf f�r den
+
+                                     Spieler der Canopian Highlander in
+
+                                     den ersten drei Runden
+
+                           3         Keine Auswirkungen
+
+                           4         +1 bei jedem Initiativwurf f�r den
+
+                                     Spieler der Canopian Highlander in
+
+                                     den ersten f�nf Runden
+
+                           5         Keine Auswirkungen
+
+                           6         Der Spieler der Highlander darf +20
+
+                                     PV ins Feld f�hren (d.h. 270 PV
+
+                                                       Gesamt)
+
+Hinweise zur                         Layouttyp: Urbanes Gel�nde
+
+Spielfl�chengestaltung Das Gefecht findet innerhalb einer bewohnten Gegend
+
+(Siehe dazu auch das       statt. D.h. Wald, H�gel, freie Wiesen ink. einiger
+
+Kartenlayout)                 Geb�ude pr�gen die Spielfl�che.
+
+Siegbedingungen Red          Min. 80% der Canopian Highlanders zerst�ren oder
+Lancers                                       zum R�ckzug gezwungen
+Siegbedingungen
+Canopian Highlander            Min . 100% der Red Lancers zerst�ren oder zum
+Einheitenaufstellung                             R�ckzug gezwungen.
+Canopian Highlanders
+(Siehe dazu auch das        Die Einheiten der Canopian Highlander marschieren
+Kartenlayout)                 �ber deren Aufstellungskante ein. (d.h. stehen zu
+Einheitenaufstellung
+Red Lancers                Beginn der Runde 1 Zoll von der Kante entfernt auf der
+(Sieh dazu auch das                                        Karte).
+Kartenlayout)
+                                Die Einheiten der Red Lancers (abz�glich der 3
+                                Battlemechs Reserve) marschieren �ber deren
+                              Aufstellungskante ein. (d.h. stehen zu Beginn der
+                             Runde 1 Zoll von der Kante entfernt auf der Karte).
+                           Die drei Battlemechs (unabh�ngig von ihrem PV Wert)
+                               der Reserve werden zu Beginn der 3 Runde per
+                             Orbitalabwurf auf der Karte platziert. Siehe dazu die
+
+                                       Missionssonderregel ,,Orbitalabwurf".
+
+                                                       39
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt         Version 1.1
+
+Kartenlayout ,,Orbitalabwurf"
+
+                                                Min. 44 Zoll
+
+Min. 34 Zoll
+           Red Lancers- Aufstellungskante
+
+                                         Mittelkant
+                                            e
+
+                                                                                                                       Canopian Highlander- Aufstellungskante
+
+                                                       40
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt               Version 1.1
+
+Mission: Vernichtung 1
+
+Hintergrundgeschichte:
+
+Die Red Lancers konnten den Nachschub der Canopian Highlander zerst�ren und
+
+startet einen letzten Angriff um die Canopian Highlanders endg�ltig zu eliminieren
+
+und den Planeten zu erobern.
+
+Dauer der Mission             Max. 8 Runden oder bis einer der Spieler seine
+
+                                       Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite
+
+(ggf. Wert�nderung durch                350 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative           W�rfel-   Auswirkung
+
+(1D6 Wurf des Spielers        ergebnis
+
+der die vorherige Mission     1         Keine Auswirkungen.
+
+gewonnen hatte)               2         +1 bei jedem Initiativwurf f�r den
+
+                                        Spieler der Red Lancers in den
+
+                                        ersten drei Runden
+
+                              3         Keine Auswirkungen
+
+                              4         +1 bei jedem Initiativwurf f�r den
+
+                                        Spieler der Red Lancers in den
+
+                                        ersten f�nf Runden
+
+                              5         Keine Auswirkungen
+
+                              6         Der Spieler der Red Lancers darf
+
+                                        +40 PV ins Feld f�hren (d.h. 270
+
+                                        PV Gesamt)
+
+Hinweise zur                            Layouttyp: Stadt
+
+Spielfl�chengestaltung Das Gefecht findet innerhalb einer Stadt statt. D.h.
+
+(Siehe dazu auch das          Viele Geb�ude und Stra�en. Wenig Wald.
+
+Kartenlayout)
+
+Siegbedingungen Red Min. 100% der Canopian Highlanders zerst�ren oder
+
+Lancers                                 zum R�ckzug gezwungen
+
+Siegbedingungen               Min . 80% der Red Lancers zerst�ren oder zum
+
+Canopian Highlander        R�ckzug gezwungen oder am Ende der Mission noch
+
+                                 min. eine funktionst�chtige Einheit.
+
+Einheitenaufstellung       Die Einheiten der Canopian Highlander marschieren
+
+Canopian Highlanders          �ber deren Aufstellungskante ein. (d.h. stehen zu
+
+(Siehe dazu auch das       Beginn der Runde 1 Zoll von der Kante entfernt auf der
+
+Kartenlayout)                           Karte).
+
+Einheitenaufstellung          Die Einheiten der Red Lancers marschieren �ber
+
+Red Lancers                   deren Aufstellungskante ein. (d.h. stehen zu Beginn
+
+(Sieh dazu auch das        der Runde 1 Zoll von der Kante entfernt auf der Karte).
+
+Kartenlayout)
+
+                                                       41
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt         Version 1.1
+
+Kartenlayout ,,Vernichtung 1"
+
+                                                Min. 44 Zoll
+
+Min. 34 Zoll
+           Red Lancers- Aufstellungskante
+
+                                         Mittelkant
+                                            e
+
+                                                                                                                       Canopian Highlander- Aufstellungskante
+
+                                                       42
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt                 Version 1.1
+
+Mission: Hold the line 2
+
+Hintergrundgeschichte:
+
+Die Canopian Highlanders konnte erfolgreich einen Gegenangriff absolvieren und
+
+wollen nun die letzte Verteidigungslinie der Red Lancers durchbrechen um diese
+
+zum R�ckzug zu zwingen.
+
+Dauer der Mission          Max. 8 Runden oder bis einer der Spieler seine
+
+                                    Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite
+
+(ggf. Wert�nderung durch             350 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative        W�rfel-   Auswirkung
+
+(1D6 Wurf des Spielers     ergebnis
+
+der die vorherige Mission  1         Keine Auswirkungen
+
+gewonnen hatte)            2         +1 bei jedem Initiativwurf f�r den
+
+                                     Spieler der Canopian Highlanders
+
+                                     in den ersten beiden Runden
+
+                           3         Keine Auswirkungen
+
+                           4         +1 bei jedem Initiativwurf f�r den
+
+                                     Spieler der Canopian Highlanders
+
+                                     in den ersten vier Runden
+
+                           5         Keine Auswirkungen
+
+                           6         Der Spieler der Canopian
+
+                                     Highlanders darf +30 PV ins Feld
+
+                                     f�hren (d.h. 370 PV Gesamt)
+
+Hinweise zur                         Layouttyp: Landschaft
+
+Spielfl�chengestaltung     Das Gefecht findet innerhalb einer landschaftlich
+
+(Siehe dazu auch das       gepr�gten Gegend statt. D.h. Wald, H�gel, freie
+
+Kartenlayout)              Wiesen pr�gen die Spielfl�che. Es gibt aber auch
+
+                           kleinere Geb�udeansammlungen auf der Spielfl�che.
+
+Siegbedingungen Red        Min. 50% der Canopian Highlanders (gemessen am
+
+Lancers                    PV Wert) zerst�rt oder zum R�ckzug gezwungen.
+
+Siegbedingungen            Min. 30% der eigenen Einheiten (gemessen am PV
+
+Canopian Highlander Wert) �ber die Red Lancers-Aufstellungskante bewegt.
+
+Einheitenaufstellung       Die Einheiten der Canopian Highlander marschieren
+
+Canopian Highlanders       �ber deren Aufstellungskante ein. (d.h. stehen zu
+
+(Siehe dazu auch das       Beginn der Runde 1 Zoll von der Kante entfernt auf der
+
+Kartenlayout)                        Karte).
+
+Einheitenaufstellung       Die Einheiten der Red Lancers werden im Bereich +/-
+
+Red Lancers                   5 Zoll um die Mittellinie aufgestellt.
+
+(Sieh dazu auch das
+
+Kartenlayout)
+
+                                                       43
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt                     Version 1.1
+
+Kartenlayout ,,Hold the line 1"                                Mittelkan
+                                                                  t e
+                                                   Min. 44 Zoll
+
+Min. 34 Zoll                             Red Lancers-                     Canopian Highlanderskante
+          Red Lancers-Aufstellungskante     Aufstellungszone
+
+                                         max. 5                max. 5
+                                                               Zoll
+                                         Zoll
+
+                                                       44
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt                    Version 1.1
+
+Mission: Verst�rkung
+
+Hintergrundgeschichte:
+
+Der Gegenangriff des Canopian Highlanders konnte durch die Red Lancers
+
+zur�ckgeschlagen werden. Die Red Lancers starten nun einen letzten Angriff um
+
+die Canopian Highlanders zu eliminieren. Der Angriff ist jedoch etwas �berhastet
+
+und die Einheiten der Red Lancers sind auseinandergezogen und k�nnen das
+
+Gefechtsfeld nicht gleichzeitig erreichen.
+
+Dauer der Mission            Max. 8 Runden oder bis einer der Spieler seine
+
+                                            Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite
+
+(ggf. Wert�nderung durch                     350 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative       W�rfel- Auswirkung
+
+(1D6 Wurf des Spielers    ergebnis
+
+der die vorherige Mission 1         Keine Auswirkungen.
+
+gewonnen hatte)           2         +1 bei jedem Initiativwurf f�r den
+
+                                    Spieler der Red Lancers in den
+
+                                    ersten zwei Runden
+
+                          3         Keine Auswirkungen
+
+                          4         +1 bei jedem Initiativwurf f�r den
+
+                                    Spieler der Red Lancers in den
+
+                                    ersten vier Runden
+
+                          5         Keine Auswirkungen
+
+                          6         Der Spieler der Red Lancers darf
+
+                                    +30 PV ins Feld f�hren (d.h. 380 PV
+
+                                    Gesamt)
+
+Hinweise zur                                Layouttyp: Stadt
+
+Spielfl�chengestaltung Das Gefecht findet innerhalb einer Stadt statt. D.h.
+
+(Siehe dazu auch das         Viele Geb�ude und Stra�en. Wenig Wald.
+
+Kartenlayout)
+
+Siegbedingungen Red Min. 100% der Canopian Highlanders zerst�ren oder
+
+Lancers                                     zum R�ckzug gezwungen
+
+Siegbedingungen              Min . 80% der Red Lancers zerst�ren oder zum
+
+Canopian Highlander       R�ckzug gezwungen oder am Ende der Mission noch
+
+                             min. eine funktionst�chtige Einheit.
+
+Einheitenaufstellung      Die Einheiten der Canopian Highlander marschieren
+
+Canopian Highlanders         �ber deren Aufstellungskante ein. (d.h. stehen zu
+
+(Siehe dazu auch das      Beginn der Runde 1 Zoll von der Kante entfernt auf der
+
+Kartenlayout)                                Karte).
+
+Einheitenaufstellung         Die Einheiten der Red Lancers marschieren �ber
+
+Red Lancers               deren Aufstellungskante ein. (d.h. stehen zu Beginn
+
+(Sieh dazu auch das       der Runde 1 Zoll von der Kante entfernt auf der Karte).
+
+Kartenlayout)                200 PV der Einheiten betreten in Runde 1 die
+
+                             Spielfl�che. Die Restlichen Einheiten treffen als
+
+                             Verst�rkung ein. Verst�rkungswert = 15.
+
+                          Siehe dazu die Missionssonderregel ,,Verst�rkung".
+
+                                                       45
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt         Version 1.1
+
+Kartenlayout ,,Verst�rkung"
+
+                                                Min. 44 Zoll
+
+Min. 34 Zoll
+           Red Lancers- Aufstellungskante
+
+                                         Mittelkant
+                                            e
+
+                                                                                                                       Canopian Highlander- Aufstellungskante
+
+                                                       46
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt             Version 1.1
+
+Mission: Anschlag
+
+Hintergrundgeschichte:
+
+Die Red Lancers konnte den Nachschub der Canopian Highlanders nicht zerst�ren
+
+und ist in die Defensive geraten. Die Red Lancers erkennt die ausweglose Lage
+
+und zieht sich zur�ck. Um sich Zeit f�r den R�ckzug zu erk�mpfen entsenden Sie
+
+eine Streitmacht um den Kommandeur der Canopian Highlander auszuschalten.
+
+Dauer der Mission          Max. 8 Runden oder bis einer der Spieler seine
+
+                                     Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite
+
+(ggf. Wert�nderung durch             150 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative        W�rfel-   Auswirkung
+
+(1D6 Wurf des Spielers     ergebnis
+
+der die vorherige Mission  1         Der Spieler der Canopian
+
+gewonnen hatte)                      Highlander darf +20 PV ins Feld
+
+                                     f�hren (d.h. 170 PV Gesamt)
+
+                           2         +1 bei jedem Initiativwurf f�r den
+
+                                     Spieler der Canopian Highlander in
+
+                                     den ersten vier Runden
+
+                           3         Keine Auswirkungen
+
+                           4         +1 bei jedem Initiativwurf f�r den
+
+                                     Spieler der Canopian Highlander in
+
+                                     jeder Runde
+
+                           5         Keine Auswirkungen
+
+                           6         Der Spieler der Canopian
+
+                                     Highlander darf +20 PV ins Feld
+
+                                     f�hren (d.h. 170 PV Gesamt)
+
+Hinweise zur                         Layouttyp: Stadt
+
+Spielfl�chengestaltung Das Gefecht findet innerhalb einer Stadt statt. D.h.
+
+(Siehe dazu auch das       Viele Geb�ude und Stra�en. Wenig Wald.
+
+Kartenlayout)
+
+Siegbedingungen Red        Battlemech des Kommandeurs der Canopian
+
+Lancers                              Highlander ist zerst�rt.
+
+                           Der Spieler der Canopian Highlanders gibt vor der
+
+                           ersten Runde bekannt in welchem der eingesetzten
+
+                           Battlemechs bzw. Einheit sich der Kommandeur
+
+                                     befindet.
+
+                           Siehe dazu die Missionssonderregel ,,Anschlag".
+
+Siegbedingungen            Min . 50% der Red Lancers zerst�ren oder zum
+
+Canopian Highlander        R�ckzug gezwungen. Oder am Ende der Mission ist
+
+                           die Einheit mit dem Kommandeur noch nicht zerst�rt.
+
+Einheitenaufstellung       Die Einheiten der Canopian Highlander marschieren
+
+Canopian Highlanders       �ber deren Aufstellungskante ein. (d.h. stehen zu
+
+(Siehe dazu auch das       Beginn der Runde 1 Zoll von der Kante entfernt auf der
+
+Kartenlayout)                        Karte).
+
+                                                       47
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+Einheitenaufstellung     Die Einheiten der Red Lancers marschieren �ber
+Red Lancers             deren Aufstellungskante ein. (d.h. stehen zu Beginn
+(Sieh dazu auch das   der Runde 1 Zoll von der Kante entfernt auf der Karte).
+Kartenlayout)
+
+Kartenlayout ,,Anschlag"
+
+                          Min. 44 Zoll
+
+Min. 34 Zoll
+           Red Lancers- Aufstellungskante
+
+                                         Mittelkant
+                                            e
+
+                                                                                                                       Canopian Highlander- Aufstellungskante
+
+                                                       48
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt                Version 1.1
+
+Mission: Vernichtung 2
+
+Hintergrundgeschichte:
+
+Die Red Lancers konnten den Nachschub der Canopian Highlander zerst�ren und
+
+startet einen letzten Angriff um die Canopian Highlanders endg�ltig zu eliminieren
+
+und den Planeten zu erobern.
+
+Dauer der Mission             Max. 8 Runden oder bis einer der Spieler seine
+
+                                        Siegbedingung erreicht hat.
+
+Einsetzbare PV je Seite
+
+(ggf. Wert�nderung durch                350 PV
+
+Kampagneninitiativwurf)
+
+Kampagneninitiative           W�rfel-   Auswirkung
+
+(1D6 Wurf des Spielers        ergebnis
+
+der die vorherige Mission     1         Keine Auswirkungen.
+
+gewonnen hatte)               2         +1 bei jedem Initiativwurf f�r den
+
+                                        Spieler der Red Lancers in den
+
+                                        ersten zwei Runden
+
+                              3         Keine Auswirkungen
+
+                              4         +1 bei jedem Initiativwurf f�r den
+
+                                        Spieler der Red Lancers in den
+
+                                        ersten drei Runden
+
+                              5         Keine Auswirkungen
+
+                              6         Der Spieler der Red Lancers darf
+
+                                        +30 PV ins Feld f�hren (d.h. 380
+
+                                        PV Gesamt)
+
+Hinweise zur                            Layouttyp: Stadt
+
+Spielfl�chengestaltung Das Gefecht findet innerhalb einer Stadt statt. D.h.
+
+(Siehe dazu auch das          Viele Geb�ude und Stra�en. Wenig Wald.
+
+Kartenlayout)
+
+Siegbedingungen Red Min. 100% der Canopian Highlanders zerst�ren oder
+
+Lancers                                 zum R�ckzug gezwungen
+
+Siegbedingungen               Min . 80% der Red Lancers zerst�ren oder zum
+
+Canopian Highlander        R�ckzug gezwungen oder am Ende der Mission noch
+
+                                 min. eine funktionst�chtige Einheit.
+
+Einheitenaufstellung       Die Einheiten der Canopian Highlander marschieren
+
+Canopian Highlanders          �ber deren Aufstellungskante ein. (d.h. stehen zu
+
+(Siehe dazu auch das       Beginn der Runde 1 Zoll von der Kante entfernt auf der
+
+Kartenlayout)                           Karte).
+
+Einheitenaufstellung          Die Einheiten der Red Lancers marschieren �ber
+
+Red Lancers                   deren Aufstellungskante ein. (d.h. stehen zu Beginn
+
+(Sieh dazu auch das        der Runde 1 Zoll von der Kante entfernt auf der Karte).
+
+Kartenlayout)
+
+                                                       49
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt         Version 1.1
+
+Kartenlayout ,,Vernichtung 2"
+
+                                                Min. 44 Zoll
+
+Min. 34 Zoll
+           Red Lancers- Aufstellungskante
+
+                                         Mittelkant
+                                            e
+
+                                                                                                                       Canopian Highlander- Aufstellungskante
+
+                                                       50
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+7. Stichwortverzeichnis und Bildquellen
+
+PV: Point Value. St�rke der eingesetzten Einheit. Steht links oben auf dem Sheet der
+Einheit-
+
+CM: Regelbuch BattleTech Alpha Strike: Commander`s Edition
+n/a: Steht f�r not available (nicht verf�gbar)
+1D6: Gew�rfelt wird mit einem W�rfel der sechs Seiten hat (1 bis 6)
+2D6: Gew�rfelt wird mit zwei W�rfel, von denen jeder sechs Seiten hat (1 bis 6)
+
+Bildquellen
+Mit Hilfe von k�nstlicher Intelligenz generierte Bilder und eigene Aufnahmen. (Bilder
+ohne Beschriftung)
+Weitere Bilder wurden durch die Strategiespielefreunde Bad Emstal e.V. und den
+Discordnutzer Xinthius bereitgestellt.
+
+8. Impressum
+
+S�ren Spieckermann
+Stauferstrasse 26
+74523 Schw�bisch Hall
+E-Mail: soeren.spieckermann@web.de
+
+                                                       51
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+9. Anhang: Layouttypen
+
+Layouttyp Stadt
+
+                             Abbildung 3: Stadt Bildquelle: Strategiespielefreunde Bad Emstal e.V.
+
+                                                       52
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+                             Abbildung 4: Stadt Bildquelle: Strategiespielefreunde Bad Emstal e.V.
+
+                                                       53
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+Layouttyp Landschaft
+
+                        Abbildung 5: Landschaft: Bildquelle: Strategiespielefreunde Bad Emstal e.V.
+
+                                                       54
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+                        Abbildung 6: Landschaft: Bildquelle: Strategiespielefreunde Bad Emstal e.V.
+
+                                                       55
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+Layouttyp Urbanes Gel�nde
+
+                    Abbildung 7: Urbanes Gel�nde: Bildquelle: Strategiespielefreunde Bad Emstal e.V.
+
+                                                       56
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.
+
+
+Die Schlacht um Brixtania - Kampagnenheft, Fanprodukt  Version 1.1
+
+                                         Abbildung 8: Urbanes Gel�nde: Bildquelle: Xinthius
+
+                                                       57
+
+                                   Inoffizielles Fanprodukt von S�ren Spieckermann
+Alle Rechte an Battletech sowie aller damit verbundenen Begriffe liegen bei The Topps Company, Inc.

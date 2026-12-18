@@ -3969,3 +3969,3662 @@ Anmerkungen zu Clan:
 
 --------------------------------------------------------------------------------------------
 
+## Old BattleTech: BattleTech Szenarien (scenario downloads)
+
+- Local file: `pages/oldbattletech/oldbattletech_artikel_150_index_20261218.html`
+- Source: https://oldbattletech.de/artikel.php?id=150
+- Live fetch: 20261218 UTC
+
+Old BattleTech
+Start
+Kernspeicher
+Spiel
+Downloads
+Links
+Pfad:
+[ Home ]
+>> [ Downloads ]
+>> [ BattleTech Szenarien ]
+BattleTech Szenarien
+11.04.2015
+Hier findet ihr Szenarien, die das BattleTech-Spiel etwas abwechslungsreicher gestalten.
+Hinweis: Szenariomaker (1.3 MB)
+Das ist ein ziemliches geiles Programm von Carsten "Dunkelskorpion" Masche mit dessen Hilfe man ganz leicht Szenarios basteln kann. Das Programm beschäftigt sich momentan nur mit 3060er Innere Sphäre, aber Carsten meinte, das er es noch ergänzen wird. Die Datei ist beim Download 1,3 MB groß.
+Download: The Battle of Monte Diablo |
+Die Beschreibung sowie alle Record Sheets zum Kampf zwischen Steiner und Davion um den Monte Diablo. Dieses Szenario wurde weltweit am 2.3. gespielt und beeinflusst die Hintergrundgeschichte des BattleTech - Universums. Dank dem Roten Baron sind nun auch die Munitionsvorgaben sowie alle Heavy Metal Sheets dabei.
+PDFs und Heavy Metal Files mit ZIP gepackt.
+|
+Download: Okinawa.zip |
+Ein MechWarrior-Szenario vom Nordcon 2004 von Henning Schramm
+|
+Download: Boese.zip |
+"Böse Überraschung" - Clan-Raum, Huntress, 3060. Während der Invasion des Heimatplaneten der Nebelparder stoßen die "Ritter der Inneren Sphäre" erstmals auf einem neuen Gegner: ProtoMechs. BattleTech-Szenario der Regelstufe 2.
+Quelle : Alte BattleTech Homepage von Fanpro
+|
+Download: Bttag3025.zip |
+IS 3029 Steiner (schw. MechKompanie) vs. Kurita (mittelschwere MechKompanie); BTTag Hannover 01
+Quelle : Michael Brockhaus
+|
+Download: BttagClan.zip |
+Clan Stahlvipern (2nd Linebinärstern und ein Frontlinestern) vs. Jadefalken (1x Frontlinetrinärstern); BTTag Hannover 01
+Quelle : Michael Brockhaus
+|
+Download: Citech1.zip |
+Vereinigtes Commonwealth, BlackEarth, 3050. Angriff einer IS-Mechlanze aus dem Hinterhalt auf zwei Clan- Maschinen.
+Quelle : Alte BattleTech Homepage von Fanpro
+|
+Download: Citech2.zip |
+Vereinigtes Commonwealth, BlackEarth, 3050. Angriff eines gemischten IS-Verbandes (BattleMechs, Fahrzeuge, Infanterie) auf drei Clan-OmniMechs in einer Siedlung.
+Quelle : Alte BattleTech Homepage von Fanpro
+|
+Download: Citech3.zip |
+Vereinigtes Commonwealth, BlackEarth, 3050. Kurzer Luftkampf zwischen Jägern der IS und Clans.
+Quelle : Alte BattleTech Homepage von Fanpro
+|
+Download: ComgvsWob.zip |
+ComGuards (1x Kompanie Mechs) vs. Word of Blake (1x Kompanie Mechs); ConLeonis 02
+Quelle : Michael Brockhaus
+|
+Download: Gesetzdk.zip |
+"Das Gesetz des Krieges" - Nebelparder-Besatzungszone, Jeronimo, 3059. Die Beseitung des letzten Widerstandes der Nebelparder auf der Welt Jeronimo durch die Kell Hounds und 1. Wolfslegion. Riesiges BattleTech-Szenario der Regelstufe 2 mit 40 Kampfeinheiten auf sechs Spielplänen.
+Quelle : Alte BattleTech Homepage von Fanpro
+|
+Download: Gipfelst.zip |
+"Gipfelstürmer" - Nebelparder-Besatzungszone, Schuyler, 3059. Victor Steiner-Davion nimmt es persönlich mit einem Stern OmniMechs der Clans auf. BattleTech-Szenario der Regelstufe 2.
+Quelle : Alte BattleTech Homepage von Fanpro
+|
+Download: Goetwind.zip |
+"Göttlicher Wind" - Draconis-Kombinat, McAlister, 3059. Ein gemischter Verband aus Mechs und Elementaren der Nebelparder führt eine Überfall auf Nachschubbasen der SBVS durch. BattleTech-Szenario der Regelstufe 2.
+Quelle : Alte BattleTech Homepage von Fanpro
+|
+Download: Hspielt31er.zip |
+IS 3031, Davion (1x BattleMech Kompanie) vs. Liao (1x BattleMech Kompanie); Hannover Spielt! 01
+Quelle : Michael Brockhaus
+|
+Download: Hspielt60er.zip |
+IS vs. Clan, Operation Bulldog (Hannover Spielt! 01)
+Quelle : Michael Brockhaus
+|
+Download: Killian.zip |
+Vereinigtes Commonwealth, Marlette, 3044. Angriff zweier Mechlanzen auf die von Mechs, Panzern, Infanterie und Artillerie verteidigte Killian-Hügelkette.
+Quelle : Alte BattleTech Homepage von Fanpro
+|
+Download: KurvsGb.zip |
+Clan Ghost Bear vs. Kurita (ConLeonis 02)
+Quelle : Michael Brockhaus
+|
+Download: Loewen.zip |
+Konföderation Capella, Liao, 3028. Vier Davion-Mechs verfolgen zwei Liao-Maschinen und geraten unversehens in einen tödlichen Hinterhalt. BattleTech-Szenario der Regelstufe 1 - dieses Szenario kann mit dem Material aus der BATTLETECH-Grundbox gespielt werden.
+Quelle : Alte BattleTech Homepage von Fanpro
+|
+Download: Sandhrst.zip |
+Terra 3058. Die Schlacht um die Königliche Militärakademie von Sandhurst (Hauptquartier der ComGuards). Zwei Mechlanzen ComStars liefern einer einzelnen Blakes Wort-Mechlanze ein verzweifeltes Rückzugsgefecht.
+Quelle : Alte BattleTech Homepage von Fanpro
+|
+Download: Selbstju.zip |
+Nebelparder-Besatzungszone, Asgard, 3059. Im Rahmen von Operation Bulldogge wird ein flüchtender TrinärStern des Clans Nebelparder von je einer VCS- und VSDK-Kompanie des neuen Sternenbundes gestellt.
+Quelle : Alte BattleTech Homepage von Fanpro
+|
+Download: Capture the Flag |
+Dieses ist ein Szenario wie man es von vielen Ego Shootern kennt. In dem speziellen Fall findet Ihr die Regeln für eine entsprechend witzige Umsetzung auf unser bekanntes BattleTech. Vielen Dank dafür an Patrick Leiske. (gezippt; Word Datei; 7 KB)
+|
+Kommentare
+Bisher noch keine Kommentare.
+|
+Kommentar abgeben |
+Name: |
+|
+Text: |
+|
+|
+|
+Erstversion vom 11.04.2015. Letzte Aktualisierung am 03.04.2023.
+[ nach oben ]
+Die neuesten Artikel:
+16.03.25 - Zum Chapterfight herausgefordert
+09.03.25 - Wotan Heavy Tank
+09.03.25 - Snake-Eye SE-110
+08.03.25 - Nukem NUK-E
+08.03.25 - Catapult CPLT-K2
+Die letzten News:
+15.11.23 - Team Trueborn beendet
+03.04.23 - Umbau vollzogen
+19.11.22 - Aktueller Stand und kommende Planung
+28.05.19 - Aktualisierung der Scripte
+Die aktuellsten Kommentare:
+16.07.26 - Mike
+15.06.26 - Ralf Ley
+04.06.26 - Frank
+03.06.26 - Coki
+© 2005 - 2023 Old BattleTech - Impressum
+Webmaster: Markus Kerlin
+
+## Old BattleTech: Mechkonstruktionswettbewerb 2007 (FanMechs)
+
+- Local file: `pages/oldbattletech/oldbattletech_artikel_116_index_20261218.html`
+- Source: https://oldbattletech.de/artikel.php?id=116
+- Live fetch: 20261218 UTC
+
+Old BattleTech
+Start
+Kernspeicher
+Spiel
+Downloads
+Links
+Pfad:
+[ Home ]
+>> [ Spiel ]
+>> [ Hardware ]
+>> [ Mechkonstruktionswettbewerb 2007 ]
+Mechkonstruktionswettbewerb 2007
+06.07.2014
+Sieger: TRS-1 Tauros von Michael Arnemann
+[ Das Ergebnis ]
+2002 führten wir erstmalig einen Konstruktionswettbewerb durch. Der GewinnerMech Nightwatch NTW-1X von Henning Schramm wurde nicht nur prämiert, sondern sogar in kleiner Auflage produziert.
+Anlässlich des zehnjährigen Jubiläum der MechForce Germany e.V. wiederholen wir 2007 den Wettbewerb.
+Inhaltsverzeichnis:
+Wettbewerb-Regeln
+Preise
+Abstimmung
+Ergebnis
+Wettbewerb-Regeln
+Alle Mitglieder und Freunde der Mechforce Germany e.V. sind aufgerufen, ihre Konstruktionen einzuschicken. Alle haben dann die Möglichkeit aus diesen Chassis ihren Favoriten auszuwählen.
+Folgende Regeln gelten für die Einsendung:
+1. Die Vorgaben müssen erfüllt werden.
+2. Der Einsendetermin muss eingehalten werden: 30. September 2007
+3. Die Rechte für die Entwicklung gehen auf die Mechforce Germany e.V. über.
+Weitere Fragen könnt ihr an mich schicken: Gerd Röling, Maschwiesen 5, 31275 Lehrte oder besser per Email: groeling@mechforce.de
+Hintergrund:
+Der Sternenbund wird erweitert! Im Jahre 3064 treten ComStar, Blacks Word und das Taurus Konkordat zur Probe in die Allianz ein. Während die militärische Ausstattung der Truppen von ComStar und von Blakes Word auf dem neuesten Stand sind, befinden sich die Verteidigungstruppen des Konkordats etwa 20 Jahre im Rückstand.
+Zwar besitzen die Taurier viele Battlemechs und solide Panzer, dennoch fehlen moderne schlagkräftige Chassis, um der Gefahr durch die Clans wirklich entgegen zu treten zu können. Die Taurier gelten auch als Wackelkandidat in Bezug auf ihre Mitgliedschaft, da sie ihre lange Feindschaft gegen die Vereinigten Sonnen erst überwinden müssen.
+Daher soll das taurische Heer ein neues schlagkräftiges Chassis bekommen, das kein Regiment in der Inneren Sphäre bisher besitzt und das auch in einer Kampf-Lanze gut mithalten kann. Das Chassis soll gute Dienste in der Verteidigung der Heimatbasen leisten und auch gegen die anrückenden Clanmaschinen eine gute Figur machen können. So soll das Konkordat für immer im Sternenbund verbleiben.
+Konstruktionsvorgaben:
+1. Eigenständig entwickeltes Chassis
+2. Tech Level 2 (3067er Tech-Schiene)
+3. Mit Bild, Zeichnung oder detaillierter Beschreibung
+Preise
+Das Mechdesign, welches zum Sieger des Wettbewerbs erkoren und gewählt wird, wird in realer Form produziert und ist somit dann als Spielfigur erhältlich. MechForce Mitglieder erhalten voraussichtlich die Figur ohne weitere Kosten.
+Aufgrund der geringen Teilnehmeranzahl wird es wohl für jeden ein Dankeschön seitens der MechForce geben. Gerd als Organisator versucht diesen Punkt aber in nächster Zeit noch zu klären.
+Abstimmung
+Nach dem der Einsendetermin vorbei ist, stehen jetzt vier Designs zur Abstimmung.
+An dieser Stelle darf man die Designs abstimmen. Hast Du dich für den Mech deiner Wahl entschieden, einfach rechts in der Zeile einen Punkt setzen und unten auf den "Abstimmen"-Button klicken.
+Nach welchen Kriterien du abstimmst bleibt völlig dir überlassen.
+Abstimmen ist nur bis 31.10.2007 möglich. Dieses gilt ebenfalls für die Extra-Abstimmung im Forum.
+LED-9T Leonidas von Sven Fuhrke
+Technical Readout
+Record Sheet: ( PDF ); ( hmp )
+Zeichnung des Mechs
+Taurus TAU 1-A von Robert Sarafin
+Technical Readout
+Record Sheet: ( hmp )
+Bild des Mechs
+Tauros TRS-1 von Michael Arnemann
+Technical Readout
+Record Sheet: ( PDF ); ( hmp )
+Zeichnung des Mechs
+Bv-Berechnung des Mechs
+Commodore CDR-X1 von Johannes Heidler
+Technical Readout
+Record Sheet: ( hmp )
+Zeichnung des Mechs
+Ergebnis
+Auf der Phönix Convention Anfang November wurde das Ergebnis des Wettbewerbs bekannt gegeben.
+Die Abstimmungergebnisse:
+TRS-1 Tauros von Michael Arnemann mit 78 gültigen Stimmen
+LED-9T Leonidas von Sven Fuhrke mit 57 gültigen Stimmen
+CDR-X1 Commodore von Johannes Heidler mit 35 gültigen Stimmen
+TAU 1-A Taurus von Robert Sarafin mit 19 gültigen Stimmen
+(5 ungültige Stimmen)
+Das heißt, dass Michael Arnemann mit seinem vierbeinigen Modell die Herzen der Mechwarrior getroffen hat und diesen Wettbewerb gewonnen hat.
+Eine Siegerurkunde und einen Amazon-Gutschein gab es hierfür.
+Auch für die anderen Teilnehmer gibt es Urkunden und Gutscheine, damit sie immer büchertechnisch auf den neuesten Stand bleiben können.
+Die MechForce wird nun versuchen, den Tauros als Zinnfigur zu produzieren und der Mech wird in die Würfellisten der MechForce-Chapter Einzug halten.
+Michael Arnemann nach erhalt der Siegerurkunde
+Quelle: Älterer Artikel von mechforce.de. Nicht mehr online.
+Bilder der Figur
+Kommentare
+Bisher noch keine Kommentare.
+|
+Kommentar abgeben |
+Name: |
+|
+Text: |
+|
+|
+|
+Erstversion vom 06.07.2014. Letzte Aktualisierung am 23.03.2023.
+[ nach oben ]
+Die neuesten Artikel:
+16.03.25 - Zum Chapterfight herausgefordert
+09.03.25 - Wotan Heavy Tank
+09.03.25 - Snake-Eye SE-110
+08.03.25 - Nukem NUK-E
+08.03.25 - Catapult CPLT-K2
+Die letzten News:
+15.11.23 - Team Trueborn beendet
+03.04.23 - Umbau vollzogen
+19.11.22 - Aktueller Stand und kommende Planung
+28.05.19 - Aktualisierung der Scripte
+Die aktuellsten Kommentare:
+16.07.26 - Mike
+15.06.26 - Ralf Ley
+04.06.26 - Frank
+03.06.26 - Coki
+© 2005 - 2023 Old BattleTech - Impressum
+Webmaster: Markus Kerlin
+
+## Old BattleTech: Hardware (FanMechs)
+
+- Local file: `pages/oldbattletech/oldbattletech_artikel_112_index_20261218.html`
+- Source: https://oldbattletech.de/artikel.php?id=112
+- Live fetch: 20261218 UTC
+
+Old BattleTech
+Start
+Kernspeicher
+Spiel
+Downloads
+Links
+Pfad:
+[ Home ]
+>> [ Spiel ]
+>> [ Hardware ]
+Hardware
+20.06.2014
+BattleMechs sind die ultimativen Kampfmaschinen bei Old BattleTech.
+Sie sind die Ritterrüstungen der Zukunft die bis zwölf Meter hoch und einhundert Tonnen schwer werden können. Sie sind feuerspeiende, jedes Gelände überquerende Ungetüme die unaufhaltsam sich ihrem Ziel nähern und alles auf dem Weg dorthin ausschalten.
+Sie sind das zentrale Element des Spiels "BattleTech". Wenn also von Hardware geredet wird, meint man meistens BattleMechs (kurz Mechs).
+Jedoch gibt es auch weitere Kampfgeräte wie Panzer, Landungsschiffe, Infanterie mit ihrer Ausrüsung, usw.
+Offizielle Hardware
+Banshee BNC-3S
+Informationen über die Steiner Variante des 95zig Tonner.
+Falcon FLC-4N
+Technical Readout einer weiteren BattleDroid Figur.
+Der Linesman
+Der Liao-Prototyp des späteren Kurita-Maulers.
+ODN-1M Odin
+Eine Level 3 Maschine aus den WunderWelten und eine stark veränderte Version eines Marauders.
+ZE-4RR Zerstörer
+Eine Level 3 Maschine aus den WunderWelten und eine stark veränderte Version eines Warhammers.
+BLP-KS Black Phantom
+Eine Level 3 Maschine aus den WunderWelten und Sieger in einem BattleTech Turnier.
+BTX-7K Battleaxe
+Die einzige ehemalige BattleDroids Figur mit deutschen TRO.
+Der 15. klassische BattleMech
+Ihr kennt ihn nicht oder habt ihr ihn nur übersehen? Ja, neben den ganzen bekannten Mechs wie Warhammer, Marauder, Stinger, Shadow Hawk, usw., gibt es noch einen Mech der erwiesenermaßen zu den Klassiker zählt, auch wenn er als solcher nicht wahrgenommen wird.
+FanMechs
+Mechkonstruktionswettbewerb 2007
+2007 führte die MechForce Germany ihren zweiten Wettbewerb für einen MechForce Mech durch. Hier die entsprechenden Einsendungen zusammen mit den Siegermech, dem Tauros TRS-1.
+MechForce Mech: Nightwatch NTW-1X
+Der Nightwatch ist der Gewinner im MechDesign Kontest der MechForce Germany von 2002. Designer ist Henning Schramm und der Mech wurde zuerst in der Terra Post 15 veröffentlicht.
+MechForce Mechs - ein Projekt der frühen 2000er
+Ein Projekt direkt nach dem Ende von FASA.
+[ nach oben ]
+Die neuesten Artikel:
+16.03.25 - Zum Chapterfight herausgefordert
+09.03.25 - Wotan Heavy Tank
+09.03.25 - Snake-Eye SE-110
+08.03.25 - Nukem NUK-E
+08.03.25 - Catapult CPLT-K2
+Die letzten News:
+15.11.23 - Team Trueborn beendet
+03.04.23 - Umbau vollzogen
+19.11.22 - Aktueller Stand und kommende Planung
+28.05.19 - Aktualisierung der Scripte
+Die aktuellsten Kommentare:
+16.07.26 - Mike
+15.06.26 - Ralf Ley
+04.06.26 - Frank
+03.06.26 - Coki
+© 2005 - 2023 Old BattleTech - Impressum
+Webmaster: Markus Kerlin
+
+## Old BattleTech: MechForce Mech Nightwatch NTW-1X
+
+- Local file: `pages/oldbattletech/oldbattletech_artikel_102_index_20261218.html`
+- Source: https://oldbattletech.de/artikel.php?id=102
+- Live fetch: 20261218 UTC
+
+Old BattleTech
+Start
+Kernspeicher
+Spiel
+Downloads
+Links
+Pfad:
+[ Home ]
+>> [ Spiel ]
+>> [ Hardware ]
+>> [ MechForce Mech: Nightwatch NTW-1X ]
+MechForce Mech: Nightwatch NTW-1X
+17.06.2014
+Der Nightwatch ist der Gewinner im MechDesign Kontest der MechForce Germany von 2002. Designer ist Henning Schramm und der Mech wurde zuerst in der Terra Post 15 veröffentlicht.
+Der Nightwatch ist der erste reguläre MechForce Mech, der Gültigkeit für alle Aktivitäten innerhalb der MechForce Germany e.V. besitzt. Dies umfaßt unter anderem die Chapter Würfellisten, Turniere und die MechWarrior Konzept Szenarien.
+Als Besonderheit wurde der BattleMech in einer limitierten Auflage von 100 Stück produziert, welche Anfangs nur für MechForce Mitglieder erhältlich war.
+Verantwortlicher für den Umbau: Markus Kerlin
+Produktion: Jens Koopmann und Casten Fegel
+Alle Information zum Ausdrucken
+inklusive Technical Readout, Kurzgeschichte und Record Sheet zum Ausdrucken (PDF, 400 KBytes)
+Nightwatch NTW-1X
+Technical Readout
+Einsatzgebiet: Garnisonsmech
+Erstes Baujahr: 3060
+Masse: 55t
+Rumpf: Kressly GRF-1A MDX Ver. II
+Reaktor: Magna 250
+Reisegeschwindigkeit: 54 km/h
+Höchstgeschwindigkeit: 83 km/h
+Sprungdüsen: Rawlings 50
+Sprungreichweite: 150m
+Panzerung: Kressly Stoneskin 30N
+Bewaffnung:
+1 BlazeFire Sweetshot schwerer ER Laser
+2 Martel mittelschwere Impuls-Laser
+2 Hovertek Blitz-KSR 2 Lafetten
+2 Intek mittelschwere Laser
+Hersteller: Kressly Warworks
+Hauptherstellungsort: Epsilon Eridani
+Funksystem: Angst Clear Channel 3
+Ortungs-/Zielerfassungssystem: RCA Instatrac Mk XII
+Übersicht:
+Im Jahre 3062 forderte die Armee der Vereinigten Sonnen mehrere Battlemech-Hersteller auf, Vorschläge für einen neuen mittelschweren Garnisionsmech vorzulegen. Der neue Mechtyp sollte über Kampfkraft verfügen, dabei jedoch auch robust und preisgünstig in Anschaffung und Unterhalt sein.
+Aufgrund des Erfolges ihres Lineholder Battlemechs, begann der Hersteller Kressly Warworks nach Möglichkeiten zu suchen, Kampfkraft und Vielseitigkeit ihres bewährten Modells weiter zu erhöhen. Kresslys Ingenieure begannen damit alle verfügbaren Gefechtsberichte über die Leistungen des Lineholders zu analysieren.
+Obwohl die Berichte überwiegend positiv ausfielen, wurden doch einige Schwachpunkte aufgedeckt. Das bekannteste Problem lag im Bereich des Kühlsystems. Um die Kühlleistung zu erhöhen und den neuen Mech auch unter ungünstigen planetaren Bedingungen zuverlässig funktionieren zu lassen entschlossen sich die Entwickler Doppelwärmetauscher einzusetzen.
+Aufgrund der Nachfrage von Mechpiloten nach einer höheren Manövrierfähigkeit, entschloß man sich ebenfalls den neuen Mech mit Sprungdüsen auszustatten. Hierfür waren jedoch Änderungen der Rumpfkonstruktion und der Einsatz moderner Legierungen notwendig, um den Torso leichter und stabiler zu machen.
+Weitere Änderungen betrafen die Raketenlafetten. Die leichten LSR-Lafetten des Lineholders wurden gegen effizientere Blitz-KSR-Lafetten ausgetauscht und vom rechten Arm in den rechten Torso verlegt. Hierdurch wurde die Munitionszuführung vereinfacht.
+Zusätzlich wurde das Raketenmagazin mit CASE geschützt und die Seitentorsopanzerung verstärkt. Schließlich wurde der rechte Arm mit zweimittelschweren Lasern und einem Handaktivator ausgestattet. Dieser vergrößert das Einsatzspektrum des neuen Modells in Friedenszeiten. Aufgrund seiner vorgesehenen Rolle als Garnisonsmech und Beschützer der Zivilbevölkerung der Vereinigten Sonnen vor Überfällen, entschlossen sich die Entwickler das neue Modell Nachtwächter (Nightwatch) zu nennen.
+Möglichkeiten:
+Beim Nightwatch handelt es sich um einen auf dem zuverlässigen und populären Lineholder basierenden Prototypen. Dieser verwendet viele Komponenten des Vorgängermodells, wodurch Versorgung und Reparaturen sehr vereinfacht werden. Da der Nightwatch zum großen Teil Energiewaffen einsetzt, kann er über längere Zeit ohne Nachschub im Feld agieren.
+Mit seiner flexiblen Waffenphalanx, hohen Mobilität und zuverlässigen Panzerung kann der Nightwatch fast alle Arten von Bodenzielen angreifen und unter schweres Feuer nehmen. Zur Luftabwehr ist er jedoch nicht geeignet. Der Nightwatch verlässt sich nicht auf ein einzelnes, primäres Waffensystem, sondern setzt statt dessen auf eine Waffenphalanx unterschiedlicher Offensivsysteme. Für Schüsse über lange Distanz steht dem Piloten ein schwerer ER Laser zur Verfügung, dieser wird auf kürzere Distanz von zwei mittelschweren Lasern im rechten Arm und zwei Blitz-KSR-Lafetten im rechten Torso unterstützt.
+Zusätzliche Feuerkraft für den Nahkampf liefern zwei mittelschwere Impulslaser in den Seitentorsi. Diese Waffen diesen auch der Infanterieabwehr und erlauben es auch unerfahrenen Piloten schwierige Ziele zu treffen.
+Da die Waffensysteme über den gesamten Mech verteilt sind, kann selbst die völlige Zerstörung eines Armes oder gar eines Seitentorsos den Mech nicht entwaffnen.
+Kresslys Verkäufer erklären gerne, das ihr neues Modell die Feuerkraft einer Guillotine mit der Beweglichkeit und Panzerung einer Wolverine und der Wartungsfreundlichkeit eines Lineholders verbindet und dabei weniger als 5,5 Mio. C-Noten kostet.
+Varianten:
+Einige Kritiker behaupten, die neue Waffenphalanx des Nightwatch habe zu wenig Reichweite. Kressly hat sich daher entschlossen auch eine Variante mit LSR-Bewaffnung anstelle der Blitz-KSR anzubieten. Diese Variante verzichtet auf einen Wärmetauscher. Außerdem plant Kressly ein Aufrüstsatz anzubieten, der die mittelschweren Laser im rechten Arm durch ER-Modelle ersetzt, sobald diese hinreichend weit verfügbar sind.
+Einsatz:
+Die ersten Nightwatch-Prototypen haben Kresslys Fabrikanlagen auf Epsilon Eridani kürzlich verlassen und werden in den nächsten Monaten intensiven Feldtest unterzogen. Die Ergebnisse werden mit darüber entscheiden, ob Kressly einen größeren Liefervertrag mit der AVS abschließen kann und in Zukunft zu einem der Hauptlieferanten von Garnisonsmechs der Vereinigten Sonnen aufsteigt.
+Quelle: Älterer Artikel von mechforce.de. Nicht mehr online.
+Kommentare
+Bisher noch keine Kommentare.
+|
+Kommentar abgeben |
+Name: |
+|
+Text: |
+|
+|
+|
+Erstversion vom 17.06.2014. Letzte Aktualisierung am 23.03.2023.
+[ nach oben ]
+Die neuesten Artikel:
+16.03.25 - Zum Chapterfight herausgefordert
+09.03.25 - Wotan Heavy Tank
+09.03.25 - Snake-Eye SE-110
+08.03.25 - Nukem NUK-E
+08.03.25 - Catapult CPLT-K2
+Die letzten News:
+15.11.23 - Team Trueborn beendet
+03.04.23 - Umbau vollzogen
+19.11.22 - Aktueller Stand und kommende Planung
+28.05.19 - Aktualisierung der Scripte
+Die aktuellsten Kommentare:
+16.07.26 - Mike
+15.06.26 - Ralf Ley
+04.06.26 - Frank
+03.06.26 - Coki
+© 2005 - 2023 Old BattleTech - Impressum
+Webmaster: Markus Kerlin
+
+## Old BattleTech: MechForce Mechs (early 2000s project)
+
+- Local file: `pages/oldbattletech/oldbattletech_artikel_318_index_20261218.html`
+- Source: https://oldbattletech.de/artikel.php?id=318
+- Live fetch: 20261218 UTC
+
+Old BattleTech
+Start
+Kernspeicher
+Spiel
+Downloads
+Links
+Pfad:
+[ Home ]
+>> [ Spiel ]
+>> [ Hardware ]
+>> [ MechForce Mechs - ein Projekt der frühen 2000er ]
+MechForce Mechs - ein Projekt der frühen 2000er
+13.12.2024
+Bezugnehmend auf die bekannten Umbauten von MechForce UK wurde nach dem Ende von FASA (2000/2001) mit Delph vom damaligen Hamburger Fantasy Shop "Haus der Fantasie" ein Projekt initiert in dem das Ziel war weiter Nachschub für BattleTech-Fans zu generieren.
+Aufbauend auf der Arbeit von Delph erschienen zeitnah zehn Modelle, die dann über den Shop auf mechforce.de vertrieben wurden.
+Im Shop wurden die Minis als "MechForce Mechs" gelistet, auch wenn sie im engeren Sinne keine MechForce Mechs wie zb. der Nightwatch , sind.
+Das Projekt endete, als klar war das BattleTech, damals durch FanPro, weiterentwickelt und supported werden würde.
+Im folgenden die einzelnen damals angebotenen Figuren mit allen Informationen.
+Alacorn Heavy Tank MkVII
+Dire Wolf (Daishi) Wolf Dragoons Testing UK
+Mackie MCK-10E
+Mad Cat Surprise
+Phantom D
+Rocketeer
+Catapult CPLT-K2
+Nukem NUK-E
+Snake-Eye SE-110
+Wotan Heavy Tank
+Kommentare
+Bisher noch keine Kommentare.
+|
+Kommentar abgeben |
+Name: |
+|
+Text: |
+|
+|
+|
+Erstversion vom 13.12.2024. Letzte Aktualisierung am 11.01.2025.
+[ nach oben ]
+Die neuesten Artikel:
+16.03.25 - Zum Chapterfight herausgefordert
+09.03.25 - Wotan Heavy Tank
+09.03.25 - Snake-Eye SE-110
+08.03.25 - Nukem NUK-E
+08.03.25 - Catapult CPLT-K2
+Die letzten News:
+15.11.23 - Team Trueborn beendet
+03.04.23 - Umbau vollzogen
+19.11.22 - Aktueller Stand und kommende Planung
+28.05.19 - Aktualisierung der Scripte
+Die aktuellsten Kommentare:
+16.07.26 - Mike
+15.06.26 - Ralf Ley
+04.06.26 - Frank
+03.06.26 - Coki
+© 2005 - 2023 Old BattleTech - Impressum
+Webmaster: Markus Kerlin
+
+## bttag3025.zip (Old BattleTech scenario)
+
+- Local file: `pages/oldbattletech/oldbattletech_bttag3025_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/szenarien/bttag3025.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 1 entries:
+  bttag3025.pdf (7044 bytes)
+
+## bttagclan.zip (Old BattleTech scenario)
+
+- Local file: `pages/oldbattletech/oldbattletech_bttagclan_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/szenarien/bttagclan.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 1 entries:
+  bttagClan.pdf (6703 bytes)
+
+## okinawa.zip (Old BattleTech scenario)
+
+- Local file: `pages/oldbattletech/oldbattletech_okinawa_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/szenarien/okinawa.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 1 entries:
+  Okinawa.pdf (173690 bytes)
+
+## montediablo.zip (Old BattleTech scenario)
+
+- Local file: `pages/oldbattletech/oldbattletech_montediablo_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/szenarien/montediablo.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 28 entries:
+  ComStar - Reduced Sheet.pdf (142150 bytes)
+  Davion - Reduced Sheet.pdf (663478 bytes)
+  MonteDiablo.pdf (62579 bytes)
+  Steiner- reduced Sheet.pdf (243508 bytes)
+  Uziel UZL-3S.hmp (1037 bytes)
+  Thug THG-12E.hmp (3564 bytes)
+  Argus AGS-4D.hmp (1125 bytes)
+  Tessen TSN-1C.hmp (4538 bytes)
+  Templar TLR1-OB.hmp (3717 bytes)
+  Stiletto STO-4A.hmp (3833 bytes)
+  Sagittaire SGT-8R.hmp (898 bytes)
+  Razorback RZK-9S.hmp (1473 bytes)
+  Rakshasa MDG-1A.hmp (3986 bytes)
+  Osiris OSR-3D.hmp (1051 bytes)
+  Lynx LNX-9Q.hmp (808 bytes)
+  Javelin JVN-11D.hmp (4796 bytes)
+  Hussar HSR-500-D.hmp (3621 bytes)
+  Hellspawn HSN-7D.hmp (1560 bytes)
+  Falconer FLC-8R.hmp (3409 bytes)
+  Fafnir FNR-5.hmp (3676 bytes)
+  Exterminator EXT-5E.hmp (5161 bytes)
+  Enfield END-6J.hmp (790 bytes)
+  Commando COM-7S.hmp (5701 bytes)
+  Clint CLNT-5U.hmp (4562 bytes)
+  Bushwacker BSW-1L.hmp (3369 bytes)
+  Barghest BGS-3T.hmp (3351 bytes)
+  Avatar AV1-OC.hmp (3006 bytes)
+  Thanatos TNS-4S.hmp (1281 bytes)
+
+## comgvswob.zip (Old BattleTech scenario)
+
+- Local file: `pages/oldbattletech/oldbattletech_comgvswob_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/szenarien/comgvswob.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 1 entries:
+  comgvswob.pdf (14044 bytes)
+
+## boese.zip (Old BattleTech scenario)
+
+- Local file: `pages/oldbattletech/oldbattletech_boese_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/szenarien/boese.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 27 entries:
+  VERT-10.PCX (195565 bytes)
+  VERT-11.PCX (198534 bytes)
+  VERT-12.PCX (186330 bytes)
+  ANGR-01.PCX (196293 bytes)
+  ANGR-02.PCX (205098 bytes)
+  ANGR-03.PCX (196389 bytes)
+  ANGR-04.PCX (199982 bytes)
+  ANGR-05.PCX (194713 bytes)
+  ANGR-06.PCX (194648 bytes)
+  ANGR-07.PCX (200114 bytes)
+  ANGR-08.PCX (189488 bytes)
+  ANGR-09.PCX (195358 bytes)
+  ANGR-10.PCX (191696 bytes)
+  BOESE.DOC (58368 bytes)
+  BOESE.TXT (11022 bytes)
+  LIESMICH.DOC (37376 bytes)
+  LIESMICH.TXT (3759 bytes)
+  SZ-KARTE.PCX (89140 bytes)
+  VERT-01.PCX (200554 bytes)
+  VERT-02.PCX (199599 bytes)
+  VERT-03.PCX (196091 bytes)
+  VERT-04.PCX (188411 bytes)
+  VERT-05.PCX (203946 bytes)
+  VERT-06.PCX (199296 bytes)
+  VERT-07.PCX (197741 bytes)
+  VERT-08.PCX (190042 bytes)
+  VERT-09.PCX (199504 bytes)
+
+--- Preview: BOESE.TXT ---
+
+B™SE љBERRASCHUNG
+
+    Proctor: Denkt dran, Leute, wir haben keine Ahnung, wer sich sonst
+noch hier im Dschungel herumtreibt. Werft erst einen Blick auf eure IFFs,
+bevor ihr das Feuer er”ffnet, weil auch noch ein paar Ritter vom dritten
+Bat hier in diesem Gebiet sein k”nnten. Die haben sich Ѓber die ganze
+Gegend verteilt, obwohl eigentlich keiner so weit hier drauбen sein
+sollte. Checkt das einfach noch mal ab, bevor ihr losballert ...
+
+    Chachor: Kapitan, meine Ortung zeigt mehrere Kontakte in etwa 120
+Metern Entfernung an ... sieht nach Elementaren aus, aber mit sehr
+merkwЃrdigen Werten ...
+
+    Proctor: Dame, ziehen Sie sich zurЃck und warten Sie auf uns - wir
+sind schon auf dem Weg.
+
+    Chachor: Best„tigt, Kapitan. Moment - ich kann sie jetzt sehen ...
+was zum Teufel ist das? Kapitan, ich habe hier so eine Art Superelementar
+vor mir. Ich ziehe mich -
+
+    Proctor: Dame? (Lange Pause) Dame? Also gut, Ritter, rЃckt vor und
+achtet mir vor allem auf diese Dinger - was auch immer sie sein m”gen!
+
+
+SITUATION
+Shikari-Dschungel, Huntress, Kerensky-Sternhaufen, Clan-Raum
+12. M„rz 3060
+
+    Nach einem relativ problemlosen Flug zur Angriffszone landete ein von
+Kolonel Sir Paul Masters kommandierter gemischter Verband aus Rittern der
+Inneren Sph„re und Kingstons Legion„ren ganz in der N„he der Stadt New
+Andery. Die LandungsSchiffe gingen in einem Dschungelgebiet knapp ”stlich
+ihres Ziels nieder - einem Ausbildungszentrum fЃr Nebelparder-Kadetten.
+Die SBVS-Kr„fte vermochten die Parder-Kadetten mЃhelos zu Ѓberw„ltigten
+und eliminierten sie rasch, wobei sie nur wenige eigene Verluste erlitten.
+    Schon bald darauf melden Vorposten der Infanterie allerdings das
+AnrЃcken einer Clan-Streitmacht. Als Gegenmaбnahme befahl Masters den
+Legion„ren, Verteidigungspositionen im Dschungel zu beziehen, wobei die
+Ritter mit einer Flankenbewegung die Nebelparder einschlieбen sollten,
+sobald diese auf die Legion„re gestoбen waren. UnglЃcklicherweise
+scheiterte dieser Plan in dem Augenblick, als ein weiterer, gr”бerer
+Verband der Clans das 3. Bataillon der Ritter angriff, wodurch Masters
+gezwungen wurde, mehrere Kompanien seiner restlichen beiden Bataillone zur
+UnterstЃtzung des Dritten zu entsenden. Diese Verst„rkungen sollten dann
+auf etwas treffen, das sie sowohl schockierte als auch abstieб, denn hier
+wurde ein weiteres Geheimnis der Nebelparder enthЃllt ...
+
+
+SPIELVORBEREITUNGEN
+    Legen Sie die BattleTech-Spielpl„ne auf die in der Graphikdatei SZ-
+KARTE.PCX gezeigte Weise aus. Hierzu ben”tigen Sie die Spielpl„ne
+"Feuchtgebiet" (River Delta/Drainage Basin #2) und "Dichter Wald 2" (Heavy
+Forest #2) aus GEOTECH III.
+
+ANGREIFER
+    Angreifer sind Elemente der Iron Guard-Galaxis, 33.
+AngriffsSternhaufen
+
+BefehlsTrin„rstern, Bravo-BefehlsStern
+    Sterncaptain Dani Wimmer (Pilot 2, SchЃtze 2), Vulture
+    MechKrieger Jas Furey (Pilot 2, SchЃtze 3), Black Hawk
+    MechKrieger Renata (Pilot 3, SchЃtze 3), Black Hawk A
+    MechKrieger Alexi (Pilot 2, SchЃtze 3), Ryoken
+    MechKrieger Darius (Pilot 3, SchЃtze 2), Koshi
+
+ProtoMech-Bin„rstern, Alpha-Stern
+    Strahl 1 (SchЃtze 3), 2 Harpies, Gorgon, 2 Minotaurs
+    Strahl 2 (SchЃtze 3), 2 Centaurs, Roc, 2 Gorgons
+    Strahl 3 (SchЃtze 2), 5 Rocs
+    Strahl 4 (SchЃtze 4), 2 Hydras, 2 Rocs, Gorgon
+    Strahl 5 (SchЃtze 3), 3 Sirens, 2 Satyrs
+
+Aufstellung
+    Der Angreifer stellt zuerst auf, wobei seine Einheiten das Szenario
+in einer Entfernung von maximal 10 Hexen vom ”stlichen Kartenrand
+beginnen. Eine frei w„hlbare Anzahl von ProtoMechs darf dabei vor
+Spielbeginn nach den Regeln fЃr Versteckte Einheiten (BRW, S. 88) in
+Stellung gebracht werden.
+
+VERTEIDIGER
+    Verteidiger ist die 2. Kompanie, 2. Bataillon der 1. Ritter der
+Inneren Sph„re
+
+Alpha-Lanze
+    Kapitan Dame Annalise Proctor (Pilot 3, SchЃtze 2), P1B Perseus
+    Oberleutenient Sir Charles Murray (Pilot 3, SchЃtze 2),
+        ALB-3U Albatross
+    Sir Harry Bertram (Pilot 4, SchЃtze 2), WVR-7M Wolverine
+    Dame Lydia Chachor (Pilot 3, SchЃtze 2), MON-66 Mongoose
+
+Bravo-Lanze
+    Oberleutenient Sir Carl Ostenson (Pilot 2, SchЃtze 3), AWS-9M Awesome
+    Sir John Lorek (Pilot 4, SchЃtze 2), ALB-3U Albatross
+    Dame Marcie Kane (Pilot 2, SchЃtze 2), FS9-OB Firestarter
+    Sir Ralph Murdock (Pilot 3, SchЃtze 2), HER-5S Hermes II
+
+Charlie-Lanze
+    Oberleutenient Dame Donna Carr (Pilot 3, SchЃtze 2), MAD-5M Marauder
+    Sir Robert Holmes (Pilot 4, SchЃtze 3), GLT-5M Guillotine
+    Sir Austin Boyle, (Pilot 3, SchЃtze 3), BJ2-OC Blackjack
+    Sir Jarvis Muto (Pilot 3, SchЃtze 3), THE-N Thorn
+
+Aufstellung
+    Die Ritter der Inneren Sph„re kommen in der Bewegungsphase der 1.
+Runde Ѓber den westlichen Kartenrand ins Spiel.
+
+
+SIEGESBEDINGUNGEN
+    Das Szenario ist beendet, wenn eine Partei entweder zerst”rt oder zum
+RЃckzug gezwungen wurde - oder aber, sobald der letzt verbliebene SBVS-
+Mech die Karte Ѓber den ”stlichen Rand verlassen hat. Sobald eine dieser
+Bedingungen erfЃllt wurde, werden die Siegespunkte, die von den
+Nebelpardern durch die von ihnen verursachten Sch„den gewonnen wurden,
+zusammengez„hlt und mit der Tabelle "Ausmaб des Sieges" ausgewertet.
+
+Aktion                                    Siegespunkte
+Pro zerst”rtem Innere Sph„re-Mech                 10
+Pro zum RЃckzug gezwungenem Innere Sph„re-Mech        6
+
+                    Ausmaб des Sieges
+
+    Gesamtpunktzahl        Ergebnis
+    100 oder mehr         љberw„ltigender Sieg der Clans
+    86 bis 99            Eindeutiger Sieg der Clans
+    75 bis 85            Knapper Sieg der Clans
+    60 bis 74            Unentschieden
+    45 bis 59            Knapper Sieg der Inneren Sph„re
+    21 bis 44            Eindeutiger Sieg der Inneren Sph„re
+    20 oder weniger        љberw„ltigender Sieg der Inneren Sph„re
+
+
+
+SONDERREGELN
+    FЃr dieses Szenario gelten die folgenden Sonderregeln.
+
+Erzwungener RЃckzug
+    Alle Einheiten, die aufgrund erlittener Sch„den kampfunf„hig werden
+(siehe unten), mЃssen einen erzwungenen RЃckzug antreten. Zu diesem Zweck
+muб eine solche Einheit so rasch wie m”glich Ѓber einen bestimmten Rand
+der Karte das Spiel verlassen. Eine mit MASC ausgestattete Einheit ist
+nicht automatisch gezwungen, ihr MASC auch fЃr einen erzwungen RЃckzug
+einzusetzen.
+In diesem Szenario mЃssen sich kampfunf„hige Einheiten der SBVS Ѓber den
+westlichen Kartenrand zurЃckziehen, w„hrend Einheiten der Nebelparder das
+Spiel bei einem erzwungen RЃckzug Ѓber den ”stlichen Kartenrand verlassen
+mЃssen.
+Einheiten, die gegenw„rtig einen erzwungenen RЃckzug durchfЃhren, dЃrfen
+w„hrenddessen keine Nahkampfangriffe gegen feindliche Einheiten ausfЃhren.
+Innere Sph„re-Einheiten dЃrfen jedoch Schuбwaffenangriffe auf feindliche
+Einheiten ausfЃhren, die sich im frontalen Schuбfeld ihrer Waffen und
+zugleich zwischen der sich zurЃckziehenden Einheit und dem von ihr
+angestrebten Kartenrand befinden. Clan-Einheiten, die sich gerade auf
+einen erzwungenen RЃckzug befinden, dЃrfen nur dann schieбen, wenn sie
+auch selbst beschossen werden und unterliegen dabei denselben
+Einschr„nkungen wie Einheiten aus der Inneren Sph„re. Einheiten, die sich
+auf einem erzwungenen RЃckzug befinden, dЃrfen keine Torsodrehungen
+ausfЃhren.
+In Bezug auf einen erzwungenen RЃckzug definiert sich der Begriff
+"kampfunf„hig" wie folgt:
+    - Ein BattleMech oder OmniMech gilt als kampfunf„hig, sobald eine
+seiner Torsoseiten zerst”rt wurde, er 2 Reaktor-Treffer oder 1 Gyroskop-
+Treffer erlitten hat, s„mtliche Waffen verloren hat oder sein Pilot 4 oder
+mehr Verwundungen erlitten hat.
+    - Ein Mech, der seine gesamte Bewaffnung verloren hat und sich
+auбerdem nicht mehr bewegen kann, wird als zerst”rt betrachtet. (Der Pilot
+eines zerst”rten Mechs kann sich wie Ѓblich mittels seines Schleudersitzes
+retten.)
+    - Eine munitionsabh„ngige Waffe gilt auch dann als zerst”rt, sobald
+sie Ѓber keinerlei Munition me
+
+## citech1.zip (Old BattleTech scenario)
+
+- Local file: `pages/oldbattletech/oldbattletech_citech1_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/szenarien/citech1.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 10 entries:
+  CT-S1-V1.PCX (212009 bytes)
+  CT-S1-V2.PCX (204201 bytes)
+  CT-S2-A1.PCX (189828 bytes)
+  LIESMICH.TXT (2779 bytes)
+  SPIELPLA.PCX (141045 bytes)
+  CITECH-1.TXT (3432 bytes)
+  CT-S1-A1.PCX (192862 bytes)
+  CT-S1-A2.PCX (192895 bytes)
+  CT-S1-A3.PCX (203205 bytes)
+  CT-S1-A4.PCX (200615 bytes)
+
+--- Preview: LIESMICH.TXT ---
+
+
+
+                 CITYTECH - DER ERSTE KONTAKT - SZENARIO 1
+
+
+VORWORT
+
+Das vollst„ndige Datenpaket CITECH-1.EXE enth„lt die folgenden Dateien:
+
+  ->  LIESMICH.TXT (Vorwort und Erl„uterungen)
+  ->  CITECH1.TXT (Szenariobeschreibung "Still ruht der See")
+
+  ->  SPIELPLA.PCX (Darstellung des Szenario-Spielplans)
+  ->  CT-S1-A1.PCX (BattleMech-Datenblatt)
+  ->  CT-S1-A2.PCX (BattleMech-Datenblatt)
+  ->  CT-S1-A3.PCX (BattleMech-Datenblatt)
+  ->  CT-S1-A4.PCX (BattleMech-Datenblatt)
+  ->  CT-S1-V1.PCX (BattleMech-Datenblatt)
+  ->  CT-S1-V2.PCX (BattleMech-Datenblatt)
+
+Alle Datenbl„tter der in diesem Szenario verwendeten Einheiten liegen dem
+Datenpaket als fertig ausgefЃllte PCX-Graphikdateien bei, die vor dem
+Spiel nur noch ausgedruckt werden mЃssen. Desweiteren ben”tigen Sie zwei
+normale BattleTech-Karten aus der Grundbox.
+Bitte beachten Sie auch noch die folgenden Erl„uterungen zu den
+Datenbl„ttern.
+
+
+DIE BATTLEMECH-/FAHRZEUG-DATENBLЋTTER
+
+Die fertig ausgefЃllten Datenbl„tter sind als PCX-Graphikdateien mit einer
+Aufl”sung von 640 x 875 bei 16 Farben (Graustufen) angelegt. Die relativ
+geringe Aufl”sung und Farbanzahl wurde fЃr diese Graphikdateien gew„hlt,
+um die DatenЃbertragung des Pakets wegen des (im Vergleich zu
+hochaufl”senden Graphiken) geringeren Datenumfangs m”glichst rasch und
+problemlos zu gestalten.
+
+Die Datenbl„tter selbst entsprechen weitestgehend der Ѓblichen BattleTech-
+Norm, sind jedoch um einige Details erg„nzt worden:
+
+Sie werden entdecken, daб die Munition der verschiedenen Waffensysteme auf
+den Datenbl„ttern direkt unterhalb des entsprechenden GeschЃtzes zusammen
+mit der Trefferzonenangabe in Form abkreuzbarer Punkte (ganz „hnlich wie
+bei den Panzerungspunkten) vermerkt wurde. Wir hoffen, daб Ihnen diese Art
+und Weise der Munitionsabrechnung entgegenkommt.
+Diese besondere Art der Munitionsverwaltung „ndert aber natЃrlich nichts
+an der Regel, nach der eine Waffe aus beliebigen Munitionskammern
+nachgeladen werden kann, solange es sich nur um den richtigen Munitionstyp
+handelt.
+
+Desweiteren werden sie den sogenannten "Rundenz„hler" bemerken, der Ihnen
+als kleine Spielhilfe dienen mag. In der Bwegungsphase jeder Runde k”nnen
+Sie nun das K„stchen mit der jeweiligen Bewegungsart der Einheit ankreuzen
+(G=Gehen, L=Laufen, S=Springen fЃr BattleMechs; bzw.
+E=Einsatzgeschwindigkeit, H=H”chstgeschwindigkeit fЃr Fahrzeuge),
+und gleich daneben auch noch die Anzahl der zurЃckgelegten Hexe
+verzeichnen - beide Informationen werden in der Waffeneinsatzphase ja
+wieder ben”tigt. Auбerdem haben wir bei jedem Rundeneintrag einen kleinen
+Freiraum gelassen, um dort die W„rmeentwicklung nachhalten zu k”nnen.
+
+Wir hoffen, Sie finden diese kleinen Ged„chtnisstЃtzen nЃtzlich.
+
+
+--- Preview: CITECH-1.TXT ---
+
+
+CITYTECH - DER ERSTE KONTAKT - SZENARIO 1
+
+Dieses speziell zu Benutzung mit der CITYTECH-Box entwickelten
+Brettspiel-Szenario schildern ausschnittsweise die
+Auseinandersetzung um den Planeten Black Earth, nachdem er zu
+Beginn der zweiten Eroberungsphase im Mai 3050 von der
+Gerfalken Galaxie des Clans Jadefalken angegriffen wurde. Zu
+der Zeit wurde der Planet von Elementen der Ersten Grabwanderer
+und der Siebzehnten Skye Regimentskampfgruppe (RKG) verteidigt.
+
+
+SZENARIO 1: STILL RUHT DER SEE
+
+Im ersten der insgesamt vier Szenarien, die nacheinander im
+SIMULATOR ver”ffentlicht werden, geraten zwei Clan-Mechs der
+Jadefalken in eine Falle, die von einer zusammengewЃrfelte
+Truppe aus schweren Mechs der Siebzehnten gelegt wurde. Die
+Maschinen der Regimentskampfgruppe entsprechen noch der
+Technologie, wie sie 25 Jahre zuvor Ѓblich war; ein Nachteil,
+der trotz des sorgf„ltig gelegten Hinterhalts rasch zu einem
+Desaster fЃr die MechKrieger der Inneren Sph„re fЃhren
+k”nnte...
+
+
+SITUATION
+
+Zwei Maschinen des Trin„rsterns Delta des 305. Angriffs-
+Sternhaufens befinden sich auf einer Erkundungsmission in der
+N„he einer kleineren Stadt. Die Siedlung befindet sich einige
+Kilometer vor dem einzigen Raumhafen von Black Earth, der noch
+von den Verteidigern gehalten wird. Sterncaptain Hagan Pyre
+fЃhrt Ѓber Funk gerade einen frisch zu seiner Truppe
+hinzugestoбenen Mechkrieger in die besonderen Gegebenheiten
+beim Kampf gegen die unwЃrdigen Gegner aus der Inneren Sph„re
+ein, als die beiden pl”tzlich in einen Hinterhalt geraten.
+
+
+SPIELVORBEREITUNGEN
+
+Verwenden Sie die beiden Karten aus der BATTELTECH-Box und
+legen Sie sie in der in Graphik SPIEPLA.PCX gezeigten Weise
+nebeneinander aus.
+
+
+ANGREIFER
+
+Die Angreifer bestehen aus Elementen der 1. Kompanie, 2.
+Bataillon der 17. Skye RKG:
+
+Sergeant Will Walters,
+     KMS-3Z KAMPFSCHљTZE (BordschЃtze 3, Mechpilot 4)
+Mechkrieger "Hotspot",
+     MAR-3D MARODEUR (BordschЃtze 4, Mechpilot 5)
+Mechkrieger Mouse,
+     KMT-1N KAMPFTITAN (BordschЃtze 4, Mechpilot 5)
+Mechkrieger Ulli,
+     KHM-6R KRIEGSHAMMER (BordschЃtze 4, Mechpilot 5)
+
+Aufstellung
+Die schweren Mechs der Inneren Sph„re stellen sich IN dem See
+auf der ”stlichen Karte auf, und zwar so, daб sie sich
+vollst„ndig unterhalb der Wasseroberfl„che befinden. Zu diesem
+Zweck k”nnen einige Mechs das Spiel in LIEGENDER Position
+beginnen, falls sie in einer Wasserwabe des Tiefenlevels -1
+aufgestellt werden. Die IS-Mechs stellen sich zuerst auf.
+
+
+VERTEIDIGER
+Die Verteidiger sind zwei Mechs der Delta Nova vom Trin„rstern
+Delta des 305. Angriffs-Sternhaufens:
+
+Sterncaptain Pyre,
+     H™HLENWOLF (Prim„r) (BordschЃtze 3, Mechpilot 3)
+Mechkrieger Josette,
+     WALDWOLF (Prim„r) (BordschЃtze 3, Mechpilot 4)
+
+Aufstellung
+Die beiden Clanmechs mЃssen sich innerhalb von 6 Waben westlich
+des Sees aufstellen, in dem ihre Gegner lauern. Die Ausrichtung
+der Maschinen muб dabei nach Westen weisen. Die Clanner stellen
+sich nach den Angreifern auf.
+
+
+SIEGBEDINGUNGEN
+
+Es gewinnt die Seite, der es gelingt, s„mtliche Maschinen des
+Gegners zu vernichten.
+
+
+SONDERREGELN
+
+In der ersten Spielrunde besitzt der Angreifer automatisch die
+Initiative.
+
+Die Clans spielen das gesamte Szenario hindurch nach Ehrenstufe
+1. Selbst unehrenhaftes Verhalten der Angreifer kann die
+Verteidiger nicht dazu bewegen, diese Ehrenstufe aufzugeben.
+
+
+
+## citech3.zip (Old BattleTech scenario)
+
+- Local file: `pages/oldbattletech/oldbattletech_citech3_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/szenarien/citech3.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 7 entries:
+  SZ-KARTE.PCX (159458 bytes)
+  VERT-01.PCX (141809 bytes)
+  VERT-02.PCX (137097 bytes)
+  ANGR-01.PCX (147363 bytes)
+  ANGR-02.PCX (137530 bytes)
+  CITECH-3.DOC (24064 bytes)
+  CITECH-3.TXT (2660 bytes)
+
+--- Preview: CITECH-3.TXT ---
+
+LUFTKAMPF
+
+"... LandungsSchiff White Command an Echo Flug 1: Wir haben zwei
+gegnerische Einheiten in der Ortung. Fliegen Sie Sektor 4-3-2 an und
+fangen Sie die J„ger ab ..."
+
+
+SITUATION
+Black Earth
+Mai 3050
+    Dem Kommandanten der Luftstreitkr„fte der Gerfalken-Galaxie war es
+gleich zu Beginn der Operationen auf Black Earth gelungen, die
+gegnerischen Luft-/Raumj„ger noch am Boden zu Ѓberraschen. Trotzdem
+erlaubte er den Piloten der 17. Skye RKG, ihre J„ger zu bemannen und
+aufzusteigen. In der sich dann entwickelnden Luftschlacht wurden die
+Flieger der Siebzehnten nahezu komplett ausgeschaltet; sp„ter waren die
+Luft-/Raumj„ger der Inneren Sph„re dann nur noch vereinzelt dazu imstande,
+ihren arg in Bedr„ngnis geratenen Bodentruppen zu Hilfe zu kommen.
+
+
+SPIELVORBEREITUNGEN
+    Benutzen Sie fЃr dieses Luftkampf-Szenario die (leeren) RЃckseiten
+zweier normaler BattleTech-Karten und legen Sie sie wie gezeigt
+nebeneinander aus. (Siehe SZ-KARTE.PCX)
+
+
+ANGREIFER
+    Die Angreifer dieses Szenarios sind zwei Omnij„ger des Trin„rsterns
+Echo des 305. AngriffsSternhaufens.
+
+Pilot Stellan (BordschЃtze 4, Pilot 4); Visigoth PRIME
+Pilot Clay (BordschЃtze 4, Pilot 4); Sulla PRIME
+
+Aufstellung
+    Der Angreifer kommt in der ersten Runde Ѓber die Seite der Karte ins
+Spiel, die der vom Verteidiger gew„hlten Heimatseite gegenЃberliegt.
+
+
+VERTEIDIGER
+    Die Verteidiger sind in diesem Szenario zwei Luft-/Raumj„ger der 17.
+Skye RKG.
+
+Pilot McAndrews (BordschЃtze 4, Pilot 5); KL-15 Killer
+Pilot Harbich (BordschЃtze 4, Pilot 5); F-90 Stingray
+
+Aufstellung
+    Vor Spielbeginn w„hlt der Verteidiger, ob er in der ersten Runde Ѓber
+die westliche oder ”stliche Kartenseite ins Spiel kommen m”chte.
+
+
+SIEGESBEDINGUNGEN
+    Es gewinnt die Seite, der es gelingt, s„mtliche Luft-/Raumj„ger des
+Gegners zu vernichten. Maschinen, die infolge von Kampfauswirkungen
+unfreiwillig den Spielplan verlassen mЃssen, gelten in diesem Zusammenhang
+als vernichtet.
+
+
+SONDERREGELN
+    Die Clans spielen das gesamte Szenario hindurch nach der Ehrenstufe
+2.
+    Sollte der Verteidiger das Szenario gewinnen, so dЃrfen all seine
+Ѓberlebenden Luft-/Raumj„ger im Rahmen von Szenario 4 LuftunterstЃtzung
+fliegen. Dies mЃssen sie allerdings in ihrem gegenw„rtigen Zustand tun;
+weder k”nnen sie eventuell hier erlittene Kampfsch„den reparieren, noch
+darf Treibstoff nachgetankt werden. Falls der Verteidiger in Szenario 4
+Bomben einsetzen m”chte, so mЃssen seine Luft-/Raumj„ger diese bereits zu
+Beginn von Szenario 3 mit sich fЃhren.
+
+
+
+(Szenario-Design: Frank Lenzer; Autor: Hartwig Nieder-Gassel)
+
+EndOfFile
+
+
+## citech2.zip (Old BattleTech scenario)
+
+- Local file: `pages/oldbattletech/oldbattletech_citech2_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/szenarien/citech2.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 13 entries:
+  CT-S2-V3.PCX (191437 bytes)
+  LIESMICH.TXT (2952 bytes)
+  SPIELPLA.PCX (80071 bytes)
+  CITECH-2.TXT (3552 bytes)
+  CT-S2-A1.PCX (189828 bytes)
+  CT-S2-A2.PCX (193906 bytes)
+  CT-S2-A3.PCX (188724 bytes)
+  CT-S2-A4.PCX (185137 bytes)
+  CT-S2-A5.PCX (178200 bytes)
+  CT-S2-A6.PCX (168813 bytes)
+  CT-S2-A7.PCX (236319 bytes)
+  CT-S2-V1.PCX (204155 bytes)
+  CT-S2-V2.PCX (206310 bytes)
+
+--- Preview: LIESMICH.TXT ---
+
+
+
+                 CITYTECH - DER ERSTE KONTAKT - SZENARIO 2
+
+
+VORWORT
+
+Das vollst„ndige Datenpaket CITECH-2.EXE enth„lt die folgenden Dateien:
+
+  ->  LIESMICH.TXT (Vorwort und Erl„uterungen)
+  ->  CITECH-2.TXT (Szenariobeschreibung "H„userkampf")
+
+  ->  SPIELPLA.PCX (Darstellung des Szenario-Spielplans)
+  ->  CT-S2-A1.PCX (BattleMech-Datenblatt)
+  ->  CT-S2-A2.PCX (BattleMech-Datenblatt)
+  ->  CT-S2-A3.PCX (BattleMech-Datenblatt)
+  ->  CT-S2-A4.PCX (BattleMech-Datenblatt)
+  ->  CT-S2-A5.PCX (Fahrzeug-Datenblatt)
+  ->  CT-S2-A6.PCX (Fahrzeug-Datenblatt)
+  ->  CT-S2-A7.PCX (Infanterie-Datenblatt)
+  ->  CT-S2-V1.PCX (BattleMech-Datenblatt)
+  ->  CT-S2-V2.PCX (BattleMech-Datenblatt)
+  ->  CT-S2-V3.PCX (BattleMech-Datenblatt)
+
+Alle Datenbl„tter der in diesem Szenario verwendeten Einheiten liegen dem
+Datenpaket als fertig ausgefЃllte PCX-Graphikdateien bei, die vor dem
+Spiel nur noch ausgedruckt werden mЃssen. Desweiteren ben”tigen Sie eine
+der beiden BattleTech-Karten aus der CITYTECH-Box.
+Bitte beachten Sie auch noch die folgenden Erl„uterungen zu den
+Datenbl„ttern.
+
+
+DIE BATTLEMECH-/FAHRZEUG-DATENBLЋTTER
+
+Die fertig ausgefЃllten Datenbl„tter sind als PCX-Graphikdateien mit einer
+Aufl”sung von 640 x 875 bei 16 Farben (Graustufen) angelegt. Die relativ
+geringe Aufl”sung und Farbanzahl wurde fЃr diese Graphikdateien gew„hlt,
+um die DatenЃbertragung des Pakets wegen des (im Vergleich zu
+hochaufl”senden Graphiken) geringeren Datenumfangs m”glichst rasch und
+problemlos zu gestalten.
+
+Die Datenbl„tter selbst entsprechen weitestgehend der Ѓblichen BattleTech-
+Norm, sind jedoch um einige Details erg„nzt worden:
+
+Sie werden entdecken, daб die Munition der verschiedenen Waffensysteme auf
+den Datenbl„ttern direkt unterhalb des entsprechenden GeschЃtzes zusammen
+mit der Trefferzonenangabe in Form abkreuzbarer Punkte (ganz „hnlich wie
+bei den Panzerungspunkten) vermerkt wurde. Wir hoffen, daб Ihnen diese Art
+und Weise der Munitionsabrechnung entgegenkommt.
+Diese besondere Art der Munitionsverwaltung „ndert aber natЃrlich nichts
+an der Regel, nach der eine Waffe aus beliebigen Munitionskammern
+nachgeladen werden kann, solange es sich nur um den richtigen Munitionstyp
+handelt.
+
+Desweiteren werden sie den sogenannten "Rundenz„hler" bemerken, der Ihnen
+als kleine Spielhilfe dienen mag. In der Bwegungsphase jeder Runde k”nnen
+Sie nun das K„stchen mit der jeweiligen Bewegungsart der Einheit ankreuzen
+(G=Gehen, L=Laufen, S=Springen fЃr BattleMechs; bzw.
+E=Einsatzgeschwindigkeit, H=H”chstgeschwindigkeit fЃr Fahrzeuge),
+und gleich daneben auch noch die Anzahl der zurЃckgelegten Hexe
+verzeichnen - beide Informationen werden in der Waffeneinsatzphase ja
+wieder ben”tigt. Auбerdem haben wir bei jedem Rundeneintrag einen kleinen
+Freiraum gelassen, um dort die W„rmeentwicklung nachhalten zu k”nnen.
+
+Wir hoffen, Sie finden diese kleinen Ged„chtnisstЃtzen nЃtzlich.
+
+
+--- Preview: CITECH-2.TXT ---
+
+CITYTECH - DER ERSTE KONTAKT - SZENARIO 2
+
+Dieses speziell zu Benutzung mit der CITYTECH-Box entwickelten
+Brettspiel-Szenario schildern ausschnittsweise die
+Auseinandersetzung um den Planeten Black Earth, nachdem er zu
+Beginn der zweiten Eroberungsphase im Mai 3050 von der
+Gerfalken Galaxie des Clans Jadefalken angegriffen wurde. Zu
+der Zeit wurde der Planet von Elementen der Ersten Grabwanderer
+und der Siebzehnten Skye Regimentskampfgruppe (RKG) verteidigt.
+
+
+SZENARIO 2: HЋUSERKAMPF
+
+Das nun folgenden zweite Szenario befasst sich mit dem
+Schicksal der drei anderen Mechs der Delta Nova, die zur
+gleichen Zeit, als ihr AnfЃhrer in einen Hinterhalt ger„t,
+gerade in die kleine Siedlung vor dem Raumhafen eindringen...
+
+
+SITUATION
+
+Der kommandierende Offizier der Verteidiger von Black Earth
+hatte sich entschlossen, die angreifenden Clans bereits
+m”glichst weit im Vorfeld des einzigen Raumhafens des Planeten
+abzufangen. Das kleine St„dtchen Winforth war bereits ger„umt
+worden, bevor die Angreifer der Gerfalken-Galaxie sich
+n„herten, doch als vorgeschobene Beobachter drei einzelne Clan-
+Mechs in der Siedlung meldeten, entschloб man sich, noch einmal
+ein gemischtes Kontingent von Einheiten der 17. Skye RKG
+dorthin zu entsenden - immer in der Hoffnung, daб man in der
+relativen Beengtheit der Straбen einer Stadt bessere Chancen
+gegen einen Gegner hat, der auf dem freien Felde kaum zu
+schlagen ist.
+
+
+SPIELVORBEREITUNGEN
+
+Verwenden Sie eine einzelne CITYTECH-Karte (SPIELPLA.PCX).
+Belegen Sie den asphaltierten Teil der Karte gleichm„бig und
+nach Belieben mit den Geb„uden, die der CITYTECH-Box beiliegen;
+allerdings dЃrfen keine HD-Geb„ude verwendet werden. Achten Sie
+darauf, das kein Geb„ude ein Hex mit einem anderen Geb„ude
+darin berЃhrt, um eine leichte Bebauung innerhalb der Siedlung
+zu simulieren.
+
+
+ANGREIFER
+
+Die Angreifer bestehen aus Elementen der 17. Skye
+Regimentskampfgruppe:
+
+Gruppe 1
+Leutnant Natasia Tadaki,
+     GRF-1N GRIFFIN (BordschЃtze 4, Mechpilot 5)
+Mechkrieger Tim,
+     PXH-1 PHOENIX HAWK (BordschЃtze 4, Mechpilot 5)
+Mechkrieger Wolf,
+     STG-3R STINGER (BordschЃtze 3, Mechpilot 4)
+Mechkrieger Cameron,
+     WSP-1A WASP (BordschЃtze 4, Mechpilot 5)
+
+Gruppe 2
+1 CONDOR, Schwerer Schwebepanzer (BordschЃtze 4, Fahrer 5)
+1 VEDETTE, mittelschwerer Panzer (BordschЃtze 4, Fahrer 5)
+1 DEMOLISHER, Schwerer Panzer (BordschЃtze 4, Fahrer 5)
+1 HETZER, SturmgeschЃtz (BordschЃtze 4, Fahrer 5)
+5 ZЃge MASCHINENGEWEHR-MOTORISIERTE INFANTERIE
+
+Aufstellung
+Die Gruppen 1 und 2 kommen in der ersten Runde des Spiels Ѓber
+einander gegenЃberliegende Seiten der Karte ins Spiel. Der
+Angreifer muб dem Verteidiger vor dem AuswЃrfeln der Initiative
+fЃr die erste Spielrunde die von ihm ausgew„hlten Eintritts-
+Seiten und zugeh”rigen Gruppen benennen.
+
+
+VERTEIDIGER
+
+Die Verteidiger sind die drei restlichen Mechs der Delta Nova
+des 305. Angriffs-Sternhaufens:
+
+Mechkrieger DeWayne,
+     MAD CAT (Prim„r) (BordschЃtze 3, Mechpilot 4)
+Mechkrieger Briggur,
+     BLACK HAWK (Prim„r) (BordschЃtze 3, Mechpilot 4)
+Mechkrieger Flavus,
+     ULLER (Prim„r) (BordschЃtze 3, Mechpilot 4)
+
+Aufstellung
+Die Clans stellen sich zuerst auf. Sie mЃssen ihre
+Startpositionen so w„hlen, daб sie sich auf dem asphaltierten
+Bereich der Karte befinden.
+
+
+SIEGBEDINGUNGEN
+
+Es gewinnt die Seite, der es gelingt, s„mtliche Einheiten des
+Gegners zu vernichten.
+
+
+SONDERREGELN
+
+Die Clans spielen in diesem Szenario nach den Regeln der
+Ehrenstufe 2.
+
+
+
+## hspielt31er.zip (Old BattleTech scenario)
+
+- Local file: `pages/oldbattletech/oldbattletech_hspielt31er_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/szenarien/hspielt31er.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 1 entries:
+  hspielt31er.pdf (7979 bytes)
+
+## hspielt60er.zip (Old BattleTech scenario)
+
+- Local file: `pages/oldbattletech/oldbattletech_hspielt60er_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/szenarien/hspielt60er.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 1 entries:
+  hspielt60er.pdf (25106 bytes)
+
+## gipfelst.zip (Old BattleTech scenario)
+
+- Local file: `pages/oldbattletech/oldbattletech_gipfelst_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/szenarien/gipfelst.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 12 entries:
+  VERT-03.PCX (188821 bytes)
+  VERT-04.PCX (196124 bytes)
+  VERT-05.PCX (194946 bytes)
+  ANGR-01.PCX (212599 bytes)
+  ANGR-02.PCX (198721 bytes)
+  GIPFELST.DOC (38400 bytes)
+  GIPFELST.TXT (9565 bytes)
+  LIESMICH.DOC (24576 bytes)
+  LIESMICH.TXT (2907 bytes)
+  SZ-KARTE.PCX (82958 bytes)
+  VERT-01.PCX (194120 bytes)
+  VERT-02.PCX (192737 bytes)
+
+--- Preview: GIPFELST.TXT ---
+
+GIPFELSTљRMER
+
+    "Renny, alles klar bei dir?"
+    "Mein Mech muб dringend zur Reparatur. Jammer wird mir den Kopf
+abreiбen, aber ich sch„tze, daб Techs nun mal zum Leiden geboren sind. Ich
+selbst bin aber soweit in Ordnung."
+    "Ich auch. (Pause) Halt die Augen offen."
+    "Das ist wohl nicht mehr n”tig, Victor."
+    "Was meinst du?"
+    "Das da hinten sieht mit ganz nach LandungsSchiffen aus - und Mechs,
+die darauf zulaufen, daher auch diese Staubwolke."
+    (Lange Pause) "Aber das sind Nebelparder - Clanner. Die laufen nicht
+einfach davon."
+    "Sie sind niemals davongelaufen. Bis heute."
+    "Dann haben wir gerade gegen einen Omega-Stern gek„mpft, der uns hier
+aufhalten sollte, damit die anderen entkommen konnten?"
+    "Sieht ganz so aus. (Pause) Du hast allen Grund zur Freude, Victor.
+Wir haben sie in die Flucht geschlagen. Wir haben gewonnen."
+    - Transkription eines Mech-Funkgespr„chs zwischen Prinz Victor
+Steiner-Davion und Leftenant Renny Sanderlin
+
+
+SITUATION
+Mitsuhama-BergrЃcken, Schuyler
+Nebelparder-Besatzungszone
+13. August 3059
+    Die SBVS griffen die Welt Schuyler am 10. August 3059 mit einer von
+Prinz Victor als "Dream Team" bezeichneten  Gruppe aus Verb„nden an: der
+10. Lyranischen Garde, den 1. Genyosha, den Davion Heavy Guards, den St.-
+Ives-Lanciers, der 4. Wolfsgarde und der 91. ComGuards-Division. Sie
+trafen dort auf den heftigen Widerstand zweier gut vorbereiteter
+GarnisonsSternhaufen, letztendlich vermochten die Parder gegen eine solche
+Konzentration von Kr„ften jedoch nichts auszurichten. Die SBVS kamen drei
+Tage lang gut voran, wobei sie die Clanner regelrecht vor sich her
+trieben. Ein Sternhaufen knickte am Olasin-Fjord unter dem Druck der St.-
+Ives-Lanciers, Wolfsgarde und ComGuards ein. Der andere Sternhaufen
+gelangte bis zum Mitsuhama-BergrЃcken und schien fest entschlossen, diese
+Position zu halten. W„hrend die 1. Genyosha und Davion Heavy Guards ein
+Flankierungsman”ver gegen die Clantruppen ausfЃhrten und sie somit an Ort
+und Stelle festnagelten, fЃhrte Prinz Victor die 10. Lyranische Garde in
+einem direkten Angriff gegen den Sternhaufen, in der festen Absicht, ihnen
+genauso gegenЃberzutreten, wie es sich fЃr einen echten Samurai des
+Drachen ziemt.
+
+
+SPIELVORBEREITUNGEN
+    Legen Sie die beiden BattleTech-Spielpl„ne auf die in der
+Graphikdatei SZ-KARTE.PCX gezeigte Weise aus. Verwenden sie zu diesem
+Zweck die Karten "Fluбtal" (River Valley) aus GEOTECH I und
+"HЃgellandschaft 1" (Rolling Hills #1) aus GEOTECH II. Der gezeigte Fluб
+markiert eine schmale Serpentine. Dies bedeutet, daб ein BattleMech auf
+diesem Spielplan lediglich den Fluб selbst und das Gel„nde in einer
+Entfernung von zwei Hexen links und rechts davon benutzen kann. B„ume und
+HЃgel, die sich innerhalb dieses Bereichs befinden, stellen gЃltige
+Gel„ndemerkmale dar. S„mtliches Terrain auбerhalb dieses Bereichs gilt
+entweder als Steilwand oder Abgrund und kann nicht betreten werden.
+Die normalen Auswirkungen von Wasserhexen auf Bewegung und Deckung werden
+in diesem Szenario ignoriert.
+ANGREIFER
+    Angreifer sind Prinz Victor Steiner-Davion und Leftenant Renny
+Sanderlin.
+
+    Archon-Prinz Victor Steiner-Davion (Pilot 4, SchЃtze 2), Daishi A
+    Leftenant Renny Sanderlin (Pilot 4, SchЃtze 2), PTR-4D Penetrator
+
+Aufstellung
+    Die Angreifer kommen in der Bewegungsphase der ersten Runde Ѓber den
+sЃdlichen Kartenrand ins Spiel, wobei sie die oben geschilderten
+Einschr„nkungen beachten mЃssen. Zu Beginn des Szenarios hat Victor die
+FЃhrung Ѓbernommen.
+
+VERTEIDIGER
+Verteidiger ist der Omega-Stern des 4. Parder-Verbandes, der
+zurЃckgelassen wurde, um den RЃckzug der Hauptstreitmacht zu decken.
+
+4. Parder-Verband, Omega-Stern
+    Sterncommander Elyssia Furey (Pilot 4, SchЃtze 3), Man O' War A
+    MechKrieger Damon (Pilot 4, SchЃtze 2), Hankyu C
+    MechKrieger Shane (Pilot 3, SchЃtze 3), Peregrine
+    MechKrieger Tanya (Pilot 3, SchЃtze 4), Grendel PRIME
+    MechKrieger Grant (Pilot 4, SchЃtze 3), Shadow Cat A
+
+Aufstellung
+    Der "Grendel" wird in einer Entfernung von maximal 2 Feldern von Hex
+0910 und die "Shadow Cat" maximal 2 Felder von Hex 1005 entfernt auf dem
+Spielplan "Fluбtal" plaziert. Beide mЃssen im Bereich der oben definierten
+Serpentine bleiben. Der "Man O' War" wird auf dem n”rdlichen Spielplan an
+das Ende der Serpentine gestellt (Hex 0816) und die restlichen beiden
+Mechs ebenfalls auf den n”rdlichen Spielplan, wobei sie bei der
+Aufstellung eine Entfernung von mindestens 10 Hexen zum "Man O' War"
+aufweisen mЃssen.
+
+
+SIEGESBEDINGUNGEN
+    Das Gefecht dauert solange an, bis eine der beiden Parteien zerst”rt
+wurde.
+    Der SBVS-Spieler erringt einen eindeutigen Sieg, falls sowohl Prinz
+Victor als auch Renny Sanderlin noch Ѓber einsatzbereite Mechs verfЃgen,
+nachdem sie alle fЃnf ClanMechs ausschalten oder zerst”ren konnten.
+(Soweit es die Bestimmung des Ausmaбes eines Sieges betrifft, gilt ein
+Mech, dem ein Bein fehlt, nicht l„nger als einsatzbereit.) Der
+SBVS-Spieler hat einen knappen Sieg errungen, wenn beide SBVS-Mechs auf
+den BergrЃcken ("HЃgellandschaft 1") gelangen konnten, einer der beiden
+SBVS-Mechs allerdings kampfunf„hig oder zerst”rt wurde, bevor die letzen
+beiden Clanmaschinen ausgeschaltet werden konnten. Wenn zumindest einer
+der beiden SBVS-Mechs noch teilweise einsatzf„hig ist und alle fЃnf
+ClanMechs zerst”rt werden konnten, hat der SBVS-Spieler lediglich einen
+Teilsieg errungen. Wenn beide Mechs im Kampf verlorengingen oder Prinz
+Victor get”tet wurde, hat der SBVS-Spieler das Szenario verloren.
+    Der Clan-Spieler gewinnt einen eindeutigen Sieg, wenn er die SBVS-
+Mechs zerst”ren konnte, ohne dabei mehr als einen ClanMech zu verlieren.
+Falls die Clantruppen lediglich zwei Mechs in dem Prozeб verlieren, hat
+der Clan-Spieler einen knappen Sieg errungen, und bei nur drei Mechs einen
+Teilsieg. Falls der Clan-Spieler vier oder mehr Mechs verliert, hat er
+verloren, selbst wenn die Claneinheit zuletzt allein auf dem Schlachtfeld
+sein sollte.
+    In diesem Szenario k”nnen also auch beide Seiten verlieren.
+
+SONDERREGELN
+    FЃr dieses Szenario gelten die folgenden Sonderregeln.
+
+Schuбlinie
+    Ein ClanMech darf sich weder bewegen noch feuern, bis er erstmals
+Ѓber eine Schuбlinie zu Renny oder Victor verfЃgt. Auf dem sЃdlichen
+Spielplan gilt eine Schuбlinie als blockiert, wenn sie durch ein Hex
+verl„uft, das nicht Teil der (oben definierten) Serpentine ist.
+
+Per Zufall ermittelte Sch„den
+    Der "Grendel" und die "Shadow Cat" haben bei vorausgegangenen
+Luftangriffen Sch„den davongetragen. Um diese zu bestimmen, wЃrfelt der
+Clan-Spieler fЃr jeden dieser beiden Mechs mit 2W6+1. Das Ergebnis stellt
+die jeweils erlittenen Schadenspunkte dar. Dieser Schaden wird in
+FЃnfergruppen aufgeteilt und mit Hilfe der Front/RЃcken-Spalte auf der
+Tabelle "BattleMech Trefferzonen" auf die Maschinen verteilt. Sollte es
+dabei zu kritischen Sch„den kommen, werden diese ganz normal wirksam,
+auбer in den folgenden F„llen: 3. Reaktortreffer, 2. Gyroskoptreffer,
+Cockpittreffer, 2. HЃftgelenkstreffer, sowie alle kritischen Treffer, die
+zur Zerst”rung eines Beines, des Kopfes oder des mittleren Torsos
+fЃhren wЃrden.
+
+Spezielle F„higkeiten
+    Victor Steiner-Davion erh„lt einen Modifikator von -2 auf die
+Zielzahl seiner Schuбwaffenangriffe, wenn er in der betreffenden Runde
+lediglich die H„lfte oder weniger seiner Bewegungspunkte beim Gehen, oder
+einen Modifikator von -1, wenn er die H„lfte oder weniger seiner
+Bewegungspunkte beim Laufen verbraucht hat.
+    Falls Sterncommander Elyssia Furey w„hrend einer Runde jegliche
+Bewegung vermeidet, darf ihr Mech bereits am Ende der betreffenden
+Bewegungsphase und zudem mit einem halbierten Modifikator fЃr die Bewegung
+des Zieles (aufrunden) feuern.
+
+Ehrenstufen
+    Die Nebelparder mЃssen sich in diesem Szenario an die Bedingungen der
+Ehrenstufe 2 halten (siehe "Clanehre" in u
+
+## kurvsgb.zip (Old BattleTech scenario)
+
+- Local file: `pages/oldbattletech/oldbattletech_kurvsgb_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/szenarien/kurvsgb.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 1 entries:
+  kurvsgb.pdf (11035 bytes)
+
+## gesetzdk.zip (Old BattleTech scenario)
+
+- Local file: `pages/oldbattletech/oldbattletech_gesetzdk_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/szenarien/gesetzdk.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 35 entries:
+  GESETZDK.TXT (15176 bytes)
+  LIESMICH.DOC (29184 bytes)
+  LIESMICH.TXT (3898 bytes)
+  SZ-KARTE.PCX (80462 bytes)
+  VERT-01.PCX (195070 bytes)
+  VERT-02.PCX (203228 bytes)
+  VERT-03.PCX (195607 bytes)
+  VERT-04.PCX (200289 bytes)
+  VERT-05.PCX (194581 bytes)
+  VERT-06.PCX (200273 bytes)
+  VERT-07.PCX (199145 bytes)
+  VERT-08.PCX (194611 bytes)
+  VERT-09.PCX (200333 bytes)
+  VERT-10.PCX (201651 bytes)
+  VERT-11.PCX (259255 bytes)
+  ANGR-01.PCX (197952 bytes)
+  ANGR-02.PCX (191253 bytes)
+  ANGR-03.PCX (198752 bytes)
+  ANGR-04.PCX (191961 bytes)
+  ANGR-05.PCX (200713 bytes)
+  ANGR-06.PCX (198495 bytes)
+  ANGR-07.PCX (197569 bytes)
+  ANGR-08.PCX (200090 bytes)
+  ANGR-09.PCX (204492 bytes)
+  ANGR-10.PCX (206185 bytes)
+  ANGR-11.PCX (201650 bytes)
+  ANGR-12.PCX (193748 bytes)
+  ANGR-13.PCX (211853 bytes)
+  ANGR-14.PCX (198977 bytes)
+  ANGR-15.PCX (205020 bytes)
+  ANGR-16.PCX (198047 bytes)
+  ANGR-17.PCX (197972 bytes)
+  ANGR-18.PCX (204331 bytes)
+  ANGR-19.PCX (159299 bytes)
+  GESETZDK.DOC (24064 bytes)
+
+--- Preview: GESETZDK.TXT ---
+
+DAS GESETZ DES KRIEGES
+
+ISA-Befrager: Als Sternenbund-Truppen auf Jeronimo gelandet sind, haben
+Sie deren Batchall zurЃckgewiesen. Warum?
+Kotare: Sternenbund-Truppen? Suratbrut. Heuerlinge und Verr„ter.
+ISA-Befrager: Also haben Sie lieber Ihren gesamten Sternhaufen vergeudet?
+Kotare: Der Tod eines Kriegers in der Schlacht stellt niemals eine
+Vergeudung dar.
+ISA-Befrager: Selbst, nachdem man ihn im Stich gelassen hat? Der
+BefehlsTrin„rstern der Omega-Galaxis ist im Juli von Jeronimo geflohen.
+Kotare: Selektierung. Wir verfЃgten Ѓber zu geringe Ressourcen fЃr einen
+RЃckzug aller, also sind wir zurЃckgeblieben, um die Flucht der anderen zu
+decken.
+ISA-Befrager: Ein nobles Opfer, aber Sie haben immer noch nicht meine
+eigentliche Frage beantwortet: Warum haben Sie sich dem Batchall
+verweigert?
+Kotare: Sie geh”rten nicht zu den Clans. Sie beschmutzen unsere
+Traditionen und das Andenken des Sternenbundes.
+ISA-Befrager: Aber wie steht es mit der Ersten Wolfslegion?
+Kotare: (spuckt aus) Verr„ter. Wer mit der Einheit bricht-
+ISA-Befrager: Ersparen Sie mir den Sermon. Sie behaupten, daб sie das
+Andenken des Sternenbundes beschmutzen, aber halten die Clans selbst nicht
+auch den Sternenbund in Ehren? Warum haben Sie sich dann gegen den
+Sternenbund zur Wehr gesetzt?
+Kotare: Welchen Sternenbund? Euer sogenannter neuer Sternenbund ist eine
+einzige LЃge. Wir verehren den Sternenbund. Wir streben nach der
+Wiederkehr des wahren Sternenbundes.
+ISA-Befrager: Sie wollen also einen Bund, der von den Clans angefЃhrt
+wird, anstatt von der Inneren Sph„re?
+Kotare: Die M„chte der Inneren Sph„re haben den Sternenbund zerst”rt.
+ISA-Befrager: Diesen Verdienst sollten Sie wohl lieber Amaris dem
+Usurpator zurechnen.
+Kotare: Die Groбen H„user waren korrupt und haben sich gegenseitig
+bek„mpft. Sie haben den Sternenbund verraten.
+ISA-Befrager: Ich dachte immer, die Clans wЃrden an "das Recht des
+St„rkeren" glauben?
+Kotare: Die St„rksten werden obsiegen und die Schwachen werden untergehen.
+ISA-Befrager: Und was sagt uns das Ѓber die Nebelparder?
+    -Auszug aus der Niederschrift einer Befragung, Delinquent 1508:
+Sterncolonel Ralph Kotare.
+
+
+SITUATION
+Stormcast Plains, Jeronimo
+Nebelparder-Besatzungszone
+15. September 3059
+    Obwohl der gr”бte Teil der Parder-Streitkr„fte in der Besatzungszone
+bis Mitte August eliminiert worden war oder sich zurЃckgezogen hatte,
+waren noch vereinzelte Truppenansammlungen zurЃckgeblieben. Vier Welten
+befanden sich noch in den H„nden der Parder, deren Truppen dort entweder
+nicht f„hig oder nicht willens zur Flucht waren. Die heftigste Gegenwehr
+schlug den SBVS auf den Welten Albiero und Jeronimo entgegen, wo
+unerbittliche Clanoffiziere auf einem Kampf bis zum Tod bestanden. Auf
+Jeronimo traten vier Eliteverb„nde der SBVS gegen einen ClanSternhaufen
+der Garnisonsklasse an, und keine der beiden Seiten gab Pardon.
+
+
+SPIELVORBEREITUNGEN
+    Legen Sie die BattleTech-Spielpl„ne auf die in der Graphikdatei SZ-
+KARTE.PCX gezeigte Weise aus. Hierzu ben”tigen Sie die Spielpl„ne
+"Fluбtal" (River Valley) aus GEOTECH I, "HЃgellandschaft 1" (Rolling Hills
+#1) aus GEOTECH II, "Groбer See 2" (Large Lakes #2) und "Dichter Wald 2"
+(Heavy Forest #2) aus GEOTECH III, sowie den Spielplan "Open Terrain #1"
+aus GEOTECH IV und einen Standard-BattleTech-Spielplan aus der Grundbox
+oder GEOTECH I.
+
+ANGREIFER
+    Angreifer sind Teile der 1. Bataillons der 1. Kell Hounds (The Dragon
+Dogs) und der 1. Wolfslegion. Jeder Elementarstrahl besteht, so nicht
+anders vermerkt, aus fЃnf Elementaren mit leichten Lasern.
+
+BefehlsLanze des 1. Bataillons, 1. Kell Hounds
+    Major Christian Kell (Pilot 1, SchЃtze 1), Ryoken PRIME
+    Lieutenant Bernard Lamp (Pilot 3, SchЃtze 1), Puma PRIME
+    Lydia Desmoulins (Pilot 3, SchЃtze 2), TMP-3M Tempest
+    Rowland Gracian (Pilot 4, SchЃtze 3), Fenris PRIME
+
+FeuerunterstЃtzungsLanze, 1. Kell Hounds
+    Lieutenant Barbara Huss (Pilot 3, SchЃtze 3), CES-3R Caesar
+    Gerard Nabokov (Pilot 4, SchЃtze 2), PTR-4D Penetrator
+    Sergeant Helen Selden (Pilot 2, SchЃtze 1), ON1-K Orion
+    Kurt Rifkin (Pilot 3, SchЃtze 2), MAD-5D Marauder
+
+BefehlsStern, 1. Wolfslegion
+    Sterncolonel Evantha Fetladral (SchЃtze 2), Elementarstrahl 1
+    Sterncommander Anatole Kerensky (Pilot 1, SchЃtze 2), Mad Cat PRIME
+    MechKrieger Clifford (Pilot 2, SchЃtze 2), Thor D
+    MechKrieger Golm (Pilot 1, SchЃtze 2), Loki PRIME
+    MechKrieger Hollif (Pilot 3, SchЃtze 1), Fenris D
+    MechKrieger Edora (Pilot2, SchЃtze2), Daishi PRIME
+    Strahlcommander Adri (SchЃtze 2), Elementarstrahl 2
+
+AngriffsStern, Trin„rstern Alpha, 1. Wolfslegion
+    Sterncommander Cosmo Carns (Pilot 3, SchЃtze 2), Man 'O War C
+    MechKrieger Mhong (Pilot 3, SchЃtze2), Black Hawk PRIME
+    MechKrieger Llewellyn (Pilot 3, SchЃtze 2), Ryoken PRIME
+    MechKrieger Iona (Pilot 1, SchЃtze 1), Vulture B
+    MechKrieger Piero (Pilot 2, SchЃtze 2), Mad Cat PRIME
+    Strahlcommander Jana (SchЃtze 2), Elementarstrahl 1
+    Strahlcommander Arlee Shaw (SchЃtze 2), Elementarstrahl 2
+
+Aufstellung
+    Die beiden Lanzen der Kell Hounds betreten die Karte in der
+Bewegungsphase von Spielrunde 1 Ѓber die SЃdseite. Die Truppen der
+Wolfslegion kommen in der Bewegungsphase von Runde 4 Ѓber die ”stliche
+Kartenseite ins Spiel.
+
+
+VERTEIDIGER
+    Verteidiger ist der BefehlsTrin„rstern des 10. Parder-Verbandes.
+Jeder Elementarstrahl besteht, so nicht anders angegeben, aus fЃnf
+Elementaren mit leichten Lasern.
+
+BefehlsBin„rstern Alpha
+    Sterncolonel Ralph Kotare (Pilot 2, SchЃtze 1), Shadow Cat A
+    Sterncaptain Sia (Pilot 3, SchЃtze 4), Goshawk
+    MechKrieger Anura (Pilot 4, SchЃtze 2), Hunchback IIC
+    MechKrieger Bevan (Pilot 3, SchЃtze 2), Rifleman IIC
+    MechKrieger Lea (Pilot 4, SchЃtze 3), Galahad
+    Strahlcommander Mari Nevversan (SchЃtze 1), Elementarstrahl 1
+    Strahlcommander James (SchЃtze 2), Elementarstrahl 2
+    Strahlcommander Colum (SchЃtze 2), Elementarstrahl 3 (Flammer)
+    Strahlcommander Lytton (SchЃtze 2), Elementarstrahl 4
+    Strahlcommander Nicholas (SchЃtze 3), Elementarstrahl 5
+
+KampfBin„rstern Alpha
+    Sterncommander Saran (Pilot 4, SchЃtze 2), Dragonfly PRIME
+    MechKrieger Francois (Pilot 4, SchЃtze 4), Mad Cat C
+    MechKrieger Ihara (Pilot 2, SchЃtze 2), Galahad
+    MechKrieger Miguel (Pilot 3, SchЃtze 4), Vulture A
+    MechKrieger Ezra (Pilot 4, SchЃtze 3), Loki PRIME
+    Strahlcommander Nadine (SchЃtze 2), Elementarstrahl 1
+(Maschinengewehre)
+    Strahlcommander William (SchЃtze 2), Elementarstrahl 2
+(Maschinengewehre)
+    Strahlcommander Hector (SchЃtze 3), Elementarstrahl 3
+    Strahlcommander Soren (SchЃtze 3), Elementarstrahl 4
+    Strahlcommander Maynard (SchЃtze 3), Elementarstrahl 5
+(Maschinengewehre)
+
+Aufstellung
+    Der verteidigende Spieler plaziert seinen Einheiten zuerst. Er darf
+seine Truppen dabei an beliebigen Stellen auf den Spielpl„nen "Groбer See"
+und "HЃgellandschaft" aufstellen.
+
+
+SIEGESBEDINGUNGEN
+    Das Szenario endet, sobald eine der beiden Parteien zerst”rt ist oder
+zum vollst„ndigen RЃckzug gezwungen wurde. Sobald dies eingetreten ist,
+werden die Siegespunkte zusammengez„hlt und mit der Tabelle "Ausmaб des
+Sieges" verglichen.
+
+Aktion                                           Siegespunkte
+Pro zerst”rtem Mech der IS/des Clans Wolf                   10
+Pro zerst”rtem Elementarstrahl des Clans Wolf                5
+Pro zum RЃckzug gezwungenem Mech der IS/des Clans Wolf        8
+Pro zum RЃckzug gezwungenem Elementarstrahl des Clans Wolf     3
+Pro zerst”rtem Mech der Parder                            -5
+Pro zerst”rtem Elementarstrahl der Parder                   -3
+
+--------------------------------------------------------------------------
+
+                            Ausmaб des Sieges
+
+        151 oder mehr     љberw„ltigender Sieg der Clans
+        101 bis 150       Eindeutiger Sieg der Clans
+        
+
+## goetwind.zip (Old BattleTech scenario)
+
+- Local file: `pages/oldbattletech/oldbattletech_goetwind_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/szenarien/goetwind.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 37 entries:
+  VERT-02.PCX (191991 bytes)
+  VERT-03.PCX (192786 bytes)
+  VERT-04.PCX (196411 bytes)
+  VERT-05.PCX (198636 bytes)
+  VERT-06.PCX (195256 bytes)
+  VERT-07.PCX (194689 bytes)
+  VERT-08.PCX (200141 bytes)
+  VERT-09.PCX (197580 bytes)
+  VERT-10.PCX (193942 bytes)
+  VERT-11.PCX (194111 bytes)
+  VERT-12.PCX (200179 bytes)
+  VERT-13.PCX (187958 bytes)
+  VERT-14.PCX (182812 bytes)
+  VERT-15.PCX (173606 bytes)
+  VERT-16.PCX (151696 bytes)
+  ANGR-01.PCX (201330 bytes)
+  ANGR-02.PCX (194657 bytes)
+  ANGR-03.PCX (203317 bytes)
+  ANGR-04.PCX (200338 bytes)
+  ANGR-05.PCX (193834 bytes)
+  ANGR-06.PCX (188925 bytes)
+  ANGR-07.PCX (193013 bytes)
+  ANGR-08.PCX (195080 bytes)
+  ANGR-09.PCX (200229 bytes)
+  ANGR-10.PCX (195618 bytes)
+  ANGR-11.PCX (160322 bytes)
+  ANGR-12.PCX (195516 bytes)
+  ANGR-13.PCX (197141 bytes)
+  ANGR-14.PCX (194318 bytes)
+  ANGR-15.PCX (197911 bytes)
+  ANGR-16.PCX (195596 bytes)
+  GOETWIND.DOC (68608 bytes)
+  GOETWIND.TXT (17637 bytes)
+  LIESMICH.DOC (11776 bytes)
+  LIESMICH.TXT (4054 bytes)
+  SZ-KARTE.PCX (90873 bytes)
+  VERT-01.PCX (196024 bytes)
+
+--- Preview: GOETWIND.TXT ---
+
+G™TTLICHER WIND
+
+Gelber Vogel kommt
+Drache und Fuchs halten stand
+Kamikaze weht
+
+    Die Stimme, die Ѓber die knisternde Funkverbindung zu h”ren war,
+klang alarmiert. "Nachschubfort Klinge wird gegenw„rtig von Pardertruppen
+in einer St„rke von zwei Sternen angegriffen. Die Garnison dort ist nur
+schwach besetzt; die 14. Alshain rЃcken zur Verst„rkung heran, werden
+allerdings erst in dreiбig - ich wiederhole: Drei-Null - Minuten dort
+eintreffen. Der FЃhrungsstab in Klinge rechnet gegenw„rtig damit,
+Ѓberrannt zu werden. Nachschubfort Bambus hat vor 20 Minuten die Sichtung
+von Clan-Truppen gemeldet und ist seitdem verstummt. Wir sch„tzen, daб es
+bereits Ѓberrannt wurde.
+    "Wie das?" fragte sich Sho-sa Ishigaki im Cockpit seines
+"Firestarter". Nach der kЃrzlichen Ankunft der 14. R„cher von Herndon
+befanden sich nun vier erstklassige BattleMech-Regimenter auf McAlister.
+Den Berichten zufolge waren allerdings nur zwei oder drei Trin„rSterne der
+Clans gelandet. Nur ein VerrЃckter wЃrde angesichts eines solchen
+Kr„fteverh„ltnisses angreifen. Ein VerrЃckter ... oder ein Verzweifelter.
+    Von seiner Position auf der Spitze eines Berges aus blickte er hinab
+auf die Ebene, die sich vor Nachschubfort Seide erstreckte. Irgendwo dort
+drauбen lauerten sie. Vielleicht zwei Sterne, mit GefechtsrЃstungen zur
+UnterstЃtzung. Von seinem Aussichtspunkt aus hatte er die
+Triebwerksstrahlen der niedergehenden LandungsSchiffe deutlich ausmachen
+k”nnen.
+    Die Funkverbindung erwachte mit einem Krachen erneut zum Leben. "Sho-
+sa, wir orten einen љberflug. FЃnftausend Meter. Klassifiziert als
+Overlord-C, Sir." Ishigaki schaute auf und erkannte die Kondensstreifen
+vor dem tiefblauen Himmel.
+    "Sie scheinen zu verlangsamen. Moment mal. љberflug scheint
+auseinanderzubrechen." Es gab ein kurzes statisches Rauschen.
+    Ishigaki begriff bereits wenige Augenblicke vor dem
+Radarspezialisten, was da gerade ablief. Er hieb auf den Sendeknopf an
+seinem SteuerknЃppel. "Kuso! Lawine! Lawine! S„mtliche Lanzen ziehen sich
+sofort zum StЃtzpunkt zurЃck. Die Landung war nur vorget„uscht. Sie kommen
+jetzt statt dessen per Kampfabwurf herein."
+    Und das 22. Dieron befand sich genau am falschen Platz, um dem
+Angriff zu begegnen.
+
+
+SITUATION
+Nachschubfort Seide, McAlister
+Draconis-Kombinat
+27. Juli 3059
+
+    Der 2. Parder-Verband war sich darЃber im Klaren, daб sein Angriff
+auf McAlister einem Selbstmordversuch gleichkam, trotzdem gedachte es
+seine Haut so teuer wie nur m”glich zu verkaufen. Die Clan-Wacht hatte die
+Positionen einiger wichtiger Nachschub-Sammellager ausmachen k”nnen, und
+nun befand sich der Verband im Anflug, um diese zu zerst”ren, immer in der
+Hoffnung, daб die SBVS durch die Verluste an AusrЃstung und
+VersorgungsgЃtern in Zukunft daran gehindert werden wЃrden, diese Welt als
+Ausgangspunkt fЃr ihre Operationen zu benutzen.
+    Die Nachschubforts erwiesen sich als schwer bewacht, jedes verfЃgte
+zu seinem Schutz Ѓber mindestens zwei Mechkompanien und zus„tzliche
+Hilfstruppen, die sich in gut zu verteidigenden, befestigten Stellungen
+befanden, die so undurchdringlich waren, wie die VSDK es nur zu leisten
+vermochten. Jede Streitmacht, der es gelang, in ein Nachschubfort
+einzudringen, durfte nicht damit rechnen, es hinterher auch wieder
+verlassen zu k”nnen.
+    Diese Planung besaб nur einen Fehler: den angreifenden Nebelparder
+war ihr љberleben vollkommen gleichgЃltig.
+
+
+SPIELVORBEREITUNGEN
+
+    Die BattleTech-Spielpl„ne werden wie in der Graphikdatei SZ-KARTE.PCX
+gezeigt ausgelegt. Hierzu ben”tigt man den Spielpl„ne "WЃste" (Desert
+Hills #2) aus GEOTECH I und "Groбer Berg 2" (Large Mountain #2) aus
+GeoTech IV.
+    Die in der Folge beschriebenen Geb„ude werden als Bunker auf dem
+Spielplan "Groбer Berg 2" plaziert. Weitere Informationen hierzu befinden
+sich im Abschnitt Bunker (siehe unter Sonderregeln).
+
+        Hex-Nr.Geb„udeart  KF  Bunker-Bewaffnung
+        0704    HD1     100 2 ER-S-Laser, 1 LSR 20
+        0711    HD1     100 4 ER-S-Laser
+        0814    HD1     100 2 ER-S-Laser, 1 LSR 20
+        1206    HD1     100 2 ER-S-Laser, 1 LSR 20
+        0313    H1      75  1 AK/10, 2 Mittelschwere Laser
+        0403    H1      75  1 AK/10, 2 Mittelschwere Laser
+        1103    H1      75  1 AK/10, 2 Mittelschwere Laser
+        1211    H1      75  1 AK/10, 2 Mittelschwere Laser
+
+Auбerdem sollte der Verteidiger noch acht mittlere 1-Hex-Geb„ude und acht
+leichte 1-Hex-Geb„ude auf den "Groбer Berg 2"-Spielplan verteilen, die
+dann verschiedene Lagerh„user und Baracken darstellen.
+
+
+ANGREIFER
+    Angreifer sind Elemente des 2. Parder-Verbandes. Jeder
+ElementarStrahl besteht, falls nicht anders angegeben, aus fЃnf
+Elementaren mit leichten Lasern.
+
+SchlachtStern Gamma
+    Sterncaptain Nicholas Wimmer (Pilot 4, SchЃtze 2), Black Hawk B
+    Sterncommander Dannis (Pilot 5, SchЃtze 4), Galahad
+    MechKrieger Konstantin (Pilot 4, SchЃtze 2), Night Gyr PRIME
+    MechKrieger Juanita (Pilot 4, SchЃtze 2), Rifleman IIC
+    MechKrieger Creed (Pilot 5, SchЃtze 3), Vulture C
+
+AngriffsNova Gamma
+    Sterncommander Caesar Furey (Pilot 1, SchЃtze 0), Peregrine
+    MechKrieger Heinz (Pilot 3, SchЃtze 3), Koshi B
+    MechKrieger Nathan (Pilot 2, SchЃtze 2), Puma A
+    MechKrieger Max (Pilot 4, SchЃtze 2), Ryoken D
+    MechKrieger Ronson (Pilot 5, SchЃtze 3), Hunchback IIC
+    Strahlcommander Jey Perez (SchЃtze 2), ElementarStrahl 1
+    Strahlcommander August (SchЃtze 3), ElementarStrahl 2
+    Strahlcommander Dent (SchЃtze 3), ElementarStrahl 3 (MGs)
+    Strahlcommander Rig (SchЃtze 3), ElementarStrahl 4 (Flammer)
+
+Omega-Stern Gamma
+    Sterncommander Hessop (Pilot 5, SchЃtze 3), Puma D
+    MechKrieger Sovinda (Pilot 4, SchЃtze 3), Shadow Hawk IIC
+    MechKrieger Piers (Pilot 3, SchЃtze 3), Griffin IIC
+    MechKrieger Reza (Pilot 4, SchЃtze 3), Ryoken PRIME
+    MechKrieger Shun (Pilot 3, SchЃtze 3), Hunchback IIC
+
+Aufstellung
+    Der Angreifer stellen sich als zweiter auf. Es hat dabei die Wahl,
+beliebig viele seiner Einheiten in einer Entfernung von maximal 4 Hexen
+zum n”rdlichen Kartenrand aufzustellen. Alternativ dazu darf er auch
+beliebig viele seiner Einheiten in Reserve halten, um sie zu einem
+sp„teren Zeitpunkt des Szenarios per Luftlandung ins Spiel zu bringen.
+Siehe unter Clan-Luftlandung (Sonderregeln).
+
+
+VERTEIDIGER
+    Verteidiger sind Elemente des 22. Dieron-Regiments, die noch von
+Davion Assault Guards unterstЃtzt werden.
+
+Elemente des 22. Dieron Regiments
+
+KampfLanze
+    Sho-sa Akito Ishigaki (Pilot 4, SchЃtze 4), FS9-OA Firestarter
+    Chu-i Alan McFarland (Pilot 4, SchЃtze 3), HM-1 Hitman
+    Raphael Burman (Pilot 5, SchЃtze 4), WFT-1 Wolftrap
+    Malachai Ross (Pilot 4, SchЃtze 4), LNX-9Q Lynx
+
+SchlachtLanze
+    Chu-i Keiko Miura (Pilot 4, SchЃtze 3), BJ2-OC Blackjack
+    Kashira James Hill (Pilot 5, SchЃtze 4), BHKU-OB Black Hawk-KU
+    Jack Musikant (Pilot 4, SchЃtze 3), CN9-D Centurion
+    Fumi Hunada (Pilot 4, SchЃtze 2), MAD-5D Marauder
+
+Elemente der Davion Assault Guards
+
+AngriffsLanze
+    Leftenant Autumn Robson (Pilot 4, SchЃtze 4), AXM-2N Axman
+    Sergeant Herbert Norton (Pilot 4, SchЃtze 3), NGS-4S Nightsky
+    Vijay Lim (Pilot 3, SchЃtze 3), CN9-D Centurion
+    Al Weiss (Pilot 3, SchЃtze 3), CTF-3D Cataphract
+
+Urbane AngriffsLanze, 2. Panzerregiment
+    Urbaner Panzerkampfwagen Typhoon (Fahrer 4, SchЃtze 3)
+    Urbaner Panzerkampfwagen Typhoon (Fahrer 4, SchЃtze 3)
+    Schwerer Panzerwagen Pilum (Fahrer 4, SchЃtze 3)
+    Schwerer Panzerwagen Pilum (Fahrer 4, SchЃtze 3)
+
+UnterstЃtzungsLanze, 2. Panzerregiment
+    Schwerer Panzer Demolisher (Fahrer 4, SchЃtze 3)
+    Schwerer Panzer Ontos (neue Version) (Fahrer 4, SchЃtze 3)
+    Schwerer Luftkissenpanzer Fulcrum (Fahrer 4, SchЃtze 3)
+    Artillerieraketenpanzer Chaparral (Fahrer 4, SchЃtze 3)
+
+1. Infanteriekompanie (provisorisch)
+    Fuбinfanteriezug (Sturmgewehr
+
+## kilian.zip (Old BattleTech scenario)
+
+- Local file: `pages/oldbattletech/oldbattletech_kilian_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/szenarien/kilian.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 18 entries:
+  AG-ERL-1.PCX (194211 bytes)
+  AG-ERL-2.PCX (187037 bytes)
+  AG-ERL-3.PCX (188916 bytes)
+  AG-ERL-4.PCX (185299 bytes)
+  KILLIAN.TXT (6737 bytes)
+  LIESMICH.TXT (3808 bytes)
+  SPIELPL.PCX (139395 bytes)
+  VT-ARTIL.PCX (150535 bytes)
+  VT-BFL-1.PCX (201069 bytes)
+  VT-BFL-2.PCX (192732 bytes)
+  VT-BFL-3.PCX (189900 bytes)
+  VT-BFL-4.PCX (193595 bytes)
+  VT-INFAN.PCX (177210 bytes)
+  VT-PANZR.PCX (179630 bytes)
+  AG-BFL-1.PCX (194190 bytes)
+  AG-BFL-2.PCX (192429 bytes)
+  AG-BFL-3.PCX (191772 bytes)
+  AG-BFL-4.PCX (162892 bytes)
+
+--- Preview: KILLIAN.TXT ---
+
+
+                             DIE KILLIAN-HљGEL
+
+                          Ein BattleTech-Szenario
+
+
+
+
+VORGESCHICHTE
+
+Colonel Markus Barton ist Kommandeur des 2. Regiments von MaCarrons
+Armored Cavalry, das auch allgemein als Bartons Regiment bekannt ist,
+und er ist ein Mann mit einer Bestimmung. Vierzig Jahre lang hatte er auf
+eine Gelegenheit gewartet, die Entehrung seines Vaters durch die Hand von
+von Lester J. Otto zu r„chen. Eine erste Gelegenheit wurde von ihm vertan,
+doch nun hat er sich geschworen, kein zweites Mal einen Fehler zu begehen.
+     Im Jahr 3044 erf„hrt Archie McCarron, daб Haus Davion seine
+capellanische Grenzverteidigung verst„rkt, wovon auch der Planet Marlette
+betroffen ist, den die Konf”deration Capelle im 4. Nachfolgekrieg verloren
+hatte. Archie hatte sich bereits dafЃr entschieden, "Baxters Brawlwers" zu
+entsenden, um die Davions zu st”ren, doch als Barton w„hrend des Briefings
+erfuhr, daб Marlette von General Lester Otto befehligt wurde, bestand er
+darauf, den Einsatz selbst durchzufЃhren. Archie gestattete schlieбlich
+die Entsendung beider Regimenter nach Marlette.
+     Barton weiб, daб er auf Marlette seine zweite Chance erh„lt, und
+dieses Mal wird er Vergeltung Ѓben oder bei dem Versuch zugrundegehen.
+
+
+SITUATION: Marlette, 0724 Uhr, 14. Mai 3044
+
+Marcus Barton entsandte die "Wild Ones" zu einem Ablenkungsangriff auf den
+Raumhafen, um einige der VC-Verteidiger zu binden. Er selbst wandte sich
+zusammen mit seinem eigenen Regiment in Richtung Nordosten zur Stannic-
+BrЃcke und General Ottos Fort. Der Vorstoб zur BrЃcke wЃrde Ѓber die Ebene
+hinweg von "Waynes Wreckers" angefЃhrt, wobei die tats„chliche St„rke und
+das Ziel von Bartons Bataillon im Verborgenen bleiben sollten. Captain
+Martha Kitagawa und Elemente ihrer schweren Verfolgungskompanie, "Richards
+Reavers", bekamen den Auftrag, die Killian-HЃgel zu sichern, die entlang
+der geplanten Route des Vormarsches lagen. Ihr standen Teile der Marlette
+Rangers gegenЃber, die zum Mechbataillon der Marlette MCM geh”rten und vom
+2. Mobilen Infanterieregiment Marlettes unterstЃtzt wurden.
+     Captain Kitagawa fЃhrte ihre beiden Lanzen wohlgemut Ѓber die Ebene
+auf die in der Ferne auftauchenden HЃgel zu. Ihr Charger "Reiko" - so
+benannt nach einem legend„ren japanischen Helden - bewegte sich zum
+Rhytmus ihrer Gedanken. Theodore Kurita hatte Reiko Archie McCarron im
+Laufe seines Staatsbesuches in der Konf”deration Capella nach dem Krieg
+von 3039 geschenkt. Und Archie hatte Martha die Ehre zuteil werden lassen,
+seine neueste Errungenschaft in den Kampf zu fЃhren. Sie war fest
+entschlossen, ihm zu zeigen, daб sie sein Vertrauen verdient hatte.
+     Vorne in den HЃgel zogen die Marlette Rangers ihre Battlemechs und
+Panzer zusammen, um die "Wreckers" aufzuhalten. Die Vergr”бerung der
+Optoelektronik des Chargers erfasste den fЃhrenden Warhammer des Feindes,
+und Marthas Lippen verzogen sich zu einem L„cheln. Makus Barton hatte in
+aller ™ffentlichkeit damit geprahlt, daб er einen PPK-Schuб direkt durch
+das pers”nliche Abzeichen an General Lester Ottos BattleMech jagen wЃrde.
+Nun hatten die Ranger offensichlich in aller Eile ihre Mechs mit Kopien
+des Generalsabzeichens bemalt.
+     "Angriffsformation A-7, aggressiv!" rief Martha in ihr Comlink.
+W„hrend die beiden Lanzen ihre Positionen einnahmen, brachte sie Reiko ins
+Laufen. Sie richtete ihr Zielkreuz genau auf das frisch angebrachte Symbol
+auf der Brust des Davion-Warhammers aus und feuerte. Reiko erzitterte
+unter dem Abschuб des Doombuds, der todbringende Rauchfahnen ausspieh, und
+Martha schaute fasziniert zu, wie die Raketen im Flug ihre Bahn
+korrigierten und dann in den Warhammer einschlugen. Es war ein guter Tag,
+um zu sterben, und Captain Kitagawa wollte dafЃr sorgen, daб die Davion-
+Ranger auch genau das taten.
+
+
+SPIELVORBEREITUNGEN
+
+Legen sie die BattleTech-Karten wie im Graphikfile SPIELPL.PCX gezeigt
+aus. Sie ben”tigen die (leere) RЃckseite einer normalen BattleTech-Karte
+und den Spielplan HљGELLANDSCHAFT 1 (Rolling Hills #1). Der ”stliche
+Kartenrand gilt als die "Heimatseite" des Verteidigers.
+
+
+VERTEIDIGER
+
+Der Verteidiger setzt sich aus Elementen der 2. Kompanie, 2. Bataillon der
+Marlette Rangers (Mark Capella-Miliz), sowie Teilen des 2. Mobilen
+Infanterieregiments Marlette zusammen.
+
+Befehlslanze
+     Captain Peter Williams (BordschЃtze 2, Mechpilot 3), Warhammer-6R
+     Antonia Lowder (BordschЃtze 3, Mechpilot 4), Rifleman-3N
+     Bill Slocombe (BordschЃtze 4, Mechpilot 5), Enforcer-4R
+     Horatius Glenn (BordschЃtze 5, Mechpilot 5), Blackjack-1
+
+Panzerzug
+     (BordschЃtze 3, Fahrer 4), Manticore
+     (BordschЃtze 3, Fahrer 4), Manticore
+     (BordschЃtze 4, Fahrer 5), Bulldog
+     (BordschЃtze 4, Fahrer 5), Bulldog
+
+Infanteriekompanie
+     Drei ZЃge motorisierte Infanterie: Ein Zug mit Sturmgewehren, ein Zug
+     mit Maschinengewehren und ein Zug mit KSR.
+
+ArtillerieunterstЃtzung
+     Ein einzelnes Sniper-GeschЃtz, das auбerhalb des Gefechtsfeldes
+     aufgestellt wird.
+
+Aufstellung
+     Die Marlette Rangers stellen sich auf der HЃgel-Karte auf. Die
+     Infanterie darf versteckt aufgestellt werden.
+
+
+ANGREIFER
+
+Angreifer sind Elemente der 2. Kompanie, 3. Bataillon, Bartons Regiment
+von McCarrons Armored Cavalry.
+
+Befehlslanze
+     Captain Martha Kitagawa (BordschЃtze 2, Mechpilot 3), Charger-3K
+     Tara Kelly (BordschЃtze 3, Pilot 4), Ostsol-4D
+     Michael Miyano (BordschЃtze 3, Mechpilot 4), Ostroc-2C
+     Sevrin Montez (BordschЃtze 4, Mechpilot 4), Scorpion-1N
+
+Erkundungslanze
+     Ivor Powell Jones (BordschЃtze 3, Mechpilot 3), Phoenix Hawk-1
+     James Essex (BordschЃtze 3, Mechpilot 4), Clint-2-3T
+     Paolo Brielli (BordschЃtze 4, Mechpilot 4), Stinger-3R
+     Lucan Richert (BordschЃtze 4, Mechpilot 5), Wasp-1A
+
+Aufstellung
+     Die Angreifer kommen in der ersten Runde Ѓber die westliche
+     Kartenseite auf das Gefechtsfeld.
+
+
+SONDERREGELN
+
+FЃr Artillerie gelten die Regeln, wie sie im Datenpaket BT-ARI.EXE
+pr„sentiert werden.
+
+
+SIEGESBEDINGUNGEN
+
+Der Angreifer muб alle gegnerischen Mechs und Panzer entweder zerst”ren
+oder aber zum RЃckzug vom Gefechtsfeld zwingen.
+
+
+HISTORISCHER AUSGANG
+
+Die Geschwindigkeit und schiere Wildheit des Angriffs der Armored Cavalry
+auf die HЃgel Ѓberraschte die Verteidiger. Bartons Kr„ften gelang es, die
+Panzer und Infanterie der Zweiten zu Ѓberrennen und in der Folge zu
+zerst”ren. Die Ranger verloren die H„lfte ihrer Mechs, und der Rest erlitt
+schwere Sch„den.
+     Captain Kitagawas Truppe erlitt nur leichte Sch„den. Bartons
+einleitender Zug gegen Fort Bourgogne war ein gl„nzender Erfolg.
+
+
+
+--- Preview: LIESMICH.TXT ---
+
+
+
+                       DIE KILLIAN-HљGEL
+
+
+
+VORWORT
+
+Das vollst„ndige Datenpaket KILLIAN.EXE enth„lt die folgenden Dateien:
+
+  ->  LIESMICH.TXT (Vorwort und Erl„uterungen)
+  ->  KILLIAN.TXT (Szenariobeschreibung "Die Killian-HЃgel")
+
+  ->  SPIELPL.PCX (Darstellung des Szenario-Spielplans)
+  ->  VT-BEF-1.PCX (BattleMech-Datenblatt)
+  ->  VT-BEF-2.PCX (BattleMech-Datenblatt)
+  ->  VT-BEF-3.PCX (BattleMech-Datenblatt)
+  ->  VT-BEF-4.PCX (BattleMech-Datenblatt)
+  ->  VT-PANZR.PCX (Kettenfahrzeug-Datenblatt)
+  ->  VT-INFAN.PCX (Infanterie-Datenblatt)
+  ->  VT-ARTIL.PCX (Fahrzeug-/Artillerie-Datenblatt)
+  ->  AG-BEF-1.PCX (BattleMech-Datenblatt)
+  ->  AG-BEF-2.PCX (BattleMech-Datenblatt)
+  ->  AG-BEF-3.PCX (BattleMech-Datenblatt)
+  ->  AG-BEF-4.PCX (BattleMech-Datenblatt)
+  ->  AG-ERL-1.PCX (BattleMech-Datenblatt)
+  ->  AG-ERL-2.PCX (BattleMech-Datenblatt)
+  ->  AG-ERL-3.PCX (BattleMech-Datenblatt)
+  ->  AG-ERL-4.PCX (BattleMech-Datenblatt)
+
+Dieses Szenario wurde speziell zur Erg„nzung des in der Sparte
+ERWEITERUNGEN zu findenden Datenpakets BT-ARI.EXE zusammengestellt und
+sollte - soweit es die Artillerie betrifft - mit den dort pr„sentierten
+Regeln gespielt werden.
+Alle Datenbl„tter der in diesem Szenario verw
+
+## ctf.zip (Old BattleTech scenario)
+
+- Local file: `pages/oldbattletech/oldbattletech_ctf_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/szenarien/ctf.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 1 entries:
+  Battletech Capture the Flag.doc (34816 bytes)
+
+## loewen.zip (Old BattleTech scenario)
+
+- Local file: `pages/oldbattletech/oldbattletech_loewen_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/szenarien/loewen.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 15 entries:
+  VERT-04.PCX (187372 bytes)
+  VERT-05.PCX (194116 bytes)
+  VERT-06.PCX (194106 bytes)
+  ANGR-01.PCX (193565 bytes)
+  ANGR-02.PCX (187660 bytes)
+  ANGR-03.PCX (187558 bytes)
+  ANGR-04.PCX (186466 bytes)
+  LIESMICH.DOC (14848 bytes)
+  LIESMICH.TXT (3074 bytes)
+  LÖWEN.DOC (36352 bytes)
+  LÖWEN.TXT (6381 bytes)
+  SZ-KARTE.PCX (89336 bytes)
+  VERT-01.PCX (185810 bytes)
+  VERT-02.PCX (182887 bytes)
+  VERT-03.PCX (187609 bytes)
+
+--- Preview: LIESMICH.TXT ---
+
+
+            BATTLETECH-SZENARIO: IN DER H™HLE DES L™WEN
+
+
+VORWORT
+
+Das vollst„ndige Datenpaket L™WEN.EXE enth„lt die folgenden Dateien:
+
+  ->  LIESMICH.DOC/.TXT (Vorwort und Erl„uterungen)
+  ->  L™WEN.DOC/.TXT (Szenariobeschreibung "In der H”hle des L”wen")
+  ->  SZ-KARTE.PCX (Darstellung der Szenariokarte)
+  ->  ANGR-01.PCX (BattleMech-Datenblatt)
+  ->  ANGR-02.PCX (BattleMech-Datenblatt)
+  ->  ANGR-03.PCX (BattleMech-Datenblatt)
+  ->  ANGR-04.PCX (BattleMech-Datenblatt)
+  ->  VERT-01.PCX (BattleMech-Datenblatt)
+  ->  VERT-02.PCX (BattleMech-Datenblatt)
+  ->  VERT-03.PCX (BattleMech-Datenblatt)
+  ->  VERT-04.PCX (BattleMech-Datenblatt)
+  ->  VERT-05.PCX (BattleMech-Datenblatt)
+  ->  VERT-06.PCX (BattleMech-Datenblatt)
+
+Alle Datenbl„tter der in diesem Szenario verwendeten Einheiten liegen dem
+Datenpaket als fertig ausgefЃllte PCX-Graphikdateien bei, die vor dem
+Spiel nur noch ausgedruckt werden mЃssen. Desweiteren ben”tigen Sie zwei
+normale BattleTech-Karten aus der Grundbox. Zum Spielen wird die
+Regelstufe 1 verwendet
+Bitte beachten Sie auch noch die folgenden Erl„uterungen zu den
+Datenbl„ttern.
+
+
+DIE BATTLEMECH-/FAHRZEUG-DATENBLЋTTER
+
+Die fertig ausgefЃllten Datenbl„tter sind als PCX-Graphikdateien mit einer
+Aufl”sung von 640 x 875 bei 16 Farben (Graustufen) angelegt. Die relativ
+geringe Aufl”sung und Farbanzahl wurde fЃr diese Graphikdateien gew„hlt,
+um die DatenЃbertragung des Pakets wegen des (im Vergleich zu
+hochaufl”senden Graphiken) geringeren Datenumfangs m”glichst rasch und
+problemlos zu gestalten.
+
+Die Datenbl„tter selbst entsprechen weitestgehend der Ѓblichen BattleTech-
+Norm, sind jedoch um einige Details erg„nzt worden:
+
+Sie werden entdecken, daб die Munition der verschiedenen Waffensysteme auf
+den Datenbl„ttern direkt unterhalb des entsprechenden GeschЃtzes zusammen
+mit der Trefferzonenangabe in Form abkreuzbarer Punkte (ganz „hnlich wie
+bei den Panzerungspunkten) vermerkt wurde. Wir hoffen, daб Ihnen diese Art
+und Weise der Munitionsabrechnung entgegenkommt.
+Diese besondere Art der Munitionsverwaltung „ndert aber natЃrlich nichts
+an der Regel, nach der eine Waffe aus beliebigen Munitionskammern
+nachgeladen werden kann, solange es sich nur um den richtigen Munitionstyp
+handelt.
+
+Desweiteren werden sie den sogenannten "Rundenz„hler" bemerken, der Ihnen
+als kleine Spielhilfe dienen mag. In der Bewegungsphase jeder Runde k”nnen
+Sie nun das K„stchen mit der jeweiligen Bewegungsart der Einheit ankreuzen
+(G=Gehen, L=Laufen, S=Springen fЃr BattleMechs; bzw.
+E=Einsatzgeschwindigkeit, H=H”chstgeschwindigkeit fЃr Fahrzeuge),
+und gleich daneben auch noch die Anzahl der zurЃckgelegten Felder
+verzeichnen - beide Informationen werden in der Waffeneinsatzphase ja
+wieder ben”tigt. Auбerdem haben wir bei jedem Rundeneintrag einen kleinen
+Freiraum gelassen, um dort die W„rmeentwicklung nachhalten zu k”nnen.
+
+Wir hoffen, Sie finden diese kleinen Ged„chtnisstЃtzen nЃtzlich.
+
+Viel Spaб beim Spielen!
+                    Ihre BattleTech-Redaktion von FANPRO
+
+
+--- Preview: LÖWEN.TXT ---
+
+IN DER H™HLE DES L™WEN
+
+    Wir hatten die Konf”derations-Reservekavallerie seit Stunden
+verfolgt. Zwei ihrer Mechs hatten wir zerst”ren k”nnen, doch die anderen
+beiden waren uns aber immer einen Schritt voraus geblieben. Es handelte
+sich um leichte Maschinen, und deswegen h„tte es ihnen eigentlich nicht
+weiter schwerfallen sollen, uns zu entkommen. Vermutlich hatten wir sie
+aber so sehr besch„digt, daб sie langsamer geworden waren - oder sie
+wuбten ganz genau, daб sie uns in einen Hinterhalt locken wЃrden.
+    Jedenfalls hatten wir zu ihnen aufgeschlossen und waren gerade dabei,
+ihnen den Rest zu geben, als die Husaren auftauchten. Der Commando und der
+Spider allein w„ren kein groбes Problem fЃr uns gewesen, aber eine ganze
+Lanze aus frischen Panthern und Dervishs war da schon etwas ganz anderes.
+    Bill Bochte und ich warnten den General davor, noch l„nger an Ort und
+Stelle zu bleiben, doch sie wollte vorher unbedingt noch den Commando
+erledigen. Und dann erwies sich ihr Zeus als viel zu langsam, um noch
+rechtzeitig wegzukommen. Wir wollen sie dort nicht zurЃcklassen, aber sie
+gab uns drei Mal den direkten Befehl, zuletzt in einer Lautst„rke, daб uns
+die Ohren klingelten.
+    Ich sehe sie immer noch vor mir, die Autokanone auf Dauerfeuer, ein
+Panther als rauchendes Wrack auf den Felsen vor ihr liegend, der andere
+als kopfloser Zuschauer daneben stehend. Die beiden Dervishs gaben
+allerdings nicht auf, sondern feuerten selbst dann noch eine Salve nach
+der anderen auf sie ab, nachdem sie schon l„ngst das Feuer eingestellt
+hatte.
+    Wir haben dann nicht mehr mit angesehen, wie sie fiel; zumindest
+dieser Schmerz ist uns erspart geblieben. Die Infanteristen, die ihren
+Zeus nach der Einnahme von Liao gefunden haben, berichteten, daб der
+Reaktor explodiert ist, noch bevor sie aussteigen konnte. Ich frage mich,
+ob sie es Ѓberhaupt erst versucht hat.
+    Wahrscheinlich sollte ich mich darЃber freuen, das die Vereinigten
+Sonnen Liao erobern konnten. FЃr die Mashals ist das sicherlich das
+wichtigste Ѓberhaupt. Ich hingegen wЃrde mit Freuden ein Dutzend
+capellanische Welten dafЃr hergeben, wenn ich meinen Kommandeur damit
+wieder lebendig machen k”nnte. Sie hat ihr Leben fЃr uns gegeben ... ein
+General, der fЃr drei einfache Rekruten gestorben ist.
+    Eine Befehlshaberin wie Mona Troy werden die Blue Star Irregulars
+kein zweites Mal bekommen.
+
+    - Aus einem Interview mit Tom Mangual, MechKrieger bei den 3. Blue
+Star Irregulars, Great Battles of Liao, Frederick Landers, New Avalon
+Military Press, 3031
+
+
+SITUATION: LIAO (DREYMAN-PASS), 2200 UHR LOKALZEIT, 4. SEPTEMBER 3028
+
+    Im 4. Nachfolgekrieg geh”rte der Planet Liao fЃr Hanse Davion zu den
+wichtigsten Kampfschaupl„tzen der ersten Invasionswelle. FЃr die
+Vereinigten Sonnen war er als potentieller Absprungpunkt fЃr ein weiteres
+Eindringen in den capellanischen Raum von einigem Nutzen, zugleich besaб
+er als alte Heimat der Familie Liao jedoch auch einen symbolischen Wert.
+    Beide Seiten setzten bei diesem Feldzug eine groбe Anzahl von Mechs
+ein. Der Planet wurde von der 1. Konf”derations-Reservekavallerie Liaos,
+Vincents Kommandos und Haus LuSann verteidigt. Zudem war es den Davion-
+Invasoren entgangen, daб das 2. Regiment (Pr„fektoratsgarde) der Capella-
+Husaren erst kЃrzlich wegen eines Man”vers auf Liao eingetroffen war. Um
+die Welt einzunehmen, hatte Prinz Davion die 33. Avalon-Husaren RKG und
+drei Regimenter der Blue Star Irregulars entsandt.
+    W„hrend Vincents Kommandos von den 1. Blue Star Irregulars auf dem
+SЃdkontinent gebunden wurden und Haus LuSann gemeinsam mit den Capella-
+Husaren die Verbotene Stadt beschЃtzte, wurde die Konf”derations-
+Reservekavallerie regelrecht herumgeschubst, zuerst von den Avalon-
+Husaren, und dann von der 3. BSI.
+    Als sie die Reservekavallerie verfolgten, um dieser Einheit den Rest
+zu geben, rannte das 3. BSI geradewegs in die Capella-Husaren hinein.
+General Mona Troy von den Blue Star Irregulars gelang es dabei, die Reste
+der Reservekavallerie-Lanze zu zerst”ren und dann den Dreyman-Pass solange
+zu blockieren, bis ihren unerfahrenen MechKriegern die Flucht vor den
+Husaren gelungen war.
+
+
+SPIELVORBEREITUNGEN
+
+    Legen sie die beiden Spielpl„ne in der im Grafikfile sz-karte.pcx
+gezeigte Weise aus.
+
+
+VERTEIDIGER
+    Verteidiger sind die Reste der Erkundungslanze, Alpha-Kompanie, 2.
+Bataillon, 1. Konf”derations-Reservekavallerie. Sie werden verst„rkt durch
+die Kampflanze der Charlie-Kompanie, 2. Bataillon, Pr„fektoratsgarde,
+Capella-Husaren.
+
+ErkundungsLanze (Reste)
+    Hank Groth (Mechpilot 5, BordschЃtze 4), COM-2D Commando
+    Jim Whitney (Mechpilot 4, BordschЃtze 4), SDR-5V Spider
+
+KampfLanze
+    Commander Ted Jacobs (Mechpilot 3, BordschЃtze 3), PNT-9R Panther
+    Lou Meyer (Mechpilot 4, BordschЃtze 4), PNT-9R Panther
+    Emmet Phillips (Mechpilot 5, Bo
+
+## sandhrst.zip (Old BattleTech scenario)
+
+- Local file: `pages/oldbattletech/oldbattletech_sandhrst_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/szenarien/sandhrst.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 21 entries:
+  SNDH-V12.PCX (195979 bytes)
+  SPIELPLA.PCX (79354 bytes)
+  LIESMICH.TXT (3424 bytes)
+  SANDHRST.TXT (11316 bytes)
+  SNDH-A01.PCX (194417 bytes)
+  SNDH-A02.PCX (201737 bytes)
+  SNDH-A03.PCX (203893 bytes)
+  SNDH-A04.PCX (200728 bytes)
+  SNDH-A05.PCX (195412 bytes)
+  SNDH-A06.PCX (199885 bytes)
+  SNDH-V01.PCX (196641 bytes)
+  SNDH-V02.PCX (196531 bytes)
+  SNDH-V03.PCX (188686 bytes)
+  SNDH-V04.PCX (188707 bytes)
+  SNDH-V05.PCX (195457 bytes)
+  SNDH-V06.PCX (204844 bytes)
+  SNDH-V07.PCX (196843 bytes)
+  SNDH-V08.PCX (196700 bytes)
+  SNDH-V09.PCX (201378 bytes)
+  SNDH-V10.PCX (205124 bytes)
+  SNDH-V11.PCX (199795 bytes)
+
+--- Preview: LIESMICH.TXT ---
+
+
+                             SERVE TO LEAD
+
+
+VORWORT
+
+Das vollst„ndige Datenpaket SANDHRST.EXE enth„lt die folgenden Dateien:
+
+  ->  LIESMICH.TXT (Vorwort und Erl„uterungen)
+  ->  SANDHRST.TXT (Szenariobeschreibung "Serve To Lead")
+
+  ->  SPIELPLA.PCX (Darstellung der Szenariokarte)
+  ->  SNDH-A01.PCX (BattleMech-Datenblatt)
+  ->  SNDH-A02.PCX (BattleMech-Datenblatt)
+  ->  SNDH-A03.PCX (BattleMech-Datenblatt)
+  ->  SNDH-A04.PCX (BattleMech-Datenblatt)
+  ->  SNDH-A05.PCX (BattleMech-Datenblatt)
+  ->  SNDH-A06.PCX (BattleMech-Datenblatt)
+  ->  SNDH-V01.PCX (BattleMech-Datenblatt)
+  ->  SNDH-V02.PCX (BattleMech-Datenblatt)
+  ->  SNDH-V03.PCX (BattleMech-Datenblatt)
+  ->  SNDH-V04.PCX (BattleMech-Datenblatt)
+  ->  SNDH-V05.PCX (BattleMech-Datenblatt)
+  ->  SNDH-V06.PCX (BattleMech-Datenblatt)
+  ->  SNDH-V07.PCX (BattleMech-Datenblatt)
+  ->  SNDH-V08.PCX (BattleMech-Datenblatt)
+  ->  SNDH-V09.PCX (BattleMech-Datenblatt)
+  ->  SNDH-V10.PCX (BattleMech-Datenblatt)
+  ->  SNDH-V11.PCX (BattleMech-Datenblatt)
+  ->  SNDH-V12.PCX (BattleMech-Datenblatt)
+
+Das Szenario wird nach BattleTech-Standardregeln der Technologiestufe
+"Innere Sph„re 3058" gespielt. Alle Datenbl„tter der in diesem Szenario
+verwendeten Mechs liegen dem Datenpaket als fertig ausgefЃllte PCX-
+Graphikdateien bei, die vor dem Spiel nur noch ausgedruckt werden mЃssen.
+Desweiteren ben”tigen Sie BattleTech-Spielpl„ne aus den GEOTECH-Kartensets
+2 und 3, sowie Geb„ude aus der CITYTECH-Box.
+Bitte beachten Sie auch noch die folgenden Erl„uterungen zu den
+Datenbl„ttern.
+
+
+DIE BATTLEMECH-/FAHRZEUG-DATENBLЋTTER
+
+Die fertig ausgefЃllten Datenbl„tter sind als PCX-Graphikdateien mit einer
+Aufl”sung von 640 x 907 bei 16 Farben (Graustufen) angelegt. Die relativ
+geringe Aufl”sung und Farbanzahl wurde fЃr diese Graphikdateien gew„hlt,
+um die DatenЃbertragung des Pakets wegen des (im Vergleich zu
+hochaufl”senden Graphiken) geringeren Datenumfangs m”glichst rasch und
+problemlos zu gestalten.
+
+Die Datenbl„tter selbst entsprechen weitestgehend der Ѓblichen BattleTech-
+Norm, sind jedoch um einige Details erg„nzt worden:
+
+Sie werden entdecken, daб die Munition der verschiedenen Waffensysteme auf
+den Datenbl„ttern direkt unterhalb des entsprechenden GeschЃtzes zusammen
+mit der Trefferzonenangabe in Form abkreuzbarer Punkte (ganz „hnlich wie
+bei den Panzerungspunkten) vermerkt wurde. Wir hoffen, daб Ihnen diese Art
+und Weise der Munitionsabrechnung entgegenkommt.
+Diese besondere Art der Munitionsverwaltung „ndert aber natЃrlich nichts
+an der Regel, nach der eine Waffe aus beliebigen Munitionskammern
+nachgeladen werden kann, solange es sich nur um den richtigen Munitionstyp
+handelt.
+
+Desweiteren werden sie den sogenannten "Rundenz„hler" bemerken, der Ihnen
+als kleine Spielhilfe dienen mag. In der Bwegungsphase jeder Runde k”nnen
+Sie nun das K„stchen mit der jeweiligen Bewegungsart der Einheit ankreuzen
+(G=Gehen, L=Laufen, S=Springen fЃr BattleMechs; bzw.
+E=Einsatzgeschwindigkeit, H=H”chstgeschwindigkeit fЃr Fahrzeuge), und
+gleich daneben auch noch die Anzahl der zurЃckgelegten Hexe verzeichnen -
+beide Informationen werden in der Waffeneinsatzphase ja wieder ben”tigt.
+Auбerdem haben wir bei jedem Rundeneintrag einen kleinen Freiraum
+gelassen, um dort die W„rmeentwicklung nachhalten zu k”nnen.
+
+Wir hoffen, Sie finden diese kleinen Ged„chtnisstЃtzen nЃtzlich.
+
+
+--- Preview: SANDHRST.TXT ---
+
+                         SERVE TO LEAD
+
+    Soweit ich weiб, brach die Standleitung nach Hilton Head am sp„ten
+Nachmittag zusammen, und bereits wenige Augenblicke sp„ter erlitten unsere
+Computersysteme einen Crash. Als das System verrЃckt zu spielen begann,
+befand ich mich gerade mitten in einer Vorlesung fЃr Erstsemester. Nachdem
+ich kurz versucht hatte, das Problem selbst in den Griff zu bekommen,
+entlieб ich die Kadetten und machte mich auf dem Weg zum alten Bau, um
+einen der Techs zu holen.
+    Ich hatte vielleicht die H„lfte des Weges vom McKenna-Geb„ude zum
+alten College zurЃckgelegt, als ich das typische Ger„usche von
+Handfeuerwaffen vernahm. Mir war sofort klar, daб etwas wichtiges im Gange
+sein muбte. Als Pensionierte war ich allerdings in zivil und unbewaffnet,
+also wЃrde ich mich wohl kaum kopfЃber in ein Feuergefecht stЃrzen. Statt
+dessen lief ich zurЃck zum McKenna, um jemanden von der Sicherheit
+aufzutreiben.
+    Mein ehemaliger Rang erlaubte es mir, einen Trupp Soldaten sowie
+einen Satz Schutzkleidung und eine Waffe fЃr mich selbst zu ergattern.
+DrЃben beim Hauptgeb„ude war alles ganz ruhig, als wir dort eintrafen,
+also rЃckten wir vorsichtig vor. Ein junger Corporal namens Adams, der
+schon seit mehreren Jahre in Hereford stationiert war, fЃhrte das Team in
+das Geb„ude.
+    Der gesamte Befehlsstab - angefangen bei Pr„zentor Halderman - war
+tot. Wir entdeckten die Leichen einiger Unteroffiziere der Wache, allesamt
+mit schallged„mpften oder Laserwaffen ausgestattet. Die Ger„usche, die ich
+geh”rt hatte, stammten anscheinend vom Sicherheitspersonal, das diese
+Meuchelm”rder get”tete hatte.
+    Wir gingen der Sache auf dem Grund und fanden heraus, daб nur noch
+zwei FЃhrungsoffiziere am Leben waren - und beide geh”rten zur
+Versorgungsabteilung. Da ich nun mal die einzige Person vor Ort mit echter
+Kampferfahrung war, Ѓbernahm ich den Befehl Ѓber das Regiment und sicherte
+den StЃtzpunkt ab, bis Hilfe eintreffen konnte. Keiner von uns ahnte, was
+fЃr ein Sturm da heraufzog.
+    - Aus dem Tagebuch von Demipr„zentorin Sharon Gardbaum,
+      Befehlshabende Kommandantin, Sandhurst-Ausbildungsregiment
+
+
+SITUATION:
+MILITЋRISCHES HAUPTQUARTIER COMSTARS,
+MILITЋRAKADEMIE SANDHURST
+BERKSHIRE, BRITISCHE INSELN,
+1330 UHR, 1. MЋRZ 3058
+
+"Serve to Lead"
+    - Motto der K”niglichen Milit„rakademie Sandhurst
+
+    Bei der Schlacht von Terra geh”rte Sandhurst fЃr Blakes Wort zu den
+Prim„rzielen. Als Befehlszentrale fЃr die gesamten ComGuards beherbergte
+der StЃtzpunkt groбe Mengen an Material, aber auch Informationen von
+unsch„tzbarem Wert Ѓber die Truppenst„rke, Aufstellung, Einrichtungen und
+Ћhnliches der ComGuards.
+    Blakes Wort fЃhrte seinen Angriff auf Sandhurst in zwei Phasen durch.
+Am sp„ten Nachmittag des 28. Februars umgingen kleine Kommandotrupps die
+StЃtzpunktsicherung und drangen in das Hauptgeb„ude ein. Mit
+schallged„mpften Waffen t”teten sie nahezu den gesamte Befehlsstab der
+Basis. Den Attent„tern unterlief jedoch ein schwerwiegendes Vers„umnis,
+indem sie einen Angriff auf das Ausbildungspersonal in den umliegenden
+Geb„uden unterlieбen.
+    Bei der Mehrzahl dieser Ausbilder handelte es sich um
+Kriegsveteranen, von denen viele Ѓber Befehlserfahrung verfЃgten. Demi-
+pr„zentorin Sharon Gardbaum, ehemals Verbindungsoffizier auf Tharkad,
+Ѓbernahm den Befehl Ѓber das Ausbildungsregiment, das die einzige
+Verteidigung Sandhursts darstellte, w„hrend andere Ausbilder die
+Positionen der unteren Befehlsr„nge besetzten.
+    Als die Verteidiger von Sandhurst erkannten, daб Kr„fte von Blakes
+Wort sich auf einen Bodenangriff auf den StЃtzpunkt vorbereiteten, planten
+sie hastig einen RЃckzug. Dabei war ihnen allerdings klar, daб jeder
+RЃckzugsplan zum Scheitern verurteilt sein wЃrde, wenn es nicht gelang,
+die vorrЃckenden Angreifer zu verlangsamen ...
+
+
+SPIELVORBEREITUNGEN
+
+    Legen Sie die BattleTech-Spielpl„ne wie im Graphikfile SPIELPLA.PCX
+gezeigt aus. Sie ben”tigen hierzu die Spielpl„ne STADTRUINEN aus GEOTECH 1
+und HљGELLANDSCHAFT 1 aus GEOTECH 2. Der Verteidiger plaziert dann die
+unten aufgefЃhrten Geb„ude auf dem Spielplan STADTRUINEN.
+
+--------------------------------------------------------------------------
+                    SANDHURST-GEBЋUDE
+
+GEBЋUDETYP            HEXE
+Level 3 Mittelstark   1206, 1208
+Level 2 Hart          0203, 0306, 0315, 1110
+Level 1 Hart          1007, 1105
+Level 1 Hochdicht     0505, 0515
+
+--------------------------------------------------------------------------
+
+
+VERTEIDIGER
+
+
+## leonidas_tro.pdf (Old BattleTech FanMech file)
+
+- Local file: `pages/oldbattletech/oldbattletech_leonidas_tro_pdf_20261218.pdf`
+- Source: https://oldbattletech.de/img/mfg/leonidas_tro.pdf
+- Live fetch: 20261218 UTC
+
+LED-9T Leonidas
+
+Masse: 75 Tonnen
+Rumpf: TTI ProtoType E
+Reaktor: GM 375 XL
+Einsatzgeschwindigkeit: 54 km/h, 64,8 km/h mit Dreifachmyomer
+H�chstgeschwindigkeit: 86 km/h, 97,2 km/h mit Dreifachmyomer
+Sprungd�sen: Keine
+
+   Sprungreichweite: Keine
+Panzerung: Durallex Eisenfaser mit CASE
+Bewaffnung:
+
+     1 TTI Raging Bull Klasse 10 Ultra-Autokanone
+     4 Diverse Optics mittelschwere Extremreichweitenlaser
+     1 Pinard Reaper Blitz-KSR 4
+     1 Beil
+Hersteller: Taurus Territorial Industries
+   Hauptherstellungsort: Taurus
+Funksystem: Neil 9000-A
+Zielerfassungssystem: RCA Instatrac Mark XII
+
+�BERSICHT
+
+Der 14. November 3064 war ein historisches Datum f�r das Tauruskonkordat, als es, zusammen mit Blakes Wort und
+ComStar, Mitglied auf Probe des neugegr�ndeten Sternenbunds wurde. Hatte sich das Konkordat doch einst geweigert
+dem urspr�nglichen Sternenbund beizutreten und mit jahrelangen und verlustreichen K�mpfen in den
+Vereinigungskriegen daf�r zahlen m�ssen. Auch wenn diese Ereignisse Jahrhunderte zur�ckliegen haben sie sich
+dennoch ins kollektive Ged�chtnis dieser Nation eingebrannt und sind nie ganz vergessen worden.
+Umso schwieriger war es f�r Protektor Grover Shraplen die taurische Bev�lkerung von der Richtigkeit eines Beitritts zum
+neuen Sternenbund zu �berzeugen. Geschickt verwiesen Lobbyisten von Taurus Territorial Industries auf den Erfolg den
+ein symboltr�chtiger BattleMech haben kann, wie der des Enforcer III der Vereinigten Sonnen.
+Erschwerend kam noch hinzu, dass insbesondere die technologische Ausstattung des Milit�rs alles andere als
+befriedigend war und, so die Argumentation, das Konkordat neben den anderen Mitgliedsstaaten des Sternenbundes als
+geradezu hinterw�ldlerisch erscheinen k�nnte. Ob es nun den geschickten Lobbyisten von TTI zu verdanken ist, oder
+Protektor Shraplens Wunsch zwei Fliegen mit einer Klappe zu schlagen - am 19. Dezember 3064 wurde Projekt
+,,Stampede" vollst�ndig reaktiviert und das Budget drastisch erh�ht.
+Als sich in den 3030er einige lyranische S�ldner den taurischen Streitkr�ften anschlossen, brachten sie einen v�llig
+neuen BattleMech mit - den HCT-3F Hatchetman. Der damalige Protektor Thomas Calderon erteilte daraufhin TTI den
+Auftrag dieses bemerkenswerte und effektive Modell f�r das Milit�r nachzubauen. Vielf�ltige Schwierigkeiten, zum
+grossteil finanzieller Natur, verz�gerten immer wieder das Projekt, so dass erst 3054 die Produktion des eigenen
+taurischen Hatchetman anlief. Leider hatte zu diesem Zeitpunkt die Technologie in der Inneren Sph�re durch die Daten
+aus dem Helm-Kernspeicher und die Erfahrungen der Clan-Invasion einem unglaublichen Sprung nach vorn gemacht.
+Somit
+hatte das Milit�r des Konkordats zwar endlich ein neues Mech-Modell, aber trotzdem immer noch kein wirklich
+konkurrenzf�higes. Die Ingenieure bei Taurus Territorial Industries erkannten, dass sie viel langfristiger planen mussten
+und nach m�hevollen und langwierigen Diskussionen initiierte das Management schlie�lich das Projekt ,,Stampede".
+Bereits im Jahre 3019 war ein ein taurischer Farmer auf Celeano �ber die �berreste eines Sternenbunddepots gestolpert
+und die dort entdeckten Maultier-Transportschweber waren sofort in die Streitkr�fte integriert worden. Der Fund des
+Depots wurde auf Anordnung von Thomas Calderon geheim gehalten, doch ist mittlerweile bekannt das den Tauriern
+dadurch eine Reihe von technologischen Neuentwicklungen gelang. Denn es hatten sich nicht nur einige Fahrzeuge und
+fortschrittliche Waffen in dem Depot gefunden, sondern auch umfassende technische Daten. Insbesondere diese
+Sternenbund-Daten waren f�r das Stampede-Projekt von entscheidender Bedeutung. Thomas Calderons ber�chtigte
+Furcht vor einem Angriff der Vereinigten Sonnen machte die �berzeugungsarbeit leicht und schnell hatte man
+umfassenden Zugriff auf diese Daten und zus�tzliche finanzielle Unterst�tzung.
+Das Hauptziel von Projekt ,,Stampede" war ein m�glichst schneller Fortschritt auf milit�rtechnologischem Gebiet bei
+rascher Produktionsaufnahme und Einsatztauglichkeit. Der aus den besten Technikern, Ingenieuren und
+Wissenschaftlern des Konkordats zusammengesetzte think tank teilte daf�r drei verschiedene und nebeneinander
+arbeitende Teams ein. Das Design- und Planungsteam hatte die Aufgabe Mech-Chassis f�r die neuen Technologien zu
+entwerfen und gleichzeitig die vorhandenen Produktionsst�tten und -abl�ufe zu optimieren und f�r die Neuerungen
+vorzubereiten. Diese Aufgabe erwies sich als besonders aufwendig, weil h�ufig Ergebnisse der anderen beiden Teams
+einen vollst�ndigen Neuanfang erforderten.
+Das Forschungsteam gliederte sich in zwei Untergruppen. W�hrend in der einen die f�higsten Leute unter Zuhilfenahme
+der Sternenbunddaten an neuen Entwicklungen arbeiteten und die nur vereinzelt vorhandenen Muster von
+Sternenbundtechnologie analysierten, hatte die g�nzlich anders zusammengesetzte, inoffiziell Beschaffungsteam
+genannte, Gruppe den Auftrag Exemplare und Informationen der fortschrittlichtsten Technologien zu erlangen.
+
+                                                                          1
+
+
+Obwohl vermutlich nicht alle Methoden des Beschaffungsteams v�llig legal waren, stammt die meiste milit�rische
+Hardware zum �berwiegenden Teil von der S�ldnerwelt Outreach und wurde dort offen als Ersatzteile eingekauft. Auf
+diesem Wege sollen sogar Muster von Clan-Technologie Einzug ins Konkordat gehalten haben.
+Das dritte Team sollte schlie�lich ein Problem l�sen, dass nur indirekt mit fortschrittlicher Technik zu tun hatte. Die
+vorhandenen Produktionskapazit�ten des Konkordats waren bereits ausgesch�pft und die n�tigen Unsummen f�r den
+Neubau ganzen Fabriken waren schlichtweg nicht vorhanden. Die ungew�hnliche L�sung bestand schlie�lich in Team
+Drei, dem Solaristeam. Praktisch seit Entstehen der Mech-Spiele auf Solaris VII haben sich dort kleinere Werkst�tten
+und Mechkrieger-St�lle mit Eigenbauten einen Namen gemacht. Diese speziell f�r die Mech-Duelle konzipierten
+BattleMechs entstehen h�ufig beinahe in reiner Handarbeit und die St�ckzahlen sind entsprechend gering. Trotzdem ist
+es einigen Fabriken gelungen, gemessen an ihrer geringen Gr��e, beachtliche Ergebnisse zu erzielen. Die Techs, aus
+denen sich das Solaristeam ausschlie�lich zusammensetzte, sollten Anstellungen bei den bekanntesten dieser Hersteller
+suchen und sich dort deren Produktionsmethoden aneignen, die g�nzlich ohne automatisierte Bandstrassen
+auskommen.
+Erste Erfolge von Projekt ,,Stampede" waren in den fr�hen 3040ern die Herstellung von Eisenfaserpanzerung und 3054
+die Aufnahme der Produktion von Blitz-Raketentechnologie. Obwohl diese Erfolge, und die noch in der Entwicklung
+befindlichen anderen Projekte, �berzeugten, wurde ,,Stampede" 3056 fast v�llig eingestellt. Die Kosten liefen immer mehr
+aus dem Ruder und der neue Protektor Jeffrey Calderon investierte diese Summen lieber in die neuen gemeinsamen
+Kolonisationsprojekte mit dem Magistrat Canopus. Da ,,Stampede" jedoch so geheim gewesen war, dass man die daf�r
+ben�tigten Mittel im Staatshaushalt unten vielen verschiedenen Posten verschleiert aufgef�hrt hatte, versiegten die
+Gelder nicht v�llig. Taurus Territorial Industries tat sein �brigens dazu, um diese vielversprechende Quelle nicht g�nzlich
+versiegen zu lassen, auch wenn die Aktivit�ten allgemein stark zur�ckgefahren und die des Beschaffungsteams sogar
+v�llig eingestellt wurden.
+Der Vertrag von Taurus mit dem Magistrat Canopus gipfelte 3062 schlie�lich mit dem Beitritt der Konf�deration Capella
+in die Trinity-Allianz und f�hrte zum, durch die Capellaner finanzierten, Bau der MechWerke auf Detroit. War das auch
+f�r das Taurus Konkordat allgemein begr��enswert, so sah man bei TTI zuallererst blo� einen weiteren Konkurrenten mit
+der fortschrittlichen Technologie der Konf�deration. Projekt ,,Stampede" geno� wieder h�here Aufmerksamkeit und wurde
+st�rker forciert.
+So war man schlie�lich bei Taurus Territorial Industries bereit einen neuen modernen BattleMech zu entwickeln, der den
+Stolz und die St�rke des Konkordats verk�rpern und die anderen Nationen im Sternenbund beeindrucken sollte. Nach nur
+8 Monaten Entwicklungszeit (hierbei handelt es sich allerdings um die offiziellen Angaben von TTI) wurde den taurischen
+Streitkr�ften die erste Lanze BattleMechs vom Typ LED-9T Leonidas �bergeben. Ein in so kurzer Zeit entworfenes
+Design hat normalerweise naturgem�� etliche Schw�chen und noch nicht ausgemerzte Fehler, doch entspricht die
+tats�chliche Entwicklungszeit des Leonidas eher zehn Jahren, so dass derartige Bef�rchtungen in diesem Fall
+unangebracht erscheinen. Obwohl kaum mehr als eine grobe Entwurfsskizze auf dem Rei�brett, standen wesentliche
+Grundz�ge des Mechs bereits 3055 fest und so stammt auch der Name noch von Thomas Calderon pers�nlich. Inspiriert
+durch die uralte Sage eines heldenhaften Kampfes einer deutlich unterlegen Gruppe furchtloser K�mpfer gegen einen
+�berm�chtigen Gegner, Thomas glaubte hier Parallelen zwischen dem Konkordat und den Vereinigten Sonnen zu sehen,
+benannte er den Mech nach dem Anf�hrer dieser tapferen Krieger Leonidas. Es existiert sogar das Ger�cht, dass die
+Namensgebung f�r das zuk�nftige Aush�ngeschild der Taurischen Verteidigungsstreitkr�fte seine letzte Amtshandlung
+vor seiner Absetzung gewesen sein soll.
+
+EIGENSCHAFTEN
+
+Der lange Weg bis zur Aufnahme der Produktion stellte eine enorme Kraftanstrengung f�r das Konkordat dar.
+Insbesondere weil s�mtliche Komponenten des LED-9T Leonidas aus taurischer Herstellung stammen sollten. Offiziell
+wird an dieser Linie auch weiterhin festgehalten, doch erscheint es fraglich ob dies auch wirklich den Tatsachen
+entspricht. Wahrscheinlicher ist es, dass das Konkordat zwar das n�tige Wissen dazu hat, aufgrund der beschr�nkten
+Kapazit�ten jedoch zumindest zur Zeit noch Reaktoren und Dreifachmyomere von der Konf�deration Capella bezieht.
+Die Daten f�r die Herstellung gro�er extraleichter Fusionsreaktoren d�rften sicherlich aus dem Sternenbunddepot auf
+Celeano stammen, doch bei der sogenannten 3X-Faser handelt es sich um eine, zu Sternenbundzeiten noch unbekannte,
+Neuentwicklung. Unbest�tigten Ger�chten zufolge soll das n�tige Wissen hierf�r den Tauriern von den urspr�nglichen
+Erfindern dieser dreimal st�rkeren Myomermuskeln, den Vereinigten Sonnen n�mlich, angeboten worden sein, um dem
+Konkordat den Betritt in den Sternenbund zu vers��en (und den Capellanern, die diese Technologie gestohlen haben,
+eins auszuwischen). Wie dem auch sei, die Verwendung dieser verbesserten Myomermuskeln l�sst den Leonidas aus
+der Masse der meisten schweren BattleMechs herausragen. Sie verleihen dem Mech nicht nur eine h�here
+Geschwindigkeit wenn sie aufgeheizt sind, sondern erh�hen das Schadenspotential des Kampfbeils betr�chtlich. Die vier
+mittelschweren ER-Laser des Leonidas sorgen nicht nur f�r eine beachtliche Schlagkraft wenn sie gleichzeitig abgefeuert
+werden, sondern auch f�r ein rasches Aufheizen der Myomermuskulatur. Hauptwaffe des LED-9T ist aber die
+neuentwickelte Raging Bull Ultra-Autokanone/10. Taurus Territorial Industries gelang, dank Informationen aus alten
+Sternenbunddaten, eine Kopie der Imperator Automatic Ultra-10, die vom Beschaffungsteam in der Liga Freier Welten
+besorgt wurde, herzustellen. Die beachtliche Schlagkraft dieser Waffe macht den Leonidas selbst f�r Clan-BattleMechs
+zu einer ernsten Bedrohung. Ebenso schlagkr�ftig, und insbesondere f�r die nahkampfverabscheuenden Clanner ebenso
+bedrohlich, ist jedoch das Kampfbeil in der linken Hand des Mechs. Nach den positiven Erfahrungen der taurischen
+Streitkr�fte mit dem lyranischen Hatchetman wurde die Idee einen schweren BattleMech mit einem Beil auszustatten
+au�erordentlich begr��t. Die lange Reihe beilbewaffneter Mechs verschiedener anderer H�user, inklusive Blakes Wort
+
+                                                                          2
+
+
+Buccaneer und ComStars BL-8-KNT Black Knight-Variante, best�tigte nur die Richtigkeit dieser Entscheidung. Im
+Gegensatz zu den meisten anderen dieser Mechs musste man beim Leonidas jedoch auf Sprungd�sen verzichten, da er
+mit einem Gewicht von 75 Tonnen einfach zu schwer war. Die hohe Geschwindigkeit zu der der LED-9T dank seines
+leistungsstarken Fusionsreaktors f�hig ist, gleicht dieses Manko jedoch wieder aus. Zus�tzliche Schlagkraft f�r den
+Nahkampf bietet au�erdem noch die neue munitionseffiziente Pinard Blitz-Kurzstreckenraktenlafette.
+Obwohl bereits in Kompaniest�rke an die Truppe ausgeliefert, wird der Leonidas noch nicht auf einer automatisierten
+Bandstra�e produziert. TTI arbeitet allerdings mit Hochdruck am Bau einer neuen Produktionslinie.
+Solange werden die einzelnen Mechs nach wie vor nach der ,,Solaris-Methode" gebaut. Dieser Herstellungsprozess
+basiert auf den Erfahrungen des Solaristeams, dessen einzelne Mitglieder teilweise fast 20 Jahre in den diversen
+BattleMech-St�llen und Werkst�tten der Spielwelt als Techs gearbeitet haben. So wird dann auch jedes einzelne Mech-
+Chassis von einem fest zugewiesenen Team gebaut, w�hrend einzelne komplexere Komponenten von spezialisierten
+Team angefertigt werden. Diese ungew�hnliche Arbeitsweise funktioniert mittlerweile recht gut und verh�ltnism��ig
+schnell. Allerdings unterscheiden sich die Mechs der einzelnen Bauteams teilweise minimal von einander. So werden
+zum Beispiel Systemverbindungen und Energieleitungen mitunter unterschiedlich verlegt, was bei sp�terer Wartung und
+Reparatur im Feld bei den Techs f�r Verwirrung sorgen k�nnte.
+
+EINSATZ
+
+Der LED-9T Leonidas ist noch viel zu neu und in noch zu geringen St�ckzahlen ausgeliefert worden um in echte Gefechte
+verwickelt worden zu sein, zumal bisher alle Maschinen ausschlie�lich auf der Hauptwelt Taurus stationiert wurden.
+Trotzdem l�sst sich die Einsatztauglichkeit anhand der vielen Simulationen w�hrend der Entwicklungsphase relativ gut
+beurteilen und die Ergebnisse stellten sowohl Milit�rs wie Techniker mehr als zufrieden. Das mit abnehmender
+Entfernung zum Ziel zunehmende Schadenspotential im Allgemeinen und die brutale Vernichtungskraft des Kampfbeils
+im Besonderen hat unz�hligen simulierten schweren BattleMechs ein schnelles Ende bereitet. Wegen mangelnder Daten
+konnten zwar keine Gefechte gegen Clan-Maschinen simuliert werden, doch ist man bei Taurus Territorial Industries
+zuversichtlich auch diese technisch �berlegenden Gegner schlagen zu k�nnen.
+Ungeachtet der guten Bezahlung f�r die erfahrenen Techs des Solaristeams haben sich einige von ihnen, insbesondere
+solche die viele Jahre auf der Spielwelt verbracht haben, dazu entschlossen zum aufregenderen Leben dort
+zur�ckzukehren. Anstatt nun den Verlust guter Techs einfach hinzunehmen hat man sich bei TTI dazu entschlossen
+einen eigenen Stall auf Solaris aufzubauen. Das Taurian Solaris Team, kurz TST, soll dar�ber hinaus einen der ersten
+Leonidas-Prototypen f�r den Einsatz in den Arenen erhalten. Im Gegenzug verpflichtet sich TST weiterhin wertvolle
+Daten f�r TTI zu sammeln, sowie Muster experimenteller Waffentechnologie zu liefern mit der viele BattleMechs auf
+Solaris ausger�stet sind. Da die ersten Prototypen des LED-9T mit speziellen diagnostischen Systemen ausgestattet
+wurden wie sie auch bei den Spielen zum Einsatz kommen, ist der Mech bestens f�r die K�mpfe dort geeignet. Als
+Mechpilot hat sich der 56j�hrige Paul Augagneur, dienst�ltester Testpilot von TTI, freiwillig gemeldet. Ungeachtet seines
+Alters bewei�t Augagneur nach wie vor bemerkenswertes Geschick an den Kontrollen eines BattleMechs. Seine Vorliebe
+f�r den Nahkampf und seine langj�hrige Erfahrung mit Kampfbeilen aus seiner Milit�rzeit als Pilot eines Hatchetman
+scheinen die besten Vorraussetzungen f�r einen erfolgreichen Einsatz des Leonidas auf Solaris.
+
+VARIANTEN
+
+Offizielle Varianten des Leonidas existieren zur Zeit keine, allerdings wurden bereits im fr�hen Prototypenstadium
+alternative Konfigurationen ausprobiert. Nicht nur um die M�glichkeiten des Mechs zu Erweitern, sondern auch um ihn
+besser an die begrenzten Ressourcen und Produktionskapazit�ten anpassen zu k�nnen.
+Prototyp Nummer Vier trug anstelle der Autokanone zwei Partikelprojektorkanonen im rechten Arm und zus�tzlich jeweils
+eine Splitterkapsel zur Infanterieabwehr in jedem Bein. Obwohl durchaus schlagkr�ftig wurde diese Bewaffnung wieder
+verworfen.
+Weitaus vielversprechender sind die Konfigurationen der Prototypen Sieben, Acht und Neun. Bei Nummer Sieben wurde
+die Eisenfaserpanzerung durch 14 Tonnen der neuen capellanischen Stealth-Panzerung ersetzt und daf�r im Gegenzug
+auf die Raketenlafette verzichtet. Dar�ber hinaus konnte der Munitionsvorrat der Autokanone um eine Tonne erh�ht
+werden. Diese effektive Version erfordert zur Zeit allerdings den Import der ausschlie�lich von Hellespont Industries auf
+Sian hergestellten Tarn-Panzerung, die von den Tauriern nicht selbst hergestellt werden kann. M�glicherweise werden
+trotzdem einige wenige dieser Modelle speziell f�r Eliteeinheiten angefertigt werden. Die Aufnahme einer
+Serienproduktion ist derzeit nicht vorgesehen, da alle Komponenten des Leonidas im Konkordat hergestellt werden
+sollen.
+Die Prototypen Nummer Acht und Neun sind die Version, die h�chstwahrscheinlich als erste neben dem Standardmodell
+in Serie gebaut werden d�rfte. Allein die Tatsache, dass von diesem Modell bereits zwei einsatzf�hige Maschinen
+existieren, belegt dies. Die Klasse 10 Ultra-Autokanone wird hierbei gegen eine LB-X-Autokanone der Klasse 20 mit drei
+Tonnen Munition ausgetauscht. Dieser Ver�nderung f�llt auch die Raketenlafette zum Opfer, daf�r sitzt allerdings ein
+leichter ER-Laser im R�cken des Mechs. 14 Tonnen Standardpanzerung geben diesem Modell den selben starken
+R�stungsschutz wie die 12,5 Tonnen Eisenfaser des LED-9T. Noch ist das Konkordat nicht in der Lage eigene LB20-X
+Autokanonen herzustellen, so dass bisher das capellanische Modell von Shengli Arms, welches auch beim Yu Huang
+zum Einsatz kommt, verwendet wurde.
+
+                                                                          3
+
+
+Typ: Leonidas LED-9T
+Technologie: Innere Sph�re
+Tonnage: 75
+
+Ausstattung         375 XL  Gewicht (t)
+Interne Struktur:    5(6)        7,5
+Reaktor:              8(9)       19,5
+                     0
+   BP Gehen:                     0
+   BP Laufen:      10 (20)       3
+   BP Sprung:                    3
+W�rmetauscher:     224           12,5
+Gyroskop:
+Cockpit:
+Panzerwert:
+
+Kopf:                       Interne   Panzer-
+Torso Mitte:                Struktur   wert
+Torso Mitte (hinten):
+Lk/Rt Torso                     3         9
+Lk/Rt Torso (hinten):         23       34
+Lk/Rt Arm:                               11
+Lk/Rt Bein:                   16       23
+                                         8
+                              12       23
+                              16       31
+
+Bewaffnung und Munition     Zone Zeilen Tonnen
+
+AK/10-Ultra                 RA        7        13
+Munition (AK) 20
+4x ER-M-Laser               RT        2        2
+Blitz-KSR 4
+Munition (B-KSR) 25         LT        4        4
+Beil
+CASE                        TM 1               3
+
+                            RT        1        1
+
+                            LA        5        5
+
+                            RT        1        0,5
+
+� Sven Fuhrken
+
+                                                                          4
+
+## leonidas_rs.pdf (Old BattleTech FanMech file)
+
+- Local file: `pages/oldbattletech/oldbattletech_leonidas_rs_pdf_20261218.pdf`
+- Source: https://oldbattletech.de/img/mfg/leonidas_rs.pdf
+- Live fetch: 20261218 UTC
+
+{|}~ �                                                                                                                                   ����� ����
+
+����������                                        ������                 �����                                           Type: Leonidas LED-9T
+                                                          Left                                                           Mass: 75 tons
+Status: VALIDATED                                       Torso REAR       Right
+                                                                         Torso                                           Movement Points: Tech, Config. & Level:
+����� �������
+                                                        (8)      Center    (8)                                           Walking: 5 [6] Inner Sphere
+                             Head
+                                                                 Torso    �                                              Running: 8 [9] Biped 'Mech
+
+                                                        �        (11)                                                    Jumping: 0       Level 2 / 3067
+
+           Left       (9)              Right            � �� �                                                           Weapons Inventory:          (hexes)
+
+           Torso   ���                 Torso            � ��� �                                                          Qty Type         Loc Ht Dmg Min ShtMed Lng
+                                        (23)                     ��
+�          (23)    ���                             �                                                                     1 Ultra AC/10    RA 4 10 - 6 12 18
+
+  �        � ��� �                                �          �    �      �                 Total Armor
+
+��         �                             �        ��         �           �                                               4 ER Medium Laser LT 5 5 - 4 8 12
+�            �                         �          �
+��         �                                �     ��                                       Pts = 224
+  �          �        ��                  �          �       ���
+��         ��      ���                 ��         ��                                                                     1 Streak SRM 4   CT 3 2/hit - 3 6 9
+           �          ��                �
+�               �  ���                 �          �          �           � Left                   Right
+�� �                 ��                   � ��
+ �         � ��� �                                �              � � � Torso Head Torso                                  1 Hatchet        LA 0 15
+                 � �� �
+��         � ��� �                                ��                                 (16)                     (16)
+             � �� �
+�          �� � ��                                 �                                       ��
+  �                  ��                           �                      �                                          �
+��              �     �                �           ��             �        �               �                        �
+                  ����                                                   �           �            �                   �
+     �                                            �                               ��                          ��
+��               ���                                ��                   � �� � � �� �                                   Ammo Type:       Rounds:    BV2:
+                   ���                                                            � � ��� � �                               Ultra AC/10      20        78
+                                                                         �           �  �  ��     �             �    �
+                   ���                                                            �    �                      �     �
+                                                                         �              �  ���    �                  �
+Left Arm �                                � Right Arm                    � � �� � �
+           ��         �                ��                                                  ���
+(23)                                              (23)                                                                   Streak SRM 4     25         10
+           �� � ��                                                       �           � �� �                          �
+           � ��� �                                                                         ���
+           ��                          ��                                �                 ��                        �   Total Heat Sinks: 10 Double (20)
+                                                        �� ��                              ���
+           � Center �                                                                      �� ��
+           ��                          ��                                Left � � � Right
+           � Torso �                                                                                                     ����������
+                                                                                        �         �
+           � � (34) � �                                 ����             Arm � � � � � Arm
+           �                           �                                                �         �                      Auto Eject:           Weapon Heat:
+           ��                          ��                                (12) � Center � (12)                                             Disabled (31)
+             �                           �              �� ��                                                                Operational
+           ��                          ��                                              �   Torso  �
+Left Leg �                             � Right Leg                                   �              �
+                                                                                        � (23) �
+    (31) � �                           � � (31)                                      �                        �
+           �                           �                                 Left �                   � Right
+           ��                          ��                                            �                        �
+           �                           �                                 Leg �                    � Leg                                  ������� ����
+           ��                          ��                                (16) �                               � (16)
+             �                           �                                              �         �
+           ��                          ��               Damage                       �                        �
+
+                                                        Transfer                        �         �
+
+                                                        Diagram Internal Structure (114 Pts)                             Name: _____________________________________
+                                                                                                                         Gunnery Skill: ________ Piloting Skill: ________
+           Left Arm                       �������� ��� ����� Right Arm
+                                                                                                                                 Hits Taken 1 2 3 4 5 6
+        1, Shoulder                                                      1, Shoulder                                     Consciousness # 3 5 7 10 11 Dead
+
+       2,  Upper Arm Actuator                   Head                          2,     Upper Arm Actuator                                  ���� �����
+           Lower Arm Actuator                                                        Lower Arm Actuator
+1-3 4,3,   Hand Actuator                       1, Life Support         1-3 4,3,      Ultra AC/10
+           Hatchet                             2, Sensors                            Ultra AC/10
+       5,  Hatchet                             3, Cockpit                     5,     Ultra AC/10
+       6,                                                                     6,
+
+       1,  Hatchet                             4, Roll Again                  1,     Ultra AC/10                         30 Shutdown
+       2,  Hatchet                             5, Sensors                     2,     Ultra AC/10                         29
+           Hatchet                             6, Life Support                       Ultra AC/10                         28 Ammo Explosion, avoid on 8+
+4-6 4,3,   Triple Strength                                             4-6 4,3,      Ultra AC/10                         27
+           Ferro-Fibrous                        Center Torso                         Triple Strength                     26 Shutdown, avoid on 10+
+       5,  Ferro-Fibrous                                                      5,     Ferro-Fibrous                       25 -5 Movement Points (-4 MP with TSM)
+       6,                                      1, XL Engine                   6,                                         24 +4 Modifier to Fire
+                                                                                                                         23 Ammo Explosion, avoid on 6+
+         Left Torso                           2,  XL Engine               Right Torso                                    22 Shutdown, avoid on 8+
+                                                  XL Engine                                                              21
+        1, XL Engine                   1-3 4,3,   Gyro                   1, XL Engine                                    20 -4 Movement Points (-3 MP with TSM)
+                                                                                                                         19 Ammo Explosion, avoid on 4+
+        2, XL Engine                           5, Gyro                   2, XL Engine                                    18 Shutdown, avoid on 6+
+                                                                                                                         17 +3 Modifier to Fire
+1-3 4,3,   XL Engine                          6,  Gyro                 1-3 4,3,      XL Engine                           16
+           ER Medium Laser                                                           Ammo (Ult AC/10) 10                 15 -3 Movement Points (-2 MP with TSM)
+       5,  ER Medium Laser                    1,  Gyro                        5,     Ammo (Ult AC/10) 10                 14 Shutdown, avoid on 4+
+       6,  ER Medium Laser                    2,  XL Engine                   6,     Ammo (Streak 4) 25                  13 +2 Modifier to Fire
+                                                  XL Engine                                                              12
+       1,  ER Medium Laser             4-6 4,3,   XL Engine                   1,     CASE                                11
+                                                                                                                         10 -2 Movement Points (-1 MP with TSM)
+        2, Ferro-Fibrous                       5, Streak SRM 4           2, Ferro-Fibrous                                9 TSM Activates, +1 Movement Point
+                                                                                                                         8 +1 Modifier to Fire
+4-6 4, Ferro-Fibrous 3, Ferro-Fibrous          6, Ferro-Fibrous        4-6 4, Ferro-Fibrous 3, Ferro-Fibrous             7
+                                                                                                                         6
+        5, Ferro-Fibrous                       Engine Hits   ���         5, Ferro-Fibrous                                5 -1 Movement Point
+        6, Ferro-Fibrous                          Gyro Hits  ��          6, Ferro-Fibrous                                4
+                                                             ��                                                          3
+         Left Leg                              Sensor Hits                Right Leg                                      2
+                                                                                                                         1
+        1, Hip                                 Life Support �            1, Hip                                          0
+
+        2, Upper Leg Actuator                 Battle Value: 1.852        2, Upper Leg Actuator
+        3, Lower Leg Actuator              Weapon Value: 2.046 / 1.944   3, Lower Leg Actuator
+        4, Foot Actuator                                                 4, Foot Actuator
+
+        5, Triple Strength                  Cost, C-Bills: 20.307.000    5, Triple Strength
+
+        6, Triple Strength                                               6, Triple Strength
+
+        Printed by ���������� ���. Copyright � 2007 RCW Enterprises. BattleTech�, 'Mech� and BattleMech� are trademarks of WizKids, Inc.
+                                                                    Permission to photocopy for personal use.
+
+## taurus_tro.pdf (Old BattleTech FanMech file)
+
+- Local file: `pages/oldbattletech/oldbattletech_taurus_tro_pdf_20261218.pdf`
+- Source: https://oldbattletech.de/img/mfg/taurus_tro.pdf
+- Live fetch: 20261218 UTC
+
+TAU 1-A Taurus
+
+Chassis: Chariot Type II                        Channel
+Power Plant: GM 300 XL
+Cruising Speed: 43
+Maximum Speed: 64,5
+Jump Jets: none
+
+  Jump Capacity: none
+Armor: Starshield A
+Armament:
+
+  1 ER Large Laser
+  1 LB 10-X AC
+  2 Streak SRM 6s
+  2 Medium Pulse Lasers
+Manufacturer: Taurus Territorial Industries
+  Primary Factory: Taurus
+Communications System: Omicron 4002 Networking
+Targeting and Tracking System: TRSS Eagle Eye
+
+Overview:
+      The TAU 1-A is the first mech that is constructed and build by
+
+  the Taurus Concordat. The Capellan Confederation supply Taurus
+  Territorial Industries with armor, engine and the primary wappons.
+  The communications, target and tracking systems and SRM would be
+  delivered from the House Kurita.
+
+Capabilities:
+      The LBX AC and ER-Largelaser would be able to open the fire on
+
+  distance. The whole power is in action at moderate range, with his
+  very good heatmanagment in can be fired all weapons over long time.
+  Again the Clans the chassis is improved with Ferro-Fibrous armor.
+
+Deployment:
+      At time the only Taurus is known is the prototyp at Taurus
+
+  Territorial Industries, because this there's no experience about the
+  fighting strength. The Concordat is proude about the TAU 1-A and
+  confident in the strength of this Mech.
+
+
+TAU 1-A Taurus
+
+Technology Base: - Inner Sphere - Level 2
+
+Equipment                                       Mass
+
+Internal Structure:                                7,5
+
+Engine:              300 XL                        9,5
+
+Walking MP:              4
+
+Running MP:              6
+
+Jumping MP:              0
+
+Heat Sinks:          15(30) - Double                    5
+
+Gyro:                                           3
+
+Cockpit:                                        3
+
+Armor Factor:           231 - Ferro-Fibrous             13
+
+               Internal      Armor
+                             Value
+               Structure
+                               9
+Head                 3            35
+                                  11
+Center Torso            23      24
+                                  8
+Center Torso(rear)
+                                24
+R/L Torso            16         32
+
+R/L Torso(rear)
+
+R/L Arm              12
+
+R/L Leg              16
+
+Weapons and Ammo                 Location           Critical Tonnage
+ER Large Laser                                           5
+Streak SRM 6                 LA              2
+Streak SRM 6 Ammo                                      4,5
+Streak SRM 6                 LT              2      1 1
+Streak SRM 6 Ammo
+LB 10-X AC                            LT               4,5
+LB 10-X AC Ammo - Cluster                           1 1
+LB 10-X AC Ammo - Slug       RT              2
+Medium Pulse Laser                                     11
+Medium Pulse Laser                    RT              1 1
+                                                      1 1
+                             RA              6     1 2
+                                                   1 2
+                                      RA
+
+                                      RA
+
+                                 CT
+
+                                 CT
+
+## selbstju.zip (Old BattleTech scenario)
+
+- Local file: `pages/oldbattletech/oldbattletech_selbstju_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/szenarien/selbstju.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 45 entries:
+  VERT-10.PCX (199768 bytes)
+  VERT-11.PCX (194663 bytes)
+  VERT-12.PCX (185706 bytes)
+  ANGR-01.PCX (211874 bytes)
+  ANGR-02.PCX (200392 bytes)
+  ANGR-03.PCX (207356 bytes)
+  ANGR-04.PCX (195316 bytes)
+  ANGR-05.PCX (199614 bytes)
+  ANGR-06.PCX (195230 bytes)
+  ANGR-07.PCX (203490 bytes)
+  ANGR-08.PCX (201661 bytes)
+  ANGR-09.PCX (204998 bytes)
+  ANGR-10.PCX (195327 bytes)
+  ANGR-11.PCX (223495 bytes)
+  ANGR-12.PCX (204656 bytes)
+  ANGR-13.PCX (196355 bytes)
+  ANGR-14.PCX (199660 bytes)
+  ANGR-15.PCX (195845 bytes)
+  ANGR-16.PCX (193820 bytes)
+  LIESMICH.DOC (26624 bytes)
+  LIESMICH.TXT (4326 bytes)
+  SELBSTJU.DOC (64000 bytes)
+  SELBSTJU.TXT (18633 bytes)
+  SZ-KARTE.PCX (58441 bytes)
+  VERST-01.PCX (203793 bytes)
+  VERST-02.PCX (194152 bytes)
+  VERST-03.PCX (204749 bytes)
+  VERST-04.PCX (194694 bytes)
+  VERST-05.PCX (202226 bytes)
+  VERST-06.PCX (202049 bytes)
+  VERST-07.PCX (190631 bytes)
+  VERST-08.PCX (197165 bytes)
+  VERST-09.PCX (195489 bytes)
+  VERST-10.PCX (194134 bytes)
+  VERST-11.PCX (185888 bytes)
+  VERST-12.PCX (191666 bytes)
+  VERT-01.PCX (194978 bytes)
+  VERT-02.PCX (197104 bytes)
+  VERT-03.PCX (194155 bytes)
+  VERT-04.PCX (196704 bytes)
+  VERT-05.PCX (193933 bytes)
+  VERT-06.PCX (194852 bytes)
+  VERT-07.PCX (197100 bytes)
+  VERT-08.PCX (195202 bytes)
+  VERT-09.PCX (195429 bytes)
+
+--- Preview: LIESMICH.TXT ---
+
+                BATTLETECH-SZENARIO: SELBSTJUSTIZ
+
+
+VORWORT
+
+Das vollst„ndige Datenpaket SELBSTJU.EXE enth„lt die folgenden Dateien:
+
+- LIESMICH.DOC/.TXT (Vorwort und Erl„uterungen)
+- SELBSTJU.DOC/.TXT (Szenariobeschreibung "Selbstjustiz")
+- SZ-KARTE.PCX (Darstellung der Szenariokarte)
+- ANGR-01.PCX (Datenblatt Daishi PRIME)
+- ANGR-02.PCX (Datenblatt Ryoken D)
+- ANGR-03.PCX (Datenblatt Gladiator A)
+- ANGR-04.PCX (Datenblatt Loki B)
+- ANGR-05.PCX (Datenblatt Mad Cat A)
+- ANGR-06.PCX (Datenblatt Fenris C)
+- ANGR-07.PCX (Datenblatt Masakari C)
+- ANGR-08.PCX (Datenblatt Loki PRIME)
+- ANGR-09.PCX (Datenblatt Night Gyr C)
+- ANGR-10.PCX (Datenblatt Loki C)
+- ANGR-11.PCX (Datenblatt Clan-StandardgefechtsrЃstungen)
+- ANGR-12.PCX (Datenblatt Masakari A)
+- ANGR-13.PCX (Datenblatt Ryoken B)
+- ANGR-14.PCX (Datenblatt Mad Cat A)
+- ANGR-15.PCX (Datenblatt Thor C)
+- ANGR-16.PCX (Datenblatt Vulture C)
+- VERT-01.PCX (Datenblatt STH-1D Stealth)
+- VERT-02.PCX (Datenblatt BSW-X1 Bushwacker)
+- VERT-03.PCX (Datenblatt CN9-D Centurion)
+- VERT-04.PCX (Datenblatt TBT-7M Trebuchet)
+- VERT-05.PCX (Datenblatt NGS-4S Nightsky)
+- VERT-06.PCX (Datenblatt GRF-3M Griffin)
+- VERT-07.PCX (Datenblatt DV-7D Dervish)
+- VERT-08.PCX (Datenblatt HCT-5S Hatchetman)
+- VERT-09.PCX (Datenblatt PXH-3D Phoenix Hawk)
+- VERT-10.PCX (Datenblatt LNX-9C Lynx)
+- VERT-11.PCX (Datenblatt GRF-3M Griffin)
+- VERT-12.PCX (Datenblatt ASN-23 Assassin)
+- VERST-01.PCX (Datenblatt SD1-O Sunder PRIME)
+- VERST-02.PCX (Datenblatt DRG-5K Grand Dragon)
+- VERST-03.PCX (Datenblatt AS7-K Atlas)
+- VERST-04.PCX (Datenblatt QKD-5M Quickdraw)
+- VERST-05.PCX (Datenblatt KIM-2A Komodo)
+- VERST-06.PCX (Datenblatt KIM-2A Komodo)
+- VERST-07.PCX (Datenblatt RTX-1OE Raptor)
+- VERST-08.PCX (Datenblatt JM6-DD J„gerMech)
+- VERST-09.PCX (Datenblatt KTO-2O Kintaro)
+- VERST-10.PCX (Datenblatt PXH-3K Phoenix Hawk)
+- VERST-11.PCX (Datenblatt ASN-23 Assassin)
+- VERST-12.PCX (Datenblatt WTH-2 Whitworth)
+
+Alle Datenbl„tter der in diesem Szenario verwendeten Einheiten liegen dem
+Datenpaket als fertig ausgefЃllte PCX-Graphikdateien bei, die vor dem
+Spiel nur noch ausgedruckt werden mЃssen. Desweiteren ben”tigen Sie die
+GEOTECH-Kartensets I, II und III. Zum Spielen wird die BattleTech-
+Regelstufe 2 verwendet.
+Bitte beachten Sie auch noch die folgenden Erl„uterungen zu den
+Datenbl„ttern.
+
+DIE BATTLEMECH-/FAHRZEUG-DATENBLЋTTER
+
+Die fertig ausgefЃllten Datenbl„tter sind als PCX-Graphikdateien mit einer
+Aufl”sung von 640 x 870 bei 16 Farben (Graustufen) angelegt. Die relativ
+geringe Aufl”sung und Farbanzahl wurde fЃr diese Graphikdateien gew„hlt,
+um die DatenЃbertragung des Pakets wegen des (im Vergleich zu
+hochaufl”senden Graphiken) geringeren Datenumfangs m”glichst rasch und
+problemlos zu gestalten.
+
+Die Datenbl„tter selbst entsprechen weitestgehend der Ѓblichen BattleTech-
+Norm, sind jedoch um einige Details erg„nzt worden:
+
+Sie werden entdecken, daб die Munition der verschiedenen Waffensysteme auf
+den Datenbl„ttern direkt unterhalb des entsprechenden GeschЃtzes zusammen
+mit der Trefferzonenangabe in Form abkreuzbarer Punkte (ganz „hnlich wie
+bei den Panzerungspunkten) vermerkt wurde. Wir hoffen, daб Ihnen diese Art
+und Weise der Munitionsabrechnung entgegenkommt.
+Diese besondere Art der Munitionsverwaltung „ndert aber natЃrlich nichts
+an der Regel, nach der eine Waffe aus beliebigen Munitionskammern
+nachgeladen werden kann, solange es sich nur um den richtigen Munitionstyp
+handelt.
+
+Desweiteren werden sie den sogenannten "Rundenz„hler" bemerken, der Ihnen
+als kleine Spielhilfe dienen mag. In der Bewegungsphase jeder Runde k”nnen
+Sie nun das K„stchen mit der jeweiligen Bewegungsart der Einheit ankreuzen
+(G=Gehen, L=Laufen, S=Springen fЃr BattleMechs; bzw.
+E=Einsatzgeschwindigkeit, H=H”chstgeschwindigkeit fЃr Fahrzeuge), und
+gleich daneben auch noch die Anzahl der zurЃckgelegten Felder verzeichnen
+- beide Informationen werden in der Waffeneinsatzphase ja wieder ben”tigt.
+Auбerdem haben wir bei jedem Rundeneintrag einen kleinen Freiraum
+gelassen, um dort die W„rmeentwicklung nachhalten zu k”nnen.
+
+Wir hoffen, Sie finden diese kleinen Ged„chtnisstЃtzen nЃtzlich.
+
+Viel Spaб beim Spielen!
+                            Ihre BattleTech-Redaktion von FANPRO
+
+
+--- Preview: SELBSTJU.TXT ---
+
+SELBSTJUSTIZ
+
+"Rache ist ein Form der Selbstjustiz, die um so h„rter vom Gesetz bek„mpft
+werden sollte, je mehr sich die Natur des Menschen ihr zuneigt."
+    - Francis Bacon
+
+Sie liefen. Chu-sa Onoyoko Akagis Sunder fЃhrte die Kompanie von Odins
+Zuflucht herab, wo der Rest des 3. Benjamin und die Proserpina-Husaren die
+verbliebenen 4. Parder-Dragoner niedermachten. Chu-sa Akagi hatte der
+Einheit bereits 3052 angeh”rt, als das 3. Benjamin durch die Clans von
+Asgard vertrieben worden war. Sie konnte sich nur noch allzu gut an den
+letzten Monat vor dem RЃckzug erinnern, in denen sie durch die H”lle
+gegangen war.
+    "Vergelte Gleiches mit Gleichem." sagte sie zu sich selbst, wobei ein
+dЃnnes L„cheln Ѓber ihr Gesicht huschte.
+    Ein Trin„rstern der Clans war aus der Zuflucht entkommen und hatte
+sich hinab auf die Ragnar”k-Ebenen begeben; h”chstwahrscheinlich, um einen
+vorher vereinbarten Treffpunkt zu erreichen, oder ein versteckt gehaltenes
+LandungsSchiff. Akagis Kompanie hatte zwar die Verfolgung aufgenommen, bis
+jetzt jedoch noch nicht zu der fliehenden Parder-Einheit aufschlieбen
+k”nnen. Akagis Scanner zeigt nun an, daб der Feindverband sich im Kampf
+mit einer SBVS-Einheit befand, bei der es sich dem Taktikcomputer nach um
+einen Verband der Davion Heavy Guards handelte. Akagis Streitmacht holte
+rasch auf, bis sie nur noch 500 Meter entfernt und den Blicken der Parder
+durch einen kleinen HЃgel entzogen war.
+    Die Einheit kannte den Angriffsplan - konzentriertes Feuer auf die
+gr”бten Clan-Mechs, vorzugsweise mit Energiewaffen, um Munition zu sparen.
+    "Packt sie Euch" rief Akagi Ѓber Funk, und sofort stЃrzte sich das 3.
+Benjamin in den Kampf. "Befehlslanze - mit mir. Nehmt den Daishi!"
+    Ein Feuerhagel ergoб sich Ѓber die massige Maschine, die prompt ins
+Taumeln geriet. Das 3. Benjamin stЃrmte vor, wobei einige den HЃgel
+Ѓberquerten und andere ihn umrundeten. Der Daishi bemЃhte sich, wieder in
+eine aufrechte Position zu gelangen, doch ein zweite Salve zerschmetterte
+ihn f”rmlich, fuhr in seinen bereits besch„digten RЃcken und vernichtete
+entscheidende Bordsysteme. Das deformierte Wrack stЃrzte zu Boden.
+    Die Parder wendeten sich der neuen Bedrohung zu, und wahre Str”me von
+GeschЃtzfeuer sprangen den VSDK-Truppen entgegen. Miyajimas Grand Dragon
+fiel, nachdem er vom Gaussgeschoб eines Loki mit nur einem einzigen Schuб
+enthauptet worden war. Der Clan-Mech Ѓberlebte nicht lange genug, um noch
+einmal feuern zu k”nnen.
+    Einige Dutzend Meter zu Akagis Rechten verlor Chu-i Tohjohs Kintaro
+einen Arm. Mit dem dann noch verbliebenen anderen Arm seines Mechs fЃhrte
+er daraufhin einen spektakul„ren Nahkampfangriff durch, der einen Clan-
+Gladiator auбer Gefecht setzte. Akagi konnte gerade noch schnell genug an
+die Seite des Kintaro eilen, um die angeschlagene Maschine vor dem Angriff
+zweier Parder-Masakaris zu schЃtzen. Ihr Sunder erbebte unter dem Angriff
+der beiden feindlichen Mechs, konnte sich aber auf den Beinen halten.
+Akagi erwiderte das Feuer mit ihrer Autokanone und den Lasern.
+    Dann erhob sich ein Stealth aus allen Rohren feuernd Ѓber die
+Baumwipfel und verzierte die Flanke eines der Masakaris mit
+Einschlagskratern. Die Davions gingen zum Gegenangriff Ѓber, so daб der
+Clan-Feind in die Zange genommen werden konnte. Er besaб nicht einmal den
+Hauch einer Chance.
+
+
+SITUATION
+
+Ragnar”k-Ebenen, Asgard
+Nebelparder-Besatzungszone
+29. Mai 3059
+    Zwei Bataillone des 3. Benjmain-Regiments fЃhrten den Angriff auf
+Asgard an und stellten auf diese Weise ihre Ehre wieder her, nachdem sie
+sieben Jahre zuvor auf dieser Welt zusammengeschossen und 
+
+## tauros_tro.pdf (Old BattleTech FanMech file)
+
+- Local file: `pages/oldbattletech/oldbattletech_tauros_tro_pdf_20261218.pdf`
+- Source: https://oldbattletech.de/img/mfg/tauros_tro.pdf
+- Live fetch: 20261218 UTC
+
+{|}~ �
+
+���� ���������� ��������� �������
+
+Type/Model:    Tauros TRS-1
+Tech:          Inner Sphere / 3050
+Config:        Quad BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          70 tons
+
+Chassis:       Titan Super TZ-7EA Endo Steel
+
+Power Plant:   280 VOX Fusion
+
+Walking Speed: 43,2 km/h
+
+Maximum Speed: 64,8 km/h
+
+Jump Jets:     None
+
+Jump Capacity: 0 meters
+
+Armor:         Leviathon Plus Standard
+
+Armament:
+
+2 Donal PPCs
+
+2 Starflash Medium Pulse Lasers
+
+1 Guardian Interface Model 2B Guardian ECM
+
+1 Deadeye-10 LRM 10
+
+Manufacturer:  Taurus Territorial Industries
+
+Location:      Taurus / TC (TTI)
+
+Communications System:    O/P 3000 COMSET
+
+Targeting & Tracking System: O/P 1560 IMTS
+
+Overview
+Das Design des Tauros �hnelt dem Goliath hat aber nicht die Nahkampfschw�chen des
+�berschweren Mechs. Die grundlegenden Design�berlegungen der Konstrukteure des Tauros als
+Vierbeiner kamen relativ leicht, da sich die Geschichte des Taurus Konkordats sich auf seine guten
+Panzereins�tze erinnerte.
+Ein vierbeiniger Mech ist in seiner Bewegung flexibler als ein Panzer, daf�r wurde das Schussfeld
+nun eingegrenzt. Der Tauros wurde als mobiler Waffenturm angedacht, der durch gute altbekannte
+Langreichweitenwaffen seine Hauptaufgabe als Verteidigungseinheit klar beweist. Die
+Nahkampfbewaffnung ist gegen schnelle Einheiten gedacht, die diese Plattformen schnell
+unterlaufen wollen.
+Durch seinen einfachen Standartreaktor ist der Mech auch schwer auszuschalten und leichter zu
+warten. Als Hilfe gegen die modernen Zielerfassungsger�te wurde eine ECM Anlage eingebaut.
+
+Variants
+Als Variante ist in der �berlegung die PPKs gegen ER-PPKs auszutauschen, wobei zus�tzliche
+Doppelw�rmetauscher eingebaut werden m�ssten und eine XL-Reaktor, welche die Endostruktur
+nicht mehr praktikabel machen w�rde.
+Dieses wird aber zu einigen umbauten an den Beinen kommen, da die mittleren Pulslaser in die
+vorderen Beine verlagert werden m�ssten, dieses ist bei den Konstrukteuren nicht favorisiert.
+Zum einen da die ER-PPKs sehr teuer in der Anschaffung und im Unterhalt sind, zum anderen
+besteht dabei die Gefahr, da� das Stierdesign durch die Umbauten verloren gehen k�nne.
+Es wurden auch �berlegungen ge�u�ert ein MASC System einzubauen, um flexibeler zu sein oder
+auch Sprungd�sen, aber diese �berlegungen waren sehr theoretischer Natur da gro�e
+Umbauma�nahmen am Grunddesign n�tig w�ren.
+
+
+Deployment
+Dieser Mech wurde ausschlie�lich f�r das Taurus Konkordat entworfen und wird auch nur in diesem
+gebaut und ausgeliefert.
+
+
+{|}~ ����                                                � Type: Tauros TRS-1
+                                                            Mass: 70 tons
+
+       ����������         ���������      �������          Tech & Era: Inner Sphere / 3050
+                                                          Config & Rules: Quad 'Mech / Level 2
+
+                                                          Movement: Walk: 4 Run: 6 Jump: 0
+
+Design Status: VALIDATED
+
+                                                                                                                        Cost
+
+Description                                                  Crits  Tons                                                C-Bills
+
+Mass:                         70 tons                               70,00
+                                                                     3,50
+Internal Structure:           Endo Steel (115 pts)           14                                                           112.000
+                                                                    16,00                                               1.306.667
+Engine:                       280 VOX Fusion                 6       2,00
+                                                                     3,00                                                   72.000
+Total Heat Sinks:             12 Double                      3       3,00                                                 900.000
+                                                                       ,00                                                390.000
+Gyro:                         Standard                       4         .00                                                140.000
+
+Cockpit, Life Support, Sensors: Standard Cockpit             5                                                              81.200
+
+Myomer:                       Standard Strength              0
+
+Leg Act: Hip + UpLeg + LowLeg + Foot                         16
+
+Armor: Standard ( 233 total armor pts )                      0      15,00                                               150.000
+
+                          Internal          Armor Points
+
+             Location:    Points                L / R
+
+                   Head:  3                     9
+
+Center Torso F(R):        22                    33 (11)
+
+Left/Right Torso F(R):    15 / 15           22 (8) / 22 (8)
+
+Front Left/Right Leg:     15 / 15               30 / 30
+
+Rear Left/Right Leg:      15 / 15               30 / 30
+
+Weapons & Equipment
+
+# Type                    Loc Heat Ammo
+
+1 PPC                     RT          10                     3      7,00                                                200.000
+
+1 Medium Pulse Laser      RT             4                   1      2,00                                                60.000
+
+1 PPC                     LT          10                     3      7,00                                                200.000
+
+1 Medium Pulse Laser      LT             4                   1      2,00                                                60.000
+
+1 Guardian ECM            LT             0                   2      1,50                                                200.000
+
+1 LRM 10                  CT             4      36           5      8,00                                                190.000
+
+'Mech Size Cost Multiplier (Total Cost x ,70):               0                 0                                        2.843.307
+
+TOTALS: Combat Heat: 34 ( 24 Heat Avail )                    63     70,00 T 6.905.174
+
+                                                                                   ( 3 Left ) ( ,00 Left )              C-Bills
+             Battle Value: 1.337 (5.164,68 C-Bills per BV)
+         Weapon Value: 1.915 / 1.915 (R = 1,43 / 1,43)
+       Damage Factors: SRDmg = 19, MRDmg = 17, LRDmg = 7
+            BattleForce2: MP = 4, Armor/Structure = 6/5, Point Value = 13
+
+                                 Class = MH, Damage PB/M/L = 4/3/2, Overheat = 1
+                                 Specials: ecm
+
+                                     Printed by HeavyMetal Pro V5.03,RCW Enterprises. Copyright � 2002 of WizKids, LLC
+                                         BattleTech�, 'Mech� and BattleMech� are registered trademarks of WizKids, LLC
+
+## tauros_bv_berechnung.pdf (Old BattleTech FanMech file)
+
+- Local file: `pages/oldbattletech/oldbattletech_tauros_bv_berechnung_pdf_20261218.pdf`
+- Source: https://oldbattletech.de/img/mfg/tauros_bv_berechnung.pdf
+- Live fetch: 20261218 UTC
+
+BATTLE VALUE CALCULATION FOR Tauros TRS-1
+                                           VALIDATED Design
+
+       DEFENSIVE BATTLE RATING CALCULATION:
+
+Total Armor Factor x 2                                              233 x 2 = 466
+                                                             115 x 1,5 = 172,5
+Total Internal Structure Points x 1,5
+                                                                                          70
+Total 'Mech Tonnage
+                                                                                  61
+Defensive Weapons:                     Heat:                                              61
+
+1 Guardian ECM                           0                                     --------
+                                                                                    769,5
+Total BV of all Defensive Equipment
+
+20 points per ton of explosive ammo in Center Torso,                     3 x 20 = 60
+   Head or Legs, or elsewhere unprotected by CASE           (34 - 24) x 5 = 50
+                                                           --------------------
+(Max. potential Heat Points - Heat Sink Capacity) x 5
+                                                                                         110
+
+                                                                                                            769,5
+
+                                                                                                                 -110
+
+                                                                                                            ----------
+
+At a full Run of 6, Movement Modifier is + 2                                                                659,5
+
+Multiply by Defensive Movement Factor of 1,2                                                                x 1,2
+
+                                                                                                            ----------
+
+DEFENSIVE BATTLE RATING =                                                                                   791,4
+
+----------------------------------------------------------------------------
+
+       OFFENSIVE BATTLE RATING CALCULATION:
+
+Offensive Weapons:                     Heat:
+
+1 PPC                                    10                                                                 176
+
+1 Medium Pulse Laser                     4                                                                  48
+
+1 PPC                                    10                                                                 176
+
+1 Medium Pulse Laser                     4                                                                  48
+
+1 LRM 10 + 3 T ammo                      4             90 + 3 x 11 = 123
+
+                                         + 2 Running Heat                                                   --------
+
+Base Weapon Battle Rating                34 Max Heat Points                                                      571
+
+Adjust Base Weapon Battle Rating for 'Mech's Heat Efficiency
+
+X = (Total Heat Sinks x Base Weapon Battle Rating) / Max Heat   Points
+                                                                34 = 403,0588
+                                              (24 x 571) /      / 2 = 83,9706
+                                                                --------------
+Y = (Base Weapon Battle Rating - X) / 2       (571 - 403,0588)
+                                                                     = 487,0294
+Modified Weapon Battle Rating = X + Y
+
+Calculate Speed Factor                                                                                      6+0= 6
+Add Running MP + Jumping MP
+
+Speed Factor (based on table or calculation) =                                                                     1,12
+Offensive Battle Rating = Modified Battle Rating x Speed Factor                                             545,4729
+
+                                                                                         487,0294 x 1,12 =
+
+OFFENSIVE BATTLE RATING =                                                                                   545,4729
+
+----------------------------------------------------------------------------
+
+Total BV = Defensive BV + Offensive BV:       791,4 + 545,4729 = 1336,8729
+
+TOTAL BATTLE VALUE FOR 'MECH                                                                                = 1.337
+
+## tauros_rs.pdf (Old BattleTech FanMech file)
+
+- Local file: `pages/oldbattletech/oldbattletech_tauros_rs_pdf_20261218.pdf`
+- Source: https://oldbattletech.de/img/mfg/tauros_rs.pdf
+- Live fetch: 20261218 UTC
+
+{|}~ �                                                                                                               ����� ����
+
+���� ���������� ������ �����                                                                             Type: Tauros TRS-1
+                                                                                                         Mass: 70 tons
+
+Status: VALIDATED                                                                                        Movement Points: Tech, Config. & Level:
+
+����� ������� Head                                                                                       Walking: 4       Inner Sphere
+
+                                                                                                         Running: 6       Quad 'Mech
+
+                   Left           (9)          Right                                                     Jumping: 0       Level 2 / 3050
+
+                   Torso    ����� Torso                                                                  Weapons Inventory:        (hexes)
+
+� (22)                      ���� (22) �                                                                  Qty Type         Loc Ht Dmg Min Sht Med Lng
+
+     �          �����       ������ �����                         �                                       1 PPC            RT 10 10 3 6 12 18
+�� �                        ������ ������ �                   � ��
+�� � ������
+�� �� ������ �����          ������ ������                          ��                                    1 Medium Pulse Laser RT 4 6 - 2 4 6
+
+�� ��                       ������                          �� ��                   Total Armor
+                            ������ �����                   ��                        Pts = 233
+                            ���                            �� ��                                         1 PPC            LT 10 10 3 6 12 18
+         ��                                                    ��                 �� ���� ��
+�� �� Left Rear                                                ��                  �� ��
+�� �� Leg                   Center Right Rear ��                                                         1 Medium Pulse Laser LT 4 6 - 2 4 6
+                                               Leg ��
+��              �� �� (30)  Torso              (30) �� ��      ��
+��                           (33)                                                                        1 Guardian ECM   LT 0 - - - - 6
+                                                  �� ��
+                ��                                ��� � ����
+���� � ���                                     �� ��                                                     1 LRM 10         CT 4 1/hit 6 7 14 21
+                �� ��
+������ ������                                  ������ ������
+
+Left Front Leg     Left                Right          Right Front   Leg                                  Ammo Type:       Rounds:  BV:
+
+   (30)            Torso    Head       Torso                  (30)                         Damage           LRM 10
+                                                                                          Transfer
+��                 (15)                (15)                ��                             Diagram                         36       37
+
+                            ���                                                                          Total Heat Sinks: 12 Double (24)
+
+� � � �����                 � � � � � ����� � � �
+�                          � � � � � � �����                �
+            �����
+                           � � � � � � �����
+� � �����                   �����                     �     �               REAR ARMOR                   ���������� ��
+
+��                          Center                    ��            Left Torso          Right Torso      Auto Eject:            Weapon Heat:
+��                                                    ��                                                                  Disabled (32)
+         �                                        �                    (8)                (8)                Operational
+           �    Left Rear   Torso Right Rear � �
+�           �               (22)                  �
+
+�           � Leg                      Leg �               �        ����          ���   ����
+   ��                                             ��                ����          ���   ����
+                � (15)                 (15) �                                     ���
+                �                              �                                                                     ������� ����
+   �            �                              �         �                          ��
+
+��              ����                   ����           ��
+
+Left Front Leg     Internal Structure Diagram     Right Front Leg           Center Torso
+     (15)                    (115 Pts)                  (15)                      (11)
+
+                                       �������� ��� �����                                                Name: _____________________________________
+                                                                                                         Gunnery Skill: ________ Piloting Skill: ________
+       Left Front Leg                   Head                                 Right Front Leg
+                                                                                                                  Hits Taken 1 2 3 4 5 6
+      1, Hip                           1, Life Support                      1, Hip                       Consciousness # 3 5 7 10 11 Dead
+      2, Upper Leg Actuator            2, Sensors                           2, Upper Leg Actuator
+      3, Lower Leg Actuator            3, Cockpit                           3, Lower Leg Actuator                    ���� �����
+      4, Foot Actuator                 4, Endo Steel                        4, Foot Actuator
+      5, Endo Steel                    5, Sensors                           5, Endo Steel                       30 Shutdown
+      6, Endo Steel                    6, Life Support                      6, Endo Steel                       29
+                                                                                                                28 Ammo Explosion, avoid on 8+
+       Left Torso                       Center Torso                        Right Torso                         27
+                                                                                                                26 Shutdown, avoid on 10+
+      1, PPC                           1, Fusion Engine                       1, PPC                            25 -5 Movement Points
+                                       2, Fusion Engine                       2, PPC                            24 +4 Modifier to Fire
+                                                                                                                23 Ammo Explosion, avoid on 6+
+       2,       PPC PPC 1-3 4,3,               Fusion Engine           1-3 4, Medium Pulse Laser 3, PPC         22 Shutdown, avoid on 8+
+                                               Gyro                                                             21
+1-3 4,3,        Medium Pulse Laser     5,      Gyro                           5, Double Heat Sink               20 -4 Movement Points
+                                                                              6, Double Heat Sink               19 Ammo Explosion, avoid on 4+
+      5, Guardian ECM                  6, Gyro                                                                  18 Shutdown, avoid on 6+
+                                                                                                                17 +3 Modifier to Fire
+      6, Guardian ECM                  1, Gyro                                                                  16
+                                                                                                                15 -3 Movement Points
+       1,       Ammo (LRM 10) 12           2,  Fusion Engine                  1,  Double Heat Sink              14 Shutdown, avoid on 4+
+       2,       Ammo (LRM 10) 12               Fusion Engine                  2,  Ammo (LRM 10) 12              13 +2 Modifier to Fire
+                Endo Steel          4-6 4,3,   Fusion Engine                      Endo Steel                    12
+4-6 4,3,        Endo Steel                     LRM 10                  4-6 4,3,   Endo Steel                    11
+                Endo Steel                 5,  LRM 10                             Roll Again                    10 -2 Movement Points
+       5,                                  6,                                 5,  Roll Again                    9
+                                                                              6,                                8 +1 Modifier to Fire
+      6, Roll Again                                                                                             7
+                                                                                                                6
+                                       Engine Hits � � �                                                        5 -1 Movement Points
+                                                                                                                4
+       Left Rear Leg                       Gyro Hits          ��             Right Rear Leg                     3
+                                       Sensor Hits            ��
+      1, Hip                           Life Support           �             1, Hip                              12 �
+      2, Upper Leg Actuator                                                 2, Upper Leg Actuator
+      3, Lower Leg Actuator              Battle Value: 1.337                3, Lower Leg Actuator               0
+      4, Foot Actuator                 Weapon Value: 1.915 / 1.915          4, Foot Actuator
+      5, Endo Steel                                                         5, Endo Steel
+      6, Endo Steel                      Cost, C-Bills: 6.905.174           6, Endo Steel
+
+                Printed by ���������� ���. Copyright 2002 WizKids, LLC. BattleTech�, 'Mech� and BattleMech� are trademarks of WizKids, LLC.
+                                                                          Permission to photocopy for personal use.
+
+## commodore_tro.pdf (Old BattleTech FanMech file)
+
+- Local file: `pages/oldbattletech/oldbattletech_commodore_tro_pdf_20261218.pdf`
+- Source: https://oldbattletech.de/img/mfg/commodore_tro.pdf
+- Live fetch: 20261218 UTC
+
+CDR-X1 COMMODORE                                      sollte. Mit der Katastrophe von 3066 - der Sezession  endg�ltig zuverl�ssig hergestellt werden k�nnen. Sie
+                                                      des Calderon Protectorates, sowie der Aufgabe der     erlauben ein erhebliches Gewichtsersparnis im
+Mass: 40 tons                                         New Colony Regions - wurde dieses Projekt umso        Vergleich zum Marshal.
+Chassis: Earthwork MHL-LT                             wichtiger: zwar wurde der Marshal f�r den Einsatz
+Power Plant: Nissan 200                               in diesen Gebieten gebaut, jedoch ist die Mech nach             Neben den Raketenwerfern wird die
+Cruising Speed: 54 kph                                dem h�chsten Rang der Konkordat-Armee benannt.        restliche Bewaffnung durch die Realit�t des
+Maximum Speed: 86 kph                                                                                       Peripherie-Daseins gepr�gt: um die n�tzliche Hand
+Jump Jets: Rawlings 40                                          Um diesen symbolischen Wert des             herum sind vier mittelschwere Laser gruppiert, die
+Jump Capacity: 150 meters                             nationalen Zusammenhaltes zu unterstreichen, sollte   eine vern�nftige Durchschlagskraft darstellen. Ein
+Armor: Durallex Medium Ferro-Fibrous                  die Maschine den Namen Comptroller, die rechte        oftmals mit Infernos geladener KSR-Werfer und ein
+Armament:                                             Hand eines Marshals, erhalten. Es l�sst R�ckschl�sse  Maschinengewehr sind gegen Piraten und Guerillas
+10 Pontiac Nu-Glo Rocket Launcher 10s                 auf menschliche Pragmatik zu, dass w�hrend des        gleicherma�en wichtig. Diese Waffen benutzen
+4 Diverse Optics Type 18 Medium Lasers                Entwicklungsprozesses der unhandliche Name auf        dieselben Montagepunkte im Torso wie der Marshal.
+1 Marklin Mini SRM-2 Rack                             den viel einfacheren Begriff des Commodores
+2 Sperry Browning Machine Guns                        ge�ndert wurde - die Marineversion des Ranges!                  So soll die gesamte Maschine wie ihre
+Manufacturer: Taurus Technical Industries                                                                   Schwestermech komplett im Konkordat hergestellt
+Primary Factory: Taurus                               M�glichkeiten                                         werden k�nnen.
+Communications System: Neil 9000-A                              Der CDR-X1 Commodore ist eine relativ
+Targeting and Tracking System: Octagon Tartrac                                                              Einsatz
+System D                                              leichte Maschine, die jedoch eine sehr hohe                     Der Commodore hat seine Testphase
+                                                      kurzfristige Schlagkraft auf mittlerer Reichweite
+�bersicht                                             besitzt. Grund daf�r ist der riesige Raketenwerfer,   erfolgreich abgeschlossen, die ersten Lieferungen an
+          Das Jahr 3064 sollte in Erinnerung bleiben  der im linken Arm ruht, wof�r sogar die Hand in       Einheiten werden Anfang 3068 erwartet. Dort soll er
+                                                      dem Glied aufgegeben wurde. Die Raketenwerfer         dann in Kampflanzen sowie zur Unterst�tzung von
+als der Zeitpunkt, an dem mit dem Taurus-Konkordat    sorgten im Eroberungszug der Marianischen             konventionellen Einheiten dienen.
+der erste Peripherie-Staat dem neuen Sternenbund      Hegemonie f�r solche Furore, dass das Konkordat im
+beitrat. Jedoch war der Zustand der Taurischen        Zuge der Zusammenarbeit am Schwebepanzer              Varianten
+Streitkr�fte sehr durchwachsen: im Allgemeinen        Gladius auch die Produktionsrechte f�r die neue                 Obwohl der Commodore noch keinen
+hinkte die Technologie Jahrzehnte hinter den anderen  (aber einfache) Waffe forderte. Nach dem Anubis ist
+Mitgliedsstaaten hinterher, und doch waren die        der Commodore die erste Neuentwicklung welche         Einsatz gesehen hat, wurde von vornherein eine
+neuen Milit�rprojekte des Konkordats seit Grover      die Werfer einsetzt.                                  Variante vorgesehen: in einem komplett anderen
+Shraplens Machtantritt im Jahre 3061 so                                                                     rechten Arm werden mittelschwere Laser und Hand
+�berambitioniert gewesen, dass diese die                        Aber eben aus dem Anubis-Debakel wurde      durch einen schweren Impulslaser ersetzt. Ein
+Staatswirtschaft innerhalb weniger Jahre              eine Lektion gelernt: die Mech musste kosteng�nstig   weiterer Raketenwerfer tritt anstelle der KSR; die
+vollkommen �berlastet hatten.                         bleiben. So wurde eine leichte Basiskonstruktion      Maschinengewehre sowie die sperrige
+                                                      gew�hlt - der leicht erh�ltliche und g�nstige Nissan  Munitionszufuhr entfallen. Zwar wurde der andere
+          Um ein Zeichen der unabh�ngigen St�rke zu   200 erzielt so trotzdem eine ausreichende             Arm schon entwickelt, doch soll dieses Modell erst
+setzen, beauftragte Shraplen noch 3064 Taurus         Geschwindigkeit. Panzerschablonen des Marshals        Probeweise eingesetzt werden. Bei positiver
+Technical Industries mit dem Bau einer                wurden verwendet (Ferrofibrit ist der eine moderne    Resonanz ist eine Produktion des CDR-X2
+mittelschwere Mech, die den Marshal erg�nzen          Werkstoff der im Konkordat schon fr�h erh�ltlich      vorgesehen
+                                                      war), ebenso die Sprund�sen. Die gro�e Neuerung
+                                                      stellen die doppelten W�rmet�uscher dar, welche
+
+
+Type: CDR-X1 Commodore
+Technology Base: Inner Sphere
+Tonnage: 40
+
+Equipment               5         200       Mass
+Internal Structure:     8                     4
+Engine:                 5         10 [20]    8.5
+
+          Walking MP:  Internal   134         0
+          Running MP:  Structure  Armor       2
+          Jumping MP:  3          Value       3
+Heat Sinks:            12         8          7.5
+Gyro:                             17
+Cockpit:               10         5         Tonnage
+Armor Factor:                     16          4
+                       6          4           5
+Head                   10         12          1
+Center Torso                      20          1
+Center Torso (rear)                          .5
+R/L Torso                         Critical   .5
+R/L Torso (rear)                    4        .5
+R/L Arm                            10         1
+R/L Leg                             1         1
+                                    1        .5
+Weapons                Location     1
+and Ammo                 RA         1
+4 Medium Lasers          LA         1
+10 RL 10s                RT         2
+SRM 2                    LT         2
+Ammo (SRM) 50            LT         1
+Machine Gun              LT
+Ammo (MG) 100            LT
+CASE                     RT
+Jump Jets                LT
+Jump Jets                CT
+Jump Jet
+

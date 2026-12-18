@@ -1,0 +1,184 @@
+SOURCE: https://oldbattletech.de/img/downloads/szenarien/citech1.zip
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_citech1_zip_20261218.zip
+TITLE: citech1.zip (Old BattleTech scenario)
+
+ZIP archive with 10 entries:
+  CT-S1-V1.PCX (212009 bytes)
+  CT-S1-V2.PCX (204201 bytes)
+  CT-S2-A1.PCX (189828 bytes)
+  LIESMICH.TXT (2779 bytes)
+  SPIELPLA.PCX (141045 bytes)
+  CITECH-1.TXT (3432 bytes)
+  CT-S1-A1.PCX (192862 bytes)
+  CT-S1-A2.PCX (192895 bytes)
+  CT-S1-A3.PCX (203205 bytes)
+  CT-S1-A4.PCX (200615 bytes)
+
+--- Preview: LIESMICH.TXT ---
+
+
+
+                 CITYTECH - DER ERSTE KONTAKT - SZENARIO 1
+
+
+VORWORT
+
+Das vollst„ndige Datenpaket CITECH-1.EXE enth„lt die folgenden Dateien:
+
+  ->  LIESMICH.TXT (Vorwort und Erl„uterungen)
+  ->  CITECH1.TXT (Szenariobeschreibung "Still ruht der See")
+
+  ->  SPIELPLA.PCX (Darstellung des Szenario-Spielplans)
+  ->  CT-S1-A1.PCX (BattleMech-Datenblatt)
+  ->  CT-S1-A2.PCX (BattleMech-Datenblatt)
+  ->  CT-S1-A3.PCX (BattleMech-Datenblatt)
+  ->  CT-S1-A4.PCX (BattleMech-Datenblatt)
+  ->  CT-S1-V1.PCX (BattleMech-Datenblatt)
+  ->  CT-S1-V2.PCX (BattleMech-Datenblatt)
+
+Alle Datenbl„tter der in diesem Szenario verwendeten Einheiten liegen dem
+Datenpaket als fertig ausgefЃllte PCX-Graphikdateien bei, die vor dem
+Spiel nur noch ausgedruckt werden mЃssen. Desweiteren ben”tigen Sie zwei
+normale BattleTech-Karten aus der Grundbox.
+Bitte beachten Sie auch noch die folgenden Erl„uterungen zu den
+Datenbl„ttern.
+
+
+DIE BATTLEMECH-/FAHRZEUG-DATENBLЋTTER
+
+Die fertig ausgefЃllten Datenbl„tter sind als PCX-Graphikdateien mit einer
+Aufl”sung von 640 x 875 bei 16 Farben (Graustufen) angelegt. Die relativ
+geringe Aufl”sung und Farbanzahl wurde fЃr diese Graphikdateien gew„hlt,
+um die DatenЃbertragung des Pakets wegen des (im Vergleich zu
+hochaufl”senden Graphiken) geringeren Datenumfangs m”glichst rasch und
+problemlos zu gestalten.
+
+Die Datenbl„tter selbst entsprechen weitestgehend der Ѓblichen BattleTech-
+Norm, sind jedoch um einige Details erg„nzt worden:
+
+Sie werden entdecken, daб die Munition der verschiedenen Waffensysteme auf
+den Datenbl„ttern direkt unterhalb des entsprechenden GeschЃtzes zusammen
+mit der Trefferzonenangabe in Form abkreuzbarer Punkte (ganz „hnlich wie
+bei den Panzerungspunkten) vermerkt wurde. Wir hoffen, daб Ihnen diese Art
+und Weise der Munitionsabrechnung entgegenkommt.
+Diese besondere Art der Munitionsverwaltung „ndert aber natЃrlich nichts
+an der Regel, nach der eine Waffe aus beliebigen Munitionskammern
+nachgeladen werden kann, solange es sich nur um den richtigen Munitionstyp
+handelt.
+
+Desweiteren werden sie den sogenannten "Rundenz„hler" bemerken, der Ihnen
+als kleine Spielhilfe dienen mag. In der Bwegungsphase jeder Runde k”nnen
+Sie nun das K„stchen mit der jeweiligen Bewegungsart der Einheit ankreuzen
+(G=Gehen, L=Laufen, S=Springen fЃr BattleMechs; bzw.
+E=Einsatzgeschwindigkeit, H=H”chstgeschwindigkeit fЃr Fahrzeuge),
+und gleich daneben auch noch die Anzahl der zurЃckgelegten Hexe
+verzeichnen - beide Informationen werden in der Waffeneinsatzphase ja
+wieder ben”tigt. Auбerdem haben wir bei jedem Rundeneintrag einen kleinen
+Freiraum gelassen, um dort die W„rmeentwicklung nachhalten zu k”nnen.
+
+Wir hoffen, Sie finden diese kleinen Ged„chtnisstЃtzen nЃtzlich.
+
+
+--- Preview: CITECH-1.TXT ---
+
+
+CITYTECH - DER ERSTE KONTAKT - SZENARIO 1
+
+Dieses speziell zu Benutzung mit der CITYTECH-Box entwickelten
+Brettspiel-Szenario schildern ausschnittsweise die
+Auseinandersetzung um den Planeten Black Earth, nachdem er zu
+Beginn der zweiten Eroberungsphase im Mai 3050 von der
+Gerfalken Galaxie des Clans Jadefalken angegriffen wurde. Zu
+der Zeit wurde der Planet von Elementen der Ersten Grabwanderer
+und der Siebzehnten Skye Regimentskampfgruppe (RKG) verteidigt.
+
+
+SZENARIO 1: STILL RUHT DER SEE
+
+Im ersten der insgesamt vier Szenarien, die nacheinander im
+SIMULATOR ver”ffentlicht werden, geraten zwei Clan-Mechs der
+Jadefalken in eine Falle, die von einer zusammengewЃrfelte
+Truppe aus schweren Mechs der Siebzehnten gelegt wurde. Die
+Maschinen der Regimentskampfgruppe entsprechen noch der
+Technologie, wie sie 25 Jahre zuvor Ѓblich war; ein Nachteil,
+der trotz des sorgf„ltig gelegten Hinterhalts rasch zu einem
+Desaster fЃr die MechKrieger der Inneren Sph„re fЃhren
+k”nnte...
+
+
+SITUATION
+
+Zwei Maschinen des Trin„rsterns Delta des 305. Angriffs-
+Sternhaufens befinden sich auf einer Erkundungsmission in der
+N„he einer kleineren Stadt. Die Siedlung befindet sich einige
+Kilometer vor dem einzigen Raumhafen von Black Earth, der noch
+von den Verteidigern gehalten wird. Sterncaptain Hagan Pyre
+fЃhrt Ѓber Funk gerade einen frisch zu seiner Truppe
+hinzugestoбenen Mechkrieger in die besonderen Gegebenheiten
+beim Kampf gegen die unwЃrdigen Gegner aus der Inneren Sph„re
+ein, als die beiden pl”tzlich in einen Hinterhalt geraten.
+
+
+SPIELVORBEREITUNGEN
+
+Verwenden Sie die beiden Karten aus der BATTELTECH-Box und
+legen Sie sie in der in Graphik SPIEPLA.PCX gezeigten Weise
+nebeneinander aus.
+
+
+ANGREIFER
+
+Die Angreifer bestehen aus Elementen der 1. Kompanie, 2.
+Bataillon der 17. Skye RKG:
+
+Sergeant Will Walters,
+     KMS-3Z KAMPFSCHљTZE (BordschЃtze 3, Mechpilot 4)
+Mechkrieger "Hotspot",
+     MAR-3D MARODEUR (BordschЃtze 4, Mechpilot 5)
+Mechkrieger Mouse,
+     KMT-1N KAMPFTITAN (BordschЃtze 4, Mechpilot 5)
+Mechkrieger Ulli,
+     KHM-6R KRIEGSHAMMER (BordschЃtze 4, Mechpilot 5)
+
+Aufstellung
+Die schweren Mechs der Inneren Sph„re stellen sich IN dem See
+auf der ”stlichen Karte auf, und zwar so, daб sie sich
+vollst„ndig unterhalb der Wasseroberfl„che befinden. Zu diesem
+Zweck k”nnen einige Mechs das Spiel in LIEGENDER Position
+beginnen, falls sie in einer Wasserwabe des Tiefenlevels -1
+aufgestellt werden. Die IS-Mechs stellen sich zuerst auf.
+
+
+VERTEIDIGER
+Die Verteidiger sind zwei Mechs der Delta Nova vom Trin„rstern
+Delta des 305. Angriffs-Sternhaufens:
+
+Sterncaptain Pyre,
+     H™HLENWOLF (Prim„r) (BordschЃtze 3, Mechpilot 3)
+Mechkrieger Josette,
+     WALDWOLF (Prim„r) (BordschЃtze 3, Mechpilot 4)
+
+Aufstellung
+Die beiden Clanmechs mЃssen sich innerhalb von 6 Waben westlich
+des Sees aufstellen, in dem ihre Gegner lauern. Die Ausrichtung
+der Maschinen muб dabei nach Westen weisen. Die Clanner stellen
+sich nach den Angreifern auf.
+
+
+SIEGBEDINGUNGEN
+
+Es gewinnt die Seite, der es gelingt, s„mtliche Maschinen des
+Gegners zu vernichten.
+
+
+SONDERREGELN
+
+In der ersten Spielrunde besitzt der Angreifer automatisch die
+Initiative.
+
+Die Clans spielen das gesamte Szenario hindurch nach Ehrenstufe
+1. Selbst unehrenhaftes Verhalten der Angreifer kann die
+Verteidiger nicht dazu bewegen, diese Ehrenstufe aufzugeben.
+
+

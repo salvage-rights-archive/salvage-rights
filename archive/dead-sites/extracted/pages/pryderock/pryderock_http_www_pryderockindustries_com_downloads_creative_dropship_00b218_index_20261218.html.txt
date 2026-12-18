@@ -1,0 +1,183 @@
+SOURCE: http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/wotd_medron_zero_lam.html
+WAYBACK CAPTURE: 20040529015927
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_downloads_creative_dropship_00b218_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/wotd_medron_zero_lam.html
+
+BattleMech Technical Readout
+Type/Model: |
+Zero ZRO-WOTD1 LAM |
+Tech: |
+Mixed Tech / 3067 |
+Config: |
+Land Air BattleMech |
+Rules: |
+Level 3, Standard design |
+|
+|
+Mass: |
+50 tons |
+Chassis: |
+Endo Steel (IS) |
+Power Plant: |
+300 Vlar XL Fusion (IS) |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+6 Standard Jump Jets |
+Jump Capacity: |
+180 meters [540 meters in AirMech mode] |
+Armor Type: |
+Standard |
+Armament:
+2 ER PPCs (C)
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Zero ZRO-WOTD1 LAM |
+Mass: |
+50 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+83 pts Endo Steel (IS) |
+14 |
+2.50 |
+(Endo Steel Loc: 1 HD, 2 LA, 2 RA, 2 LT, 2 RT, 1 CT, 2 LL, 2 RL)
+Engine: |
+300 XL |
+12 |
+9.50 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+6 [18] |
+|
+|
+Heat Sinks: |
+11 Double (IS) [22] |
+0 |
+1.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+(IS) |
+0 |
+11.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+16 |
+24 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+L/R Side Torso: |
+12 |
+18/18 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+8 |
+16/16 |
+|
+L/R Leg: |
+12 |
+24/24 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC (C) |
+RA |
+15 |
+|
+2 |
+6.00 |
+1 ER PPC (C) |
+LA |
+15 |
+|
+2 |
+6.00 |
+6 Standard Jump Jets: |
+|
+|
+|
+6 |
+3.00 |
+(Jump Jet Loc: 3 LT, 3 RT)
+LAM Conversion Equipment: |
+|
+|
+|
+0 |
+5.00 |
+TOTALS: |
+|
+30 |
+|
+61 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+17 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+17,388,000 C-Bills |
+Battle Value: |
+3,072 |
+Cost per BV: |
+5,660.16 |
+Weapon Value: |
+1,514 / 1,514 (Ratio = .49 / .49) |
+Damage Factors:     |
+SRDmg = 21; MRDmg = 16; LRDmg = 9 |
+BattleForce2: |
+MP: 6J,    Armor/Structure: 4/2 |
+|
+Damage PB/M/L: 3/2/2,    Overheat: 1 |
+|
+Class: MM,    Point Value: 31 |
+Created with HeavyMetal Pro

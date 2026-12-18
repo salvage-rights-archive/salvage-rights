@@ -1,0 +1,871 @@
+SOURCE: http://www.pryderockindustries.com/pryderockindustries/industries/croutoncommand/FWLOR.html
+WAYBACK CAPTURE: 20050324122608
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_pryderockindustries_industr_389ed4_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/pryderockindustries/industries/croutoncommand/FWLOR.html
+
+The Free Worlds League
+AMITY - Days to Jump Point: 3
+Imstar Aerospace
+F-11-RR Cheetah (Aerospace Fighter)
+Name | Component | Typical Use |
+Imstar 10/f | Frame | Cheetah |
+GM 250 XL | Fusion Engine / XL | Cheetah |
+Starflash I | Small Laser | Cheetah |
+Starflash II | Medium Laser | Cheetah |
+ANDURIEN - Days to Jump Point: 10
+Andurien AeroTech - (Free Worlds Defense Industries)
+F-92 Stingray (Aerospace Fighter)
+F-700 Riever (Aerospace Fighter)
+Intruder (Dropship)
+Name | Component | Typical Use |
+F-90/A | Frame | Stingray |
+Interstar Heavy | Frame | Riever |
+VOX 240 | Fusion Engine | Stingray |
+Pitban 400 XL | Fusion Engine / XL | Riever |
+Movem-XL Drive | Interplanetary Drive | Intruder |
+Lassitor-3QZ | Communications System | Stingray; Riever & to Lopez (AAT) for Riever |
+Hellion-b II | Medium Laser | Stingray |
+Hellion-X III | ER Large Laser | Stingray |
+Gamma-10 | LRM-10 | Riever |
+Beta-6 | SRM-6 | Riever & to Lopez (AAT) for Riever |
+Brooks Incorporated
+Harasser (Hovercraft)
+Galleon (Tracked Vehicle) - "Irian" variant
+Name | Component | Typical Use |
+GM 120 Classic II | I.C.E. | Harasser |
+GTEM 210 | Fusion Engine | Galleon |
+StarSlab/2 | Armor | Harasser |
+StarSlab/3 | Armor | To Irian (IBMU) for Albatross |
+StarSlab CASE | CASE | To Irian (IBMU) for Albatross |
+Maxell 500 | Communications System | Harasser; Galleon |
+Maxell TA50 | Targeting/Tracking System | Galleon |
+Maxell TA55 | Targeting/Tracking System | Harasser; To Pinard / TC (PPL) for Plainsman |
+Hellion-V | Medium Laser | Galleon |
+Priestly 600p | Medium Pulse Laser | Galleon & to Irian (IBMU) for Galleon |
+SureShot Mk VI | SRM-6 | Harasser |
+* I added two support vehicles to the Harasser and Galleon already produced here.
+ASUNCION - Days to Jump Point: 4
+Earthwerks, Incorporated
+FLE-17 Flea (BattleMech)
+Name | Component | Typical Use |
+Earthwerks Trooper II ES | Chassis / ES | Flea |
+? (1 ton MASC) | MASC System | Flea & to Bernardo (EI) for Flea |
+Livingston Ceramics | Armor | Flea & to Bernardo (EI) for Flea |
+* According to TR 3050, the FLE-17 Flea is produced by Earthwerks, Incorporated at factories
+located on the planets Asuncion and Bernardo.
+Kallon Industries
+FNHK-9K Falcon Hawk (BattleMech)
+CRD-5M Crusader (BattleMech)
+Name | Component | Typical Use |
+Kallon Light Type 2AXQ | Chassis | Falcon Hawk |
+Crucis-b | Chassis | Crusader |
+Omni 175 XL | Fusion Engine / XL | Falcon Hawk |
+Hermes 260 XL | Fusion Engine / XL | Crusader & to Bernardo (KI) for Crusader |
+Chilton 465 | Jump Jets | Crusader & to Bernardo (KI) for Crusader |
+Intek | Medium Laser | Crusader & to Bernardo (KI) & Oliver (BC) for Crusader |
+ATREUS - Days to Jump Point: 16
+Deller, Bingham, & Fouts
+Gazelle (Dropship)
+Hannibal (Dropship)
+Mammoth (Dropship)
+Name | Component | Typical Use |
+Bally Tech Super X40 | Interplanetary Drive | Mammoth |
+Star League V95 | Interplanetary Drive | Gazelle |
+? | Interplanetary Drive | Hannibal |
+Imperator Automatic Weaponry
+Name | Component | Typical Use |
+Imperator Smoothie-2 | AC/2 | To Luthien / DC (LAW) for Mauler; To Loyalty (KI) for Partisan |
+Imperator Zeta-a | AC/20 | To Altair / DC (KCMC), Andurien (AAT) & Westover (AAT) for Riever |
+Imperator Code Red | LB 10-X AC | To Luthien / DC (LAW) for Wolf Trap; To Gibson (GFBM) for Toyama; To Quentin / DC (IW) for Akuma; To Luthien / DC (BIV) & Proserpina / DC (BE) for Tokugawa; To Loyalty (KI) for Partisan; To Dover / DC (WE) for Slayer; To Lopez (AAT) for Riever |
+Imperator Ultra-5 | Ultra AC/5 | To Gibson (GFBM) for Cicada; To Irian (IBMU) & Shiro III (IBMU) for Hermes II; To Calloway VI (EI) for Shadow Hawk; To Thermopolis (KI) for Rifleman; To Luthien / DC (LAW) for Daikyu; To Sian / CC (HI) for Vedette |
+Imperator Automatic Ultra-10 | Ultra AC/10 | To Northwind / NH (CW) for Black Watch; To Quentin / DC (IW) for Tai-sho; To Stewart (CE) for Sirocco |
+Imperator | Light Gauss Rifle | To Northwind / NH (CW) for Black Watch; To Ruchbah / FS (MHI) for Hawk Moth |
+Dragon's Fire | Gauss Rifle | To Quentin / DC (IW) for Victor; To Quentin / DC (IW) for Gunslinger; To Quentin / DC (IW) & Al Na'ir (YMW) for Atlas |
+* In TR 3050, the text for the Victor and Atlas list the "Dragon's Fire" gauss rifle, but makes
+no mention of it being the "Imperator Dragon's Fire" gauss rifle.
+Imstar Aerospace
+F-10R Cheetah (Aerospace Fighter)
+Name | Component | Typical Use |
+Imstar 10/f | Frame | Cheetah |
+GM 250 XL | Fusion Engine / XL | Cheetah |
+Starflash | Medium Pulse Laser | To Gibson (GFBM) for Buccaneer; Cheetah |
+* While Objective Raids describes three technology upgrades to the Cheetah, only two are
+of these modifications (the F-11-RR and the F-14-S) can be found in AeroTech 2 . The
+Cheetah variant produced here includes an extralight engine, medium pulse lasers, and two tons
+additional fuel (for a total of six tons.) This however leaves no less than 1.5 tons remaining.
+Imstar Shipyards
+Agamemnon (Combat JumpShip)
+Name | Component | Typical Use |
+? | Interplanetary Drive | Agamemnon |
+? | Compact K-F Drive | Agamemnon |
+? | Lithium-Fusion Battery | Agamemnon |
+BERNARDO - Days to Jump Point: 2
+Earthwerks, Incorporated
+FLE-17 Flea (BattleMech)
+Name | Component | Typical Use |
+Earthwerks Trooper II ES | Chassis / ES | Flea |
+Kallon Industries
+CRD-5M Crusader (BattleMech)
+Name | Component | Typical Use |
+Crucis-b | Chassis | Crusader |
+CALLOWAY VI - Days to Jump Point: 15
+Earthwerks, Incorporated
+STG-5M Stinger (BattleMech)
+SHD-5M Shadow Hawk (BattleMech)
+ARC-4M Archer (BattleMech)
+Name | Component | Typical Use |
+Earthwerks STG II Endo Steel | Chassis / ES | Stinger |
+Earthwerks SHD II Endo Steel | Chassis / ES | Shadow Hawk |
+Earthwerks Archer II ES | Chassis / ES | Archer |
+GM 120 | Fusion Engine | Stinger |
+Hermes 275 XL | Fusion Engine / XL | Shadow Hawk |
+VOX 280 | Fusion Engine | Archer |
+Chilton 360 | Jump Jets | Stinger; Shadow Hawk |
+Maximillian 43 | Armor | Shadow Hawk |
+Maximillian 44 | Armor | To Keystone (EI) for Apollo |
+Maximillian 100 | Armor | To Irian (IBMU) for Tempest; Archer |
+Maximillian CASE | CASE | Shadow Hawk; Archer |
+CAMPBELTON - Days to Jump Point: 9
+Fusigon Heavy Weaponry
+Name | Component | Typical Use |
+ChisComp 32 | Small Laser | To Keystone (EI) for Griffin |
+Omicron 3000 | Medium Laser | To Calloway VI (EI) & Keystone (EI) for Stinger |
+Omicron 4000 | Medium Laser | To Savannah (TM) for Quickdraw |
+Fusigon Longtooth | ER PPC | To Asuncion (KI) for Falcon Hawk; To Keystone (EI) & Oliver (BC) for Griffin; To Tematagi
+(NFPL) & Wallis (RI) for Warhammer; To Irian (IBMU) & Savannah (TM) for Awesome; To
+Keystone (EI) for BattleMaster |
+Fusigon Model XI | ER PPC | To Kalidasa (KYWI) & Kendall (KY/ATC) for Hercules |
+CARBONIS - Days to Jump Point: 3
+IMB Systems
+Name | Component | Typical Use |
+Dynatec 12B | Targeting/Tracking System | To Paradise (CM) for Eagle |
+Dynatec 990 | Targeting/Tracking System | To Calloway VI (EI) & Keystone (EI) for Stinger |
+Dynatec 1122 | Targeting/Tracking System | To Gibson (GFBM) for Hammer; To Gibson (GFBM) for Cicada; To Gibson (GFBM) for Anvil |
+Dynatec 2180 | Targeting/Tracking System | To Savannah (TM) for Quickdraw |
+Dynatec 2780 | Targeting/Tracking System | To Paradise (CM) for Wraith; To Savannah (TM) for Awesome |
+Dynatec MissileTrac X | Targeting/Tracking System | To Paradise (CM) for Yeoman |
+Octagon Tartrac, System C | Targeting/Tracking System | To Keystone (EI) for Phoenix Hawk; To Keystone (EI) & Oliver (BC) for Griffin |
+RCA Instatrac Mark X | Targeting/Tracking System | To Keystone (EI) for Thunderbolt |
+RCA Instatrac Mark XII | Targeting/Tracking System | To Gibson (GFBM) for Buccaneer; To Calloway VI (EI) for Shadow Hawk; To Calloway VI (EI) for Archer |
+RCA/Dynatec Artemis IV | Artemis IV FCS | To Gibson (GFBM) for Hammer; To Keystone (EI) for Apollo; To Gibson (GFBM) for Buccaneer; To Calloway VI (EI) for Archer; To Terra / WB (KAW) for Pinto; To Oliver (QC) for LRM Carrier; To Shiro III (GA) for Ontos |
+CLIPPERTON - Days to Jump Point: 3
+Irian Technologies
+Leopard (Dropship)
+Leopard CV (Dropship)
+Union (Dropship)
+Hamilcar (Dropship)
+Scout (Jumpship)
+Name | Component | Typical Use |
+Star League V84 | Interplanetary Drive | Leopard; Leopard CV |
+Star League V250 | Interplanetary Drive | Union |
+? | Interplanetary Drive | Hamilcar |
+K-F Mark IIb | Kearny-Fuchida Drive | Scout |
+CONNAUGHT - Days to Jump Point: 8
+Kong Interstellar Corporation
+Name | Component | Typical Use |
+Hermes 300 XL | Fusion Engine / XL | Retrofits |
+DALTON - Days to Jump Point: 5
+Garret SatComm
+Name | Component | Typical Use |
+Datacom 26 | Communications System | To Calloway VI (EI) & Keystone (EI) for Stinger |
+Datacom 50 | Communications System | To Gibson (GFBM) for Hammer; To Gibson (GFBM) for Cicada; To Gibson (GFBM) for Anvil |
+Garret T10B | Communications System | To Gibson (GFBM) for Locust |
+Garret T11-A | Communications System | To Gibson (GFBM) & Thermopolis (KI) for Wolverine; To Thermopolis (KI) for Rifleman |
+Garret T11-b | Communications System | To Northwind / NH (CW) for Crab; To Asuncion (KI), Bernardo (KI) & Oliver (BC) for Crusader |
+Garret T12E | Communications System | To Gibson (GFBM) for Buccaneer; To Savannah (TM) for Quickdraw |
+Garret T19-G | Communications System | To Savannah (TM) for Awesome |
+Neil 2000 | Communications System | To Asuncion (EI) & Bernardo (EI) for Flea |
+Neil 6000 | Communications System | To Keystone (EI) for Phoenix Hawk; To Keystone (EI) for Apollo; To Keystone (EI) & Oliver (BC) for Griffin |
+Neil 8000 | Communications System | To Keystone (EI) for Thunderbolt |
+Neil 9000 | Communications System | To Calloway VI (EI) for Shadow Hawk; To Calloway VI (EI) for Archer |
+Garret A6 | Targeting/Tracking System | To Keystone (EI) for Apollo; To Asuncion (KI), Bernardo (KI) & Oliver (BC) for Crusader |
+Garret A99 | Targeting/Tracking System | To Gibson (GFBM) for Toyama; To Gibson (GFBM) for Grand Crusader |
+Garret D2j | Targeting/Tracking System | To Northwind / NH (CW) for Crab; To Thermopolis (KI) for Rifleman |
+Garret T11b | Targeting/Tracking System | To Gibson (GFBM) & Thermopolis (KI) for Wolverine |
+Garret Mole | Target Acquisition Gear | To Paradise (CM) for Eagle; To Terra / WB (MA) for Spartan |
+Garret/Guardian Interface
+Model 2B | Guardian ECM Suite | To Gibson (GFBM) for Anvil; To Gibson (GFBM) for Toyama; To Stewart (CE) for Sirocco |
+Nimakachi Fusion Products Limited
+Condor (Dropship)
+Octopus (Dropship)
+Name | Component | Typical Use |
+Merlin | Interplanetary Drive | Octopus |
+Pitban 1350-XRB | Interplanetary Drive | Condor |
+EMRIS IV - Days to Jump Point: ?
+StarCorp Industries
+LGB-7Q Longbow (BattleMech)
+Name | Component | Typical Use |
+StarCorp 100 | Chassis | Longbow |
+FLETCHER - Days to Jump Point: 9
+Flame Tech
+Name | Component | Typical Use |
+Aberdovey | Medium Pulse Laser | To Kalidasa (KYWI) & Kendall (KY/ATC) for Hercules |
+Aberdovey Mark XXX | ER PPC | To Keystone (EI) for Jackal |
+Flame Tech | Flamer | To Calloway VI (EI) & Keystone (EI) for Stinger; To Tematagi (NFPL) for Vulcan; To Asuncion (KI), Bernardo (KI) & Oliver (BC) for Crusader |
+Burow | Anti-Missile System | To Keystone (EI) for Jackal; To Kalidasa (KYWI) & Kendall (KY/ATC) for Hercules; To Outreach / WD (BHI) for War Dog |
+* The Flame-Tech factory, which in OR manufactured only flamers, became sort of a dumping ground
+for new weapon brands that did not fit in well elsewhere. Perhaps with the cautious approval
+of the Captain-General, this wayward company was able to expand their product line.
+GIBSON - Days to Jump Point: 9
+Brigadier Corporation
+Fury (Dropship)
+Buccaneer (Dropship)
+Monarch (Dropship)
+Name | Component | Typical Use |
+Hyperdyne 211 | Interplanetary Drive | Fury |
+Magna Corp. VX250B | Interplanetary Drive | Buccaneer |
+Marly 750 | Interplanetary Drive | Monarch |
+Gibson Federated BattleMechs - (Free Worlds Defense Industries)
+LCT-3M Locust (BattleMech)
+HMR-3M Hammer (BattleMech)
+CDA-3M Cicada (BattleMech)
+BCN-3R Buccaneer (BattleMech)
+WVR-7M Wolverine (BattleMech)
+ANV-3M Anvil (BattleMech)
+MAD-5M Marauder (BattleMech)
+TYM-1A Toyama (BattleMech)
+GRN-D-01 Grand Crusader (BattleMech)
+Name | Component | Typical Use |
+Corean-II Deluxe Endo Steel | Chassis / ES | Locust |
+Duralyte 299 Endo Steel | Chassis / ES | Hammer |
+Kell Reinforced 240 | Chassis | Cicada |
+? (Buccaneer Chassis) | Chassis | Buccaneer |
+Crucis-A | Chassis | Wolverine |
+Duralyte 314 Endo Steel | Chassis / ES | Anvil |
+GM Marauder | Chassis | Marauder |
+? (Toyama Chassis) | Chassis / ES | Toyama |
+Crucis-ES Endo Steel | Chassis / ES | Grand Crusader |
+GM 150 | Fusion Engine | Hammer |
+Magna 160 | Fusion Engine | Locust |
+Hermes 240 XL | Fusion Engine / XL | Grand Crusader |
+Hermes 275 XL | Fusion Engine / XL | Wolverine |
+Vlar 300 | Fusion Engine | Anvil |
+Vlar 300 XL | Fusion Engine / XL | Marauder; Toyama |
+Pitban 320 XL | Fusion Engine / XL | Cicada |
+VOX 330 XL | Fusion Engine / XL | Buccaneer |
+Chilton 365 | Jump Jets | Anvil |
+Northrup 12000 | Jump Jets | Wolverine; Marauder |
+Durallex Heavy | Armor | Marauder
+Durallex Light | Armor | Cicada
+Durallex Light Ferro-Fibrous | Armor / FF | To Furillo / LA (DI) for Wasp; To Shiro III (GA) for Ontos
+Durallex CASE | CASE | Cicada; Marauder; To Shiro III (GA) for Ontos
+Kallon FWL Special FF | Armor / FF | Locust; Buccaneer |
+Kallon CASE | CASE | Locust |
+Maximillian 45 | Armor | Grand Crusader |
+Maximillian 60 | Armor | Wolverine |
+? (4 ton Hatchet) | Hatchet | Buccaneer |
+IONUS - Days to Jump Point: ?
+Illium Shipyards
+Eagle (Combat JumpShip)
+Thera (Combat JumpShip)
+Zechetinu (Combat JumpShip)
+Name | Component | Typical Use |
+? | Interplanetary Drive | Eagle |
+? | Interplanetary Drive | Thera |
+? | Interplanetary Drive | Zechetinu |
+? | Compact K-F Drive | Eagle |
+? | Compact K-F Drive | Thera |
+? | Compact K-F Drive | Zechetinu |
+? | Lithium-Fusion Battery | Eagle |
+? | Lithium-Fusion Battery | Thera |
+? | Lithium-Fusion Battery | Zechetinu |
+IRIAN - Days to Jump Point: 7
+Brooks Incorporated
+Harasser (Hovercraft)
+Galleon (Tracked Vehicle) - "Irian" variant
+Name | Component | Typical Use |
+GM 120 Classic II | I.C.E. | Harasser |
+GTEM 210 | Fusion Engine | Galleon |
+StarSlab/2 | Armor | To Stewart (CE) for Tarantula; Harasser |
+Maxell 500 | Communications System | Harasser; Galleon |
+Maxell TA50 | Targeting/Tracking System | Galleon |
+Maxell TA55 | Targeting/Tracking System | Harasser |
+SureShot Mk VI | SRM-6 | Harasser |
+Diverse Optics Incorporated
+Name | Component | Typical Use |
+Diverse Optics Type 10 | Small Laser | Retrofits |
+Diverse Optics Type 18 | Medium Laser | To Gibson (GFBM) for Buccaneer; To Keystone (EI) for Thunderbolt; To Calloway VI (EI) for
+Archer |
+Diverse Optics | ER Small Laser | To Detroit / NCR (DCM) for Anubis; To Terra / WB (MA) for Initiate; To Capella / CC (CMI) for Ti Ts'ang; To Ruchbah / FS (MHI) for Mantis |
+Diverse Optics | ER Medium Laser | To Paradise (CM) for Eagle; To Sian / CC (HMW) for Raven; To Sian / CC (HMW) for Sha Yu; To Orestes / FRR (OM) for Beowulf; To Tematagi (NFPL) for Bishamon; To Capella / CC (CMI) for Vindicator; To Warlock / CC (CMI) for Helios; To Capella / CC (CMI) for Ti Ts'ang; To Corey / CC (HI) for Catapult; To Victoria / CC (SA) for Jinggau; To Stewart (CE) for Sirocco; To Terra / WB (SMW) for Vanquisher |
+Diverse Optics Sunbeam | ER Large Laser | To Paradise (CM) for Eagle; To Keystone (EI) & New Avalon / FS (ABM) for Phoenix Hawk; To Thermopolis (KI) for Wolverine; To Keystone (EI) for Thunderbolt; To Irian (IBMU) for Guillotine; To Talon / FS (KI) for Penetrator; To Shiro III (IBMU) for Stalker; To Irian (IBMU) for Albatross; To Terra / WB (SMW) for Vanquisher |
+Diverse Optics Type 10P | Small Pulse Laser | To Asuncion (KI) for Falcon Hawk; To Irian (IBMU) & Savannah (TM) for Awesome; To Keystone (EI) for Grand Titan |
+Diverse Optics | Medium Pulse Laser | To Stewart (CE) for Sirocco; To Keystone (EI) for Grand Titan |
+Diverse Optics Type 20 | Large Pulse Laser | To Keystone (EI) for Grand Titan |
+* In neither Objective Raids nor the House Marik sourcebook does Diverse Optics
+Incoporated exist as a distinct corporate entity within the Free Worlds League (though it does
+exist independently in the Draconis Combine.) In OR, the Diverse Optics brand small, medium
+and er large lasers were manufactured on Irian by IBMU. However, in the Field Manual: Free
+Worlds League , the text for the new er small and medium lasers states that they are
+manufactured by Diverse Optics. Therefore, the Diverse Optics lasers previously manufactured
+by IBMU are kept on the same planet, but are now produced direcly by DOI. Added to them are
+the new er lasers, as well as the Diverse Optics pulse lasers used by the Grand Titan.
+IMB Systems
+Name | Component | Typical Use |
+IMB Multitrac 5000 | Targeting/Tracking System | Dropships |
+IMB SYS 3600 | Targeting/Tracking System | To Amity (IA), Atreus (IA) & Marik (IA) for Cheetah |
+IMB SYS 3700 | Targeting/Tracking System | To Andurien (AAT) & Westover (AAT) for Stingray |
+IMB SYS 3740 | Targeting/Tracking System | To Andurien (AAT), Lopez (AAT) & Westover (AAT) for Riever |
+Irian BattleMechs Unlimited
+HER-3S Hermes (BattleMech)
+HER-5S Hermes II (BattleMech)
+BJ2-O Blackjack (OmniMech)
+TBT-7M Trebuchet (BattleMech)
+TMP-3M Tempest (BattleMech)
+GLT-5M Guillotine (BattleMech)
+AWS-9M Awesome (BattleMech)
+ALB-3U Albatross (BattleMech)
+Name | Component | Typical Use |
+Irian Chassis Class 10 ES | Chassis / ES | Hermes |
+Irian Second Generation Class
+40 Endo Steel | Chassis / ES | Hermes II |
+? (Blackjack ES Chassis) | Chassis / ES | Blackjack |
+Corean-II Deluxe Endo Steel | Chassis / ES | Trebuchet |
+Technicron Type H Endo Steel | Chassis / ES | Tempest |
+Crucis-II Deluxe ES | Chassis / ES | Guillotine |
+Technicron Type G | Chassis | Awesome |
+Albat-50 | Chassis | Albatross |
+Pitban 240 | Fusion Engine | Hermes II |
+Magna 250 XL | Fusion Engine / XL | Trebuchet |
+Magna 260 XL | Fusion Engine / XL | Tempest |
+GM 270 | Fusion Engine | Hermes |
+VOX 280 | Fusion Engine | Guillotine |
+Pitban 320 XL | Fusion Engine / XL | Awesome |
+GM 380 XL | Fusion Engine / XL | Albatross |
+? (2 ton MASC) | MASC System | Hermes |
+Anderson 398 | Jump Jets | Guillotine; To Talon / FS (KI) for Penetrator |
+Rawlings 50 | Jump Jets | Blackjack; Trebuchet |
+Durallex Special Heavy | Armor | Guillotine; Awesome & to Savannah (TM) for Awesome |
+Durallex CASE | CASE | Guillotine |
+Starshield | Armor | Blackjack; Trebuchet |
+Starshield CASE | CASE | Trebuchet |
+Corean TransBand-J9 | Communications System | Trebuchet |
+Garret T19-G | Communications System | Awesome |
+Irian E.A.R. | Communications System | Hermes II |
+Irian Technologies HMR-35s | Communications System | Tempest; Guillotine; Albatross |
+Irian TelStar | Communications System | Hermes; To Asuncion (KI) for Falcon Hawk; To Emris IV (SCI) for Longbow |
+Alexis Photon Target
+Acquisition System | Targeting/Tracking System | Hermes |
+Corean B-Tech | Targeting/Tracking System | Trebuchet |
+Dynatec 2780 | Targeting/Tracking System | Awesome |
+Omicron TrackerKeeper | Targeting/Tracking System | Guillotine; Albatross |
+Wasat Aggressor | Targeting/Tracking System | Hermes II |
+Irian Beagle | Beagle Active Probe | Hermes; To Andurien (BI), Irian (BI) & Kendall (BI) for Galleon; To Terra / WB (KAW) for Pinto; To Terra / WB (MV) for Prowler |
+Octagon Missile Magnet | Narc Missile Beacon | Trebuchet |
+Hellion-V | Medium Laser | Hermes; To Irian (BI) for Galleon; To Keystone (EO) for Pegasus |
+Irian Weapons Works | Medium Laser | To Kalidasa (KYWI) for Orion |
+Irian Weapons Works Super 6 | Medium Laser | To Terra / WB (MA) for Initiate; Guillotine; Albatross |
+Magna Mk II | Medium Laser | Trebuchet |
+Intek | Medium Pulse Laser | To Kalidasa (KYWI) for Wasp; Hermes II |
+Magna 400P | Medium Pulse Laser | Awesome |
+Olympian | Flamer | To Asuncion (EI) & Bernardo (EI) for Flea; Hermes II |
+Irian Weapons Works V7 | LRM-15 | To Terra / WB (MA) for Initiate; Albatross |
+Zeus | LRM-15 | Trebuchet |
+Irian Weapons Works 60mm | SRM-6 | To Terra / WB (MA) for Initiate; Tempest; Guillotine; Albatross |
+Hovertec | Streak SRM-2 | To Stewart (CE) for Tarantula; Awesome |
+KALIDASA - Days to Jump Point: 10
+Kali Yama Weapons Industries Incorporated
+WSP-3M Wasp (BattleMech)
+HBK-5M Hunchback (BattleMech)
+TBT-7M Trebuchet (BattleMech)
+HRC-LS-9000 Hercules (BattleMech)
+ON1-M Orion (BattleMech)
+P1 Perseus (OmniMech)
+Name | Component | Typical Use |
+Irian Second Generation Class
+20 Endo Steel | Chassis / ES | Wasp |
+Crucis Type V | Chassis | Hunchback |
+Corean-II Deluxe Endo Steel | Chassis / ES | Trebuchet |
+Northrup-502 | Chassis | Hercules |
+Kali Yama Chassis | Chassis | Orion |
+Kali Yama Endo Steel Chassis | Chassis / ES | Perseus |
+Magna 120 | Fusion Engine | Wasp |
+Nissan 200 | Fusion Engine | Hunchback |
+Magna 250 XL | Fusion Engine / XL | Trebuchet |
+Vlar 300 XL | Fusion Engine / XL | Orion; Perseus |
+Magna 350 XL | Fusion Engine / XL | Hercules |
+Rawlings 50 | Jump Jets | Trebuchet |
+Rawlings 52 | Jump Jets | Wasp |
+Durallex Tensile-4 | Armor | Hunchback |
+Durallex CASE | CASE | Hunchback |
+Starshield | Armor | Trebuchet |
+Starshield CASE | CASE | Trebuchet |
+Valiant Lamellor | Armor | To Corey / CC (HI) for Huron Warrior; Orion; Perseus |
+Valiant CASE | CASE | Orion |
+Corean TransBand-J9 | Communications System | Trebuchet |
+Irian E.A.R. | Communications System | Wasp |
+Irian Orator-5K | Communications System | Hercules; Orion; Perseus |
+Omicron 4002 Networking
+Channel | Communications System | Hunchback |
+Corean B-Tech | Targeting/Tracking System | Trebuchet |
+Irian 511 | Targeting/Tracking System | Hercules |
+TRSS Eagle Eye | Targeting/Tracking System | Hunchback |
+Wasat Aggressor | Targeting/Tracking System | Wasp |
+Wasat Aggressor Type 5 | Targeting/Tracking System | Orion |
+Wasat Aggressor Type 5 with
+OmniLink | Targeting/Tracking System | To Irian (IBMU) for Blackjack; Perseus |
+Wasat Aggressor Type 8 | Targeting/Tracking System | To Outreach / WD (BHI) for Imp |
+Octagon Missile Magnet | Narc Missile Beacon | Trebuchet; Orion |
+Hellion-V | Medium Laser | Hunchback |
+Magna Mk II | Medium Laser | Trebuchet |
+Sunglow Prism-Optic | Small Pulse Laser | Hunchback; To Keystone (EI) for Apollo; To Atreus (IA) for Cheetah |
+Kali Yama Big Bore | AC/20 | Hunchback; To Capella / CC (CMI) for Thunder |
+Kali Yama Weapons Industries | LB 10-X AC | Hercules; Orion |
+Zeus | LRM-15 | Trebuchet; To Keystone (EI) for Apollo |
+Kali Yama Weapons Industries
+Type V | LRM-20 | Orion |
+Irian Weapons Works Class 4 | SRM-4 | Orion |
+* According to TR 3055, the Hercules uses the Imperator Code Red LB 10-X AC. It makes little
+sense for Kali Yama to use a competitor's autocannon when they already produce their own model
+for the Orion at both the Kalidasa and Kenall manufacturing plants. The correction I made was
+simply a matter of choosing logic over the often inconsitent technical readout information.
+Quikscell Company
+Hover APC (Hovercraft)
+Tracked APC (Tracked Vehicle)
+Wheeled APC (Wheeled Vehicle)
+Heavy Hover APC (Hovercraft)
+Heavy Tracked APC (Tracked Vehicle)
+Heavy Wheeled APC (Wheeled Vehicle)
+Scorpion (Tracked Vehicle)
+Hetzer (Wheeled Vehicle)
+Name | Component | Typical Use |
+Leenex 40 | I.C.E. | Wheeled APC |
+Leenex 60 | I.C.E. | Hover APC; Tracked APC |
+Leenex 75 | I.C.E. | Heavy Hover APC |
+Leenex 100 | I.C.E. | Heavy Tracked APC; Heavy Wheeled APC; Scorpion |
+Leenex 140 | I.C.E. | Hetzer |
+ProtecTech 6 | Armor | Hetzer |
+ProtecTech Light | Armor | Hover APC; Tracked APC; Wheeled APC; Heavy Hover APC; Heavy Tracked APC; Heavy Wheeled APC; Scorpion |
+Basix 100 | Communications System | Hover APC; Tracked APC; Wheeled APC; Heavy Hover APC; Heavy Tracked APC; Heavy Wheeled APC |
+Basix 200 | Communications System | Scorpion; Hetzer |
+OptiSight-12 | Targeting/Tracking System | Scorpion; Hetzer |
+OptiTrack Techniques | Targeting/Tracking System | Hover APC; Tracked APC; Wheeled APC; Heavy Hover APC; Heavy Tracked APC; Heavy Wheeled APC |
+Deleon 5 | AC/5 | Scorpion |
+Crusher SH Cannon | AC/20 | Hetzer |
+20 mm Gatling Gun | Machine Gun | Hover APC; Tracked APC; Wheeled APC; Heavy Hover APC; Heavy Tracked APC; Heavy Wheeled APC; Scorpion |
+KENDALL - Days to Jump Point: 11
+Brooks Incorporated
+Galleon (Tracked Vehicle) - "Irian" variant
+Name | Component | Typical Use |
+GTEM 210 Fusion | Fusion Engine | Galleon |
+Maxell 500 | Communications System | Galleon |
+Maxell TA50 | Targeting/Tracking System | Galleon |
+Hellion-V | Medium Laser | Galleon |
+Priestly 600p | Medium Pulse Laser | Galleon |
+Kali Yama / Alphard Trading Corporation
+HRC-LS-9000 Hercules (BattleMech)
+ON1-M Orion (BattleMech)
+Name | Component | Typical Use |
+Northrup-502 | Chassis | Hercules |
+Kali Yama Chassis | Chassis | Orion |
+Vlar 300 XL | Fusion Engine / XL | Orion |
+Magna 350 XL | Fusion Engine / XL | Hercules |
+Valiant Lamellor | Armor | Orion |
+Valiant CASE | CASE | Orion |
+Irian Orator-5K | Communications System | Hercules; Orion |
+Irian 511 | Targeting/Tracking System | Hercules |
+Wasat Aggressor Type 5 | Targeting/Tracking System | Orion |
+Octagon Missile Magnet | Narc Missile Beacon | Orion |
+Irian Weapons Works | Medium Laser | Orion |
+Kali Yama Weapons Industries | LB 10-X AC | Hercules; Orion |
+Kali Yama Weapons Industries
+Type V | LRM-20 | Orion |
+Irian Weapons Works Class 4 | SRM-4 | Orion |
+KEYSTONE - Days to Jump Point: 7
+Earthwerks, Incorporated
+STG-5M Stinger (BattleMech)
+JA-KL-1532 Jackal (BattleMech)
+PXH-3M Phoenix Hawk (BattleMech)
+APL-1M Apollo (BattleMech)
+GRF-3M Griffin (BattleMech)
+TDR-7M Thunderbolt (BattleMech)
+BLR-3M BattleMaster (BattleMech)
+T-IT-N10M Grand Titan (BattleMech)
+Name | Component | Typical Use |
+Earthwerks STG II Endo Steel | Chassis / ES | Stinger |
+Hollis Mark VI - Alpha ES | Chassis / ES | Jackal |
+Earthwerks PXH II Endo Steel | Chassis / ES | Phoenix Hawk |
+Earthwerks APL I | Chassis | Apollo |
+Earthwerks GRF | Chassis | Griffin |
+Earthwerks TDR | Chassis | Thunderbolt |
+Earthwerks BLR | Chassis | BattleMaster |
+Corean Model 101BLP ES | Chassis / ES | Grand Titan |
+GM 120 | Fusion Engine | To Asuncion (EI) & Bernardo (EI) for Flea; Stinger |
+GM 210 XL | Fusion Engine / XL | Jackal |
+DAV 220 | Fusion Engine | Apollo |
+Magna 260 | Fusion Engine | Thunderbolt |
+GM 270 XL | Fusion Engine / XL | Phoenix Hawk |
+Hermes 275 XL | Fusion Engine / XL | Griffin |
+Magna 340 | Fusion Engine | BattleMaster |
+Chilton 360 | Jump Jets | Stinger |
+Rawlings 45 | Jump Jets | Phoenix Hawk |
+Rawlings 55 | Jump Jets | Griffin |
+Durallex Light | Armor | Phoenix Hawk
+Durallex CASE | CASE | Phoenix Hawk
+Starshield A | Armor | Griffin & to Oliver (BC) for Griffin |
+Starshield CASE | CASE | Griffin & to Oliver (BC) for Griffin |
+York Industries CTC-0 | Armor | Jackal |
+Hartford JEA-1 | Communications System | Grand Titan |
+Hartford S2000A | Targeting/Tracking System | Jackal |
+Exeter Organization
+Pegasus (Hovercraft)
+Name | Component | Typical Use |
+GM 105 | I.C.E. | Pegasus |
+ProtecTech 6 | Armor | Pegasus |
+Exeter LongScan 200 | Communications System | To Terra / WB (SMW) for Nexus; To Terra / WB (KAW) for Raijin |
+Exeter LongScan with
+ReconLook | Communications System | Pegasus |
+Salamander Systems
+CommPhase Unit | Targeting/Tracking System | Pegasus |
+Shannon SH-60 | SRM-6 | Pegasus |
+LOPEZ - Days to Jump Point: 3
+Andurien AeroTech - (Free Worlds Defense Industries)
+F-700A Riever (Aerospace Fighter)
+Name | Component | Typical Use |
+Interstar Heavy | Frame | Riever |
+Pitban 300 XL | Fusion Engine / XL | Riever |
+Magna
+Name | Component | Typical Use |
+Magna Mk I | Small Laser | To Gibson (GFBM) for Locust |
+Magna Mk II | Medium Laser | To Gibson (GFBM) for Cicada; To Thermopolis (KI) for Rifleman; To Gibson (GFBM) for Toyama; To New Valencia / FS (GM/BI) for Marauder II |
+Magna Mk III | Large Laser | To Pandora / LA (RDI) & Thermopolis (KI) for Rifleman |
+Magna 200P | Small Pulse Laser | To Coventry / LA (CMW) for Dart; To Gibson (GFBM) for Cicada; To Robinson / FS (RSBW) for Sentry |
+Magna 400P | Medium Pulse Laser | To Gibson (GFBM) & Thermopolis (KI) for Wolverine; To Gibson (GFBM) & Wallis (RI) for Marauder; To Savannah (TM) for Awesome |
+Magna Firestar | ER PPC | To New Valencia / FS (GM/BI) for Marauder II; To Andurien (AAT) & Westover (AAT) for Stingray |
+Magna Longbow-15 | LRM-15 | To Asuncion (KI), Bernardo (KI) & Oliver (BC) for Crusader |
+LOYALTY - Days to Jump Point: 5
+Kallon Industries
+Partisan (Tracked Vehicle) - "Nanking" variant
+Kuan Ti (Dropship)
+Vengeance (Dropship)
+Name | Component | Typical Use |
+Warrior-ATP | Interplanetary Drive | Vengeance |
+? | Interplanetary Drive | Kuan Ti |
+GM 240 | Fusion Engine | Partisan |
+Kallon Secure Net | Communications System | Partisan |
+AntiAir Flak Systems-1 | Targeting/Tracking System | To Emris IV (SCI) for Longbow; Partisan |
+Kallon Sure-Shot C3-SU | C3 Slave Unit | To Oliver (QC) for LRM Carrier; Partisan |
+SelaSys Incorporated
+Tramp (Jumpship)
+Star Lord (Jumpship)
+Name | Component | Typical Use |
+? | Kearny-Fuchida Drive | Tramp |
+K-F Mark VIII a-1 | Kearny-Fuchida Drive | Star Lord |
+MACKENZIE - Days to Jump Point: 3
+Brigadier Corporation
+Behemoth (Dropship)
+Name | Component | Typical Use |
+Sunburst M-200L Megadrive | Interplanetary Drive | Behemoth |
+MARIK - Days to Jump Point: 5
+Imstar Aerospace
+Planetlifter (Conventional Aircraft)
+F-14-S Cheetah (Aerospace Fighter)
+Name | Component | Typical Use |
+Imstar Type XI | Frame | Planetlifter |
+Imstar 10/f | Frame | Cheetah |
+GM 200 Turbine | I.C.E. | Planetlifter |
+GM 250 XL | Fusion Engine / XL | Cheetah |
+Riese Reliable | Armor | Planetlifter |
+Irian UHF | Communications System | Planetlifter |
+Lassitor-3QS | Communications System | To Amity (IA), Atreus (IA) & Marik (IA) for Cheetah |
+Hovertec | Streak SRM-2 | Cheetah |
+OLIVER - Days to Jump Point: 2
+Brigadier Corporation
+GRF-3M Griffin (BattleMech)
+CRD-5M Crusader (BattleMech)
+Name | Component | Typical Use |
+Earthwerks GRF | Chassis | Griffin |
+Crucis-b | Chassis | Crusader |
+Hermes 260 XL | Fusion Engine / XL | Crusader |
+Hermes 275 XL | Fusion Engine / XL | To Tharkad / LA (THI) for Bushwacker; Griffin |
+Chilton 465 | Jump Jets | Crusader; To Irian (IBMU) for Tempest |
+Rawlings 55 | Jump Jets | Griffin |
+ChisComp 32 | Small Laser | Griffin |
+Quikscell Company
+LRM Carrier (Tracked Vehicle) - "Oliver" variant
+SRM Carrier (Tracked Vehicle) - "Oliver" variant
+Name | Component | Typical Use |
+InterComBust 120 | I.C.E. | LRM Carrier |
+InterComBust 180 | I.C.E. | SRM Carrier |
+Communicator | Communications System | LRM Carrier; SRM Carrier |
+FireScan with IndirecTrack | Targeting/Tracking System | LRM Carrier; SRM Carrier |
+ORIENTE - Days to Jump Point: 19
+Oriente Weapon Works
+Name | Component | Typical Use |
+Oriente Model O | LB 10-X AC | To Gibson (GFBM) & Wallis (RI) for Marauder; To Irian (IBMU) for Albatross |
+Delta Dart | LRM-5 | To Emris IV (SCI) & Loburg / LA (SCI) for Longbow |
+Delta Dart | LRM-10 | To Savannah (TM) for Quickdraw |
+Delta Dart | LRM-15 | To Keystone (EI) for Thunderbolt; To Shiro III (GA) for Ontos |
+Doombud | LRM-20 | To Keystone (EI) & Oliver (BC) for Griffin; To Calloway VI (EI) for Shadow Hawk; To Calloway VI (EI) for Archer; To Gibson (GFBM) for Toyama; To Hesperus II / LA (DI) for Salamander |
+Hovertec Detachable Quad | SRM-4 (OS) | To Savannah (TM) for Quickdraw |
+Hovertec Quad | SRM-4 | To Shiro III (GA) for Ontos |
+Harpoon-6 | SRM-6 | To Gibson (GFBM) & Thermopolis (KI) for Wolverine; To Shiro III
+(GA) for Ontos |
+Hovertec | Streak SRM-2 | To Calloway VI (EI) for Shadow Hawk; To Asuncion (KI), Bernardo (KI) & Oliver (BC) for Crusader; To Keystone (EI) for Thunderbolt; To Savannah (TM) for Awesome |
+PARADISE - Days to Jump Point: ?
+Curtiss Militech
+EGL-2M Eagle (BattleMech)
+TR1 Wraith (BattleMech)
+YMN-6Y Yeoman (BattleMech)
+Name | Component | Typical Use |
+Curtiss Eagle Endo Steel | Chassis / ES | Eagle |
+Curtiss Wraith Endo Steel | Chassis / ES | Wraith |
+Curtiss Yeoman Endo Steel | Chassis / ES | Yeoman |
+Vlar 125 | Fusion Engine | Eagle |
+LTV 385 XL | Fusion Engine / XL | Wraith |
+LTV 400 XL | Fusion Engine / XL | To Keystone (EI) for Grand Titan |
+CurtissJet 55 | Jump Jets | Eagle; Wraith |
+CurtissComm Mark I | Communications System | To Irian (IBMU) for Blackjack; Wraith |
+CurtissComm Mark II | Communications System | Eagle |
+CurtissComm Mark IV | Communications System | Yeoman |
+SAVANNAH - Days to Jump Point: 9
+Technicron Manufacturing
+QKD-5M Quickdraw (BattleMech)
+AWS-9M Awesome (BattleMech)
+Name | Component | Typical Use |
+Technicron Type E | Chassis | Quickdraw |
+Technicron Type G | Chassis | Awesome |
+Vlar 300 | Fusion Engine | Quickdraw |
+Pitban 320 XL | Fusion Engine / XL | Awesome |
+Chilton 460 | Jump Jets | Quickdraw |
+SCARBOROUGH - Days to Jump Point: ?
+Scarborough Limited
+Saladin (Hovercraft)
+Saracen (Hovercraft)
+Scimitar (Hovercraft)
+Name | Component | Typical Use |
+ConLee 105 | I.C.E. | Saladin; Saracen; Scimitar |
+ProtecTech 4 | Armor | Saladin |
+ProtecTech 7 | Armor | Saracen; Scimitar |
+Scarborough Talky-1 | Communications System | Saracen |
+Scarborough Talky-2 | Communications System | Saladin; Scimitar |
+Scarborough Assault-1 | Targeting/Tracking System | Saladin |
+Scarborough Tracky-1 | Targeting/Tracking System | Saracen |
+Scarborough Tracky-2 | Targeting/Tracking System | Scimitar |
+Armstrong J11 | AC/5 | Scimitar |
+Scarborough Original 20 | AC/20 | Saladin |
+Guided Technologies | SRM-2 | Saracen; Scimitar |
+* There is absolutely no sourcebook or technical readout that says that this particular factory
+exists, though there is a "Scarborough Manufacturers" located on the Draconis Combine planet of
+Al Na'ir. There is, however, circumstantial evidence that this factory may very well exist on
+this planet. The first such bit of "evidence" is the company name, combined with the fact that
+this is the only planet in the BattleTech universe that is named "Scarborough." The second bit
+of admittedly flaky "evidence" is the fact that the fluff text for these three vehicles in TR
+3026 indicates that the Free Worlds League is the primary purchaser of these hovercraft.
+SHIRO III - Days to Jump Point: 15
+Grumman Amalgamated
+Ontos (Tracked Vehicle) - "Shiro III" variant
+Name | Component | Typical Use |
+GM 285 Cold-Start | Fusion Engine | Ontos |
+EasyTalk-4 | Communications System | Ontos |
+GuideRite with Laser
+Coordination Link | Targeting/Tracking System | To Asuncion (KI) for Falcon Hawk; Ontos |
+Hellion-V | Medium Laser | Ontos |
+Irian BattleMechs Unlimited
+WSP-3M Wasp (BattleMech)
+HER-5S Hermes II (BattleMech)
+STK-5M Stalker (BattleMech)
+Name | Component | Typical Use |
+Irian Second Generation Class
+20 Endo Steel | Chassis / ES | Wasp |
+Irian Second Generation Class
+40 Endo Steel | Chassis / ES | Hermes II |
+Irian Chassis Class 30 | Chassis | Stalker |
+Magna 120 | Fusion Engine | Wasp |
+Pitban 240 | Fusion Engine | Hermes II |
+Strand 255 | Fusion Engine | To Emris IV (SCI) for Longbow; Stalker |
+Rawlings 52 | Jump Jets | Wasp |
+Irian E.A.R. | Communications System | Wasp; Hermes II; Stalker |
+Wasat Aggressor | Targeting/Tracking System | Wasp; Hermes II; Stalker |
+Octagon Missile Magnet | Narc Missile Beacon | Stalker |
+Magna Mk II | Medium Laser | Stalker |
+Diverse Optics Sunbeam | ER Large Laser | To Gibson (GFBM) for Buccaneer; To Gibson (GFBM) for Wolverine; To Gibson (GFBM) for Toyama; Stalker |
+Intek | Medium Pulse Laser | Wasp; Hermes II; To Gibson (GFBM) for Grand Crusader; To Shiro III (GA) for Ontos |
+Olympian | Flamer | Hermes II |
+Irian Weapons Works | LRM-10 | Stalker; To Scarborough (SL) for Saracen |
+Irian Weapons Works Class 2 | SRM-2 | Wasp & to Kalidasa (KYWI) for Wasp |
+Irian Weapons Works 60mm | SRM-6 | To Gibson (GFBM) for Buccaneer; Stalker |
+STEWART - Days to Jump Point: 6
+Corean Enterprises - (MacAdams-Suharno)
+LCT-3M Locust (BattleMech)
+ZPH-1A Tarantula (BattleMech)
+TBT-7M Trebuchet (BattleMech)
+SRC-3C Sirocco (BattleMech)
+Name | Component | Typical Use |
+Corean-II Deluxe Endo Steel | Chassis / ES | Locust |
+Corean IX | Chassis | Tarantula |
+Corean-II Deluxe Endo Steel | Chassis / ES | Trebuchet |
+Corean IX (quad) | Chassis | Sirocco |
+Magna 160 | Fusion Engine | Locust |
+Nissan 200 XL | Fusion Engine / XL | Tarantula; To Irian (IBMU) for Blackjack |
+Magna 250 XL | Fusion Engine / XL | Trebuchet |
+Pitban 285 | Fusion Engine | Sirocco |
+Rawlings 50 | Jump Jets | Trebuchet |
+Kallon FWL Special FF | Armor / FF | Locust |
+Kallon CASE | CASE | Locust |
+Starshield | Armor | Trebuchet; Sirocco |
+Starshield CASE | CASE | Trebuchet |
+Corean TransBand-J9 | Communications System | Trebuchet; Sirocco |
+Garret T10B | Communications System | Locust; Tarantula |
+Corean B-Tech | Targeting/Tracking System | Trebuchet; Sirocco |
+Corean CalcMaster | Targeting/Tracking System | Locust & to Gibson (GFBM) for Locust; Tarantula |
+Octagon Missile Magnet | Narc Missile Beacon | Trebuchet |
+Magna Mk I | Small Laser | Locust |
+Magna Mk II | Medium Laser | Tarantula; Trebuchet |
+Martell | Medium Laser | Locust; To Asuncion (KI) for Falcon Hawk |
+Corean | Light Gauss Rifle | To Terra / WB (SMW) for Vanquisher |
+Zeus Slingshot | Gauss Rifle | To Irian (IBMU) for Tempest; To Storfors / LA (JBBMI) for Dragon Fire |
+Voelkers 200 | Machine Gun | To Keystone (EI) for Thunderbolt; To Keystone (EI) for BattleMaster |
+Voelkers Parasol | Anti-Missile System | Locust & to Gibson (GFBM) for Locust |
+Zeus | LRM-10 | To Paradise (CM) for Yeoman |
+Zeus | LRM-15 | To Paradise (CM) for Yeoman; Trebuchet |
+* Technical Readout 3060 states that the Sirocco QuadMech is a replacement for the old
+Goliath.
+TAMARIND - Days to Jump Point: 5
+Forerunner, A.G.
+Name | Component | Typical Use |
+Forerunner I | Jump Sail | Retrofits |
+Forerunner III | Jump Sail | Retrofits |
+Forerunner IV | Jump Sail | Retrofits |
+Technicron Manufacturing
+Invader (Jumpship)
+Impavido (Combat Jumpship)
+Name | Component | Typical Use |
+K-F Mark VIIa | Kearny-Fuchida Drive | Invader |
+? | Compact K-F Drive | Impavido |
+? | Lithium-Fusion Battery | Impavido |
+TEMATAGI - Days to Jump Point: 6
+Nimakachi Fusion Products Limited
+SDR-7M Spider (BattleMech)
+SDR-9K Venom (BattleMech)
+VT-5M Vulcan (BattleMech)
+BSN-3K Bishamon (BattleMech)
+WHM-7M Warhammer (BattleMech)
+Name | Component | Typical Use |
+Crucis-II SDR Deluxe ES | Chassis / ES | Spider |
+Crucis-II, Newhart refit | Chassis | Venom |
+Crucis-II VT Deluxe Endo Steel | Chassis / ES | Vulcan |
+Fortune VII Endo Steel (Quad) | Chassis / ES | Bishamon |
+Kell Reinforced 270 | Chassis | Warhammer |
+Pitban 240 | Fusion Engine | Spider; Vulcan; To Paradise (CM) for Yeoman |
+VOX 280 XL | Fusion Engine / XL | Venom |
+GM 315 XL | Fusion Engine / XL | Bishamon |
+Rawlings 75 | Jump Jets | To Stewart (CE) for Tarantula; Spider; Venom; Vulcan |
+Kallon FWL | Armor | To Paradise (CM) for Eagle |
+Kallon FWL Special FF | Armor / FF | Spider; Venom; To Paradise (CM) for Wraith; To Paradise (CM) for Yeoman |
+Kallon Royalstar | Armor | Vulcan |
+Kallon CASE | CASE | To Paradise (CM) for Yeoman |
+Nimakachi Type 3 | Armor | Bishamon |
+Omicron 4002 Networking
+Channel | Communications System | Spider; Venom; Vulcan |
+Omicron 5000 | Communications System | Bishamon |
+TRSS Eagle Eye | Targeting/Tracking System | Spider; Venom; Vulcan |
+Tronel XII | Medium Pulse Laser | Spider; To Asuncion (KI) for Falcon Hawk; Venom; Vulcan; Bishamon; To Paradise (CM) for Wraith |
+Tronel PPL-20 | Large Pulse Laser | Vulcan; To Gibson (GFBM) & Wallis (RI) for Marauder; To Gibson (GFBM) for Grand Crusader; To Irian (IBMU) for Albatross |
+Tronel XIII | Large Pulse Laser | To Paradise (CM) for Wraith |
+LFN Linblad | Machine Gun | Vulcan; To Asuncion (KI), Bernardo (KI) & Oliver (BC) for Crusader; Warhammer |
+LFN Linblad Shotgun | Anti-Missile System | To Asuncion (KI), Bernardo (KI) & Oliver (BC) for Crusader; Warhammer; To Gibson (GFBM) for Grand Crusader |
+* According to the House Marik sourcebook, the Warhammer is produced at both Tematagi and
+Wallis. The version produced by Nimakachi Fusion Products Limited is likely the same as that
+produced by Ronin, Inc. (as described in TR 3050.)
+THERMOPOLIS - Days to Jump Point: 3
+Kallon Industries
+WVR-7M Wolverine (BattleMech)
+RFL-5M Rifleman (BattleMech)
+Name | Component | Typical Use |
+Crucis-A | Chassis | Wolverine |
+Kallon Type IV | Chassis | Rifleman |
+Hermes 240 XL | Fusion Engine / XL | Rifleman |
+Hermes 275 XL | Fusion Engine / XL | Wolverine |
+? (3 ton MASC) | MASC System | Wolverine & to Gibson (GFBM) for Wolverine |
+Northrup 12000 | Jump Jets | Wolverine |
+Kallon Royalstar | Armor | Rifleman |
+Kallon FWL Special FF | Armor / FF | To Savannah (TM) for Quickdraw |
+Kallon Light Ferro-Fibrous | Armor / FF | To Asuncion (KI) for Falcon Hawk |
+Kallon Unity Weave FF | Armor / FF | To Loyalty (KI) for Partisan |
+Kallon CASE | CASE | Rifleman; To Savannah (TM) for Quickdraw |
+Maximillian 60 | Armor | Wolverine |
+TRELLISANE - Days to Jump Point: 7
+Gutierrez Aerospace
+F-94 Stingray (Aerospace Fighter)
+Name | Component | Typical Use |
+F-90/A | Frame | Stingray |
+VOX 240 | Fusion Engine | Stingray |
+Telestar F-67 | Communications System | Stingray |
+SynCom VAX | Targeting/Tracking System | Stingray |
+Hellion-V | Medium Laser | Stingray |
+Diverse Optics Sunbeam | ER Large Laser | Stingray; To Sian / CC (SSP) for Transgressor |
+Irian Weapons Works | LRM-10 | Stingray |
+UMKA - Days to Jump Point: 4
+Kerr-McGinniss
+Name | Component | Typical Use |
+Jolassa-325 | Armor | To Gibson (GFBM) for Hammer; To Gibson (GFBM) for Anvil |
+Jolassa-328 Ferro-Fibrous | Armor / FF | To Kalidasa (KYWI) & Shiro III (IBMU) for Wasp; To Irian (IBMU) for Hermes; To Keystone (EI) for Thunderbolt; To Andurien (BI), Irian (BI) & Kendall (BI) for Galleon |
+Jolassa CASE | CASE | To Kalidasa (KYWI) & Shiro III (IBMU) for Wasp; To Keystone (EI) for Thunderbolt |
+Riese-100 | Armor | To Calloway VI (EI) & Keystone (EI) for Stinger |
+Riese-456 | Armor | To Irian (IBMU) & Shiro III (IBMU) for Hermes II; To Shiro III (IBMU) for Stalker |
+Riese-500 | Armor | To Asuncion (KI), Bernardo (KI), Oliver (BC), & Tharkad / LA (THI) for Crusader |
+Riese CASE | CASE | To Asuncion (KI), Bernardo (KI), Oliver (BC), & Tharkad / LA (THI) for Crusader |
+WALLIS - Days to Jump Point: 2
+Ronin Incorporated
+WHM-7M Warhammer (BattleMech)
+MAD-5M Marauder (BattleMech)
+Name | Component | Typical Use |
+Kell Reinforced 270 | Chassis | Warhammer |
+GM Marauder | Chassis | Marauder |
+Magna 280 | Fusion Engine | Warhammer & to Tematagi (NFPL) for Warhammer |
+Vlar 300 XL | Fusion Engine / XL | Marauder |
+Northrup 12000 | Jump Jets | Marauder |
+Durallex Heavy | Armor | Warhammer & to Tematagi (NFPL) for Warhammer; Marauder; To Keystone (EI) for BattleMaster; To Keystone (EI) for Grand Titan |
+Durallex CASE | CASE | Marauder; To Keystone (EI) for BattleMaster |
+Barret Party Line-200 | Communications System | Warhammer & to Tematagi (NFPL) for Warhammer; Marauder & to Gibson (GFBM) for
+Marauder; To Keystone (EI) for BattleMaster |
+Wasat Watchdog W100 | Targeting/Tracking System | To Irian (IBMU) for Tempest; Warhammer & to Tematagi (NFPL) for Warhammer; Marauder &
+to Gibson (GFBM) for Marauder; To Keystone (EI) for BattleMaster |
+Martell | Small Laser | To Asuncion (EI) & Bernardo (EI) for Flea |
+Martell | Medium Laser | To Gibson (GFBM) for Locust; To Gibson (GFBM) for Hammer; To Calloway VI (EI) for Shadow Hawk; To Gibson (GFBM) for Anvil; Warhammer & to Tematagi (NFPL) for Warhammer; To Keystone (EI) for BattleMaster; To Outreach / WD (BHI) for Imp |
+Martell | Small Pulse Laser | To Kalidasa (KYWI) & Kendall (KY/ATC) for Hercules; To Outreach / WD (BHI) for War Dog |
+Martell | Medium Pulse Laser | To Asuncion (EI) & Bernardo (EI) for Flea; To Keystone (EI) for Phoenix Hawk; To Outreach / WD (BHI) for War Dog |
+LFN Linblad | Machine Gun | To New Avalon / FS (CE) for Fireball; To Keystone (EI) for Phoenix Hawk; Warhammer |
+LFN Linblad Shotgun | Anti-Missile System | To Calloway VI (EI) & Keystone (EI) for Stinger; To Keystone (EI) for Phoenix Hawk; Warhammer |
+Shannon SH-60 | SRM-6 | To Luthien / DC (LAW) for Daimyo; To Kathil / FS (GM) for Stealth; Warhammer & to Tematagi (NFPL) for Warhammer; To Keystone (EI) for BattleMaster |
+* This facility already produced the Martell medium and medium pulse lasers, and was the best candidate for the production of the Martell small and small pulse lasers required by several 'Mechs.
+WESTOVER - Days to Jump Point: 14
+Andurien AeroTech - (Free Worlds Defense Industries)
+F-92 Stingray (Aerospace Fighter)
+F-700 Riever (Aerospace Fighter)
+Name | Component | Typical Use |
+F-90/A | Frame | Stingray |
+Interstar Heavy | Frame | Riever |
+VOX 240 | Fusion Engine | Stingray |
+Pitban 400 XL | Fusion Engine / XL | Riever |
+Lassitor-3QZ | Communications System | Stingray; Riever |
+Hellion-b II | Medium Laser | Stingray |
+Hellion-X III | ER Large Laser | Stingray |
+Gamma-10 | LRM-10 | Riever |
+Beta-6 | SRM-6 | Riever |
+IMPORTS
+Name | Component | Typical Use |
+? | Interplanetary Drive | From Necromo / CC (NS) to Tamarind (TM) for Impavido |
+Aldis Heavy Ferro-Fibrous | Armor / FF | From Terra / WB (AI) to Kalidasa (KYWI) & Kendall (KY/ATC) for Hercules |
+Lexington Ltd. High Grade FF | Armor / FF | From Coventry / LA (DI) to Oliver (QC) for LRM Carrier; From Coventry / LA (DI) to Oliver (QC) for SRM Carrier |
+StarSlab/9.5 Mk II | Armor | From Pandora / LA (RDI) to Emris IV (SCI) for Longbow |
+O/P COMNET 210A | Communications System | From Campertown / CC (SI) to Gibson (GFBM) for Toyama; From Campertown / CC (SI) to Gibson (GFBM) for Grand Crusader |
+Sipher Security Plus | Communications System | From Luthien / DC (MCE) to Keystone (EI) for Jackal |
+Dalban HiRez II | Targeting/Tracking System | From MacIntosh / FS (ACI) to Asuncion (EI) & Bernardo (EI) for Flea |
+Eagle Eye B-18 | Targeting/Tracking System | From Hachiman / DC (TC) to Tematagi (NFPL) for Bishamon |
+O/P FiberFeed 201 | Targeting/Tracking System | From Campertown / CC (SI) to Keystone (EI) for Grand Titan |
+O/P Artemis IV | Artemis IV FCS | From Campertown / CC (SI) to Gibson (GFBM) for Grand Crusader; From Campertown / CC (SI) to Keystone (EI) for Grand Titan |
+Doering Electronics Glowworm | Narc Missile Beacon | From Hesperus II / LA (DI) to Oliver (QC) for SRM Carrier |
+Ceres Arms | Medium Laser | From Capella / CC (CMI) to Emris IV (SCI) for Longbow |
+Diplan M3 | Medium Laser | From Luthien / DC (DM) to Irian (IBMU) for Tempest |
+Sutel Precision Line | Large Pulse Laser | From Tancredi IV / FS (PW) to Gibson (GFBM) for Anvil; From Tancredi IV / FS (PW) to Irian (IBMU) for Tempest |
+McArthur | Anti-Missile System | From Terra / WB (BT) to Keystone (EI) for Grand Titan |
+Coventry Five-Tube | LRM-5 | From Coventry / LA (CMW) to Gibson / (GFBM) for Hammer |
+Holly | LRM-15 | From Terra / WB (BT) to Keystone (EI) for Grand Titan |
+FarFire Maxi-Rack | LRM-20 | From Gallery / LA (Dyn) to Oliver (QC) for LRM Carrier |
+Holly | LRM-20 | From Terra / WB (BT) to Gibson (GFBM) for Grand Crusader; From Terra / WB (BT) to Emris IV (SCI) for Longbow |
+Shigunga | MRM-20 | From Luthien / DC (LAW) to Tematagi (NFPL) for Bishamon |
+Holly | SRM-6 | From Terra / WB (BT) to Keystone (EI) for Grand Titan; From Terra / WB (BT) to Oliver (QC) for SRM Carrier |
+Holly | Streak SRM-2 | From Terra / WB (BT) to Keystone (EI) for Jackal; From Terra / WB (BT) to Kalidasa (KYWI) & Kendall (KY/ATC) for Hercules |
+Ma Mien | Anti-Personnel Pod | From Victoria / CC (SA) to Stewart (CE) for Sirocco |

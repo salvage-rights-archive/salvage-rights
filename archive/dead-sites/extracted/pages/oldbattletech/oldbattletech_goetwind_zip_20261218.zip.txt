@@ -1,0 +1,216 @@
+SOURCE: https://oldbattletech.de/img/downloads/szenarien/goetwind.zip
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_goetwind_zip_20261218.zip
+TITLE: goetwind.zip (Old BattleTech scenario)
+
+ZIP archive with 37 entries:
+  VERT-02.PCX (191991 bytes)
+  VERT-03.PCX (192786 bytes)
+  VERT-04.PCX (196411 bytes)
+  VERT-05.PCX (198636 bytes)
+  VERT-06.PCX (195256 bytes)
+  VERT-07.PCX (194689 bytes)
+  VERT-08.PCX (200141 bytes)
+  VERT-09.PCX (197580 bytes)
+  VERT-10.PCX (193942 bytes)
+  VERT-11.PCX (194111 bytes)
+  VERT-12.PCX (200179 bytes)
+  VERT-13.PCX (187958 bytes)
+  VERT-14.PCX (182812 bytes)
+  VERT-15.PCX (173606 bytes)
+  VERT-16.PCX (151696 bytes)
+  ANGR-01.PCX (201330 bytes)
+  ANGR-02.PCX (194657 bytes)
+  ANGR-03.PCX (203317 bytes)
+  ANGR-04.PCX (200338 bytes)
+  ANGR-05.PCX (193834 bytes)
+  ANGR-06.PCX (188925 bytes)
+  ANGR-07.PCX (193013 bytes)
+  ANGR-08.PCX (195080 bytes)
+  ANGR-09.PCX (200229 bytes)
+  ANGR-10.PCX (195618 bytes)
+  ANGR-11.PCX (160322 bytes)
+  ANGR-12.PCX (195516 bytes)
+  ANGR-13.PCX (197141 bytes)
+  ANGR-14.PCX (194318 bytes)
+  ANGR-15.PCX (197911 bytes)
+  ANGR-16.PCX (195596 bytes)
+  GOETWIND.DOC (68608 bytes)
+  GOETWIND.TXT (17637 bytes)
+  LIESMICH.DOC (11776 bytes)
+  LIESMICH.TXT (4054 bytes)
+  SZ-KARTE.PCX (90873 bytes)
+  VERT-01.PCX (196024 bytes)
+
+--- Preview: GOETWIND.TXT ---
+
+G™TTLICHER WIND
+
+Gelber Vogel kommt
+Drache und Fuchs halten stand
+Kamikaze weht
+
+    Die Stimme, die Ѓber die knisternde Funkverbindung zu h”ren war,
+klang alarmiert. "Nachschubfort Klinge wird gegenw„rtig von Pardertruppen
+in einer St„rke von zwei Sternen angegriffen. Die Garnison dort ist nur
+schwach besetzt; die 14. Alshain rЃcken zur Verst„rkung heran, werden
+allerdings erst in dreiбig - ich wiederhole: Drei-Null - Minuten dort
+eintreffen. Der FЃhrungsstab in Klinge rechnet gegenw„rtig damit,
+Ѓberrannt zu werden. Nachschubfort Bambus hat vor 20 Minuten die Sichtung
+von Clan-Truppen gemeldet und ist seitdem verstummt. Wir sch„tzen, daб es
+bereits Ѓberrannt wurde.
+    "Wie das?" fragte sich Sho-sa Ishigaki im Cockpit seines
+"Firestarter". Nach der kЃrzlichen Ankunft der 14. R„cher von Herndon
+befanden sich nun vier erstklassige BattleMech-Regimenter auf McAlister.
+Den Berichten zufolge waren allerdings nur zwei oder drei Trin„rSterne der
+Clans gelandet. Nur ein VerrЃckter wЃrde angesichts eines solchen
+Kr„fteverh„ltnisses angreifen. Ein VerrЃckter ... oder ein Verzweifelter.
+    Von seiner Position auf der Spitze eines Berges aus blickte er hinab
+auf die Ebene, die sich vor Nachschubfort Seide erstreckte. Irgendwo dort
+drauбen lauerten sie. Vielleicht zwei Sterne, mit GefechtsrЃstungen zur
+UnterstЃtzung. Von seinem Aussichtspunkt aus hatte er die
+Triebwerksstrahlen der niedergehenden LandungsSchiffe deutlich ausmachen
+k”nnen.
+    Die Funkverbindung erwachte mit einem Krachen erneut zum Leben. "Sho-
+sa, wir orten einen љberflug. FЃnftausend Meter. Klassifiziert als
+Overlord-C, Sir." Ishigaki schaute auf und erkannte die Kondensstreifen
+vor dem tiefblauen Himmel.
+    "Sie scheinen zu verlangsamen. Moment mal. љberflug scheint
+auseinanderzubrechen." Es gab ein kurzes statisches Rauschen.
+    Ishigaki begriff bereits wenige Augenblicke vor dem
+Radarspezialisten, was da gerade ablief. Er hieb auf den Sendeknopf an
+seinem SteuerknЃppel. "Kuso! Lawine! Lawine! S„mtliche Lanzen ziehen sich
+sofort zum StЃtzpunkt zurЃck. Die Landung war nur vorget„uscht. Sie kommen
+jetzt statt dessen per Kampfabwurf herein."
+    Und das 22. Dieron befand sich genau am falschen Platz, um dem
+Angriff zu begegnen.
+
+
+SITUATION
+Nachschubfort Seide, McAlister
+Draconis-Kombinat
+27. Juli 3059
+
+    Der 2. Parder-Verband war sich darЃber im Klaren, daб sein Angriff
+auf McAlister einem Selbstmordversuch gleichkam, trotzdem gedachte es
+seine Haut so teuer wie nur m”glich zu verkaufen. Die Clan-Wacht hatte die
+Positionen einiger wichtiger Nachschub-Sammellager ausmachen k”nnen, und
+nun befand sich der Verband im Anflug, um diese zu zerst”ren, immer in der
+Hoffnung, daб die SBVS durch die Verluste an AusrЃstung und
+VersorgungsgЃtern in Zukunft daran gehindert werden wЃrden, diese Welt als
+Ausgangspunkt fЃr ihre Operationen zu benutzen.
+    Die Nachschubforts erwiesen sich als schwer bewacht, jedes verfЃgte
+zu seinem Schutz Ѓber mindestens zwei Mechkompanien und zus„tzliche
+Hilfstruppen, die sich in gut zu verteidigenden, befestigten Stellungen
+befanden, die so undurchdringlich waren, wie die VSDK es nur zu leisten
+vermochten. Jede Streitmacht, der es gelang, in ein Nachschubfort
+einzudringen, durfte nicht damit rechnen, es hinterher auch wieder
+verlassen zu k”nnen.
+    Diese Planung besaб nur einen Fehler: den angreifenden Nebelparder
+war ihr љberleben vollkommen gleichgЃltig.
+
+
+SPIELVORBEREITUNGEN
+
+    Die BattleTech-Spielpl„ne werden wie in der Graphikdatei SZ-KARTE.PCX
+gezeigt ausgelegt. Hierzu ben”tigt man den Spielpl„ne "WЃste" (Desert
+Hills #2) aus GEOTECH I und "Groбer Berg 2" (Large Mountain #2) aus
+GeoTech IV.
+    Die in der Folge beschriebenen Geb„ude werden als Bunker auf dem
+Spielplan "Groбer Berg 2" plaziert. Weitere Informationen hierzu befinden
+sich im Abschnitt Bunker (siehe unter Sonderregeln).
+
+        Hex-Nr.Geb„udeart  KF  Bunker-Bewaffnung
+        0704    HD1     100 2 ER-S-Laser, 1 LSR 20
+        0711    HD1     100 4 ER-S-Laser
+        0814    HD1     100 2 ER-S-Laser, 1 LSR 20
+        1206    HD1     100 2 ER-S-Laser, 1 LSR 20
+        0313    H1      75  1 AK/10, 2 Mittelschwere Laser
+        0403    H1      75  1 AK/10, 2 Mittelschwere Laser
+        1103    H1      75  1 AK/10, 2 Mittelschwere Laser
+        1211    H1      75  1 AK/10, 2 Mittelschwere Laser
+
+Auбerdem sollte der Verteidiger noch acht mittlere 1-Hex-Geb„ude und acht
+leichte 1-Hex-Geb„ude auf den "Groбer Berg 2"-Spielplan verteilen, die
+dann verschiedene Lagerh„user und Baracken darstellen.
+
+
+ANGREIFER
+    Angreifer sind Elemente des 2. Parder-Verbandes. Jeder
+ElementarStrahl besteht, falls nicht anders angegeben, aus fЃnf
+Elementaren mit leichten Lasern.
+
+SchlachtStern Gamma
+    Sterncaptain Nicholas Wimmer (Pilot 4, SchЃtze 2), Black Hawk B
+    Sterncommander Dannis (Pilot 5, SchЃtze 4), Galahad
+    MechKrieger Konstantin (Pilot 4, SchЃtze 2), Night Gyr PRIME
+    MechKrieger Juanita (Pilot 4, SchЃtze 2), Rifleman IIC
+    MechKrieger Creed (Pilot 5, SchЃtze 3), Vulture C
+
+AngriffsNova Gamma
+    Sterncommander Caesar Furey (Pilot 1, SchЃtze 0), Peregrine
+    MechKrieger Heinz (Pilot 3, SchЃtze 3), Koshi B
+    MechKrieger Nathan (Pilot 2, SchЃtze 2), Puma A
+    MechKrieger Max (Pilot 4, SchЃtze 2), Ryoken D
+    MechKrieger Ronson (Pilot 5, SchЃtze 3), Hunchback IIC
+    Strahlcommander Jey Perez (SchЃtze 2), ElementarStrahl 1
+    Strahlcommander August (SchЃtze 3), ElementarStrahl 2
+    Strahlcommander Dent (SchЃtze 3), ElementarStrahl 3 (MGs)
+    Strahlcommander Rig (SchЃtze 3), ElementarStrahl 4 (Flammer)
+
+Omega-Stern Gamma
+    Sterncommander Hessop (Pilot 5, SchЃtze 3), Puma D
+    MechKrieger Sovinda (Pilot 4, SchЃtze 3), Shadow Hawk IIC
+    MechKrieger Piers (Pilot 3, SchЃtze 3), Griffin IIC
+    MechKrieger Reza (Pilot 4, SchЃtze 3), Ryoken PRIME
+    MechKrieger Shun (Pilot 3, SchЃtze 3), Hunchback IIC
+
+Aufstellung
+    Der Angreifer stellen sich als zweiter auf. Es hat dabei die Wahl,
+beliebig viele seiner Einheiten in einer Entfernung von maximal 4 Hexen
+zum n”rdlichen Kartenrand aufzustellen. Alternativ dazu darf er auch
+beliebig viele seiner Einheiten in Reserve halten, um sie zu einem
+sp„teren Zeitpunkt des Szenarios per Luftlandung ins Spiel zu bringen.
+Siehe unter Clan-Luftlandung (Sonderregeln).
+
+
+VERTEIDIGER
+    Verteidiger sind Elemente des 22. Dieron-Regiments, die noch von
+Davion Assault Guards unterstЃtzt werden.
+
+Elemente des 22. Dieron Regiments
+
+KampfLanze
+    Sho-sa Akito Ishigaki (Pilot 4, SchЃtze 4), FS9-OA Firestarter
+    Chu-i Alan McFarland (Pilot 4, SchЃtze 3), HM-1 Hitman
+    Raphael Burman (Pilot 5, SchЃtze 4), WFT-1 Wolftrap
+    Malachai Ross (Pilot 4, SchЃtze 4), LNX-9Q Lynx
+
+SchlachtLanze
+    Chu-i Keiko Miura (Pilot 4, SchЃtze 3), BJ2-OC Blackjack
+    Kashira James Hill (Pilot 5, SchЃtze 4), BHKU-OB Black Hawk-KU
+    Jack Musikant (Pilot 4, SchЃtze 3), CN9-D Centurion
+    Fumi Hunada (Pilot 4, SchЃtze 2), MAD-5D Marauder
+
+Elemente der Davion Assault Guards
+
+AngriffsLanze
+    Leftenant Autumn Robson (Pilot 4, SchЃtze 4), AXM-2N Axman
+    Sergeant Herbert Norton (Pilot 4, SchЃtze 3), NGS-4S Nightsky
+    Vijay Lim (Pilot 3, SchЃtze 3), CN9-D Centurion
+    Al Weiss (Pilot 3, SchЃtze 3), CTF-3D Cataphract
+
+Urbane AngriffsLanze, 2. Panzerregiment
+    Urbaner Panzerkampfwagen Typhoon (Fahrer 4, SchЃtze 3)
+    Urbaner Panzerkampfwagen Typhoon (Fahrer 4, SchЃtze 3)
+    Schwerer Panzerwagen Pilum (Fahrer 4, SchЃtze 3)
+    Schwerer Panzerwagen Pilum (Fahrer 4, SchЃtze 3)
+
+UnterstЃtzungsLanze, 2. Panzerregiment
+    Schwerer Panzer Demolisher (Fahrer 4, SchЃtze 3)
+    Schwerer Panzer Ontos (neue Version) (Fahrer 4, SchЃtze 3)
+    Schwerer Luftkissenpanzer Fulcrum (Fahrer 4, SchЃtze 3)
+    Artillerieraketenpanzer Chaparral (Fahrer 4, SchЃtze 3)
+
+1. Infanteriekompanie (provisorisch)
+    Fuбinfanteriezug (Sturmgewehr
