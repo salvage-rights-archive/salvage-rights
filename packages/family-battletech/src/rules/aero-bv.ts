@@ -18,6 +18,7 @@ import type { Catalog, EquipmentRow } from "./catalog";
 import { bv1Entry } from "../data/bv1";
 import { ammoBinPrice, priceOf } from "./cost";
 import { own, roundHalfUp, stemOf, tidy } from "./walk";
+import { SAMPSON_FIGURES_BOOK, STEALTH_CLOAK_ID } from "../data/archaeology-sampson-figures";
 
 export interface AeroBvLine {
   label: string;
@@ -533,7 +534,10 @@ export function weaponPriceOf(row: EquipmentRow, editionId: string, tons: number
   const key = stemOf(row.id);
   if (group && Object.hasOwn(group.weapons, key)) return group.weapons[key];
   // AeroTech 2 prices its standard weapons from the Master Rules of 1998 (p. 138): a weapon that list prints nothing for has no price.
-  const price = (editionId === "aerotech2" && !aeroOwnPrice(row) ? priceOf(row, AT2_BOOK) : priceOf(row))?.price;
+  // A fan site's row (the Archaeology-TRO) has our price in every edition, not that list's.
+  const current = priceOf(row);
+  const ours = current !== undefined && current.cite.book.startsWith("Archaeology-TRO: ");
+  const price = (editionId === "aerotech2" && !aeroOwnPrice(row) && !ours ? priceOf(row, AT2_BOOK) : current)?.price;
   if (price === undefined) return undefined;
   if (typeof price === "number") return price;
   if ("perTon" in price) return price.perTon * Math.ceil(tons);
@@ -689,14 +693,17 @@ export function aeroCost(record: AeroRecord, catalog: Catalog): AeroCost | null 
         : record.shape === "spheroid"
           ? f.spheroid
           : f.aerodyne;
-  const raw = subtotal * multiplier;
+  // Sampson's Stealth Cloak: "installing it doubles the fighter's cost" (the site's New Equipment page). The row's own price is 0 and the doubling is
+  // taken on the finished cost, after the final multiplier (our reading: the cost the fighter would have without it, twice).
+  const cloaked = fighter !== undefined && record.mounts.some((m) => m.equipmentId === STEALTH_CLOAK_ID);
+  const raw = subtotal * multiplier * (cloaked ? 2 : 1);
   const large = !fighter && record.unitType !== "small-craft" && costs.roundLargeToMillion;
   return {
     total: large ? Math.round(raw / 1_000_000) * 1_000_000 : roundHalfUp(raw),
     lines,
     subtotal,
-    multiplier: tidy(multiplier),
-    multiplierFor: finalFor?.what ?? "",
+    multiplier: tidy(multiplier * (cloaked ? 2 : 1)),
+    multiplierFor: cloaked ? `x 2 for the Stealth Cloak (${SAMPSON_FIGURES_BOOK}: installing it doubles the fighter's cost)` : (finalFor?.what ?? ""),
     unpriced,
     cite: costCite(record.editionId) + (finalFor?.cite === undefined ? "" : `; ${finalFor.cite}`),
   };

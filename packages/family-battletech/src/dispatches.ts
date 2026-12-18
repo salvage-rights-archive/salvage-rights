@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-18",
+    kind: "added",
+    title: "Sampson's gear gets prices and Battle Values",
+    text: "The Sampson site printed no C-bill price or Battle Value for its equipment. It gave only Combat Values, from the old Tactical Handbook system, for its drones and Stealth Cloak. Every one of its 22 catalog rows now has a price, a BV1 and a BV2, and each card says how we worked them out. We converted the printed Combat Values by setting the Tactical Handbook's figures for canon items beside the Battle Value tables. We worked the rest from canon weapons of the same kind. So the Gunslinger and both Arrow IIs now have a full cost and Battle Value, and a cloaked Arrow II costs twice as much, as the page says. The figures are ours, not Sampson's.",
+  },
+  {
+    date: "2026-12-18",
     kind: "patched",
     title: "Sampson's readouts, Heavy Flamer and grenades, set right",
     text: "Each Sampson design on the Archaeology-TRO now shows the readout its page prints above its notes: chassis, power plant, armor, the named guns, the maker, and the communications and targeting gear. Sampson's own Heavy Flamer is in the catalog at last. We had left it out as a copy of the canon weapon, but only the name is the same: Sampson's weighs 9 tons and does 10 damage. The 'Mech grenades now carry the page's full rules: damage by distance, timer and proximity fuses, and carrying grenades outside the 'Mech, the only case where CASE does not help.",

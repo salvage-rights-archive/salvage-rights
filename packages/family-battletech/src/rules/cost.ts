@@ -37,6 +37,7 @@ import {
 } from "../data/cost";
 import type { Price } from "../data/cost";
 import { editionAmmoPrice } from "../data/cost-master-rules";
+import { GROUND_EFFECT_JETS_ID, SAMPSON_FIGURES_BOOK } from "../data/archaeology-sampson-figures";
 import type { AmmoPrice, EditionCost } from "../data/cost-master-rules";
 import type { EditionRules } from "../data/master-rules";
 import { apocryphalIn, listedLevel, partListed, rowOffered, rulesetOf } from "../data/rulesets";
@@ -620,6 +621,11 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
         JUMP_JET_COST,
         fromBook,
       );
+      // Sampson's ground-effect jump jets are standard jets modified at double their C-bills (the site's New Equipment page): the jets' cost once more, cited to our figures.
+      if (record.mounts.some((m) => m.equipmentId === GROUND_EFFECT_JETS_ID)) {
+        const again = squareOfProduct ? row.perJetSquared * (tons * group.length) ** 2 : jumpJetCost(row.perJetSquared, group.length, tons);
+        add(edition ? structural : equipment, `Ground-effect modification (${kind}, ${group.length})`, again, `the jets' ${money(again)} again (double their C-bills)`, { cite: { book: SAMPSON_FIGURES_BOOK, page: 1 }, checked: "text" });
+      }
     }
   }
 

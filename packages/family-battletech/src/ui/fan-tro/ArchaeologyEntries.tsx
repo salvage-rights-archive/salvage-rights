@@ -9,6 +9,7 @@ import { designBuilt, rowBuilt, workBuilt } from "./archaeology";
 import { Link } from "react-router";
 import { sampsonUnitsOf } from "./sampson-records";
 import ExtendableTurretRules from "./ExtendableTurretRules";
+import { sampsonFigureFields } from "../../data/archaeology-sampson-figures";
 
 /** The team's write-ups that go with a work, where we built its rules into the app: by `author/work id`. */
 const HOUSE_RULES: Readonly<Record<string, readonly ComponentType[]>> = {
@@ -58,6 +59,7 @@ export function EquipmentEntry({ row }: { row: EquipmentRow }) {
   if (row.damage !== undefined) fields.push({ label: "Damage", value: row.damage });
   if (row.range !== undefined) fields.push({ label: "Range", value: row.range.join("/") });
   if (row.shotsPerTon !== undefined) fields.push({ label: "Shots per ton", value: String(row.shotsPerTon) });
+  fields.push(...sampsonFigureFields(row.id));
   fields.push({ label: "Source", value: row.cite.book });
   if (row.credit !== undefined) fields.push({ label: "Credit", value: row.credit });
   return (
