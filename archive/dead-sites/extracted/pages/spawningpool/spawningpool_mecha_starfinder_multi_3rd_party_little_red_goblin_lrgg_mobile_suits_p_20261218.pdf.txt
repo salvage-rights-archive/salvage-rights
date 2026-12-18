@@ -1,0 +1,974 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Starfinder%20%5Bmulti%5D/3rd%20Party/Little%20Red%20Goblin/LRGG%20-%20Mobile%20Suits.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_starfinder_multi_3rd_party_little_red_goblin_lrgg_mobile_suits_p_20261218.pdf
+TITLE: LRGG - Mobile Suits.pdf
+
+Mobile Suits
+
+           Credits
+
+                   -PRODUCER-
+               SCOTT GLADSTEIN
+
+                    -DESIGNER-
+      SCOTT GLADSTEIN, IAN SISSON
+
+                     -EDITORS-
+        IAN SISSON, BRYNN PETANO
+
+                         -ART-
+            LASLOLF , SASHA TURK
+
+         -GRAPHIC DESIGN/LAYOUT-
+               SCOTT GLADSTEIN
+
+Compatibility with the Starfinder Roleplaying Game requires the         A Product of Little Red Goblin Games, LLC
+Starfinder Roleplaying Game from Paizo Publishing, LLC.                       Questions? Comments? Contact us at:
+See http://paizo.com/starfinder for more information on the Pathfinder
+Roleplaying Game. Paizo Publishing, LLC does not guarantee              ScottGladstein@littleredgoblingames.com
+compatibility, and does not endorse this product.                                  http://littleredgoblingames.com/
+                                                                                         � 2020, All Rights Reserved
+
+OGL Compatible: Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+System Reference Document. Copyright 2000, Wizards of the Coast, Inc.; Authors Jonathan Tweet, Monte Cook, Skip Williams, based on
+material by E. Gary Gygax and Dave Arneson.
+
+Starfinder Core Rulebook � 2017, Paizo Inc.; Authors: Logan Bonner, Jason Bulmahn, Amanda Hamon Kunz, Jason Keeley, Robert G.
+McCreary, Stephen Radney-MacFarland, Mark Seifter, Owen K.C. Stephens, and James L. Sutter, with Alexander Augunas, Judy Bauer, John
+Compton, Adam Daigle, Crystal Frasier, Lissa Guillet, Thurston Hillman, Erik Mona, Mark Moreland, Jessica Price, F. Wesley Schneider,
+Amber E. Scott, and Josh Vogt.
+
+Starfinder is a registered trademark of Paizo Publishing, LLC, and the Starfinder Roleplaying Game and the Starfinder Roleplaying Game
+Compatibility Logo are trademarks of Paizo Publishing, LLC, and are used under the Pathfinder Roleplaying Game Compatibility License.
+See http://paizo.com/starfinder/compatibility for more information on the compatibility license
+
+
+Mobile Suits
+
+A Subsystem for Starfinder
+
+              Basics                                        Early Mobile Suits
+
+Mobile suits are giant robots controlled by a pilot       The first mobile suits were designed based on
+and, generally, used as weapons of war. The rules        extended-mission space suits worn by construction
+presented below are designed to allow you to jump        workers and scientists. They featured robotic
+into the cockpit and use them in your next game!         arms to extend reach and dexterity in the bulky
+                                                         suits, environmentally stabilized interiors, and a
+On a basic level mobile suits are treated like a new     flight system for travel. As time passed and the
+kind of armor, separate from powered armor. The          variety of missions these "exosuits" were intended
+difference between powered armor and mobile              to perform grew, they became full robotic armor
+suits is that powered armor is "worn" and mobile         known as "mobile suits". These became militarized
+suits are "piloted". Mobile suits are robotic vehicles   and, as a result, grew in complexity and size until
+under the control of an enclosed pilot while power       they became the 60 ft. tall, human-piloted, military
+armor is an extension of the armor worn by a pilot.      robots of today.
+Mobile suits are very powerful and are designed to
+be used against other mobile suits or similarly sized      Common Mechanical
+vehicles. Mechanically, this means that certain
+aspects of the suit require the use of the Pilot skill,               Features
+and characters wishing to use one will want to
+invest into that skill.                                  Many advancements found on vehicles and ships
+                                                         have found their way into the design of mobile suits.
+Suit up, and roll out!                                   The following are common technologies found on
+                                                         a mobile suit and their mechanical impacts on a
+                                                         character:
+
+
+Scattering Fields: This is a coating of particles that         GMing for Mobile Suits
+equalizes and absorbs energy applied to it. These
+special particles seek homeostasis, reducing extreme         The understanding is that if players are making use of
+temperatures by a large factor and fracturing energy         mobile suits, the enemies should as well. They provide
+attacks into billions of tiny harmless rays. This            a tremendous boost in power to the players and those
+provides the EAC bonus most mobile suits have.               who are not piloting them are not in the same class.
+Environmental Systems: The interior of a mobile suit         It's an "all or nothing" thing; mixing mobile suits in
+is sealed against space, water, pressure differences,        with other forms of combat is a bad idea.
+heat up to 400 degrees, cold down to -200 degrees
+and other environmental effects. A mobile suit can           If you throw CR-appropriate encounters against a
+operate in a vacuum and up to 2 miles under the              party of mobile suits, the encounter will likely be over
+surface. A standard mobile suit has 24 hours worth of        quickly without great difficulty. If you are planning
+air and other emergency survival supplies but some           on using standard encounters, we advise adding 5 to
+explorer mobile suits or suits expected to operate           the party's effective level when determining what CR
+independently for long periods of time can be stocked        is appropriate. Huge or larger creatures are suggested
+with up to a week's worth of such supplies.                  if you take this route and things like dragons can make
+Flight: Mobile suits are able to fly, at least in short      for interesting fights.
+bursts, thanks to the thrusters integrated in their
+design. All mobile suits, unless otherwise stated,             Implementing Mobile
+have an average flight speed of 1/2 their land speed
+(minimum 5 feet) to a maximum height of 30 feet                                Suits
+while in a typical atmosphere and can fly at a speed
+equal to their land speed while in space. If a mobile        Mobile Suits are treated as a separate class of armor, like
+suit gains a fly speed from another source, such as          power armor, that a character needs to be proficient
+armor upgrades, use the higher fly speed.                    in to use. Unlike power armor, some abilities are
+Power Plants: Mobile suits have an integrated power          dependent on the pilot's skill (see "Delta ()" for
+plant that harvests energy from a small-scale, long-         more information) and do not impose an Armor
+term atomic reaction. They can store large amounts           Check Penalty or a Maximum Dexterity. Weapons
+of energy (200-750) and by default recover at least 1        and equipment wielded by mobile suits are the same
+energy per round. This energy cannot be extracted            wielded by players.
+from the mobile suit but is instead used to power
+things connected to the mobile suit.                                     OTHER TOPICS
+Constructed: While in a suit, unless an effect
+specifically targets the pilot in some fashion (such as      Weapon Slots In General (Reprinted from Starfinder
+a language-dependent morale effect that reaches the          Armory): "A suit of powered armor can mount a
+pilot over their intercom), characters in mobile suits       number of one- or two handed ranged weapons,
+count as constructs. This means they are immune to:          as indicated by its weapon slot value. The weapons
+bleed, death effects, disease, mind-affecting effects,       mounted in powered armor's weapon slots require
+necromancy effects, paralysis, poison, sleep, stunning,      no hands to wield or carry as long as the armor
+ability damage, ability drain, energy drain, exhaustion,     has power, but reloading such weapons requires
+fatigue, negative levels, nonlethal damage and any           a free hand (unless you have an automated loader
+effect that requires a Fortitude save (unless the effect     upgrade). Mounted weapons designed for a creature
+works on objects or is harmless). Mobile suits cannot        the size of the powered armor or smaller impose no
+be healed (though their pilots can) unless that healing      penalty to attack rolls. It takes a full action to mount
+works on objects (as it is an armor). Damaged mobile         or remove a weapon. A weapon can't be removed
+suits can be repaired using Engineering.                     and you cannot be disarmed of the weapon if the
+                                                             armor has power and you do not wish the weapon
+                                                             to be removed. Weapons in weapon slots can be
+                                                             subject to sunder combat maneuvers."
+
+                                                          4
+
+
+Weapon Slots for Mobile Suits: A weapon placed                  there are any detriments (such as an armor check
+in a weapon slot is considered being wielded and is           penalty) it still applies.
+able to draw from a mobile suit's internal power plant        Equipment for Mobile Suits: You can purchase any
+if it requires energy to run. All mobile suits still have     weapon or armor upgrade suitable for powered armor.
+2 hands worth of carrying capacity with their limbs in        When you do so, multiply the price and bulk by 10
+addition to any weapon slots, unless otherwise noted.         (items with L bulk have a bulk of 10). Such items can
+Mobile Suit Item Level: A piloted mobile suit has an          only be wielded by mobile suits and are sized for them.
+item level equal to your ranks in Piloting. If you use a      The same applies to ammunition, though most mobile
+skill other than Piloting to control a mobile suit, you       suits use equipment that is dependent on energy so it
+can use that instead of Piloting (whichever is higher).       can draw from its own internal power source.
+An unattended mobile suit is assumed to have an item
+level of 10.                                                  Players vs Mobile Suits
+Upgrades: Mobile suits count as powered armor for
+the purpose of armor upgrades. Armor upgrades have            Mobile Suits are normally on the player scale (rather
+their own capacity but, after they have spent their           than ship-scale, for simplicity). Against attacks from a
+energy, they can draw from the mobile suit's reserves.        creature outside of a vehicle or mobile suit against a
+Spellcasting: Spellcasting is unimpeded by casting            mobile suit, all mobile suits have DR/- or resistance
+them in mobile suits except that you do not have a            (whichever is more relevant) equal to their KAC
+physical line of effect to most targets, as you are in a      bonus. Attacks from mobile suits against human-
+cockpit. When targeting a creature who is piloting a          scale targets add the pilot's level to all damage rolls (in
+mobile suit, simply regard it as a kind of armor. (Note:      addition to things like Weapon Specialization). As this
+mobile suits make their pilots immune to mind-                is an "all or nothing" system, weapons and equipment
+affecting effects.)                                           bought are assumed to be for mobile suits rather than
+Cockpits: A cockpit can open or close as a swift action,      for humans. When GMing, use your judgement if an
+though it drops your AC by 10. This also negates any          enemy could cause damage on a scale that could hurt
+environmental protection the suit affords you.                a colossal vehicle (normally by being of a similar size).
+No Dexterity to AC: You do not apply your Dexterity           If so, it can bypass this DR.
+modifier to AC while in a mobile suit.
+Speed: The mobile suit's base speed replaces your base        Sidebar: Mobile Suits vs Spaceships
+speed when you are piloting it.
+Powered Armor: For the purpose of class features,             As mobile suits are on the player scale they are not
+spells, armor upgrades, and feats (etc) mobile suits          expected to act on the same scale as spaceships.
+count as powered armor unless otherwise specified.            However, media regularly portrays mobile suits in
+Bulk: Mobile suits are extremely heavy. When                  combat with ships. If you have your heart set on your
+powered up they support their own bulk and up to              mobile suits fighting ships we advise the following
+50% more bulk's worth of equipment. (A 200 bulk               rules:
+mobile suit could support an additional 100 bulk of           � Mobile suits are typically tiny or small on a ship-
+equipment.)
+Obtaining a Mobile Suit: Generally, mobile suits                  scale map.
+are given or loaned to a player by a military or other        � Their AC is equal to their KAC and their TL is
+organization with the expectation that they will be
+carrying out missions for them. Mobile suits can be               equal to their EAC -4.
+purchased, though they are restricted military goods,         � Mobile suits have a speed of 1 if they have a 60 ft
+for 1,000,000 credits and come with 1 design style
+(generally based on who you bought it from). They do              movement. For every interval of 60 add 1 to their
+not come with any upgrades or weapons.                            speed.
+"Double Armor": Mobile suits are armor and it                 � All of a mobile suit's weapons can attack on all
+does not matter what kind of armor you wear while                 axis. A mobile suit can only fire 1 weapon per turn.
+piloting one, though you may wear up to heavy armor.          � Ship weapons deal twice as much damage to
+Unlike powered armor, you do not gain any benefit                 mobile suits, and mobile suits deal only half
+for wearing armor while inside a mobile suit but if               damage to ships.
+                                                              � Mobile suits have a crew of 1. On any given turn
+                                                                  the character piloting a mobile suit can act in all 3
+                                                                  phases (engineering, helm, and gunnery).
+
+                                                           5
+
+
+Delta ()                                                              Mobile Suit
+
+If an ability has a value listed as the greek letter delta ""            Chassis
+it means that it has a value equal to the character's total
+                                                                  Key
+bonus in the Pilot skill. If it is listed as # (Example:
+5) this means "a value equal to the character's total             The following is an explanation of how to read a
+bonus in the Pilot skill, to a maximum of the number"             mobile suit.
+                                                                  EAC Bonus The minimum and maximum EAC the
+(in our 5 example that means it can be a maximum                  mobile suit provides.; KAC Bonus The minimum and
+of 5). If the number precedes it (5) that means that              maximum KAC the mobile suit provides.
+is the minimum it provides. We can combine these to               Speed Your land speed.
+                                                                  Strength Your Strength score while in a mobile suit;
+give a minimum or maximum value:                                  Damage How much damage your unarmed strikes
+                                                                  deal while piloting a mobile suit; Size The size of your
+� "320": This means "your Pilot bonus, to a                       mobile suit and your reach while in it
+    minimum of 3 and a maximum of 20).                            Capacity How much energy you have; Usage How
+                                                                  much energy you use per round; Energy Gain: How
+� "5": This means "your Pilot bonus, to a minimum                 much energy you gain per round
+    of 0 and a maximum of 5).                                     Weapon Slots How many weapon slots you have
+                                                                  Upgrade Slots How many upgrade slots you have;
+� "12": This means "your Pilot bonus, to a minimum                Bulk The bulk of the mobile suit
+    of 12".                                                       SPECIAL ABILITIES
+                                                                  This section details any SPECIAL ABILITIES the
+� "+10": This means "plus your Pilot bonus, to a                  mobile suit has.
+    minimum of +0 and a maximum of +10".
+                                                                  MS01- Scout
+
+                                                                  A scout is a limber, highly agile, fast mobile suit
+                                                                  that can convert itself into an aircraft for even faster
+                                                                  movement. They are the favorite of reconnaissance
+                                                                  teams, fast assault teams, and harriers.
+                                                                  EAC Bonus +523; KAC Bonus +523
+                                                                  Speed 60 feet
+                                                                  Strength 20 (+5); Damage 2d8 B; Size Colossal (30-
+                                                                  foot reach)
+                                                                  Capacity 200; Usage 1/round; Energy Gain: 1/round
+                                                                  Weapon Slots 2
+                                                                  Upgrade Slots 5; Bulk 110
+                                                                  SPECIAL ABILITIES
+                                                                  Transformable: As a standard action, you can
+                                                                  transform a scout mobile suit into a "high-mobility
+                                                                  mode" (HMM) by expending 25 energy. While in
+                                                                  HMM the scout cannot use melee attacks but you add
+                                                                  10 ft. x  to your speed (if you have +10 bonus in Pilot,
+                                                                  you add +100 ft). A scout can transform back as a move
+                                                                  action, though this does not cost any energy.
+
+                                                               6
+
+
+MS02- Mobile Infantry                                          MS04- Knight
+
+Most mobile suits are mobile infantry. They are good,        A knight is an assault mobile suit. They specialize
+solid, well-rounded mobile suits with an excellent           in one-on-one combat but are nonetheless a well-
+chassis. They have incorporated larger power plants          rounded machine that serves as a good alternative to
+with the room saved by not using role-specific               a mobile infantry suit.
+equipment or a gimmick.                                      EAC Bonus +525; KAC Bonus +529
+EAC Bonus +527; KAC Bonus +527                               Speed 40 feet
+Speed 30 feet                                                Strength 36 (+13); Damage 4d8 B; Size Colossal (30-
+Strength 30 (+10); Damage 2d8 B; Size Colossal (30-          foot reach)
+foot reach)                                                  Capacity 200; Usage 1 per round; Energy Gain 1 per
+Capacity 500; Usage 1/round; Energy Gain 4/round             round
+Weapon Slots 4                                               Weapon Slots 4
+Upgrade Slots 5; Bulk 150                                    Upgrade Slots 5; Bulk 175
+SPECIAL ABILITIES                                            SPECIAL ABILITIES
+Efficient Energy Core: This mobile suit gains more           Martial Weapon Slots: Weapon slots on this mobile
+energy than it expends per round with standard use.          suit can be used for melee weapons.
+This is reflected in the energy gain entry for the suit.     Overdrive: This mobile suit can spend 25 energy to
+                                                             lower the penalty for making a full attack by 4.
+MS03- Heavy
+                                                             MS05- Infiltrator
+A heavy mobile suit is a mobile weapons platform
+designed to provide artillery support or direct fire         War isn't always about who can hit the hardest, and
+against hard targets. They are often mixed into more         infiltrators take that to a whole new level. They are
+diverse squads to provide a base of fire to suppress the     equipped with cloaking technology to slip by enemies
+enemy and take out any of their big targets.                 and observe their movements unnoticed. It is the
+EAC Bonus +527; KAC Bonus +527                               favorite unit of snipers and sappers alike.
+Speed 10 feet                                                EAC Bonus +523; KAC Bonus +523
+Strength 36 (+13); Damage 4d8 B; Size Colossal (30-          Speed 30 feet
+foot reach)                                                  Strength 20 (+5); Damage 2d8 B; Size Colossal (30-
+Capacity 500; Usage 1/round Energy Gain 1/round              foot reach)
+Weapon Slots 8                                               Capacity 200; Usage 1/round; Energy Gain 1/round
+Upgrade Slots 5; Bulk 200                                    Weapon Slots 2
+SPECIAL ABILITIES                                            Upgrade Slots 5; Bulk 125
+Stabilizers: Heavy weapons wielded in two hands              SPECIAL ABILITIES
+that have the unwieldy quality lose that quality as the      Cloaking Field: As a move action taken at the start
+weapons are synced with the mobile suit's stabilization      of their turn that costs 10 energy, this mobile suit
+system.                                                      can grant itself the benefits of an invisibility spell
+Heavy: Heavy mobile suits do not have a fly speed            that lasts until the start of its next turn. This effect
+except in zero gravity and even then it is only 5 feet.      may be sustained as a swift action taken at the start of
+                                                             your turn for 10 more energy. Like the spell, this field
+                                                             deactivates after taking a hostile action.
+
+                                                          7
+
+
+MS06- Guardian                                                  Stabilizers: Heavy weapons wielded in weapon slots
+                                                              that have the unwieldy quality lose that quality, as the
+The primary job of a guardian is the negation of              weapons are synced with the mobile suits stabilization
+incoming enemy fire. They come with heavy energy              system.
+shields that provide cover to their squad. Their heavy        Simpler: A walker is a smaller, simpler style of mobile
+frames can support a similar firebase as a heavy mobile       suit and thus costs 25% less than other mobile suits.
+suit and thus can not only take pain but dish it out too!     Additionally, when attempting Piloting checks with a
+EAC Bonus +530; KAC Bonus +530                                DC of 15 or less, you get a +2 bonus on such checks
+Speed 15 feet                                                 while piloting a walker.
+Strength 36 (+13); Damage 2d8 B; Size Colossal (30-
+foot reach)                                                   Sidebar: Integrated Melee Weapons
+Capacity 500; Usage 1/round Energy Gain 1/round
+Weapon Slots 4                                                From Starfinder Armory: "An integrated weapon
+Upgrade Slots 5; Bulk 200                                     can be wielded normally or installed in an armor
+SPECIAL ABILITIES                                             upgrade slot. When properly installed, the weapon
+Titan Shield: A guardian mobile suit begins with a            is considered to be wielded without needing to
+titan shield armor upgrade installed that cannot be           assign a number of hands to wield it. An integrated
+removed. This does not take up an upgrade slot.               weapon requires the listed number of armor slots
+Extended Scattering Field: By expending 10 energy             for proper installation. An android or any other
+as a swift action a guardian can create a 30 foot aura        creature with the upgrade slot racial ability cannot
+around themselves that grants +5 EAC to all mobile            combine its racial upgrade slot with armor upgrade
+suits within the radius.                                      slots to install an integrated weapon. Installing,
+                                                              removing, or replacing an integrated weapon in a
+MS07- Walker                                                  suit of armor takes 10 minutes, as if it were an armor
+                                                              upgrade."
+A walker is somewhere between a vehicle and a
+mobile suit. They are limbless pods on legs that are          MS08- Mobile Beast
+equipped with a few mobile suit grade weapons for
+defense. Walkers are great for reconnaissance and             These are quadruped mobile suits designed with
+when numbers or convenience matters more than                 animalistic characteristics. These mobile suits use
+the value of a single unit. Walkers are great escorts for     their unique limb layout to traverse terrain that others
+non-mobile suit squads and can serve the same role            couldn't and take advantage of their natural weapons
+that a tank might, though they are much more mobile.          to engage in deadly melee combat.
+They are cheaper to field than other mobile suits and         EAC Bonus +523; KAC Bonus +523
+easier to control; thus most people will learn on a           Speed 30 feet
+walker before graduating to a "real" mobile suit.             Strength 30 (+10); Damage 4d8 B; Size Colossal (30-
+EAC Bonus +320; KAC Bonus +320                                foot reach)
+Speed 30 feet                                                 Capacity 500; Usage 1/round; Energy Gain 1/round
+Strength 30 (+10); Damage -; Size Gargantuan (20-             Weapon Slots 4
+foot reach)                                                   Upgrade Slots 5; Bulk 150
+Capacity 500; Usage 1/round; Energy Gain 1/round              SPECIAL ABILITIES
+Weapon Slots 8                                                Animal Form: This mobile suit is not made in a
+Upgrade Slots 5; Bulk 100                                     humanoid form and thus it isn't as easy for the human
+SPECIAL ABILITIES                                             mind to grasp. Humanoids attempting to pilot this
+No Arms: This mobile suit has no arms. It can only use        suit take a -2 penalty on Piloting checks.
+weapons installed in weapon slots. It should be noted         No Arms: This mobile suit has no arms as they are all
+that while this mobile suit has no arms it still has a        used for locomotion. It can only use weapons installed
+listed reach. This is listed in the event that it equips      in weapon slots, although it retains the ability to make
+a melee weapon with the integrated trait in an armor          unarmed strikes.
+upgrade slot.
+
+                                                           8
+
+
+Movement Form: When this suit is designed, select                   They can spend 1 energy at the start of their turn as a
+one of the following options: +20 foot land speed, gain           free action to grant themselves a +2 bonus on Piloting
+a 30 ft swim speed, gain a 30 ft climb speed, or gain a           checks pertaining to mobile suits and blindsense 30
+20 ft burrow speed. If your mobile suit has or gains              feet thanks to their deep integration with their body.
+a swim, climb, or burrow speed and you selected a                 This lasts until the start of their next turn.
+related option, that speed increases by 10 feet.
+                                                                  BEHEMOTH STYLE
+Design Styles
+                                                                  Mobile suits are typically designed to be only as large
+These are modifications to a mobile suit chassis. A               as is efficient for production but some custom models
+mobile suit typically has one design style but, if they           are made to be much larger than their standard
+do not conflict, a mobile suit may have multiple                  counterparts. Because of their massive size their
+design styles. Conflicting design styles are one that are         power cores tend to not be able to keep them running
+mutually incompatible, such as one that removes your              for prolonged periods of time in combat mode.
+ability to walk combined with one that boosts your                Weapon Slots +2 (minimum 2)
+land speed or one that removes weapon slots combined              Size +10 foot reach or, if gargantuan-sized or smaller
+with one that grants them. This is ultimately subject to          the size of the mobile suit increases by 1 size category
+a GM's approval and, typically, mobile suits that have            (maximum colossal).
+more than one design style are generally found in the             Usage +2 energy used per round.
+hands of players or at least key NPCs (not your average
+person).                                                          BIO-MECH
+
+ANDROID STYLE                                                     Your mobile suit is not made of nuts and bolts but
+                                                                  bioengineered synthetic muscles and bones. When
+A mobile suit designed for an android allows the pilot            you "pilot" this mobile suit your consciousness merges
+to directly "plug in" to the suit. In a very real sense, this     with that of your mobile suit and you become one. It
+allows the pilot to treat the mobile suit as an extension         has no consciousness of its own and thus feels like
+of their body.                                                    your own body when activated.
+Restrictions: Only androids or other creatures with               SPECIAL ABILITIES
+the constructed racial trait can pilot android style              Body Mods: A bio-mech is a piece of living technology.
+mobile suits as they directly "plug in" to them.                  A bio-mech cannot support armor upgrades but can
+Weapon Slots +1                                                   instead support augmentations with the normal limits
+Upgrade Slots +4                                                  of only 1 augment per relevant system (treat the bio-
+SPECIAL ABILITIES                                                 mech as a creature similar to its pilot for this purpose).
+Shielding: Android suits are shielded against hacking             A bio-mech can take a power core (any mobile suit-
+attempts as they are an extension of the android's                exclusive armor upgrade with the word `core' in the
+consciousness. Typically, a mobile suit cannot be                 name) in the place of an augmentation, but it occupies
+hacked or overloaded (as per the mechanic's overload              a system of the pilot's choice.
+class feature) as they are all larger than medium size.           Living Machine: The pilots of bio-mechs are linked
+This protects against odd instances where a mobile                to the senses and sensations of the outside world.
+suit could be hacked. A mechanic with the override                The pilot does not gain the constructed quality when
+ability can still attempt to overload an android pilot.           piloting a bio-mech. This means they can be affected
+Extension of the Body: Androids and other races                   by things like mental effects, healing, bleed effects,
+with the constructed trait who pilot an android style             etc.
+mobile suits feel them as an extension of their own               Regeneration: If damaged, a bio-mech regains  hit
+body. This means that they do not gain the construct              points each day. You can spend 1 resolve once per day
+immunities normally afforded by a mobile suit but                 to cause the bio-mech to recover  hit points as a swift
+gain a greater sense of awareness of the suit's systems.          action.
+
+                                                               9
+
+
+ECONOMY STYLE                                                 ELVEN STYLE
+
+Some mobile suits need to be built on a budget or in          This style prizes grace, artistry, speed, magical guards,
+such a fashion that they can be mass produced. These          and technical precision over bulky armor and heavy
+simple, scaled down, models are the mainstay in many          weapons. These mobile suits can dance across the
+militaries and paramilitary organizations. Economy            battlefield in a beautiful parody of life but they are
+models are used as training suits and thus are the first      more easily forced back by sustained fire from the
+kinds of mobile suits pilots use.                             enemy.
+Maximum AC Bonus The maximum AC the mobile                    Maximum EAC Bonus The maximum EAC the
+suit can provide is decreased by 4. (Example: If the AC       mobile suit can provide is increased by 2. (Example: If
+was +525 it would instead be +521).                           the EAC was +525 it would instead be +527).
+Speed -10 feet (minimum 5 feet) to all forms of               Minimum KAC Bonus The minimum KAC the
+movement.                                                     mobile suit provides is decreased by 2. (Example: If
+Maximum Weapon Slots 1                                        the KAC was +525 it would instead be +325).
+Maximum Upgrade Slots 1                                       Speed +10 feet
+SPECIAL ABILITIES                                             Weapon Slots -1 (minimum 2)
+Simpler: An economy mobile suit is a smaller, simpler         Upgrade Slots -1; Bulk -20
+style of mobile suit and thus costs 25% less than             SPECIAL ABILITIES
+other mobile suits (50% less for an economy walker).          Grace: Elven mobile suits move with a particular
+Additionally, when attempting Piloting checks with a          grace, allowing their pilots to make Pilot checks in
+DC of 15 or less, you get a +2 bonus on such checks           place of Reflex saves.
+while piloting a walker (this does not stack with             Evasion: Elven mobile suits can spend 10 energy as a
+similar bonuses).                                             reaction to failing a Reflex save and gain the evasion
+                                                              class feature of the operative class on that save.
+
+                                                          10
+
+
+GERA HYPERTECH STYLE                                             SPECIAL ABILITIES
+                                                               Four Arms: Kasatha mobile suits have four arms,
+  "It may not be pretty but I'll be damned if it's not         which allows them to wield and hold up to four
+                       functional."                            hands' worth of weapons and equipment. While their
+                                       -HYPERtech Slogan       multiple arms increase the number of items they can
+                                                               have at the ready, this doesn't increase the number of
+The Gera Clan of space dwarves is famous for running           attacks they can make during combat.
+the famous HYPERtech manufacturing company.                    Evasion: Kasatha mobile suits can spend 10 energy as
+They are legendary for their safety, stability, and            a reaction to failing a Reflex save and gain the evasion
+ruggedness of their designs thanks to dozens of                class feature of the operative class on that save.
+redundancies and overengineering for safety. Mobile
+suits designed in this style are hard to break, harder to      LASHUNTA STYLE
+hack, and come with a lifetime warranty.
+AC Bonus The minimum KAC and EAC the mobile                    Among all the races of the modern era the Lashunta
+suit can provide is increased by 2. (Example: If the           alone have put an emphasis on the use of magic in
+EAC was +525 it would instead be +725).                        their mobile suits. While all have some degree of it
+Speed -10 feet (minimum 5 feet) to all forms of                integrated Lashunta mobile suits are designed to not
+movement.                                                      only embrace its use but to counteract it.
+Weapon Slots -2                                                Maximum EAC Bonus The maximum EAC the
+SPECIAL ABILITIES                                              mobile suit can provide is increased by 2. (Example: If
+Redundant Redundancies: The first time per day                 the EAC was +525 it would instead be +527).
+that you'd successfully be hacked or overloaded, your          Minimum KAC Bonus The minimum KAC the
+opponent must reroll their attempt. If they fail on            mobile suit can provide is decreased by 2. (Example: If
+this reroll the attempt is unsuccessful. Typically, a          the KAC was +525 it would instead be +125).
+mobile suit cannot be hacked or overloaded (as per the         EAC Bonus +2; KAC Bonus -4
+mechanic's overload class feature) as they are all larger      Weapon Slots -2 (minimum 2)
+than medium size. This protects against odd instances          Upgrade Slots +2
+where a mobile suit could be hacked.                           SPECIAL ABILITIES
+Source: The Gera clan is described in the product              Magic Scanners: Lashunta mobile suits have a scanner
+"Space Dwarves" by Little Red Goblin Games.                    built into their suits that grants them the benefit of
+                                                               a constant detect magic. This consumes 1 energy
+KASATHAS STYLE                                                 per round. It can be turned on or off as a free action,
+                                                               though activating it always immediately consumes 1
+Unlike other races who have a defined "style", kasathas        energy.
+mobile suits are really just mobile suits designed to          Psychic Field: You can expend 10 energy as a swift
+accommodate and reflect their biology. This makes              action to grant yourself 31 SR until the start of your
+them more agile and gives them the distinctive four            next turn by activating a psychic resonance crystal
+arms of their inspiration.                                     embedded in the heart of the mobile suit.
+Maximum EAC Bonus The maximum EAC the
+mobile suit can provide is increased by 2. (Example: If        MAGE STYLE
+the EAC was +525 it would instead be +527).
+Minimum KAC Bonus The minimum KAC the                          Magic users don't often get to diversify as much as other
+mobile suit provides is decreased by 2. (Example: If           combat professions and as such mobile suits designed
+the KAC was +525 it would instead be +325).                    specifically to accommodate them are a custom job.
+Speed +10 feet                                                 Mages using mobile suits incorporate wards that
+Weapon Slots -1 (minimum 2)                                    allow their spells to pass out of their cockpits (but no
+Upgrade Slots -1; Bulk -10                                     outside magic is allowed in) and have ample room for
+                                                               the gestures required to cast spells. Many are built on
+                                                               a similar set of principles as Lashunta mobile suits and
+                                                               they are the largest manufactures of these custom rigs.
+
+                                                           11
+
+
+Maximum KAC Bonus The maximum KAC the                            Maximum EAC Bonus The maximum EAC the
+mobile suit can provide is increased by 2. (Example: If        mobile suit can provide is increased by 2. (Example: If
+the KAC was +525 it would instead be +527).                    the EAC was +525 it would instead be +527).
+Weapon Slots -1 (minimum 2)                                    Minimum KAC Bonus The minimum KAC the
+Upgrade Slots -3 (minimum 2)                                   mobile suit provides is decreased by 2. (Example: If
+SPECIAL ABILITIES                                              the KAC was +525 it would instead be +325).
+Magic Scanners: Mage style mobile suits have a                 Weapon Slots +1
+scanner built into their suits that grants them the            Upgrade Slots -1
+benefit of a constant detect magic. This consumes              SPECIAL ABILITIES
+1 energy per round. It can be turned on or off as a            Shirren Eye Targeting Systems: Shirren mobile suits
+free action, though activating it always immediately           gain a +2 bonus on attack rolls with ranged weapons
+consumes 1 energy.                                             when targeting enemies more than 50 feet away. This
+Translocation Wards: A mage mobile suit is set up so           bonus improves to +4 if the weapon is a sniper weapon
+that the cockpit does not block line of effect for spells      with the word "shirren" in its name.
+the mage casts if you expend 5 energy as a free action         Communal Systems Link: Using advanced
+when the spell is cast.                                        communication systems you can expend 5 energy as
+                                                               a reaction action to grant a willing ally the ability to
+OTHERWORLDLY                                                   reroll one dice they rolled.
+
+Not all mobile suits are of mortal creations. Some are         TITAN CORPSE
+crafted by the gods, by the fell powers, or by other
+outsiders for use on their own planes (or, at least, for       Some mobile suits are created from the reanimated
+their own ambitions).                                          cadavers of massive humanoids like giants or even
+SPECIAL ABILITIES                                              titans. They are converted to a necrotically powered
+Plane Survival: This mobile suit is designed to inhabit        cyborg with a living pilot. They say piloting one of the
+the plane it was created on. A creature in such a mobile       biotech constructs is less like driving a car and more
+suit is immune to environmental effects common to a            like enforcing your will over another person.
+single plane. These benefits only function while the           SPECIAL ABILITIES
+mobile suit is on that plane. This might cause a mobile        Force of Will: Use your Charisma modifier rather
+suit designed on the plane of fire to render it immune         than your Dexterity modifier when attempting
+to the near constant fire on the plane of fire or prevent      Piloting checks while piloting a titan corpse mobile
+a creature on the positive energy plane from being             suit. If you use a different skill to pilot a titan corpse,
+"healed to death".                                             you may likewise use your Charisma to pilot while
+Planar Adaptation: Select one kind of energy common            using that skill.
+to the plane of origin for this mobile suit. You gain          Z-Systems: The preserved body of this reanimated
+energy resistance 10 against that kind of energy and a         corpse causes you to gain the undead creature type
++2 to your EAC against attacks of that element.                while piloting this rather than the construct type. This
+                                                               replaces the benefits of the constructed trait and grants
+SHIRREN STYLE                                                  you immunities to: bleed, death effects, disease, mind-
+                                                               affecting effects, paralysis, poison, sleep, stunning,
+As a species Shirren have a communal focus and                 ability damage, ability drain, energy drain, exhaustion,
+this is reflected in their mobile suits. They have an          fatigue, negative levels, nonlethal damage, and any
+odd, unintentional, uniformity that others lack and            effect that requires a Fortitude save (unless the effect
+their communications gear is top notch. They have              works on objects or is harmless).
+incorporated the technology they developed for their
+famous sniper rifles into their suits and thus they have
+the best targeting systems on the market.
+
+                                                           12
+
+
+VESK STYLE                                                      YOSKI STYLE
+
+A vesk mobile suit is meant for one thing: war. They are       These mobile suits are slapdash creations that
+big, nasty, and have enough room for an entire army's          resemble nothing so much as a half-dozen mobile
+worth of weapons. Their designers prioritized things           suits Frankensteined together. Still, despite their odd
+like advanced targeting systems, better and more               appearances, the marvel of Yoski engineering knows
+efficient energy distribution, and better integrated           no bounds. These suits are the most efficient and well-
+weapons systems at the expense of additional layers            designed mobile suits you'll ever encounter (even
+of particle shielding, elegance, and compatibility with        if they are a bit janky). Most are constructed from
+other kinds of wargear.                                        salvaged or pawned parts and all have extensive energy
+Minimum EAC Bonus The minimum EAC the                          transfer and storage systems that make salvaging both
+mobile suit can provide is decreased by 2. (Example: If        easier and more profitable.
+the EAC was +525 it would instead be +125).                    Maximum AC Bonus The maximum AC the mobile
+Maximum KAC Bonus The maximum KAC the                          suit can provide is decreased by 4. (Example: If the AC
+mobile suit can provide is increased by 2. (Example: If        was +525 it would instead be +521).
+the KAC was +525 it would instead be +527).                    Weapon Slots -4 (minimum 1)
+Damage +1d8 B                                                  Upgrade Slots +4
+Weapon Slots +1                                                Capacity +250; Energy Gain +1/round
+Upgrade Slots -4 (minimum 1); Bulk +20                         SPECIAL ABILITIES
+SPECIAL ABILITIES                                              Energy Link: Yoski mobile suits can transfer some of
+Warrior Mode: At the start of their turn you can               their enemy to an adjacent ally as a swift action. They
+expend 20 energy as a free action to cause the first           can transfer up to 5 x , though the transfer costs 10
+weapon fired or swung to add 20 to the damage                  energy to perform. You can attempt an Engineering
+dealt. This may only be used once per round and only           check (DC 25) as part of this. If successful you can
+applies to weapons that use energy as a resource (i.e.         transfer up to 10 x . If you fail, the action is wasted.
+anything that targets EAC).                                    Salvaged Parts: Yoski mobile suits are made out of
+                                                               salvaged parts, patched with improvised solutions,
+VOID STYLE                                                     and may be missing some vital parts. When you score
+                                                               a critical hit you need to expend 2 energy as a free
+Combat with mobile suits often takes place in space.           action or else it counts as a normal hit.
+While all mobile suits can fight in space, some are            Extra Storage: Yoski mobile suits can carry additional
+designed expressly for that purpose.                           weight equal to 75% of their bulk, instead of 50%.
+Speed -20 feet (minimum 5 feet) to all forms of
+movement when not in zero G.
+Weapon Slots -2 (minimum 2)
+SPECIAL ABILITIES
+Void Engines: The mobile suit gains a +30 foot boost
+to its speed while in zero g. Additionally, you gain a +2
+circumstance bonus on Piloting checks while piloting
+this mobile suit in zero G.
+Pressure Seals: This unit has enhanced pressure seals
+and emergency systems to deal with combat in space.
+Taking damage never risks you being exposed to the
+vacuum of space. Even if your mobile suit gains the
+broken condition you are not exposed to space as it
+has last-ditch emergency systems that will spare you.
+
+                                                           13
+
+
+       Mobile                                                     New Feats
+
+     Suit Pilot                                              ARTILLERY DOG
+
+    Archetype                                                Prerequisites: Proficiency with mobile suits.
+                                                             Benefit: You gain a +2 bonus on all damage rolls against
+You've been training to pilot mobile suits and you've        mobile suits. Additionally, when in a mobile suit (or
+developed a strong affinity for them. You're better          while wearing powered armor if you are proficient in
+than your friends in the simulators and you suspect          it) once per day you can pay 1 RP to attack with an
+you'll be great on the battlefield in a mobile suit...       unwieldy weapon twice as a full attack action.
+Connection [4th Level]: You have a connection with
+your mobile suit that is more than mere familiarity. Is      ELECTRONIC
+it a fated connection? Does your mobile suit actually        COUNTERMEASURE ACE
+have a soul? You may expend 1 Resolve to pay for any
+mobile suit or design style special ability in place of      Prerequisites: Proficiency with mobile suits.
+paying energy.                                               Benefit: You gain a +2 bonus to your EAC while
+Mobile Suit Ace [6th Level]: You improve the                 piloting a mobile suit. Additionally if you are in the
+maximum value of your ACs on mobile suits by 3.              engineering or gunner role of a starship your ship's TL
+(For example: "EAC Bonus +20; KAC Bonus +20"                 is increased by 1. This effect does not stack with itself.
+becomes EAC Bonus +23; KAC Bonus +23")
+Awaken [18th Level]: As a swift action you can spend         MECHA MAGE
+1 Resolve to restore your mobile suit to full energy.
+This may only be done once per day.                          Prerequisites: Proficiency with mobile suits,
+                                                             Mysticism 5 ranks.
+                                                             Benefit: You can control mobile suits with Mysticism
+                                                             instead of Piloting. If using a crystal control grid, you
+                                                             gain a +2 bonus on Mysticism checks made to pilot a
+                                                             mobile suit.
+
+                                                             MOBILE SUIT PROFICIENCY
+
+                                                             Prerequisites: Proficiency with powered armor OR
+                                                             Piloting 5 ranks.
+                                                             Benefit: You gain proficiency in mobile suits.
+
+                                                             MOBILE SUIT EXPERT
+
+                                                             Prerequisites: Proficiency with mobile suits, Sky
+                                                             Jockey.
+                                                             Benefit: You gain a +2 competence bonus on checks
+                                                             pertaining to controlling a mobile suit. Additionally,
+                                                             if you are also proficient in powered armor, you get
+                                                             a +1 competence bonus on Athletics and Acrobatics
+                                                             checks made in powered armor.
+
+                                                             VIRTUAL VIRTUOSO
+
+                                                             Prerequisites: Proficiency with mobile suits,
+                                                             Computer 5 ranks.
+                                                             Benefit: You can control mobile suits with Computers
+                                                             instead of Piloting. You gain a +4 bonus on all checks
+                                                             to avoid your mobile suit being shut down, overloaded,
+                                                             stunned, or otherwise hacked by electronic or digital
+                                                             means.
+
+                                                         14
+
+
+Unique Armor                                                     DARKHEART CORE (CURSED)
+
+ Upgrades for                                                   Price -
+                                                                Level 10
+  Mobile Suits                                                  Slots 1
+                                                                Armor Types mobile suit
+Please note that the prices of these upgrades have the          Bulk 20
+10x price multiplier incurred when buying mobile-               This powerful core is cursed with one of a variety of
+suit-sized versions of normal equipment already                 unsavory and undesirable curses, haunted by some
+applied.                                                        sort of trapped malicious spirit, or is the result of fell
+                                                                magics or influences. The mobile suit increases its
+BOOSTER SYSTEM                                                  capacity by +150, and gains +2 energy/round.
+
+Price 50,000                                                    However, each round in combat there is a cumulative
+Level 6                                                         1% chance that the core will go berserk. If the mobile
+Slots 2                                                         suit killed a creature on its previous turn it increases
+Armor Types mobile suit                                         the chance to go berserk by 3% instead of 1%. If the
+Bulk 20                                                         mobile suit goes berserk the player gains the confused
+This armor upgrade increases a mobile suit's built-in           condition and loses 10% chance to go berzerk per
+flight capabilities with a multitude of strategically           round (rather than gaining 1%). When the mobile suit
+placed rocket boosters. The mobile suit increases it's fly      has a 0% chance to go berzerk, it loses the confused
+speed to it's land speed with perfect maneuverability,          condition. The confused condition is actually inflicted
+and increases it's zero-g move speed to double its land         on the mobile suit itself and is a result of it actively
+speed. However, flying in this fashion costs 1 energy           attempting to harm those around it. This means the
+each round. Activating or deactivating the booster              condition cannot be prevented by things like the
+system is a swift action.                                       pilot's Will save or immunities to mind-affecting
+                                                                effects.
+CHARGED POWER CORE
+                                                                While piloting a mobile suit with a darkheart core
+Price 45,000                                                    the pilot gains a +2 bonus on Piloting checks made to
+Level 6                                                         attempt decidedly evil actions as the mobile suit gets
+Slots 1                                                         giddy with psychotic elation.
+Armor Types mobile suit                                         Obtaining: A Darkheart Core appears as a Charged
+Bulk 20                                                         Power Core and is only revealed to be one with a DC
+Mobile suits with this upgrade increase their capacity          30 Mysticism check. Any given core can actually be a
+by +100, and gain +1 energy/round.                              Darkheart Core when purchased; a GM should roll a %
+                                                                chance, the threshold being anywhere between 1-10%
+CRYSTAL CONTROL GRID                                            depending on how shady the mobile suit equipment
+                                                                dealer is. A Darkheart Core can also be obtained by
+Price 36,000                                                    pacting with fell forces or by accident- evil creatures
+Level 5                                                         can curse a normal core to become a Darkheart
+Slots 1                                                         Core. A particularly evil pilot can even taint a core
+Armor Types mobile suit                                         (temporarily or permanently) to become one if they
+Bulk 10                                                         take particularly evil actions while in a mobile suit
+Mobile suits with this upgrade can be controlled using          with a power core (any mobile suit-exclusive armor
+either Piloting or Mysticism. When using Mysticism              upgrade with the word `core' in the name).
+to control the mobile suit, the pilot calculates their
+delta values () using Mysticism.
+
+                                                            15
+
+
+DRONE PILOT SYSTEM                                               type, and all weapons connected to the core that
+                                                               target EAC have their damage type changed to the
+Price 2,000 (Dummy System), 170,000 (ACU)                      core's damage type.
+Level 1 (Dummy System), 10 (ACU)
+Slots 1                                                        TABLE 1-1: ELEMENTAL
+Armor Types mobile suit                                        POWER CORES
+Bulk 20
+Mobile suits can be converted so they do not need a            Core Type   Damage Type
+pilot. These mobile suits are outfitted with simple
+mechanics and administered by low tier AIs. These              Cryo Core   C (cold damage)
+are used as sparring partners, basic perimeter defense
+drones, or as a way to fill the ranks of a military short      Dark Core NE (negative energy damage)
+on pilots. They come in two tiers: a basic package
+for simple mobile suits called a "Dummy System"                Pyro Core   F (fire damage)
+and a more expensive higher tier package, called the
+"Autonomous Control Unit" (or ACU), for higher end             Storm Core  E (electricity damage)
+mobile suits. Dummy systems are commonly installed
+on economy mobile suits as it would be wasted on               HOLO-CONTROL SCHEME
+anything fancier. A mobile suit may only have one
+drone pilot system in it and it cannot be installed in a       Price 36,000
+unit that has a pilot.                                         Level 5
+                                                               Slots 1
+DUMMY SYSTEM                                                   Armor Types mobile suit
+CR 1                                                           Bulk 10
+HP 20                                                          Mobile suits with this upgrade can be controlled using
+Fort +2 Ref +2 Will +2                                         either Piloting or Computers. When using Computers
+BAB +1                                                         to control the mobile suit, the pilot calculates their
+Stats Str -; Dex +4; Con +1; Int -1; Wis +0; Cha +1            delta values () using Computers.
+Skills Piloting +1 (total of +5 with Dex)
+                                                               HYPERSPACE MODULE
+AUTONOMOUS CONTROL UNIT
+CR 10                                                          Price 170,000
+HP 170                                                         Level 10
+Fort +10 Ref +10 Will +10                                      Slots 2
+BAB +10                                                        Armor Types mobile suit
+Stats Str -; Dex +5; Con +1; Int -1; Wis +0; Cha +1            Bulk 20
+Skills Piloting +10 (total of +15 with Dex)                    This armor upgrade allows a mobile suit to enter
+                                                               hyperspace to traverse large distances of space faster,
+ELEMENTAL POWER CORE                                           as a spaceship would. In order to engage a hyperspace
+                                                               module, a mobile suit must remain stationary for 1
+Price 105,000                                                  minute while charging the hyperspace module.
+Level 10
+Slots 1
+Armor Types mobile suit
+Bulk 20
+Using the concept behind golemancy, these power
+cores house elemental spirits that are drawn upon to
+power mobile suits. Mobile suits with this upgrade
+gain +1 energy/round, grant the pilot energy resistance
+equal to their delta value () against the core's damage
+
+                                                           16
+
+
+STAR HEART CORE (ARTIFACT)                                     MECH-JACKER
+
+Price -                                                       [Technomancer Magic Hack]
+Level 20
+Slots 1                                                       Prerequisites: Robot Influence, 9th level
+Armor Types mobile suit                                       You can target mobile suits, and their pilots, with
+Bulk 20                                                       mind-affecting effects, despite them acting as mindless
+This powerful mobile suit power core is made out of           constructs.
+a D�kk�lfar star-heart, the hearts of the mysterious          Source: Starfinder Core Rulebook (Paizo Publishing)
+sentient suns from the plane of Milliheim. Mobile
+suits with this upgrade increase their capacity by +300,      MOBILE SUIT SABOTEUR
+gain +3 energy/round, and double their base land
+speed.                                                        [Operative Expolit]
+Source: D�kk�lfar and The Houses of the Umber
+Worlds (LRGG)                                                 Prerequisites: Engineering 6 Ranks, Proficient in
+                                                              Mobile Suits
+Class Support                                                 For your debilitating trick you can attempt to sabotage
+                                                              a mobile suit currently in use. The pilot must make
+ANTI-ARMOR                                                    a Piloting check or suffer the stunned condition for
+                                                              3 rounds. A creature who has successfully been shut
+[Soldier Gear Boost]                                          down in this fashion gains a +4 circumstance bonus on
+                                                              Piloting checks made to resist it for 24 hours. You do
+Prerequisites: 7th level                                      not need to be in a mobile suit to use this on a mobile
+As a standard action you can make a single attack with        suit.
+a heavy weapon against a mobile suit and deal damage          Source: Starfinder Core Rulebook (Paizo Publishing)
+normally. Alternatively, once per day you can pay 1 RP
+after having successfully hit a mobile suit with a heavy      OVERLOAD MOBILE SUIT
+weapon (but before damage has been rolled) to have
+that attack deal damage normally.                             [Mechanic Tricks]
+Note: While this is designed to work for mobile suits,
+suitably similar player-scale vehicles that take damage       Prerequisites: Proficient in Mobile Suits
+differently due to their size may be affected in the          You can use your overload class feature on mobile
+same fashion as a mobile suit with GM approval.               suits.
+Source: Starfinder Core Rulebook (Paizo Publishing)           Source: Starfinder Core Rulebook (Paizo Publishing)
+
+MASTER OF THE STARS                                           THE OMEGA VECTOR
+
+[Psionic Power]                                               (Omega the Viral)
+                                                              [Dragoon Order]
+Resolve Investment: 3
+While employing psychic kung fu and making                    Omega the Viral, the elder dragon of this order, did
+unarmed strikes against mobile suits or starships you         not die as her kindred did but instead dissolved her
+deal damage normally (as if you were a creature or            consciousness into the net when she died and lives on
+vehicle of the same scale).                                   for centuries as a digital avatar guiding her order. She
+Source: Classes of Red Sector (Little Red Goblin              is spread like a virus, infecting hundreds of thousands
+Games)                                                        of computers to satiate her need for greater storage
+                                                              space for her ever-expanding consciousness. Despite
+                                                              this she is wise and has collected what might be
+                                                              the greatest archive of forbidden knowledge in the
+                                                              multiverse. When her body died she used it to create
+                                                              digital paladins of her followers who go out and seek
+                                                              forbidden knowledge and protect the communication
+                                                              channels. The dragoons of her order can be found
+                                                              in small bands running her secret missions in deep
+                                                              space. They are used as guards for libraries and hubs
+                                                              of data storage, and crusade for valuable forbidden
+                                                               knowledge for their viral mistress.
+
+                                                          17
+
+
+Oath: You must swear yourself to Omega, the                     Mobile Suits
+transmission of her virus, and to acquire knowledge
+for her. She embraces the free flow of information            in Red Sector
+that betters the world, prizes wisdom above all else,
+and promotes the development of technology and the           Red Sector is a big place with a decentralized economy
+sciences.                                                    so mobile suits are hard to come by. Several major
+Element: Electricity                                         powers do make use of them however and a few
+Armor: mobile suit (knight)                                  production companies manufacture them to sell to
+Bonus Class Skill: Computers (Int)                           the highest bidder.
+Mobile Suit [1st Level]: You become proficient in
+piloting mobile suits and begin play with a knight           Sidebar: What Is Red Sector?
+class mobile suit. If you are not playing in a game
+where mobile suits are common, it is an economy              It is a campaign setting that all Little Red's science
+style mobile suit.                                           fiction material is couched in. Any material published
+Viral Vector [5th Level]: You can use the overload           by Little Red for Starfinder (and more) can be found
+class feature of the mechanic, and you may additionally      in Red Sector.
+target mobile suits. This represents you tramissing
+part of the Omega Virus to the target.                       The Thaunic Empire
+Mobile Suit Maven [9th Level]: You gain a +2 bonus
+on piloting mobile suits. In addition, your mobile suit      The Thaun's most common form of mobile suit is
+loses the economy style, if it has it.                       called the "Warhawk". In line with their winged
+Omega's Tendrils [13th Level]: Weapons the deal              appearance, these simple but efficient mobile suits are
+electricity damage that has the arc critical effect or       designed for the void and sport great wings. These are
+first arc special property trigger the overload class        void style mobile infantry equipped with a longarm
+feature automatically for free the first time you hit a      and a buzzblade staff. More complex and powerful
+creature per day.                                            mobile suits are employed by the Thaunic Empire's
+Burst Transmission [17th Level]: You can always              space forces. They primarily see use as space-to-
+engage in hyperspace travel as if you had a hyperspace       ground combatants where they establish beacheads to
+module equipped. However, rather than use a normal           land more troops and piece orbital defenses.
+hyperspace transit you instead jump into a digital
+realm and emerge at your destination. There does             The Peaking Crane Clan
+not need to be a digital source or piece of technology
+present at the location as Omega herself guides your         The finest mobile suits in Red Sector are made by the
+transit.                                                     economically minded gaoth and none are finer than
+Source: Dragoon (LRGG)                                       those made by the The Peaking Crane Clan. They
+                                                             have both mass production facilities for them and labs
+                                                             where they produce custom mobile suits. If you're
+                                                             looking for a mobile suit in Red Sector- pick Peaking!
+
+                                                             Tarrasque Hunters
+
+                                                             Ancient and powerful living mobile suits left over
+                                                             from the days before the species of Red Sector had
+                                                             fire exist as weapons to fight the tarrasques. There
+                                                             are believed to be only a dozen of these terrifyingly
+                                                             powerful mobile suits left and no one is willing to
+                                                             admit they have such a deadly superweapon. It is said
+                                                             that, in the hands of a legendary skilled pilot, they can
+                                                             stave off a tarrasque attack alone and crush planets
+                                                             with their might. Only three are confirmed to exist
+                                                             and are employed by the League of Worlds to aid in
+                                                             the event of a tarrasque attack.
+
+                                                         18
+
+
+The remaining tarrasque hunters are in poor shape                     OPEN GAME LICENSE
+and to lose them would be catastrophic. Because of
+this they are only used when all hope is lost and are                       Version 1.0a
+hidden away when not being used.
+                                                                The following text is the property of Wizards of the Coast,
+The Trash Hordes of the                                         Inc. and is Copyright 2000 Wizards of the Coast, Inc
+                                                                ("Wizards"). All Rights Reserved.
+Go-King Tribe
+                                                                1. Definitions: (a) "Contributors" means the copyright and/
+The techno-barbarians of The Losts kitbash together             or trademark owners who have contributed Open Game
+various mobile suits they have scavenged and use                Content; (b) "Derivative Material" means copyrighted
+them in their mercenary escapades. The Go-King                  material including derivative works and translations
+tribe has made mobile suits their forte; they made a            (including into other computer languages), potation,
+name for themselves by mastering their maintenance,             modification, correction, addition, extension, upgrade,
+design, and deployment. These are typically yoski-              improvement, compilation, abridgment or other form
+style walkers employed en masse; they are a screaming           in which an existing work may be recast, transformed or
+mass of mismatched metal and chrome flying out of               adapted; (c) "Distribute" means to reproduce, license, rent,
+the void to attack whatever unfortunate soul gets in            lease, sell, broadcast, publicly display, transmit or otherwise
+their way. It's an open secret that they are being fed          distribute; (d) "Open Game Content" means the game
+parts and know-how from various benefactors who                 mechanic and includes the methods, procedures, processes
+direct the trash hordes at their rivals. The Go-King            and routines to the extent such content does not embody the
+tribe is fine with this and is not-so-secretly stockpiling      Product Identity and is an enhancement over the prior art
+equipment and ammunitions to one day stage the                  and any additional content clearly identified as Open Game
+conquest of a civilized planet.                                 Content by the Contributor, and means any work covered
+                                                                by this License, including translations and derivative works
+Star Crusades                                                   under copyright law, but specifically excludes Product
+                                                                Identity. (e) "Product Identity" means product and product
+The elven colony world of Elessar was destroyed by a            line names, logos and identifying marks including trade
+Tarrasque incursion and now the elves on their endless          dress; artifacts, creatures, characters, stories, storylines, plots,
+star crusades make use of lance-wielding mobile suits.          thematic elements, dialogue, incidents, language, artwork,
+They are knight mobile suits with crystal control               symbols, designs, depictions, likenesses, formats, poses,
+grids that the most talented mystics among them                 concepts, themes and graphic, photographic and other
+pilot into battle to slay their foes. Most of their mobile      visual or audio representations; names and descriptions
+suits they use defend their ships by fighting on their          of characters, spells, enchantments, personalities, teams,
+hulls and providing powerful ground assault capacity            personas, likenesses and special abilities; places, locations,
+when needed. Their mobile suits are produced by the             environments, creatures, equipment, magical or supernatural
+Peaking Crane Clan.                                             abilities or effects, logos, symbols, or graphic designs; and any
+                                                                other trademark or registered trademark clearly identified
+Oni-Goroshi                                                     as Product identity by the owner of the Product Identity,
+                                                                and which specifically excludes the Open Game Content;
+The Yato Ryu, a group of demon slaying space ninjas,            (f) "Trademark" means the logos, names, mark, sign, motto,
+employ small scout mobile suits for their emergency             designs that are used by a Contributor to identify itself or its
+response squads. These mobile suits are occasionally            products or the associated products contributed to the Open
+used to battle kaiju-sized demons who escape the                Game License by the Contributor (g) "Use", "Used" or "Using"
+control of negligent demon summoners and occultists             means to use, Distribute, copy, edit, format, modify, translate
+trying to invoke fell powers. They are nimble, covered          and otherwise create Derivative Material of Open Game
+in arcane runes, able to cloak, and resemble nothing so         Content. (h) "You" or "Your" means the licensee in terms of
+much as slim oni. They are deployed in pairs, one red           this agreement.
+and the other blue, and they fight in a mesmerizingly           2. The License: This License applies to any Open Game
+graceful way that allows them to work in perfect                Content that contains a notice indicating that the Open
+unison when taking down a demon.                                Game Content may only be Used under and in terms of
+                                                                this License. You must affix such a notice to any Open
+                                                                Game Content that you Use. No terms may be added to
+                                                                or subtracted from this License except as described by the
+                                                                License itself. No other terms or conditions may be applied to
+                                                                any Open Game Content distributed using this License.
+                                                                3. Offer and Acceptance: By Using the Open Game Content
+                                                                You indicate Your acceptance of the terms of this License.
+                                                                4. Grant and Consideration: In consideration for agreeing
+                                                                to use this License, the Contributors grant You a perpetual,
+
+                                                            19
+
+
+worldwide, royalty-free, non-exclusive license with the                    15. COPYRIGHT NOTICE
+exact terms of this License to Use, the Open Game Content.              Open Game License v 1.0a � 2000, Wizards of the Coast, Inc.
+5. Representation of Authority to Contribute: If You are                System Reference Document � 2000, Wizards of the Coast,
+contributing original material as Open Game Content, You                Inc.; Authors: Jonathan Tweet, Monte Cook, Skip Williams,
+represent that Your Contributions are Your original creation            based on material by E. Gary Gygax and Dave Arneson.
+and/or You have sufficient rights to grant the rights conveyed          Starfinder Core Rulebook � 2017, Paizo Inc.; Authors:
+by this License.                                                        Logan Bonner, Jason Bulmahn, Amanda Hamon Kunz, Jason
+6. Notice of License Copyright: You must update the                     Keeley, Robert G. McCreary, Stephen Radney-MacFarland,
+COPYRIGHT NOTICE portion of this License to include the                 Mark Seifter, Owen K.C. Stephens, and James L. Sutter,
+exact text of the COPYRIGHT NOTICE of any Open Game                     with Alexander Augunas, Judy Bauer, John Compton, Adam
+Content You are copying, modifying or distributing, and                 Daigle, Crystal Frasier, Lissa Guillet, Thurston Hillman, Erik
+You must add the title, the copyright date, and the copyright           Mona, Mark Moreland, Jessica Price, F. Wesley Schneider,
+holder name to the COPYRIGHT NOTICE of any original                     Amber E. Scott, and Josh Vogt.
+Open Game Content you Distribute.                                       Starfinder Armory � 2018, Paizo Inc.; Authors: Alexander
+7. Use of Product Identity: You agree not to Use any Product            Augunas, Kate Baker, John Compton, Eleanor Ferron,
+Identity, including as an indication as to compatibility, except        Thurston Hillman, Mikko Kallio, Lyz Liddell, Ron Lundeen,
+as expressly licensed in another, independent Agreement                 Matt Morris, David N. Ross, and Russ Taylor.
+with the owner of each element of that Product Identity. You            Dragoon � 2018 Little Red Goblin Games LLC; Authors:
+agree not to indicate compatibility or co-adaptability with             Scott Gladstein, Ian Sisson,
+any Trademark or Registered Trademark in conjunction with               Classes of Red Sector � 2019 Little Red Goblin Games LLC;
+a work containing Open Game Content except as expressly                 Authors: Scott Gladstein, Ian Sisson, Sasha Lindley Hall.
+licensed in another, independent Agreement with the owner               Mobile Suits � 2020, Little Red Goblin Games LLC; Authors:
+of such Trademark or Registered Trademark. The use of any               Scott Gladstein, Ian Sisson
+Product Identity in Open Game Content does not constitute
+a challenge to the ownership of that Product Identity. The                                        Product Identity
+owner of any Product Identity used in Open Game Content                 Little Red Goblin Games LLC company names and logo;
+shall retain all rights, title and interest in and to that Product      backgrounds as well as all trade dress and graphic design
+Identity.                                                               elements are all reserved as product identity. Some artwork
+8. Identification: If you distribute Open Game Content You              � 2015 Dean Spencer, used with permission. All rights
+must clearly indicate which portions of the work that you are           reserved. The illustrations of this book are the property of
+distributing are Open Game Content.                                     their respective artists and are used with permission.
+9. Updating the License: Wizards or its designated Agents
+may publish updated versions of this License. You may use                                          Open Content
+any authorized version of this License to copy, modify and              All content not reserved above as product identity (including
+distribute any Open Game Content originally distributed                 mechanics and proper names) book are Open Game Content
+under any version of this License.                                      as described in Section 1(d) of the Pathfinder Compatibility
+10. Copy of this License: You MUST include a copy of this               License.
+License with every copy of the Open Game Content You
+distribute.
+11. Use of Contributor Credits: You may not market or
+advertise the Open Game Content using the name of any
+Contributor unless You have written permission from the
+Contributor to do so.
+12. Inability to Comply: If it is impossible for You to comply
+with any of the terms of this License with respect to some or
+all of the Open Game Content due to statute, judicial order,
+or governmental regulation then You may not Use any Open
+Game Material so affected.
+13. Termination: This License will terminate automatically if
+You fail to comply with all terms herein and fail to cure such
+breach within 30 days of becoming aware of the breach. All
+sublicenses shall survive the termination of this License.
+14. Reformation: If any provision of this License is held to be
+unenforceable, such provision shall be reformed only to the
+extent necessary to make it enforceable.
+
+                                                                    20

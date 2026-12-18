@@ -1,0 +1,2049 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Traveller/08%20-%20Mongoose%20Traveller/Third%20Party%20Materials/Ships%20and%20Vehicles/MGT%20-%20Mech%20Tech%20%27n%27%20Bot%20-%20Mech%20Squadrons.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_traveller_08_mongoose_traveller_third_party_materials_ships_and_20261218.pdf
+TITLE: MGT - Mech Tech 'n' Bot - Mech Squadrons.pdf
+
+Introduction ................................................. 1      Appendix 2: Skills ..................................... 28
+Careers ....................................................... 2     Appendix 3: NPCs .................................... 29
+Mechs ......................................................... 8     Designers Notes ....................................... 30
+Appendix 1: Weapons ............................... 27                License ..................................................... 32
+
+When I came up with the idea of the Mech Tech `n' bot                 as melee and ranged weaponry. This section details
+line, I had one idea: I want to do mechs. I included one              some of that appropriately oversized weaponry. The
+(the MegaHerc) in my first release. It was great and a lot            second section details the skills for the new careers that
+of fun to do, but I was just learning. After writing up a             are not found in the Traveller Main Rulebook. Some skills
+number of other tech toys, I feel comfortable enough with             are new here while others appear in the Mercenary or
+myself as a designer to create a full supplement focused              High Guard Core Books but reproduced here for quick
+on mechs. I love mechs in all their representations from              reference. The third and final appendix details several
+Saturday morning cartoons to imported anime and to                    mech drivers. Easily available for play as NPCs or as
+movies. Now I am releasing this role playing game sup-                player characters when there is not enough time to stat
+plement to allow you to step into the greater world of                them up yourself.
+mechs in a much larger way.
+                                                                      I have also included Designer's Notes. Several tough
+This supplement contains 3 new careers based on the                   decisions went into the design of these mechs that are not
+needs mech crews and oriented for civilian, mercenary                 outlined in the core rulebooks. All those decisions are laid
+and military uses. For use with the new careers and the               out in this section as are the reasons behind them. I
+main focus of this book are 18 brand new mechs and a                  encourage you to read this section before integrating
+revision of the MegaHerc based on the current trends of               these mechs into your game.
+Traveller design philosophy. After the stat block of individ-
+ual mech is a full description of a squadron (or coordi-              Most of all, have fun with these mechs. Colossal
+nated group) and their corresponding mass combat stat                 machines like these, more than anything else, are
+block. When you have giant machines, you need to have                 designed with one purpose in mind: colossal fun. I hope
+giant battles. To use the mass combat stats to their full-            you enjoy having them in your game as I had designing
+est, the Mercenary Core Book is required.                             them.
+
+Rounding out this supplement are three appendixes. The                Dale C. McCoy, Jr., President
+first details new weapons that Mechs with arms can wield
+                                                                      Jon Brazer Enterprises.
+
+                                                                   1
+
+
+MILITARY MECH CREW MEMBER
+
+Military mech crews steer their mechanized walkers into       Assignments
+harms way. They further the goals of the nation they
+serve and protect. With a greater pool of resources,          � Communications: You specialize in jamming your
+military mech designers tend to seat more operators in a           enemy and, breaking through your enemy's jamming.
+single mech, allowing for the walker to take more actions
+in a single round.                                            � Driver: You navigate your mech through war zones,
+                                                                   dodge mines and step on enemy tanks.
+
+Enlistment:                                                   � Weapons: You target enemies and show them the full
+� Driver: Dex 8+                                                   power of your mech's weaponry.
+
+� Communications or Weapons: Int 8+                           Note: You cannot be drafted into this career.
+
+Previous Service: 1 term in any military career               CAREER PROGRESS
+If you are aged 28 or more: -4 DM
+Per previous career: -1 DM                                                     Survival  Advancement
+                                                                                         Int 7+
+                                                              Communications   Edu 5+    Edu 5+
+                                                                                         Edu 5+
+                                                              Driver           Dex 6+
+
+                                                              Weapons          Dex 6+
+
+SKILLS AND TRAINING              Service Skills               Commission: Soc 8+        Officer Skills
+                                                                                        (Commissioned Only)
+Roll Personal Development                                           Advanced Education
+                                                                    (Minimum Edu 8)
+
+1  +1 Dex                        Comms                        Discipline                Admin
+                                 Computers                    Explosives                Advocate
+2  +1 Int                        Driver (walker)              Weapons Engineering       Diplomat
+                                                              (energy or heavy)
+3  +1 Edu                        Recon                        Leadership                Languages
+                                 Remote Operations            Navigation                Leadership
+4  Driver (walker)               Sensors                      Tactics (military)        Tactics (military)
+
+5  Gunner (turrets)
+
+6  Sensors
+
+Roll Specialist: Communications  Specialist: Driver           Specialist: Weapons
+                                 Comms                        Gunner (melee)
+1  Comms                         Driver (walker)              Gunner (turrets)
+                                 Engineer (drive)             Leadership
+2  Driver (walker)               Gunner (turrets)             Sensors
+                                 Sensors                      Weapons Engineering
+3  Sensors                                                    (energy or heavy)
+
+4  Engineer (electronics)                                     Gunner (Turrets)
+
+5  Recon
+
+6  Sensors                             Driver (walker)
+
+RANKS AND BENEFITS         Skill or Benefit
+                           Gunner (Melee) or
+Rank NCO                   Gunner (Turrets) 1                 Officer          Skill or Benefit
+                           Sensors 1
+0  Private
+                           Tactics (Military) 1
+1  PFC                                                        Mech Officer     Tactics (Military) 1
+                           Leadership 1                       Mech Lieutenant
+2  Corporal                                                   Captain          Leadership 1
+                                                              Major            Admin 1
+3  Sergeant                                                   Colonel
+                                                              General          Social Standing 10 or +1 Social
+4  Staff Sergeant                                                              Standing, whichever is higher
+
+5  Master Sergeant
+
+6  Sergeant Major
+
+                                                           2
+
+
+MISHAPS
+
+1d6      Mishap
+
+1        Severely injured. Roll twice on the Injury table and take the lower result.
+
+2        Your reckless act got someone in your division injured and earned you an investigation by the court's marshal.
+
+         Gain your injured comrade as an Enemy.
+
+3        You stepped on the general's personal vehicle. Your quick tongue kept you out of the stockade. Instead, she
+
+         had you transferred out of the mechanized forces. Increase Diplomat by one.
+
+4        During combat your controls froze at a critical moment costing your side the battle. The hearing
+
+         found you solely to blame for the outcome. Decrease your Soc by one.
+
+5        You sell "spare parts" to the black market then cut the investigating officer in, allowing you to quit without
+
+         knowledge of your activities reaching your superiors. Add the investigator as a Contact. You may roll on the
+
+         Mustering-Out Benefits table for this term (cash only).
+
+6        Injured. Roll on the Injury table.
+
+EVENTS
+
+2d6 Events
+
+2     Disaster! Roll on the mishap table, but you are not ejected from this career.
+
+3     Your endless patrols are boring but give you ample time to practice jamming techniques. Gain +1 to your
+
+      Comms.
+
+4     After your mech is destroyed behind enemy lines, you evade capture. Gain +1 to your Stealth.
+
+5     You saved the lives of two hundred civilians while almost losing your own life. The public calls you a hero. The
+
+      public relations office makes you their new spokesperson, training you as a recruiter. Gain 1d3 Allies and +1 to
+
+      your Persuade.
+
+6     You are chosen for an operation requiring specialized training. Gain either Astrogation 1, Gun Combat (any) 1,
+
+      Flyer (any) 1, Life Science (any) 1, or Seafarer (any) 1.
+
+7     Life Event. Roll on the Life Events table.
+
+8     Wartime Event. Roll on the Wartime Event table (see Mercenary Core Book)
+
+9     Extended peace affords you a lot of time to work on a hobby. Gain +1 to either Art (any), Carouse, Computers,
+
+      Gambler, or Mechanic.
+
+10    Your commanding officer chooses you for a covert mission, just the two of you. During the mission, it becomes
+
+      obvious that you are only there to rob the homes of wealthy civilians that fled the area. If you choose to tell your
+
+      superiors and give back what was taken, gain a +1 DM to your next advancement and your former commanding
+
+      officer as an Enemy. If you choose to keep the money and stay silent, gain an extra roll on the Benefits table
+
+      (cash only).
+
+11    You were captured by enemy forces and tortured, but shortly thereafter rescued. Roll on the Injury table and
+
+      gain a +2 DM to your next Advancement check.
+
+12    Your heroism saves many lives. Gain an automatic promotion or commission.
+
+MUSTERING OUT BENEFITS
+
+Roll    Cash (Cr.)           Other Benefits                      New Benefit
+                             Contact
+1       2,000                1 Ship Share                        Mech
+                             Ally
+2       5,000                Gun                                 You receive 5 ship shares toward a mech or 2 ship
+                             +1 Dexterity                        shares toward any other vessel.
+3       10,000               Mech
+                             +2 Social
+4       10,000
+
+5       15,000
+
+6       25,000
+
+7       35,000
+
+                                                    3
+
+
+MERCENARY MECH CREW MEMBER                                       � Representative: You represent the corporation to
+                                                                      your fellow mercenaries and represent your unit to
+Mercenaries drive walkers into combat situations, but first,          those that hire you. You provide leadership on the
+they figure out who is paying them. Mech mercenary units              battlefield and legal counsel off the battlefield.
+bring along a corporate representative wherever they go,
+ensuring the combat units and vehicles themselves stay           � Scout: You search out both unexplored territory and
+out of legal entanglements. Mercenary units also explore              enemies. You find resources for exploitation and
+uncharted worlds, searching out exploitable resources                 defensive structures. And you provide your combat
+and other ways the world maybe of value to their patron.              brethren with accurate intelligence on battlefield troop
+Exotic weaponry, high tech toys, and heroics are yours if             movement and targeting.
+you are willing to pay.
+                                                                 CAREER PROGRESS
+Qualifications: Int 5+
+                                                                               Survival      Advancement
+Previous Service: Prior Army, Marine, or Military Mech                                       Int 6+
+service: +1 DM                                                   Combat        Dex 7+        Edu 8+
+If you are aged 28 or more: -4 DM                                                            Int 7+
+-1 DM per previous career.                                       Representative Int 5+
+
+Assignments                                                      Scout         Dex 6+
+� Combat: Combat is your calling. You respond when
+
+     fighting is required or requested. You defend both
+     people and property alike as long as you get paid.
+
+SKILLS AND TRAINING
+
+Roll  Personal Development         Service Skills                        Advanced Education (Minimum Edu 8)
+                                   Admin                                 Interrogation
+1     +1 Dex                       Comms                                 Combat Engineering (any)
+                                   Diplomat                              Zero-G
+2     +1 Int                       Driver (walker)                       Leadership
+                                   Sensors                               Navigation
+3     +1 Edu                       Gunner (turrets)                      Tactics (military)
+
+4     Computers
+
+5     Gambler
+
+6     Discipline
+
+Roll  Specialist: Combat           Specialist: Representative            Specialist: Scout
+                                   Admin                                 Comms
+1     Comms                        Persuade                              Sensors
+                                   Advocate                              Driver (walker)
+2     Driver (walker)              Diplomat                              Investigate
+                                   Driver (walker)                       Streetwise
+3     Sensors                      Leadership                            Recon
+
+4     Gunner (turrets)
+
+5     Explosives
+
+6     Mechanic
+
+RANKS AND BENEFITS
+
+Rank Combat                                Representative                      Scout
+                                           Assistant                           Explorer
+0     Mech Operator Driver (walker) 1
+                                           Manager                             Combat
+1     Mech Specialist Gunner (turrets) 1                         Admin 1       Explorer      Space Sciences
+                                           Director                                          (planetology) 1
+2     Mech Combatant                       Corporate             Advocate 1
+                                           Representative                                    Driver (walker) 1
+3     Mech Tactician Tactics (military) 1                        Leadership 1
+                                                                 +1 Social
+4     Unit Leader                                                Standing
+
+5     Unit Commander Leadership 1
+
+6     Commander                                                                Expert Scout
+
+                                                              4
+
+
+MISHAPS
+
+1d6 Mishap
+
+1     Injured. Roll on the Injury table.
+
+2     To save the lives of your comrades in your unit, you ordered them to disobey their contract. This cost the
+
+      corporation the contract and their reputation. Gain two Allies from the lives you saved.
+
+3     You set off the explosives too early destroying a critical bridge before the army that hired your unit can cross.
+
+      Only one soldier in that force survived. You gain him as an Enemy.
+
+4     You lose your head during negotiations and punch the other side's corporate representative. The resulting law-
+
+      suit settlement costs you more than you would like. Lose one Benefits roll.
+
+5     For laughs, you use your mech legs to kick some anti-war protestors that have your mech encircled. The result-
+
+      ing political backlash means you lose your job.
+
+6     During a scouting mission, you fail to notice enemy commandos attaching a homing beacon to your mech. Once
+
+      you return to base, they use the beacon to fire long range weaponry. Your former co-workers like to rub your
+
+      nose in your mistake, every time they see you. Gain one Rival.
+
+EVENTS
+
+2d6 Events
+
+2     Disaster! Roll on the mishap table, but you are not ejected from this career.
+
+3     Your contract holder needs assistance covering up a damaging incident. You and your company forge evidence
+
+      blaming another corporation. Gain an extra Benefits roll and add the president of the blamed corporation as an
+
+      Enemy.
+
+4     You and a co-worker have a contest to see who can shoot targets better. You outshine him. Gain 1 to your
+
+      Gunner (turret) and add the co-worker as a Rival.
+
+5     You undergo special training paid for by your hiring corporation. Gain Deception 1, Gun Combat 1, Remote
+
+      Operations 1, or Zero-G 1
+
+6     You spend more time in spacecraft moving from battlefield to battlefield than you do in your mech. Gain
+
+      Computers +1, Mechanic +1, Pilot (any) +1, or Vacc Suit +1.
+
+7     Life Event. Roll on the Life Events table.
+
+8     Wartime Event. Roll on the Wartime Event table (see Mercenary Core Book)
+
+9     Your opposing force consists of a mercenary outfit your squadron knows well. You help work out a deal to
+
+      choreograph the battle so no one gets hurt and both sides walk away with the most possible money. Gain a +1
+
+      DM to your next Benefits roll.
+
+10    The hiring corporation notices your skill and offers you additional work on the side. Accept and gain a +1 DM to
+
+      your next Benefits roll (cash only). Turn it down and gain a +1 DM to your next advancement roll for displaying
+
+      loyalty to your unit.
+
+11    Your assignment changes quickly as the situation evolves. Roll Int 8+. If you succeed, gain Jack of all Trades
+
+      +1. If you fail, gain 1d3 Rivals among your co-workers.
+
+12    Your leadership saves many lives. Gain an automatic promotion.
+
+MUSTERING OUT BENEFITS
+
+Roll    Cash                     Other Benefits
+                                 +1 Social
+1       10,000                   Ally
+                                 +1 Dexterity
+2       20,000                   Mech
+                                 Weapon, Armor
+3       30,000                   Contact, 2 Ship Shares
+                                 +2 Social
+4       30,000
+
+5       50,000
+
+6       70,000
+
+7       90,000
+
+                                                         5
+
+
+CIVILIAN MECH CREW                                            � Construction: You erect and maintain buildings sev-
+                                                                   eral stories off the ground from inside your machine.
+Civilians work with mechs everyday. Mechs represent                You can place defensive structures and build dams,
+versatile machines that can fill multiple roles. They are          bridges and other mega-structures.
+utilized most when heavy objects require moving, large
+objects need assembling or vast areas require clearing        � Miner: You move enormous quantities of dirt to get at
+especially on offworld colonies and new construction and           the minerals underneath. You use a combination of
+mining operations. Mechs can do the job of many special-           tiny machines and sensors that can probe the depths
+ized machines and still pick up a sizable weapon and               to determine the best route and large mechs to han-
+defend the construction or colony from pirates and other           dle the heavy lifting of both dirt and ore. For those
+hostile agents.                                                    stubborn, you are skilled in the use of just the right
+                                                                   amount of explosives.
+Qualifications: Int 4+
+                                                              CAREER PROGRESS
+If you are aged 28 or more: -4 DM
+-1 DM per previous career.                                                         Survival  Advancement
+                                                                                             Edu 7+
+Assignments                                                   Colony Operations Int 5+       Int 8+
+� Colony Operations: You travel with colonists to                                            Int 8+
+                                                              Construction         Dex 4+
+     transform an area worthy of habitation from rustic
+     lands to planets ideal for new settlement and            Miner                Int 4+
+     construction. You level the ground, clear brush and
+     unwanted plant life, and alter the landscape to make
+     irrigation easier, all without damaging the planet's
+     ecosystem ... much.
+
+SKILLS AND TRAINING
+
+Roll  Personal Development                  Service Skills           Advanced Education (Minimum Edu 10)
+                                            Admin                    Computers
+1     +1 Int                                Comms                    Art (any)
+                                            Remote Operations        Language (any)
+2     +1 Edu                                Driver (walker)          Medic
+                                            Sensors                  Gunner (turret)
+3     Gambler                               Mechanic                 Zero-G
+
+4     Computers
+
+5     Athletics (any)
+
+6     Jack of all Trades
+
+Roll  Specialist: Colony Operations Specialist: Construction Specialist: Miner
+
+1     Comms                                 Combat Engineer (any)    Sensors
+
+2     Driver (walker)                       Zero-G                   Explosives
+
+3     Sensors                               Driver (walker)          Space Sciences (planetology)
+
+4     Space Sciences (planetology)          Trade (space construction) Remote Operations
+
+5     Trade (civil engineering)             Sensors                  Driver (walker)
+
+6     Jack of all Trades                    Engineer (any)           Mechanic
+
+RANKS AND BENEFITS
+
+Rank Colony Operations                      Construction                           Miner
+
+0                                           Specialist                             Manager
+                                            Group Leader                           Director
+1                          Space Sciences   Foreman                                          Mechanic 1
+
+                           (planetology) 1                                                   Engineer 1
+                                                                                             Admin
+2     Frontier Specialist                                                                    Space Sciences
+                                                                                             (planetology) 1
+3     Colony Coordinator Broker 1                                    Mechanic 1
+                                                                     Admin 1
+4                          Admin 1
+                                                                     Streetwise 1
+5
+
+6     Colony Supervisor Diplomat 1
+
+                                                           6
+
+
+MISHAPS
+
+1d6 Mishap
+
+1     Injured. Roll on the Injury table.
+
+2     You made a mistake in your work causing the deaths of a dozen crew members. You are fired and sued. Take a
+
+      -1 DM on all Benefits rolls from this career.
+
+3     You mention to a journalist how your company has caused significant environmental problems. Gain the
+
+      journalist as a Contact.
+
+4     A bad economy forces your company to layoff workers. Gain a Benefits roll (cash only) but only keep half of it.
+
+5     You tell your boss's boss how you could do your job much more efficiently without your boss's assistance. You
+
+      are an automatic Advancement while your old boss sabotages your new career.
+
+6     Your company merged with another company and redundancies are being eliminated. You anticipate your
+
+      position is next. Gain Deception 1 and a Benefits roll for this term (Other Benefits only).
+
+EVENTS
+
+2d6 Events
+
+2     Disaster! Roll on the mishap table, but you are not ejected from this career.
+
+3     You smuggle some valuable minerals into your mech's cargo hold while no one was looking. Gain a +1 DM to
+
+      your Benefits roll for this term.
+
+4     A boring day job allows you to pursue hobbies. Gain either Art (any) 1, Athletics (any) 1, Carouse 1, Gambler 1,
+
+      or Language 1.
+
+5     An assignment requires specialized skills and the company pays for the training. Gain either Medic 1, Pilot (any)
+
+      1, Physical Sciences (any) 1, Seafarer (any) 1, or Steward 1.
+
+6     Your job requires work in harsh climates. Roll End 7+ to see if you can take the weather conditions. If you fail,
+
+      roll on the Injury table. Gain Medic 1 or Survival 1 regardless of the outcome.
+
+7     Life Event. Roll on the Life Events table.
+
+8     Your duties require that you transport items to and from your work site. Gain Driver (wheeled) 1.
+
+9     You discover your company is breaking a number of local laws. If you turn them in, your company must pay a
+
+      number of fines. Gain an Ally in the law enforcement office and a -1 DM to your Benefits roll for this term. If you
+
+      tell the company you will keep silent, your company puts you on a fast track to a higher position. Gain a +2 DM
+
+      to your next Advancement check.
+
+10    A recently fired co-worker comes to your location and begins firing weapons. You are in your mech when this
+
+      happens and attempt to stop the assault. Roll Driver (walker) 8+ to see if you step on her with your mech's foot.
+
+      If you succeed, gain Soc +1. If you fail, gain a +1 DM to your next Advancement roll for attempting to stop the
+
+      attack and roll on the Injury Table.
+
+11    Your hard work saved your company considerable time and money. Gain a +1 DM to your next Advancement
+
+      roll.
+
+12    You perform your job well and work with your superiors to increase productivity. Gain an automatic
+
+      Advancement.
+
+MUSTERING OUT BENEFITS
+
+Roll    Cash                    Other Benefits
+                                +1 Intellence
+1       -                       +1 Education
+                                +1 Social
+2       -                       Contact
+                                Ally
+3       5,000                   1 Ship Share
+                                Mech
+4       10,000
+
+5       10,000
+
+6       12,000
+
+7       15,000
+
+                                                     7
+
+
+Moarjadeen MM3B Skirmisher
+
+                                                                 TL                     14                 Min Skill 2
+                                                                 Size (dTons)           17
+                                                                 Skill                  Drive (Walker)     23
+                                                                 Agility                +2 DM              30
+                                                                 Speed (kph)            Cruise             15
+                                                                                        Top
+                                                                 Crew                   Offroad            12
+                                                                 Open/Closed            2                  0/1
+                                                                 Armor (Ship-scale)     Closed (Sealed)    Fusion
+                                                                 Hull/Str (Ship-scale)  120                2 Arms
+                                                                 Fuel Capacity & Type   170/180            4d6
+                                                                 Weapon #1              3 weeks            90 km
+                                                                                        Type               100 km
+                                                                 Sensor Mod & Range     Damage             Rating 30
+                                                                 Comm Type & Range      +5 DM
+                                                                 Computer               Meson              Rating 25
+                                                                 Software               Model/6            Rating 30
+                                                                                        Maneuver/0
+                                                                 Cargo (dTons)          Library/0
+                                                                 Price                  Evasion/3
+                                                                                        Weapons Control/6
+                                                                                        2.0
+                                                                                        Cr 48,541,000
+
+175th Mechanized Urban Division
+
+Using one of the most agile mechs ever designed, the             martial arts. West believes the best way to fight in melee
+175th takes full advantage of their nimbleness. They train       inside a mech is to perform those same maneuvers with
+with mech-scale melee weapons to fight near buildings.           their own bodies. Even though some soldiers in the
+Their main goal is to defeat the enemy in an urban setting       squadron disagree, they also know better than to argue
+while damaging as little of the surrounding infrastructure       with West about such matters.
+as possible. Precision remains as important as damage
+dealt.                                                           Symbol: Grasshopper head with sharp teeth.
+
+Equipped with high-powered short range sensors, 175th's          Motto: Down they go!
+famed assault on the city-planet of Karcasaun allowed the
+imperial forces to retake the world with a minimum of civil-     Unit Type              Vehicle
+ian casualties and infrastructure damage. The division           Unit Strength          4
+was recently reassigned to Karcasaun to deal with the            Unit Rating            5
+insurgency issue there.                                          Morale                 12
+                                                                 Tech Level             14
+Leading the 175th is Captain James "Tank" West. A calm-          Unit Leadership        3
+under-fire and calculating officer, West has the men and
+women under his command master the Jadeen style of
+
+                                                              8
+
+
+Argona AG-893 Malta
+
+                                                                     TL                     9                  Min Skill 0
+                                                                     Size (dTons)           13
+                                                                     Skill                  Drive (Walker)     34
+                                                                     Agility                +1 DM              45
+                                                                     Speed (kph)            Cruise             23
+                                                                                            Top
+                                                                     Crew                   Offroad            4
+                                                                     Open/Closed            1                  0/2
+                                                                     Armor (Ship-scale)     Closed (Sealed)    Fission
+                                                                     Hull/Str (Ship-scale)  40                 2 Arms
+                                                                     Fuel Capacity & Type   54/58              2d6
+                                                                     Weapon #1              2 weeks            3 km
+                                                                                            Type               5 km
+                                                                     Sensor Mod & Range     Damage             Rating 5
+                                                                     Comm Type & Range      +1 DM
+                                                                     Computer               Laser              Rating 1
+                                                                     Software               Model 1            Rating 5
+                                                                                            Maneuver/0
+                                                                     Cargo (dTons)          Library/0
+                                                                     Price                  Expert Engineer/1
+                                                                                            Weapons Control/1
+                                                                                            2.5
+                                                                                            Cr 23,071,200
+
+3rd Mechanized Engineering Division
+
+Hostile war zones require all units to defend themselves.            critical of the group's hi-jinks during combat operations. At
+The 3rd Mechanized Engineering Division in the Imperial              times he encourages them as they produce some of the
+Army is crucial to wartime problem solving and peacetime             division's most effective results. Playing his loud, hard
+reconstruction. With its engineering software, the 3rd               pounding music over the mech's external speakers
+solves the problems fighting units cannot. Coupled with its          remains one the squadron's favorite solutions.
+weapons control software and fully functional hands, the
+mech drivers can defend themselves, requiring no guards              Symbol: Shovel and pistol in a T shape
+and patrols to escort them between missions.
+                                                                     Motto: Get it done.
+The 3rd Mechanized Engineering is known for their crea-
+tive methods in tight pinches. Their most famous was a               Unit Type              Vehicle
+mine clearing missing where they and rolled trees across             Unit Strength          4
+a field, setting off the mines. Their antics off the battlefield     Unit Rating            1
+abound. The squadron has done things like tuning up                  Morale                 6
+vehicles to run more efficiently while adjusting the com-            Tech Level             9
+puter's voice sound like a drunk teenager.                           Unit Leadership        1
+
+Major Fernando Rodriguez commands the 3rd Mecha-
+nized Engineering. Despite being a strict leader, he is less
+
+                                                                  9
+
+
+Krown Bikora IV
+
+                                                               TL                     11
+                                                               Size (dTons)
+                                                               Skill                  41
+                                                               Agility
+                                                               Speed (kph)            Drive (Walker)   Min Skill 1
+
+                                                               Crew                   +1
+                                                               Open/Closed
+                                                               Armor (Ship-scale)     Cruise           68
+                                                               Hull/Str (Ship-scale)
+                                                               Fuel Capacity & Type   Top              90
+                                                               Weapon #1
+                                                                                      Offroad          45
+                                                               Weapon #2
+                                                                                      2
+                                                               Sensor Mod & Range
+                                                               Comm Type & Range      Closed (Sealed)
+                                                               Computer
+                                                               Software               60               6
+
+                                                               Cargo (dTons)          200/210          1/1
+                                                               Price
+                                                                                      1 Month          Fusion
+
+                                                                                      Type             2 x Particle
+                                                                                                       Beam
+
+                                                                                      Damage           3d6 + crew
+
+                                                                                      Type             4 x Anti-Personnel
+                                                                                      Damage           Laser
+
+                                                                                                       7d6 *
+
+                                                                                      +4 DM            100 km
+
+                                                                                      Laser            300 km
+
+                                                                                      Model 3          Rating 15
+
+                                                                                      Maneuver/0
+
+                                                                                      Library/0
+
+                                                                                      Evasion/1        Rating 10
+
+                                                                                      Weapons Control/3 Rating 15
+
+* Weapon damage is personal-scale and does not multiply by 50                         3.8
+when attacking personal-scale targets.
+
+                                                                                      Cr 70,558,000
+
+Titan Striders
+
+As one of the highest priced mercenary companies, the              make her a natural in dealing with public relations and
+Titan Striders earn their place as a deadly ground combat          potential clients. Beyond charisma, she is a crack shot
+squadron. The company maintains high entry standards               behind the weapons console ensuring her place among
+and rigorous performance specifications for both mech              the Striders.
+and driver alike. Riding the Krown Industries Bikora IV
+into battle, they specialize in missions that require speed        Symbol: Pawprint
+and hard hitting weaponry.
+                                                                   Motto: To the wall!
+Offensive operations for conquering militaries and sur-
+prise missions are what the Titan Striders do best. Their          Unit Type                  Vehicle
+speed and firepower helps to end the battle before the             Unit Strength              5
+opposing side can mount an appropriate defense. Sound              Unit Rating                5
+a defense already be in place upon their arrival, their            Morale                     13
+heavy weaponry cuts through entrenched fortifications              Tech Level                 11
+and heavy armor.                                                   Unit Leadership            3
+
+Newly promoted Lieutenant Jennifer Stalls is the new face
+of the Titan Striders. Her looks and charming personality
+
+                                                               10
+
+
+Regar BC1711N Battle Crab
+
+* Weapons receives a +1 DM to all repair attempts.                 TL                     10                 Min Skill 0
+                                                                   Size (dTons)           38
+                                                                   Skill                  Drive (Walker)     38
+                                                                   Agility                +0                 50
+                                                                   Speed (kph)            Cruise             35
+                                                                                          Top
+                                                                   Crew                   Offroad            9
+                                                                   Open/Closed            3                  0/1
+                                                                   Armor (Ship-scale)     Closed (Sealed)    Fission
+                                                                   Hull/Str (Ship-scale)  90                 Particle
+                                                                   Fuel Capacity & Type   190/200            Barbette *
+                                                                   Weapon #1              1 Weeks            4d6 + crew
+                                                                                                             250 km
+                                                                   Sensor Mod & Range     Type               500 km
+                                                                   Comm Type & Range                         Rating 10
+                                                                   Computer               Damage
+                                                                   Software               +3 DM              Rating 10
+                                                                                          Laser              Rating 10
+                                                                   Troop Transport        Model 2
+                                                                   Price                  Maneuver/0         Armory
+                                                                                          Library/0
+                                                                                          Evasion/1
+                                                                                          Weapons
+                                                                                          Control/2
+                                                                                          5 Troops
+                                                                                          Cr 41,660,000
+
+82nd Mechanized Mountain Division
+
+The 82nd Mechanized Mountain Division deliberately se-             The longest serving member of the 82nd is Staff Sergeant
+lected the BC1711N Battle Crab for maximum versatility.            Petra McAlister. Despite being an NCO, the less experi-
+Its long range weaponry and sensor capability fulfills their       enced officers listen to her suggestions to help to main-
+primary role as artillery support. Should the situation            taining combat readiness, high morale among the soldiers
+change, the mechs' fast offroad speed and ability to carry         and on occasion plan operations. McAlister's main con-
+foot soldiers makes them a first-into-battle of an attack          cern is completing the operation and bringing the squad-
+vehicle and troop transport. The six legged mechs allow            ron back safely than gaining glory.
+the squadron move over rough terrain with little difficulty.
+Operating in mountainous and canyon areas, the division            Symbol: Spider eating a man
+outflanks most opposition forces while delivering fire-
+power of monstrous proportions.                                    Motto: When it rains, it pours.
+
+Because their weapons are so destructive, the 82nd is              Unit Type                        Vehicle
+said to rain death upon their foes. While the outfit is by no      Unit Strength                    6
+means a bloodthirsty outfit, they are good at accomplish-          Unit Rating                      5
+ing their missions and possess a wide range of metals              Morale                           13
+and commendations.                                                 Tech Level                       10
+                                                                   Unit Leadership                  2
+
+                                                               11
+
+
+Palax N722 Tactical Walker
+
+                                                              TL                     9
+                                                              Size (dTons)
+                                                              Skill                  36
+                                                              Agility
+                                                              Speed (kph)            Drive (Walker)   Min Skill 1
+
+                                                              Crew                   +1
+                                                              Open/Closed
+                                                              Armor (Ship-scale)     Cruise           45
+                                                              Hull/Str (Ship-scale)
+                                                              Fuel Capacity & Type   Top              60
+                                                              Weapon #1
+                                                                                     Offroad          30
+                                                              Sensor Mod & Range
+                                                              Comm Type & Range      3
+                                                              Computer
+                                                              Software               Closed (Sealed)
+
+                                                              Price                  70               7
+
+                                                                                     180/165          3/3
+
+                                                                                     1 Week           Fusion
+
+                                                                                     Type             2 Arms
+
+                                                                                     Damage           1d6+1
+
+                                                                                     +3 DM            500 km
+
+                                                                                     Laser            1000 km
+
+                                                                                     Model 2          Rating 10
+
+                                                                                     Maneuver/0
+
+                                                                                     Library/0
+
+                                                                                     Expert Tactics/1 Rating 1
+
+                                                                                     Evasion/1        Rating 10
+
+                                                                                     Weapons Control/2 Rating 10
+
+                                                                                     Cr 30,246,000
+
+32nd Leadership Division
+
+Referring to a comic book evil genius, "Lex" is the nick-         nized forces. His laser focus in accomplishing the mission
+name for the 32nd Leadership Division. Many fear the              no matter the cost in lives and machines makes him hated
+32nd on both side of the battlefield. Orders from Lex             almost as much by the men and women under his
+have equally won the battle sent many a mech driver to            command as by his enemies.
+their death. Members of Lex are chosen on their ability to
+make such decisions.                                              Symbol: Falcon with its wings spread
+
+Despite good armor and the rugged hull of the N722 Tac-           Motto: Send `em in.
+tical Walker, the 32nd stays in the support zones. From
+this range, the leadership remains relatively safe from           Unit Type                  Command
+active combat. Feeding the front line and reserve units           Unit Strength              2
+valuable, real-time information, Lex enables their forces to      Unit Rating                4
+hit the enemy hardest.                                            Morale                     10
+                                                                  Tech Level                 9
+Leading Lex is Col. Lokard Antarries. "Iron" Antarries            Unit Leadership            4
+remains one of the toughest commanders in the mecha-
+
+                                                              12
+
+
+Sovereign 771AM Palistar
+
+                                                             TL                     17                 Min Skill 0
+                                                             Size (dTons)           29
+                                                             Skill                  Drive (Walker)     53
+                                                             Agility                +2                 70
+                                                             Speed (kph)            Cruise             35
+                                                                                    Top
+                                                             Crew                   Offroad            15
+                                                             Open/Closed            1                  1/4
+                                                             Armor (Ship-scale)     Closed (Sealed)    Anti-Matter
+                                                             Hull/Str (Ship-scale)  150                Missile Launcher *
+                                                             Fuel Capacity & Type   290/310            See Missile
+                                                             Weapon #1              1 Month            16
+                                                                                    Type               Shoulder Cannon
+                                                             Weapon #2              Damage             See 100mm
+                                                                                    Ammunition         40
+                                                             Weapon #3              Type               4
+                                                                                    Damage             Arm Pulse Laser **
+                                                             Sensor Mod & Range     Ammunition         1d6
+                                                             Comm Type & Range      Auto               500 km
+                                                             Computer               Type               1000 km
+                                                             Software               Damage
+                                                                                    +7 DM              Rating 10
+                                                             Passengers             Meson              Rating 20
+                                                             Cargo (dTons)          Model 8            Rating 35
+                                                             Price                  Maneuver/0         Rating 40
+                                                                                    Library/0
+                                                                                    Voice Command/1
+                                                                                    Auto Repair/2
+                                                                                    Evasion/4
+                                                                                    Weapons Control/8
+                                                                                    2
+                                                                                    3.0
+                                                                                    Cr 105,961,500
+
+* Weapons receives a +1 DM to all repair attempts.
+** Weapons ignores the first hit.
+
+Parthana Walker 1
+
+Famed wealthy playboy and owner of Parthana Stellar,             business. Interest in the series appears high and hol-
+Parthana Communications, and Parthana Audio, Marcus              lownet entertainment execs are hopeful.
+Rana is known for his eccentricities. After completing a
+multi-system tour in his personal solar sailing yacht, he        Symbol: A red V inside a white circle
+purchased a 771AM Palistar built especially for him by
+Sovereign Robotics. He then joined a combat squadron,            Motto: Live and Let Die
+and began broadcasting the experience on the hollownet.
+His battlefield exploits became an instant success with          Unit Type          Vehicle
+viewers, propelling his fame to new heights.                     Unit Strength      1
+                                                                 Unit Rating        3
+There is talk of Rana buying several more Palistars and          Morale             5
+launching a hollownet series. The premise of the series          Tech Level         17
+revolves around Rana and several executives continuing           Unit Leadership    1
+their battlefield thrill seeking while conducting corporate
+
+                                                             13
+
+
+Guardian Industries W-1192
+
+                                                          TL                     10
+                                                          Size (dTons)
+                                                          Skill                  22
+                                                          Agility
+                                                          Speed (kph)            Drive (Walker)   Min Skill 1
+
+                                                          Crew                   +1 DM
+                                                          Open/Closed
+                                                          Armor (Ship-scale)     Cruise           38
+                                                          Hull/Str (Ship-scale)
+                                                          Fuel Capacity & Type   Top              50
+                                                          Weapon #1
+                                                                                 Offroad          25
+                                                          Sensor Mod & Range
+                                                          Comm Type & Range      1
+                                                          Computer
+                                                          Software               Closed (Sealed)
+
+                                                          Cargo (dTons)          60               6
+                                                          Price
+                                                                                 110/130          0/1
+
+                                                                                 1 Week           Fission
+
+                                                                                 Type             2 Arms
+
+                                                                                 Damage           2d6-1
+
+                                                                                 +3 DM            50 km
+
+                                                                                 Laser            100 km
+
+                                                                                 Model/2          Rating 10
+
+                                                                                 Maneuver/0
+
+                                                                                 Library/0
+
+                                                                                 Evasion/1        Rating 10
+
+                                                                                 Weapons Control/2 Rating 10
+
+                                                                                 1.3
+
+                                                                                 Cr 29,768,000
+
+121st Forward Walker Division
+
+Utilizing Guardian Industries' fast moving W-1192, the        removing these forces from opposition without casualties,
+121st Forward Walker Division has become a corporate          Phillips can claim good intentions during negotiations and
+outfit. After the planet Reginnia made budget cuts and        stands to inherit the undamaged goods once the takeover
+downsized its military, Mastin Phillips, president of a       is complete.
+major corporation on Reginnia, made the government an
+offer for the squadrons mechs and hired the downsized         Symbol: Crossed swords and a shield
+drivers. While Phillips operates the 121st as mercenary
+muscle much of the time, he rigorously employs them in        Motto: First into battle
+negotiating better deals or literally making hostile
+takeovers.                                                    Unit Type                  Vehicle
+                                                              Unit Strength              2
+Guardian's E-875 Electrostun Rifle is the squadron's          Unit Rating                2
+signature weapon. In service to their boss, the 121st         Morale                     5
+routinely faces vehicles and artillery units that depend      Tech Level                 10
+heavily on computers and electrical equipment. By             Unit Leadership            1
+
+                                                          14
+
+
+Tavan N81 Nakan Assault Mech
+
+                                                                 TL                     11
+                                                                 Size (dTons)
+                                                                 Skill                  13
+                                                                 Agility
+                                                                 Speed (kph)            Drive (Walker)       Min Skill 0
+
+                                                                 Crew                   +1
+                                                                 Open/Closed
+                                                                 Armor (Ship-scale)     Cruise               58
+                                                                 Hull/Str (Ship-scale)
+                                                                 Fuel Capacity & Type   Top                  77
+                                                                 Weapon #1
+                                                                                        Offroad              39
+                                                                 Weapon #2
+                                                                                        2
+                                                                 Sensor Mod & Range
+                                                                 Comm Type & Range      Closed (Sealed)
+                                                                 Computer
+                                                                 Software               100                  10
+
+                                                                 Cargo (dTons)          70/71                0/1
+                                                                 Price
+                                                                                        1 Week               Fusion
+
+                                                                                        Type                 Gun Arm
+
+                                                                                        Damage               See 50mm
+
+                                                                                        Ammunition           200 Rounds
+
+                                                                                        Auto                 6
+
+                                                                                        Type                 1 Arms
+
+                                                                                        Damage               1d6
+
+                                                                                        +4 DM                30 km
+
+                                                                                        Laser                50 km
+
+                                                                                        Model 3              Rating 15
+
+                                                                                        Maneuver/0
+
+                                                                                        Library/0
+
+                                                                                        Evasion/2            Rating 15
+
+                                                                                        Weapons Control/1 Rating 15
+
+                                                                                        0.7
+
+                                                                                        Cr 20,297,500
+
+Wild Cards
+
+After their world, Dionysia, was conquered, a squadron of        warranted since the last two leaders were assassinated.
+young recruits took their mechs and escaped offworld.            Conclusive proof linking the assassinations to Dionysia's
+Instead of going their separate ways or blending into the        usurpers remains elusive.
+general populous, they chose to stay together. Forming
+their own mercenary endeavor, they intend to build an            Symbol: Playing card with four different suits on it.
+army to liberate their world. This squadron take any job
+that pays well or furthers the goal of ridding the world of      Motto: For Dionysia and never forget!
+oppressors. Committed to the fight, this squadron is
+known as the Wild Cards. What they lack in skill, they           Unit Type                   Heavy Infantry
+make up in enthusiasm and imagination.                           Unit Strength               4
+                                                                 Unit Rating                 2
+The current leader of the Wild Cards is known only as            Morale                      7
+"Big G". Rumors about Big G are conflicting. Some                Tech Level                  11
+describe her as a tall, blonde hair woman; others describe       Unit Leadership             1
+a man with a chiseled face and glowing blue eyes. One
+report tells of a small insect looking alien that has taken
+over command. The secrecy and misdirection are well
+
+                                                             15
+
+
+PeopleDrones HM65 Ho-Masubi
+
+                                                               TL                     10                 Min Skill 0
+                                                               Size (dTons)           11
+                                                               Skill                  Drive (Walker)     45
+                                                               Agility                +1                 60
+                                                               Speed (kph)            Cruise             30
+                                                                                      Top
+                                                               Crew                   Offroad            7
+                                                               Open/Closed            1                  0/1
+                                                               Armor (Ship Scale)     Closed (Sealed)    Fission
+                                                               Hull/Str (Ship Scale)  70                 Laser Flame Thrower *
+                                                               Fuel Capacity & Type   55/56              3d6+2
+                                                               Weapon #1              1 month            Deals 5 damage every
+                                                                                      Type               round until extinguished
+                                                               Weapon #2              Damage             See Rifle
+                                                                                                         Tree Chipper *
+                                                               Sensor Mod & Range     Special            5d6
+                                                               Comm Type & Range                         Bludgeon
+                                                               Computer               Range              Gunner (Melee)
+                                                               Software               Type               9 km
+                                                                                      Damage             20 km
+                                                               Cargo (dTons)          Range
+                                                               Price                  Skill              Rating 10
+                                                                                      +2 DM              Rating 10
+                                                                                      Laser
+                                                                                      Model 2
+                                                                                      Maneuver/0
+                                                                                      Library/0
+
+                                                                                      Evasion/1
+
+                                                                                      Weapons Control/2
+                                                                                      1.7
+                                                                                      Cr 15,743,500
+
+* Weapon damage is personal-scale and does not multiply by 50
+when attacking personal-scale targets.
+
+Colonial Development Solutions
+
+The hard working men and women of Colonial Develop-                Symbol: Planet with a house on it.
+ment Solutions provide colonists a place to call home.             Motto: Helping You Build Your Future.
+Two Ho-Masubi mechs can clear forest and brush quickly
+and effectively while doing minimal damage to the                  Unit Type          Close Quarters
+planet's ecosystem. This minimalistic approach garners             Unit Strength      2
+Colonial Development Solutions high rates on colony for-           Unit Rating        2
+mation and sustainability.                                         Morale             5
+                                                                   Tech Level         10
+Arsha Carver is one of CDS's skilled Colony Land Devel-            Unit Leadership    1
+opers. The squadron supports her enthusiasm for the
+quick and slash burn operations she leads. What few peo-
+ple know is that she enjoys staying one step ahead of her
+past by moving from star system to star system more than
+playing with flame throwers.
+
+                                                               16
+
+
+MechBot MBMH10 MegaHerc
+
+                                                            TL                     12                   Min Skill 0
+                                                            Size (dTons)           5
+                                                            Skill                  Drive (Walker)       45
+                                                            Agility                +1                   60
+                                                            Speed (kph)            Cruise               30
+                                                                                   Top
+                                                            Crew                   Offroad              6
+                                                            Open/Closed            1                    0/1
+                                                            Armor (Ship-scale)     Closed (Sealed)      Chemical
+                                                            Hull/Str (Ship-scale)  60                   2 Arms
+                                                            Fuel Capacity & Type   33/34                1d6+2
+                                                            Weapon #1              6 hours              .25 km
+                                                                                   Type                 10 km
+                                                            Sensor Mod & Range     Damage               Rating 5
+                                                            Comm Type & Range      +0 DM
+                                                            Computer               Radio                Rating 2
+                                                            Software               Model/1
+                                                                                   Maneuver/0
+                                                            Cargo (dTons)          Library/0
+                                                            Price                  Expert (Engineer)/2
+                                                                                   0.0
+                                                                                   Cr 4,020,350
+
+Vulcan Engineering and Construction
+
+Whether in the danger of a war zone or in an underground        Unit Type          Close Quarters
+network of tunnels for a geothermal power station, Vulcan       Unit Strength      4
+Engineering and Construction builds and maintains               Unit Rating        1
+infrastructure throughout known space. Utilizing the            Morale             6
+MegaHerc mech for versatility provides the customer with        Tech Level         12
+cost effective service. Trained in short range combat use,      Unit Leadership    1
+this squadron requires a little security presence to keep
+their operations safe. Vulcan can take the heat!
+
+Symbol: An exploding volcano with a pitch fork coming
+out.
+
+Motto: To hell and back.
+
+                                                            17
+
+
+Sigma 135P Personal Defense Mech
+
+                                                               TL                     8
+                                                               Size (dTons)
+                                                               Skill                  7
+                                                               Agility
+                                                               Speed (kph)            Drive (Walker) Min Skill 0
+
+                                                               Crew                   +2
+                                                               Open/Closed
+                                                               Armor (Ship-scale)     Cruise           15
+                                                               Hull/Str (Ship-scale)
+                                                               Fuel Capacity & Type   Top              20
+                                                               Weapon #1
+                                                                                      Offroad          10
+                                                               Weapon #2
+                                                                                      1
+                                                               Sensor Mod & Range
+                                                               Comm Type & Range      Closed (Sealed)
+                                                               Computer
+                                                               Software               30               3
+
+                                                               Price                  29/30            0/1
+
+                                                                                      1 Weeks          Fission
+
+                                                                                      Type             Missile Launcher
+
+                                                                                      Damage           See Missile
+
+                                                                                      Ammunition 6
+
+                                                                                      Mounting         Fixed Forward
+
+                                                                                      Type             Anti-Personnel *
+
+                                                                                      Damage           7d6
+
+                                                                                      Mounting         Fixed Forward
+
+                                                                                      +2 DM            9 km
+
+                                                                                      Radio            100 km
+
+                                                                                      Model 1          Rating 5
+
+                                                                                      Maneuver/0
+
+                                                                                      Library/0
+
+* Weapon damage is personal-scale and does not multiply by 50                         Weapons          Rating 5
+when attacking personal-scale targets.                                                Control/1
+
+                                                                                      Cr 13,868,250
+
+People's Front of Londonia
+
+On the war torn world of Londonia, a radical movement of           outlook on organization, however, their most famous
+freedom fighters known as the People's Front struggle for          member is as sort of holy teacher/mech driver. His
+freedom from imperialist oppressors. They stand for                speech about everyone being individuals and no long
+solidarity among their fellow Londonians, equal rights of          needing to follow the imperialists any longer is played
+all genders and justice for all. There is a rumor about one        continuously over the external speakers of the squadron
+member volunteering to undergo an experiment to allow              and his popularity continues to grow.
+male reproduction, but that is largely considered folklore.
+                                                                   Symbol: A shoe and a gourd
+The People's Front of Londonia remains successful in
+attracting a large numbers of supporters. The squadron,            Motto: We are all individuals!
+however, tends to engage in suicidal missions that keep
+their numbers low. They also tend to be more concerned             Unit Type                 Heavy Infantry
+with fighting other resistance groups with dissimilar ideas        Unit Strength             2
+than making substantial efforts towards removing the               Unit Rating               1
+imperialists.                                                      Morale                    4
+                                                                   Tech Level                8
+The People's Front of Londonia hold a very egalitarian             Unit Leadership           1
+
+                                                               18
+
+
+Guardian 995T Assault Artillery
+
+                                                                    TL                     14                 Min Skill 1
+                                                                    Size (dTons)           68
+                                                                    Skill                  Drive (Walker)     26
+                                                                    Agility                +1                 35
+                                                                    Speed (kph)            Cruise             18
+                                                                                           Top
+                                                                    Crew                   Offroad            20
+                                                                    Open/Closed            4                  3/3
+                                                                    Armor (Ship-scale)     Closed (Sealed)    Fusion
+                                                                    Hull/Str (Ship-scale)  200                Missile Launcher
+                                                                    Fuel Capacity & Type   390/400            See Missile
+                                                                    Weapon #1              4 weeks            12
+                                                                                           Type               Particle Barbette
+                                                                    Weapon #2              Damage             4d6 *
+                                                                                           Ammunition         Particle Barbette
+                                                                    Weapon #3              Type               4d6 *
+                                                                                           Damage             2x Anti-Personnel
+                                                                    Weapon #4              Type               16d6 **
+                                                                                           Damage             1000 km
+                                                                    Sensor Mod & Range     Type               1000 km
+                                                                    Comm Type & Range      Damage             Rating 30
+                                                                    Computer               +8 DM
+                                                                    Software               Laser              Rating 10
+                                                                                           Model 6            Rating 20
+* Weapon damage rolled treats all 1's and 2's rolled for damage as                         Maneuver/0         Rating 25
+3's.                                                                                       Library/0          Rating 30
+                                                                                           Verbal Command/1
+** Weapon damage is personal-scale and does not multiply by 50      Cargo (dTons)          Auto-Repair/2
+when attacking personal-scale targets.                              Price                  Evasion/3
+                                                                                           Weapons Control/6
+                                                                                           5.0
+                                                                                           Cr 102,170,600
+
+Titan Twins
+
+Two retired army buddies, Slate Hans and Michael                        might lay the incident to rest. Few civilians doubt the mer-
+Higgans, retained their mechs, hired a crew and went into               cenary squadron is not to blame and justice will be ex-
+business for themselves. Over time they traded in their                 acted from the well respected duo.
+older models mechs for Guardian's premiere assault artil-
+lery. The Titan Twins are true mercenaries out their ser-               Symbol: Two lightning bolts
+vices to the highest bidder. Three of their last five contrac-
+tors were for repressive governments attempting to keep                 Motto: Bang!
+their population in line. These two rain destructive fire
+upon their opponents, regardless if they are military com-              Unit Type          Artillery
+batants or civilians.                                                   Unit Strength      2
+                                                                        Unit Rating        5
+Reports are currently unclear about who gave the order to               Morale             8
+level the city of Molech, but the Titan Twins may have                  Tech Level         14
+acted before receiving clearance to fire. An investigation              Unit Leadership    1
+is currently underway to collect any surviving data that
+
+                                                                    19
+
+
+MechBot MBMT1170 MegaTitan
+
+                                                                  TL                         12                 Min Skill 0
+                                                                  Size (dTons)               19
+                                                                  Skill                      Drive (Walker)     30
+                                                                  Agility                    +1                 40
+                                                                  Speed (kph)                Cruise             20
+                                                                                             Top
+                                                                  Crew                       Offroad            8
+                                                                  Open/Closed                3                  0/1
+                                                                  Armor (Ship-scale)         Closed (Sealed)    Chemical
+                                                                  Hull/Str (Ship-scale)      80                 Gatling Gun Arm
+                                                                  Fuel Capacity & Type       96/97              See 50mm
+                                                                  Weapon #1                  1 week             100 rounds
+                                                                                             Type               8
+                                                                  Weapon #2                  Damage             Gatling Gun Arm
+                                                                                             Ammunition         See 50mm
+                                                                  Sensor Mod & Range         Auto               100 rounds
+                                                                  Comm Type & Range          Type               8
+                                                                  Computer                   Damage             10000 km
+                                                                  Software                   Ammunition         1000 km
+                                                                                             Auto               Rating 20
+                                                                  Cargo (dTons)              +4 DM
+                                                                  Price                      Laser              Rating 15
+                                                                                             Model 4            Rating 20
+                                                                                             Maneuver/0
+                                                                                             Library/0
+                                                                                             Evasion/2
+                                                                                             Weapons Control/4
+                                                                                             1.2
+                                                                                             Cr 22,836,000
+
+Mobile Defense Command (MobDefCom)
+
+The proud fighters of Mobile Defense Command, or                      Nova Brimstar runs the corporate side of MobDefCom.
+MobDefCom, keep starports safe from raiders and                       Under her management, the company has trouble staying
+invaders. One of the more iconic sites seen when landing              profitable. Regardless of the citizen popularity, some
+in a major starport near disputed territory is the                    shareholders grow impatient with slim profit margins
+MegaTitans bearing the MobDefCom emblem. Their                        situation and are considering taking matters into their own
+equally iconic weaponry, a pair of 50mm gatling gun                   hands.
+arms, launches hellfire on their targets.
+                                                                      Symbol: Three bullets passing an orange sun
+Despite being an interstellar company, MobDefCom
+keeps the majority of its personnel and training facilities           Motto: Hold the line!
+close to the worlds where they are needed. The
+corporation recognizes the inefficiency of redundant                  Unit Type              Vehicle
+training facilities, but they prefer to train their personnel at      Unit Strength          5
+the location they will be serving. They also believe that             Unit Rating            2
+their personnel will fight harder defending their personal            Morale                 10
+homeworld instead of far away alien assignments.                      Tech Level             12
+                                                                      Unit Leadership        3
+
+                                                                  20
+
+
+MakTron ATO88192 Omni
+
+                                                             TL                     13                    Min Skill 1
+                                                             Size (dTons)           30
+                                                             Skill                  Drive (Walker)        45
+                                                             Agility                +1                    60
+                                                             Speed (kph)            Cruise                30
+                                                                                    Top
+                                                             Crew *                 Offroad               9
+                                                             Open/Closed            2                     3/1
+                                                             Armor (Ship-scale)     Closed (Sealed)       Fusion
+                                                             Hull/Str (Ship-scale)  90                    2 Arms **
+                                                             Fuel Capacity & Type   220/210               2d6-2
+                                                             Weapon #1              1 month               250 km
+                                                                                    Type                  1000 km
+                                                             Sensor Mod & Range     Damage                Rating 25
+                                                             Comm Type & Range      +3 DM
+                                                             Computer               Laser                 Rating 25
+                                                             Software               Model 5               Rating 25
+                                                                                    Maneuver/0
+                                                             Price                  Library/0
+                                                                                    Evasion/3
+                                                                                    Weapons Control/5
+                                                                                    Cr 43,147,500
+
+                                                                 * Cockpit possesses Holographic Controls, granting a +2 DM to all
+                                                                 Initiative rolls.
+
+                                                                 **Arms are Omni-Directional and can attack (or aim weapons) in any
+                                                                 direction.
+
+111th "Mantis" Mechanized Division
+
+The 111th Mechanized Division, nicknamed "Mantis," has           keep them alive. Some of the squadrons NCO's are con-
+a knack for attracting danger. While they are assigned to        sidering extreme action to remedy the situation.
+the rear in combat situations, the rear seems to become
+another front with them around. Armed with omni-                 Symbol: Praying mantis head and arms.
+directional arms, their ATO88192 Omni mechs can easily
+train on the enemy regardless of the direction of attack.        Motto: We are the battlefield.
+
+Commanding the 111th is Captain John Bakswell, Esq.              Unit Type                       Vehicle
+Bakswell was a controversial choice to lead the Division         Unit Strength                   3
+since he earned his rank through the reserve officer train-      Unit Rating                     4
+ing corp while attending law school, instead of on the bat-      Morale                          8
+tlefield. While those under him follow his orders, they are      Tech Level                      13
+not convinced that his lack of command experience can            Unit Leadership                 1
+
+                                                             21
+
+
+Krown 89MCC Seimeen
+
+                                                                 TL                     11                   Min Skill 1
+                                                                 Size (dTons)           21
+                                                                 Skill                  Drive (Walker)       52
+                                                                 Agility                +1                   69
+                                                                 Speed (kph)            Cruise               35
+                                                                                        Top
+                                                                 Crew                   Offroad              8
+                                                                 Open/Closed            3                    3/1
+                                                                 Armor (Ship-scale)     Closed (Sealed)      Fusion
+                                                                 Hull/Str (Ship-scale)  80                   2 Arms
+                                                                 Fuel Capacity & Type   100/90               1d6+1
+                                                                 Weapon #1              4 Weeks              500 km
+                                                                                        Type                 1000 km
+                                                                 Sensor Mod & Range     Damage
+                                                                 Comm Type & Range      +4 DM                Rating 2
+                                                                 Computer               Laser                Rating 2
+                                                                 Software               Model 3              Rating 10
+                                                                                        Maneuver/0           Rating 15
+                                                                 Cargo (dTons)          Library/0            Rating 15
+                                                                 Price                  Expert Leadership/2
+                                                                                        Expert Remote
+                                                                                        Operations/2
+                                                                                        Voice Command/1
+                                                                                        Evasion/2
+                                                                                        Weapons Control/3
+                                                                                        0.4
+                                                                                        Cr 21,545,000
+
+Kelly's Leadership Services
+
+Unlike most mercenary squadrons, those serving with              when winning at gambling, leads to him clocking more
+Kelly's Leadership Services do little actual fighting. This      time fighting allies off the field than enemies on the field.
+group is called to coordinate and direct fighting forces in
+mega-operations from their Seimeen. Most regular mili-           Symbol: Glowing sword.
+tary units resent taking directions from a mercenary unit,
+yet Kelly's Leadership Services is renown for saving lives.      Motto: Caput Viscus Animus Manus! (Head Heart Spirit
+                                                                 Hand!)
+Kelly's Leadership Services trains their people in every
+style of warfare and encourages their people to play             Unit Type              Command
+strategy games in their down time. As such, gambling is          Unit Strength          4
+quite popular among the squadron. The ability to read            Unit Rating            5
+opponents and determine when they are bluffing is highly         Morale                 14
+regarded among this group.                                       Tech Level             11
+                                                                 Unit Leadership        5
+One of the more controversial members of the company is
+Master Rep Richard Gideon. His smug attitude, especially
+
+                                                             22
+
+
+Hero Systems 6S Warrior
+
+                                                                   TL                     15                 Min Skill 1
+                                                                   Size (dTons)           35
+                                                                   Skill                  Drive (Walker)     68
+                                                                   Agility                +1                 90
+                                                                   Speed (kph)            Cruise             45
+                                                                                          Top
+                                                                   Crew                   Offroad            10
+                                                                   Open/Closed            3                  0/1
+                                                                   Armor (Ship-scale)     Closed (Sealed)    Fusion
+                                                                   Hull/Str (Ship-scale)  100                2 Arms
+                                                                   Fuel Capacity & Type   350/360            3d6-1
+                                                                   Weapon #1              1 weeks            500 km
+                                                                                          Type               1000 km
+                                                                   Sensor Mod & Range     Damage             Rating 35
+                                                                   Comm Type & Range      +6 DM
+                                                                   Computer               Meson              Rating 5
+                                                                   Software               Model 7            Rating 30
+                                                                                          Maneuver/0         Rating 35
+                                                                   Cargo (dTons)          Library/0          Rating 35
+                                                                   Price                  Expert Tactics/5
+                                                                                          Auto-Repair/3
+                                                                                          Evasion/4
+                                                                                          Weapons Control/7
+                                                                                          0.7
+                                                                                          Cr 147,330,000
+
+35th Mechanized Special Operations
+
+Tougher than most other military squadrons, the 35th               along side his soldiers, owing to the squadron's high rate
+Mechanized Special Operations gets the job done. Skilled           of success.
+in their own rights, but firmly aided with highly specialized
+software and top of the line computers, these soldiers are         Symbol: Robot's face with a face shield.
+most at home behind enemy lines and under heavy fire.
+Trained not to fear and not to give up no matter the               Motto: Lets roll!
+circumstances, it is said that the skin of these drivers are
+as hardened as the metal of their 6S Warrior mechs. They           Unit Type              Vehicle
+are not the vanguard of a second force; they are the               Unit Strength          5
+second front.                                                      Unit Rating            6
+                                                                   Morale                 15
+Commanding the squadron is General Maknamara Li.                   Tech Level             15
+Unlike most officers of his rank, General Li fights right          Unit Leadership        4
+
+                                                               23
+
+
+Tungston T85 Farseer
+
+                                                                TL                     12                 Min Skill 1
+                                                                Size (dTons)           9
+                                                                Skill                  Drive (Walker)     61
+                                                                Agility                +1                 81
+                                                                Speed (kph)            Cruise             41
+                                                                                       Top
+                                                                Crew                   Offroad            5
+                                                                Open/Closed            1                  0/1
+                                                                Armor (Ship-scale)     Closed (Sealed)    Fusion
+                                                                Hull/Str (Ship-scale)  50                 Pulse Laser *
+                                                                Fuel Capacity & Type   60/61              1d6
+                                                                Weapon #1              24 hours           Fixed Forward
+                                                                                       Type               Anti-Personnel
+                                                                Weapon #2              Damage             5d6 **
+                                                                                       Mounting           1000 km
+                                                                Sensor Mod & Range     Type               1000 km
+                                                                Comm Type & Range      Damage             Rating 15
+                                                                Computer               +4 DM
+                                                                Software               Laser              Rating 2
+                                                                                       Model 3            Rating 15
+                                                                Cargo (dTons)          Maneuver/0         Rating 15
+                                                                Price                  Library/0
+* Weapon receives a +1 DM to all attack rolls.                                         Expert Recon/2
+                                                                                       Evasion/2
+** Weapon damage is personal-scale and does not multiply by 50                         Weapons Control/3
+when attacking personal-scale targets.                                                 0.3
+                                                                                       Cr 25,242,500
+
+InterPlanetary Scouting
+
+Exploring ancient ruins and collecting ancient civilization's       unconventional maneuvers that miraculous keep his
+technology is InterPlanetary Scouting's specialty. This             fellow scouts alive.
+squadron of trained explorers search out long dead
+cultures, their architecture, tools and documents to                Symbol: Circle with the letters IPS in the middle.
+understand how they lived and died. Along the way they
+discover mechanism and compounds lost to time and                   Motto: The past will bring a brighter future.
+send them to company scientists for replication and sale
+to governmental, industrial or commercial customers.                Unit Type          Vehicle
+                                                                    Unit Strength      3
+Most IPS crews possess only the bare minimum training               Unit Rating        1
+in operating the T85 Farseer and fewer still in using them          Morale             5
+in combat situations. The Farseer is designed to let the            Tech Level         12
+computer handle the weapon's console and much of the                Unit Leadership    1
+mobility. The most experienced Farseer driver that IPS
+employs is Chase Milner. A former priest by training,
+Milner is an ace tactician. He is known for his
+
+                                                                24
+
+
+Centron X-284 Mobile Artillery
+
+                                                               TL                     8
+                                                               Size (dTons)
+                                                               Skill                  19
+                                                               Agility
+                                                               Speed (kph)            Drive (Walker)    Min Skill 0
+
+                                                               Crew                   +1 DM
+                                                               Open/Closed
+                                                               Armor (Ship-scale)     Cruise            20
+                                                               Hull/Str (Ship-scale)
+                                                               Fuel Capacity & Type   Top               27
+                                                               Weapon #1
+                                                                                      Offroad           15
+                                                               Weapon #2
+                                                                                      2
+                                                               Sensor Mod & Range
+                                                               Comm Type & Range      Closed (Sealed)
+                                                               Computer
+                                                               Software               50                5
+
+                                                               Cargo                  96/80             3/1
+                                                               Price
+                                                                                      3 Weeks           Fission
+
+                                                                                      Type              Cannon
+
+                                                                                      Damage            See 85mm
+
+                                                                                      Ammunition        500 Rounds
+
+                                                                                      Mounting          Fixed Forward
+
+                                                                                      Type              2 Arms
+
+                                                                                      Damage            1d6+1
+
+                                                                                      +2 DM             300 km
+
+                                                                                      Laser             500 km
+
+                                                                                      Model/1           Rating 5
+
+                                                                                      Maneuver/0
+
+                                                                                      Library/0
+
+                                                                                      Weapons Control/1 Rating 5
+
+                                                                                      2.1
+
+                                                                                      Cr 19,243,500
+
+82nd Mechanized Artillery
+
+One of the Imperial mechanized artillery forces, the 82nd          nails, take no prisoners approach to the battlefield won
+is known for hitting their target with impeccable accuracy.        him the respect of those under his command. He also
+They hold the farthest possible combat position and                drinks heavily with his subordinates and is the first to join
+typically deliver ultra high damaging rounds with their X-         in any brawl that breaks out. Refusing to accept
+284 Mobile Artillery mechs. With a rigorous training               hangovers as a reason for missing practice, he routinely
+schedule, this military fighting squadron represents a             punishes any in his outfit that are not prepared for drill
+deadly force upon any battlefield they enter.                      every morning.
+
+The 82nd is almost as famous for their bar brawls and              Symbol: Black artillery shell with a face and devilish smile
+assorted other small crimes as they are for their battlefield
+prowess. Several Imperial worlds will not allow this force         Motto: Let `em fly!
+to land due to outstanding warrants for many of its
+members. Despite this, the crew breaking the rules of              Unit Type                 Artillery
+civilian peace offices number of victories this squadron           Unit Strength             6
+possesses keeps Colonel Dana Sargastian in command.                Unit Rating               3
+                                                                   Morale                    12
+Colonel Sargastian is the first male commanding officer of         Tech Level                8
+this force. Where there are few males with tactical skills         Unit Leadership           3
+there are fewer with an interest in military. His tough as
+
+                                                               25
+
+
+MechBot MBS-13B Seventor
+
+                                                             TL                     7
+                                                             Size (dTons)
+                                                             Skill                  25
+                                                             Agility
+                                                             Speed (kph)            Drive (Walker)   Min Skill 0
+
+                                                             Crew                   +1 DM
+                                                             Open/Closed
+                                                             Armor (Ship-scale)     Cruise           30
+                                                             Hull/Str (Ship-scale)
+                                                             Fuel Capacity & Type   Top              40
+                                                             Weapon #1
+                                                                                    Offroad          20
+                                                             Sensor Mod & Range
+                                                             Comm Type & Range      3
+                                                             Computer
+                                                             Software               Closed (Sealed)
+
+                                                             Cargo (dTons)          40               4
+                                                             Price
+                                                                                    120/120          0/1
+
+                                                                                    1 Day            Petroleum
+
+                                                                                    Type             2 Missile Arms
+
+                                                                                    Damage           See missile
+
+                                                                                    Ammunition       20 Missiles
+
+                                                                                    +2 DM            150 km
+
+                                                                                    Radio            500 km
+
+                                                                                    Model/1          Rating 5
+
+                                                                                    Maneuver/0
+
+                                                                                    Library/0
+
+                                                                                    Weapons Control/1 Rating 5
+
+                                                                                    5.0
+
+                                                                                    Cr 11,902,000
+
+Crosshairs Military Force
+
+Frequently hired as an invasion squadron, the Crosshairs         military force instead of an extension of a political or
+Military Force brings some heavy weaponry to the                 corporate governing body. To this end, he provides first
+battlefield with their MBS-13B Seventor. Equipping with          class medical care and living conditions for those in his
+only the greatest armor piercing and highest damaging            outfit.
+missiles before going into battle, the Crosshairs' advance
+quickly crumble fortifications. The Crosshairs work for any      Symbol: Red targeting crosshairs
+client that can afford the credits and that be loyal to the
+contract. The squadron has never broken a contract               Motto: Stay on target!
+regardless of how much another party offers. This
+reputation for staunch loyalty allows this mercenary             Unit Type               Vehicle
+company to command higher prices than other                      Unit Strength           4
+squadrons.                                                       Unit Rating             2
+                                                                 Morale                  8
+Warlord Kroth Davis owns the Crosshairs. A retired               Tech Level              7
+general from Passiontal's military, he decided to go into        Unit Leadership         2
+business for himself. He prefers to run his outfit like a
+
+                                                             26
+
+
+WEAPONRY                 TL Damage          Cost (Cr.)       Special
+                          5 5d6 (personal)  100              Melee
+Type                      6 1d3             2,000            Melee
+Metal I-Beam              8 1d6             5,000            Melee
+Basic Mech Sword         12 2d6             15,000           Melee, Ignores the first 10 points of Armor
+Advanced Mech Sword       6 See 50mm        10,000           Magazine 6
+Mech Fighting Pick        7 See 50mm        15,000           Magazine 10, Auto 4
+50mm Mech Gun
+50mm Mech Autogun         6 See 85mm        15,000           Magazine 6
+                          7 See 85mm        20,000           Magazine 10, Auto 4
+85mm Mech Cannon         13 Special         85,000           Magazine 12, Deals Single Hit to Sensors, Comms, and Computers
+85mm Mech Autocannon
+E-875 Electrostun Rifle
+
+Ammunition, Missiles and Packs
+
+Type                          TL Damage     Cost for 50 rounds (Cr.)     Special
+                                            1,200
+50mm Standard                 5 1           1,560                        Ignores the first 2 points of Armor
+                                            3,600                        Ignores the first 3 points of Armor
+50mm High Damage              6 1d3         4,800                        Ignores the first 4 points of Armor
+                                            7,200                        Ignores the first 5 points of Armor
+50mm Armor Piecing            8 1d3+1       12,000
+                                            12,000                       Ignores the first 2 points of Armor
+50mm Armor Piecing II         10 1d3+2      15,600                       Ignores the first 3 points of Armor
+                                            36,000                       Ignores the first 4 points of Armor
+50mm Armor Piecing III        12 1d6        48,000                       Ignores the first 5 points of Armor
+                                            72,000                       Special
+50mm Armor Piecing IV         14 1d6+1      120,000
+                                            Cost per 12 missiles (Cr.)   Ignores the first 2 points of Armor
+85mm Standard                 5 1d3         15,000                       Ignores the first 6 points of Armor
+                                            40,000                       Special
+85mm High Damage              6 1d6         75,000                       See E-875 Electrostun Rifle
+                                            Cost per pack (Cr.)
+85mm Armor Piecing            8 1d6+1       185,000
+
+85mm Armor Piecing II         10 1d6+2
+
+85mm Armor Piecing III        12 2d6-1
+
+85mm Armor Piecing IV         14 2d6
+
+Type                          TL Damage
+
+Standard Missile              6 1d6
+
+Enhanced Missile              8 2d6
+
+Plasma Missile                10 3d6
+
+Type                          TL Damage
+
+Electrostun Pack              13 Special
+
+Weapon Ranges       Personal  Close         Short                Medium  Long  V. Long                        Distant
+                    -2        -1            +0                   -       -     -                              -
+Weapon              -3        -1            +0                   +0      +0    -1                             -2
+Mech Scale Melee    -3        -1            +0                   +0      +0    +0                             -1
+50mm Ammo           -4        -3            -1                   +0      +0    +0                             +0
+85mm Ammo           -2        -2            -1                   +0      -1    -2                             -2
+Missile
+Electrostun Rifle
+
+New Weapon -- Arms                                               mech's right arm can punch or wield a sword in an arc
+                                                                 covering the front or right side while the left arm can do
+Arms are a melee weapon for mechs and use the skill              the same in front or left side.
+Gunner (melee) to attack. Additionally, arms can pick up
+melee mech-sized weapons and wield them with the                 Some weapons, such as missile arms, are mounted on
+same skill. Mech-sized ranged weapons require the Gun-           arm turrets. These weapon mounts negate actions using
+ner (turret) skill. Arms are limited to motion in the Front      attack rolls with the Gunner (melee) skill and disallow the
+arc and on the side they are mounted. In other words, a          mech picking up objects to use as weapons. These
+                                                                 weapons have the arm's firing arcs as described above.
+
+                                                             27
+
+
+The following skills are not presented in the Traveller             Discipline
+Main Rulebook. Some are presented in other core rule-
+books and others are newly presented here. The                      The martial Discipline skill covers self-control, ingrained
+description for these skills are as follows:                        reflexes and training. A character with a high Discipline is
+                                                                    adept at following orders and procedures. In game terms,
+Combat Engineering                                                  as long as the character is in a situation covered by his
+                                                                    training, he may reduce any negative DM by an amount
+This skill covers the construction, assessment and hiding           equal to his Discipline skill. This may be done a number of
+of ground structures. It also covers the placement,                 times each day equal to his Discipline skill. This can only
+detection and removal of mines, sensors and similar                 be applied to skills that the character already has at a skill
+devices.                                                            level of 1 or more.
+
+� Fortifications: The character is trained how to build             Discipline cannot turn a negative DM into a positive DM -
+  field defenses from trenches to bunkers.                          training allows a character to do the right thing and ignore
+  Building a field fortification (trench, sandbag wall, etc.):      distractions, but does not give him any extra competence
+  1-6 Hours, Education or Endurance, Average (+0).                  or ability.
+  Resulting fortification grants maximum cover equal to
+  half Effect (round up).                                           Drive (Walker)
+  Building a defensive fortification (wall, bunker, etc.): 10-
+  60 Days, Education, Difficult (-2). Resulting                     This new specialty to the Drive skill covers all ground
+  fortification grants maximum cover equal to Effect.               vehicles that move around on two or more legs.
+  Finding weak point in enemy fortifications: 1-6
+  Minutes, Intelligence, Difficult (-2). Character can                Driving a mech across uneven terrain: 1-6 minutes,
+  ignore the cover DM of targets behind fortification, up to          Dexterity, Difficult (-2).
+  an amount equal to Effect.                                          Navigating city streets without damaging nearby
+                                                                      buildings: 10-60 Seconds, Dexterity, Very Difficult (-4).
+� Camouflage: The character is trained to camouflage                  Dodging obstacles: 1-6 Seconds, Dexterity, Routine for
+  vehicles, fortifications and field sites.                           small objects (+2), Average for man-sized objects (+0),
+  Constructing sufficient camouflage to hide a single                 Difficult for vehicle-sized objects (-2) .
+  vehicle: 10-60 Minutes, Intelligence, Average (+0).
+  Grants a Stealth skill to the vehicle equal to Effect until       Engineer (Drive)
+  vehicle is moved.
+  Constructing sufficient camouflage to hide a single               This new specialty to the Engineering skill covers the
+  small building or defensive fortification: 1-6 Hours,             design, construction and repair of all ground vehicles. The
+  Intelligence, Average (+0). Applies a skill DM penalty to         character with this skill is knowledgeable with
+  those looking to visually find it equal to Effect until dis-      maintenance of vehicles whether they are wheeled,
+  covered.                                                          walker, tread or any others ground conveyance medium.
+  Hiding a doorway or hatch from view: 1-6 Minutes,
+  Intelligence, Average (+0). Grants a Stealth skill to the           Modifying the drive system to increase the vehicle's
+  doorway/hatch equal to Effect until discovered.                     agility: Intelligence, 1-6 Hours, Very Difficult (-4).
+                                                                      Patching up a damaged walker system during combat:
+� Land Mines: The ability to place, search for, and                   Intelligence or Education 1-6 Minutes. Average (+0).
+  remove land mines.
+  Properly hiding a minefield: 1-6 Hours, Dexterity or              Gunner (Melee)
+  Intelligence, Difficult (-2)
+  Avoiding previously placed minefields: 1-6 Minutes,               This new specialty to the Gunner skill assists the
+  Dexterity or Intelligence, Average (+0)                           character in making melee type attacks with mech arms.
+  Removing an active land mine: 1-6 minutes, Dexterity,
+  Very Difficult (-4)                                                 Attacking a vehicle with an advanced mech sword:
+                                                                      Intelligence or Dexterity, 10-60 Seconds, Average (+0).
+� Sensor Surveillance: The use and placement of                       Throwing a grappled mech 100m (inflicting 1d3
+  specially crafted ground sensors.                                   damage, ship scale): Dexterity, 10-60 Seconds,
+  Properly placing a ground sensor: 10-60 Minutes,                    Average (+0).
+  Intelligence, Routine (+2)
+  Avoiding triggering existing ground sensors: 10-60                Interrogation
+  Seconds, Dexterity or Intelligence, Difficult (-2)
+                                                                    Interrogation covers the ability to gain information from
+                                                                    someone that does not desire to share it. Players must
+                                                                    pick a specialty when selecting this skill.
+
+                                                                28
+
+
+� Doubletalk: The character knows how to talk circles              Adding a basic weapon system to a non-Combat drone:
+  around most people, getting them to say or admit to              1-6 Days, Education, Very Difficult (-4)
+  things they never meant to with pressured conversation.          Changing weapon systems on an existing Combat
+  With enough time to grill them properly, the                     drone: 1-6 Days, Education, Difficult (+2)
+  character can get anyone to spill their secrets.
+  Badgering an admission of guilt out of a captive: 1-6          � Blades: Creating bladed or stabbing weaponry from a
+  Hours, Intelligence, Difficult (-2). The Effect is the DM        suitable material.
+  penalty against the interrogator's inquiries.                    Forging/carving a bladed weapon: 1-6 Hours,
+  Uncovering a secret through focused conversation:                Education, Routine (+2). Blade can have a maximum
+  10-60 Minutes, Intelligence, Difficult (-2).                     Damage increased by +1.
+
+� Torture: This specialty governs the collection of              � Slug Throwers: The assembly and alteration of
+  emotional, physical and psychological methods in which           common firearms that use physical munitions.
+  an interrogator can get a victim to break. Through an            Altering Magazine capacity: 1-6 Hours, Education, Aver-
+  assortment of unsavory methods, the character can get            age (+0). Increases Magazine rating by Effect, maxi-
+  anyone to say what he needs them to.                             mum of double normal amount.
+  Knowing a true confession from a false one: 1-6                  Reduce Recoil: 1-6 Hours, Education, Difficult (-2).
+  Seconds, Intelligence, Routine (+2).                             Lowers Recoil rating by Effect, to a minimum of half ex-
+  Using pain or discomfort to acquire an answer to an              isting Recoil (round down).
+  inquiry: 1-6 Hours, Education or Strength, Average (+0).         Create zip gun from household items: 10-60 Minutes,
+  Using emotional or psychological response to acquire             Education, Difficult (-2)
+  an answer to an inquiry: 10-60 Hours, Education or In-
+  telligence, Average (+0).                                      � Energy Weapons: The assembly and alteration of
+                                                                   energy-based weaponry.
+Space Science (Planetology)                                        Increasing power output and drain: 1-6 Hours,
+                                                                   Education, Very Difficult (-4). Adds Effect to Damage,
+This specialty to the Space Science skills has some new            but drains Effect from Magazine each attack.
+uses.                                                              Increasing power efficiency: 1-6 Hours, Education,
+                                                                   Difficult (-2). Magazine capacity is increased by 10%
+  Using equipment to determine which minerals can be               per Effect.
+  found on the surface of or within a planet: 1-6 Hours,
+  Education, Routine (+2).                                       � Heavy Weapons: Alteration of some of the most
+  Design strip mine: 1-6 Hours, Education, Average (+0).           powerful weapons known to exist.
+                                                                   Altering Magazine capacity: 10-60 Hours, Education,
+Weapon Engineering                                                 Very Difficult (-4). Increases Magazine rating by
+                                                                   Effect, maximum of double normal amount.
+Weapons Engineering covers design, construction and                Reduce Recoil: 10-60 Hours, Education, Very Difficult
+repair of weapons. Players must pick a specialty when              (-4). Lowers Recoil rating by Effect, to a minimum of
+selecting this skill. Tools appropriate to the task are            half existing Recoil (round down).
+required.
+
+� Drones: Altering the utility and output of drones,
+  making them more efficient for offensive roles.
+
+Character                Career                                  Str Dex End Int Edu Soc
+
+Army Mech Driver         Military Mech Crew (Driver) 1           6                8       9  8  8  7
+
+Comms 0, Computers 0, Driver (walker) 1, Recon 0, Remote Operations 0, Sensors 0
+
+Autopistol, Cloth Armor
+
+Mech Construction Crewman Civilian Mech Crew (Construction) 2    8                9 10 7        6  5
+
+Admin 0, Combat Engineer (Fortifications) 0, Comms 0, Driver (walker) 0, Mechanic 1, Remote Operations 0, Sensors 0
+
+Ground Car, Mechanical Toolkit, Comm, Eye Protection Optics
+
+Experienced Mercenary Lawyer Mercenary Mech Crew (Representative) 5 6             8       8 10 12  9
+
+Admin 0, Advocate 3, Computers 0, Diplomat 0, Driver (walker) 0, Leadership 1, Sensors 0
+
+Comm, Hand Computer/1, Stunner, Vacc Suit
+
+                                                             29
+
+
+Creating the mechs and their squadrons for this                   Single Hit, rerolling Hull/Structure hits. The remaining
+supplement required a number of design choices and we             damage is applied directly to hull or structure, as the case
+would like to share them with you. Your game may require          may be at the time. This greatly speeds up combat while
+adjustment to fit your play environment. Our outline here         still allowing systems to break down as the mechs took
+may lead you in determining what is best for your game.           damage.
+
+1) The Space Combat section of the Traveller Main                 4) When converting ship-scale armor to personal-scale
+Rulebook states that you should multiply ship-scale               armor, we multiplied the figure by 10 instead of 50. This
+weaponry by 50 to determine personal-scale damage (the            was done for game balance purposes. Few personal-
+"Rule of 50" for short). Logically, this would indicate that      scale weapons listed in published core books can
+for every point of ship-scale Hull and Structure a vehicle        penetrate 60 or 120 points of armor, but none are able to
+possesses, the vehicle would have roughly fifty personal-         penetrate 300 or 600. Mechs would dominate any
+scale hull and structure points. Succeeding core books,           battlefield no matter what. And they should. However, it
+especially those that focus on personal-scale vehicles, do        should still be possible for the players not in mechs to pull
+not follow that rule however. Vehicles in these core books        out a seldom-used heavy weaponry and still have a
+have as much to do with their TL as their size when               change to prevail. To state this another way: players
+determining hull and structure values. Since mechs                should be able to defend their side without having to
+straddle the line between personal-scale and ship-scale,          resort to wrapping tow cables around a mech's legs or
+we decided to include both a set of personal-scale stats          sneaking explosives inside the mech every single time.
+and a set of ship-scale stats. These personal/ship-scale
+stats also do not follow the original Rule of 50. Instead we      5) Most mass scale stats refer to the Unit Type as
+chose to balance personal-scale values using the later            "Vehicle" while a few others are listed as either "Artillery,"
+core books and the ship-scale values using the small craft        "Heavy Infantry" or "Close Quarters." Despite mechs
+design rules in the High Guard Core Book. However, we             being vehicle, squadrons of certain types of mechs
+chose to keep the Rule of 50 in place to convert ship-            behave more like other types of units when considering
+scale damage to personal-scale damage. Rolling 2d6 and            speed, damage output, optimal firing range, and ability to
+multiplying it by 50 saved considerable time in playtesting       sustain damage. When determining the number of mechs
+than rolling 50 or 100 dice. You can just as easily roll          in a given unit, use the "vehicle" type, but for all others,
+larger dice pools or make the Rule of 50 a Rule of 20 (or         they should be considered whatever their mass combat
+10 or 100).                                                       stat block says. For example, the Colonial Development
+                                                                  Solutions unit is listed as Close Quarters and has a Unit
+2) Most mechs possess two points or less of hull and              Strength of 2. This means the unit has 2 mechs in total in
+structure. Conversely, a mech size weapon can do                  the unit, because it is treated like a vehicle for determining
+several dice worth of damage. Since the average damage            the number in the unit. However, when it is facing off
+from a mech size weapon hit could destroy a mech, we              against MobDefCom, the Colonial Development Solutions
+recommend treating them as personal-scale vehicles and            unit has a Difficulty of 10+ (plus appropriate range
+using the combat rules for such. This gave players greater        modifier) to hit and a -4 modifier to damage.
+time to operate their mechs but had the downside of
+making combat go considerably longer. See 3) for a                6) Ship shares can be applied to mechs the same way as
+shortcut.                                                         any ship. Because of the reduced number of players per
+                                                                  mech when compared to ships, we recommend that each
+3) When every point of damage were calculated out after           ship share reduces a mech's cost by 2%.
+multiplying by 50 and then rolled on the Vehicle Damage
+and Location Tables in the Combat Section, the game               We had fun making these mechs for you. We hope
+became bogged down. A quick solution used during play:            you have even more fun playing with them.
+the first fifty points of damage are handled as per normal.
+This translates to 2x Triple Hits, 2x Double Hits and one
+
+                                                              30
+
+
+Author: Dale C. McCoy, Jr.                                                    Some artwork copyright Art of War Games, used with
+                                                                              permission.
+Art: Joe Calkins, Butch Mapa, Sade, Shaman's Stockart,
+Skortched Urf' Studios                                                        Some artwork copyright Octavirate Entertainment, used
+                                                                              with permission.
+
+OPEN GAME LICENSE Version 1.0a                                                NOTICE of any Open Game Content You are copying, modifying or dis-
+                                                                              tributing, and You must add the title, the copyright date, and the copyright
+The following text is the property of Wizards of the Coast, Inc. and is       holder's name to the COPYRIGHT NOTICE of any original Open Game
+Copyright 2000 Wizards of the Coast, Inc (`Wizards'). All Rights Re-          Content you Distribute.
+served.
+                                                                              7. Use of Product Identity: You agree not to Use any Product Identity,
+1. Definitions: (a)'Contributors' means the copyright and/or trademark        including as an indication as to compatibility, except as expressly li-
+owners who have contributed Open Game Content; (b)'Derivative Mate-           censed in another, independent Agreement with the owner of each ele-
+rial' means copyrighted material including derivative works and transla-      ment of that Product Identity. You agree not to indicate compatibility or
+tions (including into other computer languages), potation, modification,      co-adaptability with any Trademark or Registered Trademark in conjunc-
+correction, addition, extension, upgrade, improvement, compilation,           tion with a work containing Open Game Content except as expressly
+abridgment or other form in which an existing work may be recast, trans-      licensed in another, independent Agreement with the owner of such
+formed or adapted; (c) `Distribute' means to reproduce, license, rent,        Trademark or Registered Trademark. The use of any Product Identity in
+lease, sell, broadcast, publicly display, transmit or otherwise distribute;   Open Game Content does not constitute a challenge to the ownership of
+(d)'Open Game Content' means the game mechanic and includes the               that Product Identity. The owner of any Product Identity used in Open
+methods, procedures, processes and routines to the extent such content        Game Content shall retain all rights, title and interest in and to that Prod-
+does not embody the Product Identity and is an enhancement over the           uct Identity.
+prior art and any additional content clearly identified as Open Game Con-
+tent by the Contributor, and means any work covered by this License,          8. Identification: If you distribute Open Game Content You must clearly
+including translations and derivative works under copyright law, but spe-     indicate which portions of the work that you are distributing are Open
+cifically excludes Product Identity. (e) `Product Identity' means product     Game Content.
+and product line names, logos and identifying marks including trade
+dress; artifacts; creatures characters; stories, storylines, plots, thematic  9. Updating the License: Wizards or its designated Agents may publish
+elements, dialogue, incidents, language, artwork, symbols, designs, de-       updated versions of this License. You may use any authorised version of
+pictions, likenesses, formats, poses, concepts, themes and graphic, pho-      this License to copy, modify and distribute any Open Game Content origi-
+tographic and other visual or audio representations; names and descrip-       nally distributed under any version of this License.
+tions of characters, spells, enchantments, personalities, teams, personas,
+likenesses and special abilities; places, locations, environments, crea-      10. Copy of this License: You MUST include a copy of this License with
+tures, equipment, magical or supernatural abilities or effects, logos, sym-   every copy of the Open Game Content You Distribute.
+bols, or graphic designs; and any other trademark or registered trade-
+mark clearly identified as Product identity by the owner of the Product       11. Use of Contributor Credits: You may not market or advertise the Open
+Identity, and which specifically excludes the Open Game Content; (f)          Game Content using the name of any Contributor unless You have writ-
+`Trademark' means the logos, names, mark, sign, motto, designs that are       ten permission from the Contributor to do so.
+used by a Contributor to identify itself or its products or the associated
+products contributed to the Open Game License by the Contributor (g)          12. Inability to Comply: If it is impossible for You to comply with any of the
+`Use', `Used' or `Using' means to use, Distribute, copy, edit, format, mod-   terms of this License with respect to some or all of the Open Game Con-
+ify, translate and otherwise create Derivative Material of Open Game          tent due to statute, judicial order, or governmental regulation then You
+Content. (h) `You' or `Your' means the licensee in terms of this agree-       may not Use any Open Game Material so affected.
+ment.
+                                                                              13. Termination: This License will terminate automatically if You fail to
+2. The License: This License applies to any Open Game Content that            comply with all terms herein and fail to cure such breach within 30 days of
+contains a notice indicating that the Open Game Content may only be           becoming aware of the breach. All sublicenses shall survive the termina-
+Used under and in terms of this License. You must affix such a notice to      tion of this License.
+any Open Game Content that you Use. No terms may be added to or
+subtracted from this License except as described by the License itself. No    14. Reformation: If any provision of this License is held to be unenforce-
+other terms or conditions may be applied to any Open Game Content             able, such provision shall be reformed only to the extent necessary to
+distributed using this License.                                               make it enforceable.
+
+3. Offer and Acceptance: By Using the Open Game Content You indicate          15. COPYRIGHT NOTICE
+Your acceptance of the terms of this License.
+                                                                              Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+4. Grant and Consideration: In consideration for agreeing to use this Li-
+cense, the Contributors grant You a perpetual, worldwide, royalty-free,       Traveller System Reference Document Copyright � 2008, Mongoose
+non-exclusive license with the exact terms of this License to Use, the        Publishing.
+Open Game Content.
+                                                                              Mercenary System Reference Document Copyright � 2008, Mongoose
+5.Representation of Authority to Contribute: If You are contributing origi-   Publishing.
+nal material as Open Game Content, You represent that Your Contribu-
+tions are Your original creation and/or You have sufficient rights to grant   High Guard System Reference Document Copyright � 2008,
+the rights conveyed by this License.                                          Mongoose Publishing.
+
+6.Notice of License Copyright: You must update the COPYRIGHT NO-              Mech Tech `n' bot: Mech Squadrons Copyright 2010 Jon Brazer
+TICE portion of this License to include the exact text of the COPYRIGHT       Enterprises.
+
+                                                                              Traveller is � 2008 Mongoose Publishing. Traveller and related logos,
+                                                                              character, names, and distinctive likenesses thereof are trademarks of
+                                                                              Far Future Enterprises unless otherwise noted. All Rights Reserved.
+                                                                              Mongoose Publishing Ltd Authorized User.
+
+Designation of Open Content: All Careers, Mech Stats, Mass Combat Stats, Weapon Stats, and Skills.
+Designation of Product Identity: All art, trade dress, names and descriptions of real or fictional organizations, and designers notes.
+
+"Traveller" and the Traveller logo are Trademarks owned by Far Future Enterprises, Inc. and are used according to the terms of the
+Traveller Logo Licence version 1.0c. A copy of this licence can be obtained from Mongoose Publishing. The mention or reference to
+any company or product in these pages is not a challenge to the trademark or copyright concerned.
+
+                                                                               32

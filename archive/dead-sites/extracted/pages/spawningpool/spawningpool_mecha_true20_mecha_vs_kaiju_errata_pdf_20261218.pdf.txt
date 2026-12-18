@@ -1,0 +1,811 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Mecha%20vs%20Kaiju%20%28true20%29/True20%20Mecha%20vs%20Kaiju%20Errata.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_true20_mecha_vs_kaiju_errata_pdf_20261218.pdf
+TITLE: True20 Mecha vs Kaiju Errata.pdf
+
+When I first heard about the True20 setting search contest I     errata will serve as a bridge between the setting introduction
+was in the initial design stages of a Mutants and Masterminds      and the Mecha vs. Kaiju core rulebook.
+supplement that I hoped would capture all I loved about
+Japanese pop culture. My working title for it was "Mecha vs.         The core book is the hero's handbook for the MvK campaign,
+Kaiju," but that was only a place holder until I figured out       featuring alternate character design rules and a complete
+something cool to call it. It was my good friend and editor        timeline of the M.A.F.'s activities. The hero section will highlight
+Mike Todd who told me that MvK was the perfect name for the        the shape and function of the Mecha Assault Force, and detail
+product: it was short, it explained exactly what the product was,  its Mecha, as well as the Mecha Design Ruleset--a complete
+and it had a cool acronym. So everyone give thanks for Mike;       ground up rebuild of the original design rules, streamlined and
+otherwise the product you're now holding would probably have       revamped to allow the ultimate level of customization to fit any
+been called "CyberWar" or something equally lame.                  campaign. The mecha design rules use Construction Points for
+                                                                   all phases of mecha construction. The narrator decides how
+  The guy that first noticed the setting search contest was        many points to allot, and then players build their mecha from
+Jeremy Forbing. When he saw it the three of us plus another line   the inside out. Design elements include Superstructure, piloting
+developer, Jim Mason, put our heads together and ran some          systems, power sources, weapons, defenses, and a host of extras
+ideas for settings. All the ideas we came up with were good, but   allowing you to pimp your mecha as you please! As you increase
+all would take time to develop. Jim had some great space-opera     in levels, you gain more construction points and your mecha
+ideas you will probably see in the future, and Jeremy came up      grows with you!
+with some very cool wrinkles on a fantasy campaign setting that
+you will also probably see coming out one day. But out of all of     The monster section is written in the form of message group
+these MvK was the only one that was already in the works, so       entries by kaiju super-fans, or "otaku," who know everything
+mine was the one we went with.                                     there is to know about their subject. This section highlights the
+                                                                   four most important kaiju in the MvK universe, including the
+  It was still a task getting everything together. The background  original monster, Kaibutsu. It also features kaiju creation rules
+material I had for the supplement was already much longer          fully combatable with the new True20 Beastiary.
+than the 15,000 word limit imposed by Green Ronin, and I had
+to include rules for character design and mecha operations. A        The narrator's guide section features an in depth "secret
+daunting task, to be sure.                                         history" of the MvK world, exposing the dark origins of the
+                                                                   kaiju that invade Japan, and an insider's look at the monstrous
+  I owe the success of MvK to my good friends, Mike, Jeremy,       conspiracy that threatens to destroy the island nation! There's
+and Jim, who helped cull the herd of ideas and prose down to       even an expanded introductory adventure that offers heroes
+its essence. But as with any rush job there were some holes that   and narrators an easy way into Mecha vs. Kaiju.
+needed to be filled. Consider the Mecha vs. Kaiju setting found
+in the True20 Core Rulebook as a teaser; a brief introduction to     The Mecha vs. Kaiju Core Rulebook includes everything heroes
+a world of action, adventure and good old-fashioned thrills! This
+                                                                   and narrators need to bring the MvK world to life.
+
+ERRATA
+
+
+   HERO CREATION                                                   say, it might be hard for others to take you seri-
+                                                                   ously.
+   Character Archetype
+   Before choosing a nature, choose one of the archetypes            Yet your friendly and lovable personality en-
+   below. "Mecha vs. Kaiju" mimics anime, manga, and               dears you to everyone you meet. Maybe they
+   sentai genres in which characters fall into clearly             don't respect you, but they sure do like you. And
+   defined Archetypes, each with their own unique                  almost everyone underestimates you, allowing
+   methods and goals. Archetype is used here to                    you to do and say things that others would never
+   personify the way a character acts and interacts with           get away with.
+   the world. More than just a duty or job, a character's
+   Archetype expresses who they truly are as a person.               Example Virtues: Clownish, Innocent, Kind
+                                                                   Hearted, Misjudged
+     Each archetype has a particular nature made up of
+   positive and negative aspects, with particular Virtues            Example Vices: Clumsy, Gullible, Oafish, Rude
+   and Vices associated with them. After choosing an
+   archetype, choose an appropriate virtue and vice.           � Burriko - Cute Girl: Most people think you are
+   Note that some virtues and vices detail how others              the sweetest thing, but you don't think about
+   act towards the character, rather than how the char-            this much, since you don't think about yourself
+   acter acts.                                                     much. Others are important, especially their
+                                                                   emotional well-being. If someone is feeling
+     Like playing to your virtue and vice, playing to your         down you are always there with a ready smile
+   Archetype is another way to restore spent Convic-               and a sympathetic shoulder to cry on.
+   tion. Anime and Manga have many more archetypes                   But living for others can be a hollow, empty
+   than those presented here, and you may create a new             existence. Behind the smile and the cute face,
+   archetype with narrator permission. Different virtues           is there anything else? At the end of the day are
+   and vices may also be taken with narrator approval,             you giving, or are others just taking?
+   provided they can be associated with your archetype.              Example Virtues: Charming, Helpful, Optimis-
+   Though these archetypes are written with a particu-             tic, Reliable
+   lar gender in mind, they can apply to either males or             Example Vices: Dainty, Na�ve, Panicky, Vapid
+   females.
+                                                               � Dasai - Quiet/Creepy Girl: There's always one,
+    � Ama - Bad Girl: The only important thing in the              isn't there. Alone, even in a crowded room, you
+        world is you. Others are there to make your life           sit and examine the houseplants, or an interest-
+        easier. Using them is what you live for, and mak-          ing bug on the ground. Few people want to get
+        ing their lives more difficult the greatest satisfac-      close to you, and fewer still know how.
+        tion there is.                                               But there are wonders inside you, if only some-
+          But no one is an island, and sooner or later you         one could break down the walls. You've been
+        will find you need another. After all the wicked           hurt so many times, how can you learn to trust?
+        tricks and put downs how can you face those you            After being alone for so long, how can you learn
+        have wronged? Will you have the strength to ask            to be part of the group?
+        for help?                                                    Example Virtues: Cautious, Demure, Humble,
+          Example Virtues: Calculating, Clever, Roguish,           Thoughtful
+        Sly                                                          Example Vices: Anachronistic, Backward, Fear-
+          Example Vices: Crafty, Deceitful, Manipulative,          ful, Loner
+        Scheming
+                                                               � Honcho - Big Guy: There is no one bigger, louder,
+    � Baka - Fool: If there is a banana peel to be                 or tougher than you. You always stand out, which
+        slipped on, an ottoman to be tripped over, or a            makes you the most outgoing and gregarious of
+        house of cards to be toppled, you are the one              anyone else in a group. Your good-natured per-
+        that will make it happen. People laugh at you,             sonality often makes you the life of the party.
+        not with you. If you have something serious to               But it can be lonely at the top. Those that want
+                                                                   to have a good time with you at the party usually
+
+2  MECHA VS. KAIJU
+
+
+    go home with someone else. Many enjoy your                    you always have the respect and admiration of
+    company, but few confide in you. And sometimes                others.
+    you don't know whether to weep or scream.
+                                                                    But it can get cold in the shadows. You can
+      Example Virtues: Gregarious, Resilient, Tena-               grow weak living off reflected light. And many
+    cious, Unyielding                                             refuse to listen to a "sidekick".
+
+      Example Vices: Callous, Dense, Inflexible, De-                Example Virtues: Dependable, Loyal, Truthful,
+    structive                                                     Upright
+
+� Otemba - Tough Girl: They all think you're weak.                  Example Vices: Ignored, Inferior, Jealous,
+    A girl can't box; a girl can't play soccer; a girl can't      Weak
+    pitch a fastball. But you prove them wrong time
+    and time again. You are strong enough to do               � Yusha - Hero: You are the first one to volunteer
+    anything a boy can do, tough enough to take any               when there is danger, and the last one to leave.
+    punishment they can dish out, and hard enough                 You will never leave an innocent in harms
+    to rebuff any attempt at closeness or affection.              way, even at the risk of your own life. And you
+      But can you shake the fear that others will only            will never leave a teammate behind on the
+    hurt you in the end? Is self-destruction your only            battlefield, even if it means you may fall.
+    goal? Can you ever learn to measure yourself                    Of course being right much of the time often
+    against yourself alone, or will you always need               makes you think you're right all of the time. Your
+    others?                                                       bravery can sometimes border on foolhardiness.
+      Example Virtues: Determined, Fierce, Head-                  Or are your heroics just a sham to cover up a dark
+    strong, Resolute                                              secret?
+      Example Vices: Desperate, Short Fuse, Stub-                   Example Virtues: Decisive, Fearless, Shielding,
+    born, Uncompromising                                          Tolerant
+                                                                    Example Vices: Compromising, Hasty, Over-
+� Raiburu - Rebel/Rival: You are the antithesis                   protective, Single-Minded
+    of the hero. Actually you are the antithesis of
+    everyone. If there is consensus, you are the one
+    voice in opposition. If there is authority, you are
+    the one that constantly questions it. If there is
+    one person in a group most powerful/ rich/ good
+    looking/ popular, you instantly and instinctively
+    set yourself in opposition to that person.
+      But maybe you see more than others. Perhaps
+    you just realize the truth that the rest miss. Stay-
+    ing out of the herd can keep you on top of things.
+    And you can bet that the day you actually agree
+    with someone else's opinion, people will go
+    along with it.
+      Example Virtues: Guarded, Independent,
+    Lone-Wolf, Self-Reliant
+      Example Vices: Aloof, Insubordinate, Outcast,
+    Rash
+
+� Shinyu - Best Friend: Whether male or female,
+    you are the Hero's foundation, the rock upon
+    which they depend. Because the Hero trusts you
+    implicitly, others in the group will trust you as
+    well. You might not always get the guy/girl, but
+
+MECHA VS. KAIJU                                                                                                       3
+
+
+   MECHA
+
+   These are updated versions of the three mecha
+   featured in the introductory adventure.
+
+4  MECHA VS. KAIJU
+
+
+Tetsujin Sekkou
+
+MECHA STRENGTH   Body Size: Huge
+                 Frame: Light
+  +12            Construction Points: 81
+
+MECHA DEXTERITY  MODIFIER             PILOT DEXTERITY
+
+         +        +2         +
+
+ DEFENSE TOTAL     BASE                PILOT DEFENSE   SHIELD BONUS
+
+        +         -2         +                         + +4
+
+TOUGHNESS SAVE     BASE          ARMOR MODIFIER        BONUS TOUGHNESS
+
+ +20 +           +14         + +6 + -
+
+SPEED            BASE SPEED      ARMOR MODIFIER        BONUS SPEED
+
+50'             + 50' + -10' + +10'
+
+MECHA PILOTING SYSTEM                  MECHANICAL       PILOTING BONUS +0                  CP COST
+
+                                                                                             2
+
+PILOT PRIMARY ATTRIBUTE                DEXTERITY
+
+   POWER SOURCE              CONVENTIONAL - LOW CHARGE       ENERGY SAVE +5                9
+
+WEAPONS                                FUEL CELL
+
+JOUBATAI GAZER EMITTER        DAMAGE   CRITICAL               DESCRIPTOR      RANGE
+  RAKURAI SHOCK ROD
+                               +14     20/+3           BALLISTIC ENERGY       140'         7
+  ARMOR                      +6 (+18)  20/+3                ELECTRICITY
+                                                                              MELEE        4
+KOUTETSU LIGHT ARMOR
+                             TOUGHNESS MAX. DODGE BONUS ARMOR CHECK PENALTY MOVE. PENALTY
+  SHIELD
+                             +6             +8               -2           -25%             6
+    SHI-RUDO SHIELD
+                             DEFENSE BONUS              SHIELD TRAITS
+ADDITIONAL EQUIPMENT
+                                 +8                    ARMOR CHECK PENALTY 1               6
+
+Moderu Ni Sensor System (+2 Notice, Analysis +3, Radar 1 mile)                             9
+
+Jump Jets (+8 to Jump checks, halves Armor Check Penalty for Jump Checks )                 3
+
+Usagi Speed Boost (+10' Speed)                                                             2
+
+Comm System                                                                                1
+
+                                       MECHA VS. KAIJU                                              5
+
+
+   Tetsujin Uruwashi
+
+   MECHA STRENGTH   Body Size: Huge
+                    Frame: Light
+     +12            Construction Points: 111
+
+   MECHA DEXTERITY  MODIFIER             PILOT DEXTERITY
+
+            +        -2         +
+
+    DEFENSE TOTAL     BASE               PILOT DEFENSE    SHIELD BONUS
+
+           +         -2         +                         + +6
+
+   TOUGHNESS SAVE     BASE              ARMOR MODIFIER    BONUS TOUGHNESS
+
+    +24 +           +14         + +10 + -
+
+   SPEED            BASE SPEED          ARMOR MODIFIER    BONUS SPEED
+
+   25'             + 50' + -25' + -
+
+   MECHA PILOTING SYSTEM                MECHANICAL         PILOTING BONUS +0                  CP COST
+
+                                                                                                2
+
+   PILOT PRIMARY ATTRIBUTE               DEXTERITY
+
+      POWER SOURCE              CONVENTIONAL - LOW CHARGE       ENERGY SAVE +5                9
+
+   WEAPONS                               FUEL CELL
+
+    KOMETTO AUTOGAZER           DAMAGE   CRITICAL          DESCRIPTOR            RANGE
+   CHIRI ROCKET LAUNCHER
+                                +16      20/+3 BALLISTIC ENERGY, AUTOFIRE        160'         17
+    ARMOR
+                                +20      20/+3            PIERCING, AMMO 2       200'         18
+   ODOSHI MEDIUM ARMOR
+                                TOUGHNESS MAX. DODGE BONUS ARMOR CHECK PENALTY MOVE. PENALTY
+     SHIELD
+                                +10            +6               -4          -55%              10
+       BOUHEKI SHIELD
+                                DEFENSE BONUS              SHIELD TRAITS
+   ADDITIONAL EQUIPMENT
+                                     +6                   ARMOR CHECK PENALTY 3               15
+
+   Moderu Ni Sensor System (+2 Notice, Analysis +3, Radar 1 mile)                             9
+
+   Jetpack (Flight speed 100', Maneuverability Poor)                                          10
+
+   Comm System                                                                                1
+
+6                                        MECHA VS. KAIJU
+
+
+Senyojin (power armor)
+
+MECHA STRENGTH   Body Size: Large
+                 Frame: Light
+  +12            Construction Points: 41
+
+MECHA DEXTERITY  MODIFIER             PILOT DEXTERITY
+
+         +        -1         +
+
+TOUGHNESS SAVE       BASE            ARMOR MODIFIER    BONUS TOUGHNESS
+
+ +10 +            +10        + +0 + +0
+
+       SPEED     BASE SPEED          ARMOR MODIFIER    BONUS SPEED
+
+  40' +           40'        + +0 +                       -
+
+MECHA PILOTING SYSTEM                MECHANICAL         PILOTING BONUS +0          CP COST
+
+PILOT PRIMARY ATTRIBUTE              DEXTERITY                                       2
+
+    POWER SOURCE             CONVENTIONAL - LOW CHARGE  ENERGY SAVE           +5     9
+                                           FUEL CELL
+ WEAPONS                                                                    RANGE    9
+                             DAMAGE  CRITICAL                 DESCRIPTOR
+KORONA MICROWAVE GUN                                                        100'     6
+                              +10    20/+3             BALLISTIC ENERGY              3
+                                                                                     1
+ADDITIONAL EQUIPMENT
+
+Moderu Ich Sensor System (+2 Notice, Analysis, Radar 1 mile)
+Jump Jets (+8 to Jump checks, halves Armor Check Penalty for Jump Checks )
+Comm System
+
+                                     MECHA VS. KAIJU                                        7
+
+
+KAIJU
+
+These are updated versions of the three kaiju detailed
+in the True20 setting, with details on the feats and
+traits present. Note that this is only a small sampling
+of the traits that will be available in the full version of
+MvK.
+
+8  MECHA VS. KAIJU
+
+
+Roc-ku (Flying Kaiju)
+
+Type: 4th Level Kaiju
+Size: Huge
+Speed: fly 120 ft. (clumsy)
+Abilities: Str +13, Dex +3, Con +6, Int -2, Wis +0
+Skills: Notice: 7 (+7)
+Feats: All-Out Attack, Move-by Action, Snatch, Supersonic
+Traits: Darkvision 120 ft.; Frightful Presence (DC 12); Trample; Savage Grace; Ka-Ze; Powerful Charge
+Combat: Melee Attack +15 (-2 size, +4 base, +13 Str), Ranged Attack +5 (-2 size, +4 base, +3 Dex), Damage +19
+
+    (claws), Defense Dodge/Parry +5/+15 (+4 base, +3 Dex/+13 Str, -2 size), Initiative +3
+Saving Throws: Toughness +14 (+8 size, +6 Con), Fortitude +10 (+4 base, +6 Con), Reflex +4 (+1 base, +3 Dex),
+
+    Will +1 (+1 base)
+Description: The Roc-ku is a giant bird named for the beast of mythology. It has deep black plumage and
+
+    a massive wingspan. Its urge to breed is just as big, and it will often tear apart buildings to build a nest,
+    which it guards ferociously.
+
+MECHA VS. KAIJU  9
+
+
+Yamazura (Gargantua Kaiju)
+
+Type: 8th Level Kaiju
+Size: Gargantuan
+Speed: Climb 50 ft.
+Abilities: Str +17, Dex +4, Con +9, Int -4, Wis +2, Cha -3
+Skills: Climb +10 (+27), Notice: 13 (+15)
+Feats: Accurate Attack, Attack Focus (slam), Double Strike, Improved Grab, Improved Natural Attack, Improved
+
+    Pin, Rage
+Traits: Darkvision 120', Frightful Presence (DC 16), Trample, Savage Grace, Fast Healing, Movement (climb),
+
+    Rake, Regeneration
+Combat: Melee Attack +21 (-4 size, +8 base, +17 Str) (+22 with slam), Ranged Attack +8 (-4 size, +8 base, +4
+
+    Dex), Damage +25 (slam), Defense Dodge/Parry +8/+21 (-4 size, +8 base, +4 Dex/+17 Str), Initiative +4
+Saving Throws: Toughness +21 (+12 size, +9 Con), Fortitude +15 (+6 base, +9 Con), Reflex +6 (+2 base, +4
+
+    Dex), Will +4 (+2 base, +2 Wis)
+Description: Yamazura is a savage, barely contained engine of destruction with purely animal intelligence.
+
+    Derived from primate DNA, Yamazura resembles a mammoth ape, and is capable of moving as one in
+    pursuit of its prey.
+
+10  MECHA VS. KAIJU
+
+
+Tenteisaurus (Colossal Kaiju)
+
+Level: 12th level kaiju
+Size: Colossal
+Speed: 60 ft./Swim 100 ft.
+Abilities: Str +23, Dex +0, Con +13, Int -2, Wis +2, Cha +0
+Skills: Notice +10 (+12), Survival +7 (+9)
+Feats: Awesome Blow, Double Strike, Improved Movement: Swim 2, Improved Natural Attack (Bite)
+Traits: Darkvision 120', Frightful Presence (DC 18), Trample, Savage Grace, Amphibious, Engulf,
+
+    Paralysis (creatures & machines), Ranged Attack (Acid Cone), Water Shaping, Swallow Whole, Tentacle,
+    Tremorsense
+Combat: Melee Attack +27 (-8 size, +12 base, +23 Str), Ranged Attack +4, (-8 size, +12 base), Damage +35
+    (claws), +37 (tentacle bite), Defense Dodge/Parry +4/+27 (-8 size, +12 base. +0 Dex/+23 Str), Initiative +0
+Saving Throws: Toughness +29 (+16 size, +13 Con), Fortitude +23 (+10 base, +13 Con), Reflex +4 (+4 base),
+    Will +6 (+4 base, +2 Wis)
+Description: Rumored to be a crossbreed between kaiju and dinosaur DNA, Tenteisaurus is a terror both
+    on land and in the sea. Its long neck acts as a tentacle, allowing it to bite anything within range without
+    breaking its stride. The head seems inconsequential to Tenteisaurus, as there are documented cases of the
+    beast being decapitated and still fighting on.
+
+MECHA VS. KAIJU  11
+
+
+FEATS                                                      The creature can drop a creature it has snatched as a
+                                                           free action or use a standard action to fling it aside.
+Awesome Blow (General)                                     A flung creature travels up to 30 feet, and takes +2
+Prerequisites: Str +7, size Large or larger.               damage per 10 feet traveled. If the creature flings a
+                                                           snatched opponent while flying, the opponent takes
+  As a standard action, the creature may choose            this amount or the appropriate falling damage,
+to subtract 4 from its melee attack roll and deliver       whichever is greater.
+an awesome blow. If the creature hits a corporeal
+opponent smaller than itself with an awesome               Supersonic
+blow, its opponent must succeed on a Reflex save           Prerequisite: Movement Trait
+(Difficulty 10 + 1/2 the creature's level + its Strength)
+or be knocked 10 feet in a direction of the attacking        The kaiju can achieve incredible movement speeds,
+creature's choice and fall prone. The attacking            either in land, sea or air. Its maximum movement
+creature can only push the opponent in a straight line,    speed is equal to 500 miles per hour multiplied by its
+and the opponent can't move closer to the attacking        level. For example a 4th level flying kaiju can travel
+creature than the square it started in. If an obstacle     2000 mph, or nearly Mach 2. The kaiju must spend
+prevents the completion of the opponent's move, the        one round moving all-out before going to supersonic
+opponent and the obstacle each take +2 damage,             speed.
+and the opponent stops in the space adjacent to the
+obstacle.                                                  TRAITS
+
+Double Strike (General)                                    Amphibious
+Prerequisites: Two or more natural weapons.                  An amphibious creature is naturally aquatic but can
+
+  The creature gains the benefits of Two-Weapon            also survive indefinitely on land. It can breathe both
+Fighting with its natural weapons (see the description     air and water without difficulty. Note that this is not
+of Two-Weapon Fighting in Chapter Six of the True20        necessary for kaiju that must cross vast oceans, as
+Adventure Roleplaying book).                               their great Strength and Constitution makes crossing
+                                                           an ocean as easy for them as crossing a swimming
+Improved Movement (General)                                pool is for humans.
+Prerequisite: Movement Trait
+                                                           Damage Reduction
+  The kaiju improves the speed of one of its movement        The kaiju receives a bonus to its Toughness saving
+modes by +20 ft. This cannot be used to improve the
+kaiju's normal speed.                                      throws against most attacks. The creature takes
+                                                           normal damage from powers and supernatural
+Improved Natural Attack                                    special abilities. Every kaiju has one type of attack in
+  Choose one of the kaiju's natural attacks. The kaiju     addition to this that negates the ability. A supernatural
+                                                           weapon automatically negates any damage reduction
+deals +2 damage when using this attack. This feat          negated by a mundane weapon type. For example,
+may be taken multiple times. Each time, it applies to      huge kaiju have damage reduction +5. During
+a new attack.                                              kaiju creation one damage type would be chosen
+                                                           to negate the damage resistance, bludgeoning as
+Snatch (General)                                           an example. The kaiju's damage reduction would
+Prerequisite: Size Huge or larger.                         be listed as +5/bludgeoning. This means they get a
+                                                           +5 bonus to their Toughness saves, unless hit by a
+  The creature can choose to start a grapple when it       bludgeoning weapon. They also lose their +5 bonus
+hits with a claw or bite attack, as though it had the      if hit by a supernatural weapon or power.
+Improved Grab feat. If the creature gets a hold on
+a creature three or more sizes smaller, it squeezes          For purposes of harming other creatures with
+each round for automatic bite or claw damage. A            damage reduction, a creature's natural weapons count
+snatched opponent held in the creature's mouth is          as the type that ignores its own damage reduction.
+not allowed a Reflex save against the creature's breath    For example, a kaiju with damage reduction +10/fire
+weapon, if it has one.
+
+12  MECHA VS. KAIJU
+
+
+can bypass the damage reduction of other creatures        Wisdom). An opponent that succeeds on the saving
+that are vulnerable to fire. The kaiju's natural weapons  throw is immune to that same creature's frightful
+do not count as supernatural for these purposes.          presence for 24 hours. Frightful presence is a mind-
+                                                          influencing effect.
+Darkvision
+  All kaiju can see in total darkness, out to 120 ft.     Ka-ze
+                                                          Prerequisite: Ranged Attack (Wind) or Movement
+range. Darkvision is black-and-white only, but is         (Fly)
+otherwise like normal sight. This ability will not
+penetrate supernatural darkness, nor attacks                The kaiju can direct the wind it generates into a
+specifically designed to blind the kaiju.                 distracting, even devastating, area attack. The ka-ze
+                                                          extends in a cone, determined by the kaiju's size:
+Engulf                                                    Huge 40', Gargantuan 80', Colossal 120'. At this range
+  The kaiju can attempt to engulf an opponent as a        the cone is as wide as it is long. The range of the ka-ze
+                                                          effect cannot be reduced.
+standard action simply by walking straight towards
+it. It can usually only attempt to engulf creatures at      The affect of the ka-ze is determined by the kaiju's
+least one size category smaller than itself. It cannot    size: Huge kaiju produce Severe Winds, Gargantuan
+make any other attacks during a round in which it         produce Windstorms, Colossal produce Hurricane-
+engulfs. Targets being engulfed must succeed on a         force Winds (see the description for the Weather
+Reflex save or be engulfed; on a success, they are        Shaping power in Chapter Four of the True20
+pushed back or aside (opponent's choice) as the kaiju     Adventure Roleplaying book).
+moves forward. Engulfed creatures are considered to
+be grappled and trapped within the creature's body.       Movement
+                                                            Kaiju may have modes of movement other
+  This trait may be taken a second time. In this case
+the engulfed creature is subject to an additional         than walking and running. These are natural, not
+attack. They must succeed at a Strength save or take      supernatural. This trait adds an additional movement
+damage from the kaiju's digestive juices.                 mode at the kaiju's base movement. By reducing
+                                                          normal land movement to zero (0) ft. the new
+Fast Healing                                              movement mode increases to three times the kaiju's
+  The creature makes recovery checks at the               base movement. For example a Huge flying kaiju
+                                                          would have both a walking and flying movement of
+exceptional rate of once a minute (10 rounds). Fast       40 ft. Alternately, it could have a walking movement
+healing stops working when a creature is dead.            of zero ft. and a flying movement of 120 ft.
+Except for its speed, fast healing works just like
+natural healing, and doesn't provide any benefit            This trait may be taken more than once. Each time it
+against attacks that don't deal damage. It also doesn't   adds an additional movement mode.
+allow a creature to regrow or reattach severed body
+parts.                                                    Climb
+                                                            A creature with a climb speed has a +10 racial
+Frightful Presence
+  This special quality makes a creature's very presence   bonus on all Climb checks. The creature must succeed
+                                                          on a Climb check to climb any wall or slope with a
+unsettling. It takes effect automatically when the        Difficulty of more than 0, but it always can choose to
+creature performs some sort of dramatic action            take 10 even if rushed or threatened while climbing.
+(such as charging, attacking, or snarling). Opponents     The creature climbs at its normal movement rate. If it
+within range who witness the action may become            chooses an accelerated climb it moves at double its
+frightened or shaken. The range is 150 ft. and the        base land speed and makes a single Climb check at
+duration is a number of rounds equal to 15 plus the       a -5 penalty. Creatures cannot run while climbing. A
+kaiju's charisma. This ability affects only opponents     creature retains its Dexterity bonus to defense (if any)
+lower in level than the creature. An affected opponent    while climbing, and opponents get no special bonus
+can resist the effects with a successful Will save        on their attacks against a climbing creature.
+(Difficulty 10 + 1/2 creature's level + creature's
+                                                            This trait may be taken a second time. In this case
+
+MECHA VS. KAIJU                                           13
+
+
+the kaiju can move normally while climbing and does        Powerful Charge
+not need to make a climbing check except under the           When a kaiju with this special attack makes a
+most extreme circumstances, at narrator's discretion.
+Fly                                                        charge, its attack deals +3 extra damage.
+
+  A kaiju with a fly speed can move through the air at     Rake
+its normal movement if carrying no more than a light         A creature with this special attack gains an extra
+load. (Note that medium armor does not necessarily
+constitute a medium load.) All fly speeds include a        natural attack when it grapples its foe. Normally,
+parenthetical note indicating maneuverability. Kaiju       a creature can attack with only one of its natural
+start at Clumsy movement. This trait may be taken          weapons while grappling, but a creature with the
+multiple time. Each time the maneuverability rating        rake ability gains an additional rake attack it can
+increases.                                                 use only against a grappled foe. Rake attacks use
+                                                           the creature's natural attack bonus to hit, and add
+  A kaiju that flies can make dive attacks. A dive attack  only half the creature's Strength to its base damage.
+works just like a charge, but the diving creature must     Rake attacks are not subject to the usual -4 penalty
+move a minimum of 30 feet and descend at least 10          for attacking with a natural weapon in a grapple.
+feet. It can make only claw or talon attacks, but these    A creature with the rake ability must begin its turn
+deal double damage. A kaiju can move all-out while         grappling to use its rake--it can't begin a grapple
+flying, provided it flies in a straight line.              and rake in the same turn.
+
+Swim                                                       Ranged Attack
+  A kaiju with a swim speed can move through water           The kaiju fires a blast of destructive force at its
+
+at its swim speed without making Swim checks. It           enemies. Choose one elemental effect for this
+has a +8 bonus on any Swim check to perform some           attack: acid, cold, earth, energy, fire, water, or wind.
+special action or avoid a hazard. The kaiju can always     Alternately the ranged attack can be used as a
+choose to take 10 on a Swim check, even if distracted      delivery system for another attack. There are two
+or endangered. The kaiju can move all-out while            kinds of ranged attacks, cones and rays.
+swimming, provided it swims in a straight line.
+                                                             Cone: A cone extends from the kaiju outwards in
+Paralysis                                                  an ever-expanding area. At it's maximum range the
+  This special attack renders either creatures or          cone is as wide as it is long. This range is determined
+                                                           by the kaiju's size: Huge 40', Gargantuan 80', Colossal
+machines immobile. Paralyzed creatures cannot              120'. A cone's range cannot be reduced. Cone attacks
+move, speak or take any physical actions. The attack       allow a Reflex save for half damage (Difficulty 10 +
+causes a natural paralytic state, causing the affected     1/2 creature's level + kaiju's Constitution). A kaiju is
+creature to fall prone and drop all held items.            immune to its own breath weapon unless otherwise
+Machines are rooted to the spot, frozen as if petrified.   noted.
+A paralyzed creature is helpless, while a paralyzed
+machine can be attacked like an immobile object feat         Ray: A ray is a 10 ft. wide bolt of power. Anything
+(see the description for Attacking Objects in Chapter      within the area touched by the ray can be hit.
+Six of the True20 Adventure Roleplaying book).             Hitting with a ray attack requires a successful ranged
+                                                           attack roll, ignoring any defense bonus granted
+  Creature Paralysis works on the body, and the            by a shield. Ray attacks have a maximum range
+character can usually resist it with a Fortitude saving    of 20 ft. times the level of the kaiju, with no range
+throw. Machine Paralysis works on the toughness of         increment. Rather than standard damage, a ray may
+a vehicle or the Power rating of a mecha. A paralysis      be used to deliver one of a kaiju's special attacks.
+effect does not allow a new save each round. A
+winged creature flying in the air at the time that it is   Regeneration
+paralyzed cannot flap its wings and falls. A swimmer       Prerequisite: Fast Healing
+can't swim and may drown. The effect of power loss
+on a machine or vehicle will depend on the device in         A creature with this ability is difficult to kill. Damage
+question and is up to narrator discretion.                 dealt to the creature is treated as non-lethal damage.
+                                                           The creature automatically gains an extra recovery
+
+14  MECHA VS. KAIJU
+
+
+check each round, with a +3 bonus. One specific attack      creature's gizzard, it does not have to roll to hit the
+forms, typically fire or acid, deals lethal damage to       gizzard--just make a Toughness save for the gizzard
+the creature, which doesn't go away. A regenerating         when the swallowed creature attacks it. Once the
+creature that has been rendered unconscious                 creature exits, muscular action closes the hole;
+through non-lethal damage can be killed with a              another swallowed opponent must cut its own way
+coup de grace. The attack cannot be of a type that          out. If the swallowed creature escapes the grapple,
+automatically converts to non-lethal damage.                success puts it back in the attacker's mouth, where it
+                                                            may be bitten or swallowed again.
+  Attack forms that don't deal physical damage
+(such as ability damage or ability drain) ignore            Tentacles
+regeneration. Regeneration also does not                      Some kaiju have tentacles. Tentacles have twice
+heal damage caused by starvation, thirst or
+suffocation. Regenerating creatures can regrow lost         the reach of a kaiju's normal natural attacks. Kaiju can
+portions of their bodies and can reattach severed           replace their normal natural attacks with Tentacles, or
+limbs or body parts. Severed parts that are not             take them as additional natural attacks.
+reattached wither and die normally. A creature must
+have a Constitution to have regeneration.                     A tentacle can be severed by a successful sunder
+                                                            attack with a slashing weapon (see Sundering in
+Savage Grace                                                Chapter Six of the True20 Adventure Roleplaying
+  Kaiju are not subtle creatures, eschewing accuracy        book). An opponent can strike at a tentacle from
+                                                            any position in which he could strike at the kaiju
+for raw power. When making melee attacks, calculate         itself, because the tentacles writhe and whip about in
+their attack bonus using their Strength score instead       combat. An opponent can ready an action to attempt
+of their Dexterity.                                         to sunder a tentacle when the creature attacks him. A
+                                                            tentacle counts as a held object with a size usually one
+Swallow Whole                                               or two size categories smaller than the creature itself.
+  If a kaiju with this special attack begins its turn with  A tentacle has a Toughness save usually equal to
+                                                            1/2 the Toughness save of the creature (twice its
+an opponent held in its mouth (see the Improved             Toughness if its Toughness is a negative number, i.e. a
+Grab feat in Chapter Three of the True20 Adventure          creature with a -1 Toughness save has tentacles with
+Roleplaying book), it can attempt a new grapple             a Toughness of -2). Reducing a tentacle to "disabled"
+check (as though attempting to pin the opponent).           or worse condition on the damage track effectively
+If it succeeds, it swallows its prey, and the opponent      severs it. Losing a tentacle forces the creature to
+takes bite damage. Unless otherwise noted, the              make a Toughness save as if it had taken damage
+opponent can be up to one size category smaller             equal to the Toughness save of the tentacle. (For
+than the kaiju. A swallowed creature is considered          example, a giant squid has a Toughness save of +7,
+grappled, while the creature that did the swallowing        so its Tentacles have a Toughness of +3. When an
+is not. A swallowed creature takes bludgeoning              opponent hits a tentacle with a sunder attempt the
+damage and acid damage every round it spends inside         tentacle gets its own Toughness save against the
+the swallowing creature. The bludgeoning damage is          damage. If the tentacle is severed the giant squid
+equal to the swallowing creature's Strength x 1.5, and      must then make a Toughness save as if it had taken
+the acid damage is equal to the swallowing creature's       +3 damage.)
+Constitution. A swallowed creature can try to cut its
+way free with a light slashing or piercing weapon             A tentacle regrows in 15 days. A Narrator can use
+by bringing the swallowing creature's gizzard to            the rules for sundering tentacles to allow heroes
+"wounded" or worse condition on the damage                  to sever the limbs of other creatures as well. These
+track, or it can just try to escape the grapple. The        rules should only be applied to creatures that would
+Toughness save of the interior of a creature that           not sustain significant injury at the loss of a limb,
+swallows whole is half its natural armor bonus plus         however. A hero could try to lop off the legs of a giant
+its Constitution and bonuses from the Tough feat (if        spider, or disable the wings of a flying opponent
+any), with no modifiers for size. Since a swallowed         in order to ground it, but he should not be able to
+creature is surrounded on all sides by the swallowing       sunder humanoid's arm or leg.
+
+MECHA VS. KAIJU                                             15
+
+
+Trample
+As a full-round action, a kaiju can move up to twice
+its speed and literally run over any opponents at least
+one size category smaller than itself. The creature
+merely has to move over the opponents in its path.
+
+  A trample attack deals bludgeoning damage
+equal to the creature's slam damage + 1.5 times its
+Strength).
+
+  Trampled opponents can attempt Reflex saves
+to take half damage. The save Difficulty against a
+creature's trample attack is 10 + 1/2 creature's level
++ creature's Strength. A trampling kaiju can only deal
+trampling damage to each target once per round no
+matter how many times its movement takes it over a
+target creature.
+
+Tremorsense
+  A kaiju with tremorsense is sensitive to vibrations
+
+in the ground and can automatically pinpoint the
+location of anything that is in contact with the
+ground. Aquatic creatures with tremorsense can
+also sense the location of creatures moving through
+water. The ability's range equals 100'.
+
+16  MECHA VS. KAIJU
+
+
+The SECRETS of MECHA vs. KAIJU
+
+Note: The following section contains some of the
+hidden mysteries of the setting, and is intended for
+narrator eyes only. If you plan on playing in a Mecha
+vs. Kaiju campaign it is advised that you read no
+further.
+
+Secrets of the Ninja
+  While the power of the samurai waned, the ancient
+
+ninja clans infiltrated the ranks of the military,
+achieving control of the Kempatai, the Japanese
+secret police. With this legitimate backing, they ruled
+over the conquered nations of Asia. Korea became
+their secret base and training grounds.
+
+  After the end of the war the ninja remained,
+blending into all ranks of Korean society. They
+were most active in North Korea, and their agents
+influenced the decisions of Kim Il Sung to create the
+Ogre spies. In essence, the secretive ninja convinced
+the leader of North Korea to send spies to their own
+nation to steal the secrets of the kaiju.
+
+  The current head of the ninja of Japan is Rei
+Asukawa. A powerful Kempatai officer, Asukawa is
+the patriarch of all ninja clans and a nigh-divine being
+to the modern generation of Ogre Ninja. Through
+these young agents Asukawa has propagated a cult
+that worships the power of the kaiju as "Beast Gods."
+Their agents are everywhere, and give the ninja near-
+limitless access to information and technology.
+
+  It was Asukawa who directed the kaiju attacks over
+the past months; orchestrated the capture of the last
+Mecha Assault Force team; identified the likeliest
+candidates for the new M.A.F. team. Asukawa plans a
+great assault on Japan, and will not allow the upstart
+mecha pilots to stand in his way. His plan stretches
+back decades. And the plots of his masters reach back
+eons. Rei Asukawa is merely the latest in a long line of
+ninja masters, dedicated to bringing about one single
+goal: the victory over the accursed kami by the evil,
+all powerful Oni!
+
+What is the connection between the ninja, the
+kami, the ogres, the oni, and the M.A.F? Read "The
+Secret History of Japan," available soon in the
+Mecha vs. Kaiju Core Rulebook!
+
+MECHA VS. KAIJU                                           17
+
+
+Mecha vs Kaiju Errata is TM and � 2006 Johnathan Wright. Reference to other copyrighted material in now way constitutes a challenge to the respective
+copyright holders of that material. Big Finger Games and the Big Finger Games logo are trademarks owned by Michael Todd. All Right Reserved. All artwork is �
+2006 the respective artists. This document is a work of fi ction. Any similarity to actual people, organizations, places, or events is purely coincidental.
+Permission granted to print for personal use only.
+
+Requires True20 Adventure Roleplaying by Green Ronin Publishing for Use.
+
+True20 and Green Ronin are trademarks of Green Ronin Publishing and are used with permission.
+
+The following parts of the Mecha vs. Kaiju errata are declared Product Identity, in accordance with Section 1(e) of the Open Game License, Version 1.0a:
+Mecha vs. Kaiju, all original character and place names and descriptions; original names of organizations; any and all stories, storylines,
+histories, and dialogue. All other text is Open Game Content, except for material previously declared Product Identity.
+
+OPEN GAME LICENSE Version 1.0a
+
+The following text is the property of Wizards of the Coast, Inc. and is Copyright 2000 Wizards of the Coast, Inc ("Wizards"). All Rights Reserved.
+
+1. Definitions: (a)"Contributors" means the copyright and/or trademark owners who have contributed Open Game Content; (b)"Derivative Material" means copyrighted material including derivative works and translations (including into
+other computer languages), potation, modification, correction, addition, extension, upgrade, improvement, compilation, abridgment or other form in which an existing work may be recast, transformed or adapted; (c) "Distribute" means to
+reproduce, license, rent, lease, sell, broadcast, publicly display, transmit or otherwise distribute; (d)"Open Game Content" means the game mechanic and includes the methods, procedures, processes and routines to the extent such content
+does not embody the Product Identity and is an enhancement over the prior art and any additional content clearly identified as Open Game Content by the Contributor, and means any work covered by this License, including translations
+and derivative works under copyright law, but specifically excludes Product Identity. (e) "Product Identity" means product and product line names, logos and identifying marks including trade dress; artifacts; creatures characters; stories,
+storylines, plots, thematic elements, dialogue, incidents, language, artwork, symbols, designs, depictions, likenesses, formats, poses, concepts, themes and graphic, photographic and other visual or audio representations; names and
+descriptions of characters, spells, enchantments, personalities, teams, personas, likenesses and special abilities; places, locations, environments, creatures, equipment, magical or supernatural abilities or effects, logos, symbols, or graphic
+designs; and any other trademark or registered trademark clearly identified as Product identity by the owner of the Product Identity, and which specifically excludes the Open Game Content; (f) "Trademark" means the logos, names, mark,
+sign, motto, designs that are used by a Contributor to identify itself or its products or the associated products contributed to the Open Game License by the Contributor (g) "Use", "Used" or "Using" means to use, Distribute, copy, edit,
+format, modify, translate and otherwise create Derivative Material of Open Game Content. (h) "You" or "Your" means the licensee in terms of this agreement.
+
+2. The License: This License applies to any Open Game Content that contains a notice indicating that the Open Game Content may only be Used under and in terms of this License. You must affix such a notice to any Open Game Content
+that you Use. No terms may be added to or subtracted from this License except as described by the License itself. No other terms or conditions may be applied to any Open Game Content distributed using this License.
+
+3.Offer and Acceptance: By Using the Open Game Content You indicate Your acceptance of the terms of this License.
+
+4. Grant and Consideration: In consideration for agreeing to use this License, the Contributors grant You a perpetual, worldwide, royalty-free, non-exclusive license with the exact terms of this License to Use, the Open Game Content.
+
+5.Representation of Authority to Contribute: If You are contributing original material as Open Game Content, You represent that Your Contributions are Your original creation and/or You have sufficient rights to grant the rights conveyed
+by this License.
+
+6.Notice of License Copyright: You must update the COPYRIGHT NOTICE portion of this License to include the exact text of the COPYRIGHT NOTICE of any Open Game Content You are copying, modifying or distributing, and You
+must add the title, the copyright date, and the copyright holder's name to the COPYRIGHT NOTICE of any original Open Game Content you Distribute.
+
+7. Use of Product Identity: You agree not to Use any Product Identity, including as an indication as to compatibility, except as expressly licensed in another, independent Agreement with the owner of each element of that Product Identity.
+You agree not to indicate compatibility or co-adaptability with any Trademark or Registered Trademark in conjunction with a work containing Open Game Content except as expressly licensed in another, independent Agreement with the
+owner of such Trademark or Registered Trademark. The use of any Product Identity in Open Game Content does not constitute a challenge to the ownership of that Product Identity. The owner of any Product Identity used in Open Game
+Content shall retain all rights, title and interest in and to that Product Identity.
+
+8. Identification: If you distribute Open Game Content You must clearly indicate which portions of the work that you are distributing are Open Game Content.
+
+9. Updating the License: Wizards or its designated Agents may publish updated versions of this License. You may use any authorized version of this License to copy, modify and distribute any Open Game Content originally distributed
+under any version of this License.
+
+10. Copy of this License: You MUST include a copy of this License with every copy of the Open Game Content You Distribute.
+
+11. Use of Contributor Credits: You may not market or advertise the Open Game Content using the name of any Contributor unless You have written permission from the Contributor to do so.
+
+12. Inability to Comply: If it is impossible for You to comply with any of the terms of this License with respect to some or all of the Open Game Content due to statute, judicial order, or governmental regulation then You may not Use any
+Open Game Material so affected.
+
+13. Termination: This License will terminate automatically if You fail to comply with all terms herein and fail to cure such breach within 30 days of becoming aware of the breach. All sublicenses shall survive the termination of this
+License.
+
+14. Reformation: If any provision of this License is held to be unenforceable, such provision shall be reformed only to the extent necessary to make it enforceable.
+
+15. COPYRIGHT NOTICE
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+System Reference Document Copyright 2000, Wizards of the Coast, Inc.; Authors Jonathan Tweet, Monte Cook, Skip Williams, based on original material by Dave Arneson and E. Gary Gygax.
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD
+Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.
+Advanced Player's Guide, Copyright 2004, White Wolf Publishing, Inc.
+Blue Rose, Copyright 2005, Green Ronin Publishing; Authors Jeremy Crawford, Dawn Elliot, Steve Kenson, Alejandro Melchoir, and John Snead.
+Monte Cook Presents: Iron Heroes, Copyright 2005, Monte J. Cook. All rights reserved.
+Mutants & Masterminds, Copyright 2002, Green Ronin Publishing; Author Steve Kenson.
+e Psychic's Handbook, Copyright 2004, Green Ronin Publishing; Author Steve Kenson.
+Unearthed Arcana, Copyright 2003, Wizards of the Coast, Inc.; Andy Collins, Jesse Decker, David Noonan, Rich Redman.
+True20 Adventure Roleplaying, Copyright 2005, Green Ronin Publishing; Author Steve Kenson.
+Caliphate Nights, Copyright 2006, Paradigm Concepts; Author Aaron Infante-Levy
+Lux Aeternum, Copyright 2006, BlackWyrm Games; Author Ryan Wolfe, with Dave Mattingly, Aaron Sullivan, and Derrick omas.
+Mecha vs. Kaiju, Copyright 2006, Big Finger Games; Author Johnathan Wright
+Borrowed Time, Copyright 2006, Golden Elm Media; Authors Bruce Baugh and David Bolack
+Advanced Player's Manual, Copyright 2005, Green Ronin Publishing: Author Skip Williams.
+Armies of the Abyss, Copyright 2002, Green Ronin Publishing; Authors Erik Mona and Chris Pramas.
+e Avatar's Handbook, Copyright 2003, Green Ronin Publishing; Authors Jesse Decker and Chris Tomasson.
+Blue Rose Companion, Copyright 2005, Green Ronin Publishing; Editor Jeremy Crawford.
+e Book of Fiends, Copyright 2003, Green Ronin Publishing; Authors Aaron Loeb, Erik Mona, Chris Pramas, and Robert J. Schwalb.
+Book of the Righteous, Copyright 2002, Aaron Loeb.
+Creatures of Freeport, Copyright 2004, Green Ronin Publishing, LLC; Authors Graeme Davis and Keith Baker.
+Cry Havoc, Copyright 2003, Skip Williams. All rights reserved.
+Legions of Hell, Copyright 2001, Green Ronin Publishing; Author Chris Pramas.
+Monte Cook Presents: Iron Heroes, Copyright 2005, Monte J. Cook. All rights reserved.
+Mutants & Masterminds, Second Edition, Copyright 2005, Green Ronin Publishing; Author Steve Kenson.
+Silver Age Sentinels d20, Copyright 2002, Guardians of Order, Inc.; Authors Stephen Kenson, Mark C. Mackinnon, Jeff Mackintosh, Jesse Scoble.
+e Unholy Warrior's Handbook, Copyright 2003, Green Ronin Publishing; Author Robert J. Schwalb.
+True20 Bestiary, Copyright 2006, Green Ronin Publishing; Author Matthew E. Kaiser.
+Mecha vs. Kaiju Errata, Copyright 2006, Johnathan Wright. Published by Big Finger Games.
+
+18  MECHA VS. KAIJU

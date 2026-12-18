@@ -1,0 +1,2765 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Mechasys%20%28genesys%29/Genesys%20-%20Mechasys%20%5Bv1.1%5D%5B2021%5D.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_genesys_mechasys_v1_1_2021_pdf_20261218.pdf
+TITLE: Genesys - Mechasys [v1.1][2021].pdf
+
+mecha construction and campaign supplement
+
+
+     CreditS                                       Contents
+
+               Lead Developer                      INTRODUCTION3
+
+                      Phil Maiewski                WHAT'S IN THIS BOOK 4
+                                                   SESSION ZERO 4
+            Additional Development
+                                                   CHARACTER OPTIONS                                                       7
+  Brett Bowen, Alex Newbold, and Jason Marker
+                                                   ARCHETYPES 7
+                   Editing                         CAREERS 9
+                                                   SKILLS 11
+             Brett Bowen, Kimber Bowen             TALENTS 13
+
+                Proofreading                       MECHA CONSTRUCTION                                                      17
+
+Brett Bowen, Kimber Bowen, and Elizabeth Foote     STEP 1: DETERMINE FRAME POOL 18
+                                                   STEP 2: SELECT CHASSIS 19
+               Graphic Design                      STEP 3: DETERMINE R&D POOL 24
+                                                   STEP 4: DEFINE MECHA LOCATIONS 24
+                       Brett Bowen                 STEP 5: MOVEMENT SYSTEMS 27
+                                                   STEP 6: SECONDARY ATTRIBUTES 28
+                 Cover Art                         STEP 7: INSTALL WEAPONS 29
+                                                   STEP 8: PURCHASE UPGRADES 34
+                     Ardian Hidayat
+                                                   NEW RULES                                                               43
+                Interior Art
+                                                   MECHA COMBAT 44
+       Lance Dayne Burgos, Ardian Hidayat,         MECHA CRITICAL HITS 47
+   John Raphael A. Saavedra, and Phil Maiewski
+                                                   EXAMPLE MECHA                                                           49
+             Additional Artwork
+
+Christof Grobelski, Joyce Maureira, Joakim Olofs-
+  son, Jeshields, Tan Ho Sim, Shaman's Stockart.
+       Publisher's Choice Quality Stock Art �
+          Rick Hershey / Fat Goblin Games.
+      Some artwork � 2019 Eric Lofgren, used
+        with permission. All rights reserved.
+
+                Art Direction
+
+                      Phil Maiewski
+
+                Playtesters
+
+ Brett Bowen, Michael Coleman, Jason Harworth,
+          Keith Kappel, Andrew Maiewski,
+             Jason Marker, Alex Newbold
+
+                 Dedication
+
+In memory of Walter Baas and Lawrence DiGiusto.
+
+                                           www.studio404games.com
+
+     This product was created under license. GENESYS and its logo, and GENESYS FOUNDRY and its logo, are trade-
+marks of Fantasy Flight Games in the U.S.A. and other countries. All Fantasy Flight Games characters and character names,
+
+        and the distinctive likenesses thereof, are trademarks of Fantasy Flight Games. www.FantasyFlightGames.com
+             This work contains material that is copyright Fantasy Flight Games and/or other authors. Such mate-
+                  rial is used with permission under the Community Content Agreement for Genesys Foundry.
+
+        All other original material in this work is copyright 2021 by Studio 404 Games, LLC
+           and published under the Community Content Agreement for Genesys Foundry.
+
+       
+
+2 MECHASYS
+
+
+                                                             What's in This Book
+                                                                   Session Zero
+
+Introduction
+
+There's something about big stompy robots that just            Mecha have been the main subject of many role-
+     cries out "adventure!"                                  playing games over the years. Some of those games were
+                                                             direct adaptations of anime shows, others were inspired
+  The anime invasion of the US in the late `70s and          by or alluded to specific shows in the way RPGs pre-
+the early `80s brought a score of shows to the US            sented their mecha. Gamers have played countless hours
+that focused on towering robots fighting a variety of        of games with these systems, using either the world set-
+adversaries. From robo-beasts to fleets of warships,         tings those books provided or making their own fantas-
+even other mecha; these shows pitted small groups of         tical adventures filled with mecha.
+heroes against seemingly insurmountable odds, and
+each week they overcame those challenges to face an            In Mechasys, we provide the rules you need to por-
+even bigger one next week. These shows ingrained in          tray practically any mecha from any source. You can
+many of us a sense of wonder and excitement for these        build big, slow, cumbersome war machines to wage war
+mechanized heroes.                                           across star systems in the name of your noble house
+                                                             lord, nimbly dive into the thick of combat against
+  Growing up in this time, many of us were transfixed        hordes of enemy alien mecha, or stand alone as the last
+by these shows. We'd rush home from school to try and        line of Earth's defense against fearsome space monsters
+catch every minute of Force Five, Robotech, Tranzor Z,       as tall as skyscrapers.
+and The Transformers. We simply couldn't get enough
+giant robot action and devoured all we could find. There       So build your mecha, suit up, and take them into
+was a lull for a while in the `90s, then in the early 2000s  combat. We hope you enjoy Mechasys as much as we
+another wave of shows invaded the US networks. Gun-          enjoyed developing it. We're eager to hear about your
+dam (Wing, SEED, G Gundam, and others), The Big O,           creations and adventures!
+Megas XLR, Neon Genesis Evangelion, even movies like
+Pacific Rim rekindled our mecha fascination.                   -Phil Maiewski, Mechasys Lead Developer
+
+                                                              Introduction
+
+                                                             MECHASYS 3
+
+
+What's In This Book                                       Chapter 3 - Mecha Construction
+
+Mechasys is a supplement that empowers you to             The guidelines for constructing your mecha are laid
+       build fantastic giant robots commonly known        out in this chapter. Using the limitations your group
+as "mecha" for use in your campaigns. The rules are       established in Session Zero, these rules help guide you
+designed to be setting agnostic, and may be used in fan-  in building your mecha, from choosing a chassis and
+tasy, steampunk, weird war, scifi, or any other theme.    purchasing mecha characteristics to equipping it with
+                                                          weapons, movement systems, and upgrades.
+Chapter 1 - Session Zero
+                                                          Chapter 4 - Mechasys Rules
+While you can build virtually any mecha you wish
+in Mechasys, it is best to have your group deter-         Mechasys mecha have several new rules added to
+mine what rules you use by having a "Session Zero."       those found in the Genesys Core Rulebook. This
+This chapter helps you and your group define what a       section defines how mecha respond to certain environ-
+mecha is in the setting, what the mecha's build limi-     mental effects, what happens during forced movement,
+tations are, and any specific rules your campaign is      and new combat options for your pilots. It provides
+using in regards to mecha.                                game masters with guidance for throwing hordes of
+                                                          minion-piloted mecha at their player's characters, and
+Chapter 2 - Character Options                             a new mecha-focused Critical Hit chart.
+
+This chapter provides new character options for build-
+ing your mecha piloting hero. This includes new arche-
+types designed for mecha-inclusive campaigns as well
+as new skills and talents for such characters.
+
+Session Zero
+
+Whether it's done in person or through electronic         with exceptional characteristics (high Frame BP)
+        media, Session Zero allows the group to set       may have been pressed into service before their
+guidelines and limitations for the mecha-based set-       development was complete (low R&D BP).
+ting. Session Zero is an important step in Mechasys
+and the mecha construction process. It sets the tone        Here is a list of decisions the group makes about their
+and theme for the game and sets the practical limits for  Mechasys game during Session Zero.
+building mecha.
+                                                          Character Archetypes/Species
+  Players use Build Points (BP) instead of XP to cre-
+ate mecha. During this step, the GM and the players       Who are the heroes? Does the campaign take place
+determine the amount of Frame BP and R&D BP each          in a world where humans are the only sentient spe-
+mecha receives. For a game where the PCs are pilots       cies? Have some humans evolved through mutation,
+of basic, no-frills, mass-produced mecha, a low Frame     radiation, or cybernetic experimentation? Is it a fan-
+BP pool may be more appropriate. In a setting where       tasy realm with trolls, elves, and faeries? An epic space
+the PCs' mecha are more unique or super-heroic, or        opera setting with alien beings from Alpha Centauri,
+playing for higher stakes, a higher Frame BP pool may     Rigel VII, or from the Andromeda galaxy? Did one
+be appropriate (and enjoyable).                           nation or species create mecha for everyone, or was it a
+                                                          wide-spread evolution of technology?
+  Groups may mix and match initial Frame BP and
+R&D BP pools. One pool could be low while the               Unless you're adapting Mechasys for an existing
+other one is higher. Basic mecha (low Frame BP)           campaign setting, the group determines what Arche-
+could have undergone an array of after-development        types and species are allowed for character creation
+upgrades (high R&D BP), while advanced mecha              during this step.
+
+       Introduction
+
+4 MECHASYS
+
+
+Careers                                                                  Graceful Giants
+
+Is everyone expected to play mecha pilots, or can some          In some genres bulky, towering robots become
+players play entertainers, wilderness scouts, and non-          impossibly nimble titans. They are able to move
+piloting mechanics? Are PC characters in the military,          with grace and agility that belie their gargan-
+a rag-tag group of freedom fighters, or high school             tuan forms. They also defy petty nuisances like
+students? Game masters should include situations and            "momentum," "proper weight-distribution,"
+challenges that allow every player to shine in their area       "the laws of gravity," and most other aspects of
+of expertise, including outside of their mecha.                 real-world physics.
+
+Skills                                                          To represent this, the game master may rule that
+                                                                mecha are able to nimbly twist, jump, flip, and
+What skills are included in the campaign? If the set-           spin, allowing them to bring any weapon system
+ting has colonies spread out across the solar system or         to bear on any firing arc. In addition, they may
+beyond, Astrocartography may be a necessary skill.              be allowed to disengage and then re-engage the
+In a setting where mecha are powered by steampunk               same target during forced movement without
+aether or magical mana essence, Alchemy may be a                requiring the Dangerous Driving action.
+critical skill to know. Look over the list of skills in the
+Genesys Core Rulebook as well as this book and               Mecha Setting Requirements
+determine the skill list the characters have to choose
+from. You are encouraged to tweak the Archetypes             This is where the group defines the basic requirements
+and Careers by substituting skills necessary for your        and limitations for mecha in the setting. This helps you
+setting for unavailable skills.                              and the players decide what the averages for mecha are,
+                                                             and also to decide if the PCs (or any Adversaries) have
+  If you're adapting Mechasys for an existing cam-           mecha that break the mold. Here are some examples:
+paign setting, you may still need to make substitutions
+to include Mechasys skills.                                  "IN THIS SETTING, ALL MECHA...
+
+Talents                                                       � ...are limited to Silhouette 4 (or must choose
+                                                                  between Silhouette 2 or 3).
+There are a host of talents spread out across the offi-
+cial Genesys rulebooks and the Genesys Foundry.               � ...can only operate for 2 hours (Consumables limit).
+Instead of listing every possible talent available, the
+group may wish to limit talents to the core rulebook,         � ...are limited to certain types of chassis (example:
+the Mechasys rulebook, and any campaign rule-                     you may decide no Bombardier or Controller chas-
+book associated with the setting you're using. The                sis are allowed).
+group may evaluate talents from other sources and
+add them on a case-by-case basis, with the game               � ...cannot have Characteristics higher than 3.
+master determining the final ruling.
+                                                              � ...must be humanoid or animal shaped, or must
+Tone                                                              look like walking WWII tanks.
+
+How do mecha operate in your setting? Are they pon-           � ...must be able to fly (or can't fly!)
+derous, cumbersome battlefield titans that require con-
+stant positioning to bring their weapons to bear, or are      � ...cannot have a speed higher than 2.
+they nimble, dexterous wonder-machines that have
+reflexes similar to (or better than) most athletes?           � ...must have a crew of 3.
+
+  This is also where the group may decide if there are        � ...cannot use handheld weapons (or can only use
+any Tones they wish to use in the game such as Horror,            handheld weapons).
+Romance & Drama, Noir, or Superheroes.
+                                                              � ...are limited to physical damage, close quarters
+                                                                  weapons (no Energy Blades).
+
+                                                              � ...are limited to a specific list of Upgrades (the group
+                                                                  would then decide what Upgrades are unavailable).
+
+                                                              Introduction
+
+                                                             MECHASYS 5
+
+
+Build Point Advancement                                    new abilities without outside help. It takes time to add
+                                                           weapons, modifications, and upgrades to a mecha. The
+Mecha are characters in their own right. As the game       group may decide that BP may only be spent when the
+progresses, they earn additional BP to further modify      mecha has sufficient downtime to conduct the work.
+their systems and capabilities. How quickly they earn
+these extra BP, and when they may be spent, is deter-      "Mark II" / Next Generation Mecha
+mined by the group.
+                                                             There are countless examples of pilots obtaining a
+  As a guideline, mecha earn half as much BP as charac-    major upgrade to the mecha they use at a later point
+ters earn in XP for a particular session. Slower progress  during a story. To reflect this, the group may decide
+may be desirable and appropriate, such as with a set-      that some or all of a mecha's BP are reserved for a "next
+ting where the PCs have limited resources. On the other    generation mecha." As an example, your group could
+hand, an increase in earned BP could reflect a situation   designate half of every BP earned is put in a "Mark II
+where the mecha has a significant support network.         Pool," and at a later (and climactic) time in the story,
+                                                           the mecha may be modified -- or rebuilt entirely -- with
+  The group also decides when the awarded BP may           the additional BP from the Mark II Pool.
+be spent. Except for specific genres, mecha are not like
+the people who pilot them; they don't grow and learn
+
+       Introduction
+
+6 MECHASYS
+
+
+                                                                                                Archetypes
+                                                                                                   Careers
+                                                                                                    Skills
+                                                                                                   Talents
+
+Character
+options
+
+The Mechasys system creates robotic vehicles that           mecha-focused and work best when operating their
+     require a pilot. That mecha pilot is your character.   robots. Even so, your character should have some pro-
+The character options in Mechasys focus on the skills       ficiency in handling themselves outside their mecha.
+and abilities necessary to pilot walking mecha-behe-        They can't be encased in their mecha's armored forms
+                                                            all the time!
+moths. The archetypes and careers provided are very
+
+Archetypes                                                   2      3        2          1         2         2
+
+In addition to the core Archetypes in the Genesys Core      BRAWN  AGILITY  INTELLECT  CUNNING  WILLPOWER  PRESENCE
+   Rulebook, Mechasys introduces a few new arche-
+types suited for games centered on mecha and their pilots.  � Starting Wound Threshold: Brawn + 10
+
+Daredevil                                                   � Starting Strain Threshold: Willpower + 10
+
+It takes a strong, dedicated, and fearless individual to    � Starting Experience: 100
+pilot a mech. While most mecha operators temper these
+qualities with patience and responsibility, daredevils go   � Starting Skills: 1 free rank in Cool or Coordina-
+in the opposite direction. They dive headlong into what-       tion. Neither skill may start with more than 2 ranks.
+ever challenge they're up against and are able to coax
+peak performance out of their mecha and themselves.         � Push the Limit: Once per encounter when your
+Daredevils crave excitement and danger, pushing their          vehicle or mecha suffers voluntary system strain due
+mecha past such trivial notions as "safety limits" and         to an action, maneuver, or incidental, you may suf-
+"the laws of physics." Their actions often take a toll on      fer an equal number of strain instead.
+them, paying a physical price for the level of perfor-
+mance their mecha achieve.
+
+                                                                                                Character options
+
+                                                                                                   MECHASYS 7
+
+
+Evolved
+
+Life is constantly evolving. The Evolved represent the
+next phase of human existence. They may be clones,
+genetically modified humans, or random muta-
+tions. Their abilities are more advanced than "natural
+humans," and are poised to take humanity into the
+next evolutionary phase. Depending on the setting,
+evolved may be seen as exemplars of what humanity
+can achieve, or as warnings to the consequences of
+meddling with nature.
+
+ 1        2                2          2         2         3
+
+BRAWN    AGILITY          INTELLECT  CUNNING  WILLPOWER  PRESENCE
+
+� Starting Wound Threshold: Brawn + 10                                  of the encounter. At the end of the encounter, if
+                                                                        lowering that threshold would cause your current
+� Starting Strain Threshold: Willpower + 12                             damage to be above your threshold, the damage is
+                                                                        reduced to be equal to your threshold.
+� Starting Experience: 80
+                                                                   Kid
+� Starting Skills: 1 free rank in Discipline or Resil-
+   ience. Neither skill may start with more than 2 ranks.          For one reason or another, children often pilot power-
+                                                                   ful mecha. These youngsters may have stumbled into
+� Evolutionary Leap: Once per session when you                     the mecha's cockpit at the wrong time, and are now
+   perform a skill check, spend a Story Point to add a             bound to the robo-warrior. They may be the children
+   number of s to that check equal to your ranks in                of the mecha's lead scientist, studied the schematics
+   Discipline or Resilience.                                       when their parent wasn't looking, and are the only ones
+                                                                   able to operate the titan in a crisis. They could be young
+Heavy                                                              freedom fighters in a resistance group that simply lacks
+                                                                   anyone else to pilot the mech.
+Mecha pilots come in all shapes and sizes. Heavies are
+as titanic as the mecha they operate, towering over their            Fortunately, these kids have an innate knack for
+smaller, more mundane pilot counterparts. They are                 operating their mecha. Because of their prodigious
+tough individuals, ready and able to stand up for their            ability, these young pilots are able to go toe to toe with,
+squadmates. Heavies may be the size they are due to sev-           and overcome, their elder adversaries.
+eral factors: excessive workout regimens, genetic devia-
+tions, gravitational environment, or simply an enjoy-               1      2        2          2         2         2
+ment of food. Regardless of how they became as big as
+they are, heavies have a stubborn streak a mile wide and           BRAWN  AGILITY  INTELLECT  CUNNING  WILLPOWER  PRESENCE
+can handle all sorts of punishment before falling.
+
+ 3        2                2          2         1         2        � Starting Wound Threshold: Brawn + 9
+
+BRAWN    AGILITY          INTELLECT  CUNNING  WILLPOWER  PRESENCE  � Starting Strain Threshold: Willpower + 12
+
+� Starting Wound Threshold: Brawn + 10                             � Starting Experience: 70
+
+� Starting Strain Threshold: Willpower + 9                         � Starting Skills: 1 free rank in two non-career skills
+                                                                      of your choice. Neither skill may start with more
+� Starting Experience: 100                                            than 2 ranks.
+
+� Starting Skills: 1 free rank in Athletics or Mechan-             � Gifted Prodigy: You gain 20 XP to spend on skill
+   ics. Neither skill may start with more than 2 ranks.               ranks and talents
+
+� Unstoppable: Once per session, spend a Story                     � Still Growing: The first time the Dedication talent is
+   Point to increase your strain threshold by an                      purchased, increase two different characteristics by 1.
+   amount equal to your character's Brawn, or your
+   wound threshold by an amount equal to your char-                � Just a Kid: When making any opposed check, add
+   acter's Willpower. This effect lasts until the end                 h to your results.
+
+       Character options
+
+8 MECHASYS
+
+
+Survivor                                                     2      2        2          3         2         1
+
+Some mecha pilots have seen it all. They've experienced     BRAWN  AGILITY  INTELLECT  CUNNING  WILLPOWER  PRESENCE
+the most brutal engagements, and somehow made
+it through. Whether it was by luck, skill, or obstinate     Starting Wound Threshold: Brawn + 10
+tenacity, survivors have lived where many of their com-
+rades-in-arms have fallen. Some commanding officers          � Starting Strain Threshold: Willpower + 11
+task these veterans to help the novice pilots brought on
+as replacements. In other cases, survivors simply try to     � Starting Experience: 100
+do what they can to keep their winning streak going
+and may feel that these "greenhorns" assigned to the         � Starting Skills: 1 free rank in Leadership or Sur-
+survivor's squad may cause their luck to run out.                vival. Neither skill may start with more than 2 ranks.
+
+                                                             � Close One: Once per session, you may spend a
+                                                                 Story Point as an out-of-turn incidental immedi-
+                                                                 ately after your character suffers a Critical Injury or
+                                                                 a vehicle or mecha they are piloting suffers a Critical
+                                                                 Hit. If you do so, choose a different Critical Injury or
+                                                                 Critical Hit of the same magnitude.
+
+Careers
+
+The following careers from the Genesys Core                 the researcher is more interested in making observations
+     Rulebook work well with the Mechasys rules;            and taking notes rather than the objective at hand.
+Entertainer, Explorer, Hacker, Healer, Leader, Scoun-
+drel, Socialite, Soldier, and Tradesperson.                   Career Skills: Charm, Computers, Knowledge
+                                                            (Mecha), Knowledge (Science), Mecha Operations,
+  Fighter Pilot may also be appropriate. In a Mecha-        Mechanics, Medicine, and Negotiation.
+sys themed game, Fighter Pilot gains Gunnery (Can-
+nons) instead of Gunnery, and Mecha Operation               Goofball
+instead of Piloting.
+                                                            It is an almost universal constant that every group has a
+  In addition to those careers, the following mecha-        Goofball. They are the pranksters, the slackers, and the
+focused careers are suitable for mecha-driven campaigns.    jokers. Their mischievous nature gave them the skills
+                                                            to create elaborate pranks and traps. Fortunately, these
+Buddy                                                       skills translate well to mecha combat, allowing Goof-
+                                                            balls to participate in engagements with hilarious, if not
+This is the happy-go-lucky pal who's quick with a quip      effective, results.
+and sticks to your side in a fight. Buddies have a diverse
+range of expertise, making them handy to have along in        While Goofballs may put in less effort to the more
+almost any situation. They are often kind-hearted souls     rigid and disciplined aspects of military service, they're
+who inspire those around them and have a tendency to        as fierce a fighter as anyone else on their team. They
+become the "mascot" of their team.                          may simply try to defeat their opponents with more
+                                                            comedic flair than others.
+  Career Skills: Brawl, Charm, Discipline, Knowl-
+edge (Culture), Mecha Operation, Ranged, Survival,            Career Skills: Computers, Cool, Deception, Gun-
+and Vigilance.                                              nery (Missiles), Mecha Operation, Perception, Skul-
+                                                            duggery, and Stealth.
+Field Researcher
+                                                            Mecha Pilot
+Some engineers and mecha designers prefer to have
+hands-on experience and feedback in the titans they cre-    The core of any mecha-using team, mecha pilots are
+ate. Others are pressed into service out of necessity for   trained in every aspect of operating the machines they
+their mecha expertise. Regardless of the reason, the ben-   are dedicated to. They may be elite soldiers or indepen-
+efit to having a knowledgeable scientist at the controls    dent mecha combatants trained in the art of mecha pilot-
+of a mecha is irrefutable. Complications may arise when     ing (and not much else). Their focus on mecha mastery
+
+                                                                                                Character options
+
+                                                                                                   MECHASYS 9
+
+
+has taken up most of their studies, often leaving them          These modifications may infuriate the designers and
+ill-equipped and vulnerable in social situations or mun-      mechanics who build and maintain these mecha, but
+dane aspects of society. The best pilots shore up these       the teammates of the Mechengineer won't dispute the
+gaps with extracurricular training , or surround them-        value of their modifications in combat.
+selves with allies who are better suited to such situations.
+                                                                Career Skills: Computers, Gunnery (Cannons),
+  Career Skills: Cool, Gunnery (Cannons), Gunnery             Gunnery (Missiles), Knowledge (Mecha), Mecha
+(Missiles), Knowledge (Mecha), Mecha Operations,              Operation, Mechanics, Negotiation, and Streetwise.
+Mechanics, Melee, and Ranged.
+                                                              Officer
+Mechengineer
+                                                              Commanding a squadron of mecha requires a dedi-
+Mecha are modern mechanical marvels, technologi-              cated individual with an ability to lead above the din of
+cal wonders that work due to the latest advancements          mecha combat. Whether they are natural-born leaders,
+in engineering. It is only natural and expected that          or graduated from the military academy, their orders
+they attract the attention of technophiles who want           could make the difference between success and defeat.
+to see how far engineering thresholds can be pushed.          Their force of personality can change other's percep-
+Mechengineers are the eternal tinkerers and grease            tions of the mecha they pilot to be more than their life-
+monkeys. They are always trying to coax a little more         less faces normally imply.
+performance out of their mecha. They spend hours
+researching ways to tweak their mecha's systems,                Career Skills: Brawl, Cool, Discipline, Gunnery
+or up to their elbows in the guts of their mecha              (Cannons), Leadership, Mecha Operation, Ranged,
+modifying its systems. Even a miniscule 1%                    and Resilience.
+performance increase is still an increase,
+and Mechengineers look for every improve-                     SpecOps
+ment they can make.
+                                                              When you have a job that has to be done no matter
+                                                              the cost, you send in the special forces. SpecOps are
+                                                              elite trained soldiers, able to operate on their own away
+                                                              from the main battle lines. When they pilot mecha, they
+                                                              develop creative new ways to utilize their strengths,
+                                                              and take advantage of their opponents expectations.
+
+                                                                Career Skills: Athletics, Coercion, Discipline, Mecha
+                                                              Operation, Melee, Ranged, Stealth, and Vigilance.
+
+        Character options
+
+10 MECHASYS
+
+
+Skills
+
+The Mechasys character creation options split the            on the gunner's ability to establish a target lock and fir-
+     Gunnery skill into two distinct types of weapons: Can-  ing solution. The calculations required to know the right
+nons and Missiles. Most pilots want to have at least one of  time to fire a missile puts operating such weapons in a
+these skills. To help keep the number of skills from becom-  different skill set than a standard "point and shoot" sys-
+ing too cumbersome, these rules use the singular Ranged      tem. Even a mecha-sized grenade requires the user to
+skill in place of Ranged (Light) and Ranged (Heavy).         judge the most effective point for detonation.
+
+Combat Skills                                                  This skill also covers any similar man-portable weapon
+                                                             systems or those mounted on non-mecha vehicles.
+Gunnery (Cannons) (Agility)
+                                                             YOUR CHARACTER SHOULD USE THIS SKILL IF...
+Heavy weapons are a necessary implement to use on
+battlefields filled with towering mecha. From man-por-        � Your character attempts to use a explosive-based
+table light machine guns and laser cannons to mecha-              weapon system that relies on achieving a target
+sized railguns and plasma throwers, this skill covers all         lock before firing a self-guided projectile.
+classifications of weapons that fire a directed projectile
+at a target. Cannons require a steady hand and quick          � Your character attempts to attack with a mecha-
+reflexes to point the barrel of the weapon at the target,         sized grenade.
+and know how to lead the target if necessary.
+                                                             YOUR CHARACTER SHOULD NOT USE THIS SKILL IF...
+  This skill also includes some "dumb-fire" rockets
+and bazookas but does not cover the use of any guided         � Your character attempts to fire a weapon that relies
+weapons that rely on a lock-on from a targeting system.           on aiming, a weapon that would require skill in
+                                                                  Gunnery (Cannons).
+YOUR CHARACTER SHOULD USE THIS SKILL IF...
+                                                              � Your character attempts to figure out how to uti-
+ � Your character attempts to use a heavy machine                 lize a foreign mecha's missile systems. That would
+     gun against a squad of soldiers.                             require a Knowledge (Mecha) check.
+
+ � Your character wishes to use a mecha's beam rifle         Mecha Operation (Agility)
+     against an enemy battleship.
+                                                             Mecha are a unique form of vehicle, and Mecha Opera-
+ � Your character attempts to fire a bazooka at an           tion is used to maneuver and control those vehicles.
+     enemy mecha.                                            Proficiency in Mecha Operation allows the pilot to not
+                                                             only move the mecha around, but also translate their
+YOUR CHARACTER SHOULD NOT USE THIS SKILL IF...               knowledge of other skills to allow the mecha to leap,
+                                                             climb, and fight. Even if the mecha is capable of trans-
+ � Your character attempts to use a weapon system            forming into a more traditional shape such as a car or
+     that relies on achieving a target lock before firing    aerospace fighter, the controls of that form still rely on
+     a self-guided projectile. That would require a Gun-     the operating systems of the primary mecha form.
+     nery (Missiles) check.
+                                                               This skill should be used in any setting that has
+ � Your character attempts to use their mecha to             humanoid- or bestial-shaped vehicles.
+     throw an object at a specific target. That would
+     require an Athletics check.                             YOUR CHARACTER SHOULD USE THIS SKILL IF...
+
+Gunnery (Missiles) (Intellect)                                � Your character wants to pilot a towering robot
+                                                                  across difficult terrain.
+Mecha possess a wide array of weapons at their disposal,
+many of which require the pilot to move various parts         � Your character attempts to outmaneuver an oppos-
+of the mecha to bring them to bear on enemy targets.              ing mecha or another vehicle in an engagement.
+Explosives require a different set of skills to operate
+effectively. Modern missiles have extensive targeting and     � Your character tries to fly their mecha through a
+tracking systems, becoming less of a weapon that relies           narrow, twisting passageway aboard a space colony.
+on the hand-eye coordination of the gunner and more
+                                                              � Your character attempts to delicately pick up and
+                                                                  shield a truck full of civilians during a firefight.
+
+                                                             Character options
+
+                                                                MECHASYS 11
+
+
+YOUR CHARACTER SHOULD NOT USE THIS SKILL IF...               YOUR CHARACTER SHOULD USE THIS SKILL IF...
+
+ � Your character attempts a maneuver with no                 � Your character wants to identify a mecha after see-
+     chance of catastrophic failure. Checks are not               ing only a small portion of it, such as in a photo-
+     required for simple or routine operations.                   graph or a severed part.
+
+ � Your character tries to repair a damaged mecha or          � Your character attempts to determine the capabili-
+     another task that would require the Mechanics skill.         ties of a mecha by observing its construction, sche-
+                                                                  matics, or a recording of it in action.
+ � Your character attempts to strike an enemy mecha
+     with their mecha's fist, an act that would require a     � Your character tries to identify the pilot of a mecha
+     Brawl combat check.                                          based solely on how the mecha moves and fights.
+
+ � Your character attempts to fire their mecha's              � Your character wants to determine if a particular metal
+     mounted railgun or handheld beam cannon. These               or chemical is used to construct or maintain mecha.
+     actions would use the Gunnery (Cannons) skill.
+                                                             YOU SHOULD NOT USE THIS SKILL IF...
+Knowledge Skills
+                                                              � Your character wants to pilot a mecha; that's the
+Mecha (Intellect)                                                 Mecha Operation skill.
+
+Mecha are unlike any other vehicle. The mechanical engi-      � Your character wants to use the weapons onboard
+neering and expertise needed to design, construct, and            a mecha; that's a Gunnery (Cannons) or Gunnery
+operate these machines is vastly complex. The focused             (Missiles) check.
+study of mecha includes all aspects of their construction
+and capabilities. Experts in this field can recognize com-    � Your character wants to repair a damaged mecha,
+mon mecha at a glance and immediately recite their stan-          that requires a Mechanics check.
+dard performance profiles. When faced with an unknown
+design, their studies can help extrapolate a mecha's poten-  Culture (Intellect)
+tial with only a few clues to the mecha's abilities.
+                                                             Understanding the ins and outs of society and culture is
+  Additionally, knowledge of mecha can extend to             an important skill. You may need to know more about
+support services that maintain and transport mecha,          an opposing faction or nation, or what's happening in
+resources necessary for their construction and opera-        your own society. Recognizing accents, music, styles,
+tion, and even pilots who have unique mecha.                 and keeping up with current events can be invaluable
+                                                             to assessing a situation. You may just want to stay up to
+                                                             date on the latest gossip about your favorite celebrity or
+                                                             keep up with the hottest trends.
+
+                                                             YOUR CHARACTER SHOULD USE THIS SKILL IF...
+
+                                                              � Your character wants to remember information
+                                                                  about public figures, or notorious ones.
+
+                                                              � Your character wants to know the political situa-
+                                                                  tion of a nation or planet.
+
+                                                              � Your character wants to figure out what culture an
+                                                                  artifact originated from.
+
+                                                             YOUR CHARACTER SHOULD NOT USE THIS SKILL IF...
+
+                                                              � Your character wants to know the latest in sci-
+                                                                  entific discovery. They should use Knowledge
+                                                                  [Science] instead.
+
+                                                              � Your character wants to impress a visiting dignitary;
+                                                                  that would be a use of Charm.
+
+                                                              � Your character needs to contact the local under-
+                                                                  ground. Streetwise would convince the criminals
+                                                                  to believe you are not law enforcement.
+
+        Character options
+
+12 MECHASYS
+
+
+Science (Intellect)                                             � Your character wants to recall how much pressure
+                                                                    a ship can withstand.
+In any culture that is able to create mecha, that culture
+also must possess a vast understanding of the sciences.         � Your character needs to decipher ancient languages
+Physics, mathematics, engineering, thermodynamics,                  or break secret codes.
+and even theoretical sciences such as quantum physics
+are all necessary to uplift a society to the point where       YOUR CHARACTER SHOULD NOT USE THIS SKILL IF...
+mecha are possible. Those advancements lead to a mul-
+titude of other scientific breakthroughs that permeate          � Your character wants to chart a safe course through
+daily life. Having an advanced or even a basic under-               space. That would use Astrocartography.
+standing of those sciences can help reveal opportuni-
+ties and solve seemingly insurmountable challenges.             � Your character wants to cure an illness. That would
+                                                                    use Medicine.
+YOUR CHARACTER SHOULD USE THIS SKILL IF...
+                                                                � Your character attempts to build a piece of equip-
+ � Your character wants to calculate complex formu-                 ment. That would use Mechanics.
+     las to devise a new chemical compound.
+
+Talents                                                        Background: Enforcer
+
+The following talents allow characters from other              Tier: 1
+     careers to gain vital mecha skills as career skills. The  Activation: Passive
+background talents allow players to follow common char-        Ranked: No
+acter tropes found in mecha-based stories.
+                                                               When you take this talent, your character gains Coer-
+Tier 1                                                         cion or Melee as a career skill. In addition, your charac-
+                                                               ter adds j to social skill checks when interacting with
+Background: Athlete                                            others from this background.
+
+Tier: 1                                                        Background: Entertainer
+Activation: Passive
+Ranked: No                                                     Tier: 1
+                                                               Activation: Passive
+When you take this talent, your character gains Athlet-        Ranked: No
+ics or Coordination as a career skill. In addition, your
+character adds j to social skill checks when interacting       When you take this talent, your character gains Charm
+with others from this background.                              or Resilience as a career skill. In addition, your charac-
+                                                               ter adds j to social skill checks when interacting with
+Background: Business                                           others from this background or your fans.
+
+Tier: 1                                                        Background: Explorer
+Activation: Passive
+Ranked: No                                                     Tier: 1
+                                                               Activation: Passive
+When you take this talent, your character gains Knowl-         Ranked: No
+edge (Culture) or Negotiation as a career skill. In addi-
+tion, your character adds j to social skill checks when        When you take this talent, your character gains Medi-
+interacting with others from this background.                  cine or Survival as a career skill. In addition, your char-
+                                                               acter adds j to social skill checks when interacting
+                                                               with others from this background.
+
+                                                               Character options
+
+                                                                  MECHASYS 13
+
+
+Background: Martial Arts                                    Background: Spacer
+
+Tier: 1                                                     Tier: 1
+Activation: Passive                                         Activation: Passive
+Ranked: No                                                  Ranked: No
+
+When you take this talent, your character gains Brawl       When you take this talent, your character gains Astro-
+or Resilience as a career skill. In addition, your charac-  navigation or Piloting as a career skill. In addition, your
+ter adds j to social skill checks when interacting with     character adds j to social skill checks when interacting
+others from this background.                                with others from this background.
+
+Background: Mean Streets                                    This talent should be used in Sci-fi and Space Opera
+                                                            settings, or any setting that includes space travel.
+Tier: 1
+Activation: Passive                                         Background: Student
+Ranked: No
+                                                            Tier: 1
+When you take this talent, your character gains Brawl       Activation: Passive
+or Streetwise as a career skill. In addition, your charac-  Ranked: No
+ter adds j to social skill checks when interacting with
+others from this background.                                When you take this talent, your character gains Athlet-
+                                                            ics or Knowledge (Science) as a career skill. In addi-
+Background: Medical Technician                              tion, your character adds j to social skill checks when
+                                                            interacting with other students or academic teachers.
+Tier: 1
+Activation: Passive                                         Blast-Off
+Ranked: No
+                                                            Tier: 1
+When you take this talent, your character gains Medi-       Activation: Incidental
+cine or Resilience as a career skill. In addition, your     Ranked: No
+character adds j to social skill checks when interact-
+ing with others from this background.                       When using the Change Movement System maneuver
+                                                            while piloting a mecha, you may increase the speed of
+Background: Public Safety                                   your mecha to its maximum speed. The mecha suffers
+                                                            system strain equal to the amount its speed increased.
+Tier: 1
+Activation: Passive                                         But a Scratch!
+Ranked: No
+                                                            Tier: 1
+When you take this talent, your character gains Ranged      Activation: Incidental (Out of Turn)
+or Vigilance as a career skill. In addition, your charac-   Ranked: Yes
+ter adds j to social skill checks when interacting with
+others from this background.                                While piloting a mecha you may use the Limb Sacrifice
+                                                            incidental one additional time per encounter for each
+Background: Racer                                           rank in But a Scratch! Your mecha must still have an
+                                                            intact limb remaining (i.e. any non-torso location) to
+Tier: 1                                                     be able to use this talent.
+Activation: Passive
+Ranked: No                                                  Mecha Duelist
+
+When you take this talent, your character gains Driv-       Tier: 1
+ing or Mechanics as a career skill. In addition, your       Activation: Passive
+character adds j to social skill checks when interact-      Ranked: Yes
+ing with others from this background.
+                                                            When engaged with one or two enemy mecha, remove
+                                                            j from Brawl or Melee combat checks per rank of
+                                                            Mecha Duelist.
+
+        Character options
+
+14 MECHASYS
+
+
+Tier 2                                                    Lock-on Expert
+
+Criminal Record                                           Tier: 2
+                                                          Activation: Passive
+Tier: 2                                                   Ranked: Yes
+Activation: Passive
+Ranked: No                                                When using the Guided quality of a weapon to make
+                                                          an attack at the end of the round, upgrade the ability
+When you take this talent, your character gains Coer-     of the combat check a number of times equal to your
+cion, Skulduggery, and Streetwise as career skills. Your  character's ranks in Lock-on Expert.
+character upgrades the difficulty of any social skill
+check where the other party knows about the charac-       Officer Training School
+ter's criminal record.
+                                                          Tier: 2
+Martial Arts Master                                       Activation: Passive
+                                                          Ranked: No
+Tier: 2
+Activation: Passive                                       When you take this talent, your character gains Leader-
+Ranked: No                                                ship and Ranged as career skills.
+
+When you take this talent, your character gains Athlet-   Quick-step Retreat
+ics and either Brawl or Melee as career skills.
+                                                          Tier: 2
+Mecha Basics                                              Activation: Incidental (Out of Turn)
+                                                          Ranked: No
+Tier: 2
+Activation: Passive                                       Once per round when an opponent moves to engage a
+Ranked: No                                                mecha you are piloting, you may suffer 2 strain and 2
+                                                          system strain to immediately disengage from all targets
+When you take this talent, you gain Brawl and Mecha       you are currently engaged with. Once used, you may not
+Operation as career skills.                               use this talent again until the end of your next turn.
+
+Mecha Marksman                                            Tier 3
+
+Tier: 2                                                   Hard Target
+Activation: Passive
+Ranked: No                                                Tier 3
+                                                          Activation: Passive
+When you take this talent, your character gains Gun-      Ranked: No
+nery (Cannons) or Gunnery (Missiles) as a career skill.
+Once per session, you may add j to a skill check made     When a mecha you are piloting is the target of an attack,
+with the selected skill.                                  the Silhouette of your mecha is treated as one less.
+
+Mecha Technician                                          Missile Specialist
+
+Tier 2                                                    Tier: 3
+Activation: Passive                                       Activation: Passive
+Ranked: No                                                Ranked: No
+
+When you take this talent you gain Knowledge (Mecha)      When making a Gunnery (Missiles) check, you may
+and either Computers or Mechanics as career skills.       spend t to activate up to three qualities of the weapon
+                                                          instead of one. If a quality may be activated mul-
+                                                          tiple times, each activation counts as one of the three
+                                                          allowed with this talent.
+
+                                                          Character options
+
+                                                             MECHASYS 15
+
+
+        
+
+16 MECHASYS
+
+
+                                                                 Select Chassis
+                                                                Define Locations
+                                                              Movement Systems
+
+                                                                       Weapons
+                                                                      Upgrades
+
+Mecha
+
+Construction
+
+Mecha have captured the attention and imagina-                Consumables
+       tion of sci-fi and anime fans the world over. From
+lumbering behemoths trudging across the battlefield to        In Session Zero, players set the standard consumables
+nimble warriors dancing around laser and missile vol-         duration. Mecha need fuel and maintenance in order
+leys among the stars, mecha come in all shapes and sizes.     to operate at their peak. Some mecha's reactors provide
+The rules below allow you to create almost any mecha          power for centuries, but even those mecha must resup-
+you want; limited only by your imagination (and per-          ply and receive maintenance for other systems. Life
+haps your game master.)                                       support systems need refreshing after specific intervals,
+                                                              especially for mecha operating in environments hostile
+Silhouette                                                    to their pilots.
+
+During Session Zero, the group established the stan-          Low on Gas
+dard mecha silhouette for the setting (if there is one).
+Construct your mecha with this silhouette in mind.            We recommend setting this duration between a few
+Mecha that are smaller or larger may be rare or per-          hours to a day. For each duration period that passes,
+form specialized roles. If your setting does not have a       reduce the mecha's system strain by 5 until the mecha
+standard size for mecha, the players (and game master)        receives a tune up. Proper maintenance, usually 2 or 3
+may build mecha of any silhouette up to 5.                    hours with an engineer or team of engineers, restores
+                                                              this threshold.
+  If the players decided that the setting allows for mecha
+of different silhouettes, apply the following changes to        If the mecha is in an environment hostile to the occu-
+the starting BP. If the setting uses a standard size for all  pants when the consumable period elapses, each occu-
+mecha, ignore these adjustments.                              pant suffers 5 strain.
+
+� Silhouette 2 mecha: +10 BP, +1 Handling                     Price and Rarity
+� Silhouette 3 mecha: No change
+� Silhouette 4 mecha: -15 BP, -1 Handling                     In any given setting, mecha are expensive and dif-
+                                                              ficult for the average person to get a hold of. In many
+                                                              settings, armed mecha are the exclusive property of
+
+                                                              Mecha Construction
+
+                                                                  MECHASYS 17
+
+
+the military, making it illegal for the average citi-      Similarly, if a high-rarity weapon is lost or destroyed, it
+zen to purchase a combat mecha through legitimate          is more difficult to replace.
+means. The cost of a single mecha might be prohibi-
+tive as well, with a price tag numbering into the tens       To determine the mecha's final price:
+of millions or even billions.
+                                                            1. The mecha frame's rarity (Frame Pool rarity plus
+  Ultimately it's up to the game master to determine            the R&D pool rarity modifier, and multiply that
+the availability and cost of mecha in the setting. The          number by ten.)
+Genesys Expanded Players Guide (page 62) has
+a section that details how to calculate an approxi-         2. Add the rarity of each weapon.
+mate cost of a vehicle.
+                                                            3. Multiply that number by an amount appropriate to
+  Mechasys offers an additional method to determine             your setting. If you want the players to be able to
+a mecha's price and rarity. As a guideline, each Frame          purchase a mecha suit, use a multiplier in the thou-
+BP Pool has an initial rarity rating. Each R&D Pool has         sands. If you want a cost closer to real-world prices
+a rarity modifier. The total rarity rating determines the       for advanced military hardware, use a multiplier in
+uniqueness and cost of the basic mecha's frame.                 the millions or billions.
+
+  Additionally, each weapon mounted on the mecha             These values are abstract and narrative. Unless your
+has its own rarity, making certain weapon systems          setting particularly calls for it, most PCs won't be buy-
+more expensive and difficult to acquire than others.       ing their mecha from the open market, or even the
+If a mecha's arm or leg is destroyed, the mecha's rar-     black market. They acquire their mecha as part of the
+ity may affect the challenge of acquiring a replacement.   story rather than by commerce.
+
+Step 1: Determine Frame Pool
+
+The Frame BP Pool is the amount of engineering             Advanced: 100 Build Points, Rarity 5
+     and resources devoted to the construction of the
+frame of the mecha. You may spend Frame BP to gain         Advanced mecha excel in specialized roles. Mecha
+any mecha system, but Frame BP are the only way to         pilots who have proven themselves in battle receive
+increase the mecha's starting characteristics.             these mecha. Alternatively, they may belong to a small
+                                                           organization that lacks a vast military force, and do
+Basic: 50 Build Points, Rarity 3                           more with minimal support and fewer resources.
+
+Built for quantity, not quality, these mass-produced       Supreme: 150 Build Points, Rarity 7
+war machines and utility mecha manned by rank-
+and-file pilots with the backing of a large military       Piloted by top mecha aces, supreme suits are top-of-
+group or organization.                                     the-line machines. The capabilities of these mecha out-
+                                                           strip those of advanced models, allowing pilots to take
+                                                           on a dozen basic frame mechas.
+
+                            EXAMPLE: STEP 1
+
+Walt wishes to build a mecha for an upcoming               � All mecha are Silhouette 3.
+Mechasys campaign. His player group set the fol-           � Consumables limit is six hours.
+lowing construction limits during their Session Zero.      � All Chassis are available.
+                                                           � No Characteristics higher than 4.
+Based on these requirements, Walt is going to              � Frame BP Pool is Advanced (100 BP).
+build a Silhouette 3 mecha with a six hour Con-            � R&D Build Pool is Major (100 BP).
+sumables rating. He may spend up to 100 BP on
+mecha characteristics, and another 100 BP to
+spend on equipment and upgrades.
+
+        Mecha Construction
+
+18 MECHASYS
+
+
+Step 2: Select Chassis                                               Mecha Characteristics
+
+Chassis for mecha are the equivalent of Arche-                All mecha have characteristic ratings. They act
+     types and Species for characters. Chassis define         similar to those of player characters. These rat-
+a mecha's intended role: close-quarters combat, long-         ings represent the mecha's inherent toughness
+range assaults, defense, or utility. They have their          and strength, responsiveness, onboard compu-
+own strengths and weaknesses, as well as a special            tational ability, inner strength and power, and
+ability unique to that chassis.                               awe-inspiring looks. Mecha interface with their
+                                                              pilots much differently than any other vehicle.
+  Each chassis determines a mecha's starting char-            In many cases, the mecha's nature can merge
+acteristics, armor, hull trauma threshold, system             with that of the pilot, allowing their pilots to
+strain threshold, speed, handling, and a new vehicle          perform feats of great prowess. In other ways the
+attribute, hard points (used to determine how much            pilot can express their own expertise and abili-
+equipment a mecha can mount). If Mecha character-             ties through the mecha, allowing the mecha to
+istics change permanently during play, any derived            perform beyond its inherent capabilities.
+attributes change as well.
+                                                              When PCs determine a skill pool while piloting a
+Bombardier                                                    mecha, the following skills use the greater of the
+                                                              character's or the mecha's characteristics.
+Bombardiers are support units capable of transport-
+ing a significant amount of artillery to the field of         Skills marked with * are found in Chapter 2.
+battle. They specialize in missile systems, carrying
+much larger payloads and ammunition for those                 � Athletics (BRAWN)
+weapons than other mecha.
+                                                              � Brawl (BRAWN)
+ 2           2        3          3         1         1
+                                                              � Coercion (WILLPOWER)
+BRAWN       AGILITY  INTELLECT  CUNNING  WILLPOWER  PRESENCE
+                                                              � Computers (INTELLECT)
+� Hull Trauma Threshold: (Brawn * Silhouette) + 5
+� System Strain Threshold: (Willpower * Silhouette) + 5       � Coordination (AGILITY)
+� Armor: 1
+� Handling: -2                                                � Gunnery (Cannons) (AGILITY)
+� Hard Points: Brawn + 5
+� Max Speed: 1                                                � Gunnery (Missiles)* (INTELLECT)
+� Missile Swarm: Gunnery (Missile) weapons with
+                                                              � Leadership (PRESENCE)
+   Barrage increase that quality by 1.
+                                                              � Medicine (INTELLECT)
+
+                                                              � Melee (BRAWN)
+
+                                                              � Mechanics (INTELLECT)
+
+                                                              � Mecha Operation* (AGILITY)
+
+                                                              � Perception (CUNNING)
+
+                                                              � Skulduggery (CUNNING)
+
+                                                              � Stealth (AGILITY)
+
+                                                              � Vigilance (WILLPOWER)
+
+                                                              Mecha Construction
+
+                                                                  MECHASYS 19
+
+
+Brute
+
+Titans of the battlefield, brutes take and dish out pun-
+ishing blows. Their strong frames allow them to carry
+hard-hitting weapons and heavier armor plating. Once
+a mecha with a brute chassis gets moving, it takes a
+considerable amount of effort to stop them.
+
+ 3          2        1          3         2         1
+
+BRAWN      AGILITY  INTELLECT  CUNNING  WILLPOWER  PRESENCE
+
+� Hull Trauma Threshold: (Brawn * Silhouette) + 6
+
+� System Strain Threshold: (Willpower * Silhouette) + 4
+
+� Armor: 1
+
+� Handling: -2
+
+� Hard Points: Brawn + 5
+
+� Max Speed: 1
+
+� Juggernaut: When the brute would be immobi-
+   lized, knocked down, or otherwise moved against
+   its will, the pilot may spend 2 system strain to
+   negate that effect.
+
+Commander
+
+Command mecha protect squad leaders and forma-               Controller
+tion commanders. Their systems keep their pilots safe,
+secure, and in constant communication with their             Manipulating the battlefield in their favor, controllers
+forces. Even their carefully styled appearance inspires      specialize in controlling opposing units by pinning
+allied forces or intimidates their opposition.               them down or knocking them off balance. What they
+                                                             lack in raw power, they make up for with uncanny con-
+ 2          3        1          2         1         3        trol of the battlefield.
+
+BRAWN      AGILITY  INTELLECT  CUNNING  WILLPOWER  PRESENCE  21 32 13 2 13 31
+
+                                                             BRAWN       AGILITY INTELLECT CUNNING WILLPOWER PRESENCE
+
+� Hull Trauma Threshold: (Brawn * Silhouette) + 4            � Hull Trauma Threshold: (Brawn * Silhouette) + 3
+� System Strain Threshold: (Willpower * Silhouette) + 6
+� Armor: 1                                                   � System Strain Threshold: (Willpower * Silhouette) + 6
+� Handling: -1
+� Hard Points: Brawn + 5                                     � Armor: 1
+� Max Speed: 1
+� C&C (Command and Control) Suite: Characters                � Handling: -1
+
+   in the mecha's pilot or crew station upgrade all          � Hard Points: Brawn + 4
+   Leadership and Coercion checks once.
+                                                             � Max Speed: 1
+                                                             � Lockdown: On a successful hit, reduce the a
+
+                                                                cost of activating any one of the following quali-
+                                                                ties by one; Burn, Concussive, Disorient, EMP,
+                                                                Ensnare, or Knockdown.
+
+        Mecha Construction
+
+20 MECHASYS
+
+
+                                                           General Purpose
+
+                                                           General Purpose mecha provide support to their
+                                                           squads in a variety of roles. They normally represent
+                                                           the bulk of a mecha force's units with no particular
+                                                           specialty or area of expertise. Pilots of general purpose
+                                                           mecha need to think fast and be adaptable to changing
+                                                           situations, changing roles from one sortie to the next.
+
+                                                           2 32 12 2 12 32
+
+                                                           BRAWN      AGILITY INTELLECT CUNNING WILLPOWER PRESENCE
+
+                                                           � Hull Trauma Threshold: (Brawn * Silhouette) + 5
+                                                           � System Strain Threshold: (Willpower * Silhouette) + 6
+                                                           � Armor: 1
+                                                           � Handling: -1
+                                                           � Hard Points: Brawn + 5
+                                                           � Max Speed: 1
+                                                           � Starting BP: General purpose mecha begins play
+
+                                                              with an additional 10 Frame BP.
+
+                                                           Gladiator
+
+Defender                                                   Gladiators wade into close-quarters melee range with
+                                                           opponents and take them down with swift efficiency.
+Defenders take the hits and retaliate in kind or hold      They are sturdy enough to handle going toe-to-toe
+the position long enough for reinforcements to arrive.     with enemy mecha, but usually employ more offen-
+Built to take a large amount of punishment, defend-        sive capabilities and strategies. Skilled pilots can cut
+ers anchor many mecha formations. They draw in and         down entire formations of enemy mecha with blind-
+repel enemy attacks, protecting allied units from harm.    ing speed, ripping through their ranks with deadly,
+                                                           precision strikes.
+
+23 32 1 21 12 3                                            23 32 1 2 13 31
+
+BRAWN     AGILITY INTELLECT CUNNING WILLPOWER PRESENCE
+
+                                                           BRAWN      AGILITY INTELLECT CUNNING WILLPOWER PRESENCE
+
+� Hull Trauma Threshold: (Brawn * Silhouette) + 4          � Hull Trauma Threshold: (Brawn * Silhouette) + 5
+                                                           � System Strain Threshold: (Willpower * Silhouette) + 5
+� System Strain Threshold: (Willpower * Silhouette) + 4    � Armor: 1
+                                                           � Handling: 0
+� Armor: 2                                                 � Hard Points: Brawn + 5
+                                                           � Max Speed: 1
+� Handling: -1                                             � Close Quarter Specialist: Remove j when the mecha
+
+� Hard Points: Brawn + 5                                      performs a Brawl or Melee combat check.
+
+� Max Speed: 1
+
+� I'll Take The Hits: On your turn as a maneuver,
+   choose one vehicle within short range. When that
+   vehicle is targeted by a combat check, you may spend
+   a Story Point as an out-of-turn incidental to have the
+   attack target your mecha instead. This effect lasts
+   as long as the chosen vehicle remains within short
+   range, or until the start of your next turn.
+
+                                                                            Mecha Construction
+
+                                                                                MECHASYS 21
+
+
+Pursuit
+
+When the enemy slips through the line or simply runs                  EXAMPLE: STEP 2
+away, send in a pursuit mecha to intercept and engage.
+They can bring down or delay enemies until more               Walt is building his mecha as a mixed-range
+heavily armed units can join the attack. These mecha          mecha; able to engage targets in close combat
+rely on their speed to close in, strike, and speed away       and at a distance. He names it the Avatos Mk I.
+before the enemy can respond. Because of their inher-         Walt finds the Pursuit chassis a little too fragile
+ent fragility, most pursuit mecha rely on ranged attacks      for his needs. General Purpose has a nice bonus
+to bring down their foes, and lack the staying power for      to the BP, but Walt elects to go with the Striker
+sustained close-quarters combat.                              chassis with its bonus to the Aim maneuver
+                                                              from "Lethal Strikes."
+21 3 1 2 13 32
+                                                              Walt spends 30 BP to increase Brawn from 2 to
+BRAWN    AGILITY INTELLECT CUNNING WILLPOWER PRESENCE         3. This also increases the Avatos' Hull Trauma
+                                                              Threshold and Hard Points as well. He wants
+� Hull Trauma Threshold: (Brawn * Silhouette) + 3             the Avatos to "look cool," so he spends 50 BP
+� System Strain Threshold: (Willpower * Silhouette) + 5       buying up the mecha's Presence from 1 to 3.
+� Armor: 1                                                    That leaves him with 10 BP. That's not enough
+� Handling: +1                                                to increase another characteristic, so he moves
+� Hard Points: Brawn + 5                                      them into the R&D Pool to spend on equip-
+� Max Speed: 2                                                ment and upgrades.
+� Interceptor: When using the Accelerate or Decel-
+                                                              Sniper
+   erate maneuver, reduce the amount of system
+   strain suffered by 1 to a minimum of 0.                    As their name implies, snipers can hit targets from long
+                                                              distances. Their carefully calibrated systems use long-
+Scout                                                         range, direct-fire weapons to accurately strike down
+                                                              enemy forces. This precision comes at a price; sniper
+Scouts perform reconnaissance and intelligence gathering      mecha are less resilient and tend to carry less armor
+tasks. They specialize in locating the enemy, scanning their  than other models. They rely on their distance from
+defenses, and silently slipping away to report their find-    opponents to keep them safe.
+ings. Masters of stealth and evasion, their survival relies
+on not being seen. When spotted, their natural speed and      2 3 12 23 1 31
+evasion helps them outmaneuver their attackers.
+                                                              BRAWN   AGILITY INTELLECT CUNNING WILLPOWER PRESENCE
+
+21 3 12 23 1 32                                               � Hull Trauma Threshold: (Brawn * Silhouette) + 3
+
+BRAWN    AGILITY INTELLECT CUNNING WILLPOWER PRESENCE         � System Strain Threshold: (Willpower * Silhouette) + 6
+
+� Hull Trauma Threshold: (Brawn * Silhouette) + 4             � Armor: 1
+� System Strain Threshold: (Willpower * Silhouette) + 4
+� Armor: 1                                                    � Handling: -2
+� Handling: 0
+� Hard Points: Brawn + 5                                      � Hard Points: Brawn + 5
+� Max Speed: 2
+� Elusive: The mecha increases its Defense by 1, and          � Max Speed: 1
+
+   upgrades the ability of any skills checks made to          � Precision Targeting: Once per turn when making
+   avoid detection once.                                         a Gunnery (Cannons) check, the mecha may suf-
+                                                                 fer 4 system strain to decrease the difficulty of the
+                                                                 check by one.
+
+        Mecha Construction
+
+22 MECHASYS
+
+
+                                                           Support
+
+                                                           Support mechs fill the unglamorous, but incredibly impor-
+                                                           tant, roles within a mechanized force. Support mecha are
+                                                           a favorite of field mechanics, combat search and rescue
+                                                           units, combat medics, engineers, and other non-combat-
+                                                           ants. Equipped to survive the harshest environments, they
+                                                           have sturdy frames, and heavily shielded redundant inter-
+                                                           nal systems. In addition, many support mecha come with a
+                                                           suite of integrated tools specific to their role. For example, a
+                                                           field mechanic prefers a repair suite, a combat engineer or
+                                                           siege mecha uses special scanners and heavy construction
+                                                           equipment, a search and rescue unit uses a sophisticated
+                                                           medical system and ground-penetrating radar.
+
+                                                           2 32 13 21 13 31
+
+                                                           BRAWN    AGILITY INTELLECT CUNNING WILLPOWER PRESENCE
+
+Striker                                                     � Hull Trauma Threshold: (Brawn * Silhouette) + 4
+
+As an assault mecha, strikers carry a vast array of weap-   � System Strain Threshold: (Willpower * Silhouette) + 5
+ons to be brought to bear on the enemy. They move
+through the battlefield destroying mecha or leaving         � Armor: 1
+them with damaged systems. Closing in on a striker
+may bring you within the minimum range of their             � Handling: -1
+cannons, but strikers employ close range weapons to
+handle such situations.                                     � Hard Points: Brawn + 4
+
+2 3 1 2 13 31                                               � Max Speed: 1
+
+BRAWN    AGILITY INTELLECT CUNNING WILLPOWER PRESENCE       � Onboard Tool Suite: The mecha is considered to
+                                                                have "the right tool for the job," allowing the pilot
+� Hull Trauma Threshold: (Brawn * Silhouette) + 4               to make Computers, Mechanics, and Medicine
+� System Strain Threshold: (Willpower * Silhouette) + 5         checks without having to leave their mech.
+� Armor: 1
+� Handling: -1                                             Purchase Characteristic Increases
+� Hard Points: Brawn + 5
+� Max Speed: 1                                             After selecting your chassis, you may spend their Frame
+� Lethal Strikes: Once per turn when using the             BP to raise the mecha's characteristics. The cost to
+                                                           increase these characteristics is the same as purchasing
+   Aim maneuver, add a to the results of the next          characteristics for Player Characters; ten times the value
+   combat check.                                           the characteristic is being raised to. As with PC charac-
+                                                           teristics, you must purchase each mecha characteristic
+                                                           improvement sequentially. For example increasing a
+                                                           characteristic from 1 to 3 requires 50 BP (20 to increase
+                                                           from 1 to 2, then another 30 to increase from 2 to 3).
+
+                                                             Add any unspent Frame BP to the R&D BP Pool.
+
+                                                           Base Derived Attributes
+
+                                                           Once you have determined the mecha's starting char-
+                                                           acteristics, record the mecha's silhouette and consum-
+                                                           ables ratings, as determined during Session Zero. Then
+                                                           calculate the mecha's base hull trauma threshold and
+                                                           system strain threshold.
+
+                                                                    Mecha Construction
+
+                                                                        MECHASYS 23
+
+
+Step 3: Determine R&D Pool
+
+The R&D BP Pool represents the amount of additional       Extreme: 150 BP, +2 Rarity
+     development that went into the PC's mecha. You may
+spend these points on additional limbs and locations,     This level of modification makes the mecha unique.
+increasing armor and thresholds, and buying weapons       Examples of extreme mecha include experimental pro-
+and equipment. The group determined the amount of         totypes, or a legacy mecha frame handed down through
+points available in the R&D Pool during Session Zero.     a lineage of pilots.
+
+  Remember, any unspent Frame BP become part of           Gaining Additional BP
+the R&D BP Pool.
+                                                          After play begins, mecha accrue additional BP simi-
+Minor: 50 BP, +0 Rarity                                   lar to how characters earn XP. The group determines
+                                                          the rate of BP advancement and when it may be spent
+These mecha are either fresh off the assembly line, had   during Session Zero. You may spend these earned
+minor modifications to prepare them for battle, or had    BP on any option or equipment listed in this section
+a minimal development cycle before being placed into      such as mecha locations, speed, movement systems,
+mass production.                                          weapons, and upgrades.
+
+Major: 100 BP, +1 Rarity                                    If you replace one system with another, such as
+                                                          replacing a light beam cannon (15 BP) with a heavy
+These mecha have spent years on the drawing boards and    beam cannon (40 BP), you receive a refund of the
+even more in field testing before production. Alterna-    BP cost of the system being replaced. In the example
+tively, these mecha have seen some action, and received   above, the replacement effectively costs 25 BP.
+significant time and attention by mechanics.
+
+Step 4: Define Mecha Locations
+
+Even the smallest mecha carries a formidable list of      Torso
+     weapons and equipment. Engineers carefully dis-
+tribute this equipment across the mecha to maintain its   Whether it's called the hull, core, fuselage, or main
+delicate gyroscopic balance.                              body, the Torso is the location of the mecha's power
+                                                          plant, drive systems, and, in most cases, the pilot. The
+  All mecha frames start with a torso and five addi-      torso is the attachment point for all other locations.
+tional locations. The most common configuration cre-
+ates a humanoid shape with two arms, two legs, and a      Arms
+head. Additional locations cost 5 BP each.
+                                                          Not used for locomotion, these limbs end with
+  All weapons, equipment, and systems must be placed      some sort of manipulator. Common manipulators
+in a location. The pilot's compartment also must be       are hands, claws, or pincers. Arms allow mecha
+placed in a location, usually the torso or head. Equip-   to mount additional weapons, utilize handheld
+ment placed in locations may gain limitations to their    objects, and make physical strikes. Alternatively,
+usefulness and utility. For example, weapons mounted      players may choose to mount weapons in place of
+on a leg or wing have a more limited firing arc than one  manipulators at the end of their arms. This design
+mounted on an arm or head.                                choice provides both benefits and drawbacks as
+                                                          listed in Table 3-1: Mecha Locations.
+  The benefits and limitations of each location type
+are listed below.
+
+        Mecha Construction
+
+24 MECHASYS
+
+
+Head                                                      Turret
+
+A location dedicated to observation and sensor place-     Dedicated weapon banks, turrets grant a mecha the
+ment, the head helps anthropomorphize the mecha. It       ability to pack a lot of firepower into a smaller space.
+may look like an actual humanoid's head or be more        In addition, their rotating mounts allow those weapons
+animalistic or alien. It may even look more like an       to be directed into almost any direction, threatening
+observation dome or cockpit.                              any target within range no matter the angle of attack.
+                                                          The main drawback is a mecha could lose a significant
+Legs                                                      amount of firepower if their turret is destroyed.
+
+Legs provide locomotion. While usually mounted in         Wings
+pairs, alternative leg arrangements exist, such as tri-
+pod walkers. Legs make great places to mount move-        Wings provide speed and maneuverability to a mecha.
+ment and weapon systems, and allow your mecha to          Even ground vehicles can benefit from having wings,
+physically strike targets.                                creating more downward force, increasing traction
+                                                          and maneuverability.
+Movement Platform
+                                                          Split Systems
+Movement platforms are locations specifically designed
+to receive movement systems. Some examples of             Hard points: 1
+movement systems are thruster backpacks, tracked or
+wheeled bases, or even giant mecha riding platforms       Systems and weapons can be split between two loca-
+such as surf-, skate-, or hover-boards.                   tions to increase its durability. A split system takes up an
+                                                          additional hard point space and occupies two locations.
+Tails (Tentacles)                                         When a location that houses part of the split system is
+                                                          destroyed, that system continues to function until the
+These flexible spindly limbs grant any equipment          destruction of the other location or the entire mecha. A
+mounted in them a superior position in most situations.   Critical Hit that compromises a specific system knocks
+Tails twist and writhe around, allowing for strikes from  out the system in both locations. For example, a Propul-
+unexpected angles of attack, reach above the battlefield  sion Damaged Critical Hit takes out all movement in a
+for a better vantage point, or entangle opponents. The    mecha, even one with a split movement system.
+cost for this mobility is decreased durability.
+
+EXAMPLE: STEP 3 AND 4
+
+With the points left over from Step 2, Walt has           Walt decides to place the cockpit inside the torso,
+110 BP to purchase equipment, weapons, and                so a lucky Critical Hit to the head doesn't take out
+upgrades. First, he decides what locations the            the Avatos before it exceeds its Hull Trauma Thresh-
+mecha has. Walt wants a humanoid-shaped                   old. With a Silhouette of 3, the torso provides 3 hard
+mecha, so he uses his five free locations on a head,      points for equipment. Two arms allow the Avatos to
+two arms, and two legs. Walt considers a series of        make brawl attacks. He includes hand servos with
+small wings on the back of the Avatos, but look-          the arms to use handheld weapons. Having two legs
+ing at his BP budget and considering the weapons          gives the Avatos the walking movement system for
+he wants to buy, he elects to save his BP for now.        free, and it can perform brawl attacks with its legs.
+He might add them after earning more BP during            None of these selections ended up costing Walt any
+play to make the Avatos Mk II.                            BP, so he still has 110 BP to spend.
+
+                                                          Mecha Construction
+
+                                                              MECHASYS 25
+
+
+TABLE 3-1: MECHA LOCATIONS
+
+Location Fire Arc           Specifications
+
+Torso     Front or Rear     Torsos may not be the target of any Location Destruction Critical Hit or Location Sacrifice effect.
+                            A mecha may have only one torso.
+                            A torso may mount equipment with a number of total hard points equal to the mecha's Silhouette.
+
+Arms      Front and Left    The mecha with an arm may make Brawl skill checks with the following weapon profile
+          or                (Brawl; Damage Brawn +0; Critical 5; Range [Engaged]; Disorient 2, Knockdown).
+          Front and Right
+                            � Hand Servos: May or may not have a hand servo. A hand servo allows the mecha to wield one
+                               handheld weapon with that arm. There is no BP cost to add or remove a hand servo from an arm.
+
+                            � Weapon Hand: Weapons mounted in an arm in place of a hand servo adds a to all combat checks
+                               made with that weapon. Each arm may only have one weapon mounted in place of a hand. Increase
+                               the difficulty of any skill check that would benefit from having a hand servo by one.
+
+Head      Front, Left, and  Any crew stations in the head grants j to all Perception and Vigilance checks to a crewmember
+          Right             seated at the station. Any crewmember in the head that suffers involuntary wounds or strain
+                            increase the amount suffered by 1.
+
+                            If the pilot station is in the head of the mecha, the Torso can mount one additional piece of
+                            equipment. This benefit only increases the number of hard points that may be assigned to the
+                            torso, and does not increase the mecha's hard point limit overall.
+
+                            If mecha has legs, it must have at least two legs.
+
+                            A mecha with legs may make Brawl skill checks with the following weapon profile (Fire Arc Front,
+                            Right, and Rear or Front, Left, and Rear; Brawl; Damage Brawn+0; Critical 5; Range [Engaged];
+                            Disorient 2, Knockdown).
+
+Legs      Front or Rear Grants the mecha the Walking Movement System at no additional BP or hard point cost (see
+
+                            Table 3-2).
+
+                            Having more than two legs stabilizes the mecha. If a mecha has three or more legs, the number of
+                            a required to activate the Knockdown quality against the mecha is increased by 1. In addition,
+                            the number of h needed to knock the mecha prone is increased by 1.
+
+Movement  None              Represented as tread-base, wheeled systems, rotor mounts, or thruster banks.
+Platform
+                            Movement systems mounted in a movement platform do not cost hard points.
+
+                            Each location that is designated as a movement platform adds 1 to the mecha's speed or handling.
+                            Each bonus may only be chosen once (so a mecha with 3 locations assigned to the movement
+                            platform increases its speed by 1 and its handling by 1).
+
+                            Movement platforms count as a single limb for the purposes of Critical Hits and location
+                            destruction/sacrifice, no matter how many locations it is allocated to.
+
+                            Mecha can have both a movement platform and legs. In such instances, the movement platform is
+                            either a large backpack or is stowed up and away while the mecha is walking.
+
+Tails (Tentacles) All       If the mecha has a tail or tentacle it may make Brawl skill checks with the following weapon profile
+                            (Fire Arc all; Brawl; Damage Brawn +0; Critical 5; Range [Engaged]; Entangle 1)
+
+                            Tail mounted weapons and equipment adds a to all skill checks made with them.
+
+                            Tails are easier to destroy. When an attacker scores a Critical Hit against a mecha with a Tail, they
+                            may choose to sever a tail automatically in lieu of the standard Critical Hit roll.
+
+Turret    Front             Equipment mounted in Turrets reduce their hard point cost by 1 to a minimum of 1.
+                            Movement Systems may not be placed in Turrets.
+
+Wings     Front             Increase the mecha's handling or speed by 1 per pair of wings (the same bonus cannot be chosen
+                            more than once). When one wing is destroyed the mecha loses the bonus granted by that pair of
+                            wings until it is repaired.
+
+        Mecha Construction
+
+26 MECHASYS
+
+
+Step 5: Movement Systems                                  TABLE 3-2: MOVEMENT SYSTEMS
+
+Hard points: 1 per system                                  Movement Benefit
+                                                           System
+Once you have built the mecha's basic frame and loca-
+      tions, determine how the mecha moves around.        Walking  Remove jj caused by terrain from all Mecha
+Mecha with leg locations gain the walking movement                 Operation skill checks.
+for free. Mecha without legs gain one movement system
+at no cost. Additional modes of movement cost 5 BP and    Ground   Represents treads, wheels, or ground-effect hover
+1 hard point per system.                                  Aquatic  systems. Maximum speed increased by 1 while on
+                                                          Flight   flat surfaces (as determined by the GM).
+Maximum Speed
+                                                                   Choose one:
+Hard points: 0                                                     � Maximum speed increased by 1 while on the
+
+  To determine your mecha's speed, take the starting                  surface of the water.
+maximum speed granted by the mecha's chassis and                   � Ignore difficult terrain while underwater.
+add any bonuses granted by the mecha's locations.
+This is the mecha's maximum speed. You can increase                Represents thrusters, rotors, or other gravity-
+it by spending BP. The cost to increase your mecha's               defying flight systems.
+maximum speed is 5 times the new value in BP. This is              Maximum speed increased by 1 while in the air.
+sequential. For example, to go from maximum speed 3                Does not grant the mecha spaceflight (see
+to 4 costs 20 BP, and then from 4 to 5 is another 25 BP.           Equipment below).
+
+Handling                                                         Do you even lift, aniki?
+
+Even the largest, clumsiest mecha can improve its         A mecha's encumbrance capacity represents its
+maneuverability by increasing handling. You may rep-      internal cargo space. How much a mecha can
+resent these improvements with vented vernier thrust-     lift with its limbs is a different matter. A mecha
+ers, repulsor jets, or even maneuvering fins.             can normally lift smaller objects with little dif-
+                                                          ficulty (subject to GM's ruling). As the object
+  Each chassis has a starting handling value. Some chas-  gets closer to the size of the mecha, the lifting
+sis are inherently more maneuverable than others. You     difficulty increases, requiring an Athletics check
+improve your mecha's handling by purchasing upgrades      to successfully lift the object.
+(see page 34), or by having certain locations on your
+mecha such as wings or movement platforms.                Table 3-3: Lifting Objects represents the diffi-
+                                                          culty of lifting an object the mecha controls. A
+  When making a Brawl of Melee skill check, mecha         mecha may first need to skillfully grab an object,
+add b equal to the mecha's negative handling value.       especially if the object attempts to resist.
+
+       EXAMPLE: STEP 5                                    TABLE 3-3: LIFTING OBJECTS
+
+Walt wants the Avatos to fly, so he purchases a           Object is...              Difficulty
+Flight system for 5 BP and mounts it in the torso.
+The torso now has 2 hard points remaining, and            Mecha's silhouette -2 or less. Simple task (-)
+the Avatos has 7 hard points left overall. While
+flying, the Avatos has a maximum speed of 2.              Mecha's silhouette -1     Easy (k)
+
+He wants the Avatos to move faster, so Walt spends        Mecha's silhouette        Hard (kkk)
+10 BP to improve its maximum speed to 2, and 3
+while flying. Walt now has 95 BP remaining.               Mecha's silhouette +1 or  Formidable (kkkkk)
+                                                          greater.
+
+                                                                                    Mecha Construction
+
+                                                                                        MECHASYS 27
+
+
+Step 6: Secondary Attributes
+
+Hull Trauma Threshold, System Strain                      Passenger Capacity
+Threshold, and Armor
+                                                          Hard points: 1 per compartment
+These vehicle characteristics operate according to
+the standard Vehicle Rules found on page 220 of the       Some mecha can carry passengers. This is common
+Genesys Core Rulebook. Each chassis has an ini-           among troop transport mecha designed to carry
+tial value for hull trauma and system strain thresh-      small squads of soldiers or participate in rescue
+olds as well as armor. You can improve these further      operations. Passengers may not take any vehicle
+by purchasing upgrades (see page 34).                     actions or maneuvers.
+
+Crew Complement                                             Some mecha cockpits have a rumble seat, a single
+                                                          fold-down/cramped passenger seat located in the
+Hard points: 1                                            mecha's pilot compartment. There is no cost to add
+                                                          this feature. Additional passenger capacity costs 1 hard
+Some mecha possess several crew stations, allowing        point each, allowing the mecha to carry a number of
+multiple operators to handle various roles in the mecha.  passengers equal to twice its silhouette.
+Movement platforms may have a station to facilitate
+repairs or rerouting power. Arms and legs may have
+stations for gunners, while the head could have a sta-
+tion for a commander to direct actions from.
+
+  Adding additional crew complement costs 0 BP
+and 1 hard point. Each purchase adds a number of
+crew stations up to mecha's Intellect.
+
+  Each crewmember station occupies a location on
+the mecha. These stations may be all in one location
+or spread out across the mecha's frame. Each station
+increases the mecha's encumbrance capacity by 4.
+
+Encumbrance Capacity
+
+Hard points: 1
+
+Encumbrance capacity defines how much equip-
+ment or cargo a mecha can hold. The base amount
+equals the mecha's silhouette times its Brawn char-
+acteristic. Purchasing additional cargo space costs 1
+hard point and adds ten times the mecha's silhouette
+to its encumbrance capacity. There is no BP cost to
+increase this value.
+
+                            EXAMPLE: STEP 6
+
+Based on the Striker chassis and Walt's build choices,      3           3         1          2         3         3
+the Avatos' base stats look like this:
+                                                            BRAWN      AGILITY   INTELLECT  CUNNING  WILLPOWER  PRESENCE
+Walt envisions the Avatos as a single-pilot machine,
+so he puts no extra points into Crew Complement.            3           2         -1        M/R DEFENSE      ARMOR
+This means the only passenger space is the free rum-
+ble seat. He is satisfied with the Avatos' Encumbrance    SILHOUETTE  MAX SPEED  HANDLING    00              1
+Capacity of 9. Walt still has 95 BP remaining.
+                                                                                            HT THRESHOLD  SS THRESHOLD
+
+                                                                                              13            14
+
+        Mecha Construction
+
+28 MECHASYS
+
+
+Step 7: Install Weapons
+
+Most commonly used to wage war, mecha frequently               some of the weapon's hard points mounted on the mecha.
+       carry one or more weapons to use in combat. They        Any remaining hard points require the mecha to have
+may mount these weapons in frame locations. Mecha              an equal number of hand servos available to utilize the
+with hand servos can also wield weapons in them. Dur-          weapon. Narratively, the weapon may be predominantly
+ing combat the mecha operator chooses the best weapon          mounted on a back or limb with a handle the mecha
+to employ at any given time, utilizing different weapons       grasps to use the weapon.
+at different ranges or combat styles.
+                                                               Weapon Types
+Weapon Placement
+                                                               Mecha weapons fall under five categories; beam weapons,
+When adding weapons to a mecha, you choose whether             ballistic weapons, energy blades, melee weapons, and self-
+to mount it into the frame or construct a weapon the           propelled weapons. These weapons deal damage in one of
+mecha holds in its hand servos. Mounted weapons have           three ways: energy, physical, or explosive. Some mecha pos-
+the advantage of always being at the ready, and draw-          sess upgrades which protect against specific damage types.
+ing power or ammunition from internal sources. By
+contrast, handheld weapons normally do not take up             Ballistic Weapons (Physical)
+space within the mecha. They carry their ammunition
+within the weapon itself, or attached to another exter-        Ballistic weapons hurl a physical projectile of some
+nal ammo source. They can be disarmed or knocked               sort at opponents. These weapons include chemically-
+loose while they're stowed on the mecha.                       driven slugthrowers, electromagnetic railguns, bows,
+                                                               or bladed disks.
+Handheld
+                                                               Beam Weapons (Energy)
+You may apply the Handheld quality to any weapon (see
+Handheld quality, page 30). There is no additional BP          Beam weapons employ some form of energy to inflict
+cost to apply this quality. The weapon requires one less hard  harm upon their target at a distance. This energy can take
+point per rank of the Handheld quality. The weapon still       many forms: laser, heat, particle, ion, or even more eso-
+requires a location on the mecha, representing its stowed      teric forms such as psychic or magic energy. These expen-
+location, like a scabbard, holster, or carrying clamp. No      sive weapons punch through enemy armor and defenses,
+location may have more than two handheld weapons               leaving gaping, searing holes in their targets.
+assigned to it. Handheld weapons cannot be split between
+two locations per the split systems option (see page 25).      Energy Blades (Energy)
+
+Mounted                                                        Like beam weapons, energy blades use various forms
+                                                               of energy to damage opponents. They create a plane of
+Mounting weapons to a location on the mecha's frame            energy from powerful short range emitters to slice a
+keeps them from being disarmed and protects them               target's form. More expensive than their physical coun-
+from most forms of harm. Once assigned to a location,          terparts, energy blades are easier to strike with and can
+they may fire into the firing arcs associated with that        carve through unprotected weapons.
+location (see page 26). A critical hit or limb sacrifice
+that destroys the location also destroys the weapon.           Melee Weapons (Physical)
+
+  The Sunder quality only affects mounted weapons              Melee weapons are gigantic mecha versions of tra-
+when the attacker uses the Aim maneuver on that spe-           ditional close-quarters weapons. They inflict harm
+cific weapon or location. Shields are an exception; if a       through kinetic force, smashing or cutting their way
+mounted shield provides defense during the attack, the         through the armor plating of enemy mecha.
+Sunder quality affects the shield as normal.
+                                                               Self-propelled Weapons (Explosive)
+Handheld and Mounted
+                                                               These weapons deal damage with explosive force.
+Some extremely large weapons may take up 2 or more             These weapons come with or without a guiding system.
+hard points. Mecha can help off-set this size by having        Bazookas and grenades rely on the skill of the pilot and
+                                                               mecha, where missile systems have internal tracking
+                                                               systems to guide them to the target.
+
+                                                               Mecha Construction
+
+                                                                   MECHASYS 29
+
+
+New Qualities                                                    Knockdown Quality and Mecha
+
+Mechasys introduces several new qualities to weap-            Some mecha weapons in Mechasys have the
+ons, armor, and equipment.                                    Knockdown quality. When a target is hit with
+                                                              a weapon with the Knockdown quality, the
+Barrage                                                       amount of a required to trigger Knockdown
+                                                              equals the silhouette of the targeted mecha.
+In many instances, mechas fire missiles in volleys.           Mecha are immune to Knockdown from per-
+Rarely does every missile from the barrage hit a tar-         sonal scale weapons.
+get, but nearby detonations can inflict additional
+damage. The Barrage quality represents this type of           When traveling at a speed greater than 0, mecha
+missile attack.                                               affected by Knockdown suffer an amount of sys-
+                                                              tem strain equal to their current speed as they
+  After a successful attack, a weapon with the Bar-           stumble and skid along the ground. Their cur-
+rage quality may spend a to add damage equal to               rent speed is reduced to zero.
+the Barrage rating to one hit. Players may activate
+this quality multiple times, each time applied to a           Airborne or submerged mecha are not knocked
+different hit from the attack. If both Blast and Bar-         prone and instead suffer jj to all skill checks
+rage activate during a successful hit, add the Barrage        until the end of their next turn as they struggle
+rating to the Blast damage.                                   to regain control.
+
+EMP                                                          During a combat check made against a mecha with a
+                                                           handheld weapon, the attacker may disarm one of the
+EMPs (electromagnetic pulses) overload and disable         target mecha's handheld weapons by spending aaa.
+the electronic systems of whatever object they strike.     If a location is destroyed, all handheld weapons held or
+These pulses can render modern devices and vehicles        stored in that location immediately come loose and fall
+useless, potentially disabling vital equipment such as     to the ground (or drift away, if in zero-G).
+motor systems, guidance computers, and life support
+equipment. Time and effort repairs such systems, but       Long Shot
+losing them in a crisis has dire consequences.
+                                                           Some weapons work best at longer ranges. Designed
+  Weapons with this quality may spend aa after a           with powerful targeting and tracking systems, these
+successful combat check to deal system strain damage       weapons deliver long-distance attacks with potent
+equal to the rating. If the object struck does not have a  accuracy. As a trade-off, they have difficulty traversing
+system strain value, it is damaged two steps as per the    and tracking targets at closer ranges.
+rules on page 89 of the Genesys Core Rulebook.
+EMP damage can knock a character's cybernetics               Ranged weapons with this quality reduce the diffi-
+offline with potentially life ending results.              culty of attacks at extreme and strategic range by 1, and
+                                                           increase the difficulty of attacks at short and medium
+  An object, armor, or vehicle (including mecha) with      ranges by 1.
+the EMP quality is immune to EMP damage.
+
+Handheld
+
+Only mecha with hand servos may utilize weapons
+with the handheld quality. The mecha must use a num-
+ber of hand servos equal to the handheld quality rank
+to wield the weapon.
+
+  To wield a handheld weapon, a mecha uses the Man-
+age Gear maneuver. If the operator has the Quick Draw
+talent, they may apply that talent in vehicle scale as
+well. While wielded, the weapon can attack the front,
+right, or left arcs. If wielding the weapon requires only
+one hand servo, it may also attack the rear arc.
+
+        Mecha Construction
+
+30 MECHASYS
+
+
+TABLE 3-4: BALLISTIC WEAPONS
+
+Name        Skill Dam Crit           Range      HP BP    Rarity Special
+
+Ballistic   Gunnery (Cannons) 2 4    Medium     15       2
+Cannon                               Medium     1 10
+                                     Long       1 15
+Vulcan Gun Gunnery (Cannons) 1 4     Long       2 25     3  Auto-fire
+                                     Long       2 25
+Light Cannon Gunnery (Cannons) 2 4   Short      1 30     3  Disorient 1
+                                     Long       2 30
+Rotary Cannon Gunnery (Cannons) 2 4  Strategic  2 40     4  Accurate 1, Auto-fire, Prepare 1
+                                     Extreme    2 50
+Heavy Cannon Gunnery (Cannons) 4 3                       5
+
+Scattergun  Gunnery (Cannons) 3 3                        4  Blast 1, Knockdown
+
+Bazooka     Gunnery (Cannons) 3 4                        5  Breach 1, Cumbersome 3, Vicious 1
+
+Sniper Cannon Gunnery (Cannons) 7 3                      7 Accurate 1, Long Shot, Prepare 2, Slow-Firing 1,
+                                                                      May run out of Ammo on hhh
+
+Railgun     Gunnery (Cannons) 6 4                        7
+
+TABLE 3-5: BEAM WEAPONS
+
+Name        Skill Dam Crit Range HP BP                   Rarity Special
+
+Energy Cannon Gunnery (Cannons) 2 3 Medium 1 10          3  Accurate 1
+
+Pulse Gun   Gunnery (Cannons) 1 3 Medium 1 15            4  Accurate 1, Auto-fire
+
+Light Beam  Gunnery (Cannons) 2 3 Long 1 15              4  Accurate 1
+Cannon
+
+Beam Cannon Gunnery (Cannons) 3 3 Extreme 1 25           6  Accurate 1
+
+Beam Gatling Gunnery (Cannons) 2 3 Long 2 30             5  Accurate 2, Auto-fire, Prepare 1
+
+Shock Beam Gunnery (Cannons) 3 3 Medium 1 30             4  Accurate 1, Blast 1, EMP 2
+
+Plasma      Gunnery (Cannons) 3 3 Short 1 40             8  Blast 1, Burn 2, Vicious 2
+Thrower
+
+Beam Bazooka Gunnery (Cannons) 3 3 Extreme 2 40          7  Blast 2, Knockdown, Slow-Firing 1
+
+Heavy Beam Gunnery Cannon (Cannons) 5 2 Extreme 2 40     5  Accurate 1, Cumbersome 3
+
+Sniper Beam Gunnery Cannon (Cannons) 8 2 Strategic 3 55  7 Accurate 1, Cumbersome 3, Long Shot, Vicious 1,
+                                                                      May run out of ammo on hhh
+
+                                                                                   Mecha Construction
+
+                                                                                       MECHASYS 31
+
+
+TABLE 3-6: ENERGY BLADES
+
+Name           Skill Dam Crit Range            HP BP   Rarity Special
+
+Brawl Weapons                                  1 10
+                                               1 30
+Beam Claws     Brawl        1  3      Engaged          4         Vicious 2
+                                               15
+Beam Katar     Brawl        2  3      Engaged  1 20    6         Breach 1, Sunder
+                                               1 25
+Melee Weapons                                  1 50
+                                               1 20
+Short Blade    Melee        1  3      Engaged          3
+
+Long Blade     Melee        2  3      Engaged          5         Accurate 1, Sunder
+
+Saber          Melee        3  3      Medium           6         Guided 3, Sunder, Slow-Firing 2
+Boomerang
+
+Heavy Blade    Melee        3  2      Engaged          6         Accurate 1, Sunder, Unwieldy 2, Vicious 1
+
+Beam Shield    Melee        0  4      Engaged          6         Defensive 1, Deflection 2, Inaccurate 1
+
+TABLE 3-7: SELF-PROPELLED WEAPONS
+
+Name           Skill           Dam Crit        Range   HP BP  Rarity Special
+
+Grenade        Gunnery (Missiles) 2   4        Medium  1 10   4             Blast 2
+
+Rocket Launcher Gunnery (Missiles) 4  3        Long    1 20 6               Blast 4, Limited Ammo 3
+
+Mini-Missile   Gunnery (Missiles) 2   4        Long    1 25 5               Barrage 2, Blast 2, Guided 3
+Launcher
+                                                                            Blast 4, Guided 3, May run out of
+Medium Missile Launcher Gunnery (Missiles) 4 3 Extreme 1 35 6               ammo on hhh
+                                                                            Barrage 4, Blast 4, Guided 3, May run
+Volley Missile Launcher Gunnery (Missiles) 4 3 Extreme 1 45 7               out of ammo on hhh
+                                                                            Blast 6, Guided 3, Limited Ammo 3,
+Heavy Missile Launcher Gunnery (Missiles) 6 3 Strategic 2 45 8              Long Shot
+
+        Mecha Construction
+
+32 MECHASYS
+
+
+TABLE 3-8: MELEE WEAPONS
+
+Name            Skill Dam Crit Range  HP BP             Rarity Special
+
+Brawl Weapons
+
+Claws           Brawl  1  5  Engaged 0 5                2
+                Brawl
+Knuckle Duster  Brawl  2  5  Engaged 0 15               3  Knockdown
+                Brawl
+Hammerfist             3  4  Engaged 1 20               4  Knockdown, Cumbersome 3
+
+Demolition             5  5  Engaged 1 55               8  Concussive 1, Knockdown, Sunder, Slow-Firing 1
+Gauntlet
+
+Melee Weapons
+
+Combat Knife    Melee  2  4  Engaged 1 5                2
+Light Bludgeon  Melee
+Whip            Melee  3  5  Engaged 1 5                2  Disorient 1
+Blade           Melee
+Monoblade       Melee  0  5  Short    1 10              3  Ensnare 2, Unwieldy 2
+Combat Saw      Melee
+Heavy                  2  3  Engaged 1 10               3
+Bludgeon        Melee
+Rocket Punch           2  2  Engaged 1 20               3  Sunder
+Mega-Blade      Melee
+Siege Axe       Melee  3  4  Engaged 1 25               4  Auto-fire
+Light Shield    Melee
+Heavy Shield    Melee  5  4  Engaged 2 25               5  Cumbersome 3, Disorient 2, Knockdown
+                Melee
+                       2  4  Medium 1 30                4  Cumbersome 3, Guided 3, Slow-Firing 1
+
+                       6  3  Engaged 2 35               6  Unwieldy 3, Vicious 1
+
+                       6  2  Engaged 2 60               9  Cumbersome 3, Sunder, Vicious 2
+
+                       0  5  Engaged 1 5                2  Defensive 1, Deflection 1, Inaccurate 1
+
+                       0  5  Engaged 1 15               4  Defensive 2, Deflection 2 ,Inaccurate 2
+
+                             EXAMPLE: STEP 7
+
+Time to arm the Avatos. Walt wants his mecha to         and long energy blades cost 20. Looking at what else
+have a beam cannon, two beam swords, a defensive        he wants and his remaining BP, Walt chooses the two
+cannon in the head, and a shield.                       short blades. He makes them handheld and they are
+                                                        stowed on the mecha's hips; one on each leg.
+Starting with the Avatos' main weapon, he pur-
+chases a beam cannon for 25 BP. Walt wants a            Walt purchases a vulcan gun and mounts it in the
+handheld rifle for the Avatos, so it costs no hard      Avatos' head. That costs 1 hard point and 10 BP. He'd
+points. When stowed, the beam cannon rests on           love to mount a Beam Shield on the Avatos, but he's
+the mecha's back (torso).                               getting low on points and still wants to buy some
+                                                        upgrades. Instead, he buys a light shield for 5 BP and
+He wants to purchase two beam sabers so he can dual-    mounts it on the mecha's left arm for 1 hard point.
+wield them when the opportunity arises (or if the Ava-
+tos loses one of them). Short energy blades cost 5 BP,  The Avatos has 45 BP and 5 hard points remaining.
+
+                                                                                  Mecha Construction
+
+                                                                                      MECHASYS 33
+
+
+Step 8: Purchase Upgrades
+
+Upgrades apply additional effects to the mecha's systems.   EMP Shielding
+These design features increase the mecha's core statistics
+and attributes or add new abilities to the mecha.           Tier: 1
+                                                            Activation: Passive
+  Upgrades function much like talents do for player         Ranked: No
+characters and use the same pyramid-like process for        Hard points: 1
+purchasing. To purchase a Tier 2 Upgrade, you must have
+two Tier 1 upgrades. To purchase a Tier 3 upgrade, you      The mecha gains the EMP quality, becoming immune
+must have at least two Tier 2 and three Tier 1 upgrades.    to EMP damage.
+Each tier determines how much the upgrade costs.
+                                                            Extra Ammo
+ � Tier 1: Each upgrade costs 5 BP.
+                                                            Tier: 1
+ � Tier 2: Each upgrade costs 10 BP.                        Activation: Maneuver
+                                                            Ranked: Yes
+ � Tier 3: Each upgrade costs 15 BP.                        Hard points: 1 (see text)
+
+ � Tier 4: Each upgrade costs 20 BP.                        For each rank in Extra Ammo, once per session you
+                                                            may spend a maneuver to replenish a weapon's Limited
+ � Tier 5: Each upgrade costs 25 BP.                        Ammo quality to full. Additional ranks in Extra Ammo
+                                                            do not cost hard points.
+Pilot Only Upgrades
+                                                            Fortified Systems
+Certain upgrades are labeled as "Pilot Only." Other crew-
+members or passengers cannot activate these upgrades.       Tier: 1
+                                                            Activation: Passive
+Tier 1 Upgrades                                             Ranked: Yes
+                                                            Hard points: 0
+Anti-Missile
+                                                            For each rank of Fortified Systems, increase the mecha's
+Tier: 1                                                     system strain threshold by 1.
+Activation: Incidental (Out of Turn, Pilot Only)
+Ranked: No                                                  Innovation
+Hard points: 1
+                                                            Tier: 1
+When targeted by an explosive weapon, the pilot may         Activation: Passive
+suffer 2 strain and 2 system strain to negate one suc-      Ranked: Yes
+cessful hit from the attack. The mecha must have at         Hard points: 0
+least one functional ranged weapon to use this upgrade.
+                                                            For each rank in Innovation, increase the number of
+Armor Plating                                               hard points on the mecha by 1.
+
+Tier: 1                                                     Maneuvering Thrusters
+Activation: Passive
+Ranked: Yes                                                 Tier: 1
+Hard points: 0                                              Activation: Passive
+                                                            Ranked: Yes
+Increase the mecha's Armor by +1 per rank in                Hard points: 1
+Armor Plating.
+                                                            An array of maneuvering jets, fins, or emitters scattered
+Duplicate Weapon                                            across the mecha improve the mecha's maneuverability.
+                                                            Increase the mecha's handling by the number of ranks
+Tier: 1                                                     in Maneuvering Thrusters. The maximum positive
+Activation: Passive                                         handling a mecha can benefit from is 4.
+Ranked: Yes
+Hard points: 1
+
+Choose a weapon, that weapon gains Linked 1 or
+increases its existing Linked rating by 1.
+
+        Mecha Construction
+
+34 MECHASYS
+
+
+Reinforced Structure                                    Two-Hander
+
+Tier: 1                                                 Tier: 1
+Activation: Passive                                     Activation: Passive
+Ranked: Yes                                             Ranked: No
+Hard points: 0                                          Hard points: 1
+
+For each rank of Reinforced Structure, increase the     When wielding a handheld energy blade or melee
+mecha's hull trauma threshold by 2.                     weapon with two hand servos increase the total dam-
+                                                        age of the attack by 2.
+Shock Absorbers
+                                                        Vacuum Seals
+Tier: 1
+Activation: Passive                                     Tier: 1
+Ranked: Yes                                             Activation: Passive
+Hard points: 1 (see text)                               Ranked: No
+                                                        Hard points: 1
+When hit with an attack with Disorient or Concus-
+sive qualities, this mecha increases the a required     By sealing and reinforcing all the mecha's systems,
+to activate those qualities by 1 per rank in Shock      this upgrade allows a mecha to survive and operate
+Absorbers. Additional ranks in Shock Absorbers do       in a vacuum, such as outer space (see page 43).The
+not cost hard points.                                   mecha's legs or movement platform gain magnetic
+                                                        field emitters that enable them to remain in contact
+Towing System                                           with the surface of ships, stations, and other metallic
+                                                        structures while in zero-G. This upgrade also modi-
+Tier: 1                                                 fies the mecha's weapons to operate in airless environ-
+Activation: Maneuver                                    ments. The crew and passenger compartments protect
+Ranked: No                                              occupants from minor breaches, but a major breach
+Hard points: 1                                          could be harmful to those not wearing proper protec-
+                                                        tive gear (see Mecha Critical Hits, page 47).
+You may spend a maneuver to reduce the difficulty of
+the next Athletics check the mecha makes to pick up an
+object by one, to a minimum of Simple (-).
+
+                                                        Mecha Construction
+
+                                                            MECHASYS 35
+
+
+Tier 2 Upgrades                                           (pg. 229 Genesys Core Rulebook) targets a mecha
+                                                          with ECCM , increase the difficulty of the skill check
+Dual-mode Weapon                                          twice. In addition, when targeting an opponent that has
+                                                          successfully taken the Intercept Projectiles action (pg.
+Tier: 2                                                   229 Genesys Core Rulebook), downgrade the dif-
+Activation: Passive                                       ficulty of the check once.
+Ranked: Yes
+Hard points: 0                                              Electronic Counter-Countermeasures may have addi-
+                                                          tional benefits as determined by the game master.
+When you select this upgrade, a weapon gains a sec-
+ond weapon profile. Select another weapon with a BP       Beam Coating
+cost equal to or less than that of the primary weapon.
+You do not pay the BP cost for that secondary weapon.     Tier: 2
+The combined weapon system uses the greater hard          Activation: Incidental (Out of Turn, Pilot Only)
+point rating of the two weapon modes to determine         Ranked: No
+hard points or hands needed to wield it. The pilot may    Hard points: 1
+swap the weapon system to any of the selected weapon
+modes as an incidental. If either weapon is lost, such    When hit by a weapon that deals energy damage, spend
+as destroyed via Critical Hit or disarmed, then both      1 system strain to reduce the damage by the mecha's
+weapons are lost.                                         Presence before applying armor. This effect may be
+                                                          used in conjunction with the Barrel Roll talent (page
+  Additional ranks in Dual-mode Weapon may be             77 Genesys Core Rulebook).
+applied to other weapons, or on the same weapon
+granting it additional weapon modes.                      Heavy Handed
+
+Electronic Counter-Countermeasures (ECCM)                 Tier: 2
+                                                          Activation: Passive
+Tier: 2                                                   Ranked: Yes
+Activation: Passive                                       Hard points: Special, see text
+Ranked: No
+Hard points: 1                                            When purchasing this upgrade, choose one weapon
+                                                          that takes up two hard points or requires two hand ser-
+Powerful electronic systems on the mecha are able to cut  vos to wield. That weapon now only requires one hard
+through enemy interference. When a Jamming action         point or only requires one hand servo to wield.
+
+        Mecha Construction
+
+36 MECHASYS
+
+
+Intimidating Aura                                         Repair Suite
+
+Tier: 2                                                   Tier: 2
+Activation: Passive                                       Activation: Passive
+Ranked: No                                                Ranked: No
+Hard points: 0                                            Hard points: 2
+
+The mecha's appearance and design incites fear in its     The mecha has a series of clamps, manipulator
+enemies. When determining initiative at the begin-        arms, and mounted tools that grant the ability to
+ning of an encounter, the pilot of the mecha may          perform repairs on another mecha. This upgrade
+spend t to disorient a number of opponents equal          counts as "the right tool for the job," enabling a
+to the mecha's Presence characteristic until the end of   crewman to make a Mechanics check to repair
+the encounter. Players may trigger this effect multiple   damage to another mecha, vehicle, or similar object
+times, each time applying to different opponents.         without needing to exit the mecha.
+
+  Rivals may remove this effect by spending t dur-          Mecha with the Towing System upgrade add j to
+ing any subsequent skill check. During their turn they    Mechanics checks made to repair vehicles or machines
+may also spend an action to make a Cool or Discipline     held with the towing system.
+check opposed by the mecha's Coercion to overcome
+this effect. Nemeses are immune to this effect.           Smokescreen Launcher
+
+Jump Jets                                                 Tier: 2
+                                                          Activation: Maneuver
+Tier: 2                                                   Ranked: Yes
+Activation: Maneuver (Pilot Only)                         Hard points: 1 at Rank 1, 0 for additional Ranks
+Ranked: No
+Hard points: 2                                            The mecha can dispense smoke, chaff, or other obscur-
+                                                          ing material around it. When used, the area within
+Equipped with rockets, jets, or other thrust-vectored     short range of the mecha gains three levels of conceal-
+systems, this mecha can leap great distances.             ment (per page 110 of the Genesys Core Rulebook).
+                                                          Additional ranks of Smokescreen Launcher extend this
+  While under gravity, as a maneuver the pilot may        by one range band, to a maximum of extreme range.
+trigger the mecha's jump jets and move to any point
+one range band away. Players may suffer 2 system            How long the smokescreen lasts is up to the GM. Nor-
+strain to increase this distance by one range band, up    mally the smokescreen area lasts a number of rounds
+to a maximum of three range bands total.                  equal to the mecha's Cunning characteristic. Weather
+                                                          conditions may factor in; high winds (atmospheric or
+  While in zero-G, Jump Jets give the mecha the ability   solar) may cause the screen to disperse more rapidly.
+to fly in any direction up to the mecha's maximum speed.
+                                                          Stealth Design
+Reactive Plating
+                                                          Tier: 2
+Tier: 2                                                   Activation: Passive
+Activation: Incidental (Out of Turn, Pilot Only)          Ranked: No
+Ranked: No                                                Hard points: 0
+Hard points: 1
+                                                          The pilot of the mecha may choose to use Cunning in
+When hit by a weapon that deals physical damage,          place of Agility when making Stealth skill checks.
+spend 1 system strain to reduce the damage by the
+mecha's Cunning before applying Armor. This effect        Targeting System
+may be used in conjunction with the Barrel Roll tal-
+ent (page 77 Genesys Core Rulebook).                      Tier: 2
+                                                          Activation: Passive
+                                                          Ranked: No
+                                                          Hard points: 1
+
+                                                          Choose a number of weapons equal to the mecha's
+                                                          Intellect characteristic. Each of those weapons gain the
+                                                          Accurate 1 quality, or improves the existing Accurate
+                                                          quality by 1.
+
+                                                          Mecha Construction
+
+                                                              MECHASYS 37
+
+
+Transformation                                            When transformed, the mecha can use all of its mounted
+                                                        weapons. The mecha may select one handheld weapon to
+Tier: 2                                                 become a mounted weapon while transformed, but the
+Activation: Maneuver (Pilot Only)                       firing arc changes to forward. The mecha stows all other
+Ranked: Yes                                             handheld weapons internally, and cannot use these weap-
+Hard points: 1                                          ons while in an altered form. Changing which handheld
+                                                        weapon remains active while transformed requires an
+The mecha may spend a maneuver to transform into        hour of work and a Hard (kkk) Mechanics check.
+one or more alternate forms. For each purchase of this
+upgrade, choose one of the alternate forms listed on      Unless the maximum speed drops below the cur-
+Table 3-9: Transformation Forms.                        rent speed, there is no change in speed as a result of
+                                                        changing forms, even if the new mode uses a differ-
+TABLE 3-9: TRANSFORMATION FORMS                         ent movement type.
+
+ Alternate Form Effect                                  Wall Crawling
+
+Aeroform    Gains flight (if mecha did not already      Tier: 2
+            have flight), +1 maximum speed and +1       Activation: Passive
+            handling while in flight.                   Ranked: No
+                                                        Hard points: 1
+Aquaform    Gain surface and submersible movements
+            (ignores difficult terrain caused by        A mecha with the Wall Crawling upgrade may scale
+            water environments), maximum speed          walls, cliffs, and other vertical surfaces. They may end
+            increased by 1 in water environments.       their movement along any vertical surface and do not
+                                                        fall to the ground.
+Beastform   Ignore difficult terrain, and one weapon
+            with the engaged range gains either the       The mecha may attempt to crawl along the underside
+            Sunder or Breach 1 qualities (or improves   of terrain as well. While in gravity, treat these surfaces
+            its existing Breach by +1).                 as difficult terrain (GM is the final arbiter to determine
+                                                        if the ceiling can support the mecha's weight). In a low-
+Groundform  Gain Ground movement (wheels or             or zero-gravity environment, the mecha can move at
+            treads), +1 maximum speed on land.          full speed without hindrance. While in zero-gravity,
+                                                        the pilot adds aa to any opposed or competitive
+Seigeform   The mecha gains -2 maximum speed            Mecha Operation checks they make.
+            (minimum 0), -1 handling, and +2
+            armor. Choose one weapon system;
+            increase the weapon's base damage by an
+            amount equal to the mecha's Presence
+            characteristic and lower the weapon's
+            Critical rating by 1 to a minimum of 1.
+
+        Mecha Construction
+
+38 MECHASYS
+
+
+Tier 3 Upgrades                                             Death Incarnate
+
+Alpha Strike                                                Tier: 3
+                                                            Activation: Incidental
+Tier: 3                                                     Ranked: No
+Activation: Action                                          Hard points: 0
+Ranked: No
+Hard points: 0                                              Whenever this mecha performs a combat check that
+                                                            defeats an opposing mecha, you may spend aaa
+The mecha is able to override its internal safety systems   or t to choose a number of opponents up to your
+and launch a devastating attack with all of its ranged      mecha's ranks in Presence within medium range from
+weapon systems. This action requires at least two weap-     the target. Until the end of your next turn, the affected
+ons with the same or overlapping firing arcs. The crew      opponents become disoriented.
+member chooses one ranged weapon on the mecha as
+the primary weapon. The primary weapon gains Bar-           Defense System
+rage with a rating equal to the number of additional
+ranged weapons used in the attack. If the weapon            Tier: 3
+already has Barrage, increase the rating by the num-        Activation: Passive
+ber of additional weapons used in the attack. Qualities     Ranked: Yes
+from secondary weapons have no effect on the check.         Hard points: 1
+
+  After resolving the attack check, the mecha suffers sys-  Each rank of Defense System increases the mecha's
+tem strain equal to the total number of weapons used in     melee and ranged defense by 1.
+the attack. All included weapons with the Limited Ammo
+quality reduce their remaining shots by one. After firing   Electronic Countermeasures (ECM)
+an alpha strike, the weapons used cannot fire until the
+beginning of the acting crewmember's next turn.             Tier: 3
+                                                            Activation: Passive
+Automated Recovery System                                   Ranked: No
+                                                            Hard points: 1
+Tier: 3
+Activation: Passive                                         Electronic Countermeasures utilize special emitters
+Ranked: No                                                  that disrupt enemy sensors and systems. When a crew
+Hard points: 1                                              member aboard the mecha takes the Jamming or Hack-
+                                                            ing Enemy Systems action (pg. 229 Genesys Core
+This system represents internal repair-bots, automated      Rulebook), reduce the difficulty of the skill check by
+maintenance systems, bio-mechanical regenerator flu-        one. If the mecha is the target of the Scan the Enemy
+ids, or banks of heat sinks removing excess heat from       action or a weapon with the Guided quality, increase
+over-stressed components. When a crew member aboard         the difficulty of the skill check by one.
+the mecha makes a successful Damage Control action
+(pg. 229 Genesys Core Rulebook), the amount of                Electronic Countermeasures may have additional
+hull trauma or system strain repaired is increased by an    benefits as determined by the game master.
+amount equal to the mecha's Intellect.
+                                                            Smokescreen Launcher (Improved)
+  In addition, if the mecha is below half its hull trauma
+threshold at the end of the pilot's turn, the mecha         Tier: 3
+recovers one system strain. Once the mecha has suf-         Activation: Passive
+fered damage equal to half its hull trauma threshold or     Ranked: No
+more, the Automated Recovery System becomes too             Hard points: 1
+stressed to recover system strain on its own.
+                                                            The mecha must have the Smokescreen Launcher
+                                                            upgrade to purchase this upgrade. When using Smoke-
+                                                            screen Launcher, you may place the center of the
+                                                            smokescreen at any point within medium range. The
+                                                            concealment created lasts twice as long as normal.
+
+                                                            Mecha Construction
+
+                                                                MECHASYS 39
+
+
+Tier 4 Upgrades                                          with energy diffusing particles. While this cloud is
+                                                         active, all beam weapon attacks that pass through the
+CAPS (Combatant Analyzer and Prediction System)          cloud reduce their range by one range band. The cloud
+                                                         also reduces the damage of a successful hit by a beam
+Tier: 4                                                  weapon or energy blade by an amount equal to this
+Activation: Incidental                                   mecha's Cunning. This penalty applies to all weap-
+Ranked: No                                               ons used within or pass through the energy-diffusing
+Hard points: 1                                           cloud, including this mecha's weapons.
+
+Choose an opponent with the Adversary talent that you      This upgrade is also affected by the Improved Smoke-
+or an ally has attacked during this encounter. When you  screen Launcher upgrade.
+take the Scan the Enemy action against that opponent,
+in addition to the standard effect, for every net ss     Tier 5 Upgrades
+generated reduce their ranks in the Adversary talent by
+1, to a minimum of 0, until the end of your next turn.   Performance
+You may spend aaaa or t to extend this effect
+until the end of the encounter.                          Tier: 5
+                                                         Activation: Passive
+Energy-Diffusing Cloud                                   Ranked: Yes
+                                                         Hard points: 1
+Tier: 4
+Activation: Maneuver                                     Each rank in Performance increases one of the mecha's
+Ranked: Yes                                              characteristics by one. This upgrade cannot increase a
+Hard points: 1                                           characteristic above 5. You cannot increase the same
+                                                         characteristic with Performance twice.
+The mecha must have the Smokescreen Launcher
+upgrade to purchase this upgrade. Instead of creating
+an area of concealment, the mecha saturates the area
+
+        Mecha Construction
+
+40 MECHASYS
+
+
+            EXAMPLE: STEP 8
+
+For Upgrades, Walt wants to give the Avatos
+some defensive capability. He purchases the
+Anti-Missile upgrade for 5 BP, and mounts it in
+the head. The Avatos is less durable than he'd
+like, so he spends another 5 BP on Armor Plat-
+ing (+1 Armor) and 5 BP more on Reinforced
+Structure (+2 Hull Trauma Threshold).
+
+Now he can install two Tier Two upgrades. He
+spends 10 BP to purchase Beam Coating, allow-
+ing the Avatos to spend system strain to reduce
+incoming energy damage by an amount equal
+to his mecha's Presence (which was purchased
+up to 3). He further improves the Avatos sur-
+vivability by purchasing a second rank of Rein-
+forced Structure for 10 BP. That brings him to
+10 BP and 4 hard points remaining, which he'll
+save for later upgrades.
+
+With that, Walt has completed his mecha build!
+Here's how the ADM-01X Avatos looks when
+Walt is all done.
+
+ADM-01X Avatos
+
+331                               2         3         3        Locations:
+                                                                � Head (Anti-Missile upgrade, vulcan gun)
+BRAWN       AGILITY INTELLECT    CUNNING  WILLPOWER  PRESENCE   � Torso (flight system, beam cannon [stowed])
+                                                                � Right Arm
+  3           2         -1       M/R DEFENSE      ARMOR         � Left Arm (shield)
+                                                                � Right Leg (short beam saber [stowed])
+SILHOUETTE  MAX SPEED  HANDLING   11              2             � Left Leg (short beam saber [stowed])
+
+                                 HT THRESHOLD  SS THRESHOLD    Weapons:
+
+                                   17            14             � Handheld beam cannon (Fire Arc Front, Left, and
+                                                                    Right; Gunnery [Cannons]; Damage 3; Critical 3;
+Chassis: Striker (Once per turn when using the Aim                  Range [Extreme]; Accurate 1).
+maneuver, add a to the results of the next combat
+check).                                                         � 2 handheld short beam sabers (Fire Arc Front,
+Control Skill: Mecha Operation                                      Left, and Right; Melee; Damage 1; Critical 3; Range
+Movement Systems: Walking, Flight (+1 max speed                     [Engaged]).
+while flying).
+Complement: One                                                 � Vulcan gun (Fire Arc Front, Left, and Right; Gun-
+Passenger Capacity: One                                             nery (Cannons); Damage 1; Critical 4; Range
+Encumbrance Capacity: 9                                             [Medium]; Auto-fire).
+Consumables: Six hours
+Cost/Rarity: 6,500,000 /6                                       � Shield (Fire Arc Front and Left; Melee; Damage 0;
+Hard Points (Used): 8 (4)                                           Critical 5; Range [Engaged]; Defensive 1, Deflec-
+Upgrades: Anti-Missile, Armor Plating 1, Reinforced                 tion 1, Inaccurate 1).
+Structure 2, Beam Coating.
+                                                                � Handheld Beam Sword (Fire Arc All; Damage 6;
+                                                                    Critical 3; Range [Engaged] Linked 1).
+
+                                                               Mecha Construction
+
+                                                                   MECHASYS 41
+
+
+        
+
+42 MECHASYS
+
+
+                                                                                            Adversaries
+                                                                                   Environmental Effects
+
+                                                                                          Mecha Combat
+
+New Rules his section introduces several new rules for running
+
+Tmecha in your Genesys games and campaigns. Mecha
+
+uses a unique mixture of combat scales. In some instances,
+they act like vehicles. In others, they're more like characters.
+                                                            Environmental Effects
+
+                                                            Vacuum
+
+To accommodate this, Mechasys makes adjustments.            Mecha may safely operate in vacuum environment for a
+
+Adversaries                                                 number of rounds equal to their Willpower characteris-
+                                                            tic. After that, all occupants not wearing vacuum suits,
+
+In many mecha shows and stories, the main heroes face       or similar protection, suffer the effects of the vacuum
+off against a large number of enemy mecha at once.          environment (page 111 Genesys Core Rulebook).
+
+Most of these enemy units, typically rank-and-file Ignore this effect if the mecha has the Vacuum Seals
+
+foot soldiers for the antagonist, are minions. To better upgrade (see page 35).
+
+reflect this, we created the following rules.               Zero-G
+
+Minion Mecha                                                Mecha attempting to operate in zero-g add jj to all
+
+When a minion operates a mecha, reduce the mecha's skill checks. Their maximum speed drops to 1. If the
+
+hull trauma threshold by half, rounded down. The mecha can engage with a surface or object to provide
+
+mecha no longer has a system strain threshold. Any sys- them with enough friction, they may use the Accelerate
+
+tem strain suffered by the minion-piloted suit becomes or Decelerate maneuvers.
+
+hull trauma instead, and they cannot voluntarily suffer     Mecha with Flight systems or the Jump Jets upgrade (see
+system strain. Finally, the minion-pilot may only take      page 37) can move in any direction at the mecha's full
+one maneuver per turn.                                      maximum speed. If the mecha has the Vacuum Seals
+
+Mecha piloted by rivals and nemesis ignore these upgrade (see page 35), ignore the skill penalty.
+
+effects, and operate as the vehicle and mecha rules state.
+
+                                                                                       New Rules
+
+                                                                                   MECHASYS 43
+
+
+Mecha Combat                                               Engagement
+
+Mecha combat can be very dynamic and exciting.             Many mecha have melee weapons and the ability to
+In some circumstances, two mecha slugging it out is        punch and kick with their mecha limbs. To use these
+no different than two tanks in melee combat, or two        weapons, mecha must engage with their target. When a
+fighter jets in a dog fight. In other situations, mechas   mecha moves to engage a target, a collision only occurs
+defy gravity and physics by engaging in hard-turns, zig-   if the pilot of the moving mecha expressly wishes it.
+zag evasions, and near collisions bringing their gigantic
+melee weapons into play. We recommend several ways           When a mecha makes a Gunnery check while engaged
+to bring the drama of mecha battle to your campaigns.      with an opponent, increase the difficulty twice.
+
+  These rules augment the optional Vehicle Rules begin-    Combat Turn Options
+ning on page 220 of the Genesys Core Rulebook.
+                                                           In addition to the vehicle incidentals, maneuvers, and
+Forced Movement Matters                                    actions presented in the Genesys Core Rulebook (pg
+                                                           226), Mechasys adds several new Pilot-only options.
+Mecha are vehicles that often move at very high speeds
+while attempting to engage enemy mecha. The distances      Limb Sacrifice
+between those mecha can change dramatically from
+one turn to the next. At some speeds, the distance may     Pilot-only: Yes
+shift from long range to engaged in an instant, or from    Activation: Incidental (Out of Turn)
+medium range to strategic. When you choose to take
+your forced movement makes a dramatic impact on            Once per encounter, when a mecha suffers damage
+your attack options.                                       that exceeds its hull trauma, instead of taking the dam-
+                                                           age, the pilot may choose to sacrifice a limb location
+  If your mecha wishes to disengage and then re-engage     on their mecha. Normally the pilot chooses which
+the same target using its forced movement, the mecha       location to sacrifice, but the attacker can spend t to
+pilot must perform the Dangerous Driving action (page      choose the location instead. The mecha suffers a Loca-
+227 of the Genesys Core Rulebook). This require-           tion Destroyed Critical Hit.
+ment is ignored if your group is using the options in the
+"Graceful Giants" sidebar (see page 5).                      Since Limb Sacrifice prevents the mech from taking
+                                                           damage from that hit, the attacker can not trigger an
+                                                           additional Critical Hit.
+
+        New Rules
+
+44 MECHASYS
+
+
+Saber Clash                                                 Change Movement Type
+
+Pilot-only: Yes                                             Pilot-only: Yes
+Activation: Incidental (Out of Turn)                        Activation: Maneuver
+
+Mecha shows often have dramatic scenes with two             The mecha reconfigures its movement system from one
+mecha locking their melee weapons against each other        to another. For example, a mecha that is running wishes
+in a feat of strength. Saber-clash is a useful tactic to    to enter a river and switch to its aquatic movement sys-
+restrict an enemy mecha for a short time, preventing        tem, or one that is flying wishes to land and start using
+them from attacking others and providing some mea-          its wheeled ground movement. If this change causes
+sure of protection against attacks from others.             the mecha's maximum speed to become lower than the
+                                                            current speed, the current speed is reduced to the new
+  The stages of initiating and conducting a Saber Clash     maximum speed.
+are as follows:
+                                                              Once the maneuver is completed, the mecha's cur-
+ 1. During a Brawl or Melee attack, the attacker spends     rent speed reduces by one to a minimum of zero.
+     t or the target spends d to initiate a Saber Clash.
+                                                            Crews and Co-Pilots
+ 2. During their next turn, both mecha have speed
+     reduced to 1 (or remain at 0). The two mecha ignore    Not all mecha are operated by a single pilot. Some
+     forced movement and cannot perform the Acceler-        require co-pilots, engineers, gunners, and even oper-
+     ate, Decelerate, or Reposition maneuvers until the     ational commanders to coordinate the efforts of all
+     Saber Clash ends.                                      aboard. Those additional crew members enhance the
+                                                            capabilities of the mecha they operate and support the
+ 3. Both pilots must spend their action to make a com-      efforts of the pilot. With an extra pair of eyes and hands
+     petitive check (page 26, Genesys Core Rule-            to manage navigation, communication, and system
+     book). Each pilot chooses one energy blade, melee      maintenance, the pilot can focus on combat opera-
+     weapon, or unarmed attack and makes an Average         tions. However, there are times when the crew mem-
+     (kk) competitive Melee or Brawl check, modi-           ber's activities are more prominent, and entwined with
+     fied by the opponent's melee defense. Note that        the success of the mecha's mission.
+     this is not a combat check, so the Aim maneuver,
+     Accurate or Inaccurate weapons, defensive talents,       Whenever a mecha selects the option for additional
+     and similar combat check modifiers do not apply.       crew, other PCs or NPCs fill those crew stations. PCs
+                                                            assigned to those stations roll their own initiative slots
+ 4. At the end of the second pilot's turn, the pilot who    as normal, and take their turn independently from
+     scored more net successes deals their weapon's         those of the pilot. They may perform any action or
+     base damage to the other mecha. Any passive qual-      maneuver that is not "Pilot-only."
+     ities of the weapon apply to the damage. The los-
+     ing mecha upgrades the difficulty of all skill checks    NPC crew fall under a slightly different set of rules. For
+     made until the end of their next turn.                 those mecha, the other crew members act on the same
+                                                            initiative turn as the PC pilot. They handle rudimentary
+ 5. Additionally, the winner may move their opponent        tasks, effectively performing the Assist maneuver and
+     one range band away in the direction of the winner's   granting the pilot j on an appropriate skill check.
+     choice. If this forces the mecha into a hazard, that
+     pilot may make an immediate Hard (kkk) Mecha
+     Operation check to avoid the effect of the hazard.
+
+INTERFERING WITH A SABER CLASH
+
+It is dangerous to attack a mecha involved in a saber
+clash. Brawl or Melee combat checks upgrade their dif-
+ficulty once, Gunnery checks upgrades the difficulty
+twice. If d is rolled, the attack hits the attacker's ally
+dealing base weapon damage plus the number of net
+successes. Any passive qualities of the weapon also
+apply to the attack. h equal number to the weapon's
+Critical rating may be spent to trigger a Critical Hit
+against any ally hit by the attack.
+
+                                                                New Rules
+
+                                                            MECHASYS 45
+
+
+                                                         number of turns equal to the crew member's Intellect.
+                                                         As a consequence, the mecha is harder to maneuver
+                                                         and reduces its handling by 1. The crew member
+                                                         may cancel this effect on a later turn by spending a
+                                                         maneuver. Multiple uses of Boost Power do not stack.
+
+                                                         Crew Member Actions
+
+  If the pilot rolls aaa or t during a Mecha             On Your Six!
+Operations or combat skill check, they may have a
+crew member perform one maneuver or action from          Pilot-only: No
+the following list. If the option selected requires a    Silhouette: 2-5
+skill roll, it is counted as having rolled net s with    Speed: Any
+no additional results. If the benefit has a value based
+on a characteristic, we assume the crew member has       Another set of eyes watching for incoming fire can be
+a characteristic score of 2.                             a significant help during combat. Crew members with
+                                                         access to a mecha's targeting and tracking system or an
+ � Accelerate                                            eternal viewport can warn the pilot of unseen threats.
+                                                         The crew member performs an Average (kk) Com-
+ � Decelerate                                            puters or a Hard (kkk) Perception check. Each s
+                                                         increases the defense of the mecha by 1 until the crew
+ � Damage Control                                        member's next turn. j may be added to the check
+                                                         depending on the size and scope of the combat; a one-
+ � Plot Course                                           on-one engagement might not add any, but a chaotic
+                                                         maelstrom of fighters, mecha, and warships could add
+ � Copilot                                               as much as jjj to the check.
+
+ � Jamming                                               Target Lock
+
+ � Boost Defenses                                        Pilot-only: No
+                                                         Silhouette: 2-5
+ � Scan the Enemy                                        Speed: Any
+
+ � Intercept Projectiles                                 A crew member at a targeting and tracking station
+                                                         may lock on to an enemy target. The crew member
+  The following maneuvers and actions are available to   declares a target and makes a Computers check with
+PC and NPC crew members aboard mecha.                    a difficulty based on the range to the target. The
+                                                         check is further modified based on the silhouette dif-
+Crew Member Maneuvers                                    ference between the mecha and the target (see pg 109,
+                                                         Genesys Core Rulebook).
+Boost Power
+                                                           If the check is successful, the target is locked until
+Pilot-only: No                                           the end of the character's next turn. If the mecha per-
+Silhouette: 2-5                                          forms a combat skill check against the locked target,
+Speed: Any                                               the ability of the check is upgraded once.
+
+A crew member may re-balance the power output of         TABLE 4-1: TARGET LOCK DIFFICULTY
+the mecha's reactor for a short period of time, mov-
+ing energy from one system to another to boost per-      Range to Target Difficulty
+formance. The mecha suffers 2 system strain and
+increases the mecha's maximum speed by 1 for a           Engaged or Short  Simple (-)
+
+                                                         Medium            Easy (k)
+
+                                                         Long              Average (kk)
+
+                                                         Extreme           Hard (kkk)
+
+                                                         Strategic         Daunting (kkkk)
+
+        New Rules
+
+46 MECHASYS
+
+
+Mecha Critical Hits
+
+Possessing their own unique style, the engineering and          Crew members stationed in the torso make a Hard
+parameters of Mecha require their own Critical Hit            (kkk) Coordination or Vigilance check when their
+chart, reflecting their individualistic design with their     mecha is destroyed.
+combination of character and vehicle traits. Mecha
+Critical Hits function similarly to vehicle Critical Hits     PASSENGERS
+as described on page 231 of the Genesys Core Rule-
+book, however, instead they use Table 4-2: Mecha Crit-        Typically, passenger compartments are designed to
+ical Hit Table to determine the critical hit's effect.        carry as many people as possible, and are not equipped
+                                                              with the same emergency evacuation means as crew
+Mecha Destroyed                                               stations. Any passengers riding in a destroyed location
+                                                              suffer 10 wounds and 10 strain. They also suffer a Criti-
+In Mechasys, after sustaining damage that exceeds             cal Injury. Additional effects may occur at the GMs
+its hull trauma threshold, a mecha becomes disabled.          discretion, such as sudden exposure to the vacuum of
+If that damage is double its hull trauma threshold or it      space or a fall from great heights.
+suffers a Critical Hit over 151, the mecha is destroyed.
+
+  If they prefer, game masters may set another value or
+criteria for mecha destruction in their campaign.
+
+Location Destroyed
+
+In Mechasys it's pretty easy for mecha to lose body
+parts. Loss of a location affects the mecha in various
+detrimental ways. Locations could be lost as a result of
+a Critical Hit, creative use of t or d, or even sacri-
+ficed voluntarily to prevent the mecha's incapacitation
+or destruction. When a location is lost, the mecha
+loses that location's weapons, equipment, mobility and
+movement systems, or even crew members.
+
+  When a location is destroyed, refer to your mecha's
+record sheet to determine what equipment is affected.
+Everything mounted in that location is no longer
+usable, and any weapons designated as handheld fall to
+the ground. Any split system equipment (see page 25)
+continue to function until that system's second location
+is destroyed or the equipment is rendered inoperable
+through another means (such as a Critical Hit).
+
+  When the destroyed location has people inside of it,
+what happens to them depends on what types of pas-
+senger compartment they are in.
+
+CREW MEMBERS
+
+If a location that contains a crew member station is
+destroyed, any crew in the location must make an
+immediate Hard (kkk) Coordination or Vigilance
+check to eject. If they fail, they suffer a Critical Injury,
+adding +10 to the roll per net f on the check. h may
+be spent to have the character suffer 1 wound. You
+may spend d to have them suffer an additional, sub-
+sequent Critical Injury.
+
+                                                                  New Rules
+
+                                                              MECHASYS 47
+
+
+TABLE 4-2: MECHA CRITICAL HIT TABLE
+
+D100 SEVERITY            RESULT
+
+01-06  Easy (k)          Rattled: The mecha suffers 3 system strain, and all occupants suffer 3 strain
+
+07-12  Easy (k)          Sudden Jolt: The mecha drops one wielded handheld weapon.
+
+13-18  Easy (k)          Off-Balance: Add j to the occupant's next skill check.
+
+14-24  Easy (k)          Shrapnel: Chunks of metal, plastic, or glass hurtle through the crew compartment. The pilot and all occupants must each make a Hard (kkk)
+                         Resilience or Vigilance check or suffer 1 additional wound per f on the check. hhh or d may be spent to inflict a Critical Injury on the
+
+                         character. This check is made using the character's characteristics, not the mecha's.
+
+25-30  Easy (k)          Whiplash: The occupants of the mecha are staggered until the end of their next turn.
+
+31-36  Easy (k)          Hull Breach: The mecha's hull is compromised (see page 221 of the Genesys Core Rulebook). If the mecha is in a harmful environment to its
+                         occupants (such as space or a toxic atmosphere), all occupants suffer 1 wound and 1 strain each round unless they're in environmentally protected suits.
+
+37-42  Average (kk)      Bowled Over: The mecha is knocked prone and all occupants suffer 1 wound.
+43-48  Average (kk)
+49-54  Average (kk)      Reactor Hit: Increase the difficulty of all Willpower and Presence checks performed by the mecha's pilot or crew members by one until this
+55-60  Average (kk)      Critical Hit is repaired.
+
+                         Actuator Hit: Increase the difficulty of all Brawn or Agility checks performed by the mecha's pilot or crew members by one until this Critical
+                         Hit is repaired.
+
+                         Processor Hit: Increase the difficulty of all Intelligence or Cunning checks performed by the mecha's pilot or crew members by one until this
+                         Critical Hit is repaired.
+
+61-66  Average (kk)      Navigation Damaged: The mecha's Navigation system is compromised (see page 221 of the Genesys Core Rulebook).
+67-72  Average (kk)      Damaged Sensors: The mecha's pilot and crew members are disoriented until this Critical Hit is repaired.
+
+73-78  Average (kk)      Propulsion Damaged: One of the mecha's movement system of the attacker's choice is compromised. (see page 221 of the Genesys Core
+                         Rulebook). If the mecha's only movement mode is walking, the mecha reduces its maximum speed by one (to a minimum of 0) until this
+79-84  Average (kk)      Critical Hit is repaired.
+85-90  Average (kk)
+                         Defenses Damaged: The mecha's defenses are compromised. If the mecha's defense is provided by equipment, one weapon with the Defensive
+                         or Deflection qualities of the attacker's choice is compromised (see page 221 of the Genesys Core Rulebook).
+
+                         Power Fluctuations: Upgrade the difficulty of all checks made by the mecha's pilot and crew members by one until this Critical Hit is repaired.
+
+91-96  Hard (kkk)        Reactor Leak: The mecha suffers 2 system strain each time a pilot performs a Pilot Only maneuver.
+
+97-102 Hard (kkk)        Weapons Damaged: One of the mecha's weapons of the attacker's choice is compromised (see page 221 of the Genesys Core Rulebook).
+
+103-108 Hard (kkk)       Brakes Damaged: The mecha's brakes on all non-walking movement systems are compromised. (see page 221 of the Genesys Core
+109-114 Hard (kkk)       Rulebook). If it uses the Decelerate maneuver with its legs it suffers a minor collision.
+115-120 Hard (kkk)
+121-126 Hard (kkk)       Location Compromised: One of the mecha's locations (selected by the game master) is impaired until this Critical Hit is repaired. Increase the
+127-132 Hard (kkk)       difficulty of all checks made with equipment in that location by one. Any handheld weapons held or stored in that location are knocked free
+                         and fall to the ground.
+
+                         Location Destroyed: One of the mecha's non-torso locations (selected by the game master) is destroyed. The mecha cannot perform actions
+                         that would require the use of that location. All other actions gain j until this Critical Hit is repaired.
+
+                         Disabled: All of the mecha's movement systems are compromised and the mecha immobilized until this Critical Hit is repaired (see page 221 of
+                         the Genesys Core Rulebook). If the mecha was walking, it falls prone and all occupants suffer 1 wound.
+
+                         Control Damage: Roll 1d10 to determine which of the mecha's characteristics is affected: 1-2 for Brawn, 4-6 for Agility, 7 for Intellect, 8 for
+                         Cunning, 9 for Willpower, and 10 for Presence. Until this Critical Hit is repaired, the affected characteristic uses the lower of the two scores
+                         (pilot or mecha's characteristic) when making skill checks.
+
+133-138 Daunting (kkkk)  All Systems Down: All of the mecha's systems are compromised (see page 221 of the Genesys Core Rulebook).
+
+139-144 Daunting (kkkk)  Fire!: the mecha catches fire. While the mecha is on fire, each occupant suffers damage as discussed on page 111 of the Genesys Core
+                         Rulebook. The fire can be put out with a Hard (kkk) Cool or Athletics check (larger mecha may require multiple checks).
+145-150 Daunting (kkkk)
+                         Reactor Breach: The mecha's powerplant begins to go super-critical. At the end of the next round, the mecha explodes. All characters, vehicles,
+151+   -                 and other objects within short range of the mecha suffer hull trauma equal to the exploding mecha's Willpower. Any occupants still aboard at
+                         the end of the following round are lost as the mecha explodes.
+
+                         Vaporized: The mecha is completely destroyed, consumed in a large and spectacular fireball. Nothing onboard the mecha survives. All
+                         characters, vehicles, and other objects within short range of the mecha suffer hull trauma equal to the exploding mecha's Willpower.
+
+                  New Rules
+
+          48 MECHASYS
+
+
+Example
+Mecha
+
+The following mecha vehicle profiles follow the               Adversary Characteristics
+     Mechasys construction system. There are several
+adversary profiles using these mecha. You can use these       Some mecha stat blocks have two values listed for
+profiles as listed, or use them as inspirations for creat-    characteristics. The first value is the mecha's charac-
+ing your own mecha and adversaries.                           teristic rank. The second is the pilot's characteristic
+                                                              rank. Use the appropriate value when building skill
+  Game masters should not feel limited by the mecha           check dice pools.
+construction system when building adversaries to oppose
+the player characters. Adversaries and their mecha are
+varied and surprising in the abilities they have to face-off
+against the heroes of your Mechasys campaigns.
+
+                                                              Example Mecha
+
+                                                              MECHASYS 49
+
+
+CMT-10F Jotuun                                               Weapons:
+
+232232                                                        � Handheld light cannon (Fire Arc Front, Left, and
+                                                                  Right; Gunnery [Cannons]; Damage 2; Critical 4;
+BRAWN       AGILITY INTELLECT CUNNING WILLPOWER PRESENCE          Range [Long]; Disorient 1).
+
+  3           2         0        M/R DEFENSE      ARMOR       � Light shield (Fire Arc Front and Left; Melee; Dam-
+                                                                  age 0; Critical 5; Range [Engaged], Defensive 1,
+SILHOUETTE  MAX SPEED  HANDLING   11              2               Deflection 1, Inaccurate 1).
+
+                                 HT THRESHOLD  SS THRESHOLD   � Handheld blade (Fire Arc Front, Left, and Right;
+                                                                  Melee; Damage 2; Critical 3; Range [Engaged]).
+                                   13            14
+
+Chassis: General Purpose                                     Jotuun [Minion]
+Control Skill: Mecha Operation
+Movement Systems: Walking, Flight (+1 max speed              2/3 3 2 2 3 3
+while flying).
+Complement: One                                              BRAWN       AGILITY INTELLECT CUNNING WILLPOWER PRESENCE
+Passenger Capacity: One
+Encumbrance Capacity: 6                                        3           2         0        M/R DEFENSE      ARMOR
+Consumables: Six hours
+Cost/Rarity: 7,500,000 / 4(R)                                SILHOUETTE  MAX SPEED  HANDLING   11              2
+Hard Points (Used): 7 (4)
+Upgrades: Armor Plating 1, Extra Ammo 1, Vacuum                                               HT THRESHOLD  SS THRESHOLD
+Seals, Maneuvering Thrusters (split-system).
+Locations:                                                                                       7            NA
+
+ � Head                                                      Skills (group only): Gunnery (Cannons), Mecha Oper-
+ � Torso (cockpit, flight system)
+ � Right Arm                                                 ation, Melee.
+ � Left Arm (monoblade, shield)
+ � Right Leg (light cannon, maneuvering thrusters)           Talents: None
+ � Left Leg (maneuvering thrusters)                          Pilot Abilities: Reinforcements (may spend hhh or
+                                                             d from an opponent's skill check to have an additional
+
+                                                             minion arrive and join this group).
+
+        Example Mecha
+
+50 MECHASYS
+
+
+CMT-14Q Iapetus                                              Weapons:
+
+422322                                                        � Handheld light beam cannon (Fire Arc Front, Left,
+                                                                  and Right; Gunnery [Cannons]; Damage 2; Criti-
+BRAWN       AGILITY INTELLECT CUNNING WILLPOWER PRESENCE          cal 3; Range [Long], Accurate 1).
+
+  3           3         0        M/R DEFENSE      ARMOR       � Kesja -- handheld dual-mode weapon.
+
+SILHOUETTE  MAX SPEED  HANDLING   00              2               � Siege axe mode (Fire Arc Front, Left, and Right;
+                                                                      Melee; Damage 6; Critical 2; Range [Engaged];
+                                 HT THRESHOLD  SS THRESHOLD           Cumbersome 3, Sunder, Vicious 2).
+
+                                   17            10               � Heavy bludgeon mode (Fire Arc Front. Left, and
+                                                                      Right; Melee; Damage 5; Critical 4; Range [Engaged];
+Chassis: Juggernaut (When the Iapetus would be immobi-                Cumbersome 3, Disorient 2, Knockdown).
+lized, knocked down, or otherwise moved against its will,
+the pilot may spend 2 System Strain to negate that effect).  Iapetus [Rival]
+Control Skill: Mecha Operation
+Movement Systems: Walking, Flight (+1 max speed              4 2/3 2 3 2/3 2
+while flying).
+Complement: One                                              BRAWN       AGILITY INTELLECT CUNNING WILLPOWER PRESENCE
+Passenger Capacity: One
+Encumbrance Capacity: 12                                       3           4         0        M/R DEFENSE      ARMOR
+Consumables: Six hours
+Cost/Rarity: 9,700,000 / 6 (R)                               SILHOUETTE  MAX SPEED  HANDLING   00              2
+Hard Points (Used): 9 (3)
+Upgrades: Armor Plating 1, Maneuvering Thrusters 1,                                           HT THRESHOLD  SS THRESHOLD
+Dual-mode Weapon (Kesja).
+Locations:                                                                                      17            10
+
+ � Head (pilot)                                              Skills: Brawl 1, Gunnery (Cannons) 2, Melee 3, Mecha
+ � Torso (Cockpit, Kesja, Flight System)                     Operation 2, Vigilance 1.
+ � Right Arm                                                 Talents: Adversary 1
+ � Left Arm (shield)                                         Pilot Abilities: Nice Backswing (Spend a Maneuver to
+ � Right Leg (beam cannon, maneuvering thrusters)            make a two-weapon combat attack using both modes
+ � Left Leg (maneuvering thrusters)                          of the Kesja).
+
+                                                                                              Example Mecha
+
+                                                                                              MECHASYS 51
+
+
+ADM-20S Gymir                                                Weapons:
+
+2 3331 1                                                      � 2 light cannons (Fire arc Front, Left, and Right;
+                                                                  Gunnery [Cannons]; Damage 2; Critical 4; Range
+BRAWN       AGILITY INTELLECT CUNNING WILLPOWER PRESENCE          [Long]; Disorient 1).
+
+  3           4         -2       M/R DEFENSE      ARMOR       � 2 rocket launchers (Fire Arc Front, Left, and Right;
+                                                                  Gunnery [Missiles]; Damage 4; Critical 3; Range
+SILHOUETTE  MAX SPEED  HANDLING   00              2               [Long]; Blast 4, Limited Ammo 3, Linked 2).
+
+                                 HT THRESHOLD  SS THRESHOLD   � Mini-missile launcher (Fire Arc Front; Gunnery
+                                                                  [Missiles]; Damage 2; Critical 4; Range [Long];
+                                   17             9               Barrage 3, Blast 2, Guided 3).
+
+Chassis: Bombardier (Gunnery [Missile] weapons                � Volley missile launcher (Fire Arc All; Gunnery
+with Barrage increase that quality by 1).                         [Missiles]; Damage 4; Critical 3; Range [Extreme];
+Control Skill: Mecha Operation                                    Barrage 5, Blast 4, Barrage 3, Guided 3, May run
+Movement Systems: Walking                                         out of ammo on hhh, Linked 1).
+Complement: One
+Passenger Capacity: One                                      Gymir [Rival]
+Encumbrance Capacity: 6
+Consumables: Four hours                                      2 3 3 3 1/2 1/2
+Cost/Rarity: 11,300,000 cr /7 (R)
+Hard Points (Used): 7 (7)                                    BRAWN       AGILITY INTELLECT CUNNING WILLPOWER PRESENCE
+Upgrades: Armor Plating 2, Duplicate Weapon 5 (rocket
+launchers x4, medium missile launcher), Fortified Sys-         3           4         -2       M/R DEFENSE      ARMOR
+tems 1, Reinforced Structure 3.
+Locations:                                                   SILHOUETTE  MAX SPEED  HANDLING   00              2
+
+ � Head                                                                                       HT THRESHOLD  SS THRESHOLD
+ � Torso (Cockpit)
+ � Right Arm (light cannon, rocket launcher)                                                    17             9
+ � Left Arm (light cannon, rocket launcher)
+ � Right Leg (mini-missile launcher)                         Skills: Brawl 2, Gunnery (Cannons) 1, Gunnery (Mis-
+ � Left Leg (mini-missile launcher)                          siles) 3, Mecha Operation 2, Vigilance 1.
+ � Turret (Volley Missile Launcher)                          Talents: Adversary 1
+                                                             Pilot Abilities: Hunker Down (when performing the
+                                                             Interacting with the Environment maneuver to take
+                                                             cover [page 99, Genesys Core Rulebook], gain
+                                                             ranged defense 2).
+
+        Example Mecha
+
+52 MECHASYS
+
+
+ADM-02A Avatos Mk II                                          � Right Wing
+                                                              � Left Wing
+331233                                                       Weapons:
+
+BRAWN       AGILITY INTELLECT CUNNING WILLPOWER PRESENCE      � Handheld heavy beam cannon (Fire Arc Front, Left,
+                                                                  and Right; Gunnery [Cannons]; Damage 5; Critical 2;
+  3           3         +1       M/R DEFENSE      ARMOR           Range [Extreme]; Accurate 1, Cumbersome 3).
+
+SILHOUETTE  MAX SPEED  HANDLING   22              2           � Handheld Beam Sword (Fire Arc All; Damage 6;
+                                                                  Critical 3; Range [Engaged] Linked 1).
+                                 HT THRESHOLD  SS THRESHOLD
+                                                              � 2 handheld heavy beam blades (Fire Arc Front,
+                                   17            14               Left, and Right; Melee; Damage 3; Critical 2; Range
+                                                                  [Engaged]; Accurate 1, Sunder, Unwieldy 2, Vicious 1).
+Chassis: Striker (Once per turn when using the Aim
+maneuver, add a to the results of the next combat check).     � Vulcan gun (Fire Arc Front, Left, and Right; Gun-
+Control Skill: Mecha Operation                                    nery (Cannons); Damage 2; Critical 4; Range
+Movement Systems: Walking, Flight (+1 max speed                   [Medium]; Auto-fire).
+while flying).
+Complement: One                                               � Light shield (Fire Arc Front and Left; Melee; Dam-
+Passenger Capacity: One                                           age 0; Critical 5; Range [Engaged]; Defensive 1,
+Encumbrance Capacity: 9                                           Deflection 1, Inaccurate 1).
+Consumables: Six hours
+Cost/Rarity: 6,500,000 cr /6                                 Ensign Lawrence & the ADM-01X Avatos (Nemesis)
+Hard Points (Used): 8 (0)
+Upgrades: Anti-Missile, Armor Plating 1, Maneuver-           3 3/4 1/3 2 3 3
+ing Thrusters 1, Vacuum Seals, Reinforced Structure 2,
+Beam Coating.                                                BRAWN       AGILITY INTELLECT CUNNING WILLPOWER PRESENCE
+Locations:
+                                                               3           3         +1       M/R DEFENSE      ARMOR
+ � Head (Anti-Missile upgrade, Defense System
+     upgrade, vulcan gun)                                    SILHOUETTE  MAX SPEED  HANDLING   22              2
+
+ � Torso (flight system, heavy beam cannon [stowed],                                          HT THRESHOLD  SS THRESHOLD
+     Vacuum Seals upgrade)
+                                                                                                17            14
+ � Right Arm
+ � Left Arm (light shield)                                   Skills: Brawl 2, Gunnery (Cannons) 4, Leadership 3,
+ � Right Leg (heavy beam blade [stowed], Maneuver-           Mecha Operation 4, Melee 3, Vigilance 2.
+                                                             Talents: Adversary 2, Barrel Roll.
+     ing Thrusters upgrade [split])                          Pilot Abilities: Hissatsu Attack (Before making a combat
+ � Left Leg (heavy beam blade [stowed], Maneuver-            check, spend a story point to add Auto-fire to the attack).
+
+     ing Thrusters upgrade [split])
+
+                                                                                              Example Mecha
+
+                                                                                              MECHASYS 53

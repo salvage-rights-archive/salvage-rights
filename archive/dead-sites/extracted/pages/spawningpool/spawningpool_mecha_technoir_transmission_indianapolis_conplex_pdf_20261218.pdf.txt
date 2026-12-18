@@ -1,0 +1,739 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Collections/Anime%20%26%20Cartoon%20RPGs/3%29%20Common%20Tropes%20%26%20Themes/Mecha%20%26%20Kaiju/Technoir/Transmission%20-%20Indianapolis%20ConPlex.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_technoir_transmission_indianapolis_conplex_pdf_20261218.pdf
+TITLE: Transmission - Indianapolis ConPlex.pdf
+
+INDIANAPOLIS
+
+CONPLEX
+
+                                   A
+
+            TRANSMISSION
+
+
+The Indianapolis ConPlex transmission is intended for use with the core rules found
+in Technoir, a high-tech hard-boiled roleplaying game by Jeremy Keller.
+
+Visit TechnoirRPG.com for more information and downloads.
+
+                   CREDITS
+
+Writing, Design
+Daniel M. Perez, Mark Redacted, Jeremy Keller
+Layout, Art
+Jeremy Keller
+Editing
+Colleen Riley
+
+                 CONTENTS
+
+         Exposition................................................... 3
+         Connections................................................ 4
+         Events.......................................................... 8
+         Factions....................................................... 8
+         Locations..................................................... 9
+         Objects........................................................ 9
+         Threats...................................................... 10
+
+                         Master Table
+
+               1               2                    3
+                                                    Rummy
+1 Connections  Jess-E          Vice Pres. K. Lilly  Montezuma's Tantrum
+2 Events                                            Crewtek
+3 Factions     Dust Storm Reggie Geneva Convention  The Ram
+4 Locations                                         Formula 4 Racer
+5 Objects      3B              The Anonymice        Dead Droppers
+6 Threats
+               ConPlex Office  ConPlex Tunnels
+
+               The Case        Con Passes
+
+               The Bros        Bunco, Inc.
+
+2 TECHNOIR
+
+
+               TECHNOLOGY
+
+Sitting at the confluence of Northeast, Southeast, and Midwest, Indy has become
+the de facto convention and conference center for the entire region. The Downtown
+ConPlex has grown to encompass over twenty square blocks, all connected via sky-
+ways, walkways, and tunnels. Indy has taken hospitality tech to new levels, from
+fully automated hotels and food services, leisure and pleasure (both legal and not),
+to bleeding-edge mobile business facilities for the eternal conference road warriors.
+
+              ENVIRONMENT
+
+The effective arcology that is the Downtown ConPlex shields visitors from the
+harsh reality of Indianapolis. The ConPlex is the biggest employer in the city, and
+those not lucky enough to be working there are struggling to eke out a living in the
+oppressive heat and humidity of summer or the blinding snows of winter (not to
+mention the increasingly severe tornados threatening the city).
+
+                   SOCIETY
+
+From multinational mega-corps to independent fan gatherings, there is always
+one conference or another going on, making it the best place to find anything and
+everything for the right price. Economic differences between visitors and residents
+are vast and breed bitterness, though not nearly as much as those between ConPlex
+employees and the outside workforce.
+
+4             [1D6 by 1D6]            6
+Sam Skizzo                            A.J. "Tuerca" Velez
+Nerdrage          5                   Wargames
+Local 6134        Val Torrino         Vintrinsic
+The Regional      Sabotage!           OmniCon
+Mech Pod          Morlocks            Stolen Loader
+Hardheads         Stake and Shake     Grendell
+                  Programmed Scooter
+                  First!
+
+              Indianapolis 3
+
+
+            CONNECTIONS
+
+Jess-E
+
+A reprogrammed pleasure doll who can't keep secrets.
+
+Coax                     Sexy                         ______________________
+Detect                   Fast                         ______________________
+Fight                    Clever                       ______________________
+Hack                     ____________________         ______________________
+Move
+Operate     Objects: headjack, knife, reflex stimulators
+Prowl
+Shoot       Favors: date, deal
+Treat
+
+Vice President K. Lilly
+
+ConPlex VP of Operations with a love of money and distaste for non-Hoosiers.
+
+Coax                     Smart                        ______________________
+Detect                   Ruthless                     ______________________
+Fight                    Influential                  ______________________
+Hack                     ____________________         ______________________
+Move
+Operate     Objects: Conway scooter, specs
+Prowl
+Shoot       Favors: date, shark
+Treat
+
+Rummy
+
+Master electrician and stage manager for shady gigs, reputation as a reliable fixer.
+
+Coax                     Technical                    ______________________
+Detect                   Drunk                        ______________________
+Fight                    Resourceful                  ______________________
+Hack                     ____________________         ______________________
+Move
+Operate     Objects: specs, 3 spyder drones, stinger pistol
+Prowl
+Shoot       Favors: date, deal, fix (computing, gear, drones)
+Treat
+
+4 TECHNOIR
+
+
+                          Jess-E's Leads
+
+1d6 Unconnected                Connected
+
+1 Val Torrino (connection)     Vice Pres. K. Lilly (connection)
+
+2 Sabotage! (event)            Geneva Convention (event)
+
+3 3B (faction)                 Vintrinsic (faction)
+
+4 Stake and Shake (location)   OmniCon (location)
+
+5 Stolen Loader (object)       Con Passes (object)
+
+6 Dead Droppers (threat)       Bunco, Inc. (threat)
+
+                Vice President K. Lilly's Leads
+
+1d6 Unconnected                Connected
+
+1 A.J. "Tuerca" Velez (connection) Val Torrino (connection)
+
+2 Geneva Convention (event)    Montezuma's Tantrum (event)
+
+3 Crewtek (faction)            Morlocks (faction)
+
+4 ConPlex Tunnels (location)   The Regional (location)
+
+5 Mech Pod (object)            The Case (object)
+
+6 The Bros (threat)            Hardheads (threat)
+
+                          Rummy's Leads
+
+1d6 Unconnected                Connected
+
+1 Sam Skizzo (connection)      Jess-E (connection)
+
+2 Nerdrage (event)             Sabotage! (event)
+
+3 Local 6134 (faction)         The Anonymice (faction)
+
+4 The Ram (location)           ConPlex Office (location)
+
+5 Programmed Scooter (object)  Stolen Loader (object)
+
+6 Grendell (threat)            First! (threat)
+
+                                          Indianapolis 5
+
+
+Sam Skizzo
+
+Cybertronic Systems demo guru who will install your new implant right in the booth.
+
+Coax                 Charismatic           ______________________
+Detect               Steady                ______________________
+Fight                Quick                 ______________________
+Hack                 ____________________  ______________________
+Move
+Operate              Objects: cybereyes, medkit, reflex stimulators
+Prowl
+Shoot                Favors: fix (cybernetics), splice
+Treat
+
+Val Torrino
+
+A former mob lawyer with a terminal illness and nothing to lose.
+
+Coax                 Reckless              ______________________
+Detect               Knowledgeable         ______________________
+Fight                Tough                 ______________________
+Hack                 Twitchy               ______________________
+Move                 ____________________  ______________________
+Operate
+Prowl                Objects: Audi Trilogy, barker pistol, specs
+Shoot
+Treat                Favors: fix (guns, weapons, armor), ride, shark
+
+A.J. "Tuerca" Velez
+
+Formula 3 racecar mechanic extraordinaire, dreams of getting behind the wheel.
+
+Coax                 Ace                   ______________________
+Detect               Quick                 ______________________
+Fight                Fearless              ______________________
+Hack                 ____________________  ______________________
+Move
+Operate              Objects: Formula 3 racer, specs
+Prowl
+Shoot                Favors: chop, ride
+Treat
+
+6 TECHNOIR
+
+
+                        Sam Skizzo's Leads
+
+1d6 Unconnected                     Connected
+
+1 Jess-E (connection)               A.J. "Tuerca" Velez (connection)
+
+2 Montezuma's Tantrum (event)       Wargames (event)
+
+3 Vintrinsic (faction)              Crewtek (faction)
+
+4 The Regional (location)           Stake and Shake (location)
+
+5 The Case (object)                 Mech Pod (object)
+
+6 Bunco, Inc. (threat)              Grendell (threat)
+
+                        Val Torrino's Leads
+
+1d6 Unconnected                     Connected
+
+1 Vice Pres. K. Lilly (connection)  Rummy (connection)
+
+2 Dust Storm Reggie (event)         Nerdrage (event)
+
+3 The Anonymice (faction)           3B (faction)
+
+4 ConPlex Office (location)         The Ram (location)
+
+5 Con Passes (object)               Formula 4 Racer (object)
+
+6 Hardheads (threat)                Dead Droppers (threat)
+
+                   A.J. "Tuerca" Velez's Leads
+
+1d6 Unconnected                     Connected
+
+1 Rummy (connection)                Sam Skizzo (connection)
+
+2 Wargames (event)                  Dust Storm Reggie (event)
+
+3 Morlocks (faction)                Local 6134 (faction)
+
+4 OmniCon (location)                ConPlex Tunnels (location)
+
+5 Formula 4 Racer (object)          Programmed Scooter (object)
+
+6 First! (threat)                   The Bros (threat)
+
+                                    Indianapolis 7
+
+
+                   EVENTS
+
+Dust Storm Reggie
+A stable tornado three miles across grinds its way towards downtown Indy.
+The Geneva Convention
+A sit-down summit between the major factions of the city.
+Montezuma's Tantrum
+A vicious viral infection strikes the ConPlex food courts.
+Nerdrage
+A synchronized set of explosions causes a city-wide interface outage.
+Sabotage!
+The Eli Lilly BioMedicals laboratory is attacked by corporate spies.
+Wargames
+An unannounced test of ConPlex security services turns into a downtown shootout.
+
+                  FACTIONS
+
+3B
+Rapidly expanding media relations company.
+The Anonymice
+Costumed privacy protesters.
+Crewtek
+Highly automated event management consortium making a ConPlex takeover bid.
+Local 6134
+A group of local labor activists attempting to unionize ConPlex workers.
+Morlocks
+A loose-knit community of homeless living in the ConPlex tunnels and Indy sewers.
+Vintrinsic
+The shadowy corporate entity that owns the ConPlex.
+
+  8 TECHNOIR
+
+
+                 LOCATIONS
+
+ConPlex Office
+The spacious, opulent executive offices of the Indianapolis ConPlex.
+
+ConPlex Tunnels
+Unused service tunnels under the ConPlex where black market fixers meet clients.
+
+The Ram
+Old sci-fi/fantasy-themed brewery pub.
+
+The Regional
+The only downtown hotel that refuses to be connected to the ConPlex.
+
+Stake and Shake
+Vampire-themed dance club on the seedy side of town.
+
+OmniCon
+Year-round fantasy/sci-fi/gaming con located in the former Convention Center.
+
+                  OBJECTS
+
+The Case
+A locked briefcase rumored to contain the "new hotness" at the con.
+
+   linked, locked
+
+Con Passes
+A pair of VIP passes to the largest convention in town.
+
+   linked, tamper-proof
+
+Formula 4 Racecar
+Next-gen prototype racecar to be unveiled at the Indy Motor Speedway.
+
+   experimental, mag-spheels, turbo
+
+Mech Pod
+A VR mech simulation game pod secretly linked to a real mech.
+
+   display, linked, manual input, sound
+
+Programmed Scooter
+A tunnel/skyway transport on a mission to a secret location inside the ConPlex.
+
+   automatic, linked, magtrack
+
+Stolen Loader
+A power loader exoskeleton taken for a joyride.
+
+   blunt, exoskeleton, linked, stolen, strong, tough
+
+                                                           Indianapolis 9
+
+
+                  THREATS
+
+The Bros
+Former lacrosse team turned monster-truck gang.
+Bunco, Inc.
+Team of hustlers and thieves targeting tourists.
+Dead Droppers
+Local drug-dealing syndicate who never do business in person.
+First!
+Hackers notorious for leaking secrets and spoilers for geeky projects.
+Grendell
+Escaped experimental cyberorganic creature that roams the ConPlex tunnels.
+Hardheads
+A ConPlex physical security unit.
+
+ 10 TECHNOIR
+
+
+                                Threat: The Bros
+
+Heavies                         Loud        ___________         Object Pool
+                                Bossy       ___________
+Derek                           Aggressive  ___________         Duster shotgun
+Coax                            Cruel       ___________            loud, scattershot
+Detect                          _________   ___________
+Fight                                                           Grenades
+Hack               Objects: grenade, lacrosse stick,               explosive, linked, thrown
+Move               specs, trug
+Operate                                                         Knife
+Prowl                                                              sharp, small
+Shoot
+Treat                                                           Lacrosse stick
+                                                                   blunt, extendable
+Drew                            Wiry        ___________
+Coax                            Loyal       ___________         Medkit
+Detect                          Sneaky      ___________            bandages, linked, stims
+Fight                           Reckless    ___________
+Hack                            _________   ___________         Specs
+Move                                                               cam, display, gesture
+Operate            Objects: knife, lacrosse stick, specs,
+Prowl              trug                                         input, linked, mic, sound
+Shoot
+Treat                                                           Trug
+                                                                   cargo, cowcatcher, lifted,
+
+                                                                linked, loud, heavy, huge,
+                                                                spikes
+
+Henchmen                        Rudy
+                                Coax
+Cory                            Detect
+Coax                            Fight
+Detect                          Hack
+Fight                           Move
+Hack                            Operate
+Move                            Prowl
+Operate                         Shoot
+Prowl                           Treat
+Shoot
+Treat
+
+    High                            Jumpy
+_________________               _________________
+
+Objs: grenade, lacrosse stick,  Objs: duster shotgun, knife,
+specs, trug                     specs
+
+Troy                            Lyle
+Coax                            Coax
+Detect                          Detect
+Fight                           Fight
+Hack                            Hack
+Move                            Move
+Operate                         Operate
+Prowl                           Prowl
+Shoot                           Shoot
+Treat                           Treat
+
+    Daredevil                       Obedient
+_________________               _________________
+
+Objs: lacrosse stick, specs, trug Objs: knife, lacrosse stick,
+                                        medkit, specs
+
+
+                              Threat: Bunco, Inc.
+
+Heavies                       Actor       ___________         Object Pool
+
+Frank                         Charming ___________            aCar
+Coax                                                             automatic, linked,
+Detect                        Oldschool ___________
+Fight                                                         passengers, spheels
+Hack                          Instinctive ___________
+Move                                                          Briefcase
+Operate                       _________ ___________              illegal, interface jammer
+Prowl
+Shoot                    Objects: briefcase, cellphone, Colt  Buzzer drone
+Treat                                                            cam, linked, mic, rotor-
+                         2911, nice suit
+                                                              fan, sonar-imaging
+Chris                         Dexterous   ___________
+Coax                          Forger      ___________         Casualwear
+Detect                        Meticulous  ___________            cam, comfortable,
+Fight                         Subtle      ___________
+Hack                          _________   ___________         compartment, mic
+Move
+Operate                  Objects: Colt 2911, nice suit, pen,  Cellphone
+Prowl                    specs                                   cam, encryption, linked,
+Shoot
+Treat                                                         mic, sound
+
+Henchmen                      Abby                            Colt 2911
+                              Coax                               loud, powerful
+Marty                         Detect
+Coax                          Fight                           Knife
+Detect                        Hack                               sharp, small
+Fight                         Move
+Hack                          Operate                         Nice suit
+Move                          Prowl                              cam, comfortable,
+Operate                       Shoot
+Prowl                         Treat                           compartment, mic
+Shoot
+Treat                                                         Pen
+                                                                 syringe
+    Quick                         Sexy
+_________________             _________________               Red dress
+                                                                 distracting
+
+                                                              Specs
+                                                                 cam, display, gesture
+
+                                                              input, linked, mic, sound
+
+Objs: aCar, casualwear,       Objs: knife, red dress, specs
+Colt 2911, specs
+
+Ruby                          Jo
+Coax                          Coax
+Detect                        Detect
+Fight                         Fight
+Hack                          Hack
+Move                          Move
+Operate                       Operate
+Prowl                         Prowl
+Shoot                         Shoot
+Treat                         Treat
+
+    Sharp                         Low-key
+_________________             _________________
+
+Objs: aCar, 4 buzzer drones,  Objs: casualwear, cellphone,
+casualwear, knife, specs      Colt 2911, pen
+
+
+         Threat: Dead Droppers
+
+Heavies  Logical    ___________                Object Pool
+         Clever     ___________
+Koffer   Paranoid   ___________                Buzzer drone
+Coax     Precise    ___________                   cam, gun, linked, mic,
+Detect   _________  ___________
+Fight                                          rotor-fan, thermal-imaging
+Hack     Objects: headjack, hauler, router
+Move     patch, 10 spyder drones               Hauler
+Operate                                           armored, cargo, heavy,
+Prowl    Ace        ___________
+Shoot    Reflexive  ___________                huge, linked, treads
+Treat    Efficient  ___________
+         Impulsive  ___________                Headjack
+Divvy    _________  ___________                   cerebral input, cochlear
+Coax
+Detect                                         splice, derma-linked,
+Fight                                          experimental, gesture input,
+Hack                                           nerve-linked, olfactory
+Move                                           splice, optical splice, somatic
+Operate                                        splice
+Prowl
+Shoot                                          Router patch
+Treat                                             derma-linked, linked
+
+         Objects: 10 buzzer drones, headjack,  Spyder drone
+         router patch                             adhesive legs, cam,
+
+                                               compartment, linked, mic,
+                                               robotic arm, small
+
+
+                            Threat: First!
+
+Heavies                     Eager       ___________               Object Pool
+                            Protective  ___________
+Wahid                       Prepared    ___________               Bishnen costume
+Coax                        Subtle      ___________                  distracting, fan service
+Detect                      _________   ___________
+Fight                                                             Cleansuit
+Hack                        Objects: nice suit, prototype specs,     replica
+Move                        spyder drone
+Operate                                                           Cyberears
+Prowl                                                                high-frequency, low-
+Shoot
+Treat                                                             frequency, matched pair,
+                                                                  mic, nerve-linked, sound
+Eins                        Suave       ___________
+Coax                        Observant   ___________               Cybereyes
+Detect                      Persistent  ___________                  cam, display, infrared,
+Fight                       Savvy       ___________
+Hack                        _________   ___________               matched pair, nerve-linked,
+Move                                                              thermal imaging
+Operate                     Objects: nice suit, prototype specs
+Prowl                                                             Hardhead uniform
+Shoot                                                                replica
+Treat
+                                                                  Helmet
+Henchmen                    Uno                                      cam, display, gesture
+                            Coax
+Ichi                        Detect                                input, impact armor, linked,
+Coax                        Fight                                 mic, sound, stolen
+Detect                      Hack
+Fight                       Move                                  Nice suit
+Hack                        Operate                                  cam, comfortable,
+Move                        Prowl
+Operate                     Shoot                                 compartment, mic
+Prowl                       Treat
+Shoot                                                             Prototype specs
+Treat                                                                cam, derma-linked,
+
+    Pretty                      Smooth                            display, experimental,
+_________________           _________________                     linked, mic, predictive
+                                                                  gesture input, sound
+
+                                                                  Spyder drone
+                                                                     adhesive legs, cam,
+
+                                                                  linked, mic, small
+
+Objs: bishnen costume,      Objs: bishnen costume,
+cyberears, prototype specs  cybereyes, prototype specs
+
+Yut                         Hana
+Coax                        Coax
+Detect                      Detect
+Fight                       Fight
+Hack                        Hack
+Move                        Move
+Operate                     Operate
+Prowl                       Prowl
+Shoot                       Shoot
+Treat                       Treat
+
+    Obsessive                   Large
+_________________           _________________
+
+Objs: cleansuit, prototype specs, Objs: Hardhead uniform,
+
+spyder drone                helmet
+
+
+          Threat: Grendell
+
+Heavy     Strong     ___________          Objects
+          Tough      ___________
+Grendell  Fast       ___________          Cyberarms
+Coax      Brutal     ___________             agile, claws, large,
+Detect    _________  ___________
+Fight                                     matched pair, nerve-linked,
+Hack      Objects: cyberarms, cyberears,  strong, tough
+Move      cybereyes, cyberlegs, reflex
+Operate   stimulators                     Cyberears
+Prowl                                        high-frequency, matched
+Shoot
+Treat                                     pair, mic, nerve-linked,
+                                          sound
+
+                                          Cybereyes
+                                             cam, display, matched
+
+                                          pair, nerve-linked, thermal-
+                                          imaging
+
+                                          Cyberlegs
+                                             agile, large, matched pair,
+
+                                          nerve-linked, spring-loaded,
+                                          strong, tough
+
+                                          Reflex stimulators
+                                             nerve-linked, reflexive,
+
+                                          quick
+
+
+                               Threat: Hardheads
+
+Heavies                        Harsh       ___________         Object Pool
+                               Loud        ___________
+Overseer Baldwin               Tactical    ___________         Barker pistol
+Coax                           Zealous     ___________            linked, loud, powerful
+Detect                         _________   ___________
+Fight                                                          Buzzer drone
+Hack                     Objects: barker pistol, kevlar vest,     burst fire, cam, infrared,
+Move                     medkit, specs, stun baton
+Operate                                                        gun, linked, mic, rotor-fan,
+Prowl                                                          thermal imaging
+Shoot
+Treat                                                          Conway scooter
+                                                                  automatic, cam, linked,
+Monitor Garcia                 Intuitive   ___________
+Coax                           Methodical  ___________         magtrack, mic
+Detect                         Patient     ___________
+Fight                          Trained     ___________         Griller drone
+Hack                           _________   ___________            armored, burst fire, cam,
+Move
+Operate                  Objects: specs, 5 buzzer drones,      gun, linked, mic, robot arm,
+Prowl                    5 griller drones                      treads
+Shoot
+Treat                                                          Helmet
+                                                                  cam, display, gesture
+Henchmen                       Rover Williams
+                               Coax                            input, impact armor, linked,
+Rover Jones                    Detect                          mic, sound
+Coax                           Fight
+Detect                         Hack                            Kevlar vest
+Fight                          Move                               ballistic armor, condition
+Hack                           Operate
+Move                           Prowl                           monitor, linked
+Operate                        Shoot
+Prowl                          Treat                           Medkit
+Shoot                                                             bandages, linked, stims
+Treat
+                                                               Specs
+                                                                  cam, display, gesture
+
+                                                               input, linked, mic, sound
+
+                                                               Stun baton
+                                                                  blunt, stunning
+
+    Jumpy                          Large
+_________________              _________________
+
+Objs: Conway scooter, helmet, Objs: Conway scooter, helmet,
+
+kevlar vest, stun baton        kevlar vest, stun baton
+
+Sentry Davis                   Sentry Clark
+Coax                           Coax
+Detect                         Detect
+Fight                          Fight
+Hack                           Hack
+Move                           Move
+Operate                        Operate
+Prowl                          Prowl
+Shoot                          Shoot
+Treat                          Treat
+
+    Careful                        Wiry
+_________________              _________________
+
+Objs: barker pistol, Conway    Objs: barker pistol, helmet,
+scooter, helmet, kevlar vest,  kevlar vest, stun baton
+stun baton

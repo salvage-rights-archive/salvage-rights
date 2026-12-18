@@ -1,0 +1,89 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Mekton/Mekton%20Zeta/Mekton%20Zeta%20Build%20Sheet.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_mekton_zeta_mekton_zeta_build_sheet_pdf_20261218.pdf
+TITLE: Mekton Zeta Build Sheet.pdf
+
+CP  COST MULTIPLERS +x1.0
+                                                       POWERPLANT XS MV MA MP COST
+
+ MECHA NAME                                            COCKPIT LOC LAYOUT ENC SPACE MP+ COST
+
+COST               WEIGHT        FLIGHT MA
+
+ APT           MANEUVER POOL
+
+CONFIGURATION  MV MR LAND MA
+
+                                                       SYSTEM NOTES     SPC EFF COST
+
+  CP           SENSOR SYSTEMS    Tons
+SENSOR         LOC RANGE COMM KILLS CP EFF SPACE COST
+
+  CP           MOVEMENT SYSTEMS  Tons
+SYSTEM         MA LOC KILLS CP EFF SPACE COST
+
+CP             LOCATION              SERVOS & ARMOR                                  Tons
+SP DC KILLS                                                ARMOR TYPE ABSORPTION COST
+                         CLASS MELEE+ SPACE COST
+
+  CP                             WEAPONS                                Tons
+WEAPON
+               WA RANGE DAMAGE SHOTS KILLS LOC CP EFF SPACE COST NOTES
+
+
+MECHA NAME
+COST CPs WEIGHT  Tons
+
+1. BASE WEIGHT (ALL KILLS / 2)             CP    LOC NOTES  ADDITIVE SYSTEMS         Tons
+2. FUEL WEIGHT                           SYSTEM                               K CP EFF SPC COST
+3. NEW WEIGHT (1 + 2)
+4. BASE COST (ALL CPS)                   CP           REMOTE BUILD INFORMATION           Tons
+5. COST MULTIPLIER (ALL, +X1.0)          CM MV MR APT MP LAND-MA                     FLIGHT-MA
+6. MULTIPLIED COST (4 X 5)                                                            SPC K CP
+7. WEIGHT EFFICIENCY (- TONS)            SP DC K SERVO SPC CP ARMOR CP SYSTEM NOTES
+8. WEIGHT EFF COST (7 X2)
+9. EFFICIENT WEIGHT (3 - 7)              WEAPON WA RNG DMG #SH K LOC CP EFF SPC COST NOTES
+10. EFFICIENT COST (6 + 8)
+
+       COMMAND ARMOR, BOOSTERPACKS, ETC
+11. BASE WEIGHT (KILLS / 2)
+12. BASE COST (ALL CPS)
+13. COST MULTIPLIERS (ALL, +X1.0)
+14. MULTIPLIED COST (12 X 13)
+15. WEIGHT EFFICIENCY (- TONS)
+16. WEIGHT EFFICIENCY COST (15 X2)
+17. EFFICIENT WEIGHT (11 - 15)
+18. EFFICIENT COST (14 + 16)
+
+                         REMOTE UNITS
+19. BASE WEIGHT (ALL KILLS / 2)
+20. FUEL WEIGHT
+21. NEW WEIGHT (19 + 20)
+22. BASE COST (ALL CPS)
+23. COST MULTIPLIER (ALL, +X1.0)
+24. MULTIPLIED COST (22 X 23)
+25. WEIGHT EFFICIENCY (- TONS)
+26. WEIGHT EFF COST (25 X2)
+27. EFFICIENT WEIGHT (21 - 25)
+28. EFFICIENT COST (24 + 26)
+30. NUMBER OF REMOTES
+31. REMOTES COST (28 X 30)
+32. REMOTES WEIGHT (27 X 30)
+
+                         TOTAL VALUES
+32. TOTAL COST (10 + 18 + 31)
+33. TOTAL WEIGHT (9 + 17 + 32)
+
+                             SCALING
+34. SCALE
+35. COST SCALE FACTOR
+36. WEIGHT SCALE FACTOR
+37. FINAL COST (32 X 35)
+38. FINAL WEIGHT (33 X 36)
+
+CP                                           SHIELDS                                 Tons
+
+LOCATION CLASS TYPE DA SP DC ABSORBTION SPACE COST NOTES (BINDER SPACE, RESET, ETC)
+
+CP               COMMAND ARMOR, BOOSTERPACKS & DROP TANKS                            Tons
+LOCATION CLASS TYPE SP DC ABSORB SPACE B.MOD COST EQUIPMENT

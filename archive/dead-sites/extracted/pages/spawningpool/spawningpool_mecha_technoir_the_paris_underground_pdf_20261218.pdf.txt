@@ -1,0 +1,820 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Technoir-Mechnoir/Technoir%20-%20The%20Paris%20Underground.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_technoir_the_paris_underground_pdf_20261218.pdf
+TITLE: Technoir - The Paris Underground.pdf
+
+Paris underground
+
+Art by Gary (http://artofgray.blogspot.com/)
+
+
+Technology: Although home to structures aging in the triple digits, Paris has wasted no time in springing into the modern
+age. The domestic economy has grown tenfold in recent years, leading to a surge of small and major companies vying for
+control over the finite workforce. The Metro has expanded its grasp to keep up with above ground urbanization. Any
+and every type of industry can find a niche in the economic web of this hyperactive city.
+
+Environment: While the center skyline is dominated by the age-old Eiffel Tower, the rest of the city is occupied by newly
+built skyscrapers, each new one challenging the last in size. Although said to be a statement of national pride, no
+structure taller than the Eiffel Tower occupies the center due to a millennium's worth of catacombs cut through the
+bedrock. The River Seine cuts a curving path through the city and sporadic rainstorms interrupt otherwise clear days.
+
+Society: The thriving economy has spawned a massive upper class of executives fighting viscously for profits and vice
+versa, an even larger lower class of laborers selling their work for the highest bidder. Fortunes are made and lost daily,
+and the workers are subject to a constant flux of available jobs, sending some into a life of crime.
+
+1d6     1                   2                3
+1 Con.  Ferax Ollman        Jean Wiccan      Levi Strauss
+2 Eve.  Crash               Collision        Boom
+3 Fac.  The Real            Les Sauvages     Krieg Arms
+4 Loc.  Catacombs           Seine River      Camus Tower
+5 Obj.  File                Simulacra        Mark 29
+6 Thr.  Les Garcons         PPD Squad        GIGN Squad No.23
+
+1d6     4                   5                6
+1 Con.  Ekstrom Raz         Max Baudrillard  Debord
+2 Eve.  Rainy Day           Disappearance    Protest
+3 Fac.  BarriCorp           PPD              Action Directe
+4 Loc.  Cafe de R�alit�     The Metro        Eiffel Tower
+5 Obj.  Book                Gold Bar         General's Flintlock
+6 Thr.  Les Coureurs Noirs  L'Armour         Group No.13
+
+
+Connection Tables:
+
+Con: Ferax Ollman (Aging ex-      Positive Adjective  Negative Adjective
+Legionnaire medic)                Experienced
+Coax: 1
+
+Detect: 2                         Witty
+
+Fight: 3                          Old
+
+Hack: 2
+
+Move: 3
+
+Operate: 1
+
+Prowl: 2
+
+Shoot: 3
+
+Treat: 4
+
+Obj: +FAMAS(Burst fire, stock, loud, derma-linked, cam) +Tactical Vest(Impact armor,
+ballistic armor) +Medi-kit (Stims, Bandages) +Helmet(Display, Gesture input, Linked)
+Fav: Splice
+
+Con: Jean Wiccan (Hustler in the  Positive Adjective  Negative Adjective
+underground gambling halls)       Swift
+Coax: 5
+
+Detect: 4                         Observant
+
+Fight: 1                          Quiet
+
+Hack: 3
+
+Move: 2
+
+Operate: 2
+
+Shoot: 3
+
+Prowl: 1
+
+Treat: 2
+
+Obj: +Stinger(small, extended mag) +Cybereye(motion-sensor, thermal-imaging, linked,
+ocular screen) +Cyberear(mic, sound) +Buzzer(Rotor-fans, mic, cam)
+Fav: Shark, Chop
+
+
+Con: Levi Strauss (Professional       Positive Adjective  Negative Adjective
+bodyguard, often hired by Executives  Strong
+and managers)
+Coax: 1
+
+Detect: 3                             Ferocious
+
+Fight: 3                              Violent
+
+Hack: 2                               Massive
+
+Move: 2
+
+Operate: 1
+
+Prowl: 2
+
+Shoot: 5
+
+Treat: 2
+
+Obj: +Duster(Scattershot, Loud) +Cyberarms(strong, matched pair, claws, linked, agile)
++Cybereye(Linked, thermal-imaging, sonar-imaging) +Tactical Vest(ballistic armor)
+Fav: Date, Fix (weapons, equipment)
+
+Con: Ekstrom Raz (Local gang warlord) Positive Adjective  Negative Adjective
+
+Coax: 3                               Maniacal
+
+Detect: 4                             Paranoid
+
+Fight: 2                              Meticulous
+
+Hack: 4
+
+Move: 1
+
+Operate: 2
+
+Prowl: 1
+
+Shoot: 3
+
+Treat: 1
+
+Obj: +Jaguar(burst-fire, laser-sight, cam) +Headjack(Derma-linked, experimental, optical
+splice, encryption, cerebral input) +Router patch (Firewall, derma-linked) +Knife(small,
+deadly)
+Fav: Fence, Chop, Fix(Cybernetics)
+
+
+Con: Max Baudrillard (Wannabe            Positive Adjective  Negative Adjective
+Philosopher, waiting for his big break)  Smart
+Coax: 4
+
+Detect: 2                                Loud
+
+Fight: 1                                 Cautious
+
+Hack: 1
+
+Move: 3
+
+Operate: 4
+
+Prowl: 2
+
+Shoot: 1
+
+Treat: 1
+
+Obj: +Specs(Gesture input, display, linked, cam) +Switchblade(3D-shocks, linked, spheel,
+turbo) +Spyder(adhesive legs, cam, linked, small, mic)
+Fav: Shark, Fence
+
+Con: Debord (Recently released           Positive Adjective  Negative Adjective
+mental patient)                          Insane
+Coax: 1
+
+Detect: 1                                Audacious
+
+Fight: 2                                 Agile
+
+Hack: 1
+
+Move: 4
+
+Operate: 4
+
+Prowl: 3
+
+Treat: 3
+
+Obj: +Goblin(spheels, passengers, turbo, flame-thrower) +medi-kit(syringes, bandages,
+stims)
+Fav: Deal, Ride
+
+
+1d6 Con  Un-connected         Connected            Connection Tables
+1        Levi Struass         Jean Wiccan
+2        Protest              Crash
+3        Kreig Arms           The Real
+4        The Metro            Camus Tower
+5        Simulacra            File
+6        PPD Squad            L'Armour
+
+1d6 Con  Un-connected         Connected
+1        Debord               Ekstrom Raz
+2        Collision            Disappearance
+3        Les Sauvages         Action Directe
+4        Cafe de R�alit�      Eiffel Tower
+5        General's Flintlock  Book
+6        Les Coureurs Noirs   Les Garcons
+
+1d6 Con  Un-connected         Connected
+1        Max Baudrillard      Ferax Ollman
+2        Rainy Day            Protest
+3        PPD                  Barri Corp
+4        Catacombs            The Metro
+5        Book                 Mark 29
+6        GIGN Squad No.23     Group No.13
+
+1d6 Con  Un-connected         Connected
+1        Ferax Ollman         Levi Struass
+2        Crash                Rainy Day
+3        Action Directe       Krieg Arms
+4        Camus Tower          Catacombs
+5        Gold Bar             Simulacra
+6        Les Garcons          PPD Squad
+
+1d6 Con  Un-connected         Connected
+1        Jean Wiccan          Debord
+2        Boom                 Collision
+3        The Real             PPD
+4        Seine River          Cafe de R�alit�
+5        Mark 29              Gold Bar
+6        Group No.13          Les Coureurs Noirs
+
+1d6 Con  Un-connected         Connected
+1        Ekstrom Raz          Max Baudrillard
+2        Disappearance        Boom
+3        BarriCorp            Les Sauvages
+4        Eiffel Tower         Seine River
+5        File                 General's Flintlock
+6        L'Armour             GIGN Squad No.23
+
+
+Events:
+1: Crash (Stocks plummet their farthest in recent years)
+2: Collision (A massive train accident on the Metro kills many)
+3: Boom (The markets suddenly explode in a cascade of value)
+4: Rainy Day (A massive rainstorm sweeps over the city)
+5: Disappearance (Several people mysteriously vanish in one night)
+6: Protest (the roads are flooded by a massive union protest)
+
+
+Factions:
+1: The Real (Secret organization comprised of the rich and powerful)
+2: Les Sauvages (A violent gang of thugs and hackers)
+3: Krieg Arms (German weapons manufacturing corporation)
+4: BarriCorp (Electronics manufacturing company)
+5: PPD (Paris Police Department)
+6: Action Directe (Militant workers group)
+Locations:
+1: Catacombs (The underground network of tunnels spanning all of Paris)
+2: Seine River (The famous river that cuts through the city)
+3: Camus Tower (One of the many massive office buildings that dominates the skyline)
+4: Cafe de R�alit� (A local street-side cafe)
+5: The Metro (The constantly growing system of subterranean transportation)
+6: Eiffel Tower (The symbol of French National Pride, towering above all other structures in central Paris)
+Objects:
+1: File (Collection of secret reports) (Paper, coded)
+2: Simulacra (Cranium cybernetic, creates a hyper realistic virtual reality) (Simulation, linked, firewall)
+3: Mark 29 (A fully automatic grenade launcher) (Automatic, grenades, loud, powerful)
+4: Book (Aging collection of dead plant matter splattered with ink) (Paper, old)
+5: Gold Bar (Glinting piece of metal, coveted by many) (Priceless, metal, golden)
+6: General's Flintlock (17th Century officers pistol) (Old, loud, black powder)
+Threats:
+1: Les Garcons (Party of thugs operating in the slums of Paris)
+2: PPD Squad (Police unit for the PPD)
+3: GIGN Squad No.23 (Tactical Squad for the GIGN)
+4: Les Coureurs Noirs (group of professional traceurs for hire)
+5: L'Armour (Private security contractors)
+6: Group No.13 (Action Directe guerrillas)
+
+
+Les Garcons
+
+Paulo        Positive Negative              Kerhs        Positive          Negative
+                                                                           Adjective
+             Adjective Adjective                         Adjective
+
+Coax: 2      Swift                          Coax: 1      Brutish
+
+Detect: 1    Intelligent                    Detect: 2    Strong
+
+Fight: 3     Agile                          Fight: 5     Big
+
+Hack: 1                                     Hack: 1
+
+Move: 4                                     Move: 4
+
+Operate: 1                                  Operate: 1
+
+Shoot: 4                                    Prowl: 2
+
+Prowl: 3                                    Shoot: 3
+
+Treat: 1                                    Treat: 1
+
+Obj: Duster, Overcoat, Cybereye             Obj: Cyberarms, Overcoat
+
+Fav:                                        Fav:
+
+                                            Henchmen
+
+Hanz         Positive            Negative   Xera         Positive          Negative
+                                 Adjective                                 Adjective
+             Adjective                                   Adjective
+
+Coax: 4      Deceptive                      Coax: 1      Precise
+
+Detect: 3                                   Detect: 3
+
+Fight: 1                                    Fight: 2
+
+Hack: 3                                     Hack: 1
+
+Move: 1                                     Move: 4
+
+Operate: 2                                  Operate: 1
+
+Prowl: 3                                    Prowl: 3
+
+Shoot: 2                                    Shoot: 5
+
+Treat: 1                                    Treat: 1
+
+Obj: Knife, Barker, Overcoat                Obj: T12, Cybereyes, Overcoat
+
+Fav:                                        Fav:
+
+Danny        Positive Negative                    Vinny       Positive     Negative
+                                                                           Adjective
+             Adjective Adjective                              Adjective
+
+Coax: 1      Efficient                      Coax: 2           Cruel
+
+Detect: 3                                   Detect: 1
+
+Fight: 1                                    Fight: 4
+
+Hack: 2                                     Hack: 1
+
+Move: 2                                     Move: 3
+
+Operate: 4                                  Operate: 1
+
+Prowl: 1                                    Prowl: 2
+
+Shoot: 3                                    Shoot: 4
+
+Treat: 3                                    Treat: 2
+
+Obj: Barker, Knife, Goblin, Griller         Obj: 2 Barkers, Cyberarm,
+
+Fav:                                        Fav:
+
+Objects: +Barker(Loud, Powerful) +T12(Loud, long-range, scope) +Cyberarms(tough, spring-loaded, agile, linked)
++Cybereye(linked, cam, nerve-linked) +goblin(turbo, spheels, passengers) +Duster(Scattershot, Loud) +Knife(Deadly,
+Sharp, thrown) +Overcoat(Impact-armor) +Griller(treads, gun, cam, linked)
+
+
+PPD Squad
+
+Torr        Positive Negative            Jorgen      Positive Negative
+
+            Adjective Adjective                      Adjective Adjective
+
+Coax: 3     Smooth                       Coax: 1     Ferocious
+
+Detect: 3   Fast                         Detect: 3   Loud
+
+Fight: 3    Observant                    Fight: 4    Big
+
+Hack: 1                                  Hack: 1
+
+Move: 2                                  Move: 4
+
+Operate: 1                               Operate: 1
+
+Shoot: 4                                 Prowl: 1
+
+Prowl: 3                                 Shoot: 3
+
+Treat: 1                                 Treat: 1
+
+Obj: 2 Barkers, Kevlar Vest, Cybereyes,  Obj: Cyberarms, Barker, Kevlar Vest
+
+Cyberleg,                                Fav:
+
+Fav:                                     Henchmen
+
+Luri        Positive Negative            Verdun      Positive Negative
+
+            Adjective Adjective                      Adjective Adjective
+
+Coax: 3     Quick                        Coax: 1     Protective
+
+Detect: 3                                Detect: 1
+
+Fight: 1                                 Fight: 3
+
+Hack: 2                                  Hack: 1
+
+Move: 4                                  Move: 2
+
+Operate: 1                               Operate: 3
+
+Prowl: 3                                 Prowl: 2
+
+Shoot: 2                                 Shoot: 2
+
+Treat: 2                                 Treat: 5
+
+Obj: Cyberlegs, Barker, Kevlar Vest      Obj: Cybereyes, Medi-kit, Barker, Kevlar
+
+Fav:                                     Vest
+
+                                         Fav:
+
+ Clera      Positive   Negative           Dolt            Positive            Negative
+Coax: 1     Adjective  Adjective         Coax: 1          Adjective           Adjective
+            Agile                                         Efficient
+
+Detect: 3                                Detect: 2
+
+Fight: 2                                 Fight: 4
+
+Hack: 1                                  Hack: 1
+Move: 2                                  Move: 3
+Operate: 1                               Operate: 1
+Prowl: 3                                 Prowl: 3
+Shoot: 5                                 Shoot: 4
+Treat: 1                                 Treat: 1
+Obj: Barker, T12, Cybereye, Cyberlegs,   Obj: Cyberlegs, Cyberarm, Cybereyes,
+Reflex stimulators                       Barker, Kevlar Vest
+Fav:                                     Fav:
+
+Objects: +Barker(Loud, powerful, anti-personnel) +Kevlar Vest(Ballistic Armor) +Medi-kit (Stims, bandages) +T12(long-
+
+range, scope, loud) +Cyberlegs (agile, linked, nerve-linked, spring-loaded) +Cyberarms(gesture input, linked, nerve-
+
+linked, strong) +Cybereyes(display, linked, cam, nerve-linked) +Reflex Stimulators (Nerve-linked, reflexive)
+
+
+No.1              Positive Negative    No.2        Positive Negative
+
+                  Adjective Adjective              Adjective Adjective
+
+Coax: 1           Swift                Coax: 3     Intelligent
+
+Detect: 3         Brutal               Detect: 4   Critical
+
+Fight: 4          Efficient            Fight: 3    Agile
+
+Hack: 2                                Hack: 1
+
+Move: 3                                Move: 3
+
+Operate: 1                             Operate: 2
+
+Shoot: 5                               Prowl: 2
+
+Prowl: 3                               Shoot: 3
+
+Treat: 1                               Treat: 1
+
+Obj: FAMAS, Tactical Vest, Cyberarms,  Obj: FAMAS, Stinger, Tactical Vest,
+
+Stinger, Helmet,                       Helmet, Cyberarm, Cyberlegs
+
+Fav:                                   Fav:
+
+                                       Henchmen
+
+No.3              Positive Negative    No.4        Positive Negative
+
+                  Adjective Adjective              Adjective Adjective
+
+Coax: 1           Cruel                Coax: 3     Tough
+
+Detect: 2                              Detect: 3
+
+Fight: 3                               Fight: 2
+
+Hack: 1                                Hack: 1
+
+Move: 3                                Move: 3
+
+Operate: 2                             Operate: 1
+
+Prowl: 2                               Prowl: 3
+
+Shoot: 4                               Shoot: 4
+
+Treat: 1                               Treat: 1
+
+Obj: Duster, Tactical Vest, Stinger    Obj: FAMAS, Tactical Vest, Stinger
+
+Helmet, Cyberarms                      Helmet, Cybereye, Cyberlegs
+
+No.5              Positive Negative          No.6         Positive Negative
+
+                  Adjective Adjective                     Adjective Adjective
+
+Coax: 1           Fast                 Coax: 1            Observant
+
+Detect: 1                              Detect: 2
+
+Fight: 3                               Fight: 3
+
+Hack: 1                                Hack: 3
+
+Move: 3                                Move: 3
+
+Operate: 3                             Operate: 1
+
+Prowl: 2                               Prowl: 2
+
+Shoot: 4                               Shoot: 5
+
+Treat: 4                               Treat: 2
+
+Obj: FAMAS, Stinger, Tactical Vest,    Obj: Hecate, Stinger, Tactical Vest,
+
+Helmet, Medi-kit                       Cybereye, Helmet,
+
+                                       Fav:
+
+Objects: +FAMAS(Loud, stock, burst-fire, powerful) +Stinger(small, laser-sight) +Tactical Vest(Pouches, ballistic armor,
+
+Impact armor) +Cybereye(Display, cam, linked, nerve-linked) +Cyberleg(agile, tough, nerve-linked) +Cyberarm(agile,
+
+nerve-linked, gesture input) +Helmet(Filter, cam, HUD) +Medi-kit(stims, bandages) +Hecate(Loud, powerful, long-range,
+
+scope) +Duster(Scattershot, Loud)
+
+
+Les Coureurs Noirs
+
+Hellcat             Positive Negative    Jaguar                    Positive Negative
+
+                    Adjective Adjective                            Adjective Adjective
+
+Coax: 1             Audacious            Coax: 3                   Quiet
+
+Detect: 3           Quick                Detect: 4                 Small
+
+Fight: 3            Fast                 Fight: 2                  Swift
+
+Hack: 1                                  Hack: 1
+
+Move: 4                                  Move: 3
+
+Operate: 1                               Operate: 1
+
+Shoot: 2                                 Prowl: 4
+
+Prowl: 4                                 Shoot: 3
+
+Treat: 1                                 Treat: 1
+
+Obj: Cyberlegs, Stinger, Stealthsuit     Obj: Cybereye, Stinger, Stealthsuit
+
+Cybereye                                 Cyberarms
+
+                                         Henchmen
+
+Neo                 Positive Negative    Tulio                     Positive Negative
+
+                    Adjective Adjective                            Adjective Adjective
+
+Coax: 2                                  Coax: 1                   Agile
+
+Detect: 1                                Detect: 3
+
+Fight: 1                                 Fight: 2
+
+Hack: 4                                  Hack: 1
+
+Move: 3                                  Move: 4
+
+Operate: 1                               Operate: 1
+
+Prowl: 2                                 Prowl: 4
+
+Shoot: 3                                 Shoot: 1
+
+Treat: 1                                 Treat: 1
+
+Obj: Cyberlegs, Stinger, Descent Line,   Obj: Stealthsuit, Cybereyes, Stinger,
+
+Descent Line                             Descent Line
+
+                                         Fav:
+
+Django              Positive Negative          Sarif               Positive Negative
+
+                    Adjective Adjective                            Adjective Adjective
+
+Coax: 3                                  Coax: 2
+
+Detect: 1                                Detect: 2
+
+Fight: 3                                 Fight: 1
+
+Hack: 1                                  Hack: 1
+
+Move: 3                                  Move: 4
+
+Operate: 2                               Operate: 1
+
+Prowl: 3                                 Prowl: 3
+
+Shoot: 2                                 Shoot: 2
+
+Treat: 1                                 Treat: 4
+
+Obj: Cyberleg, Cyberarm, Stinger,        Obj: Medi-kit, Stealthsuit, Cyberlegs
+
+Stealthsuit, Descent Line                Fav:
+
+Fav:
+
+Objects: +Cyberleg(nerve-linked, agile, fast, tough) +Cyberarm(strong, nerve-linked, claws, gesture input)
+
++Stealthsuit(Thermal-dampeners, linked) +Descent Line(Retractable cable, linked, harness) +stinger(small)
+
++Cybereye(display, linked, cam, thermal-imaging) +Medi-kit(stims)
+
+
+L'Armour
+
+Rousseau    Positive                  Negative   Vix                Positive Negative
+
+            Adjective                 Adjective                     Adjective Adjective
+
+Coax: 4     Trusting                             Coax: 1             Large
+
+Detect: 2   Commanding                           Detect: 3          Loud
+
+Fight: 3    Angry                                Fight: 3           Tough
+
+Hack: 1                                          Hack: 3
+
+Move: 3                                          Move: 3
+
+Operate: 1                                       Operate: 2
+
+Shoot: 3                                         Prowl: 2
+
+Prowl:1                                          Shoot:2
+
+Treat: 2                                         Treat: 1
+
+Obj: FAL32, Kevlar Vest, Cyberarms, Specs        Obj: FAL32, Kevlar Vest, Cybereye,
+
+Stinger                                          Cyberarm, Stinger
+
+                                                 Fav:
+
+Henchmen
+
+Ricardo     Positive      Negative               Nixon       Positive Negative
+
+            Adjective Adjective                              Adjective Adjective
+
+Coax: 2     Professional                         Coax: 1            Effective
+
+Detect: 2                                        Detect: 2
+
+Fight: 4                                         Fight: 3
+
+Hack: 1                                          Hack: 1
+
+Move: 3                                          Move: 2
+
+Operate: 1                                       Operate: 4
+
+Prowl: 2                                         Prowl: 1
+
+Shoot: 3                                         Shoot: 1
+
+Treat: 1                                         Treat: 4
+
+Obj: FAL32, Kevlar Vest, Stinger, Cyberleg       Obj: Truncheon, Kevlar Vest, FAL32,
+
+Fav:                                             Medi-kit, Cybereyes, Knife
+
+                                                 Fav:
+
+Dien        Positive Negative                    Seredoza            Positive     Negative
+                                                                                  Adjective
+            Adjective Adjective                                      Adjective
+
+Coax: 1     Harsh                                Coax: 3             Fast
+
+Detect: 3                                        Detect: 4
+
+Fight: 5                                         Fight: 2
+
+Hack: 1                                          Hack: 1
+
+Move: 2                                          Move: 3
+
+Operate: 1                                       Operate: 1
+
+Prowl: 2                                         Prowl: 2
+
+Shoot: 3                                         Shoot: 2
+
+Treat: 1                                         Treat: 1
+
+Obj: 2 Knives, Kevlar Vest, Stinger,             Obj: FAL32, Kevlar Vest, specs,
+
+Cybereye                                         Cyberlegs, Stinger
+
+Fav:                                             Fav:
+
+Objects: +FAL32(Stock, burst-fire, laser-sight) +Kevlar vest(ballistic armor) +stinger(small) +specs(display, linked, gesture
+
+input, cam) +Truncheon(passengers, spheels, turbo, armored) +Medi-kit(stims, bandages, condition-monitor)
+
++Cyberarms(nerve-linked, strong, tough, claws) +Cybereye(nerve-linked, cam, sonar-imaging) +Cyberlegs(nerve-linked,
+
+agile, fast, detachable) +Knife(sharp, deadly)
+
+
+Group No.13
+
+Lev               Positive      Negative  Virilio     Positive Negative
+
+                  Adjective Adjective                 Adjective Adjective
+
+Coax: 5           Boisterous              Coax: 1     Secretive
+
+Detect: 4         Intimidating            Detect: 2   Observant
+
+Fight: 3          Quick                   Fight: 2    Meticulous
+
+Hack: 1                                   Hack: 3
+
+Move: 2                                   Move: 2
+
+Operate: 1                                Operate: 2
+
+Shoot: 2                                  Prowl: 4
+
+Prowl: 2                                  Shoot: 3
+
+Treat: 1                                  Treat: 2
+
+Obj: AK2047, Kevlar Vest, Cyberlegs,      Obj: Cyberlegs, 2 Barkers, Overcoat
+
+Barker, Overcoat                          Fav:
+
+Fav:                                      Henchmen
+
+Bryson            Positive Negative       Fromm       Positive Negative
+
+                  Adjective Adjective                 Adjective Adjective
+
+Coax: 1           Obedient                Coax: 1     Cold
+
+Detect: 2                                 Detect: 3
+
+Fight: 3                                  Fight: 4
+
+Hack: 4                                   Hack: 2
+
+Move: 1                                   Move: 2
+
+Operate: 3                                Operate: 1
+
+Prowl: 1                                  Prowl: 3
+
+Shoot: 3                                  Shoot: 4
+
+Treat: 2                                  Treat: 1
+
+Obj: 3 KDrones, Barker, Cybereye,         Obj: AK2047, Kevlar Vest, Cyberleg
+
+Cyberarms                                 Fav:
+
+Sato              Positive Negative             Vek   Positive Negative
+
+                  Adjective Adjective                 Adjective Adjective
+
+Coax: 1           Brave                   Coax: 3     Fearless
+
+Detect: 1                                 Detect: 1
+
+Fight: 3                                  Fight: 5
+
+Hack: 2                                   Hack: 1
+
+Move: 2                                   Move: 3
+
+Operate: 1                                Operate: 1
+
+Prowl: 2                                  Prowl: 2
+
+Shoot: 4                                  Shoot: 2
+
+Treat: 3                                  Treat: 1
+
+Obj: AK2047, Kevlar Vest, Cyberarm        Obj: Barker, Overcoat, Cybereyes,
+
+Fav:                                      Cyberarm
+
+                                          Fav:
+
+Objects: +AK2047(burst-fire, stock, loud) +Kevlar Vest(Ballistic armor) +Barker(Loud, Powerful, laser-sight)
+
++KDrone(Rotor-fan, gun, cam, linked) +Cybereye(Display, nerve-linked, cam, linked) +Overcoat(impact armor)
+
++Cyberleg(nerve-linked, fast, agile) +Cyberarm(gesture-input, nerve-linked, strong, claws)

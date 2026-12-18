@@ -1,0 +1,1380 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Collections/Anime%20%26%20Cartoon%20RPGs/3%29%20Common%20Tropes%20%26%20Themes/Mecha%20%26%20Kaiju/Mobile%20Frame%20Zero/Mobile%20Frame%20Zero%20-%20Intercept%20Orbit.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_mobile_frame_zero_mobile_frame_zero_intercept_orbit_pdf_20261218.pdf
+TITLE: Mobile Frame Zero - Intercept Orbit.pdf
+
+tm
+
+INTERCEPT ORBIT
+
+
+OVERVIEW
+
+THE BATTLE OF                                Mobile Frame Companies              22
+HANNOVER GATE, SC0245                        Aces                                22
+                                         1 Determine Points Per Asset (PPA)
+Transit Gates                                                                    25
+
+OBJECT & OVERVIEW                        12
+
+   What You Need to Play                     SETTING UP THE TABLE                25
+   Build Your Fleet                      13 Ask all the players:                 26
+
+CREATING YOUR FLEET                      14 Setting Up the Scoreboard & Tactical Order 26
+                                         15 Placing Assets Into the Battlespace  27
+   Systems and Dice
+      Shipboard weapons                      The Game Starts Now                 27
+      Defensive systems
+      Communications and sensor systems  15 Declare Your Target 28 A ship's turn 28
+      Catapults                          16 Defend Your Ship
+                                         19                                      28
+   Build Your Ships
+      Capital Ships                      19  Repair Your Ship                    28
+      Frigates
+                                         20  Optionally, Shoot                   29
+                                             Ranges                              29
+                                         20
+                                             Attack vs. Defense                  29
+                                         20
+                                         20  Damage                              29
+
+                                         22  Cover                               30
+
+
+Move and Maneuver Your Ship          30 Playing with Mobile Frame Zero: Rapid Attack  41
+   Ramming, Collisions, and Passing
+   Rolling collision dice            32 FAQ                                           42
+   The Edge of the Table             33
+
+Launch, Fuel, and Repair Companies   34
+Spot a Tactical Asset                34 SHIPYARD INSTRUCTIONS                         43
+A mobile frame company's turn        35 Free Colony ships
+Defend Your Company                  35      Zealous Carrier                          44
+
+   Dodging Away                      35      Liberator Frigate                        52
+
+Optionally, Shoot                    36  Ijad ships
+   Dogfight range                            Aushad Carrier                           57
+                                     36
+Move                                 36      Ojebed Frigate                           63
+   Abandoning Assets
+                                     36 Solar Union ships                             67
+Spot a Tactical Asset                37      Palau Carrier
+   Capturing HVAs
+                                     37      Samar Frigate                            74
+Ending the Turn
+Ending the Round                     38
+
+   Capture ships and repel boarders  38
+   When a Ship Is Captured
+   Bingo Fuel                        38
+                                     38
+
+                                     39
+
+                                     39
+
+
+
+
+             THE BATTLE OF
+HANNOVER GATE, SC0245
+
+Onboard the                                            Foss held out his Gee-suit in front of him as he
+TTM carrier Pehlivan                                   somersaulted through space, extending his legs
+                                                       into the flight suit's, and zipping it halfway. As he
+Scramble! Scramble! This is not a drill! Pilots to     rotated, he grabbed his boots from their mount on
+frames! Pilots to frames!                              the wall, pulled them on, latched them, and kicked
+                                                       himself toward the door. Without a look, he grabbed
+Commander Abacan Foss' eyes flashed open and           the rest of his gear from his locker as he flew out the
+he lurched forward in the tightly packed zero-Gee      bulkhead of his quarters. Outside, crew hurtled down
+sleeping bag. He instinctively grabbed for his flight  the hall, flying through the air to their battle stations.
+suit, suspended from a magnetic hook by the side of    He slid into the river of bodies. "Make a hole!" he
+the bed.                                               shouted.
+
+"Be back in a few minutes," he whispered through a
+kiss to the groggy head that mumbled beside him.
+
+
+
+
+Forty six seconds later Abacan was latching himself       "Eightlimbs, checking in. 95% fueled, dammit."
+into his ST-10L Osprey -- he felt the built-in harness
+latch to the seat back and his Gee-suit hug tighter       A new voice in Foss's ear, the deck officer: "Agha,
+around his body. His visor, marked with the Eyes of       rails are charged. You are clear to launch. Good
+Horus, slid into place across his eyes. For a moment      hunting."
+it was dark, then a constellation of data appeared
+around him: his rapidly filling fuel tank, the status of  The feet of his Osprey clicked into the catapult, and
+the booster on his frame's back, the power available      Foss took one last glance around the hangar: the
+for his laser, the muscle cylinder pressure, and a        labor frames backing away, the deck crew turning
+target reticle that wouldn't be empty much longer.        their faces away from the impending blast of launch,
+Before him, the hangar walls and the bustling crew        giving hand signals.
+appeared, but his concentration was on the data.
+"This is Agha, checking in. 96% fueled. Red Knights,      He looked forward again, raised his laser carbine to
+check in!"                                                his shoulder, crouched, and said through a smirk,
+                                                          "Captain, this won't take more than a few minutes.
+One by one, they announced themselves through the         Take good care of my ship."
+radio.
+                                                          Foss flipped a thumb switch, and the booster on the
+"Tajen, checking in. 95% fueled."                         frame's back exploded to life. In the roar he missed
+                                                          the captain's irritated response. The Osprey shook as
+"Grasher, checking in. 91% fueled."                       it crouched deeper, and then the catapult jolted free.
+                                                          Foss crushed into his seat as the crew disappeared
+"Shooting Star, checking in. 97% fueled." The rest of     behind him, along with the lit, protective walls of the
+the company oohed in respect. It wasn't often a pilot     hangar. He kept his eyes on the end of the deck,
+was ready before the Commander.                           which disappeared almost as quickly as the hangar
+                                                          had. At the end of the deck, the Osprey leapt into
+
+
+space, angling toward the white flower that was his       In his ear came the litany. "Tajen, checking in. Five by
+destination: the Ijad frigate Ready Fist.                 five." Her girlish voice had a steel edge to it now.
+
+The booster cut out and he flipped the switch again.      "Grasher, checking in. Five by five."
+He felt the thump as the booster ejected from the
+frame's back to forever tumble across space.              "Shooting Star, checking in. Five by five."
+
+For a moment, there was quiet.                            "Eightlimbs, checking in. Five by five."
+
+To his left lay the black canvas of open space,           "Agha is five by five. OK, kids, let's see if we can
+marked with the brilliant gem of Hannover Gate            bring a flower back to our lady."
+hanging in the sky. A shining string of civilian ships
+emerged from the sphere in the center of the ring.        The bud ahead now blossomed into a blue, glittering
+He saluted them -- he wanted them to have a story         constellation of chaos as the Ijad antiframe batteries
+about the dashing bravery of his company that they        lit the sky around them.
+could tell everyone when they landed.
+                                                          Onboard the Grasping Hand
+To his right, the orange sphere of Tetravaal loomed.      Tribe frigate, Ready Fist
+It was an ugly planet. He'd only been on the surface
+once while on leave, and he hadn't enjoyed the arid,      Chief Aubehih peered around the head of their
+gritty environment one bit.                               human Second, Elmon Juel, extending their palps
+                                                          from Aubehih's place at the back of Elmon's neck.
+Fewer than two seconds had passed. He kept the            But Juel's eyes were far sharper and gave them both
+rifle raised, pointed at the growing white flower in his  a better view of the station as it rose past the limb
+reticle. "Agha, checking in."
+
+
+of Tetravaal. Elmon's hands gripped the arms of the      Elmon could feel Aubehih's wince in her mind. To her
+command chair. To her bondmate, she thought, "I          bondmate, she thought, "Let's hope that's the right
+expect we'll encounter support fire first, Aubehih."     choice, then."
+Then, out loud, "Comms, what's the status of our
+fleet?"                                                  "New contact!" came the sensor officer's voice again.
+                                                         "Frames inbound! They came from the Pehlivan!"
+The communication officer, a meter-tall pukethih
+operating controls with all four of its dextrous limbs,  Aubehih's anger grew, and Elmon could feel it as her
+turned its acceleration chair turned to face Elmon.      heart began to beat faster. "Those fools on the Rising
+"Chief, Rising Storm reports that they will launch       Storm have left us defenseless," said the bonded pair
+frames at first sight of a hostile ship. Calm Ocean and  in unison through Elmon's sneer. Then, loudly, "Light
+Ahih's Respite have withdrawn to a safe distance."       the sky. Give them the fight they came for!"
+
+Aubehih's thoughts played in Elmon's mind: "I'm          On the hull of the ship, stingbeams swiveled and lit
+afraid the Imperialists may have learned from the last   luminous blue scratches across the black canvas of
+encounter, my bond. We may see different tactics         space. On the bridge, Elmon's lips pursed. She could
+from the last time." Juel scowled in response.           see the flares of the incoming frames dodging, the
+                                                         sparkle of their chaff and flares. There was a bright
+The pukethih sensor officer's voice rang out:            flash: one of the incoming frames was down. A red-
+"Contact! Two -- no, correction, three ships at 320      and-white-striped arm spun by the bridge window,
+mark 15. One unidentified capital ship -- it looks like  still holding its rifle.
+a carrier -- one frigate, and the carrier Pehlivan!"
+                                                         When Elmon again looked toward the now-visible
+The communication officer, their voice cool, said,       incoming fleet, she suddenly found her field of view
+"Rising Storm reports all frames are away, en route to   broken. She blinked and realized that before her, just
+-- to the Pehlivan! They're not coming to guard us!"     three meters away, were the head and shoulders of
+
+
+a mobile frame in the red, white, and black stripes    Onboard the Free Colony
+of the infamous Red Knights company. Painted           Carrier frigate Jolly Rager
+across its sensor head was the pair of Egyptian
+eyes that were everpresent in books about her own      All lights were down in the converted cargo bay. Rica
+people's history. The frame pressed a pistol the size  Chall could only hear own heavy breathing echoing
+of Elmon's torso against the window and leaned in,     metallically through the hot, dark, cramped cockpit
+placing its forehead against the thin barrier between  of her highly modded Commissar frame, Hot Pants.
+them and the void of space.                            An hour ago, she and the rest of her company,
+                                                       Hazardous Cargo, had grasped the launch rails
+A voice echoed through the bridge, coming directly     hidden within their ship, checked in one last time,
+from the window. "Chief!" said the voice, "I've heard  and powered down.
+so much about you! I'd love to sit and have a little
+talk! Why don't you turn your weapons to 45 mark 0     She hadn't much liked this plan. Too risky. They were
+and light up your sloppy friend there, then come over  to transit in with false papers, carrying "industrial
+to my place for some tea!"                             supplies for the Pleasant Creek town on Tetravaal."
+                                                       On some level, she supposed that was true.
+The voice had absurd self-assurance to it.
+                                                       The ships -- two freighters already known to
+A puketih shouted, "Chief, cargo bay two is open!      Hannover Gate -- had been gutted. In the place of
+Reports of fighting in corridors!"                     the normal cargo of industrial and agricultural goods,
+                                                       the ships' mechanics had installed a full, if cramped,
+Aubehih's disgust at their comrade's failure showed    hangar, now loaded with not only Hazardous Cargo
+on Elmon's face. Together they said, "Open up          but also their sister company: Foot, Meet Snake.
+on the Rising Storm. They will suffer the natural      They'd left the ships' old names on the outside of
+consequences of their decision."
+
+
+the hull, but inside they referred to them as the Jolly  Three seconds. Two seconds. One second. Zero.
+Rager and Mister Punchy. Once they'd won this            Nothing happened. Had something gone wrong?
+battle, they promised each other, they'd write these
+names in bold letters on the hull's exterior.            Then, suddenly, the lights came on. Rica startled for
+                                                         a moment, then remembered the plan. She powered
+Behind them trailed Pile o' Crap and Mom's Pantry,       up just in time to hear, "--ault rails are charged!
+their supply ships for their land campaign -- should     Launch in three. Two. One. Igni--" The sound of
+they manage to get all the way to the surface.           the radio was drowned out by the sudden rush of
+                                                         blood in her ears as the launch rail yanked her frame
+A few minutes ago, Rica had felt the transit in her gut  forward. She dangled by one hand, barely holding
+-- then, some gentle acceleration that told her that     on. She hit the ignition switch and the booster
+no one was yet pursuing the ship.                        lit behind her, shaking her frame violently. "Stay
+                                                         together!" she said through her teeth.
+The chronometer on her wrist counted down. Only
+twenty seconds before they were to launch.               The false wall at the head of the hangar disintegrated
+                                                         as its explosive bolts blew and the company flew free
+She felt more acceleration and saw, through her tiny     into open space.
+view slit, the Commissar's arm go taut, as though
+hanging from a tree branch.                              The Jolly Rager disappeared behind her, diminishing
+                                                         quickly into the distance. Out of the corner of her
+Ten seconds. She looked around in the dim                eye, she saw a cluster of missiles departing the
+emergency lights of the hangar. The other frames         starboard hull of Mister Punchy, headed for a target
+were where they had started, each grasping the           she couldn't yet see.
+launch rail, clanging gently against each other in the
+tight quarters. She couldn't see inside any of them      Captain Jaeger spoke in her ear. "Pilots, you're
+and couldn't risk a radio check-in.                      heading into the thick of it! There's a TTM company
+
+
+already trying to board the Ijad frigate Ready Fist.    She pulled its scope over the sensor eye of Hot
+Take 'em out and see what you can bring home for        Pants and pointed it at the ongoing battle before
+us!"                                                    them. Through the scope she saw the boarding
+                                                        action. Weird Ijad labor frames desperately fought
+Rica called to her comrades. "Which of you chabbers     off the incoming TTMs, but the Ijad were wholly
+is down for a dust-up? Follow my Hot Pants and I'll     outmatched. She spotted a red, white, and black
+show you a good time!"                                  frame, marked with Egyptian eyes, dodging the Ijad
+                                                        antiframe fire as though they were dancing together.
+They checked in. "Grunt is down to kick down some       She couldn't get a bead on it until the frame grabbed
+TTMs!"                                                  ahold of the superstructure and peered in the
+                                                        window of the bridge. The moment it stopped, she
+"Cheap Shot has a score to settle!"                     pulled the trigger on the laser and a circle appeared
+                                                        around the garish frame in her viewscreen. "Foot!"
+"Stiletto is fixin' to score some parts!"               she said into her mic. "There's the set. Spike it for
+                                                        us!"
+"Chucker is ready to punch some holes!"
+                                                        Aboard the Ready Fist, Aubehih and Juel were
+She could hear Foot, Meet Snake checking in,            gritting Elmon's teeth. While doing what their captors
+as well. They had been green in their last outing       demanded, they looked for ways to defy them and
+on Mummen, where the fighting had been on the           take back their ship. All at once, the opportunity
+ground, but had come out victorious through their       came: the sensor officer kicked off their chair and
+admirable restraint. She expected one of them to        floated toward the captain. Grabbing the handhold
+make ace today.                                         beside Elmon's acceleration chair, the officer pointed
+                                                        into space and whispered, "Chief, more mobile
+Rica flicked on her sensor suite, and the frame pulled
+the long-range targeting laser over its shoulder.
+
+
+frames are incoming. They launched from a carrier
+disguised as a noncombatant freighter. They are
+targeting our captors! We're saved!"
+
+Elmon looked out into the blackness. She could
+see the flares of the launch pods glittering as they
+approached. "We'll see," she said.
+
+Commander Foss's frame stood atop the bridge of
+the Ready Fist, clamped to the top by its magnetic
+boots, surveying the area. In the distance he could
+see the crescent-shaped Rising Storm. To his
+irritation, he saw that they'd gotten their decoy
+launcher working again; the Ready Fist was having
+a hard time targeting it. He swung his long rifle to
+his shoulder and took aim through the sight. The
+decoys interfered with his targeting system, but he
+could almost see the bridge. He breathed out and
+squeezed the trigger -- only be to interrupted by a
+shock that threw his aim. Only after a moment did
+he realize that alarms were ringing in his cockpit. His
+head cleared and he saw: his targeting was down,
+his left arm was gone, and muscle cylinder fluid was
+gushing out into space, frothing and boiling in the
+
+
+
+
+                                                                                                 shielding / solar panels
+
+vacuum. "No!" he shouted. But the voice just added
+to the chaos in his cockpit.
+
+Rica fought hard and was glad for the support the                                sliding docks   gate generation sphere
+Foot gave them. The Red Knights lost two of their                                (symmetrical)
+state-of-the-art mobile frames, but it had taken her            Hannover City
+entire company to subdue the bright red frame with              habitation area
+"Eight Limbs" written on its chest. They'd wrestled             (symmetrical)
+across the top of the Ijad frigate, and her own frame
+had taken considerable damage from the knees and         External docks
+elbows of her opponent. But eventually Rica had
+found purchase for her crowbar, and the red frame                                                TTM Guard
+fled into the depths of space, venting atmosphere.                                               Cruiser Wonsul
+
+Finally, Rica caught her breath. She called through
+her radio, "Ijad frigate, we would be pleased if you
+would join us in the resistance of Tetravaal against
+the Imperialists."
+
+This was enough for Aubehih and Elmon. "Very well,"
+they said. "Let us all turn our guns toward our distant
+possessors."
+
+transit sphere power                                                             Terran Transit
+supply (symmetrical)                                                             Marine frame
+                                                                                 launch gantry
+
+
+                                                                                           pendulum habitat / manufacturing        in-system space
+                                                                                                                                   catapult
+
+     Transit Gates                                                      docks slide to     solar cells
+                                                                        adjust station's
+             All interstellar travel (and even some travel within a     center of gravity
+             solar system, such as between Earth and Jupiter)
+             uses transit gates to reduce travel times to a human-                         gate core             laboratories,
+             workable span.                                                                                      manufactories,
+                                                                                                                 & other zero-gee
+             Travel to and from a gate in orbit might take as little                                             facilities
+             as a few hours to weeks, depending on the specific
+             location of the spaceport and gate. In some cases, a       The Arjuna Transit Corporation has
+             single transit gate will serve multiple planetary orbits,  begun building their gate toward a ring
+             requiring months of travel time.                           configuration. Many smaller colonies'
+                                                                        gates never proceed past this stage.
+             Because they are often built according to the
+             limitations of local materials and needs, they take                                                 spacedock
+             many different forms.
+                                                                                                           co-ecliptic habitat ring
+Ujebehu Station -- originally the Solar Union-allied Ample
+Corporation Gate -- provides much of the power                                             Space elevator stations like
+to Amejihu City, below. Because of the intense                                             Earth's Sulam Ya'akov hang
+weather that characterizes the planet of Ujiowahu                                          in the center of gravity of
+(known formerly as Chaumas), shuttle travel to and                                         the space elevator ribbon, which runs for tens of
+from the station is often dangerous, and most of the                                       thousands of kilometers above and below. Swinging
+station-tribe live high in orbit, where communication                                      from the outer end of the ribbon is a spacedock from
+and trade with the rest of the gate network is easier.                                     which ships can arrive and depart, using energy from the
+                                                                                           orbit to reduce the time and expense of travel between
+                                                                                           bodies within the Sol system.
+
+
+OBJECT & OVERVIEW
+
+Use your fleet of ships and mobile frame                You'll find this game easier to play if you've already
+companies -- your Tactical Assets, or "TAs" -- to       played Mobile Frame Zero: Rapid Attack, but these
+gain points by capturing your opponents' ships          rules should be enough to get you started!
+and High Value Assets.
+                                                              The JK-Aleph labor frame, basis of the
+To cost your opponent points, destroy or capture              Conscript mobile frame, has been used for
+their ships and companies.                                    decades on Solar Union spacecraft. In recent
+                                                              years, it has found itself turned against the
+Be careful of your fuel! When your mobile frame               very frames they were built to support.
+companies run out of fuel, you'll lose points for them
+unless you can rescue them!
+
+Whoever has the most points when the
+Doomsday Clock reaches zero wins!
+
+
+If you don't have      What You Need                                             �� Dice in an assortment of colors. You might not
+click hinges, you can
+download a maneuver    to Play                                                       need all of these, but make sure before you play
+key from:                                                                            that, between all players, you have all the ones
+mobileframezero.com/   �� A distinctive, 12-sided Doomsday die that you              your fleet calls for. You'll need some six-sided
+                                                                                     ("d6" or just "dice") and some eight-sided ("d8")
+mfz/maneuverkey/           can use to count down turns.                              dice.
+
+                       �� A ruler made of eight 1x4 LEGO� click                  �� 2 white dice
+                                                                                 �� 3 red dice
+                           hinges, with distinctive colors for the first         �� About a dozen small blue dice
+                           ("Dogfight" range) and second (point defense          �� About a dozen small yellow dice
+                           range) segments of the ruler.                         �� About six small black dice
+                                                                                 �� 1 green die
+                       ��3-5 pieces of space debris -- spacewrecks,              �� 1 red d8
+                                                                                 �� 1 green d8
+                           satellites, or asteroids, each no bigger than a       �� 1 blue d8
+                           ship, on a 4x4 base.                                  �� 1 yellow d8
+
+                       ��A square or circular table about 4 rulers
+
+                           across. If your table is larger than that, tape off
+                           an area of the appropriate size. Slightly smaller is
+                           OK, but you might want to reduce the length of
+                           the ruler by 1 hinge.
+
+                       �� A piece of paper or whiteboard to keep
+
+                           score, big enough that all players can see it.
+
+                       Support  Assault                                          Point
+
+                                                                                           A ruler made of LEGO�
+                                                                                           click hinges with the
+                                                                                           ranges marked.
+
+                                                                                 Dogfight
+
+
+CREATING YOUR FLEET
+
+Build Your Fleet                                       Players  # of TAs  of HVAs                 The decades-old Solar Union Guard-
+                                                       2          5-7               3             Carrier Spirit of Shanghai has been
+Before you gather together to play,                    3          4-6               2             retitled Hammer of Ahu by the human
+each player will need to build a fleet in              4          3-5               1             Ijad who have captured it.
+secret. You'll build your fleet from a combination of
+Tactical Assets (TAs) -- ships and mobile frame        High Value Assets (HVAs) have strategic   If all players agree, you
+companies -- and High Value Assets (HVAs)              value to your faction, but are tactical   can increase both the
+-- shuttles, cargo, unarmed prototypes, and other                                                minimum and maximum
+defenseless vessels.                                   liabilities during a battle.              number of Tactical
+                                                                                                 Assets by 2 for a major,
+The number of assets you can build depends on the      They might be shuttles bearing diplomats  day-long space battle.
+number of players in the upcoming game.                or revolutionary leaders, smuggled
+                                                       prototype mobile frames, or cargo
+
+
+                                                                                A Terran Transit Marine Close-In Weapon
+
+                                                                                System (CIWS) directional turret following
+
+                                                                                the pattern of historical anti-aircraft
+
+ships loaded with illegal peaches. They're hard to  There are five principal weapons.
+
+maneuver, hard to protect, and extremely valuable. If types of systems:
+
+you're playing with LEGO� or other building bricks, weapons, defensive
+
+make each HVA no bigger than 12 studs in its largest systems, comms
+
+dimension, resting on a base 8x4 studs in size.     systems, and mobile
+
+Tactical Assets (TAs) are the ships and mobile      frame catapults.
+frame companies that fight.                         Mobile frame
+                                                    companies all start
+
+They're warships and companies of mobile frames.    with a movement system,
+Warships are large and destructive, but must
+overcome their own forward momentum to move the     as well. Each type of
+direction and speed you want. Frame companies
+turn on a dime, but attack only within a very       system gives a specific
+limited range.
+                                                    color of dice -- weapons
+
+                                                           give red, defenses give blue,
+                                                                  comms gives yellow, catapults give
+                                                                     black, and movement gives green.
+
+                                                                              Collectively these dice are called the
+
+Systems and Dice                                                                system dice. Note that there are
+                                                                                 a few dice that don't quite work as
+All TAs have a set of systems. When you                                          systems: ace dice (colored d8s) and
+begin a TA's turn, its systems give you a                                        the green die used by frigates are
+variety of dice to roll. Over the course
+of the turn, you will assign these dice                                            lost only when all other dice are
+                                                                                      lost.
+
+to accomplish various functions,                                                Each color of system dice can
+
+such as defending, repairing,                                                   only be assigned to certain
+
+targeting, and moving.                                                          functions. For example, red
+
+                                                                                dice can only be used to attack
+
+                                           A Free Colony point defense weapon,  opponents on the battlespace.
+
+                                           loaded with directional mines for
+
+                                           defending against mobile frames.
+
+
+Palau-class carrier       sensor: 1 yellow d6                      The Palau-class carrier Suriyothai outfitted for battle
+
+Class: Capital ship                            laser projector:
+                                               2 red d6 assault range
+Hull & Crew: 2W
+Systems: 4                                      Note: one system
+ 1Y (sensor)                                    represented by two pieces
+ 2Ra (lasers)
+ 3K (2x frame catapults)
+
+                                               base: 8 wide
+
+                          base: 8 long         Two catapults
+                                               3 black d6 when both working;
+                                               1 black d6 when one is damaged
+
+
+Ojebed-class                 paird stingbeams:
+                             2 red d6 & red d8 when both working;
+Class: Frigate               2 red d6 when one is damaged
+
+Hull & Crew: 2W                                                       sensor: 1 yellow d6
+Systems: 3
+ 1Y (sensor)
+ 2Ra&d8 (paired stingbeams)
+Bonus dice: 1G (frigate)
+
+                                                      base: 4 wide
+
+                                      base: 8 long
+
+The Ojebed-class Withering-Gaze-Of-Sun, outfitted as
+an assault-range ship destroyer.
+
+
+In addition to their systems, all TAs have a crew,     If you devote two of a ship's weapons to the same
+infrastructure, or basic mobile frame components,      range, they give a total of two red dice and one
+which give two white dice. These dice can be used      red d8.
+in place of any system dice. Additionally, a ship can  A ship may not have more than two weapons
+use white dice to repair the ship itself.              devoted to the same single range.
+
+Shipboard weapons                                                                                                The Ijad petalcaster railgun turret launches
+                                                                                                                 cylindrical projectiles that deploy into
+A shipboard weapon                                                                                               broad, fast-moving, frame-destroying
+can be designed to hit, by                                                                                       obstacles, derisively called "umbrellas" by
+ascending distance, at three                                                                                     their resentful targets.
+ranges: point range,
+assault range, or                                      Defensive systems
+support range.
+                                                       Armor, chaff dispensers, and electronic
+Each weapon                                            countermeasures keep your ship from taking the full
+can be devoted to                                      brunt of an enemy's blow.
+either one range or can be split                       A single defensive system gives one blue die.
+into two ranges at a reduction in
+effectiveness.
+
+A weapon devoted to one range gives two red dice
+when you target at that range.
+
+A weapon designed for two ranges gives one red
+die when you target at either range.
+
+
+A second defensive system gives an additional           One catapult gives one black die.
+blue die. Additionally, it lets the TA make any ships
+of your choice within point defense range take hits as  A second catapult gives two additional black dice,
+though they were in cover (more on page 30).            making repair and refueling much more effective.
+
+Communications and sensor systems                       A ship with no catapults may not repair or refuel
+                                                        frames.
+Antennae and sensors let a ship direct and enhance
+the attacks of other TAs.                               Build Your Ships
+
+A single comms system gives one yellow die.             Capital Ships are powerful but inelegant
+Additionally, it lets the ship spot any TA in assault   warships.
+range or closer (more on page 37).
+                                                        In addition to their infrastructure and crew of two
+A second comms system lets the ship spot any TA         white dice, they have four systems.
+anywhere in the battlespace.
+                                                        The model should be no greater than 16 studs
+A ship without a comms system may use its white         across in its largest dimension.
+dice to spot any TA in assault range, but only one
+that is not in cover.                                   They rest on a base 8x8 studs in size.
+
+Catapults
+
+Flight decks launch companies of mobile frames
+across the battlespace while their hangars repair and
+refuel incoming friendly frame companies.
+
+                                                        A Conscript, modified for space use, launches from
+                                                        the port catapult of the Zealous-class Free Colony
+                                                        carrier Thunderthighs.
+
+
+
+
+Frigates are faster and more                            Companies can board ships and HVAs alike,
+maneuverable than capital ships.                        capturing them for both their points and tactical
+                                                        purposes (page 38).
+In addition to their infrastructure and crew of two
+white dice, they carry three systems.                   You get a number of companies equal to the number
+                                                        of catapults you have in your fleet.
+They roll a green die to help them maneuver. This
+die is not a system, and the ship's player rolls it as  In addition to their pilots and mobile frames, giving
+long as the ship has at least one system or white die.  two white dice, all companies have four systems:
+
+Frigates are no more than 12 studs across in their      �� a dogfight-range weapon system (giving 2 red
+greatest dimension.
+                                                            dice)
+They rest on a base 4x8 studs in size.
+                                                        �� a defense system (giving 1 blue die)
+Mobile Frame Companies                                  �� a communication system (giving 1 yellow die)
+                                                        �� a movement system (giving 1 green die)
+Compared to heavy, massive warships, mobile
+frame companies are fast and maneuverable, but          They rest on a base of 4x4 studs.
+vulnerable to both point defense fire and other frame
+companies. While you may command a fleet with no        Aces
+companies, you'll find it very difficult to win!
+                                                        Every fleet with at least one catapult has one
+                                                        company led by a mobile frame ace. There are
+                                                        four aces, and each has their own special power and
+                                                        provides another die to their company. The ace is
+                                                        not a system and cannot be lost until their company
+                                                        has been destroyed by losing all four of its system
+
+
+dice and both of its white dice. Mark the company    Also, on its turn and during the turn of any TAs it
+that the ace leads with a special model.             is touching, the ace's company may move a TA it
+When you build your fleet, decide which kind of ace  is touching one unit in any direction or change the
+your fleet has.                                      heading of a ship it is touching by one click
+
+Pick one:                                            The yellow ace not only spots particularly well, but
+                                                     also allows other spots to add to their own spot.
+The red ace not only shoots well, but also far.      Gives an additional yellow d8.
+Gives an additional red d8.
+                                                     Also, this ace's company may spot any ship
+Also, the ace's company may target TAs at assault    within point defense range.
+range as though they were in dogfight range.
+                                                     Place both the yellow d8 and its regular
+The blue ace not only protects their company, but    yellow die on the ship that this company
+also friendly TAs nearby.                            is spotting. If there's already a yellow
+Gives an additional blue d8.                         d6 there, replace it if the new d6 is
+                                                     higher. If there's already a yellow
+Also, this ace's company makes any friendly TA       d8 there, replace it if the new d8 is
+within point defense range take hits as though in    higher.
+cover.
+                                                                  An Argonaut protective spacesuit,
+The green ace not only moves their company                        often used by Free Colony deck
+quickly, but also can move other models.                          crews because of its industrial safety
+Gives an additional green d8.                                     features.
+
+
+When this ace's company assigns its yellow die, add
+the ace's d8 to the same spotting target.
+
+Other TAs may replace either of these dice later if
+they have a higher d6 or d8.
+
+Finally, a company with any ace boards enemy
+ships more effectively, rolling an additional yellow d8
+when boarding.
+
+
+SETTING UP
+ THE TABLE
+
+When you arrive at the table with your friends,           Determine Points Per Asset
+you'll show off your fleet to each other. Point out each
+                                                          (PPA)
+ship, company, and HVA, making sure everyone can
+                                                          Before playing, each player must determine their
+see what system gives what dice and how to                points per asset (PPA) -- essentially the strategic
+recognize your ace. Also, if it's at all unclear, make    value of each of their assets. In the beginning,
+sure everyone knows which end is the bow on your          each asset of each player (HVAs and TAs
+                                                          alike) is worth 5 points. Now we'll do some quick
+ships.                                                    measurements to determine how to modify each
+                                                          player's PPA to match the force they've brought to
+                                                          the table.
+
+
+               Ask all the players:                                                     Setting Up the Scoreboard
+                                                                                        and Tactical Order
+                               Who has the greatest number of TAs -- both
+                               ships and companies? Reduce that player's PPA            Write all the players' names across the top of the
+                               by one.                                                  scoreboard, along with the PPA of each underneath.
+                                                                                        Then, each player multiplies their PPA by the number
+                                              Who has the fewest TAs? Increase that     of assets they have -- HVAs, ships, and companies
+                                              player's PPA by one.                      -- and write that down under their name. These are
+                                                                                        your starting scores!
+                                              Who has the most systems across
+                                              all their ships? Do not count individual  The order of largest to smallest score is tactical
+                                              systems in companies. Reduce that         order. You'll use it to determine whose turn it is when
+                                              player's PPA by one.                      not directly responding to another player's attack.
+
+                                              Who has the fewest systems across         If there is a tie for first place, then all tied players
+                                              all their ships? Again, do not count      roll off. Whoever wins the roll-off can choose to
+                                              companies. Increase that player's PPA     remove a TA or continue forward with the tie.
+                                              by one.
+                                                                                        The player with the highest score is the defender.
+                                              On any ties, all tied players tweak       The player with lowest score is the primary
+                                              their PPA.                                attacker, and all other players are secondary
+                                                                                        attackers.
+An example scoreboard. The Terran Transit Marines have
+the strongest force, and so the lowest score -- they have
+to accomplish the most to win. If they lose a ship, HVA, or
+company, it costs them fewer points, as well.
+
+
+Placing Assets Into the                                  touching your carriers, one company per catapult for
+Battlespace                                              each ship. Finally, take turns as before, placing your
+                                                         HVAs.
+You'll set up your fleets from defender to attackers
+to defender.                                             Defender, place the rest of your ships within assault
+                                                         range of the HVAs and first ship you placed. Then,
+Defender, place one HVA anywhere you like on the         place your companies, each touching one of your
+table.                                                   carriers, one company per catapult for each ship.
+
+Place your remaining HVAs within assault range (the      Place a few pieces of space debris around the table
+full length of the ruler) of the first HVA.              one at a time, taking turns in tactical order -- from
+                                                         highest to lowest score, then starting again at the
+Place one ship within assault range of the first HVA.    top. Place them no closer than assault range from
+                                                         any ship but your own, and no closer than assault
+Primary attacker, place one ship just within assault     range to another piece of debris. If there's nowhere
+range of the defender's ship, but no closer.             legal a player wants to place debris, stop placing
+                                                         debris.
+Secondary attackers, place one ship anywhere
+on the table outside assault range of the defender's     The Game Starts Now
+HVAs and ships.
+                                                         Set the Doomsday Clock to 11.
+All attackers, take turns from highest to lowest score,
+placing your ships one at a time outside of assault      Defender, begin the round by picking a ship or HVA
+range from any of the primary defender's assets.         to take its turn. In future turns, you may pick a mobile
+Then, take turns as before, placing your companies
+
+
+frame company, but only after you have launched          Declare Your Target
+one with a catapult (page 34).
+                                                         Declare which weapon you are using, then target a
+If you want to attack something in this turn, declare    TA your ship can hit, either where it is now or where
+the ship's target (enemy TA or space debris) and the     it will be at the end of its move. If your ship has no
+range at which your ship is attacking.                   weapons, you may only declare a target at dogfight
+                                                         range for the onboard labor frames to attack with
+Now roll all the ship's dice -- its system dice and its  small arms.
+two white dice -- at once.
+                                                         Defend Your Ship
+On a ship's turn, you'll:
+                                                         Allocate a blue die, if any, or switch its value to that
+�� declare your target                                   of an unallocated white die to use as your defense
+�� defend your ship                                      number for the rest of this round. If you don't
+�� repair your ship                                      choose one, your defense number will be 0 for the
+�� optionally, shoot                                     round.
+�� maneuver and move
+�� optionally, shoot if you haven't yet                  Repair Your Ship
+�� launch, fuel, and repair mobile frame
+                                                         If any unallocated white dice are 5s or 6s, you may
+    companies                                            spend them to repair systems that the ship has lost,
+                                                         one for each die spent. When you do, just re-attach
+�� spot a TA                                             the systems you wish to repair. You may not repair
+                                                         white dice or give the ship systems that you didn't
+                                                         build it with.
+
+
+Optionally, Shoot                                        A ship may only target companies at point defense
+                                                         range or companies touching a ship that is within
+If you're within the range you chose to your declared    point defense range.
+target, you can allocate a red die or switch its value
+to that of an unallocated white die to attack. Continue  Attack vs. Defense
+in normal combat and tactical order.
+                                                         If your target already has a defense number, subtract
+If you wish, you may instead opt to shoot after your     the defense number from your attack number and
+move, or not at all.                                     roll that many d6s. They are your hit dice. It doesn't
+                                                         matter what color the hit dice are.
+
+Ranges                                Combat Order                             Damage
+                                      If your target doesn't have a defense
+You can declare a target that is, or  number yet, you'll switch to combat      Weapons fired at support range
+you hope will be, within range of     order. In combat order:                  damage systems on targeted ships
+your chosen weapons.                                                           with 5s and 6s on their hit dice.
+                                      1. You proceed with your turn until
+If your ship has no point             you've allocated your attack die, then   Weapons fired at assault range
+defense weapon systems, its           put your turn on hold until your target  damage systems on targeted ships
+crew can still fight in their labor   has gotten a chance to get a defense     with 4s, 5s, and 6s on their hit dice.
+frames, attacking at dogfight range   number.
+with its white dice, which represent                                           Weapons fired at point defense
+their mobile frame-scale small        2. The target then goes through the      range damage systems on targeted
+arms.                                 first part of their turn--declaring      ships and companies with
+                                      a target, rolling, and allocating a      5s and 6s on their hit dice.
+                                      defense number.
+
+                                      3. Once you've done that, finish your
+                                      turn.
+
+                                      4. Once your turn as ended, your
+                                      target completes their turn.
+
+
+When you lose a system to damage, put it at the side         Move and Maneuver
+of the table. You'll need it again if your crew repairs it!  Your Ship
+
+Cover                                                        A ship requires constant maneuvering to stay on
+                                                             course, and will move straight forward 4 units unless
+A target is in cover from an attacker when there is          you order it to maneuver. To maneuver the ship,
+space debris or another ship between the attacker            allocate a green die or unallocated white die. Each
+and target, and the debris or other ship is within           pip on your maneuver die allows you to pick one of
+point defense range of the target. It is taking cover        the following:
+behind
+                                                             Increase the speed of the ship this turn by 1.
+If the target is in cover, the cover absorbs all 5s from
+weapons fired at support range or point defense              Decrease the speed of the ship this turn by 1.
+range, and all 4s from weapons fired at assault              Ships may not reverse.
+range. If the cover is debris, remove it from the table
+when it absorbs the first hit.                               Click a single hinge on the ruler either once (for
+                                                             capital ships, frigates, and HVAs) or twice (for frigates
+If the target in cover has been spotted (page 37),           only). Ships and HVAs may not click a single hinge
+the attacker may ignore the cover, in which case it          more than once in a turn.
+neither absorbs dice nor gets destroyed if it is debris.
+                                                             Avoid a collision with space debris that lies in the
+A piece of cover that is, itself, a target has a             ship's path.
+defense number of 0 and, if it is hit, is destroyed and
+removed from the table.
+
+
+                               4                        3     2  1            Basic ship movement,
+                                                                              moving 4 forward.
+
+Once you choose to                                                                   1 Making a turn by using
+
+maneuver, begin the ship's                                                                                                      one maneuver pip.
+
+movement by placing the                                                           12
+end of the ruler at the back of the ship's base.
+                                                                              In this case, the player has used a
+To move a ship forward, slide the ship along the ruler                        maneuver pip to:
+for as long as it's going straight.                                           1. make a starboard turn
+                                                                              2. make a port turn
+To turn your ship, click the ruler in the direction you                       Note that the ruler always goes on
+want to turn and place it along the base on the inside                        the inside of a turn.
+of the upcoming curve.
+
+To finish the turn, line up the front of the base with
+the next segment of the ruler, rotating it in place.
+
+When you move a ship, you may leave behind any                             1
+of the ship's companies right where they were, or
+reposition them anywhere on the table touching the                         A
+ship or its base.
+
+All other players' companies may opt to continue on
+
+with the ship, choosing where                                           B
+
+to position themselves in                                        B
+                                                                     A
+tactical order, or stay where                              C
+                                                                 2
+they are on the table.
+
+
+     Ramming, Collisions, and Passing
+
+       Sometimes, you'll ram another ship or HVA
+       on purpose, and sometimes you'll collide with
+       something against your wishes.
+
+       If a ship ends its turn touching another ship,
+       they collide, whether they wanted to or not. Skip to
+       rolling collision dice.
+
+       If a ship's move would take it all the way
+       through another ship or its base, however, the
+       players will choose whether to ram or to avoid the
+       collision.
+
+       If one ship is a frigate, the frigate's player can use
+       the ship's maneuverability to decide unilaterally if the
+       ships collide or not.
+
+       If neither or both ships are frigates, the moving
+       player says whether the ship wants to ram or not. If
+       that player decides not to ram, then the other player
+       decides if they want to. If either player wants to ram,
+       that ship will ram the other.
+
+The Ijad company Fire-Of-Clouds rides the twice-captured Free
+Colony Samar-class frigate Meat Tenderizer into its companion
+vessel, Pocket Slingshot, hoping to refuel on its captured deck.
+
+
+Stop the ship as soon as it touches the other ship         system on the rammed ship, but does not affect
+and roll collision dice.                                   debris.
+
+If a ship moves through or touches a mobile                Starting with the rammer, each player turns their
+frame company, the company's player can decide if          opponent's ship by a number of clicks up to the
+they cling to the ship. If the company is out of fuel (no  number of its systems damaged by the collision. If
+pips on its fuel die), the ship's player decides instead   turning would cause another collision, stop the turn
+whether the ship will capture or rescue the company        just before the ships collide, then roll collision dice
+(page 40).                                                 equal to the number of clicks remaining in the turn for
+                                                           the two new colliding ships.
+If a ship moves through a piece of space
+debris, its player can avoid the debris by spending        If a ship collides with an HVA, the HVA takes no
+one pip from the maneuver die (green or white).            damage from 4s, 5s, and 6s on collision dice, but the
+Otherwise, stop the ship where it touches the debris       rammer still turns the HVA as described before.
+and roll collision dice. Then, choose to remove the
+debris altogether or move it the same distance as the      HVAs may never opt to ram. If an HVA would end
+ship's current speed, though not into an immediate         its turn on top of another ship, it stops before the
+collision.                                                 collision happens. If its move will take it through a
+                                                           ship, that ship can unilaterally opt to ram it or allow it
+Rolling collision dice                                     to pass.
+
+When a ship collides with something, roll a
+number of dice equal to the speed of the moving ship
+-- the total distance it would have traveled had no
+collision occurred. Each 1 or 2 damages one system
+on the ramming ship. Each 4, 5, or 6 damages one
+
+
+The Edge of the Table                                  You may allocate a      Example
+                                                       black or unallocated    It's the FC Carrier Wildcat's turn.
+If a TA leaves the edge of the table, it's lost in
+space and won't be able to return to the battlespace   white die to repair     Onboard is the mobile frame
+until the battle has ended. The owner of the ship      any company back        company Wang's Wobblies with:
+loses its points immediately and removes the model     to as many total        2 white dice, 1 weapon, and
+from the game.                                         systems and white       1 defensive system left.
+                                                       dice as the repair die
+If in doubt about whether the ship is still on the     shows, up to 6.         The Wildcat rolls a 5 and, as the
+table, it is.                                                                  owner of the Wobblies, opts to
+                                                                               repair its sensor system, regaining
+If an HVA hits the edge of the table, the player                               its dice. If the die had been a 6, the
+with the highest score, other than the HVA's owner,
+rotates it in any direction they like to keep it from  You may also            owner of the Wobblies could repair
+going off the table.                                   allocate a black or     the movement system, as well.
+
+Launch, Fuel, and Repair                               unallocated white
+Companies
+                                                       die to fuel any company by optionally replacing its
+If your ship has a catapult system and a
+company of frames touching the ship or its base,       current fuel die (if any) and then launch them.
+you can opt to fuel and repair the company and
+to launch one company per catapult.                    When you launch a company, place it on the table
+                                                       anywhere out of cover to the launching carrier,
+                                                       and place a black fuel die beside it. The company
+                                                       is now attached to its destination and may opt to
+                                                       move along with it. The fuel die will count down
+                                                       every round, as well as when the company dodges
+                                                       incoming fire.
+
+                                                       The frame company can now be chosen to take its
+                                                       turn in normal tactical order.
+
+
+Spot a Tactical Asset                               On a mobile frame
+
+A ship may allocate a yellow die or an unallocated  company's turn, you'll:
+white die to spot any TA or to replace an existing
+allocated yellow die of lower value.                �� declare a target that is, or you hope to be, in
+
+If the spotting ship has no comms systems, it may       dogfight range this turn
+only spot a TA out of cover at assault range or
+closer.                                             �� defend your company
+                                                    �� optionally, attack
+If the spotting ship has one comms system, it may   �� move
+spot a TA at assault range.                         �� optionally, attack if it hasn't yet
+                                                    �� spot a TA
+If the spotting ship has two comms systems,
+it may spot a single TA anywhere in the             Companies have different capabilities from ships and
+battlespace.                                        work slightly differently.
+
+                                                    Defend Your Company
+
+                                                    Allocate a blue or unallocated white die as your
+                                                    company's defense number.
+
+                                                    The blue ace allows its company, when attacked,
+                                                    to take hits as though in cover, and may make any
+
+
+other unit in point defense range take hits as though    Frame companies damage other frame
+in cover.                                                companies on hit dice of 4-6 and damage ships
+                                                         on 5-6.
+Dodging Away
+When a company takes a hit, if it has a green die and    Move
+is touching any asset, it may spend one fuel to step
+to a distance of one unit directly away from the asset,  Allocate a green or unallocated white die to move the
+rather than taking one hit.                              company. While a company has a green die, it may
+                                                         move in a straight line in any direction, even through
+Optionally, Shoot                                        obstacles without prompting collision. If a company
+                                                         does not have a green die, it must move around
+Allocate a red die or an unallocated white die as your   obstacles rather than through them.
+attack. You may opt to shoot at the end of your move
+instead of at the beginning, or not at all.              During its move, if a company comes into contact
+                                                         with an unfueled company, whether friendly or not,
+Dogfight range                                           the moving company can carry the other company
+                                                         with them, rescuing or capturing it.
+Companies may only attack at dogfight range.
+Dogfight range is 1 ruler unit, or where the target is   The green ace may adjust each ship it touches,
+touching a ship within 1 ruler unit.                     either moving it one unit or turning it one click in any
+                                                         direction. Additionally, when a ship moves itself while
+The red ace allows its company to also attack at         touching a green ace, the ace may adjust the ship as
+point defense and assault range.                         normal and may unilaterally decide if the ship collides
+                                                         with another model. If both ships are carrying a green
+                                                         ace, the ships will collide if either wants them to.
+
+
+Abandoning Assets
+
+If the last company of the player who owns a
+captured ship abandons it by flying at least 1 unit
+away -- by being destroyed, or by running out of
+fuel -- the ship retains any unfinished maneuvers.
+Immediately return to the control of the original
+owner of the ship.
+
+HVAs remain in the possession of the last player
+to have a ship within point defense range of it, or a
+company within dogfight range of it.
+
+Spot a Tactical Asset
+
+Allocate a yellow or unallocated white die to spot.
+Frame companies can only spot TAs in dogfight
+range.
+
+The yellow ace, when its company spots, may
+place its yellow d8 on the same spotting target.
+Additionally, the yellow ace allows its company to
+spot at point defense range.
+
+             The Fire-Of-Clouds mobile frame company captures the
+             communication satellite high value asset that has been
+             broadcasting propaganda to the colony below.
+
+
+Capturing HVAs                                          Ending the Round
+
+When only one player has ships within point defense     When every asset has taken its turn:
+range of, or companies within dogfight range of, an
+opponent's HVA, she may immediately capture it.         1. Remove all blue (defense) and yellow (spotting)
+Once she captures it, she increases her score by            dice from the table.
+her PPA, and the ship's previous owner reduces his
+own points by his PPA. The new owner now takes          2. Capture ships and repel boarders.
+the HVA as her own. If the HVA has already moved
+this round, the new owner may not move it until next    3. Reduce the Doomsday Clock by one.
+round. Until another player captures the HVA, the
+new owner controls it and retain its points.            4. Starting with the current leader, ask each player
+                                                            except the one with the lowest score if they want
+Ending the Turn                                             count down the Doomsday Clock by another tick.
+
+Once you finish taking the turn for an asset, the turn  5. Reduce each black (fuel) die by one.
+passes to the current highest scorer with any assets
+left to move this turn, or they may pass to the next    Capture ships and repel boarders.
+player down the scoreboard, who then makes the
+same decision. If you have the lowest score and have    At the end of the round, if any company is
+not moved an asset, you must take your turn.            touching an opponent's ship or its base, each
+                                                        player with companies on this ship rolls one yellow
+                                                        die for each of their participating companies,
+                                                        plus a yellow d8 if one of their participating
+                                                        companies is led by an ace. The owner of the
+                                                        ship additionally rolls all red dice for point defense
+                                                        weapon systems on the ship.
+
+                                                        One player may opt to aid another before they roll,
+                                                        giving that player their dice to roll. That player may
+                                                        not take possession of the ship this round.
+
+
+The player with the most yellow dice reading 3 or   When a Ship Is Captured
+higher captures the ship. If none are highest, the
+current owner of the ship keeps it.                 The capturing player increases their score by their
+                                                    own PPA.
+Each 4 or 5 on a yellow or red die damages one
+system of an enemy company. The ship's player       The captured player reduces their score by their own
+determines how many of each hit affects which       PPA.
+boarding player, but the boarders decide which
+companies take each hit.                            A captured ship acts as though the captured player
+                                                    owns it, except:
+Each 6 damages two enemy mobile frame
+systems.                                            The white dice of the captured ship remain
+                                                    in the hands of the original owner. The original
+Each 7 damages three enemy mobile frame             owner may allocate them as they wish on that ship's
+systems.                                            turn after the captor rolls the ship's colored dice,
+                                                    even replacing colored dice of higher values.
+Each 8 damages four enemy mobile frame
+systems.                                            Bingo Fuel
+
+The player taking the damage determines which       A frame company with only 1 fuel left is at
+company takes each hit, if they have a choice.      bingo fuel. This round is their last opportunity to get
+                                                    to a friendly carrier and refuel before they go adrift.
+The ship is never damaged by boarders.
+                                                    When you turn down the fuel die from 1 to 0, the
+                                                    frame company has run out of fuel. The player who
+                                                    owns the company loses its points immediately.
+
+
+The company's engines have gone cold. No one
+can target a drifting company, and it does not
+get a turn. The company stays in place on the table
+unless another asset affects it.
+
+Any asset can capture or rescue a drifting
+company by passing within point defense range
+of it. The captured company will stay touching the
+capturing/rescuing asset as long as the asset's
+owner likes. If the asset's owner doesn't release the
+company, only by capturing or destroying the ship
+that's holding it can they be rescued.
+
+Companies may dodge away from a drifting
+company that they're carrying by spending one fuel,
+as when on ships.
+
+Once the company is refueled, control and points
+revert to the original owner of the company.
+
+
+Playing with                                              company will not lose the ace's power, but will lose
+                                                          one white die.
+Mobile Frame Zero:
+                                                          Set a special objective that represents control of the
+Rapid Attack                                              ship. Whoever owns it at Doomsday Zero wins the
+                                                          ship!
+Set up two tables. One will host the mobile frame
+battles. Whenever mobile frames clash in the              Defender, set two turrets with two red dice at Direct
+battespace, set up a battle at Mobile Frame Zero:         range equal to the number of point defense weapons
+Rapid Attack scale.                                       on the ship. Each has two red dice and a red d8.
+
+For each system remaining in a company, include           For each frame your company has lost, remove one
+one frame (that is, up to four). If your ace is present,  die from the company on the Intercept Orbit table.
+one model will represent that ace. Each ace gets
+their colored d8. The red ace can shoot at any range      Expect this campaign-length battle to take many
+with any weapon. The yellow ace's yellow d8 works         sessions!
+as per these rules, at any range. The green ace may
+move any frame within Hand-To-Hand range (or HtH
+range of another frame that is HtH range) along with
+the green ace, or one in any direction. The blue ace
+makes any frame in Direct range take damage as
+though in cover. If the ace is taken out in battle, the
+
+
+FAQ                                                    How should I set up?
+
+What can I do if a ship only has white dice?           It might seem like the edge of the table is safe, but
+                                                       that's only until someone runs into your ships or a
+A ship can:                                            green ace comes and makes a mess of your tight,
+                                                       cornered formation.
+�� Repair itself
+�� Defend itself                                       What should I do if I want to publish Mobile
+�� Maneuver and ram                                    Frame Zero stuff in public?
+�� Attack enemy TAs at dogfight range
+�� Spot TAs that are both out of cover and no further  See the back section in Mobile Frame Zero: Rapid
+                                                       Attack. Mobile Frame Zero games use the Creative
+    than assault range                                 Commons, Attribution, Noncommercial Share-Alike
+                                                       license, but to use the brand names ("Mobile Frame",
+Can I use a fleet with no mobile frames?               "Solar Union", "Free Colony", "Ijad", and other
+                                                       trademarks), you'll have to follow the instructions
+Sure. Good luck with that.                             detailed in that book.
+
+(See: The Battle of Taranto, 1940. And Pirates of the  If you want to publish commercially, please contact
+Carribean, by Verbinski, Depp, et al.)                 joshua@glyphpress.com and we'll talk!
+
+
+      SHIPYARD
+INSTRUCTIONS
+
+Warfare is evolving quickly in SC0245. For              Here are six ships typically found around the transit
+centuries, common sense has dictated that space         gates of the Free Colonies, Ijad, and Solar Union.
+battles would be won by the mightiest warships in
+the battlespace, but the introduction of the mobile     While these six are common, spacecraft are
+frames to space warfare has dramatically changed        expensive to build and there are many hulls still
+that equation.                                          in flight a century after their maiden voyage.
+                                                        Additionally, designs proliferate around colonies with
+As military doctrine struggles to catch up with the     their own particular needs.
+new reality, it also struggles to make best use of the
+many ships that already trade between transit gates,    Ijad spacecraft, in particular, are unhindered by
+as well as those who defend them from pirates,          design tradition and in many ways have leapt over
+insurgents, and unwelcome militaries.                   Solar Union technologies in the same ways they have
+                                                        with mobile frame technology.
+
+
+ZEALOUS-class
+    frame carrier
+
+The Zealous,                                                                                           Like for other Free
+a common set of                                                                                        Colony ships,
+military modifications based                                                                           the apparent
+on the Transit Dynamics Ronjandio                                                                   civilian profile gives
+heavy hauler hull, is the Free Colonies' answer to                                      even this heavy warship the
+the Solar Union's Palau-class carrier. Though most       chance to pass undetected through the gate network
+carry a mobile frame catapult in their central hull and  on forged credentials.
+leading down the left cargo arm, Zealous-modified
+ships can often be seen flexing their cargo arms to      Capital ship, 2W1K1Y2Rp2Ra
+lend withering firepower, blinding decoy swarms, and
+target clarity to the battlespace.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+LIBERATOR-class
+              frigate
+
+often                                       Like most Free Colony ships, the
+                                       Liberator is less a formal class and
+                                      more a set of downloadable plans for
+                                   converting a common category of craft
+                                      to military purposes. The voluminous,
+                                interchangable tank that forms the bulk of
+                            the hull has found use as a weapons battery,
+                         sensor suite, decoy launcher, and mobile frame
+             hangar. Additionally, the profile is so common that it can
+       sneak undetected through hostile-held transit gates, carrying
+                    contraband hidden by forged registration numbers.
+
+       Frigate, 1G2W2Ra&d81Y
+
+
+
+
+
+
+
+
+
+
+AUSHAD-class
+support carrier
+
+      The first Aushad ("Torrent") was designed                    help protect their deck while the frames
+     and built orbiting the Ijad birthworld to                      are away, and rely on their crescent-
+  complement the capabilities of the Ojebed frigate,                shaped armor shield to protect from
+using its long-range, bow-mounted particle beam                     incoming fire.
+to soften targets before raining space-adapted
+Scrambers and Suzerains in to capture them. They                 Inspired by an aquatic creature called an
+often carry point defense petalcaster weapons to            ujekeh, the Aushad can subtly and gracefully
+                                                      maneuver its bulk by the use of its twitching,
+                                                      wobbling maneuver fins, giving it the appearance of
+                                                      an undersea animal.
+
+                                                      Capital ship, 2W1K2Rp2Rs1B
+
+
+
+
+
+
+
+
+
+
+
+
+OJEBED-class
+          frigate
+
+The Ojebed ("Gust")                                                            assumption that Ojebed-class
+is a frigate design                                                             ships would act similarly.
+popular among the
+crew-tribes of the Ijad, capable                                 This particular configuration, first used by
+of reducing an attacking mobile frame company to        Captain Umeshehih's crew-tribe Shaker-of-Skies,
+tatters. Like most Ijad ships, the "class" designation  uses its speed to put the ship in the thick of battle,
+is seen more as a set of suggestions, observations,     cutting raiding frames off friendly ships and daring
+and recommendations made by other crews and             frame companies to try and capture it.
+design teams. When Free Colony or Solar Union
+fleets have fought Ojebed-heavy fleets, they have       The uniqueness of each Ojebed gives their crews
+often found themselves making the unfortunate           a sense of powerful loyalty to their own ship, and
+                                                        it is not uncommon for rivalries between crews to
+                                                        blossom during battle.
+
+                                                        Frigate, 1G2W2Rp&d81y
+
+
+
+
+
+
+
+
+                                                        PALAU-class
+                                                                carrier
+
+The Palau                                                                                 Armed with sensors
+was designed                                                                              and point defense
+in a panic following                                                                     weapons to support its
+the Market Massacre                                                                     twin catapults, it often
+and the subsequent                                                                        finds use as the flagship
+capture of the Celiel transit                                                             of a fleet, operating as a
+gate. While the Terran Transit                                                           base of command for a
+Marines had already modified dozens of                              battle. Frequently, Palau-class ships find
+Mekong cruisers to carry launch catapults,                      themselves leading more ships out of the
+the Palau was the first dedicated mobile frame               battle than they had entered with.
+carrier, and it has proven its fitness to purpose time
+and again over the intervening decades.                 Capital ship, 2W1Y2Rp2K
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+             SAMAR-class
+                       frigate
+
+The Samar is a relatively new SU design, with
+the first ships leaving Jovian shipyards
+for use by the the Terran Transit Marines
+in SC0230. The design has since been
+transferred to all branches of the Solar
+Union militaries, who use its modular
+design to satisfy each of their distinct
+mission requirements. Despite its flexibility,
+though, it has found itself with a reputation as
+a deadly torpedo boat, and many a battle has been
+won by a Samar crippling multiple enemy ships.
+
+Most Samars bear a nickname that implies a rugged
+loyalty, rather than violence.
+
+Frigate, 1G2W1B2Ra&d8
+
+
+
+
+
+
+
+
+Mobile Frame                                            blue
+                                                        green
+Company                                                 red
+                                                        yellow
+ A mobile frame company model represents any number     white
+ of frames, but this one consists of three humanoid
+ ones -- perhaps ST-10 Ospreys or space-adapted
+ Commissars. As the company takes damage, it loses
+ the colored studs from its base to show which systems
+ it has lost.
+
+
+Mobile Frame                                             Ace
+
+ Here is a simple, humanoid mobile frame ace model. To
+ use it, replace the post in the company model with the
+ stand or simply add it to the stand.
+
+                                                              45
+
+                            3
+             2
+1
+
+
+Mediography
+
+Mobile Frame Zero's Solar Calendar setting is inspired by several historical (or even current) events. And,
+of course, some really cool fiction. You might find inspiration for your fleets by studying these!
+
+�� The Battle of Taranto is the moment when the        �� Superdimensional Fortress Macross features
+
+    19th-century "Dreadnought" doctrine, where ships       the kind of mecha/fighter battles you'll see in
+    were designed ever larger, and with larger and         Intercept Orbit.
+    larger guns, was shown flawed by small, agile
+    airplanes.                                         �� Legend of Galactic Heroes is a great anime
+
+�� The Battle of Coral Sea was the first naval battle      naval yarn, told with beautiful spaceships and
+                                                           thoughtful characters.
+    between aircraft carriers. The ships never even
+    saw each other.                                    �� Of course, many incarnations of Mobile Suit
+
+�� The Battle of Midway is often considered the            Gundam feature mobile suits, launched into
+                                                           space from carriers, dogfighting and occasionally
+    moment that the "Sleeping Giant" woke, where           boarding enemy ships.
+    American industrial resources were brought to
+    bear in a way no one had seen before.              �� You can never go wrong reading up at Atomic
+
+                                                           Rockets, at projectrho.com

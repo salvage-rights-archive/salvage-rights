@@ -1,0 +1,282 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Mekton/Mekton%20Instant%20Powersuit%20Plug-In.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_mekton_instant_powersuit_plug_in_pdf_20261218.pdf
+TITLE: Mekton Instant Powersuit Plug-In.pdf
+
+by Christian Conkle                                                         Instant Powersuit Plug-In
+
+Introduction                                                              A Fuzion Plug-In
+
+The Mekton Plug-In for Fuzion is widely regarded as sub-                  by Christian Conkle
+standard and poorly thought out. I have designed an
+alternative that, although simple, is perfectly aligned with             (conkle@europa.com, http://www.europa.com/~conkle)
+existing Mekton Zeta material. This plug-in will design
+simple humanoid powersuits and is not intended to                    Disclaimers
+approach it's parent, Mekton Zeta Plus, in complexity or
+detail.                                                              AT Votoms, Bubblegum Crisis:The RPG, Mekton Zeta
+                                                                     and Mekton Zeta Plus are trademarks of R. Talsorian
+There has been much debate over how mecha should be                  Games, Inc. Fuzion is a trademark of Hero Games and
+purchased due to a misprint in the original plug-in. To              R. Talsorian Games, Inc. Fuzion is a copyright 1998 by
+avoid confusion, I have not used terms such as Power                 Hero Games and R. Talsorian Games, Inc. All trademarks
+Points or Option Points and have instead decided to stick            and copyrights used without expressed
+with Mekton Zeta's Construction Points. All powersuit                permission.
+costs listed here are in Construction Points. How much a
+Construction Point is worth in Fuzion depends on your                This document is by no means a challenge to any
+campaign. They could be worth 1 PP, 1 OP, or something               copyright, trademark, or authorship.
+else entirely.
+                                                                     I have the utmost respect for the creators of the original
+This system is consistent and compatible with Mekton                 Mekton Zeta Plug-in for Fuzion and only wish to improve
+Zeta, Mekton Zeta Plus, AT Votoms and Bubblegum                      upon their outstanding work.
+Crisis. It is not compatible with the Superpowers Plug-In
+or even the original Mekton Plug-In from                             Caveat
+Champions:TNM.
+                                                                     These rules are extremely simplified for fast and easy
+                                                                     powersuit construction. Please use Mekton Zeta Plus for
+                                                                     greater detail and many many more options.
+
+Step One: Choose a Frame
+
+Class        Head    Torso  R.Arm     L.Arm              R.Leg       L.Leg  Average  Armor*  Tons    Strength  Cost
+
+Superlight   5       10     10        10                 10          10     10       5       8.5kg   1         3.4 CP
+                                                                     15     15       10      15.0kg  2         6 CP
+Lightweight  10      20     15        15                 15          20     20       15      21.5kg  3         8.6 CP
+                                                                     25     25       20      28.0kg  4         11.2 CP
+Striker      15      30     20        20                 20          30     30       25      34.5kg  5         13.8 CP
+                                                                     35     40       30      41.0kg  6         16.4 CP
+Med.Striker  20      40     25        25                 25          40     45       35      47.5kg  7         19 CP
+                                                                     45     50       40      54.0kg  8         21.6 CP
+Hvy.Striker  25      50     30        30                 30          50     55       45      60.5kg  9         24.2 CP
+                                                                     55     60       50      67.0kg  10        26.8 CP
+Med.Weight   30      60     35        35                 35          60     70       55      73.5kg  11        29.4 CP
+
+Lt.Heavy     35      70     40        40                 40
+
+Med.Heavy    40      80     45        45                 45
+
+Armd.Heavy   45      90     50        50                 50
+
+SuperHeavy   50      100    55        55                 55
+
+MegaHeavy    55      110    60        60                 60
+
+*Armor ablates 1KD for every damage of 5 Hits or more.
+
+Step Two: Choose Subassemblies
+
+Each Subassembly must be placed within a servo (head,                Hits/5 in that Servo (see chart above). If the
+arms, torso, etc.). Each Subassembly requires a certain              Subassembly you want doesn't fit, the number of spaces
+amount of Space from each Servo. Each Servo can only                 it requires can be reduced for 0.5 CP per Space (or 0.05
+mount as many spaces worth of Subassembly as it has                  per 0.1 Space) added to the cost of the Subassembly.
+
+Subassembly          Cost                 Weight              Space         Notes
+                                                                            7km range, 20km communication, -3 to actions if not in head
+Sensors (required)   0.8 CP               1.0kg               0.1           50km range, 200km communications. -3 to actions if no backup.
+Advanced Sensors     19.2 CP              1.0kg               0.1           1km range, 6km communications. -6 to actions if no backup.
+Backup Sensors       0.4 CP               1.0kg               0.2
+Hand (1DC damage)    0.4 CP each          0.5kg               0.1           cannot manipulate
+Claw (3DC damage)    0.8 CP each          1.0kg               0.1           cannot manipulate
+Talon (3DC damage)   0.4 CP each          1.0kg               0.1           5kg of storage
+Pincer (4DC damage)  0.4 CP each          1.5kg               0.1
+Storage              0.02 CP per 5kg      0.0t                0.01          Blows off armor.
+Security system      0.1 CP               0.0t                0             Fires two weapons simulaneously.
+Escape System        0.2 CP               0.0t                0
+Weapon Linkage       0.2 CP each          0.0t                0
+
+
+                                                                                                            Instant Powersuit Plug-In
+
+by Christian Conkle
+
+Step Three: Choose Weapons
+
+Each Weapon must be placed within a servo (head, arms,                                            Any weapon can be designated as Hand-Held at no cost.
+torso, etc.). Each weapon requires a certain amount of                                            An arm may carry and use as many Spaces worth of
+Space from each Servo. Each Servo can only mount as                                               weapon as it has Kills in the arm divided by 50. Therefore,
+many spaces worth of weapon as it has Hits/5 in that                                              a 15 Hit arm may carry a weapon that requires 0.3
+Servo (see chart above). If the weapon you want doesn't                                           spaces. Hand-held weapons are vulnerable to "Grab"
+fit, the number of spaces it requires can be reduced for                                          maneuvers.
+0.5 CP per Space (or 0.05 per 0.1 Space) added to the
+cost of the weapon.
+
+Beam Weapons              Range                  WA             DC                BV              Shots         Weight   Spaces      CP Cost
+                                                                                                                                     .4
+Lt. Beam Gun              20/200                 +1             1                 Na              Inf           0.5 kg   .1          1.0
+                                                                                  Na              Inf           1.5 kg   .4          1.8
+Med. Beam Gun             35/350                 +1             4                 Na              Inf           3.0 kg   .9          1.8
+                                                                                  Na              Inf           2.0 kg   .9          3.2
+Hvy. Beam Gun             50/500                 +1             9                 Na              Inf           4.0 kg   1.5         5.8
+                                                                                  Na              1*            0.5 kg   1.0         4.0
+Beam Cannon               40/400                 +2             6                 6               1 turn**      2.0 kg   1.1         3.0
+                                                                                  inf.***         Inf           1.0 kg   .6
+Hvy. Beam Cannon          40/400                 +2             11                                                                  CP Cost
+                                                                                                                                    .6
+Nova Cannon               75/750                 +1             21                                                                  1.2
+                                                                                                                                    1.8
+Pulse Cannon              40/400                 +0             6                                                                   3.0
+                                                                                                                                    1.2
+Beam Sweeper              20/200                 -1             3                                                                   2.6
+                                                                                                                                    2.4
+*This cannon may only be fired once per battle.
+** This weapon can only fire one burst every other turn.
+***Fires a continuous beam, no maximum hit limit.
+
+Projectile Weapons        Range                  WA             DC                BV       Shots                Weight   Spaces
+
+Light Cannon              25/250                 +0             4                 Na       10                   1.5 kg   .3
+
+Medium Cannon             35/350                 +0             9                 Na       10                   3.0 kg   .6
+
+Heavy Cannon              45/450                 +0             13                Na       10                   4.5 kg   .9
+
+Giant Cannon              85/850                 +0             17                Na       10                   6.0 kg   1.5
+
+Autocannon                20/200                 -2             3                 8        10 bursts            1.0 kg   .5
+
+Heavy Autocannon          35/350                 +1             9                 4        10 bursts            3.0 kg   1.0
+
+Epoxy Gun                 25/250                 +2             Diff: 18*         Na       3                    3.0 kg   .7
+
+Reloads cost 10% of the weapon's cost for a 10 shot magazine.
+*Weapon does no damage, it performs a grab attack against an opponent which requires a piloting roll vs. The difficulty to escape.
+
+Missiles                  Range              WA             DC                   Shots     Weight           Spaces       CP Cost
+
+Rocket Pod                25/250             -1             3                    20        1.5 kg           .4           .8
+                                                                                 10        1.5 kg           .4           .8
+Rocket Launcher           35/350             +0             6                    5         1.0 kg           .5           1.0
+                                                                                 1         0.5 kg           .3           .6
+Missile Pod               65/650             +1             9
+
+Heavy Missile             12/120             +2             17
+
+Missiles can be fired singly or as a salvo.
+
+Melee Weapons          Range                 WA          DC                 Weight         Spaces               CP Cost
+
+Sword                  1                     +1          7                  2.5kg          .4                   .8
+                                                                                                                .6
+Axe                    1                     +0          9                  3.0kg          .3                   .8
+                                                                                                                .6
+Mace                   1                     +0          11                 4.0kg          .4                   1.0
+                                                                                                                .8
+Drill                  1                     -1          6-AP               2.0kg          .3
+
+Saw                    1                     -1          9-AP               3.0kg          .5
+
+Shock-Whip             1                     -2          2-shock            1.0kg          .4
+
+AP= Armor Piercing
+shock= defender must roll a d10+Body-2. If the result is less than 10, the pilot loses 1 turn.
+
+Energy Melee        Range         WA                 DC                    Shots           Weight           Spaces       CP Cost
+
+Energy Sword        1             +1                 9                     inf.            1.0kg            .6           1.2
+                                                                                                                         1.2
+Energy Axe          1             +0                 10                    inf.            1.0kg            .6           2.8
+                                                                                                                         2.8
+Energy Lance        1             +2                 13                    inf.            1.0kg            .8
+
+Nova Sword          1             +3                 21                    2 turns*        2.0kg            .8
+
+*This weapon may only be used for 2 turns before it runs out of energy.
+Energy Melee Weapons subtract 20KD from target's Armor SP due to the "Hot Knife Through Butter" Effect.
+
+Shields             DA        KD                 Weight             Spaces              Handheld            CP Cost
+
+Small Shield        -1        30KD               3.0kg              .2                  Hvy.Str.            1.5
+                                                                                                            1.8
+Medium Shield       -2        45KD               4.5kg              .2                  Med.Hvy.            3.6
+
+Large Shield        +0        60KD               6.0kg              .2                  Mega Hvy.
+
+*Hand-held shields can only be held by an arm servo strong enough to carry it.
+
+Force Fields        DA        KD                 Weight             Spaces              CP Cost
+
+Weak Force Field    -1        30KD               3.0kg              1.8                 3.6
+                              45KD               4.5kg              2.7                 5.4
+Medium Force Field -2         60KD               6.0kg              3.6                 7.2
+
+Heavy Force Field   +0
+
+
+by Christian Conkle                                                Instant Powersuit Plug-In
+
+Step Four: Figure Total Weight                              reduced for 0.5 CP per Space added to the cost of the
+                                                            thrusters.
+Add together all of the weights of your powersuit to
+determine a Total Weight in kilograms. This weight will be  But even with a MOVE of 100 or MA of 20, our Powersuit
+used to figure it's Aerial Propulsion cost and its Ground   barely gets over 400 mph. So how are faster Powersuits
+MOVE and Maneuver Value.                                    designed? The Afterburner Rule allows the powersuit to
+                                                            move at one Mach level for every 100 MOVE or 20 MA of
+Step Five: Purchase Thrusters                               thrusters purchased. This Mach Speed is only useable in
+(if any)                                                    high speed, straight-line, non-combat movement.
+
+Thrusters allows your powersuit to fly. Thrusters require   Step Six: Figure Base CP Cost
+fuel for flight which increases the overall weight of your
+powersuit by 10%. Therefore a 90 kg powersuit that flies    Add together all of the CP costs of all of its components
+will add an additional 9 kg in fuel.                        so far: Frame, Subassemblies, Weapons, and Propulsion.
+                                                            This is the powersuit's Base CP cost or Sub-Total. This
+To determine the cost of thrusters, multiply your total     cost will be used to determine the cost of its Multiplier
+weight including fuel by 0.0075 to determine the CP cost    Systems.
+per MA or by 0.0015 to determine the CP cost per MOVE.
+Example: for a 76.6 kg powersuit to fly at a MA of 20 it    Step Seven: Purchase Multiplier
+would cost 0.57 CP per MA (76.5 x 0.0075 = 0.57) or         Systems (if any)
+0.11 CP per MOVE (76.5 x 0.0015 = 0.11). An MA of 20
+would cost 11 CP (0.57 x 20 = 11.4 rounded down to 11).     Multiplier Systems affect the entire powersuit and, with
+A MOVE of 100 would cost 11 CP as well (0.11 x 100 =        the exception of Maneuver Verniers, do not require
+11)                                                         spaces in a servo to place. As such, Multiplier Systems
+                                                            do not have a set cost. Instead, their cost varies
+Thrusters must also be placed in servo locations.           depending on the Base CP Cost of the powersuit. To
+Thrusters require as many spaces as they cost. Therefore    determine the cost of a Multiplier System, multiply the
+our above example of 11 CP of thrusters would require 11    Base CP cost of the powersuit by the system's Multiplier
+spaces. Thruster spaces can be split up and allocated to    cost
+several servos at no additional cost. Spaces can be
+
+Multiplier System          Cost Multiplier              Effect
+
+Automation Systems         x0.1 for each level          of INT, REF, DEX +5 skills at +5 each.
+Mach Speed                 x0.25                        1 Mach per 100 Move of propulsion.
+Maneuverability            x0.1 per +1MV                up to max of 0. Each +1 requires 5 spaces.
+Stealth or Cloaking Field  x0.3                         Heroic task to target. Cannot attack while on.
+Style                      x0.01                        for each +1 bonus to Pilot's PRE, to a max of +3 .
+Synchro Systems            x0.5                         for +2 to Pilot's REF & DEX, +1 to all WA's .
+
+Space Package              Total Multiplier: x2.4  Effects
+
+Space Protection           x0.05                   Allows your powersuit to operate in airless space.
+Re-entry Protection        x0.1                    Allows your powersuit to re-enter the atmosphere.
+Mach Speed                 x0.25                   1 Mach per 100 Move of propulsion.
+Sub-light speeds           x0.75                   Escape velocities, up to 1AU per day at GM's choice.
+FTL                        x1.25                   Allows your powersuit to travel to other star systems.
+
+Step Eight: Figure Characteristics                          Multiplier costs. The final result is the Total CP cost of the
+(Ground Move and                                            powersuit.
+Maneuver Value)
+                                                            Weight   MOVE +kph MV
+Add up the weight of all the parts of your powersuit to     01-19kg
+determine it's total weight. Then check below to determine  20-29kg  +6  +18 -1
+its MOVE and its Maneuver Value (i.e., how                  30-39kg
+maneuverable it is-MV reduces your REF, and thus your       40-49kg  +5  +15 -2
+piloting/driving skills).                                   50-59kg
+                                                            60-69kg  +5  +15 -3
+Example: Our 76.5-kg Powersuit has a MOVE of 15 and         70-79kg
+an MV of -7.                                                80-89kg  +4  +12 -4
+                                                            90-99kg
+                                                            100kg +  +4  +12 -5
+
+                                                                     +3  +9                                 -6
+
+                                                                     +3  +9                                 -7
+
+                                                                     +2  +6                                 -8
+
+                                                                     +2  +6                                 -9
+
+                                                                     +2  +6                                 -10
+
+Step Nine: Figure Total CP Cost
+
+Add together all of the CP costs including Frame cost,
+Subassembly cost, Weapon cost, Thrusters cost, and

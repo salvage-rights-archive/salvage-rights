@@ -1,0 +1,79 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Big%20Eyes%2C%20Small%20Mouth%20%28BESM%29%20%28Tri%20Stat%29%20%5Bmulti%5D/BESM%20-%20Mecha%20Design%20Character%20Sheet.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_big_eyes_small_mouth_besm_tri_stat_multi_besm_mecha_design_chara_20261218.pdf
+TITLE: BESM - Mecha Design Character Sheet.pdf
+
+Big Eyes, Small Mouth                                                                                                                 Weapon Abilities and Defects
+
+Mecha Design Character Sheet                                                                              Weapon 1 Name: _______________________ Level: _____ Points: _____ Damage: _____
+                                                                                                            Notes: ________________________________________________________________
+Mecha Name:                               Manufacturer:
+Owner(s):                                 Model Year:                                                     Weapon 2 Name: _______________________ Level: _____ Points: _____ Damage: _____
+Model Number:                                                                                               Notes: ________________________________________________________________
+Description:
+                                                                                                          Weapon 3 Name: _______________________ Level: _____ Points: _____ Damage: _____
+                                                                                                            Notes: ________________________________________________________________
+
+                                                                                                          Weapon 4 Name: _______________________ Level: _____ Points: _____ Damage: _____
+                                                                                                            Notes: ________________________________________________________________
+
+                                                         Point Total:
+
+Armour _____              Mecha Derived Values           ACV/DCV _____/_____                              q Accurate           Weapon 1              Weapon 2     Weapon 3     Weapon 4
+              Health Points _____ Energy Points _____                                                     q Area Effect
+                                                                                                          q Auto-Fire          ___________           ___________  ___________  ___________
+Structural Sub-Attributes                 Other Sub-Attributes                                            q Concealable        ___________           ___________  ___________  ___________
+                                                                                                          q Burning            ___________           ___________  ___________  ___________
+q Armour Level ___ (___ Points)           q Accessories Level ___ (___ Points)                            q Flare              ___________           ___________  ___________  ___________
+   Notes: ______________________________                                                                  q Flexible           ___________           ___________  ___________  ___________
+                                             Notes: ______________________________                        q Homing             ___________           ___________  ___________  ___________
+q Extra Arms Level ___ (___ Points)       q Artificial Intelligence Level ___ (___ Points)                q Indirect Fire      ___________           ___________  ___________  ___________
+   Notes: ______________________________                                                                  q Long Range         ___________           ___________  ___________  ___________
+                                             Notes: ______________________________                        q Muscle-Powered     ___________           ___________  ___________  ___________
+q Extra Capacity Level ___ (___ Points)   q ECM Level ___ (___ Points)                                    q Penetrating        ___________           ___________  ___________  ___________
+   Notes: ______________________________                                                                  q Spreading          ___________           ___________  ___________  ___________
+                                             Notes: ______________________________                        q Stun               ___________           ___________  ___________  ___________
+q Extra Endurance Level ___ (___ Points)  q Force Field Level ___ (___ Points)                            q Tangle             ___________           ___________  ___________  ___________
+   Notes: ______________________________                                                                  q Trap               ___________           ___________  ___________  ___________
+                                             Notes: ______________________________                        q ________________   ___________           ___________  ___________  ___________
+q Super-Strength Level ___ (___ Points)   q Life Support Level ___ (___ Points)                           q Exposed            ___________           ___________  ___________  ___________
+   Notes: ______________________________                                                                  q Fixed              ___________           ___________  ___________  ___________
+                                             Notes: ______________________________                        q Inaccurate
+q Toughness Level ___ (___ Points)        q Mechanical Transform Level ___ (___ Points)                   q Limited Shots      ___________           ___________  ___________  ___________
+   Notes: ______________________________                                                                  q Low Penetration    ___________           ___________  ___________  ___________
+                                             Notes: ______________________________                        q Melee              ___________           ___________  ___________  ___________
+    Mobility Sub-Attributes               q Merging Level ___ (___ Points)                                q No Damage          ___________           ___________  ___________  ___________
+                                                                                                          q Only In Water      ___________           ___________  ___________  ___________
+q Flight Level ___ (___ Points)              Notes: ______________________________                        q Short Range        ___________           ___________  ___________  ___________
+   Notes: ______________________________  q Multiple Mecha Attacks Level ___ (___ Points)                 q Slow               ___________           ___________  ___________  ___________
+                                                                                                          q Static             ___________           ___________  ___________  ___________
+q Ground Speed Level ___ (___ Points)        Notes: ______________________________                        q Stoppable          ___________           ___________  ___________  ___________
+   Notes: ______________________________  q Regeneration Level ___ (___ Points)                           q Toxic              ___________           ___________  ___________  ___________
+                                                                                                          q Unreliable         ___________           ___________  ___________  ___________
+q Jumping Level ___ (___ Points)             Notes: ______________________________                        q Uses Energy        ___________           ___________  ___________  ___________
+   Notes: ______________________________  q Sensors Level ___ (___ Points)                                q ________________   ___________           ___________  ___________  ___________
+                                                                                                                               ___________           ___________  ___________  ___________
+q Manoeuvre Bonus Level ___ (___ Points)     Notes: ______________________________                                             ___________           ___________  ___________  ___________
+   Notes: ______________________________  q Special Equipment Level ___ (___ Points)                                           ___________           ___________  ___________  ___________
+
+q Space Flight Level ___ (___ Points)        Notes: ______________________________                                             Mecha Defects
+   Notes: ______________________________  q Shield Level ___ (___ Points)
+                                                                                                          q Awkward Size Level ___ (___ MBP)         q Crew Requirement Level ___ (___ MBP)
+q Star Drive Level ___ (___ Points)          Notes: ______________________________                        q Exposed Occupants Level ___ (___ MBP)    q Hangar Queen Level ___ (___ MBP)
+   Notes: ______________________________  q Stealth Level ___ (___ Points)                                q Less Armour Level ___ (___ MBP)          q Limited Endurance Level ___ (___ MBP)
+                                                                                                          q Limited Force Field Level ___ (___ MBP)  q Mutual Damage Level ___ (___ MBP)
+q Tunnelling Level ___ (___ Points)          Notes: ______________________________                        q Noisy Level ___ (___ MBP)                q Not So Tough Level ___ (___ MBP)
+   Notes: ______________________________  q Summonable Level ___ (___ Points)                             q One Arm/No Arm Level ___ (___ MBP)       q One-Way Transformation Level ___ (___ MBP)
+                                                                                                          q Partial Armour Level ___ (___ MBP)       q Poor Manoeuvrability Level ___ (___ MBP)
+q Water Speed Level ___ (___ Points)         Notes: ______________________________                        q Reduced Capacity Level ___ (___ MBP)     q Restricted Ground Move Level ___ (___ MBP)
+   Notes: ______________________________  q Super-Transformable Level ___ (___ Points)                    q Restricted Flight Level ___ (___ MBP)    q Restricted Path Level ___ (___ MBP)
+                                                                                                          q Start-Up Time Level ___ (___ MBP)        q Summoning Object Level ___ (___ MBP)
+                                             Notes: ______________________________                        q Volatile Level ___ (___ MBP)             q Weak Point Level ___ (___ MBP)
+                                          q ______________ Level ___ (___ Points)                         q Wind-Powered Level ___ (___ MBP)         q _________________ Level ___ (___ MBP)
+
+                                             Notes: ______________________________                        Mecha Defect Notes:
+                                          q ______________ Level ___ (___ Points)
+
+                                             Notes: ______________________________
+
+BIG ROBOTS, COOLSTARSHIPS � 1999 Guardians Of Order. This sheet may be reproduced for personal use only.  BIG ROBOTS, COOLSTARSHIPS � 1999 Guardians Of Order. This sheet may be reproduced for personal use only.

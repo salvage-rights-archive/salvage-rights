@@ -1,0 +1,1246 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Dream%20Pod%209/Heavy%20Gear/HGBQSR%20-%20Blitz%20Quick%20Start%20Rules.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_hgbqsr_blitz_quick_start_rules_pdf_20261218.pdf
+TITLE: HGBQSR - Blitz Quick Start Rules.pdf
+
+INTRODUCTION
+
+      Welcome to the tabletop wargame HEAVY GEAR BLITZ!
+
+            Heavy Gear takes place on the distant human colony of Terra Nova, a water-poor world with a large equatorial desert zone
+            called the Badlands which separates the political enemies of the North and South. Peace River and NuCoal inhabit the
+            Badlands region, while Earth's Colonial Expeditionary Force and its subjugated colony worlds threaten Terra Novan freedom.
+            Heavy Gear Blitz focuses on a combined arms approach to wargaming. "Gears," 4 - 5m tall piloted robots, feature heavily in
+            the game, but are also joined by heavier units such as tanks and non-humanoid mecha called Striders. Infantry also plays
+            an important part in the 62nd Century battlefield. All of these combat units allow tactical flexibility and different styles of
+            gameplay. Included in this quickstart are two sample forces with cut-out standee models for players to use while learning
+            how to play with the quickstart rules.
+            In addition to the army lists, this booklet gives you everything you need to digest the basic rules. The core rulebook expands
+            on the quickstart rules, and provides players with the opportunity to engage in-depth modern tactical simulation. The Heavy
+            Gear Blitz: Core Rules is available in PDF, Black and White (DP9-9997), and in full color (DP9-9997c). In addition to the the
+            rulebook, field guides are available to help you build one of the many army factions available in the game.
+            This quickstart package gives you everything you need to start playing a game of Heavy Gear Blitz. While the full rulebook
+            has more detailed and extensive rules covering other situations and other kinds of vehicles, these quickstart rules are all you
+            need to start out. Once you're comfortable with them, you may want to buy a copy of the Heavy Gear Blitz: Core Rules and
+            start branching out with a faction Field Guide.
+
+II
+
+
+HEAVY GEAR BLITZ TASK FORCE DEALS
+
+             FULLY COMBAT READY!
+
+                     Check out the Dream Pod 9 Online Store for
+                     pricing on these amazing Heavy Gear Blitz Task
+                     Force Deals.
+                     Every Task Force includes a small format,
+                     B&W copy the Heavy Gear Blitz Field Manual
+                     Core Rules, a code for the full-color eBook,
+                     four squads of Gears and a platoon of infantry,
+                     and loads of extra weapons to customize your
+                     squads. Each Task Force Deal also includes a
+                     free eBook containing its army list. Get the full
+                     details at the Dream Pod 9 Online Store.
+
+                     WWW.DP9.COM/DEALS
+
+                         III
+
+
+   GETTING STARTED
+
+   Game-TABLE Setup                                                  Each player rolls one d6 and the player with the highest roll
+                                                                     chooses to deploy one combat group (Squad of Gears or Strider)
+   In order to play a game of Heavy Gear Blitz, you'll want a        or to make his opponent deploy a combat group. Each player
+   tabletop, playing area about 4' by 4'. While it's not necessary,  alternates deploying combat groups till all combat groups have
+   having some terrain will make your battles much more              been deployed. Once the armies have been deployed the game
+   interesting. Practically anything can be pressed into service     round can begin.
+   as terrain. Food containers can serve as buildings, upturned
+   bowls as hills, office supplies as rocks or small walls. Heavy                                  At least 4'
+   Gear uses 1/144th scale terrain, which is close to "N" scale
+   terrain and models.                                                      Game a - 1' setup zone
+
+   Once you've got the terrain arranged to the satisfaction of
+   both players, you can start setting up your Gears. Each player
+   should pick opposite edges of the table and place their Gears
+   within 1 foot of this edge. Placing them facing your opponent
+   is strongly recommended.
+
+                    4'
+
+4' 1' Setup zone                                                                                                                     At least 4'
+
+                                         Game b - 1' setup zone
+                                                                  Game b - 1' setup zone
+
+              1' setup zone                                                 Game Aa - 1' setup zone
+
+   Typical Game-Table sizes suggested for 750TV games                Game-Table sizes suggested for games larger than 750TV
+   Player 1
+   Player 2
+
+1
+
+
+                                                                               Game rounds & DICE ROLLING
+
+Game Rounds Once you've both finished deploying your Gears, gameplay proceeds in a series of rounds. The length of a round isn't fixed.
+
+When acting, your Models will move and act one at a time. The miscellaneous phase has been omitted from the Quickstart Rules.
+
+1 Initiative                                                          2 Activations: Movement and actions
+
+  To decide who goes first, both players roll one die at the            All of a player's models are organized into Combat
+
+      start of each round. Whoever rolls higher chooses who                 Groups. Starting with the player going first this round,
+
+      goes first that round. If the results are the same, re-roll.          the two players alternate activating Combat Groups.
+
+Tactical Tip: Why is it important to                                   When a Combat Group is activated, the models in that
+                                                                          Combat Group move and act one at a time. When a
+choose who goes first?                                                    model has completed its activation, they are 'Used' and
+                                                                          cannot move again until the next round. Each model
+A common tactic is to force your opponent to move first                   must finish moving and any actions (or holding their
+if you win initiative. This potentially gives your units the              Action) before another model can start.
+chance to react to your opponent with Reaction Fire.
+Additionaly, you can activate units in response to your                If a model in the group moves or acts, the activation of
+opponent. This gives you the potential to counter your                    any model activated prior is considered `Used', and if it
+opponent's best units.                                                    has any potentially remaining actions or movement they
+                                                                          cannot be used.
+
+                                                                       Once all Combat Groups have activated the round is
+                                                                          finished and the model's actions are replinished. Players
+                                                                          repeat the round from the top.
+
+Dice and Rolling                                                      Rolling 2D6          Example
+                                                                             +             When two or more dice are rolled
+Dice rolls are made with regular six-sided dice. When a roll is                       = 5 together, the result of the roll is the
+called for, the number of dice to roll will be specified as a Skill.         +             highest face value of any single dice.
+Roll a number of dice equal to the specified Skill and the result
+of the roll is the highest result on any single die. If multiple 6s                        If more than one "6"is rolled, each
+are rolled, add 1 to the result for each extra 6. If all dice come                         extra "6" adds 1 to the result. For
+up 1, the result is a Fumble, and counts as a result of 0. No                         = 7 instance, rolling 2D6 and getting face
+modifiers ever apply to a Fumble.
+
+Dice rolls will be made against either Thresholds or other            Fumble               values of 6 and 6 would count as a
+dice rolls. If rolling against a specified Threshold, the roll              +              result of 7.
+is a success if the result is higher than the Threshold, and a
+failure if the result is less than or equal to the Threshold. When    Unskilled Roll       If every dice shows a "1", the dice roll
+rolling against another dice roll (when shooting, for example),                       = 0 is a Fumble, and always counts as a
+one player will be designated the "attacker" and the other the              +
+"defender". If the attacker's result is higher than the defender,                          final result of 0.
+the attacker has succeeded. If the attacker's result is less than
+or equal to the attacker, the attack has failed.                                           When rolling 0D6 (if the Skill is 0, or
+                                                                                           modifiers reduce the Skill to 0), roll
+                                                                                      = 3 2D6 and take the lowest face value. If
+                                                                                           either dice shows a 1, count the result
+                                                                                           as a Fumble.
+
+If a dice roll succeeds, the Margin of Success (MoS) is the dice      (+ Mod)      +2 = 7     Modifiers to the result of a roll are
+roll minus the Threshold or the defender's roll. If it fails, the           +                 listed as +x (for a bonus) or -x (for a
+Margin of Failure (MoF) is the Threshold or the defender's roll                               penalty). Add the modifier to the result of
+minus the attacker's role.                                            (- Mod)                 the roll, using the sum as the final result.
+
+                                                                                              If the dice roll number is reduced below
+
+                                                                      +               -3 = 0  zero, count the final result as 0.
+
+Unless otherwise stated in the starter army lists, Skill
+
+values for Attack and Defense are Level 2 and Electronic
+
+2 Warfare is Level 1.
+
+
+Resources & Game Aids
+
+Heavy Gear Blitz Resources                                       Game Aids
+
+Getting into Heavy Gear Blitz! offers a player a tremendous      A variety of free game aids such as token sheets are available
+host of possibilities, so much so, that new players may feel     for download on the DP9 website.
+intimidated by the array of army build available. To help with
+making these choices the following tools are available for the   Also available for purchase
+player.                                                          are official Heavy Gear
+                                                                 Blitz Movement Dice and
+The Gear Garage Army Builder, by Samuli Aura                     Tokens (DP9-998).
+
+WWW.DP9.COM/GEAR-GARAGE
+
+Also available is Gear Garage, a free army builder utility
+designed by Samuli Aura, this utility incorporates material
+from all of the books released to date, including Gear UP.
+The program lets players create army lists quickly allowing a
+variety of print options including datacards or compact army
+list layouts.
+
+                                                                 Additional game aids such as the token sheets pictured above
+                                                                 are available for free on WWW.DP9.COM.
+
+Gear UP Magazine
+
+WWW.DP9.COM/GEAR-UP
+
+Found exclusively on Drivethru RPG, Dream Pod 9's e-zine is a
+free magazine featuring articles on modeling, terrain building,
+official rules, and field-testing rules. Check it out!
+
+                                                                                           ...Letting you make your own dice and counters!
+
+    Dream Pod 9 Forum
+
+         WWW.DP9FORUM.COM
+         The Dream Pod 9 Forum is an accessible, friendly, and helpful
+         community of gamers. Registering is free and quick!
+
+3
+
+
+                                                                                                                                     Unit Data
+
+Heavy Gear Blitz WEAPON & unit data                                             this Quickstart Rules booklet we've compiled them into army
+                                                                                lists to keep things simple for you to print out. The following
+In Heavy Gear Blitz every weapon and every unit including                       examples cover what these data mean to your game .
+Gears, infantry, tanks, and striders have a series of data
+associated with them. In the Field Manual Core Rulebook and
+Field Guide army lists these data are collected on Datacards, in
+
+1 ACTIONS                                                                       6 SKILLS
+
+The number of actions a model has available to it in a single round.            These specify how good the Model's crew is at different tasks. The
+                                                                                four skills are Attack (Att), Defence (Def), Electronic Warfare (EW),
+2 MODIFIERS                                                                     and Leadership (LD).
+
+Models have different Defence modifiers depending on their current              7 WEAPONS
+movement mode Walker (W) on Line 1 or Ground (G) on Line 2 its
+speed Combat (CBT) or (TOP). Line 3 lists the modifiers used by the             The Models weapons are listed as rows in this area. The columns
+Model when making an Attack Skill roll.                                         define the stats for each weapon. ARC specifies the direction the
+                                                                                weapon fires in. Accuracy (ACC) is a mdifier for Attack roll with the
+3 SIZE                                                                          weapon. RANGE lists the three range bands of weapons which are
+                                                                                Combat Optimal (0 modifier of the Attack roll), Suboptimal (-1), and
+Model's size is simply how large it is. Size is important for melee and         Extreme range (-2). DM is the weapon's Damage Multiplier. Traits
+detection purposes.                                                             are perks or flaws that modify the weapon's operation - for example,
+                                                                                Guided (G), Indirect Fire (ROF), or Reloads (R), ROUNDS lists any
+4 ELECTRONICS AND SENSORS                                                       limited ammo for the weapon such as the Hand Grenade (HG) with
+                                                                                only 3 Grenades.
+The Detection (DETECT) rating represents the ability to passively
+detect other Models. Sensor is modifier used when the pilot actively
+rolls his Electronics Warfare (EW) skill. Comm is the modifier used
+for Active Comm rolls. AutoComm is the automatic communications.
+
+5 ARMOR AND DAMAGE                                                              8 PERKS / FLAWS
+
+The Model's Armor rating specifies how well it resists damage. When             Miscellaneous abilites or limitations of the Model that can sometimes
+a Model takes damage, one or more damage boxes are crossed off.
+The Overkill Rating is the amount of damage required to completely              modify how Model takes damge.
+destroy the vehicle in a single attack.
+
+Roster           PL TV                                Faction                   Field Guide                              SPs         Base CPs
+
+New Roster       4                   750              North                     Northern Guard                                   5    4
+USntirtikdeatSaquad (Elite) [Arm7y Command Grou8p] TV: 3645 4                                                            5                      2
+                                                                                                    13
+                                                                                                                         Damage      Movement
+Name    TV       Weapons                              Perks Aux Att/Def Det/Sens /EW/Ld /Comm/AComm Actions Size Armor                               Attack
+
+Jaguar           MAC [F] (R) LRP/32 [F] (IF) APGL     Airdroppable,    3/3/2/2  3/0/+1/4            1 6 16                                 M Speed Stop Cbt Top Stop Cbt Top
+(CGL) 85         [FF] (IF, AI, AE3, M , OOOOOO ) HG        Arms,                                                         L H C W 5/9 0 1 2 2 1 0
+(AC)             [F] (T, AI, AE2 , OOO ) VB [F] (M)
+                 PHYSICAL [] (M)                                                                                                           G 7 /13 -1 1 2
+     Swaps:
+                                     Options: Att, Def 3 10TV,
+
+  Jaguar 75      AGM [FF] (IF, G , OOOOOO ) MAC       Airdroppable,    2/2/2/0  3/0/+1/4            1 6 16                                 M Speed Stop Cbt Top Stop Cbt Top
+                 [F] (R) APGL [FF] (IF, AI, AE3, M ,       Arms,                                                         L H C W 5/9 0 1 2 2 1 0
+WEapon data      OOOOOO ) HG [F] (T, AI, AE2 , OOO
+       Swaps:    ) VB [F] (M) PHYSICAL [] (M)                                                                                              G 7 /13 -1 1 2
+
+                                     Options: Drop LRP for AGM 10TV,
+
+7 EXAMPLE WEAMPBOZKN[SF] () LRPC/3O2 D[FE] (IF) APGL  NAME                                      ACC          RANGE           DAM M SpeReOd FStopTCRbAt ITTopS Stop Cbt Top
+                 [FF] (IF, AI, AE3, M , OOOOOO ) HG
+Jaguar 85        [F] (T, AI, AE2 , OOO ) VB [F] (M)   Airdroppable,    3/3/2/0  3/0/+1/4                1  6 16          L H C W 5/9 0 1 2 2 1 0
+                                                           Arms,
+                 PHYSICAL [] (M)MAC                                                                0       18 / 72 / oo       x10 G 7 /13 1 -1 1 2
+                                                      Medium
+
+Swaps:                               Options: SAwuatpo*AcCanfonr MonBZK 10TV, Att, Def 3 10TV,
+
+                 MBZK [F] () LRP/24 [F] (IF) APGL                                                                        x12 M Speed 4StopIFCbt Top Stop Cbt Top
+                 LRP/32                               Light Rocket Pack                         -1 6 / 24 / oo
+                 [FF] (IF, AI, AE3, M , OOOOOO ) HG
+Hunter 55                                             Arms,            2/2/2/0  2/0/0/3             1 6 15               S L H C W 4 / 7 -1 0 1 1 0 -1
+                 [F] (T, AI, AE2 , OOO ) VB [F] (M)
+     Swaps:                                                                                                                          G 6 /12 -2 0 1
+                 PHYSICAL [] (M)              Hand Grenade                                      -1                       x15         0 T, AI, AE2
+
+                                 HG  Options: Swap *AC for MBZK 10TV,
+
+Hunter 45        LAC [F] (R) LRP/24 [F] (IF) APGL     VibArrombs,lade  2/2/2/0  2/0/0/3         0 1 6 15                                         M Speed Stop Cbt Top Stop Cbt Top
+
+                 [FF] (IF, AI, AE3,VMB, OOOOOO ) HG                                                                      S L HS+C2 W 4 / 7 0 -1 M0 1
+
+                 [F] (T, AI, AE2 , OOO ) VB [F] (M)                                                                                               G 6 /12 -2 0 1 1 0 -1
+                 PHYSICAL [] (M)
+
+Swaps:           APGL Options: Anti-Personnel                                                   -1 6 / 24 / --           x4          -1 IF, AI, AE3, M
+
+                                                      Grenade Launcer
+General Purpose Squad (Core) TV: 225 Options: Tankhunters
+                 PHYSICAL                             PHYSICAL AttAatct/kDef Det/Sens 0                                  Damage S+0    0M
+Name         TV     Weapons                                     Perks Aux /EW/Ld /Comm/AComm Actions Size Armor                                      Attack
+                                                                                                                                     Movement
+
+                 LAC [F] (R) LRP/24 [F] (IF) APGL [FF]                                                                                           M Speed Stop Cbt Top Stop Cbt Top
+                 (IF, AI, AE3, M , OOOOOO ) HG [F] (T,                                                                   S L H C W 4 / 7 -1 0 1 1 0 -1
+                 AI, AE2 , OOO ) VB [F] (M) PHYSICAL
+                 [] (M)                                                                                                                           G 6 /12 -2 0 1
+4 Headhunter (CGL) 45                                           Arms,           2/0/1/5
+            Swaps:
+                                                                       2/2/1/1                      1 6 15
+
+                                                      Options:
+
+Hunter                     LAC [F] (R) LRP/24 [F] (IF) APGL [FF]                                    1 6 15                                       M Speed Stop Cbt Top Stop Cbt Top
+             40 (IF, AI, AE3, M , OOOOOO ) HG [F] (T, Arms, 2/2/1/0 2/0/0/3                                              S L H C W 4 / 7 -1 0 1
+
+
+   Movement
+
+   Movement                                                         Blitz Movement Token/Dice Guide
+
+   Gears and other vehicles move using Movement Points (MPs).                Ground Mode at Combat Speed
+   The number of MPs available to a Gear is determined by its
+   current speed (Stationary, Combat Speed, or Top Speed) and                     can only move forward, and can make one free
+   its movement mode (Walker or Ground), and is listed on its                     turn of 60� for every 2" moved
+   card.
+                                                                             Ground Mode at Top Speed
+   Vehicles may change their speed and their movement mode
+   one per turn before moving. Speed may only be changed by                       can only move forward, and can make one free
+   one level up or down, so a vehicle must spend a turn at Combat                 turn of up to 60� for every 3" moved
+   Speed between Top Speed and Stationary. Vehicles at Top
+   Speed must spend at least their Combat Speed MP allowance                 Walker Mode at Combat Speed
+   or shift to Combat Speed. If a vehicle changes movement
+   modes, its MP limit for the turn is always equal to the models                 can move in any direction and can turn freely at
+   current speed.                                                                 no MP cost
+
+   Additionally, moving at Top Speed requires the model to use an            Walker Mode at Top Speed
+   action. (See Actions)
+                                                                                  move like Ground Vehicles at Combat Speed
+
+                                                                             Stationary Gears
+
+                                                                                  may move 1 inch in any direction (adjusting its
+                                                                                  position) and can turn freely.
+
+                                                                             Stationary Gears going Hull Down
+
+                                                                                  This is a tactic not covered in the Quickstart Rules.
+
+   Use the following terrain table to determine how many MPs
+   it costs for a Gear to move 1 inch in the given type of terrain
+   using its current movement type.
+
+   Terrain   Walker  Ground
+
+   Clear     1 MP     1 MP
+   Rough     2 MP     3 MP
+   Sand      3 MP     2 MP
+   Woods     3 MP     3 MP
+
+   Hills are divided into 1 inch high increments called elevation
+   levels. Moving up one level costs 2 MP. Moving downhill
+   costs 1 MP. This only pays for the cost of moving up the hill,
+   not into the terrain on it.
+
+   Vehicles also have a facing. Clearly designate one side of
+   the miniature's base as its front. Facing determines how the
+   vehicle can move and how it takes damage.
+
+5
+
+
+                                                                                               Actions & Attacking
+
+Actions & Attacking                                                Range  Modifier (all ranges measured in inches)    Effect
+                                                                          Target is up to end of Combat Optimal       0
+The main Action of your Gears will be taking is attacking          Cover  Target is up to the end of Sub Optimal      -1
+their enemies. Each Gear can attack once per round at                     Target is up to the end of Extreme          -2
+any point during its movement. Gears may not attack                       Target no Cover                             +1
+once they are Used, with the exception of Reaction                        Target has some Cover                       0
+Fire. A gear that spent its only action to move at                        Target is in Partial Cover                  -1
+Top Speed may also not attack.                                            Target is in Full Cover                     -2
+                                                                          Target is behind any Solid Cover            additional -1
+When attacking, the attacker rolls a number of dice equal to its          Scenario Effects, Perks or Flaws            Variable
+Attack Skill and the defender rolls a number of dice equal to its         Accuracy of Weapon                          Variable
+Defense Skil. If the attacker wins, the attack hits and will deal         Vehicle Attack Rating at Current Speed      On Datacard
+damage. If the defender wins, the attack misses. A number
+of modifiers can apply to the attacker's or defender's rolls, add                        Direct fire
+these to the final result before comparing the two rolls.
+                                                                   To fire directly at an opposing unit, your attacking Model must
+Weapon ARCS                                                        first achieve Combat Lock to the Target Model
+
+In order to attack a target, it must be inside the weapon's arc,   � Cover modifier  Determine Modifiers � ATTACK modifier
+which determines the direction it can fire in.                     � RANGE modifier                                  � Damage penalty
+                                                                   � ACC modifier
+FRONT ARC (F)
+is the front 180 degrees (3 faces) of the Gear's Hex base.                                         attack
+                                                                   The attacker applies modifiers to their roll
+FIXED FRONT (Ff)                                                   Defender applies modifiers to their roll (pg. 16)
+is the front center 90 degrees (middle front face).                Did the attacker roll exceed the defender roll?
+
+REAR (Rr)                                                                        No                          Yes
+is the back 180 degrees (3 faces) of the Gear's Hex base.          Unless your Model has       Proceed to calculate
+                                                                   additional actions, it may  Damage.
+FIXED REAR (FRr)                                                   only complete its movement
+is the back center 90 degrees (middle back face).                  before its activation is
+                                                                   concluded.
+
+Tactical Tip: Why can't I hit anything?
+
+In Heavy Gear, the key to success is generating the positive modifiers for your attack and to generate the most negatives on
+the defender. While dice do randomize your chances, managing the modifiers to your advantage by maneuvering and using
+your combat group leaders you will consistently give you hits and as a result more damage. As a defender make sure you
+deny your opponent the ability to generate modifiers.
+
+                                                   6
+
+
+   Attack Modifiers
+
+   Attack Modifiers                                                     Full Cover  Partial Cover
+
+   These modifiers apply to the attacker's roll.                        Some Cover  No Cover
+
+   Cover                                                                Attackers Movement Modifier & Weapon Accuracy
+
+   Cover is measured from a "Models-eye view" from the attacker.        Both are listed on the Model's card. Attackers Movement
+                                                                        Modifier depends on the Model's speed, while Weapon
+   If the Target is not blocked at all, it is considered to be an Open  Accuracy depends on the weapon chosen.
+   Target and the attacker gains a +1 to the attack roll.
+
+   If the target Model is up to half covered, but can still can be
+   seen easily, it is considered to have Some Cover, but there is
+   no Cover Modifier (+0).
+
+   If the Model is more than half hidden but you can see the
+   main body, it is considered to have Partial Cover. There is a -1
+   modifier to all attacks against the Target Model.
+
+   If the Target model is fully hidden, it is considered to have
+   Full Cover. There is a -2 to attack the Target Model. Note
+   that a Model with only a weapon or part of a limb showing is
+   considered fully hidden.
+
+   Range
+
+   Weapon in Heavy Gear have different range bands which affect
+   accuracy. All weapons have Combat Optimal (0 modifier) and
+   Sub-Optimal ranges (-1 Modifier), and some weapons have a
+   third range band called Extreme (-2 Modifier). Combat
+   Optimal and Sub-Optimal ranges have numbers in
+   their weapon brackets indicating the maximum
+   range in inches that the weapon can fire with
+   the associated modifier. If a weapon has the
+   Extreme range band the weapon will have
+   an infinity symbol indicated in the last
+   column. Weapons with Extreme range
+   bands can fire any distance on the
+   board.
+
+7
+
+
+                                                                                                        Indirect Fire
+
+indirect fire                                                                              Indirect FIRE
+
+Weapons with Indirect Fire can be launched over obstructions          A Model that achieves Active Lock receives a free action that allows
+to strike at an enemy without fear of retaliation. This requires      it to use Indirect Fire.
+a spotter, or forward observer. To act as a spotter, a friendly       Any Model may also use Indirect Fire if there is an available Forward
+Model must spend an action on forward observation to mark a           Observation from a friendly Model.
+specific enemy Model for friendly IF attacks for the remainder        Only weapons with the Indirect Fire trait [IF] may be fired indirectly.
+of the round (or until the target moves). The observer must be
+able to see the Model.                                                               Roll against Threshold of 4 [5+]
+                                                                      - Apply the movement modifiers to attacker.
+Once a Model is marked, any friendly Model acting at a later          - cover modifier from forward observation
+point in the round may perform Indirect Fire against it as their      - range modifier
+action. The attacking Model rolls a number of dice equal to           - damage modifier
+its Attack Skill versus a Threshold of 4, modified for Range,         - ACC modifiers of weapon
+Attack Modifier, Weapon Accuracy for the Model performing
+the IF Attack and Cover between the spotter and the target            Miss                              Hit
+point. A success means that it has struck the target point, a
+failure indicates a scatter. If the attack scatters, roll 1 dice and        Attack Deviation
+count clockwise in 60 degree increments from a line between           The Attack deviates 1D6"+the
+attacker and target point. The landing point is moved a number        Margin of Failure of the miss in
+of inches equal to the MoF in the indicated direction.                random direction determined
+                                                                      in 60� increments around the
+                        Deviation Chart                               intended target.
+
+                        Arrow indicates                                                           Area of Effect
+                       direction of attack                            Does the Attack possess the Area of Effect trait [AE]?
+Any target under the landing point must defend (as is Ranged
+Attacks) against the unmodified attack roll. Area Effect                             No                                Yes
+modifies this normally.                                               Target Model rolls Defense        Target Model rolls Defense
+                                                                      against the raw attack result.    against the raw attack result.
+
+                                                                                                   Blast Radius
+                                                                      Additional Models within the blast radius [The AE radius rating in
+                                                                      inches] rolls Defense against the raw attack result.
+
+                                                                                    miss                               Hit
+                                                                      Unless your Model has             Proceed to calculate Damage
+                                                                      additional actions, it may only
+                                                                      complete its movement before
+                                                                      its activation is concluded.
+
+Tactical Tip: Why would I use Indirect Fire??
+
+Indirect Fire (IF) is potent killer in the game. With many Indirect Fire weapons having high damage and a excellent coverage
+area, the biggest initial drawback many players see is that the raw die roll result is what the defender rolls against. A raw die
+roll might not seem particularly great and your chances seem lower to actually hit, but Indirect Fire has two key modifiers
+that are typically applied against the defender. First Indirect Fire always counts as an attack from above which gives the
+defender a -1 modifier. Next, make sure the model firing is behind cover and your target cannot achieve Lock to your model.
+Any model unable to detect its attacker receives a -1 penalty to their defense rolls. Combine this with coordinated attack (-1
+penalty) and crossfire (-1 penalty), a defender or if your lucky a group of defenders could be defending with huge penalties.
+
+                                                   8
+
+
+   Rate of Fire & Traits
+
+   Rate of Fire (ROF) Attacks                                          The Attacking Model makes a single Attack roll, but applies
+                                                                       Cover modifiers to each Target Model individually. Use
+   Before resolving an attack, the Attacking model may choose          the Cover modifier from the Attacking Model to a specific
+   to use RoF if the weapon used has the RoF trait. If you do, you     Defending Model (not from the Target Point to the Defending
+   must specify how much RoF will be used, from nothing, up to         Model).
+   the RoF rating of the weapon.
+                                                                       If a Spray Attack is made during an Indirect Attack, the Spray
+   If RoF 1 or more is used, the Attack generates a Spray, a Burst,    affects all Models within the radius of effect, even if there is
+   or a combination of the two.                                        Solid Cover between them and the Target Point, or the Attacker
+                                                                       does not have Lock to the Model. In the case of a weapon
+   If any RoF is used for Spray, the Attack may target any point on    having both RoF and the AE or Blast Traits, RoF used for Spray
+   the board within Sub-Optimal Range or less that the Attacking       simply adds to the relevant Trait.
+   Model has a Lock to. The Spray Attack affects any Models
+   within a radius equal to the RoF used from the Target Point; a      If any RoF is used for Burst Fire, each point of RoF adds one
+   LAC using RoF 2 would generate a Spray with a 2" radius from        point to the Damage [DM] of the weapon.
+   the Target Point. Spray Attacks cannot "bend" around cover;
+   Models that have Full, Solid Cover between themselves and the
+   Target Point are not effected by the Spray Attack. Defending
+   Models that the Attacking Model does not have a Lock to are
+   similarly unaffected by the Spray Attack. The Attacking Model
+   is never affected by a Spray Attack.
+
+   hand grenades                                                       the two ranges of grenades:
+
+   Hand Grenades use the IF rules, but do not require a spotter.       COMBAT OPTIMAL (Short):
+   They can be thrown at any target the throwing Model can see.        (+0 modifier) = Attacker's Size in inches
+   Treat the Model as its own spotter for the purpose of modifiers.    SUB-OPTIMAL (Medium):
+                                                                       (-1 modifier) = Size x 2
+
+   Crossfire
+
+   A Target Model that is subjected to multiple ranged Attacks may
+   experience Crossfire, and suffer a -1 penalty to its Defense roll.
+   Attacking Models (beyond the first) that make ranged Attacks
+   along a line that is more than 90 degrees distant from prior
+   Attacks generate the Crossfire penalty. Only ranged Attacks
+   made from within Sub Optimal range or less count towards
+   Crossfire.
+
+   Indirect Fire and Thrown weapons count toward Crossfire,
+   while Melee Attacks and Placed weapons do not. A weapon
+   whose DM is less than one-third the Target's Armor does not
+   count toward Crossfire.
+
+   If a Target Model moved between Attacks, use the current            A + B cannot get Crossfire
+   positions of the Attacking Models to determine if Crossfire         B + C cannot get Crossfire
+   applies. Thus, a Command Point may allow a Targeted Model           A + C can get Crossfire
+   to escape Crossfire if it moves a sufficient amount.
+
+9
+
+
+damage                                                                               Damage
+
+When an attack strikes a target, that target may take             Damage Counters are included on the Counter Sheet on
+damage. Multiply the attack's MoS by the Damage                   page 24. Counters are placed by the model to represent
+Multiplier (DM) of the weapon used. The result is the             damage level.
+attack's damage. Compare the damage to the target's
+Armor, and use the following table to determine the effects.
+
+Damage vs. Armor        Effect
+
+Dam < Armor             No effect
+Dam > or = Armor        1 boxes of damage
+Dam > or = 2x Armor     2 boxes of damage
+Dam > or = 3x Armor     3 boxes of damage
+Dam > or = 4x Armor     4 boxes of damage
+Exceeds Overkill Value  Unit is destroyed
+
+Cross off the appropriate number of boxes from the target's
+damage track. If the target is overkilled, it is instantly and
+explosively destroyed and removed from the table. Otherwise,
+the effects of the damage depend on the last box crossed off.
+
+ARMOR ##                SIZE #
+
+DAMAGE                  HC
+
+          SL
+
+                          Sturdy
+                            Light
+                           Heavy
+
+                         Critical
+
+Sturdy: No additional effects.
+Light: No effect in these Quickstart rules.
+Heavy: The target has a -1 penalty to all rolls, and cannot
+
+           travel at Top Speed.
+Critical: The target has a -2 penalty to all rolls, and cannot
+
+           travel at Top Speed.
+
+If the Gear takes any damage beyond its Critical box, it is
+destroyed. Tip it over and treat it as Rough Terrain.
+
+defense Modifiers                                                 Example:
+
+These modifiers apply to the defender's roll.                     Joes gear has hit an enemy hunter with a LAC for
+                                                                  an MoS of 3. The LAC has a DM of X8, so joes gear
+Defender's Movement Modifier                                      does 24 points of damage. Against a hunter's 15
+                                                                  points of armor, that's enough to do one box of
+These are listed on the Model's card, and vary based on           damage.
+movement mode and speed.
+                                                                  If Joes Gear had been very lucky on his roll, he might
+Angle of Attack                                                   have managed an MoS of 6 instead of 3. This would've
+                                                                  done 48 points of damage, instantly destroying the
+-1 against attacks from attackers in the Rear arc. (Back half of  enemy Hunter!
+the miniature).
+
+Crossfire
+
+-1 against Crossfire attacks (see page 12).
+
+                                                                                                                          10
+
+
+Other Actions
+
+other actions
+
+The following Actions show a limited number of the many options available in the full rules. Many of these require the Models to
+have saved an Action
+
+Reaction Fire                                                                Tactical Tip: Should I react or not?
+
+If a Model has saved its Action, it may respond to any currently             Reaction Fire is a very tempting option and has it's role
+Moving Model by spending the Action to make a Ranged                         in the game, but it might not always be the best use of
+Attack. A Model may be acted against at most once per inch                   your model's action. As Reaction Fire does not benefit or
+Moved on the Table or per Action performed. For an inactive                  add to crossfire and coordinated attacks, you will have
+Model to do so, the inactive Model must declare it will spend                to decide if reacting against a unit is worth it. Remember
+an Action to React. The Reaction Fire occurs after the next                  modifier generation is key to success.
+inch of Movement (when movement ends if the Model keeps
+moving but stops at less than a full inch) or the next Action
+performed by the Active Model.
+
+STAND BY FOR COORDINATES                                                     Tactical Tip: Stand By? Why should I?
+
+A Model may choose to wait for a Forward Observation of a                    Activating your fire support combat groups and putting
+Target later in the Round before firing. During its Activation, a            them on stand by is a crucial step in order to make the
+Model may spend an Action on any weapon with the Indirect                    best use of your forward observers. By placing your
+Fire [IF] Trait to generate a Stand-by token for that weapon.                heavy hitting indirect fire units on stand by allows you to
+Only a single Action may spent per weapon, and that weapon                   instantly react and fire to a Forward Observation. If the
+may not be used for an Attack during the Model's Activation.                 model was not placed on Stand By, it would have to wait
+When a friendly Model succeeds with a Forward Observation,                   till its activation in order to fire at the forward observed
+Models may spend Stand-by tokens to immediately make                         model by which time your opponent may have moved the
+an Indirect Fire or Thrown Attack on the Target Model of the                 model away denying you the ability to fire at his models!
+Forward Observation. The total number of Stand-by tokens
+spent to fire on any Forward Observed Target may not exceed
+the Forward Observer's Electronic Warfare Skill rating. Stand-
+by tokens are removed during the Miscellaneous Phase of the
+Round.
+
+WE'RE IN TROUBLE
+
+During its Activation, after declaring Movement Speed and
+Mode, a Model may spend Actions to offset any negative
+Defense modifier. Each Action spent will decrease the penalty
+by one, but may not raise the Defense modifier above zero. Note
+the new Defense modifier. The new Defense modifier applies
+until the Model is Activated again, or changes Movement
+Speed or Mode.
+
+   Command Actions
+
+     Coordinated Attack
+
+          A Combat Group Leader may spend an Action to nominate a
+          Target Model for its Combat Group to concentrate fire against.
+          The Combat Group Leader must have Lock to the Target Model.
+          All Models in the Combat Group benefit from this effect. The
+          Target Model will suffer -1 Defense to any Defense roll caused
+          by this Combat Group. Only one Model may be nominated by
+          the Combat Group Leader per Round and if the Leader has
+          multiple Actions, it may benefit from the Special Action as well.
+
+11
+
+
+                                                                   Perks & Flaws
+
+perks and flaws                                                    other weapons and traits
+
+Many Models have special qualities or equipment. These are         There are other weapons, like Melee weapons (such as Vibro
+their Perks and Flaws. Examples include...                         Blades) as well as other traits and ratings on weapons, like
+                                                                   Anti-Infantry (AI) that are not used in the Quickstart rules.
+Autopilot
+                                                                   area effect Area Effect weapons attack using a large blast that covers a
+The Model has a more sophisticated autopilot, capable of
+basic piloting even under combat conditions. It may turn on        wide area. The AE weapon has a listed rating, which is the
+its Autopilot at the start of the round. It only rolls 1 dice for  radius of the area effect in inches. Every target, friendly and
+defense that turn, but may make a second attack.                   enemy, within the area effect must defend against the attack
+                                                                   and take damage if hit. The attack always comes from the
+Reinforced Arc                                                     direction of the attacking Model.
+
+The Model has one arc that is Reinforced. Add the value of this
+Perk to the Armor of the vehicle against attacks made from
+that Arc.
+
+Weak Facing
+
+One of the Model's facing has inadequate protection, camera
+coverage or is otherwise poorly defended. Add 2 to the MoS
+of any successful attack (including MoF 0) coming from that
+facing.
+
+Sniper [Snp]
+
+Weapons with this Trait are more accurate over long ranges.
+This weapon has a +0 penalty at Sub-optimal range and a -1
+penalty at Extreme range.
+
+Sensor Boom
+
+The Model may choose any point up to one inch away from
+its base (or body, if there is no base) when determining Lock
+or Cover of a Target Model. Models with multiple actions may
+choose different points for each instance of determining Lock
+or Cover on a Target Model. If the Model is completely behind
+Cover, it may only make Indirect Fire Attacks while using the
+Sensor Boom Trait.
+
+Indirect Fire
+
+Indirect Fire allows the weapon to be fired indirectly.
+
+                                                                                                                                             12
+
+
+    HEAVY GEAR BLITZ SAMPLE PLAY ARMIES
+
+    Introduction:                                                        Army Commander:
+
+    In this section of the quickstart rules, two sets of armies have     Each army has an Army Commander (AC). Army Commanders
+    been presented for use. The first set are two simple General         represent the force's leadership and are typically not going to
+    Purpose Squad armies for learning the basic mechanics of the         be frontline models. When appointing an Army Commander
+    game. These five man squads represent a single combat group          be sure to choose a model with good defense modifiers. As
+    in the game and are an excellent way to learn the rules as all five  the Army Commander should generally performing command
+    models have similar attributes with the exception of weapons         related functions, weapon upgrades are generally not found
+    and skills. The second set of armies included showcase larger        on Army Commanders or Combat Group Leaders. Command
+    forces of a typical gaming level (750TV). Each army contains         models are best utilized for their ability to issue Command
+    three combat groups: one strike, one general purpose, and            Points and for their Leadership bonus in determining initiative
+    one strider. The variety of combat groups and models in the          order in the case of the Army Commander. These options are
+    second set of armies offers a more robust playing experience         found in the full version of the game.
+    by showcasing the different types of units and their role on the
+    battlefield.
+
+                                                                         Tactical Tip: Taking it slow...
+
+                                                                         With so many options and getting started with the rules,
+                                                                         the game can seem overwhelming. Take it easy and start
+                                                                         with one combat group to learn the basics. If you feel
+                                                                         comfortable with the basics add the Strike Squad or
+                                                                         the Strider Squad to see how combat groups activate
+                                                                         and interact. Finally add the last combat group and
+                                                                         brawl it out! While the quickstart rules gives you a firm
+                                                                         foundation, for the full experience check out the Heavy
+                                                                         Gear Core Rulebook.
+
+13
+
+
+                                                                      HEAVY GEAR BLITZ SAMPLE PLAY ARMIES
+
+Combat Groups:                                                        Strike Squad:
+
+Combat Groups are units that are activated as a group, though         Strike Squads are composed of the best pilots and Gears. As
+in some cases Combat Groups may only be a single model                they have the best equipment on the board and are generally
+such as the strider combat group bellow. A combat group will          the most skilled combat groups, they are expected to be the
+always have a Combat Group Leader (CGL), which is able to             highest performing models in the game. Both Northern and
+issue distinct actions reserved for them such as coordinated          Southern Strike Squads contain a mixture of Trooper and Elite
+attack and command points. Command Points are not used                models. In the North, the Combat Group Leader and two other
+in the quickstart rules, but offer players an additional layer        models are Jaguars (Elites) and the two remaining models are
+of tactical flexibility. Combat Group models do not follow            in Hunters (Troopers). The Southern Strike Cadre is composed
+any unit cohesion rules and can be separated by any amount            of three Black Mambas (Elite) and two Jagers (Troopers).
+of distance though they do benefit from certain modifier              Both squads have impressive fire power attached to their
+generating actions such as coordinated fire and crossfire, if         units. Use your Trooper models to help generate crossfire and
+they remain within a certain distance.                                coordinated modifiers against targets for the two Elite modesl
+                                                                      with upgraded weaponry to finish off. Be careful to not expose
+General Purpose Squad:                                                your elite models unnecessarily. While they have good defense
+                                                                      bonuses, a concerted effort by trooper models can take out
+General Purpose (GP) Squads/Cadres are Combat Groups                  these high value models using crossfire and coordinated
+largely composed of standard trooper Gears. General Purpose           attack. Move using cover to reach your targets.
+Squads work well for screening (i.e. providing cover) for more
+expensive models, seizing objectives, and slowing down                Strider Squads:
+opponents. General Purpose Gears can also act as Forward
+Observers for heavy hitting indirect fire units. In addition to       Strider Squads can number anywhere from one to three models.
+all of the above, a combat group of GP's can effectively target       Striders bridge the gap between Gears and tanks in fire power.
+and generate enough bonuses to take down high value targets           The larger cousin to the Gear has multiple actions due to
+with their special weapons equipped Gears. In the General             having multiple crew members, and these actions can be used
+Purpose Squads presented here, each squad has a mixture               to bolster defense or to fire one of its many powerful weapons.
+of autocannons and one heavy weapon. For the North, one               Striders generally carry high damage weapons similar to tanks,
+Hunter is equipped with a powerful Snub Cannon (SC). The              but lack the armor of main battle tanks. In dense jungle or rock
+Snub Cannon's purpose is to destroy heavily armored tanks,            strewn boards, Striders have the advantage of walking through
+but the size of the weapon limits the ammunition available to         these obstacles. In the Northern Strider Squad, the Mammoth
+the unit. The Snub Cannon in the Northern Combat Group also           provides an impressive array of weapons including a Snub
+has the Dedicated Tankhunter Upgrade which increases the              Cannon (SC) and a bay of highly accurate anti-tank missiles
+SC Accuracy from -1 to 0 and it receives the Sniper Upgrade.          (ATM). Even though the Mammoth boasts an impressive 25
+For the South, the heavy weapon is the Light Bazooka (LBZK).          points of armor (27 from the front arc), it should be kept in as
+As an anti-Gear weapon, the Light Bazooka is a potent                 much cover as possible as it lacks the higher mobility of the
+weapon against light to medium armored units. The Light               Gears. In the event of an enemy model closing into to attack,
+Bazooka trades damage potential for the ability to carry more         the Mammoth fire its Anti-Tank Missiles or Snub Cannon to
+ammunition. To effectively use either weapon, use your other          vaporize his opponents. The South has the Naga in its Strider
+                                                                      Cadre. This impressive Strider houses two bays of Anti-Tank
+                             squad mates to generate penalties on     Weapons and it has greater mobility than the Mammoth. The
+                               a target and finish it with the heavy  Naga should use its mobility to keep out of reach of the enemy.
+                                     weapon by firing it from an      In addition to it's mobility the Naga also has Sensor Booms
+                                       optimal position (i.e. target  allowing it to Forward Observe around cover.
+                                       in the open and caught in a
+                                       crossfire).
+
+                                                                                                                                        14
+
+
+    SAMPLE NORTHERN GUARD ARMY
+
+    Roster                           PL TV                                                Faction                        Field Guide                                         SPs     Base CPs
+
+    New Roster                       4                750                                 North                          Northern Guard                                      5       4
+
+    Strike Squad (Elite) [Army Command Group] TV: 345
+
+    Name    TV                       Weapons                                              Perks Aux Att/Def Det/Sens /EW/Ld /Comm/AComm Actions Size Armor           Damage          Movement   Attack
+
+01  Jaguar                           MAC [F] (R) LRP/32 [F] (IF) APGL                     Airdroppable,         3/3/2/2       3/0/+1/4  1 6 16                                              M Speed Stop Cbt Top Stop Cbt Top
+02  (CGL) 85                         [FF] (IF, AI, AE3, M , OOOOOO ) HG                        Arms,                                                                      L H C W 5/9 0 1 2 2 1 0
+03  (AC)                             [F] (T, AI, AE2 , OOO ) VB [F] (M)
+04                                   PHYSICAL [] (M)                                                                                                                                        G 7 /13 -1 1 2
+05       Swaps:
+                                                      Options: Att, Def 3 10TV,
+
+    Jaguar 75                        AGM [FF] (IF, G , OOOOOO ) MAC                       Airdroppable,         2/2/2/0       3/0/+1/4  1 6 16                                              M Speed Stop Cbt Top Stop Cbt Top
+                                     [F] (R) APGL [FF] (IF, AI, AE3, M ,                       Arms,                                                                      L H C W 5/9 0 1 2 2 1 0
+         Swaps:                      OOOOOO ) HG [F] (T, AI, AE2 , OOO
+                                     ) VB [F] (M) PHYSICAL [] (M)                                                                                                                           G 7 /13 -1 1 2
+
+                                                      Options: Drop LRP for AGM 10TV,
+
+    Jaguar 85                        MBZK [F] () LRP/32 [F] (IF) APGL                     Airdroppable,         3/3/2/0       3/0/+1/4  1 6 16                                              M Speed Stop Cbt Top Stop Cbt Top
+                                     [FF] (IF, AI, AE3, M , OOOOOO ) HG                        Arms,                                                                      L H C W 5/9 0 1 2 2 1 0
+         Swaps:                      [F] (T, AI, AE2 , OOO ) VB [F] (M)
+                                     PHYSICAL [] (M)                                                                                                                                        G 7 /13 -1 1 2
+
+                                                      Options: Swap *AC for MBZK 10TV, Att, Def 3 10TV,
+
+    Hunter 55                        MBZK [F] () LRP/24 [F] (IF) APGL                     Arms,                 2/2/2/0       2/0/0/3   1 6 15                                               M Speed Stop Cbt Top Stop Cbt Top
+                                     [FF] (IF, AI, AE3, M , OOOOOO ) HG                                                                                              S L H C W 4 / 7 -1 0 1 1 0 -1
+         Swaps:                      [F] (T, AI, AE2 , OOO ) VB [F] (M)
+                                     PHYSICAL [] (M)                                                                                                                                          G 6 /12 -2 0 1
+
+                                                      Options: Swap *AC for MBZK 10TV,
+
+    Hunter 45                        LAC [F] (R) LRP/24 [F] (IF) APGL                     Arms,                 2/2/2/0       2/0/0/3   1 6 15                                               M Speed Stop Cbt Top Stop Cbt Top
+                                     [FF] (IF, AI, AE3, M , OOOOOO ) HG                                                                                              S L H C W 4 / 7 -1 0 1 1 0 -1
+         Swaps:                      [F] (T, AI, AE2 , OOO ) VB [F] (M)
+                                     PHYSICAL [] (M)                                                                                                                                          G 6 /12 -2 0 1
+
+                                                                                Options:
+
+    General Purpose Squad (Core) TV: 225 Options: Tankhunters
+
+    Name            TV                                Weapons                             Perks Aux Att/Def /EW/Ld Det/Sens /Comm/AComm Actions Size Armor           Damage          Movement   Attack
+
+06 Headhunter (CGL) 45               LAC [F] (R) LRP/24 [F] (IF) APGL [FF]                       Arms,          2/2/1/1       2/0/1/5   1 6 15                                               M Speed Stop Cbt Top Stop Cbt Top
+                                     (IF, AI, AE3, M , OOOOOO ) HG [F] (T,                                                                                           S L H C W 4 / 7 -1 0 1 1 0 -1
+                             Swaps:  AI, AE2 , OOO ) VB [F] (M) PHYSICAL
+                                     [] (M)                                                                                                                                                   G 6 /12 -2 0 1
+
+                                                                    Options:
+
+07 Hunter           40               LAC [F] (R) LRP/24 [F] (IF) APGL [FF]                       Arms,          2/2/1/0       2/0/0/3   1 6 15                                               M Speed Stop Cbt Top Stop Cbt Top
+                                     (IF, AI, AE3, M , OOOOOO ) HG [F] (T,                                                                                           S L H C W 4 / 7 -1 0 1 1 0 -1
+                                     AI, AE2 , OOO ) VB [F] (M) PHYSICAL
+                                     [] (M)                                                                                                                                                   G 6 /12 -2 0 1
+
+            Swaps:                                                  Options:
+
+08 Hunter           40               LAC [F] (R) LRP/24 [F] (IF) APGL [FF]                       Arms,          2/2/1/0       2/0/0/3   1 6 15                                               M Speed Stop Cbt Top Stop Cbt Top
+                                     (IF, AI, AE3, M , OOOOOO ) HG [F] (T,                                                                                           S L H C W 4 / 7 -1 0 1 1 0 -1
+                                     AI, AE2 , OOO ) VB [F] (M) PHYSICAL
+                                     [] (M)                                                                                                                                                   G 6 /12 -2 0 1
+
+            Swaps:                                                  Options:
+
+09 Hunter           55               SC [F] (SNP, Acc=0 , OOO ) APGL [FF]                        Arms,          2/2/1/0       2/0/0/3   1 6 15                                               M Speed Stop Cbt Top Stop Cbt Top
+                                     (IF, AI, AE3, M , OOOOOO ) HG [F] (T,                                                                                           S L H C W 4 / 7 -1 0 1 1 0 -1
+                                     AI, AE2 , OOO ) VB [F] (M) PHYSICAL
+                                     [] (M)                                                                                                                                                   G 6 /12 -2 0 1
+
+            Swaps:                                                  Options: Swap *AC and LRP for SC 5TV, Tankhunter SC Upgrade (3) 10TV,
+
+10  Hunter          45               MAC [F] (R) LRP/24 [F] (IF) APGL [FF]                       Arms,          2/2/1/0       2/0/0/3   1 6 15                                               M Speed Stop Cbt Top Stop Cbt Top
+                                     (IF, AI, AE3, M , OOOOOO ) HG [F] (T,                                                                                           S L H C W 4 / 7 -1 0 1 1 0 -1
+                                     AI, AE2 , OOO ) VB [F] (M) PHYSICAL
+                                     [] (M)                                                                                                                                                   G 6 /12 -2 0 1
+
+            Swaps:                                                  Options: Swap LAC for MAC 5TV,
+
+    Strider Squad (Specialist) TV: 180
+
+    Name         TV                  Weapons                                              Perks          Aux Att/Def Det/Sens /EW/Ld /Comm/AComm Actions Size Armor  Damage          Movement   Attack
+
+11  Mammoth (CGL) 180                MAC [F] () ATM [F] (IF, G , OOOO OOOO ) SC [F] () LMG Arms, Reinforced TD                3/+1/0/4                                                          M Speed Stop Cbt Top Stop Cbt Top
+                                                                          Armor (f 2), (1), 2/3/2/2                                     2 9 25 S S L H C W 3 / 5 -3 -2 -1 1 0 -1
+                                     [FF] (AI, M) LMG [FF] (AI, M)  Backup Sensors,
+                                                                                                                                                                                                         /
+                                     PHYSICAL [] (M)
+
+         Swaps:                                       Options:
+
+    Weapon list                      NAME                                                                                ACC            RANGE                        DAM        ROF     TRAITS
+                                     Anti-Gear Missile                                                                   +1             18 / 72 / oo                 x15        0       IF, G
+    CODE
+
+    AGM
+
+    APGL                             Anti-Personnel Grenade Launcer                                                      -1             6 / 24 / --                  x4         0       IF, AI, AE3, M
+
+    ATM                              Anti-Tank Missile                                                                   +1             18 / 72 / oo                 x25        0       IF, G
+
+15 SEE WEAPONS LIST FOR WEAPON RECOGNITION AND GAME STATS
+
+
+                                             SAMPLE Southern Army [MEKONG DOMINION PEACEKEEPERS]
+
+Roster                                                 PL TV Faction Field Guide                                                                                                    SPs Base CPs
+
+Mekong Quickstart Army                                 3 750 South Mekong Dominion Peacekeepers                                                                                     44
+
+Strike Cadre (Elite) [Army Command Group] TV: 350 Options: Add J�ger
+
+Name         TV                              Weapons                            Pe rks            Aux Att/Def Det/Sens /EW/Ld /Comm/AComm Actions Size Armor                Damage  M ov e me nt  Attack
+
+Black                            MAC [F] (R) LRP/32 [F] (IF)                    Airdroppable, Arms, Autopilot,            3/3/2/2  3/+1/+1/4  1  6 17                                         M Speed Stop Cbt Top Stop Cbt Top         01
+Mamba (CGL) 90                   APGL [FF] (IF, AI, AE3, M ,                    Att, Def 3 10TV,                                                                            L H C W 5/9 0 1 2 2 1 0                                     02
+(AC)                             OOOOOO ) APGL [FRr] (IF, AI,                                                                                                                                                                           03
+                                 AE3, M , OOOOOO ) HG [F] (T,                                                                                                                                  G 7 /14 -1 1 2                           04
+     Swaps:                      AI, AE2 , OOO ) VB [F] (M)                                                                                                                                                                             05
+                                 PHYSICAL [] (M)
+                                                                                                                                                                                                                                        06
+                                                                      Options:                                                                                                                                                          07
+                                                                                                                                                                                                                                        08
+Black Mamba 70                   MAC [F] (R) LRP/32 [F] (IF)                    Airdroppable,     Autopilot,              2/2/2/0  3/+1/+1/4  1  6 17                                         M Speed Stop Cbt Top Stop Cbt Top         09
+                                 APGL [FF] (IF, AI, AE3, M ,                         Arms,                                                                                  L H C W 5/9 0 1 2 2 1 0                                     10
+     Swaps:                      OOOOOO ) APGL [FRr] (IF, AI,
+                                 AE3, M , OOOOOO ) HG [F] (T,                                                                                                                                  G 7 /14 -1 1 2                           11
+                                 AI, AE2 , OOO ) VB [F] (M)
+                                 PHYSICAL [] (M)
+
+                                                                      Options:
+
+Black Mamba 90                   VLRP/32 [F] (IF) HGL [F] (IF,                  Airdroppable, Arms, Autopilot,            3/3/2/0  3/+1/+1/4  1  6 17                                         M Speed Stop Cbt Top Stop Cbt Top
+                                 AE2) APGL [FF] (IF, AI, AE3, M ,                                                                                                           L H C W 5/9 0 1 2 2 1 0
+                                 OOOOOO ) APGL [FRr] (IF, AI,
+                                 AE3, M , OOOOOO ) HG [F] (T,                                                                                                                                  G 7 /14 -1 1 2
+                                 AI, AE2 , OOO ) VB [F] (M)
+                                 PHYSICAL [] (M)
+
+Swaps: J�ger->Black Mamba 25 TV                        Options: Swap MAC for HGL 15TV, Swap LRP for VLRP/32 -5TV, Att, Def 3 10TV,
+
+J�ger50                          LBZK [F] () LRP/24 [F] (IF)                         Arms,                                2/2/2/0  2/0/0/3    1  6 15                                                M Speed Stop Cbt Top Stop Cbt Top
+                                 APGL [FF] (IF, AI, AE3, M ,                    Swap *AC for LBZK 5TV,                                                                      S L H C W 4 / 7 -1 0 1 1 0 -1
+     Swaps:                      OOOOOO ) HG [F] (T, AI, AE2 ,
+                                 OOO ) VB [F] (M) PHYSICAL []                                                                                                                                        G 6 /12 -2 0 1
+                                 (M)
+
+                                                                      Options:
+
+J�ger50                          LBZK [F] () LRP/24 [F] (IF)                         Arms,                                2/2/2/0  2/0/0/3    1  6 15                                                M Speed Stop Cbt Top Stop Cbt Top
+                                 APGL [FF] (IF, AI, AE3, M ,                    Swap *AC for LBZK 5TV,                                                                      S L H C W 4 / 7 -1 0 1 1 0 -1
+     Swaps:                      OOOOOO ) HG [F] (T, AI, AE2 ,
+                                 OOO ) VB [F] (M) PHYSICAL []                                                                                                                                        G 6 /12 -2 0 1
+                                 (M)
+
+                                                                      Options:
+
+General Purpose Cadre (Auxiliary) TV: 220 Options: Add J�ger
+
+Name               TV                                 Weapons                                     Perks Aux Att/Def Det/Sens /EW/Ld /Comm/AComm Actions Size Armor          Damage  M ov e me nt  Attack
+
+Command J�ger (CGL) 45                       LAC [F] (R) LRP/24 [F] (IF) APGL                     Arms,                   2/2/1/1  2/0/+1/4   1  6 15                                                M Speed Stop Cbt Top Stop Cbt Top
+                                             [FF] (IF, AI, AE3, M , OOOOOO ) HG                                                                                             S L H C W 4 / 7 -1 0 1 1 0 -1
+           Swaps: J�ger->Command J�ger 5 TV  [F] (T, AI, AE2 , OOO ) VB [F] (M)
+                                             PHYSICAL [] (M)                                                                                                                                         G 6 /12 -2 0 1
+
+                                                                                        Options:
+
+J�ger40                                      LAC [F] (R) LRP/24 [F] (IF) APGL                                             2/2/1/0  2/0/0/3    1  6 15                                                M Speed Stop Cbt Top Stop Cbt Top
+                                             [FF] (IF, AI, AE3, M , OOOOOO ) HG [F] (T, AI, AE2 , OOO ) VB [F] (M) Arms,                                                    S L H C W 4 / 7 -1 0 1 1 0 -1
+           Swaps:                            PHYSICAL [] (M)
+                                                                                                                                                                                                     G 6 /12 -2 0 1
+                                                                                        Options:                                                                                                     M Speed Stop Cbt Top Stop Cbt Top
+                                                                                                                                                                            S L H C W 4 / 7 -1 0 1 1 0 -1
+J�ger40                                      LAC [F] (R) LRP/24 [F] (IF) APGL                                             2/2/1/0  2/0/0/3    1  6 15                                                G 6 /12 -2 0 1
+                                             [FF] (IF, AI, AE3, M , OOOOOO ) HG [F] (T, AI, AE2 , OOO ) VB [F] (M) Arms,                                                                             M Speed Stop Cbt Top Stop Cbt Top
+           Swaps:                            PHYSICAL [] (M)                                                                                                                S L H C W 4 / 7 -1 0 1 1 0 -1
+                                                                                                                                                                                                     G 6 /12 -2 0 1
+                                                                                        Options:                                                                                                     M Speed Stop Cbt Top Stop Cbt Top
+                                                                                                                                                                            S L H C W 4 / 7 -1 0 1 1 0 -1
+J�ger45                                      LBZK [] () LRP/24 [F] (IF) APGL                                              2/2/1/0  2/0/0/3    1  6 15                                                G 6 /12 -2 0 1
+                                             [FF] (IF, AI, AE3, M , OOOOOO ) HG [F] (T, AI, AE2 , OOO ) VB [F] (M) Arms,
+           Swaps:                            PHYSICAL [] (M)
+
+                                                                                Options: Swap *AC for LBZK 5TV,
+
+J�ger50                                      LGL [F] (IF, AE2) LAC [F] (R)                        Arms,                   2/2/1/0  2/0/0/3    1  6 15
+                                             LRP/24 [F] (IF) APGL [FF] (IF, AI,
+           Swaps:                            AE3, M , OOOOOO ) HG [F] (T, AI,
+                                             AE2 , OOO ) VB [F] (M) PHYSICAL
+                                             [] (M)
+
+                                                                                Options: Swap *AC for Paratrooper rifle 10TV,
+
+Strider Cadre (Specialist) TV: 180
+
+Name TV                                      We apons                           Perks Aux Att/Def /EW/Ld                           Det/Sens /Comm/AComm Actions Size Armor  Damage  M ov e me nt  Attack
+
+Naga (CGL) 180         MAC [F] () ATM [F] (IF, G , OOOO ) ATM [F] (IF, G , OOOO ) PHYSICAL [] Sensor TD 2/3/2/2                    4/0/0/3    2  8 23                                                M Speed Stop Cbt Top Stop Cbt Top
+                       (M) Boom, (1),                                                                                                                                       S L H C W 4 / 7 -3 -2 -1 1 0 -1
+
+                                                                                                                                                                                                     G 6 /12 -4 -2 -1
+
+Swaps:                                                 Options:
+
+16 SEE WEAPONS LIST FOR WEAPON RECOGNITION AND GAME STATS
+
+
+WEAPONS LIST
+
+Sample Northern Guard Army Weapons List
+
+NORTHERN WEAPONS CODE   NAME                    ACC        RANGE         DAM    ROF TRAITS
+                                                                            x8     2
+              LAC       Light Autocannon        0 12 / 48 / oo
+
+              MAC       Medium                  0 18 / 72 / oo           x10    1
+              MBZK      Autocannon
+                                                0 12 / 48 / oo           x20    0
+                        Medium Bazooka
+
+              SC        Snub Cannon             -1 6 / 24 / oo           x28    0
+                SC      SC for (TankHunter)     0 6 / 24 / oo
+                        Light Rocket Pack       -1 6 / 24 / oo           x28    0 SNP
+              L*RP/24
+                        Light Rocket Pack       -1 6 / 24 / oo           x12    3 IF
+              LRP/32
+                                                                         x12    4 IF
+
+              AGM       Anti-Gear Missile       +1 18 / 72 / oo          x15    0 IF, G
+
+              ATM       Anti-Tank Missile       +1 18 / 72 / oo          x25    0 IF, G
+
+              LMG       Light Machine Gun       0 6 / 24 / --            x3     4 AI, M
+
+              HG        Hand Grenade            -1                       x15    0 T, AI, AE2
+
+              VB        Vibroblade              0                        S+2    0M
+
+              APGL      Anti-Personnel          -1 6 / 24 / --           x4     -1 IF, AI, AE3, M
+                        Grenade Launcer
+
+              PHYSICAL  PHYSICAL Attack         0                        S+0    0M
+
+*Tankhunter Option: SC accuracy to 0, add Sniper Trait. +0 penalty at optional & sub - optional range and a -1 penalty at extreme range
+
+Sample SOUTHERN Mekong Dominion Peacekeepers Weapons List
+
+SOUTHERN WEAPONS CODE   NAME                    ACC          RANGE       DAM    ROF TRAITS
+                                                           12 / 48 / oo     x8     2
+              LAC       Light Autocannon        0
+
+              LAC       Light Autocannon        0 12/ 48 / oo            x8     2
+              LGL                               -1 6 / 24 / oo
+              MAC       Light Grenade Launcher  0 18 / 72 / oo           x15    2 IF, AE2
+                        Medium
+              LBZK      Autocannon              0 12 / 48 / oo           x10    1
+                        Light Bazooka
+                                                                         x15    0
+
+              HGL       Heavy Grenade           -1 12 / 48 / oo          x20    1 IF, AE2
+              LRP/24    Launcher
+                                                -1 6 / 24 / oo           x12    3 IF
+                        Light Rocket Pack
+
+              LRP/32    Light Rocket Pack       -1 6 / 24 / oo           x12    4 IF
+
+              VLRP/32   Very Light Rocket Pack  -1 6 / 24 / oo           x8     4 IF
+
+              ATM       Anti-Tank Missile       +1 18 / 72 / oo          x25    0 IF, G
+
+              HG        Hand Grenade            -1                       x15    0 T, AI, AE2
+
+              VB        Vibroblade              0                        S+2    0M
+
+              APGL      Anti-Personnel          -1 6 / 24 / --           x4     -1 IF, AI, AE3, M
+                        Grenade Launcer
+
+17 PHYSICAL             PHYSICAL Attack         0                        S+0    0M
+
+
+                                       Quickstart Counters
+
+heavy gear counter assembly
+
+To assemble your Northern and Southern Heavy Gear paper counters, just print out these pages, cut them out on the indicated
+lines, fold them according to the examples below, and glue the blank flap to the bottom of the counter.
+
+APPLY GLUE HERE
+
+                                   APPLY GLUE HERE
+
+                                                                                                                             FOLD
+
+                             FOLD
+
+MAMMOTH                                              NAGA                                                                    FOLD
+
+                      ATM                           ATM X2
+                         SC                                MAC
+                     MAC
+              LMG X2                                                  NAGAFOLD
+
+                             MAMMOTH
+
+                             FOLD                                                                                            FOLD
+
+                                                                                                                             18
+
+
+FOLD                                          HUNTER  HUNTER  HUNTER  HUNTER    HEAD
+FOLD                                                                          HUNTER
+
+                                                                                  CGL
+
+FOLD
+
+                                              MAC     SC      LAC     LAC     LAC
+                                              LRP/24  HG      LRP/24  LRP/24  LRP/24
+                                              HG      VB      HG      HG      HG
+                                              VB              VB      VB      VB
+
+G.P. SQUAD                                    HUNTER  HUNTER  HUNTER  HUNTER    HEAD
+                                                                              HUNTER
+                                        FOLD
+                                                                                  CGL
+
+FOLD                                          HUNTER  HUNTER  JAGUAR  JAGUAR  JAGUAR
+FOLD                                                                                AC
+
+FOLD
+
+                                              LAC     MBZK    MBZK    MAC     MAC
+                                              LRP/24  LRP/24  LRP/32  AGM     LRP/32
+                                              HG      HG      HG      HG      HG
+                                              VB      VB      VB      VB      VB
+
+STRIKE SQUAD                                  HUNTER  HUNTER  JAGUAR  JAGUAR  JAGUAR
+                                                                                    AC
+                                        FOLD
+
+
+FOLD                                         J�GER        J�GER        J�GER        J�GER        COMMAND
+FOLD                                                                                                 J�GER
+                                                                                                        CGL
+
+FOLD
+
+G.P. CADRE                                   LAC          LBZK         LAC          LAC          LAC
+                                             LGL          LRP/24       LRP/24       LRP/24       LRP/24
+                                       FOLD  LRP/24       HG           HG           HG           HG
+                                             HG           VB           VB           VB           VB
+                                             VB
+                                                                J�GER        J�GER        J�GER    COMMAND
+                                                   J�GER                                               J�GER
+                                                                                                          CGL
+
+FOLD                                         J�GER        J�GER         BLACK        BLACK        BLACK
+FOLD                                                                   MAMBA        MAMBA        MAMBA
+
+                                                                                                      AC
+
+FOLD
+
+                                             LBZK         LBZK         HGL          MAC          MAC
+                                             LRP/24       LRP/24       VLRP/32      LRP/32       LRP/32
+                                             HG           HG           HG           HG           HG
+                                             VB           VB           VB           VB           VB
+
+STRIKE CADRE                                 J�GER        J�GER         BLACK        BLACK        BLACK
+                                                                       MAMBA        MAMBA        MAMBA
+                                       FOLD
+                                                                                                      AC
+
+
+
+
+DP9-9220           TWO PLAYER
+                   STARTER KIT
+
+                                  Everything you need to play in one box!
+
+                                               The Two Player Starter Kit contains everything you need to play,
+                                               both the core Heavy Gear Blitz Locked & Loaded rulebook and
+                                               the Field Manual core rulebook companion--over 250 pages of
+                                               material--as well as six Heavy Gear miniatures with a variety of
+                                               weapon upgrade options.
+
+                                               Enjoy classic Blitz play and the rich history of the Heavy Gear
+                                               universe in the Locked & Loaded rulebook. It includes complete
+                                               army lists for four of the core factions in the game as well as
+                                               rules for running campaign and objective based games.
+
+                                               The Field Manual core rulebook companion adds an even more
+                                               streamlined way to play Heavy Gear Blitz by introducing an
+                                               updated suite of tactical options and a more aggressive game
+                                               style.
+
+                                                     3x Hunter [Includes Headhunter]
+                                                     3x J�ger [Includes Command J�ger]
+                                                     Optional Weapons
+                                                     4x 6-Sided Dice
+                                                     1x Measuring Tape
+                                                     1x Core Rulebook (5.5" x 8.5" B&W)
+                                                     1x Field Manual (5.5" x 8.5" B&W)
+
+          62nd Century Mecha Combat
+
+Mobilize your army with these great deals! Choose from one of seven faction army sets each containing at least two combat groups
+and are tournament ready with at least 750TV worth of models and options. A complete copy of Heavy Gear Blitz Core Rulebook and an
+accompanying armylist book are included in each starter army along with four six-sided dice and a Heavy Gear Blitz tape measure. All
+this at an affordable price! For more information about these Starter Armies check out WWW.DP9.COM/Getting Started
+
+                                                                                                                                                        facebook.com/DreamPod9

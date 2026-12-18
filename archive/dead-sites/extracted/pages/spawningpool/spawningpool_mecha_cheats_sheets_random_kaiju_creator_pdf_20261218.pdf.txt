@@ -1,0 +1,186 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/FUDGE%20%26%20FATE/Mecha%20vs.%20Kaiju/Cheats%20%26%20Sheets/Random%20Kaiju%20Creator.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_cheats_sheets_random_kaiju_creator_pdf_20261218.pdf
+TITLE: Random Kaiju Creator.pdf
+
+Table One: Kaiju Type
+
+d20          Aquatic                                                                                                      TM
+1-2                   1 Lamprey
+                      2 Shark                 By Mike Todd
+         d4           3 Whale           Art by Ally Payne
+                      4 Manta Ray
+3-5                                                     A WrightWerx Publication
+         d4  Avian                                                     MechaVsKaiju.com
+                      1 Crow
+6-9                   2 Hawk                        publisher@MechaVsKaiju.com
+         d4           3 Owl                              @MechaVkaiju on Twitter
+                      4 Vulture
+10-13                                                facebook.com/MechaVsKaiju
+         d4  Reptile               Mecha vs Kaiju:KAIJU NAME GENERATOR
+                      1 Tortoise
+14-15                 2 snake                                  �2017 by Michael Todd
+         d4           3 lizard
+                      4 alligator
+16-17
+         d4  Mammal
+                      1 primate
+18-19                 2 rhino
+         d4           3 bat
+                      4 rodent
+20
+             Plant
+                      1 mushroom
+                      2 mold
+                      3 cactus
+                      4 flytrap
+
+             Crustacean
+                      1 clam
+                      2 crab
+                      3 lobster
+                      4 barnacle
+
+             Insect/arachnid
+                      1 moth
+                      2 beetle
+                      3 spider
+                      4 scorpion
+
+             Hybrid
+             roll twice, reroll
+             on a `20' result.
+
+
+Table Two
+
+1          A1 A5        RANDOM KAIJU
+
+2          A3 A1        NAME GENERATOR
+
+3          A2 A4        Use the following tables to name your
+                        Kaiju! Roll a d20 and consult TABLE ONE
+4          A2 A5        to determine the components of the Kaiju's
+                        name. Then roll a d20 for each column indicated on
+5          A3 A4        TABLE TWO. For more results you can reverse the order
+                        of the columns indicated.
+6          A3 A5
+                        Example: I roll a 16 on Table One which gives me A1,
+7          A3 A6        A6, A2, and A4.
+
+8          A1 A2 A4              I roll a 11 on column A1: King
+                                 I roll a 13 on column A6: Shadow
+9          A1 A2 A5              I roll a 3 on column A2: Batt
+                                 I roll a 10 on column A4: Lak
+10         A1 A3 A4
+                        Giving me King Shadow Battlak. We can further jumble
+11         A1 A3 A5     those up to get King Battlak the Shadow, or Shadow King
+                        Battlak, or even Kinglak the Shadowbat.
+12         A2 A4 A6
+
+13         A2 A5 A6
+
+14         A3 A4 A6
+
+15         A3 A6 A6
+
+16         A1 A6 A2 A4
+
+17         A1 A6 A2 A5
+
+18         A1 A6 A3 A4
+
+19         A1 A6 A3 A5
+
+20         A6 A3 A5
+
+Table Three  A1         A2    A3       A4   A5       a6
+             Alien      Agra  Agora    aos  alios    Beast
+ 1           Cyborg     Bara  Barada   chi  argilas  Evolved
+ 2           Dark       Batt  Crypto   da   asari    G
+ 3           Death      Cthu  Daigu    er   auros    Jin
+ 4           Final      Daga  Drago    era  boros    Leo
+ 5           Flying     Dai   Geruga   ga   egon     Maru
+ 6           Giant      Evo   Goros    gon  eros     Max
+ 7           Golden     Gai   Groto    ka   goras    O
+ 8           Grand      Gam   Hedor    ko   gura     Omega
+ 9           Kaiser     God   Hydron   lak  jiro     Q
+ 10          King       Hedo  Kabut    lar  licus    S
+ 11          Mecha      Jir   Mitsu    lu   lion     Satan
+ 12          Mega-      Kra   Mogur    on   majin    Shadow
+ 13          Neo        Kyo   Obsidi   rah  mura     Star
+ 14          Hyper      Meph  Pyroga   rax  orah     Titan
+ 15          Satan      Nero  Regul    ryu  osaur    Ultimate
+ 16          Space      Oro   Repti    tai  tron     V
+ 17          Star       Shai  Shadora  uma  uirus    X
+ 18          Super      Xan   Teles    us   ulla     Z
+ 19          Ultra      Zai   Zurogo   zon  zilla    Zero
+ 20
+
+
+Table Four: Kaiju Quirks
+
+d20
+
+1    Fiery Form           The Kaiju can be perpetually wreathed in flame,
+                          or it may be be activated by anger or injury.
+2    Icy Form
+                          The Kaiju may have a coating of ice, or may "ice
+3    Horns                up" when threatened.
+
+4    Metallic Exterior    In addition to any horns or antlers the Kaiju may
+                          normally have, it also has additional horns or
+5    Extra Limbs          other bony or chitinous protuberances.
+
+6    Prehensile tongue    The Kaiju has metallic plates on its exterior or its
+                          skin or hide is made of metal.
+7    Extra Eyes
+                          The Kaiju had d6 extra arms or legs.
+8    Stinger
+                          The Kaiju has a long tongue that can constrict
+9    Extra Head           around opponents or be used as an attack.
+
+10 Tentacles              The Kaiju has d6 extra eyes on its head or other
+11 Suction Cups           body parts.
+
+12 Transparent Exterior   The Kaiju has a poisonous stinger on an
+                          appendage or in an orifice.
+13 Wings
+                          The Kaiju has a duplicate head somewhere
+14 Zombie                 on it's body. This head may be cooperative or
+15 Metamorphosis          uncooperative.
+16 Rocky Exterior
+17 Teleporter             The Kaiju has d4 tentacles on its body.
+18 robotic components
+                          The Kaiju has suction cups on its extremities
+19 tail                   allowing for grappling and/or wall crawling.
+20 fog
+                          The Kaiju organs and internal processes are
+                          visible beneath its skin or hide.
+
+                          The Kaiju has wings allowing for flight.
+                          If it already has wings, it gains another
+                          complimentary set affording it greater
+                          manuverability.
+
+                          The Kaiju is undead, reanimated by magic or
+                          scientific means.
+
+                          The Kaiju can undergo a metamorphosis allowing
+                          it to take on a larger and more powerful form.
+
+                          The Kaiju has a rough and hard exterior that may
+                          be chipped away over time.
+
+                          The Kaiju can either teleport a number of times a
+                          day or will do so when under threat.
+
+                          The Kaiju has been modified with cybernetic
+                          components to replace damaged body parts or
+                          upgrade its abilities.
+
+                          The Kaiju has a tail or additional tail that can be
+                          used for extra locomotion or attacking.
+
+                          The Kaiju can emit a thick fog at will or when
+                          under threat.

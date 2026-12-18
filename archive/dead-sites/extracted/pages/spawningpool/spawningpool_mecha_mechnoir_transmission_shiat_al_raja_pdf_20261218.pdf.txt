@@ -1,0 +1,829 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Technoir-Mechnoir/Mechnoir%20-%20Transmission%20-%20Shiat%20Al-Raja.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_mechnoir_transmission_shiat_al_raja_pdf_20261218.pdf
+TITLE: Mechnoir - Transmission - Shiat Al-Raja.pdf
+
+Shiat al-Raj'a
+
+        A MECHNOIR TRANSMISSION
+
+
+The "Shiat al-Raj'a" Transmission is for use with the core rules found in Technoir, a high-
+tech, hard-boiled roleplaying game by Jeremy Keller and the Mechnoir Player's Guide.
+
+Visit TechnoirRPG.com for more information and downloads.
+
+                      CREDITS
+
+Writing, Design
+Mark DiPasquale
+
+Layout
+Jeremy Keller
+
+Playtesting
+Daniel Bayn, Jeremy Keller, Colleen Riley
+
+                     CONTENTS
+
+         Exposition.................................................................. 3
+         Connections...............................................................4
+         Events......................................................................... 8
+         Factions...................................................................... 8
+         Locations.................................................................... 9
+         Objects....................................................................... 9
+         Threats......................................................................10
+
+                         MASTER TABLE
+
+           1             2                 3
+                                           Lin Barrero
+1 Connections Ifa Khamr  Kay Ishiwara      Manna
+                                           Stargazers
+2 Events   Breach        Golde Rush        Cairo Gardens
+                                           Mihrab
+3 Factions Attendants    Mountaineers      Colby's Crew
+
+4 Locations Bay Five     Broadcast Studio
+
+5 Objects  Trueglass     Hadith 2.0
+
+6 Threats  Al-Raja's Attendants Coffins
+
+2                        MECHNOIR TRANSMISSION
+
+
+                   TECHNOLOGY
+
+After endless assasination attempts on al-Raj'a on Earth, the Shiat arrived on Mars ready for
+war. They met little resistance on landfall, but the planet's harsh environment is proving a
+more serious threat than persecution on Earth ever was. Newly-built mining outposts are
+promising, but a shortage of knowledgable technicians after ill-considered purges cripples
+the Shiat's ability to maintain what they've built.
+
+                   ENVIRONMENT
+
+The Shiat live in Melas Chasma, deepest point of the 4000km-long Valles Marinaris rift.
+Qutb Alcazar, fortress of the faithful and home of al-Raj'a (peace be upon her) perches on
+the canyon rim, linked to worker habitats below via pressurized high-speed rail lines. Frac-
+tal hardwood inlays and trueglass domes grace al-Raj'a's inner chambers and the grand
+mosque; common habitats are plain white except for calligraphic inscriptions in sacred
+hues.
+
+                      SOCIETY
+
+Despite their best efforts, Shiat survival depends on orbital drops: al-Raja's weekly broad-
+cast ensures continued supplies from believers on Earth. Water and fuel caravans from
+outposts help, but rationing is a constant test of faith. Prayers five times a day, isolation
+from infidel media, hallucinogenic rewards for the devout, and regular public executions
+of apostates keeps dissent in check.
+
+4                  [1D6 BY 1D6]     6
+Qutb Mahdi                          Syn Rashid
+Sacred Struggle      5              Shifting Sands
+Strivers             Saladi Ayyub   Wide-eyes
+Ibn Battutta         Redline        Reactor One
+Roller               Shirkers       Screamer
+Golde's Entourage    Qutb Alcazar   Qaf Mountaineers
+                     Sama-soma
+                     The Last Word
+
+SHIAT AL-RAJ'A                      3
+
+
+              CONNECTIONS
+
+Ifa Khamr
+
+Black-market surgeon and personal procurer for al-Raj'a.
+
+Coax          Charming                     ______________________
+Detect        Connected                    ______________________
+Fight         Ruthless                     ______________________
+Hack          ____________________         ______________________
+Move          ____________________         ______________________
+Operate
+Prowl         Objects: cybereye, medkit
+Shoot
+Treat         Favors: deal, fence, splice
+
+Kay Ishiwara
+
+Chain-smoking chief engineer, inventor, and armorer, former Sixer.
+
+Coax          Brilliant                    ______________________
+Detect        Devout                       ______________________
+Fight         Overworked                   ______________________
+Hack          ____________________         ______________________
+Move          ____________________         ______________________
+Operate
+Prowl         Objects: cyberarms, headjack, coyote rig
+Shoot
+Treat         Favors: fix, stable
+
+Lin Barrero
+
+Former CFO of Saito International turned ostentatiously devoted Shiat.
+
+Coax          Calculating                  ______________________
+Detect        Smooth                       ______________________
+Fight         Vain                         ______________________
+Hack          ____________________         ______________________
+Move          ____________________         ______________________
+Operate
+Prowl         Objects: stinger pistol, headjack
+Shoot
+Treat         Favors: shark, fix
+
+4             MECHNOIR TRANSMISSION
+
+
+                        IFA KHAMR'S LEADS
+
+1d6 Un-connected              Connected
+
+1 Lin Barrero (connection)    Kay Ishiwara(connection)
+
+2 Shifting Sands (event)      Redline (event)
+
+3 Wide-eyes (faction)         Attendants (faction)
+
+4 Ibn Battutta (location)     Broadcast Studio (location)
+
+5 Roller (object)             Screamer (object)
+
+6 Colby's Crew (threat)       Al-Raja's Attendants (threat)
+
+                     KAY ISHIWARA'S LEADS
+
+1d6 Un-connected              Connected
+
+1 Qutb Mahdi (connection)     Syn Rashid (connection)
+
+2 Redline (event)             Manna (event)
+
+3 Stargazers (faction)        Shirkers (faction)
+
+4 Reactor One (location)      Bay Five (location)
+
+5 Screamer (object)           Mihrab (object)
+
+6 Golde's Entourage (threat)  Colby's Crew (threat)
+
+                     LIN BARRERO'S LEADS
+
+1d6 Un-connected              Connected
+
+1 Saladi Ayyub (connection)   Ifa Khamr (connection)
+
+2 Golde Rush (event)          Shifting Sands (event)
+
+3 Attendants (faction)        Mountaineers (faction)
+
+4 Qutb Alcazar (location)     Ibn Battutta (location)
+
+5 Hadith 2.0 (object)         Sama-soma (object)
+
+6 Coffins (threat)            Golde's Entourage (threat)
+
+                    SHIAT AL-RAJ'A                           5
+
+
+Qutb Mahdi Sofia al-Raj'a
+
+Reincarnated prophet and infallible savior of humankind, peace be upon her.
+
+Coax                       Authoritative          ______________________
+Detect                     Eloquent               ______________________
+Fight                      Manipulative           ______________________
+Hack                       Stunning               ______________________
+Move                       ____________________   ______________________
+Operate
+Prowl                  Objects: cyberskin, Hadith 2.0, headjack, screamer
+Shoot
+Treat                  Favors: date, deal, shark
+
+Saladi Ayyub, Muezzin
+
+Teen newscaster and vocalist, leads daily prayer five times a day.
+
+Coax                       Alluring               ______________________
+Detect                     Ambitious              ______________________
+Fight                      Prodigy                ______________________
+Hack                       ____________________   ______________________
+Move                       ____________________   ______________________
+Operate
+Prowl                  Objects: cyberlarynx, headjack, screamer
+Shoot
+Treat                  Favors: date, fence
+
+Syn Rashid, Elder of the Mountain
+
+Al-Raja's strong right hand for years, dreaded by everyone else.
+
+Coax                       Brutual                ______________________
+Detect                     Intimidating           ______________________
+Fight                      Zealout                ______________________
+Hack                       ____________________   ______________________
+Move                       ____________________   ______________________
+Operate
+Prowl                  Objects: headjack, screamer, trionfo rig
+Shoot
+Treat                  Favors: ride, stable
+
+6                                  MECHNOIR TRANSMISSION
+
+
+                       OUTB MAHDI'S LEADS
+
+1d6 Un-connected                 Connected
+
+1 Syn Rashid (connection)        Lin Barrero (connection)
+
+2 Sacred Struggle (event)        Breach (event)
+
+3 Shirkers (faction)             Wide-eyes (faction)
+
+4 Cairo Gardens (location)       Qutb Alcazar (location)
+
+5 Sama-soma (object)             Trueglass (object)
+
+6 Al-Raja's Attendants (threat)  The Last Word (threat)
+
+                      SALADI AYYUB'S LEADS
+
+1d6 Un-connected                 Connected
+
+1 Ifa Khamr (connection)         Qutb Mahdi (connection)
+
+2 Manna (event)                  Sacred Struggle (event)
+
+3 Strivers (faction)             Stargazers (faction)
+
+4 Broadcast Studio (location)    Cairo Gardens (location)
+
+5 Trueglass (object)             Hadith 2.0 (object)
+
+6 The Last Word (threat)         Qaf Mountaineers (threat)
+
+                       SYN RASHID'S LEADS
+
+1d6 Un-connected                 Connected
+
+1 Kay Ishiwara (connection)      Saladi Ayyub (connection)
+
+2 Breach (event)                 Golde Rush (event)
+
+3 Mountaineers (faction)         Strivers (faction)
+
+4 Bay Five (location)            Reactor One (location)
+
+5 Mihrab (object)                Roller (object)
+
+6 Qaf Mountaineers (threat)      Coffins (threat)
+
+                      SHIAT AL-RAJ'A                        7
+
+
+                EVENTS
+
+Breach
+
+A rig smashes through the roof of the grand mosque during Friday services.
+
+Golde Rush
+
+Lunar mogul Samson Golde unexpectedly crash-lands 15km north of Qutb Alcazar.
+
+Manna
+
+Badly-needed supplies from Shiat on Earth rain into Melas Chasma.
+
+Redline
+
+Reactor One narrowly avoids a containment breach: accident or sabotage?
+
+Sacred Struggle
+
+Parties unknown hijack al-Raj'a's broadcast, replacing it with agonized screams.
+
+Shifting Sands
+
+Supply caravans from outlying outposts start vanishing without a trace.
+
+              FACTIONS
+
+Attendants
+
+Residents of Qutb Alcazar, mostly well-connected wealthy donors.
+
+Mountaineers
+
+Syn Rashid's fanatically loyal soldiers and enforcers, mostly mercenary veterans.
+
+Shirkers
+
+Unacknowledged but permitted minority who believe al-Raj'a is a goddess in human form.
+
+Stargazers
+
+Former UN scientific colony, forcibly annexed by the Shiat soon after landfall.
+
+Strivers
+
+Miners and builders of remote outposts, regularly isolated for weeks at a stretch.
+
+Wide-eyes
+
+Secret sect who have lost their faith in al-Raj'a, and want to depose her.
+
+8  MECHNOIR TRANSMISSION
+
+
+              LOCATIONS
+
+Bay Five
+
+Growing hangar bay and repair shop, made of welded-together cargo drop pods.
+
+Broadcast Studio
+
+Fortified production suite at the top of Qutb Alcazar's highest minaret.
+
+Cairo Gardens
+
+Pyramidal greenhouses on Melas Chasma's floor, 11km below the canyon rim.
+
+Ibn Battutta Station
+
+One of several outlying methane/ice mines, a week's hard travel from the Qutb.
+
+Qutb Alcazar
+
+Fortress, mosque, and home of al-Raj'a, on the northern edge of Melas Chasma.
+
+Reactor One
+
+Qutb Alcazar's nuclear reactor, the Shiat's sole source of electricity.
+
+               OBJECTS
+
+Hadith 2.0
+
+Mic brooch recording al-Raj'a's every word for posterity.
+   derma-linked, editing suite, encrypted, high-capacity, mic, unique
+
+Mihrab
+
+Gyroscopic cockpit, allowing Shiat to face Mecca precisely during prayer.
+   cerebral input, derma-linked, display, gyroscopic, harness, life support, precise control, sound
+
+Roller
+
+Spherical water and methane transports, with a Mihrab inside the cargo bladder.
+   armored, cam, cargo, inflatable, linked, mihrab
+
+Sama-soma
+
+Al-Raj'a's concentrated breath, given as a reward for particularly devout service.
+   euphoric, hallucinogen, inhaler, synthetic
+
+Screamer
+
+Voice-modulating sonic weapon: a whisper is agonizing, shouts can shatter armor.
+   armor-piercing, cyberthroat, nerve-linked, painful, sonar imaging
+
+Trueglass
+
+Dense polymer calibrated to only pass sacred wavelengths of light through.
+   expensive, filter, radiation shield, window
+
+SHIAT AL-RAJ'A  9
+
+
+               THREATS
+
+Al-Raja's Companions
+
+Servants, bodyguards, and consorts, all previously famous or influential on earth.
+
+Coffins
+
+Inexperienced shock troops motivated with Sama-soma inhalers.
+
+Colby's Crew
+
+Supply caravaneers with a few jury-rigged surprises in case of raiders.
+
+Golde's Entourage
+
+Lunar mogul Samson Golde, and the best help a fortune can buy.
+
+The Last Word
+
+Mosque guardians and choir, with implanted senses under al-Raj'a's direct control.
+
+Qaf Mountaineers
+
+Rig strike team, favorites of Syn Raschid for public shows of force.
+
+10  MECHNOIR TRANSMISSION
+
+
+                        Threat: Al-Raja's Companions
+
+Heavies                     Attentive ___________                   Object Pool
+                            Attractive ___________
+Azim, pilot                  Practiced ___________                  Stinger pistol
+                             Smooth ___________                        cam, explosive rounds,
+Coax                         _________ ___________
+Detect                  Objects: stinger pistol, flight suit,       linked, small, silencer
+Fight                   reflex stimulators, gazer transport
+Hack                                                                Attendantwear
+Move                                                                   ballistic armor, cam,
+Operate
+Prowl                                                               condition monitor,
+Shoot                                                               expensive, linked, ornate
+Treat
+                                                                    Flight Suit
+Elie, book-keeper           Accurate ___________                       condition monitor,
+                             Calculating ___________
+Coax                         Fawning ___________                    display, emergency chute,
+Detect                       Obedient ___________                   gesture input, impact
+Fight                        _________ ___________                  armor, life support, linked,
+Hack                    Objects: stinger pistol, attendant-         sound, toolkit
+Move                    wear, replay cybereyes, specs
+Operate                                                             Tailor's cyberhands
+Prowl                                                                  custom, dexterous,
+Shoot
+Treat                                                               matched pair, ornate,
+                                                                    scalpels, scissors,
+Henchmen                                                            synthskin
+
+Spino,   fashion  designer        Quire,   scholar                  Reflex Stimulators
+Coax                              Coax                                 nerve-linked, quick,
+Detect                            Detect
+Fight                             Fight                             reflexive
+Hack                              Hack
+Move                              Move                              Replay cybereyes
+Operate                           Operate                              cam, data storage,
+Prowl                             Prowl
+Shoot                             Shoot                             display, guesture input,
+Treat                             Treat                             linked, matched pair,
+                                                                    nerve-linked, thermal
+    Creative                           Intelligent                  imaging
+_________________                 _________________
+                                                                    Specs
+Objs: attendantwear, tailor's     Objs: stinger pistol, attendant-     cam, display, guesture
+cyberhands, specs                 wear, replay cybereyes
+                                                                    input, linked, mic, sound
+Lex, personal  trainer            Saite, composer
+Coax                              Coax                              Gazer transport
+Detect                            Detect                               armor, burst cannon,
+Fight                             Fight
+Hack                              Hack                              cam, hover, huge,
+Move                              Move                              infrared, linked, luxurious,
+Operate                           Operate                           mic, mihrabs, pod,
+Prowl                             Prowl                             passengers, rotorfans,
+Shoot                             Shoot                             sonar imaging, thermal
+Treat                             Treat                             imaging, thrusters
+
+     Fit                               Jealous                      Spyder drone
+_________________                 _________________                    adhesive legs, cam,
+
+                                  Objs: stinger pistol, attendant-  linked, mic, small, syringe
+                                  wear, specs, spyder drone
+Objs: stinger pistol, attendant-
+wear, reflex stimulators
+
+                                  SHIAT AL-RAJ'A                    11
+
+
+                     Threat: Coffins
+
+Heavies       Authoritative     Addict    Object Pool
+
+Trine         Hopeless ___________        Jaguar smg
+Coax                                         armor-piercing, burst
+Detect        Survivor ___________
+Fight                                     fire
+Hack          _________ ___________
+Move                                      Crowbar
+Operate       _________ ___________          blunt
+Prowl
+Shoot    Objects: mihrab, sama-soma,      Mihrab
+Treat                                        cerebral input,
+         sama-soma, sama-soma, coyote
+Exo                                       derma-linked, display,
+Coax     rig                              gyroscopic, harness, life
+Detect                                    support, precise control,
+Fight         Dedicated         Addict    sound
+Hack
+Move          Pollyanna ___________       Sama-soma
+Operate                                      euphoric, hallucinogen,
+Prowl         Precise ___________
+Shoot                                     inhaler, synthetic
+Treat         _________ ___________
+                                          Coyote 5F
+Chey          _________ ___________          armor, articulate arms,
+Coax
+Detect   Objects: jaguar smg, mihrab,     cam, fast, linked, machine
+Fight                                     gun, mic, pulse laser, quiet
+Hack     sama-soma, coyote rig
+Move
+Operate       Obsessive         Addict
+Prowl
+Shoot         Short          ___________
+Treat
+              Twitchy ___________
+Pryor
+Coax          _________ ___________
+Detect
+Fight         _________ ___________
+Hack
+Move     Objects: crowbar, mihrab, sama-
+Operate
+Prowl    soma, coyote rig
+Shoot
+Treat         Clumsy            Addict
+
+              Scared ___________
+
+              Tall           ___________
+
+              _________ ___________
+
+              _________ ___________
+
+         Objects: jaguar smg, mihrab,
+
+         sama-soma, coyote rig
+
+12                    MECHNOIR TRANSMISSION
+
+
+                              Threat: Colby's Crew
+
+Heavies                       Clever  ___________           Object Pool
+
+Colby                         Confident ___________         Duster shotgun
+                                                               linked, loud, scattershot
+Coax                          Protective ___________
+Detect                                                      Jaguar smg
+Fight                         Technical ___________            burst fire, cam, linked
+Hack
+Move                          _________ ___________         Work suit
+Operate                                                        cam, display, impact
+Prowl      Objects: duster shotgun, work
+Shoot                                                       armor, life support, linked,
+Treat      suit, colby II roller                            sound, toolkit
+
+Lil Colby                     Bossy   ___________           Medkit
+                                                               bandages, linked, stims
+Coax                          Meticulous ___________
+Detect                                                      Colby I roller
+Fight                         Sharp   ___________              armored, cam, cargo,
+Hack
+Move                          Spatial ___________           flamethrower, inflatable,
+Operate                                                     linked, mihrab
+Prowl                         _________ ___________
+Shoot                                                       Colby II roller
+Treat      Objects: duster shotgun, weapons,                   armored, cam, cargo,
+
+           work suit, colby I roller                        inflatable, linked, mihrab,
+                                                            spikes, shock absorbers
+Henchmen                      Erkins
+                              Coax                          Colby V roller
+Wynn                          Detect                           armored, cam, cargo,
+Coax                          Fight
+Detect                        Hack                          inflatable, linked, mihrab,
+Fight                         Move                          single-use missile battery
+Hack                          Operate
+Move                          Prowl
+Operate                       Shoot
+Prowl                         Treat
+Shoot
+Treat                             Vengeful
+                              _________________
+    Reckless
+_________________             Objs: Jaguar smg, work suit,
+                              colby I roller
+Objs: jaguar smg, work suit,
+colby II roller
+
+Penty                         Harrock
+Coax                          Coax
+Detect                        Detect
+Fight                         Fight
+Hack                          Hack
+Move                          Move
+Operate                       Operate
+Prowl                         Prowl
+Shoot                         Shoot
+Treat                         Treat
+
+     Impatient                     Logical
+_________________             _________________
+
+Objs: jaguar smg, work suit,  Objs: duster shotgun, work
+medkit, colby V roller        suit, colby V roller
+
+                              SHIAT AL-RAJ'A                13
+
+
+                      Threat: Golde's Entourage
+
+Heavies                                                           Object Pool
+
+Samson Golde, mogul                                               Jules' handcannon
+                                                                     armor-piercing,
+Coax                            Determined ___________
+Detect                                                            explosive rounds, ivory
+Fight                           Intuitive ___________             grips, long-range, loud,
+Hack                                                              powerful, scope
+Move                            Savvy   ___________
+Operate                                                           Stinger pistol
+Prowl                           Wealthy ___________                  silenced, small
+Shoot
+Treat                           _________ ___________             XO survival suit
+                                                                     ballistic armor,
+                      Objects: stinger pistol, xo survival
+                                                                  cerebral input, claws,
+                      suit, delilah (shared)                      condition monitor, display,
+                                                                  emergency chute, impact
+Jules, majordomo                Alert   ___________               armor, life-support,
+                                                                  linked, refractive armor,
+Coax                            Deadly ___________                retractable cable, sound,
+Detect                                                            stylish, taser, toxin-filter,
+Fight                           Polite  ___________               zero-g thrusters
+Hack
+Move                            Predictive ___________            Medkit
+Operate                                                              bandages, linked, stims
+Prowl                           _________ ___________
+Shoot                                                             Minilab
+Treat                 Objects: jules' handcannon, xo                 data storage, display,
+
+                      survival suit, delilah (shared)             laboratory, sensors, small
+
+Henchmen                          Nell, engineer                  Multitool
+                                  Coax                               small
+Etta, anthropologist              Detect
+Coax                              Fight                           Paperfront
+Detect                            Hack                               data storage, display,
+Fight                             Move
+Hack                              Operate                         e-ink, flimsy, linked, small
+Move                              Prowl
+Operate                           Shoot                           Cherub buggy
+Prowl                             Treat                              balloon-wheels, cam,
+Shoot
+Treat                                  Creative                   cargo, display, light, fast,
+                                  _________________               linked, modular, solar-
+    Polyglot                                                      powered, stolen
+_________________                 Objs: xo survival suit, multi-
+                                  tool, cherub buggy              Delilah (Trionfo 33)
+Objs: xo survival suit, minilab,                                     armor, armor, armor,
+medkit
+                                                                  articulate arms, cam,
+Kale, lunar  pioneer              Wynne,   legal  attache         dual cockpit, gold-plated,
+Coax                              Coax                            heavy, huge, impact
+Detect                            Detect                          rockets, linked, mic, rail
+Fight                             Fight                           cannon, refractive-armor,
+Hack                              Hack                            stabilizers
+Move                              Move
+Operate                           Operate                            Dented
+Prowl                             Prowl
+Shoot                             Shoot                           Spyder drone
+Treat                             Treat                              adhesive legs, cam,
+
+     Experienced                       Precise                    linked, mic, small, syringe
+_________________                 _________________
+
+Objs: xo survival suit, cherub    Objs: stinger pistol, xo sur-
+buggy                             vival suit, paperfront, spyder
+                                  drone
+
+14                                      MECHNOIR TRANSMISSION
+
+
+                        Threat: The Last Word
+
+Heavies                 Gifted   ___________                 Object Pool
+
+Akiba                   Intuitive ___________                screamer
+                                                                armor-piercing,
+Coax                    Obedient ___________
+Detect                                                       cyberthroat, encrypted,
+Fight                   Quick    ___________                 linked, nerve-linked,
+Hack                                                         painful, sonar imaging
+Move                    _________ ___________
+Operate                                                      robe
+Prowl                   Objects: screamer, robe, cyberears,     cam, condition
+Shoot
+Treat                   cybereyes, cyberlarynx               monitor, encrypted,
+                                                             impact armor, linked, mic,
+Alexi                   Attentive ___________                ornate
+
+Coax                    Intense ___________                  cyberears
+Detect                                                          encrypted, high-
+Fight                   Relentless ___________
+Hack                                                         frequency, linked, low-
+Move                    Quiet    ___________                 frequency, matched pair,
+Operate                                                      mic, nerve-linked, sound
+Prowl                   _________ ___________
+Shoot                                                        cybereyes
+Treat                   Objects: screamer, robe, cyberears,     cam, encrypted,
+
+                        cybereyes, cyberlarynx               implant, linked, matched
+                                                             pair, nerve-linked, thermal
+Henchmen                Anto                                 imaging
+                        Coax
+Aline                   Detect                               cyberlarynx
+Coax                    Fight                                   cerebral input,
+Detect                  Hack
+Fight                   Move                                 encrypted, mimic suite,
+Hack                    Operate                              linked
+Move                    Prowl
+Operate                 Shoot
+Prowl                   Treat
+Shoot
+Treat
+
+    Soloist                  Cunning
+_________________       _________________
+
+Objs: screamer, robe, cyberears, Objs: screamer, robe, cy-
+
+cybereyes, cyberlarynx  berears, cybereyes, cyberlarynx
+
+Anders                  Atevi
+Coax                    Coax
+Detect                  Detect
+Fight                   Fight
+Hack                    Hack
+Move                    Move
+Operate                 Operate
+Prowl                   Prowl
+Shoot                   Shoot
+Treat                   Treat
+
+     Patient                 Cruel
+_________________       _________________
+
+Objs: screamer, robe, cyberears, Objs: screamer, robe, cy-
+
+cybereyes, cyberlarynx  berears, cybereyes, cyberlarynx
+
+                        SHIAT AL-RAJ'A                       15
+
+
+         Threat: Qaf Mountaineers
+
+Heavies       Cautious ___________            Object Pool
+              Precise ___________
+Usa           Practiced ___________           Evac Suit
+Coax          Paranoid ___________
+Detect        _________ ___________              condition monitor, life
+Fight    Objects: evac suit, mihrab, trionfo  support, linked
+Hack     rig
+Move                                          Flight Suit
+Operate       Clinical ___________
+Prowl                                            condition monitor,
+Shoot         Ruthless ___________            display, emergency chute,
+Treat                                         gesture input, impact
+              Strong  ___________             armor, life support, linked,
+Raschid                                       sound
+Coax          Show-Off ___________
+Detect                                        Mihrab
+Fight         _________ ___________
+Hack                                             cerebral input,
+Move     Objects: evac suit, mihrab, trionfo  derma-linked, display,
+Operate                                       gyroscopic, harness, life
+Prowl    rig                                  support, precise control,
+Shoot                                         sound
+Treat         Ace     ___________
+                                              Coyote 5F rig
+Jes           Aware   ___________
+Coax                                             armor, articulate arms,
+Detect        Fearless ___________            cam, fast, linked, machine
+Fight                                         gun, mic, quiet
+Hack          _________ ___________
+Move                                          Trionfo 33 rig
+Operate       _________ ___________
+Prowl                                            armor, armor, armor,
+Shoot    Objects: flight suit, korida trans-  articulate arms, burst
+Treat                                         cannon, cam, heavy,
+         port                                 huge, impact rockets,
+Ketch                                         linked, mic, missile
+Coax          Accurate ___________            battery, rail cannon,
+Detect                                        stabilizers
+Fight         Intuitive ___________
+Hack                                          RT3 Korida transport
+Move          Steady  ___________
+Operate                                          armor, armor, cam,
+Prowl         _________ ___________           cargo, heavy, hover, huge,
+Shoot                                         linked, mic, pod, pod, rail
+Treat         _________ ___________           cannon, thermal imaging,
+                                              thrusters
+         Objects: evac suit, mihrab, coyote
+
+         rig

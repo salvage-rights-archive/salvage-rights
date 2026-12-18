@@ -1,0 +1,1728 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/DragonMech/Dragonmech%20-%20Rumors%20%26%20Lies%20%7BRonin%20Arts%7D.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_dragonmech_rumors_lies_ronin_arts_pdf_20261218.pdf
+TITLE: Dragonmech - Rumors & Lies {Ronin Arts}.pdf
+
+AANN AADDVVEENNTTUURREE SSOOUURRCCEEBBOOOOKK FFOORR
+
+                                                                                                                 TM
+
+  Requires the use of the Dungeons & Dragons Player s
+Handbook, published by Wizards of the Coast, Inc. This
+product utilizes updated material from the v3.5 revision.
+
+
+                   Development and editing by Michael Hammes
+                    Playtesting and proofreading by Mark Gedak
+
+           Continuity suggestions and feedback by Joseph Goodman
+  Graphic and cover art elements by Rick Achberger and Niklas Janssen
+
+                           Interior artwork by Brad McDevitt
+               Layout and cover artistic re-imagining by Philip Reed
+
+         Special thanks to Joseph Goodman for the opportunity to play in his world.
+
+         Look for more information on DragonMech, including freebies, news, and web enhancements, at:
+                                                   http://www.goodmangames.com
+
+� 2005 Ronin Arts, All Rights Reserved. DragonMech is a trademark of Goodman Games, used with permission.
+    Dungeons & Dragons and D&D are registered trademarks of Wizards of the Coast, Inc., and are used with
+
+ permission. "d20 System" and the "d20 System" logo are registered trademarks owned by Wizards of the Coast
+ and are used according to the terms of the d20 System License version 5.0. A copy of this license can be found
+
+                                                       at www.wizards.com/d20.
+
+                 To learn more about Ronin Arts please visit
+
+                 www.roninarts.com
+
+
+                                                          3
+
+Table of Contents
+
+Introduction ................................4                Sample Platian Treasure......................16
+
+ Using the Rumors ..................................4        A City-Mech Was Destroyed....17
+
+The Lunar Rains are Changing                                  Lunar Drake .........................................18
+  Creatures .................................5                A Corpse, A Corpse, My Kingdom for a
+
+ Lunar-Cursed..........................................5        Corpse . . ..........................................19
+ Creating a Lunar-Cursed Creature ........6                   Lunar Energy........................................20
+                                                              Lunar Energy vs. Other Types of
+An Ancient Dungeon Has Been
+  Discovered ..............................7                    Energy ................................................20
+
+ Uskckarothmosi (Lunar Spider)............8                  Reward Offered for Recovery of
+ Uskckarothmosi Silk..............................9            Book ......................................22
+ Dungeon Map......................................10
+                                                              Armored Saint ......................................23
+That Lunite is Some Valuable                                  Steel Tyrant ..........................................26
+  Stuff .......................................11
+                                                             That Mech is Killing Us All .....28
+ Lunite Qualities....................................11
+ Damage Reduction ..............................12            What's Going On.................................29
+ Common Lunite Items.........................12               The Soul Engine ..................................29
+
+A Lost City Has Been                                         Legal Information and Open
+  Rediscovered.........................13                      Game License .......................31
+
+ History of Platia ...................................13
+ Platia in the Present ............................14
+ Treasures of Platia ...............................14
+
+                                    About the Authors
+
+    Michael Hammes has been freelancing in the role-playing industry since 2001. Starting small,
+he has steadily built his repertoire, and reputation, by working for such companies as Ronin Arts,
+Alderac Entertainment Group, Dark Quest Games, and E.N. Publishing. He is currently trying
+to balance his writing schedule with his role as stay-at-home father. To catch the latest from
+Michael's Imagination, please visit www.michaelhammes.com.
+
+    Philip Reed has been working professionally in the roleplaying game industry since 1995. In
+that time he has worked for such companies as West End Games, Privateer Press, and Steve
+Jackson Games. Today Philip spends his days at home running Ronin Arts, writing and design-
+ing new games, and reading whatever books interest him at the time. To learn more about Philip
+Reed - and Ronin Arts - please visit www.philipjreed.com and www.roninarts.com.
+
+
+                     4
+
+                Introduction
+
+IN THE DEEPEST LEVELS OF THE LARGEST CITY-MECHS, IN THE DARKEST TAVERNS IN
+  THE CITIES OF HIGHPOINT, AND IN THE BLACKEST ALLEYS OF THE MOST DAN-
+GEROUS PLACES, RUMORS ARE WHISPERED. ADVENTURERS, THIEVES, GUARDS,
+NOBLES, BEGGARS, AND MERCHANTS ALL RELY ON INFORMATION AND SPREAD WHAT
+THEY HEAR - TRUE OR FALSE. IT IS ONLY THE UNWISE - OR UNLUCKY - THAT DO
+NOT SEEK OUT INFORMATION AND USE IT TO THEIR ADVANTAGE. IN THE RAVAGED
+WORLD OF DRAGONMECH, RUMORS AND LIES ABOUND.
+
+    Rumors & Lies is Ronin Arts' first official        PDF and have each player make a Gather
+PDF supplement for Goodman Games'                      Information check and then check the roll
+DragonMech setting. Within the pages of this           against the chosen rumor(s).
+PDF, written for the use of DMs, are an assortment
+of rumors that can be used as springboards to              I've discovered that these rumors work espe-
+adventure. Additionally, each rumor includes           cially well if, after the Gather Information check
+information that a DM can use either in adven-         is rolled, you give the PCs first the failed result
+tures related to the rumor or in adventures of his     (even if they made their roll) and then, shortly
+own design. New monsters, items, and rules are         after, give them the successful result. This adds
+scattered throughout the pages of this PDF. See        some roleplaying opportunities and, I've found,
+the table of contents on p. 3 for a thorough listing.  encourages the PCs to talk over the false rumor
+                                                       before discovering the truth.
+    USING THE RUMORS
+                                                           Each rumor follows the format:
+    This PDF is intended solely for the DM.
+Players who suspect that their DM may have a                        Rumor Heading
+copy of this PDF would do best to close this file       (Gather Information DC in Gear)
+now and find something else to peruse.
+                                                           Setup: Suggested setup information.
+    The rumors in this PDF may be sprinkled lib-           Failed Gather Information Check: If the
+erally in a campaign either as written or modified     check is failed this is what the PCs hear. A sec-
+by the DM. DMs should always be prepared for           tion of this entry is to be read aloud to the play-
+the situations, characters, and locations discussed    ers though many DMs will choose to paraphrase
+in any rumor to leap to the forefront of the game      the information (especially if any of it needs to
+session; you never know what bit of information        be tweaked to better fit the campaign). This entry
+the players will grab and run with.                    also discloses the source of the rumor.
+                                                           Successful Gather Information Check: If
+    When in any tavern, inn, coffeehouse, or           the check succeeds this is what the PCs hear.
+similar establishment where men and women              Again, this entry is intended to be read aloud and
+gather, select a rumor (or two or three) from this     gives the source of the rumor.
+                                                           Follow Up: If the PCs choose to investigate
+                                                       the rumor this information will help the DM to
+                                                       prepare for what could happen.
+
+
+                                                    5
+
+The Lunar Rains are Changing Creatures
+
+    Setup: The adventurers hear whis-     16           plexion are a direct contrast to the
+pered tales that the lunar rains are                   bright white and yellow cloak, tunic,
+altering the native creatures of                       and breeches she chooses to wear.
+Highpoint. If they choose to pursue                    Kate spends most of her time in the
+
+the rumors and go in search of the                     Endless Plains and has also spent many
+
+truth, they may very well learn the fol-               months in the Roughlands, so she does
+
+lowing.                                                have a significant degree of knowledge when
+
+Failed Gather Information Check: it comes to the wild areas of Highpoint.
+
+"Converted, you say? My dear sir, the notion is        Follow Up: While there isn't much to follow
+
+preposterous! I have heard from many a man up with the player characters, if they've succeed-
+
+such as yourself, an `adventurer' if you will, that ed their Gather Information check they will know
+
+the rumors of creatures from our own world of the existence of these beasts and have an idea
+
+being transformed by the rains is mere rumor and of what to watch for. Any player character that
+
+gossip amongst the lower classes and the stupid. learns of the existence of creatures converted by
+
+I assure you that there is no more truth to these lunar rains gains a +2 circumstance bonus to all
+
+tales than there is weight to the stories that Parilus Knowledge (nature) checks when dealing with
+
+shall return."                                         lunar-cursed creatures (including identifying them
+
+Source: Spider Bryce [male human, Exp 4, in the field).
+
+hp 8], a merchant from Edge. Spider is a tall man,
+
+balding, and some forty floodings of age. He
+
+dresses in fine clothing, often Phyrgian cap and         LUNAR-CURSED
+black tunic. Spider travels from city to city (and
+city-mech to city-mech) to trade his candles and
+
+soaps for any coin or items of value that he can         Introduction
+
+sell in Edge.                                          As the lunar gods continue to battle the ter-
+
+Successful Gather Information Check: "I restrial gods and increase their influence over
+
+`eard what that bald fool told you boys and I can Highpoint, their predations occasionally spill
+
+guarantee that he knows not of which he speaks. from the realm of the divine into that of the mor-
+
+I've watched those damned rains transform beasts tal and mundane. The first sign of this growing
+
+right before my eyes, taking my own horse and influence of the lunar gods on the terrestrial
+
+creating some foul, monstrous abomination in world is the sporadic appearance of lunar-cursed
+
+mere moments. Poor Swift. I had to kill him creatures upon Highpoint.
+
+myself afore he had the chance to eat me and my        The Lunar-Cursed
+clients."
+
+Source: Kate Lehmann-Haupt [female                     A lunar-cursed creature is a terrestrial creature
+
+human, Stalker 5, hp 24], a good-looking stalk- that has gotten caught in a wash of divine lunar
+
+er that offers her services to any that can afford energy escaping from the realms beyond. These
+
+her. Kate's dark, black hair and deep, tan com- washes currently occur only during the lunar
+
+
+                                                      6
+
+rains, when the power of the lunar gods to influ-        Intelligence score of 1 or 2 (referred to hereafter
+ence Highpoint is strongest, and only appear to          as the "base creature").
+affect simple-minded creatures (i.e. animals with
+an Intelligence score of 1 or 2).                            A lunar-cursed uses all the base creature's sta-
+                                                         tistics and special abilities except as noted here.
+    Mercifully these washes are brief, being effec-
+tively instantaneous, and affect only a limited area         Special Qualities: A lunar creature retains
+(usually no more than a hundred foot radius);            all the special qualities of the base creature and
+however, as the power of the lunar gods grows,           also gains the following qualities.
+it is very likely that these washes will begin to
+grow more powerful and remain for longer, slow-              Lunar (Ex): A lunar creatures take only half
+ly changing the very essence of Highpoint to that        damage from most elemental attacks (air, fire,
+desired by its lunar invaders.                           and water) and takes no damage against such
+                                                         elemental attacks on a successful save. A lunar
+    Creatures caught in such a lunar wash                creature takes double damage from all earth-
+acquire the lunar-cursed template (see below),           based attacks and magic (such as spells with the
+becoming lunar creatures in both physiology and          Earth descriptor). A lunar creature receives a +10
+psychology. The DM should assume that such               bonus to saves against mind-influencing effects
+lunar-cursed creatures act much like lunar drag-         (charms, compulsions, phantasms, patterns, and
+ons, wandering aimlessly and destroying whatev-          morale effects), mind blasts and psionic attacks,
+er they encounter (for more information on lunar         and detect thoughts due to its alien psychology.
+creatures see Goodman Games' DragonMech
+rulebook p. 181).                                            Challenge Rating: Same as the base crea-
+                                                         ture +1.
+    Whether this effect is reversible (something
+likely only if the terrestrial gods manage to defeat              Sample Lunar-cursed
+the lunar gods or at least manage to reduce their
+influence from current levels) is unknown at this            This example uses a mountain lion as the
+time.                                                    base creature.
+
+         Appearance Changes                                  There is something odd about this mountain
+                                                         lion. Not only is it approaching you without any
+    A lunar-cursed creature's blood vessels grow         sort of fear or reluctance, you also notice that its
+abnormally large, becoming ribbed or corrugated          skin appears to bulge and pulse in several places.
+and undulating disturbingly beneath its skin. The
+blood of a lunar-cursed creature turns a creamy,             Lunar-cursed mountain lion: CR 3;
+semitranslucent white in color and takes on an           Medium animal (lunar); HD 3d8+6; hp 19; Init
+oily consistency; when cut, the blood of a lunar-        +4; Spd 40 ft., climb 20 ft.; AC 15, touch 14, flat-
+cursed creature never sprays but oozes.                  footed 11; Base Atk +2, Grp +5; Atk +6 melee
+                                                         (1d6+3, bite); Full Atk +6 melee (1d6+3, bite)
+       CREATING A                                        and 2 claws +1 melee (1d3+1); Space/Reach
+ LUNAR-CURSED CREATURE                                   5ft./5ft.; SA Improved grab, pounce, rake 1d3+1;
+                                                         SQ Low-light vision, lunar, scent; AL N; SV Fort
+    "Lunar-cursed" is an acquired template that          +5, Ref +7, Will +2; Str 16, Dex 19, Con 15, Int
+can be added to any terrestrial animal with an           2, Wis 12, Cha 6.
+
+                                                             Skills and Feats: Balance +12, Climb +11,
+                                                         Hide +8*, Jump +11, Listen +6, Move Silently +8,
+                                                         Spot +6; Alertness, Weapon Finesse.
+
+
+                                                    7
+
+An Ancient Dungeon Has Been Discovered
+
+    Setup: Shortly after entering a city-  18          there's a wizard hiding beneath the
+mech the player characters are                         docking bay that knows the truth
+approached by a man offering to sell                   about the Dungeon of Chalvor. I'll
+them information about a "lost" dun-                   guide you to him . . . for a small fee,
+
+geon. If they pay the man the 20 gold                  of course."
+
+he requests, he gives them a map and                   If the player character's pay the man
+
+tells them that the dungeon was recently               10 or more gold he leads them to the dirtiest
+
+revealed when a meteor strike sheared the side levels of the city-mech and directs them to a
+
+off of a large mountain in the Boundary Peaks. If small, hidden room in which the wizard is said
+
+they decide to spend some time investigating the to live. He then thanks them for the pay and sets
+
+map - and rumored dungeon - before setting off off to return to the upper levels.
+
+on an expedition, they may learn the following.        The wizard, calling himself Grease [male
+
+Failed Gather Information Check: "You're human, wizard 15, hp 39], gives the player
+
+talking about the Dungeon of Chalvor, I assume. characters a map that is almost identical to the
+
+My pap used to spend nights at the tavern telling one they already possess. This map, the wizard
+
+us about his escape from that dungeon. He said claims, is accurate.
+
+that was back before the lunar rains, but he               Source: Josef Gaarti [male human, Expert
+weren't that old. A group set off in search of the     3, hp 7], a man in his 30s who works as a mes-
+dungeon from here several years ago, but I don't       senger and skilled laborer. The man thinks rather
+know what became of them. The dungeon                  highly of himself and constantly puts down and
+exists, that's for sure. I heard someone on the        threatens those around him, but if confronted he
+upper levels has a map to the dungeon. Have            reveals himself to be a coward; Josef will prom-
+you tried checking with him for information?"          ise anything to avoid injury.
+
+    Source: Jacob [male human, Commoner                    Follow Up: If the player characters choose
+1, hp 2], a young man of 17 with short, brown          to journey to the site of the dungeon the DM will
+hair and a constant grin. Jacob is quite smart but     need a dungeon complex. We've included a map
+poor and gets by working odd jobs aboard the           (see p. 10) for a possible dungeon complex but
+city-mech for anyone that will have him. He can        it will be the DM's job to stock the map to suit
+frequently be found in the marketplace working         his players and campaign. If you need a dun-
+for any number of different merchants - it's           geon that's completely ready for use you may
+almost as if he knows them all.                        want to give Goodman Games' Dungeon Crawl
+
+Successful Gather Information Check: Classics line a try. Check the Goodman Games
+
+"You bought that scrap of trash? Yes, there's a website - www.goodmangames.com - for
+
+dungeon somewhere out there in the Boundary information on the series.
+
+Peaks but I can promise you that Collector - he's          For those that wish to create their own dun-
+the one that stole your gold and gave you that         geon, we've included a new monster to populate
+garbage - has no idea where it is." The man's          the dungeon with. See the next page.
+voice becomes subdued, conspiratorial. "But,
+
+
+                                                    8
+
+                    USKCHAROTHMOSI (LUNAR SPIDER)
+
+                      Medium Aberration (Lunar)
+
+Hit Dice:             6d8+12 (39 hp)
+
+Initiative:           +4
+
+Speed:                40 ft. (8 squares), climb 40 ft.
+
+Armor Class:          17 (+4 Dex, +3 natural), touch 14, flat-footed 13
+
+Base Attack/Grapple:  +4/+6
+
+Attack:               Bite +8 melee (1d6+2 plus paralysis)
+
+Full Attack:          Bite +8 melee (1d6+2 plus paralysis) and 2 claws
+                      +3 melee (1d4+1)
+
+Space/Reach:          5 ft./5 ft.
+
+Special Attacks:      Paralysis, pounce, web
+
+Special Qualities:    Damage reduction 5/piercing or slashing, darkvision 120 ft.,
+                      lunar, tremorsense
+
+Saves:                Fort +4, Ref +9, Will +7
+
+Abilities:            Str 14, Dex 19, Con 14, Int 8, Wis 15, Cha 8
+
+Skills:               Climb +13, Craft (trapmaking) +4, Hide +10*, Move Silently +10*,
+                      Spot +8
+
+Feats:                Multiattack, Weapon Finesse (bite)
+
+Environment:          Underground or lunar
+
+Organization:         Solitary, colony (2-8), infestation (9-28)
+
+Challenge Rating:     5
+
+Treasure:             Standard
+
+Alignment:            Usually lawful evil
+
+Advancement:          7-9 HD (Medium); 10-15 HD (Large)
+
+Level Adjustment:     -
+
+    Uskcharothmosi appear as thickset spider-          throw their webs. The other two pairs of legs
+like creatures (hence the name lunar spider).          end in spider-like feet and it is these that the
+                                                       uskcharothmosi relies on for movement.
+    Their bodies and heads are massive blobs of
+corrugated and rubbery sickly-gray flesh, which            Unlike many other lunar creatures,
+sit on three pairs of spindly legs that are coved      uskcharothmosi prefer to create communal lairs.
+with thousands of bristly hairs and look like they     These they surround with their webs for protec-
+could never support the creatures' weight.             tion and use as a base to sortie from when in
+Despite their awkward appearance, uskcharoth-          search of food.
+mosi are surprisingly swift and nimble.
+                                                           A typical uskcharothmosi's body is 6 feet
+    An uskcharothmosi's front pair of legs is          long and the creature weighs about 400 pounds.
+noticeably shorter than the hind two pairs and
+each leg ends in a pair of clawed `fingers'. These                      COMBAT
+fingers are used in combat, to manipulate
+objects (clumsy manipulation at best), and to              Uskcharothmosi prefer to lie in ambush for
+                                                       their prey, waiting for it to stumble into a net or
+
+
+                                                     9
+
+otherwise be distracted and then rush from their            Web (Ex): An uskcharothmosi can throw a
+hiding place. Once in combat uskcharothmosi             web six times per day. This is similar to an attack
+rely on their paralyzing bite to freeze as many         with a net but has a maximum range of 50 feet,
+opponents as possible. Only when all opponents          with a range increment of 10 feet, and is effective
+are paralyzed or dead do uskcharothmosi carry           against targets of up to Medium size. The web
+off their prey.                                         anchors the target in place, allowing no move-
+                                                        ment.
+  USKCHAROTHMOSI SILK
+                                                            An entangled creature can escape with a DC
+     The silk that the uskcharothmosi use to            15 Escape Artist check or burst the web with a
+weave their webs is quite sturdy and can be             DC 23 Strength check. The check DCs are
+used to fashion superior rope.                          Constitution-based, and the Strength check DC
+                                                        includes a +8 racial bonus. The web has 12 hit
+     A typical 50' length of uskcharothmosi silk        points, hardness 0, and takes double damage
+rope has 6 hit points and can be burst with a           from acid but only half damage from fire.
+DC 26 Strength check. It is so supple that it
+provides a +2 circumstance bonus on Use                     Uskcharothmosi can also create sheets of
+Rope checks. It costs 25 gp and weighs 6 lbs.           sticky webbing from 5 to 60 feet square. They
+                                                        usually position these to snare flying creatures
+    Lunar (Ex): An uskcharothmosi takes only            but can also try to trap prey on the ground.
+half damage from most elemental attacks (air, fire,     Approaching creatures must succeed on a DC 20
+and water) and takes no damage against such             Spot check to notice a web, or they stumble into
+elemental attacks on a successful save. An              it and become trapped as though by a successful
+uskcharothmosi takes double damage from all             web attack. Attempts to escape or burst the web-
+earth-based attacks and magic (such as spells           bing receive a +5 bonus if the trapped creature
+with the Earth descriptor). An uskcharothmosi           has something to walk on or grab while pulling
+receives a +10 bonus to saves against mind-influ-       free. Each 5-foot-square section has 12 hit points,
+encing effects (charms, compulsions, phantasms,         hardness 0, and takes double damage from acid
+patterns, and morale effects), mind blasts and          but only half damage from fire.
+psionic attacks, and detect thoughts due to its
+alien psychology.                                           An uskcharothmosi can move across its own
+                                                        sheet web at its climb speed and can determine
+    Paralysis (Ex): An uskcharothmosi secretes          the exact location of any creature touching the
+anesthetizing saliva. A target hit by the               web.
+uskcharothmosi's bite attack must succeed on a
+DC 15 Fortitude save or be paralyzed for 2d4                Skills: Uskcharothmosi have a +4 racial
+rounds. The save DC is Constitution-based.              bonus on Craft (trapmaking), Hide, Move Silently,
+                                                        and Spot checks and a +8 racial bonus on Climb
+    Pounce (Ex): If an uskcharothmosi charges a         checks. An uskcharothmosi can always choose to
+foe, it can make a full attack.                         take 10 on Climb checks, even if rushed or threat-
+                                                        ened. An uskcharothmosi uses its Dexterity mod-
+    Tremorsense (Ex): An uskcharothmosi can             ifier for Climb checks.
+detect and pinpoint any creature or object within
+60 feet in contact with the ground, or within any           *Uskcharothmosi have a +8 racial bonus on
+range in contact with the uskcharothmosi's webs.        Hide and Move Silently checks when using their
+                                                        webs.
+
+                                                            Saves: In addition to an aberration's good
+                                                        Will save, uskcharothmosi also have good Reflex
+                                                        saves.
+
+
+                                                  10
+
+                                                      This sample dungeon was created from
+                                                      SkeletonKey Games' e-Adventure Tiles
+                                                      series. To create dungeons of your own
+
+                                                             design - at miniatures scale - visit
+                                                                 SkeletonKey Games' website at
+                                                                www.skeletonkeygames.com.
+
+Map artwork � Ed Bourelle, used with permission.
+
+
+                                                    11
+
+That Lunite is Some Valuable Stuff
+
+    Setup: The player characters are in        21       out as a tracker, guide, or bodyguard.
+a marketplace in search of new equip-                   He's currently between jobs and is
+ment when they overhear a merchant                      concentrating more on spending the
+offering a large number of gold pieces                  spoils of a recent expedition than he
+
+for a special type of metal he calls lunite.            is searching for work. Haimar's animal
+
+Before they can get to the merchant to                  companion is a monstrous spider.
+
+inquire about the metal he is lost in a crowd           Follow Up: If the player characters
+
+of people. Asking around about lunite, the player choose to set off on a mining expedition they'll
+
+characters are likely to learn the following.           need to watch the skies for a large meteorite
+
+Failed Gather Information Check: since - according to those who know - lunite is
+
+"Lunite? Someone's been feedin' you a line, boy." only found in the largest of meteorites that hit the
+
+Maniacal laughter. "Sounds like a good lie to get earth. A successful DC 20 Gather Information
+
+ya to buy some worthless scrap of iron. I would- check points them toward a large meteorite that
+
+na be takin' any "lunite" if I was you, boy. The recently crashed in Stenian Confederacy territory.
+
+only `lunar metal' that means a damn is mensite!" Though the meteorite was destroyed by Stenian
+
+(See the DragonMech rulebook, p. 140.) mechs, there is a chance that some sizable frag-
+
+Glances left, and then right. "You have a copper ments containing lunite could be found in the
+
+for a poor ole lady, boy?"                              area. (Note: If the player characters have played
+
+If the player characters give the woman a through Shardsfall Quest, the first
+
+copper, she'll thank them and go back to her DragonMech adventure by Goodman Games,
+
+business (which appears to be begging).                 they'll already know about this particular mete-
+
+    Source: Hattie [female human,                       orite.) It should take roughly 2d4+1 days after
+Commoner 1, hp 1], an old woman that spends             they begin their search before a suitable mete-
+her time begging. She's a constant source of inac-      orite strikes close to the player characters.
+
+curate information. Anyone that gives her a coin        If they prefer to leave metal prospecting and
+
+is an instant friend that she'll seek out anytime mining to the experts, the player characters could
+
+she has "valuable" information.                         once again encounter lunite as either a treasure
+
+    Successful Gather Information Check:                item or special piece of equipment that they may
+"Yes, there actually is lunite. It comes down dur-      purchase.
+
+ing the lunar rains, hidden within the largest
+
+meteorites and fragments that pound the earth at
+
+night. Some say they've found the pure metal in              LUNITE QUALITIES
+small, fist-sized chunks, but those that say that
+are liars. I've heard many a craftsman say that             Only after it has been extracted from its ore
+he'll pay a handsome sum for pure lunite."              and properly forged (a process requiring cold
+                                                        forging much like cold iron) does lunite reveal
+    Source: Morgan Haimar [male elf, clock-             its properties.
+work ranger 8, hp 48], a tall, fair-skinned elf
+wearing a dark gray cloak and mithral chainmail.
+
+Haimar works as an agent-for-hire, hiring himself
+
+
+                                                      12
+
+    Forged lunite of at least one pound in mass           that bypasses the damage reduction of certain
+(weight) always sheds light equivalent to a light         lunar powerful creatures much like other
+spell (bright light in a 20-foot radius, shadowy          special materials, such as adamantine or cold
+light in a 40-foot radius); lunite items of less          iron, do.
+mass than one pound shed only as much light as
+a candle (no bright illumination and shadowy                  For example, much like a devil may have
+illumination in a 5-foot radius). The light cannot        damage reduction to every kind of weapon
+be shut off. A weapon, armor, or other item               except one that is both good and silver, so a
+made from lunite cannot be concealed when                 lunar dragon might have damage reduction to
+uncovered or drawn.                                       every sort of weapon except for one forged
+                                                          from lunite.
+    In addition to this light-generating quality,
+lunite has some form of bond with creatures of                Including this idea of damage reduction
+lunar origin and is capable of detecting the pres-        gives the DM a way to make lunar creatures
+ence of lunar creatures. Any time a creature of           more powerful without having to alter their
+lunar origin comes within a 30-foot radius of             basic statistics. For example, a particularly
+forged lunite (this must be at least a one pound          powerful lunar dragon might have damage
+mass as anything less does not detect the pres-           reduction 20/lunite, making it virtually imper-
+ence of lunar creatures), the metal glows even            vious to any weapons individuals on
+more brightly, shedding light equivalent to a             Highpoint possess and even rendering mech
+daylight spell (bright light in a 60-foot radius,         weapons relatively ineffective unless they are
+shadowy light in a 120-foot radius) until the             made of lunite.
+creature is out of range once again. At the DM's
+option, lunar creatures may be able to avoid                COMMON LUNITE ITEMS
+detection by succeeding at a Will save (DC 15)
+with success indicating that the lunar creature is            The most common lunite items by far are
+able to mask its origins from the lunite.                 lunite lanterns. These items are usually craft-
+                                                          ed to appear exactly like normal lanterns
+    Beyond these properties, forged lunite is             except that they generate their own light at
+exactly like steel in its ability to be used for          all times and thus never burn out or require
+weapons, armor, and other items; it confers no            refueling. Lunite lanterns are especially
+special advantages or imposes any special dis-            prized on city-mechs as they not only provide
+advantages to such items.                                 unending and pollution-free light, but can
+                                                          also be used to warn of the presence of lunar
+    Due to scarcity, any item, weapon, or armor           creatures.
+made from lunite costs ten times as much as its
+normal counterpart. This increase in cost is strict-          Those that battle lunar creatures also
+ly due to supply and demand; masterwork and               value lunite weapons and armor. Such arms
+enchantment costs for items made from lunite              and armor are especially prized by the clerics
+are not affected. Items without metal parts can-          and paladins of the terrestrial gods who not
+not be made from lunite.                                  only value the metal's detection qualities but
+                                                          also see the constant light as a fitting symbol
+    DAMAGE REDUCTION                                      for their on-going struggle against the lunar
+                                                          gods and their servants.
+    In addition to the qualities already listed,
+at the DM's discretion lunite can be a metal
+
+
+                                                     13
+
+            A Lost City Has Been Rediscovered
+
+    Setup: Sitting in a crowded pub or         23            Source: Grunnar the Grimy
+tavern one night the adventurers hear                    [male dwarf, Expert 2, hp 5], a
+tales of a lost city that has been recent-               filthy dwarf that makes his living
+ly rediscovered near the Boundary                        fixing broken machinery (some say
+
+peaks. Amazingly, the stories tell of a                  that his business exists because he
+
+surface city that has survived the lunar                 sneaks in and breaks machinery and
+
+rains unscathed. If they look deeper into the            then offers to fix it for a lower rate than his
+
+matter, the player characters are likely to learn the competitors). Grunnar is commonly found
+
+following.                                               drunk outside the nearest tavern or hurrying
+
+    Failed Gather Information Check: "I've               on his way to a job. Checking around indicates
+heard of the city - Platia is the name of it. It's       that the dwarf doesn't have many friends.
+
+somewhere in the northern area of the Boundary           Follow Up: Locating Platia is a difficult
+
+peaks and, I hear, there's an old trail that leads task for any that have never been there. If the
+
+through the rocky terrain that was recently player characters attempt to find the ruined city
+
+widened and cleared so that mechs could use it. they'll have an adventure ahead of them. Many
+
+I don't know how the city survived but it did. conmen and thieves will offer to sell maps to
+
+They say the streets are made of gold and all of Platia but finding an accurate map should take
+
+the treasures of the past were hidden in the city. several weeks of game time. Once the player
+
+I think it's a wizard that saved the city."              characters reach the city they find that it is
+
+    Source: Harland Micajah [male human,                 largely destroyed, housing only a few hundred
+Fighter 3, hp 21], a towering black man, almost          people, and as poor as it is dirty. Nevertheless,
+six and a half feet tall with massive shoulders and      there are some items of value to be found in
+thick, powerful arms and legs. Harland is a free-        the city - see below for a brief history of Platia
+lance adventurer that often works with a group           and the treasures that are held, often unknow-
+out of Glatek. Harland is reluctant to say too           ingly, by its remaining residents.
+
+much since his crew is planning to explore the
+
+city themselves.
+
+    Successful Gather Information Check:                     HISTORY OF PLATIA
+"Platia is what `cher talkin' about, lad. Survived
+the rains unharmed? Not bloody likely. Platia is a           Platia and its surrounding lands had
+decimated wasteland on the surface, just like            already been isolated for several centuries
+everything else around us. The survivors live            prior to the coming lunar rains. Able to pro-
+underground like a lot of those fools without a          duce everything that was needed for its popu-
+city-mech to call home. I hear there's some good         lation and governed by a council that focused
+treasures up there in Platia - those idiots don't        on building a peaceful, self-contained society,
+even know what they've got. I've half a mind to          Platia had little contact with the outside world
+go there myself and swindle those fools out of           except for the occasional traveler or tradesman
+the good stuff."                                         that happened by.
+
+
+                                                    14
+
+    Then, some four hundred years before the            those of others, and those that escaped this
+coming of the lunar rains, after suffering              fate could do little more than merely struggle
+through a plague whose origins were eventu-             to survive.
+ally traced to a traveling merchant, the city
+council completely closed off Platia to all out-          PLATIA IN THE PRESENT
+siders on penalty of death. With this edict
+strictly enforced, what little trade and contact            The residents of Platia today are nothing
+there had been with the outside world ceased            like their forefathers. Beaten down by the
+and, within two generations, Platia had passed          decades of destruction, the Platians are a
+from memory.                                            small, fragmented, and despondent people
+                                                        that exist only because the innate will to live
+    Through careful management of its                   is stronger than the desire to die; none but the
+resources and a program of stringent popula-            oldest Platians even have an inkling of their
+tion control, Platia spent the centuries until the      history.
+coming of the lunar rains in peace and relative
+prosperity. Although innovation and curiosity               As a result, most Platians go through life
+were discouraged by a strictly enforced set of          with a fatalistic attitude and an expectation
+laws that regulated almost every aspect of life,        that things are only going to get worse. Even
+from the crafting of goods to the planting of           the recent appearance of outsiders and the
+fields to one's place in society, these same            massive machines they bring with them, rather
+laws guaranteed specific rights, freedoms, and          than being seen as signs of hope, are viewed
+certainties to every citizen of Platia. Thus,           by the Platians as yet one more sign of how
+while no Platian could rise, neither could they         far their civilization has fallen and how little
+fall and so life in Platia changed not at all in        control they have of their lives.
+over four centuries. Then came the lunar rains.
+                                                            Platia is an open city rife for conquest and
+    In less than a generation, Platia was deci-         domination and it is hard not to notice this
+mated. While the destruction of the city was            within a few moments of arriving within the
+not any more severe than that faced by scores           city. Already opportunistic traders, petty war-
+of other surface cities, the residents of Platia        lords, ruthless outlaws, and merciless slavers
+were uniquely unprepared to deal with this              mingle in the ruins of Platia, grabbing who
+catastrophe. Whereas a resident of Rook or              and what they can while the demoralized
+Lebra might mourn the destruction of her city,          Platians simply stand by and watch, too
+she knew that there were other cities and               despondent to put up any resistance.
+other places to go, but for the Platians, their
+city was their entire world; paralyzed by their            TREASURES OF PLATIA
+own ignorance, they could do nothing but
+cling to their crumbling city.                              The Platians value little beyond what they
+                                                        need to remain alive (i.e. food, shelter, wood
+    The laws that had guided Platia through             for fires, etc.). This, combined with their
+centuries of stability had no answer to the             defeatist mindset (many literally believe that
+unending lunar rains and the predations of              they deserve to be robbed and taken advan-
+lunar dragons and, as the houses of Platia
+were pounded down, so was its civilization.
+Order and law gave way to chaos and anar-
+chy. Many Platians succumbed to madness
+and despair, often taking their own lives or
+
+
+                                                        15
+
+tage of while others just don't care) makes them            of jade relative to the city's population that vir-
+and their city prime targets for exploitation by            tually everyone, from the wealthiest to the poor-
+those with little qualms about taking advantage of          est, wore it as an ornamental stone in everything
+others.                                                     from earrings to necklaces to bracelets. Even
+                                                            today Platians still wear a significant amount of
+    So what is there to exploit in all of the rub-          jade, although this is more so out of habit and
+ble? Are there mountains of gems and magic lying            tradition than actually valuing it.
+in hidden caches? Are the streets really made of
+gold? Well, no, at least not in the literal sense. But          Other kinds of gemstones were also in use
+for those with a head for business, there is plen-          and can be found by those willing to look in the
+ty of opportunity to be found among the ruins of            rubble or don't mind robbing graves, however
+Platia.                                                     none come anywhere close to jade in terms of
+                                                            abundance, especially after the city began its cen-
+             Valuable Metals                                turies of isolation.
+
+    Given the isolation of Platia there isn't a lot of                           Art
+valuable metal to be had. In fact, prior to the
+lunar rains the economy of Platia worked on a                   One of the few ways of expressing individu-
+highly regulated barter system based on loaves of           ality and imagination in Platian society was
+bread (i.e. one sheep is equal to 200 loaves of             through artwork; rare was the citizen of Platia that
+bread, etc.). As a result, gold and other precious          was not skilled in some form of art (i.e. oratory,
+metals had no actual economic value (they still             drama, sculpture, mosaics, etc.).
+don't; any trading with the Platians is done on a
+barter system). However, this does not mean that                Because of this, during its heyday the city
+there aren't any precious metals available.                 was filled with artistic treasures of every kind,
+                                                            both big and small. Many of these artistic treas-
+    As everywhere, there was gold, silver, cop-             ures, especially the large statues that could be
+per, and even some platinum in the city before its          found on almost every street corner, were
+self-imposed isolation. Having no economic                  destroyed during the lunar rains. But considering
+value, the Platians used these metals in works of           how literally every nook and cranny of every
+art (chiefly jewelry) or just collected them (much          home featured art, there are still plenty of artistic
+like someone might collect figurines or interesting         treasures to be found.
+rocks). Thus, while there are no great treasure
+piles to be found, the precious metals that are                 From intact wall and floor mosaics to life-like
+there have been ignored by the Platians and are             sculptures, detailed paintings to ornate oil lamps,
+otherwise unguarded.                                        fine rugs to highly decorated furnishings; those
+                                                            that sift through the rubble carefully have little
+                    Gems                                    trouble unearthing some small treasure. Then
+                                                            there are the basements.
+    Like all peoples, the Platians appreciated the
+beauty of gems and gemstones did have value in                  Many Platian families stored less successful or
+Platian society.                                            popular pieces in their basements (to destroy
+                                                            anything artistic was considered morally repre-
+    Chief among the Platian gemstones was                   hensible). These pieces, while poor by Platian
+jade, which was locally mined from a large                  standards of the time, were still very good by
+deposit nearby (although largely played out                 Highpoint standards, and that was before the
+even before the coming of the lunar rains, there            lunar rains. Today, with the destruction of so
+is still some jade in the mine to be found by               much, even common pieces of Platian art com-
+those willing to look). So large was the quantity           mand masterwork prices in the markets of the
+
+
+                                                       16
+
+city-mechs and the few cities with people                  turing) nature. However, Platian spellcaster did
+wealthy enough to be able to afford them.                  excel at crafting artistic magic items (i.e. paintings
+                                                           using various illusion spells, glass spheres that
+                Base Metals                                glow with an inner light, animated statues, etc.)
+                                                           and Platian clerics produced a fair share of com-
+    A metal that Platia does have in abundance is          munity-focused (chiefly healing and curing) items.
+iron; there is a significant deposit of iron ore just
+outside of the city. The Platians did use iron for                            People
+forging farm tools, in artwork, and the making of
+arms, but never in any truly significant amounts;              A final resource are the Platians themselves.
+there was only one small mine tapping the                  While their forefathers were once accomplished
+deposit and that hasn't been used, except as a             artists, craftsmen, and farmers, the Platians of
+refuge from the lunar rains and dragons, in                today are little more than primitives. In the cen-
+almost a century. With the ever-increasing                 tury since the coming of the lunar rains, the
+demand for metal on Highpoint this largely                 Platians have lost virtually all their civilization's
+untapped resource is arguably the most valuable            storehouse of knowledge in their struggle merely
+commodity possessed by Platia.                             to stay alive. As a result, the Platians have little to
+                                                           offer but their bodies.
+    There are also deposits of copper, nickel, and
+zinc in the immediate area, also largely untapped.             Naturally, there are individuals in Platia today
+These deposits are significantly smaller than the          that realize this (it is in fact why they are there)
+iron deposit but they are valuable nonetheless.            and it is only a matter of time before a sufficient-
+                                                           ly large amount of the native Platian population
+               Magic Items                                 finds its way into the bowels of mechs and the
+                                                           entire Platian civilization is truly and permanent-
+    Platian society as a whole had little use for          ly extinguished.
+magic items, especially of a military (i.e. adven-
+
+              SAMPLE PLATIAN TREASURE
+
+    The following treasure is representative of what individuals searching the rubble of Platia
+might find. For more treasure ideas, both magical and mundane, see Ronin Arts' 101 Collection
+and A Dozen . . . Collection One.
+
+                                    Platian Jewel Box
+
+    Appearance: This small wooden box is some four inches wide, two inches long, and two
+inches deep. Its exterior features exquisite wooden inlays of various sheaves of grain. The box's
+hinged lid has no lock. The box's inside is lined with yellow velvet upon which a number of
+teardrop-shaped pieces of jade lie.
+
+    Appraise Information: DC 16. This is a very fine jewel box indeed and, although it has
+suffered noticeable scratching due to the collapse of its owner's house, it is otherwise intact.
+
+    There are a total of 17 pieces of jade in the box. The worked form of the jade pieces sug-
+gests that they were ultimately intended for use in a larger piece.
+
+    Value: 2,840 gp (500 gp for the box, 2,340 gp for the jade).
+     Special Rules: None
+
+
+                                               17
+
+                 A City-Mech Was Destroyed
+
+    Setup: While aboard a city-mech          25         expeditions to find treasure though
+word spreads quickly that another
+city-mech has been destroyed and                        few ever find anything of any real
+most of the rumors point to a lunar
+                                                        value.
+
+                                                        Successful                 Gather
+
+dragon. Whispers spread telling tale                    Information Check: "That rumor
+
+after tale of how the giant lunar dragon           about Rebirth being destroyed? It's
+
+attacked and completely destroyed the city-        nothing but a rumor, completely false. Now
+
+mech. The name of the destroyed city-mech is it is true that a swarm of young lunar dragons
+
+unimportant since the rumor is blatantly false; were sighted near Rebirth about a week ago,
+
+it just can't be the name of the city-mech the but I'm hearing that they weren't lunar dragons
+
+player characters are currently aboard. Of at all but rather some weird new lunar creature
+
+course, the rumor won't die down anytime that's as big as a man and flies. Some say that
+
+soon and the player characters won't be able there are wizards that will pay up to 2,000 gold
+
+to escape reports like the following.              for the corpse of one of those creatures -
+
+Failed Gather Information Check: "It's something about how they're useful for spell-
+
+all that anyone's talkin' about. Rebirth was casting."
+
+totally destroyed by about the biggest lunar       Source: Fra'nck Tharnaa [male human,
+
+dragon that's ever existed. They say it was at Fighter 12, hp 80], a short, thick man with a
+
+least half again as big as the city-mech and eas- heavy beard and bushy eyebrows. Tharnaa
+
+ily ripped the mech to pieces, killing everyone works as a bodyguard for an influential mer-
+
+inside before it moved on. Some of us are get- chant and is well connected (since he spends
+
+tin' ready to go out to the wreck and get what- most of his time eavesdropping rather than
+
+ever we can off of it before it's stripped down guarding his client). Tharnaa may have more
+
+to a shell. They say a swarm of young lunar information on the strange lunar creatures -
+
+dragons have made a home in the burning and which wizards are offering the bounty -
+
+shell so iffin you're lookin' for some work we but it will take some gold to loosen his tongue.
+
+could hire you on to help kill whatever's inside If the player characters pay the fighter 50 gold,
+
+the city-mech."                                    he'll tell them the following:
+
+Source: Halver Greenteeth [male dwarf,             "Smoke, a steam mage that lives down in
+
+Expert 3, hp 6], a middle-aged scavenger. the guts of the city, is one of the wizards I've
+
+Halver is missing a leg and gets around with a heard is paying for those creatures. I don't
+
+crutch. He's been trying to save enough gold know what he's doing with them but many say
+
+to replace his leg for a decade now, but he's that he's already bought four corpses and is
+
+prone to blowing everything he manages to still looking for more."
+
+scrape together on whores and ale. Halver has          Follow Up: Several treasure hunters and
+a reputation in the city as a dwarf who is         salvagers set off to locate the destroyed city-
+always hatching some plan or other. Many a         mech, intent on recovering anything of value
+young adventurer has accompanied Halver on         that remains. If the player characters choose to
+
+
+                                                     18
+
+accompany the salvage teams, or if they set off          use the rumor to their advantage, perhaps by
+on their own in a race to be the first to claim the      selling "maps" to the site of the destroyed city-
+wreck, they'll have an impossible time finding           mech or hiring themselves out as guards to
+the destroyed city-mech (since the rumor is com-         protect the salvage operators (naturally
+pletely false). They will, however, encounter a          demanding payment up front).
+flight of the strange new lunar creatures.
+
+    The player characters could also attempt to
+
+Hit Dice:                LUNAR DRAKE
+Initiative:
+Speed:                Medium Dragon (Lunar)
+Armor Class:          5d12 +15 (47 hp)
+Base Attack/Grapple:  +2
+Attack:               40 ft. (8 squares), fly 80 ft. (average)
+Full Attack:          18 (+2 Dex, +6 natural), touch 12, flat-footed 16
+                      +5/+8
+Space/Reach:          Claw +8 melee (1d6+3)
+Special Attacks:      2 claws +8 melee (1d6+3) and bite +6 melee (1d6+1) and 2 wings
+Special Qualities:    +6 melee (1d4+1)
+Saves:                5 ft./5 ft.
+Abilities:            Breath weapon
+Skills:               Darkvision 60 ft., low-light vision, lunar, scent
+Feats:                Fort +7, Ref +6, Will +5
+Environment:          Str 16, Dex 14, Con 16, Int 6, Wis 12, Cha 7
+Organization:         Hide +10*, Listen +13, Move Silently +10, Spot +13
+Challenge Rating:     Flyby Attack, Multiattack
+Treasure:             Any land or lunar
+Alignment:            Solitary, pair, or flight (3-12)
+Advancement:          5
+Level Adjustment:     Standard
+                      Usually chaotic evil
+                      5-6 HD (Medium); 7-12 HD (Large)
+                      -
+
+    Lunar drakes appear as squat, toad-like                  Lunar drakes prefer to travel in flights,
+creatures with four stumpy legs and fat, stubby          destroying anything they encounter and then
+wings. The wide mouths are filled with rows of           moving on without pause.
+sharp teeth, much like a shark, and their feet
+end in sharp claws. The skin of a lunar drake                A lunar drake's body has a 6-foot girth and
+is a smoky black interlaced by a thick network           is about 7feet tall when the creature stands on
+of pulsing black blood vessels.                          its hind legs. It weighs about 350 pounds.
+
+
+                                                  19
+
+                 COMBAT                               until the arrival of the lunar dragons upon
+                                                      Highpoint, such breath weapons break
+    Lunar drakes prefer to either remain still        through all but the mightiest of protective
+on their perches or to fly high above the             magic and this fact has contributed not
+ground and out of sight of land-bound crea-           insignificantly to the lowered status that ter-
+tures, then suddenly attack by diving onto            restrial sorcerers, wizards, and clerics find
+their prey.                                           themselves having to endure.
+
+    Breath Weapon (Su): 30-foot line, once                Until the arrival of the lunar creatures the
+every 1d4 rounds, damage 3d10 lunar energy,           most common means of protecting oneself
+Reflex save DC 15 half. The save DC is                against any form of energy was to engage the
+Constitution-based.                                   services of a spellcaster (or to be one) and
+                                                      make us of abjuration magic either in the
+    A lunar drake's breath weapon is a line of        form of a spell (the most common being pro-
+lunar energy. It looks like a burst of black          tection from energy and resist energy) or craft-
+lightning. No terrestrial equivalent exists, and      ed into a magical item (which also relied
+the breath weapon bypasses all resistance to          mostly on the aforementioned spells); when
+fire, cold, and other such forms; only blanket        such protections failed, those that could wield
+energy resistance can repel it.                       them were also seen to have failed.
+
+    Lunar (Ex): A lunar drake takes only half             Since that time, much effort has been ded-
+damage from most elemental attacks (air, fire,        icated by spellcasters towards solving the rid-
+and water) and takes no damage against such           dle of lunar energy. Unfortunately, due to the
+elemental attacks on a successful save. A             complete lack of cooperation from the lunar
+lunar drake takes double damage from all              dragons or drakes, almost all research must
+earth-based attacks and magic (such as spells         be done using the corpses of these beasts
+with the Earth descriptor). A lunar drake             (understandably most spellcasters are reluc-
+receives a +10 bonus to saves against mind-           tant to take their theories straight to the field
+influencing effects (charms, compulsions,             and weather a lunar dragon's breath weapon
+phantasms, patterns, and morale effects),             to see if they were right).
+mind blasts and psionic attacks, and detect
+thoughts due to its alien psychology.                     As a result, the corpses of dead lunar
+                                                      dragons and drakes fetch a high price; prices
+    Skills: Lunar drakes have a +4 racial             approaching 100 gp per Hit Die are not
+bonus on Listen and Spot checks. *A lunar             unknown (the DM should roll 2d4 and multi-
+drake gains a +4 racial bonus on Hide checks          ply this result by 10 and in turn multiply that
+in areas of shadowy illumination.                     by the Hit Dice of the lunar dragon or drake
+                                                      to come at the actual price).
+ A CORPSE, A CORPSE, MY
+KINGDOM FOR A CORPSE . . .                                What do the spellcasters do with these
+                                                      corpses? They dissect them, hurl magic at
+    Arguably the greatest weapon possessed            them, subject them to trials of fire, acid, cold,
+by lunar dragons and lunar drakes is their            electricity, etc.; in short, they do everything
+breath weapons. Composed of lunar energy, a           they can think of to unlock the secrets behind
+type of energy that was completely unknown            lunar energy.
+
+
+                                                  20
+
+      LUNAR ENERGY                                    decent amount can't be carried on someone's
+                                                      back), but the DM may decide to require
+    Ultimately it is up to the DM to decide           more; a good measuring stick in such an
+whether such research efforts pay off and, if         instance would be to demand a Hit Die worth
+they do, when. Keeping in mind that the               of flesh (somewhere around 30 pounds; too
+inability to easily protect against lunar energy      much to really carry effectively on anything
+has a profound impact on the current situa-           but a mech and it also makes it easy to deter-
+tion on Highpoint, the DM should carefully            mine how many uses one gets out of that
+consider how to deal with this issue; there is        lunar drake corpse).
+nothing wrong with simply leaving things as
+they are.                                                 Along this same line, the DM may also
+                                                      decide to give Highpoint spellcasters the abil-
+    That being said, for DMs wishing to tap           ity to use lunar energy offensively. In this case
+into lunar energy as a means of expanding             the inclusion of the flesh of a lunar creature
+their campaign, here are some suggestions:            as a material component allows the wizard to
+                                                      alter the energy patterns of evocation spells
+        A Pound Of Flesh . . .                        (i.e. fireball, lightning bolt) to use lunar ener-
+                                                      gy instead. All aspects of the spell remain the
+    The DM might want to allow protection             same, except that the spell now draws upon
+from energy, resist energy, and similar spells        lunar energy instead of fire, acid, electricity,
+to ward against lunar energy as long as the           etc.
+spellcaster has access to the flesh of a lunar
+creature as a material component. The flesh               Note that these two developments could
+must be from a lunar creature that uses lunar         happen at different times, at the same time, or
+energy, such as a lunar dragon or a lunar             only one. Thus it is possible that Highpoint
+drake.                                                spellcasters learn how to defend against lunar
+                                                      energy, but not to use it. Or first learn how to
+    The minimum amount should be a pound              employ it offensively before discovering how
+of flesh (enough to where weight becomes a
+consideration, but not so much so that a
+
+       LUNAR ENERGY VS. OTHER TYPES OF ENERGY
+
+    While all types of energy cause equal damage to most creatures, various types of energy deal
+different amounts of their normal damage to most objects (including mechs). Consult the table
+below for how the energy form's normal damage is affected when it is used against an object
+or mech:
+
+Type of Energy   Damage to Objects (including mechs)
+       Acid                              Full
+       Cold
+                                    One-quarter
+    Electricity                          Half
+        Fire                             Half
+       Lunar                             Full
+       Sonic                             Full
+
+
+                                                      21
+
+to defend against it (in which case those                 (and would condemn those able to use the
+spellcasters that know how to cast a lunar                energy as being in league with the lunar
+energy bolt gain a serious advantage over                 gods, perhaps going so far as to actively hunt
+those that don't).                                        them down).
+
+   Just Another Energy Source                                 How would the terrestrial gods feel if
+                                                          their followers are suddenly able to wield the
+    In this case, Highpoint spellcasters                  energies of their lunar nemeses? How would
+unlock the secrets of lunar energy to the                 this affect the status of spellcasters? Certainly
+same extent as those of fire, air, water, acid,           those that could wield lunar energy would
+and sonic; lunar energy becomes just anoth-               rise in status, but what about those that
+er energy source to be unleashed or defend-               could not? Would their status drop even fur-
+ed against. Whether this happens after they               ther?
+first learn how to wield the energy using the
+flesh of lunar creatures as a material compo-                 While there are great possibilities for the
+nent, or without, is not as important as what             expansion of the campaign in allowing
+this does to the status of lunar energy and               broader access to lunar energy, the DM
+the campaign as a whole.                                  should consider these and other questions
+                                                          carefully before doing so.
+    Obviously, opening up the use of lunar
+energy to this extent will eliminate a lot of                     Corrupting Influence
+the "special" feel it has; after all, it is now just
+another energy source to be tapped by those                   A truly interesting twist would be to have
+with the know-how (although there may be                  the revelation of how to use lunar energy be
+very few of those). It is still very effective,           a trap laid by Andakakilogitat (for more
+since it continues to do full damage against              information on the Lunar God of Dragons
+objects and mechs much like acid and sonic                see Goodman Games' DragonMech rule-
+energy do (see Lunar Energy Vs. Other                     book p. 63-64). In this case, any Highpoint
+Types Of Energy boxed text), but it is now                spellcaster that taps into lunar energy risks
+subject to the same defenses as all other                 acquiring the lunar-cursed template (see p.
+forms of energy.                                          5) and becoming a servant of the lunar gods.
+
+    But more important than the effect on                     A handy mechanic for this is for the DM
+combat that reducing lunar energy to just                 to require a Spellcraft check (DC 15 + the
+another energy type will have is the effect               level of the lunar energy spell) each time a
+that being able to freely wield lunar energy              spell is cast using lunar energy, with failure
+will have on the attitudes of the campaign                resulting in the acquisition of the template
+world as a whole and especially the attitudes             and becoming a servant of the lunar powers
+of the peoples of Highpoint.                              (the DM might want to mitigate this transfor-
+                                                          mation by allowing the spellcaster a Will
+    Some might take it to be a clear sign that            save against a DC of 10 + the level of the
+the defenders of Highpoint are well be on                 lunar energy spell and, if the save succeeds,
+their way to controlling, or perhaps even                 the spellcaster does not transform).
+defeating, the lunar invasion while others
+might see it as a further extension of the
+lunar influence upon the terrestrial world
+
+
+                                             22
+
+            Reward Offered for Recovery of Book
+
+    Setup: While visiting a city-        25                     Successful  Gather
+mech or other community the play-
+er characters see a flyer offering a             Information Check: "Dear, that's
+reward for a book that was stolen
+                                                 all I'm hearing is about that book.
+
+                                                 The problem is that no one seems
+
+from a Legion merchant several                   to know exactly what the book is.
+
+weeks ago. Several adventurers and               Some say it's a wizard's spellbook,
+
+common folk are plotting to uncover the          packed with special spells for controlling
+
+thief and turn him in for the substantial and destroying mechs. But Father
+
+reward. So many people are after the reward Belcharnal, he's a member of my church, has
+
+that the rumors have grown so quickly - and discovered that it's actually a mech construc-
+
+are so filled with lies - that the chances of tion manual. He's tasked me to find the book
+
+the book being recovered decrease with since the reward would do our church good.
+
+every passing moment. A few rumors that Could I possibly join you? I know the direc-
+
+the player characters may hear include the tion the thief was last seen headed in."
+
+following.                                       Source: Finnbogi Pavel [male human,
+
+Failed Gather Information Check: Cleric 5, hp 27], a male human cleric
+
+"What I heard was a steam mage stole it and (Healing and Protection domains). Pavel
+
+run off to the south. He's goin' for a ship wears a simple supertunic and breeches and
+
+that's gonna take him across the ocean to his carries a small shield and heavy mace. He's a
+
+fortress. I'm lookin' for a few good people to quiet, relaxed man that spends his days pray-
+
+join with me so that we can catch `em and ing and attempting to convert others to his
+
+get the reward." Eyes the party closely, then religion. Pavel frequently journeys with
+
+belches. "You look like a tough enough crew adventuring companies - both to acquire
+
+to work fer me. What say you?"                   wealth for his god and to spread the message
+
+Source: Nears Darksteel [male dwarf, of his religion. He rarely remains with one
+
+Fighter 3, hp 19], a dwarf dressed in a red adventuring company for more than a month
+
+cloak and gearmail. Nears Darksteel is work- or two at a time.
+
+ing to become a legendary warrior and takes      Follow Up: If the player characters
+
+many, many reckless and needless risks choose to go after the thief they discover that
+
+when in combat. He's already developed a Reynold, a wizard, and Zach, a rogue, stole
+
+reputation as a trustworthy dwarf but it is his the book and have plans to sell it to a sage
+
+prowess in battle that he wishes to be known in Edge. The exact level of the thieves
+
+for. Darksteel is prone to losing himself in depends on the needs of your campaign and,
+
+brawls when he drinks too much (which is if necessary, the two have hired guards (orc
+
+frequently).                                     guards would make an excellent guard for
+
+                                                 these two). The book includes the design
+
+                                                 specifications for the two new Legion mechs
+
+                                                 listed below.
+
+
+                         23
+
+                    ARMORED SAINT
+
+    Size: Colossal
+    Power Source: Steam
+    Payload Units: 20 (extra weapon mounts)
+    Height: 36 ft.
+    Space/Reach: 15 ft. by 15 ft./15 ft.
+    Crew: 4 (weapons: 2)
+    Firing Ports: 13
+    Hit Dice: 48
+    Hit Points: 264
+    Critical Thresholds: Green, Yellow 132, Orange 66, Red 26
+    Base Initiative: -1
+    Speed: 60 ft. (armor plating, fast legs)
+    Maneuverability: Average
+    AC: 2
+    Hardness: 13 (armor plating, iron, colossal)
+    Base Melee Attack: +2
+    Base Ranged Attack: -1
+    Unarmed Damage: 1d12+10
+    Trample: largest Large; safe Large; damage 4d6
+    Saves: Fort 0, Ref -4, Will -
+    Abilities: Str 30, Dex 8, Con -, Int -, Wis -, Cha -
+    Mechcraft DC: 39
+    Base Planning Time: 78 days
+    Base Cost: 3,118 gp
+    Total Cost: 7,413 gp
+    Labor Requirements: 3,840 man-hours
+    Construction Time: 48 days (10 avg. laborers plus 1 overseers)
+    Special: Armor plating (+2 hardness, -10 ft. speed), extra weapon mounts (2 for 4 PU), fast legs
+(+20 ft.), steady feet (+4 to trip checks)
+
+                         Payload Usage
+
+PU Use
+
+4  Crew
+
+16 Onboard Weapons
+
+Location   Arc of Fire       Onboard Weapons                              Crew
+Right Arm  Melee                                                          1
+Left Arm   180� Forward  Weapon (Damage, Range in Ft., Other) PU          1
+                         Gargantuan sword blade (2d12+10/19-20 x3) 8
+                         2x linked huge flame nozzles (2d8/x2, 30 ft.) 8
+
+
+                                                             24
+
+                   Special                                       or stand that has been outfitted with a hook at
+                                                                 roughly waist height. The rider attaches a
+    Rider Platforms: In its role as an infantry                  leather strap or chain to this hook and attach-
+support mech (see General Information                            es the strap to another hook coming from his
+below), the armored saint is designed specifi-                   belt (all Legion riders wear a belt with such a
+cally for carrying infantry riders into combat;                  hook).
+the riders conserve their energy and make use
+of the mech's greater speed while heading to                         Once connected, the rider no longer needs
+the battlefield, deploying or fighting from the                  to make Balance checks to hold onto a mech
+mech once it arrives. To this purpose the                        (since the strap holds him in place) and can
+armored saint has been outfitted with eight                      attack with one or both hands without any
+rider platforms (two on each leg and four on                     danger; if the rider can stand the mech's
+the torso).                                                      motion, he can even sleep while strapped to
+                                                                 the platform.
+    Each platform is nothing more than a one-
+                       foot semicircular platform                    The rider can attach himself to, or detach
+                           extending from the mech               himself from, the strap or chain simply by
+                                     upon which the              removing the strap or chain from the hook on
+                                               rider can         his waist. Attaching or detaching the strap is a
+                                                        sit      move action that provokes an attack of
+                                                                 opportunity.
+
+                                                                 General Information
+
+                                                                 The armored saint is destined
+
+                                                                 to be the next generation of
+
+                                                                 Legion infantry mech and its
+
+                                                                 design is a quantum leap by
+
+                                                                 Legion standards. The mech is
+
+                                                                 designed to fill much the same
+
+                                                                 role as the dwarven incinerator;
+
+                                                                 like its dwarven counterpart,
+
+                                                                 the armored saint is not
+
+                                                                 designed to be deployed on its
+
+                                                                 own against other mechs
+
+                                                                 because it lacks enough
+
+                                                                 effective  anti-mech
+
+                                                                 weapons.
+
+                                                                      The armored saint's
+                                                                 purpose is two-fold: to
+                                                                 protect Legion mechs
+                                                                  that are vulnerable to
+
+                                                                   infantry attacks and to
+                                                                     lead Legion infantry
+                                                                      against lunar drag-
+                                                                       ons. It is for this sec-
+                                                                       ond purpose that
+
+
+                                                  25
+
+the armored saint was crafted to appear much              In place of the reserve crewman the
+like an armored warrior; Shar Thizdic felt that       armored saint can also take aboard a specialist.
+it would be more inspirational to have a mech         This is usually determined on a mission-by-
+design that resembled a human.                        mission basis. For example, if facing magical
+                                                      elven mechs, a wizard or sorcerer might occu-
+    One interesting aspect of the armored             py the position. Or, when working on covert
+saint's design, and one likely to be incorpo-         missions or when the object is to capture
+rated with other Legion mechs, is the fact that       enemy mechs, a stalker might occupy the posi-
+there is actually a surfeit of crew; even at its      tion; the stalker could even deploy directly to
+most basic, the mech has one more                     the enemy mech once the armored saint has
+crewmember than it needs to be at full com-           engaged in melee combat.
+bat effectiveness. This reserve crew slot
+means that if one of the crewmembers of the               Overall, the armored saint is a solid com-
+armored saint is removed from combat, the             bination of toughness, speed, and agility.
+reserve crewman can take his place; when not          Furthermore, the design shows clear evidence
+needed to take a fallen crewman's place, the          of having been influenced by Irontooth clan
+reserve crewman is expected to fire any per-          designs and, given its capabilities the armored
+sonal weapons or sling a bomb or two when             saint would be a welcome addition to the
+the mech is in combat.                                mech devils' arsenal.
+
+   Every step of the Armored Saint reverberated through Rynsam's body. The Legion
+mech's pilot had picked up the pace, obviously eager to close with the crippled
+Stenian Incinerator, and each massive stride caused the stalker's teeth to grind and
+her ears to ring from the noise.
+
+   Reflexively Rynsam checked to make sure that her lanyard was still connected to
+the rider platform; it was. Not that she was likely to fall off. As with all stalkers her
+balance was superb and she was riding the platform like a sailor rode the decks of
+a storm-tossed ship, but it never hurt to have that extra margin of safety.
+
+   From her position on the Armored Saint's torso she could easily make out the mas-
+sive silhouette of the Incinerator among the dust cloud it was churning up. It was
+an impressive sight. But the Stenian mech was a wounded giant, its disabled leg
+dredging a deep furrow into the blasted earth, and it was Rynsam's job to finish it
+off.
+
+   The Armored Saint's pilot maneuvered closer, being careful to keep to the Stenian
+mech's back in order to avoid its torso-mounted steam cannon. The Incinerator's
+pilot, realizing that he could not outrun his pursuer, had stopped and was slowly
+turning his mech around, pivoting as best as he could on his mech's mangled leg.
+But it was too late. Arcing his path to stay on the Incinerator's back, the Armored
+Saint's pilot plunged into the dust cloud. And as the Legion mech closed, Rynsom
+readied her grappling hook. It was time to earn her pay.
+
+
+                       26
+
+                     STEEL TYRANT
+
+    Size: Colossal II
+    Power Source: Steam
+    Payload Units: 32
+    Height: 54 ft.
+    Space/Reach: 25 ft. by 25 ft./25 ft.
+    Crew: 8 (weapons: 4)
+    Firing Ports: 21
+    Hit Dice: 96
+    Hit Points: 528
+    Critical Thresholds: Green, Yellow 264, Orange 132, Red 53
+    Base Initiative: -2
+    Speed: 60 ft. (armor plating, fast legs)
+    Maneuverability: Average
+    AC: 2
+    Hardness: 16 (armor plating, steel, colossal II)
+    Base Melee Attack: +4
+    Base Ranged Attack: -2
+    Unarmed Damage: 3d6+13
+    Trample: largest Huge; safe Large; damage 5d6
+    Saves: Fort 0, Ref -4, Will -
+    Abilities: Str 36, Dex 6, Con -, Int -, Wis -, Cha -
+    Mechcraft DC: 42
+    Base Planning Time: 84 days
+    Base Cost: 5,725 gp
+    Total Cost: 22,587 gp
+    Labor Requirements: 7,680 man-hours
+    Construction Time: 96 days (10 avg. laborers plus 1 overseers)
+    Special: Armor plating (+2 hardness, -10 ft. speed), fast legs (+20 ft.), steady feet (+4 to trip
+checks)
+
+                       Payload Usage
+
+PU Use
+
+8         Crew
+
+24 Onboard Weapons
+
+                       Onboard Weapons
+
+Location  Arc of Fire  Weapon (Damage, Range in Ft., Other)  PU
+
+Crew
+
+Mouth     180� Forward Gargantuan steam cannon (3d10/x3, 950 ft.) 8  2
+
+Right Arm Melee        Gargantuan buzz saw (2d12/19-20 x3)   8       1
+
+Left Arm  Melee        Gargantuan buzz saw (2d12/19-20 x3)   8       1
+
+
+                                                       27
+
+                   Special                                     The strongest aspect of the steel tyrant
+                                                           design is its survivability; it is faster than most
+    Stability: The steel tyrant's tail makes it more       mechs of its size and its steel armor plating
+stable than other mechs of its size. The steel tryant      gives it the best protection the Legion can pro-
+receives a +2 bonus to Balance and trip checks             vide.
+(this bonus stacks with its steady feet bonus of +4
+for a total bonus of +6 to trip checks). This feature          On the combat side, while the steel tyrant's
+raises the base cost by 10%.                               steam cannon provides it with respectable
+                                                           ranged power, it is in melee combat that the
+          General Information                              steel tyrant is expected to excel. In fact, the
+                                                           entire purpose of designing the mech in the
+    The Legion's steel tyrant design was devel-            lizard design was to give it an advantage in
+oped at the behest of Shar Thizdic - inspired by           one-on-one mech combat. When engaging
+rumors of an orc mech that resembles a giagantic           another mech the steel tyrant is expected to be
+lizard - who wanted to develop a main battle               able to use its superior stability to trip up the
+mech that would combine a ferocious appear-                other mech and, once the mech has fallen, to
+ance with good combat capabilities and excellent           bring both of its buzz saws to bear on the
+survivability. The steel tyrant is only one of sev-        prone mech, slicing it to ribbons in a matter of
+eral designs to have been submitted and it is cur-         moments.
+rently awaiting the building of a prototype for
+field trials.                                                        Currently, in an effort to make the steel
+                                                             tyrant even more effective with its trip attacks,
+
+                                                                   the steel tyrant's designers are attempting
+                                                                       to design a maneuverable tail that will
+                                                                             allow the steel tyrant to sweep its
+                                                                                       tail at an opponent's legs,
+                                                                                    allowing the mech to knock
+                                                                                       its opponents down with-
+                                                                                                   out risk to itself.
+                                                                                              However, they have
+                                                                                              not produced a suc-
+                                                                                                  cessful design for
+                                                                                                     such a tail yet.
+
+                                                                                                       As a result, if
+                                                                                                      and when the
+                                                                                                    steel tyrant will
+                                                                                                     see production
+                                                                                                  and what form it
+                                                                                                      will ultimately
+                                                                                                      take are ques-
+                                                                                                     tions that only
+
+                                                                                                        Shar Thizdic
+                                                                                                         can answer.
+
+
+                                              28
+
+                  That Mech is Killing Us All
+
+    Setup: As the moon is rising             28     mech. You see, it wasn't smoking,
+and the adventurers are entering                    which is odd considering that the
+the protection of a small cara-                     Defender is a steamer. If they're
+vanserai or underground communi-                    right, that mech's been taken over
+
+ty, a bizarre, twisted aberration that              by something or someone else
+
+resembles a mech crashes through the                who's up to no good. Whatever is
+
+area and kills several innocent citizens,         going on, I stay out of the way and pray
+
+dragging off the slain bodies afterward. The I'm not the one killed and stolen by the
+
+lunar rains beat down particularly fiercely mech."
+
+that night, blocking any attempts at chasing      Source: Rickets [male human, Fighter
+
+or identifying the mech. Asking around, the 7, hp 55], a human fighter from Chemak that
+
+player characters may learn the following.        has hired on as a guard with a merchant car-
+
+Failed Gather Information Check: avan currently staying in the city. Rickets has
+
+"That were Ribaldar Grack and his Defender been in the city for several weeks now and
+
+mech that just killed them people. Grack's a is about ready to shove off on his own. He's
+
+nasty half-orc steamborg that stole hisself a tall, over six feet, and wears his long, black
+
+Defender from a Legion patrol I'd say `bout a hair in a ponytail. Rickets wears chainmail
+
+month ago. He's been crashing past us every and carries a long sword and shield. He's
+
+few days ever since. Sometimes he stops friendly, outgoing, and always ready for a
+
+grabs the bodies but none `a us knows what drink.
+
+he's doin' with the corpses. Some says he's       Follow Up: If the player characters
+
+eatin' `em and others say he's selllin' `em to remain in the area they'll see the mech
+
+a necromancer. I just stay out of his way."       approach and kill several individuals each
+
+Source: Puzzy Stonecarver [male dwarf, night. After a few days, if they don't take
+
+Coglayer 4, hp 9], a dwarf that lives in the care of the problem on their own, city elders
+
+city (or wherever this rumor is heard). Puzzy approach the party and offer to pay them if
+
+is short for a dwarf and spends most of his they'll eliminate the threat. The mech will be
+
+time working in his shop. He's a skilled difficult to defeat but the elders will certain-
+
+craftsman and loves to experiment with ly offer just enough of a reward to entice the
+
+steam equipment.                                  party into attempting to destroy the abomi-
+
+Successful Gather Information nation.
+
+Check: "Yes, that was Ribalder Grack's            Note: The Defender mech can be found
+
+Defender but Grack's been dead over a week on p. 18 of Goodman Games' Mech
+
+now; a patrol found his broken body not too Manual. If you do not have the Mech
+
+far from here. A couple of guards managed Manual you can substitute any mech design
+
+to get a good look at the Defender with a of your choice. Visit www.good-
+
+spyglass a few days ago and according to mangames.com for more information about
+
+them there's something strange about the the Mech Manual.
+
+
+                                                29
+
+                  A VILE FURNACE?
+
+    As conceived here, the soul furnace inflicts only Constitution damage, not drain. Thus the
+vitality sapping done by a soul furnace on a living individual is not permanent.
+
+    This is what makes the engine such an interesting design; while the fact that it draws on
+necromantic powers to power itself is almost universally considered evil, or at a minimum dan-
+gerous, the fact is that nothing says that the soul furnace has to consume even one life. In fact,
+smart "fuel" management would be to have enough individuals on board to allow a rotating sys-
+tem to where each individual is drained to some extent and then given time to recover fully
+before being hooked back into the engine.
+
+    Naturally, one would think that most people would not voluntarily hook themselves to a soul
+furnace, but why not? Is it too high a price to pay for the safety of a mech to be asked to spend
+a few hours hooked into a soul furnace in order to power it?
+
+    Of course if the DM wishes to have the soul furnace be a truly vile design he or she can
+simply have the furnace inflict permanent Constitution drain rather than temporary Constitution
+damage. In this case the "fuel" will obviously have to be replaced on a regular basis (much like
+a steam-powered mech needs to take on coal or wood) and it is doubtful there will be any vol-
+unteers willing to step into the furnace in such circumstances.
+
+     WHAT'S GOING ON                                (the engine draws its power from an unfortu-
+                                                    nate local who is imprisoned in the soul fur-
+    Ribalder Grack is indeed dead. He was           nace) and piloted by the dwarf, to kill the
+dragged from his mech one night by iron             locals and carry their bodies back to their
+shamblers under the control of Merdig [male         secret lair.
+dwarf, Constructor 14, hp 39], a disgruntled
+former Stenian who was ejected from the                 Between them the pair already have a siz-
+College of Constructors for working on a soul       able force of iron shamblers (Merdig can con-
+furnace. The dwarf is now working in concert        trol up to 28 HD worth of iron shamblers) and
+with Chanaw [female half-orc, Cleric 14, hp         smoking dead (Chanaw is capable of control-
+32] to help her produce an army of smoking          ling 56 HD of smoking dead and can create
+dead with which she plans to take over the          and control even more powerful undead
+nearby communities (and use the "resources"         using create undead, greater create undead
+in those communities to produce more undead         and her rebuke undead ability) but want to
+in order to increase her power).                    make absolutely sure that they have an over-
+                                                    whelming force before attacking the nearby
+    Although not evil himself Merdig has            communities.
+agreed to aid Chanaw's vile designs because
+she has promised to help him improve his soul           THE SOUL FURNACE
+furnace, a prototype of which he has installed
+in the Defender.                                        As conceived by Merdig and Chanaw,
+                                                    the soul furnace saps the vitality from living,
+    Currently their designs are still in their
+infancy and the duo are using Grack's mech,
+powered by Merdig's prototype soul furnace
+
+
+                                                  30
+
+intelligent creatures (i.e. humanoids) to power       access to necromantic spells of at least 5th
+itself, transforming a humanoid's life energy         level. A soul furnace increases the base cost
+into kinetic force. The soul furnace can be           of a mech or the device it is attached to by
+placed only in steam-powered, clockwork, or           50% (i.e. a soul furnace for an iron maiden
+man-powered mech designs; the soul furnace            costs one-half of its 11,130 gp base cost, or
+will not work in animated or undead mechs             5,565 gp).
+since they do not actually have engines in their
+design.                                                   As stated previously, the soul furnace
+                                                      draws creatures' life energy to power itself. It
+    Creating a soul furnace requires the Craft        does this by inflicting Constitution damage on
+Wondrous Item feat and must be done by a              creatures attached to the furnace. The amount
+spellcaster of at least 10th level who also pos-      of Constitution points required to power an
+sesses 10+ ranks in Craft (mechcraft) and has         engine through a soul furnace depends on the
+                                                      size of what it runs:
+    HOW MANY SOUL
+  FURNACES ARE THERE?                                 Size              Daily (24 hour)
+                                                                    Constitution Point
+      In order to limit the soul furnace to this      Medium
+ one adventure, the DM can work to have               Large                Requirement
+ the Defender destroyed - the soul furnace            Huge                                  1
+ housed within its body completely obliter-           Gargantuan                            2
+ ated in a battle with the player characters.         Colossal                              4
+                                                      Colossal II                           6
+      Destroying the Defender won't be                Colossal III
+ enough to keep the soul furnace out of               Colossal IV                          10
+ future adventures, though. If the player             Colossal V                           16
+ characters, once they learn the secret of the        City-mech A                          26
+ soul furnace, try to capture Merdig or               City-mech B                          42
+ Chanaw in an attempt to steal the secret of          City-mech C                          68
+ soul furnaces, a patrol of Stenian mechs             City-mech D                        110
+ could come across the action just as the             City-mech E                        178
+ player characters are capturing the pair. On         City-mech F                        288
+ orders, the Stenian patrol takes charge of                                              466
+ the situation and arrests Merdig and                                                    754
+ Chanaw. The player characters are thanked                                             1,220
+ for their assistance and offered a reward
+ and then the two are taken away and never                It can be assumed that the average individ-
+ heard from again.                                    ual has a Constitution score of 11. Thus it
+                                                      would take around 120 individuals getting
+      Of course, the DM may like the idea of          within an inch of their lives to fuel the largest
+ soul furnaces becoming a permanent part              city mech for 24 hours while the pilot of a
+ of his campaign. In such an instance,                Huge mech would only temporarily sacrifice
+ Merdig and Chanaw escape to return                   one point of Constitution to power her mech
+ another day - more powerful and with                 for six hours.
+
+   more soul furnace-powered mechs.
+
+
+                                                                31
+
+             Legal Information
+
+This version of Rumors & Lies is done under version 1.0a of the Open Game License; version 5.0/4.0 of the d20 System
+Trademark License and d20 System Trademark Logo Guide; and the Revised (v.3.5) System Reference Document, by
+permission from Wizards of the Coast. Subsequent printings of this book will incorporate final versions of the license,
+guide and document.
+
+Designation of Product Identity: The following items are hereby designated as Product Identity of Goodman Games
+in accordance with Section 1(e) of the Open Game License, version 1.0a: The terms DragonMech, clockwork ranger,
+coglayer, mech jockey, steamborg, the assimilated, gearwright, mech devil, steam mage, Dotrak, gearstride, Seroficitacit,
+College of Constructors, steam powerAndakakilogitat, Erefiviviasta, barbagula, Janzeter, rodwalker, Smiggenbopper,
+lunar rain, Stenian Confederacy, Duerok, Diggon, Axon, Digget, Suron, Suret, Surel, Arie, Cammerce, Highwater, Flero,
+Jealo, Lowwater, Highpoint, Glatek, Edge, Stilt City, Tyratian River, Chemak, Bessemer, Rook, Lebra, Stavians, Wisps,
+Thurd, Gur, Hypsies, worm farmer, deep trader, tortog, dusk runner, Vermil, Pretominin Heads, Irontooth, Irontooth
+Clans, L'arile Nation, Tannanliel, Nedderpik, Durgan-lok, rust riders, the Legion, Gearwrights Guild, dronog, lunar skin-
+stealer, forestrati, slathem, magwagon, nanite, lunar elemental; any and all Goodman Games products, logos, titles; any
+and all stories, storylines, plots, thematic elements, and dialogue; all artwork, symbols, designs, depictions, illustrations,
+maps and cartography, likenesses, poses, logos, symbols, or graphic designs, except such elements that already appear
+in the d20 System Reference Document and are already OGC by virtue of appearing there. The above Product Identity
+is not Open Game Content.
+
+Ronin Arts, any and all Ronin Arts logos and product names, and other Ronin Arts material are product identity of Ronin
+Arts and are not Open Game Content.
+
+Designation of Open Game Content: Subject to the Product Identity designation above, the following portions of
+Rumors & Lies are designated as Open Game Content: all creature and NPC stat blocks; and anything else contained
+herein that is already Open Game Content by virtue of appearing in the System Reference Document or some other
+OGC source.
+
+Some portions of this book that are delineated OGC originate from the System Reference Document and are �1999,
+2000, 2001, 2002, 2003 Wizards of the Coast, Inc. The remainder of these OGC portions of this book is hereby added
+to Open Game Content, and if so used, should bear the COPYRIGHT NOTICE "Rumors & Lies by Michael Hammes
+and Philip Reed, Copyright 2005, Ronin Arts, based on material by Goodman Games; for more information, see
+www.goodman-games.com, or contact info@goodman-games.com." All contents of this book, regardless of designation,
+are copyrighted year 2005 by Ronin Arts. All rights reserved. Reproduction or use without the written permission of the
+publisher is expressly forbidden, except for the purpose of review or use of OGC consistent with the OGL.
+
+OPEN GAME LICENSE Version 1.0a                                      by the Contributor, and means any work covered by this
+                                                                    License, including translations and derivative works under
+The following text is the property of Wizards of the Coast,         copyright law, but specifically excludes Product Identity;
+Inc. and is Copyright 2000 Wizards of the Coast, Inc                (e) "Product Identity" means product and product line
+("Wizards"). All Rights Reserved.                                   names, logos and identifying marks including trade dress;
+                                                                    artifacts; creatures; characters; stories, storylines, plots, the-
+1. Definitions: (a)"Contributors" means the copyright               matic elements, dialogue, incidents, language, artwork,
+and/or trademark owners who have contributed Open                   symbols, designs, depictions, likenesses, formats, poses,
+Game Content; (b)"Derivative Material" means copyrighted            concepts, themes and graphic, photographic and other
+material including derivative works and translations                visual or audio representations; names and descriptions of
+(including into other computer languages), potation, mod-           characters, spells, enchantments, personalities, teams, per-
+ification, correction, addition, extension, upgrade, improve-       sonas, likenesses and special abilities; places, locations,
+ment, compilation, abridgment or other form in which an             environments, creatures, equipment, magical or supernatu-
+existing work may be recast, transformed or adapted; (c)            ral abilities or effects, logos, symbols, or graphic designs;
+"Distribute" means to reproduce, license, rent, lease, sell,        and any other trademark or registered trademark clearly
+broadcast, publicly display, transmit or otherwise distribute;      identified as Product identity by the owner of the Product
+(d)"Open Game Content" means the game mechanic and                  Identity, and which specifically excludes the Open Game
+includes the methods, procedures, processes and routines            Content; (f) "Trademark" means the logos, names, mark,
+to the extent such content does not embody the Product              sign, motto, designs that are used by a Contributor to iden-
+Identity and is an enhancement over the prior art and any           tify itself or its products or the associated products con-
+additional content clearly identified as Open Game Content
+
+
+                                                                 32
+
+tributed to the Open Game License by the Contributor; (g)            9. Updating the License: Wizards or its designated Agents
+"Use", "Used" or "Using" means to use, Distribute, copy,             may publish updated versions of this License. You may use
+edit, format, modify, translate and otherwise create                 any authorized version of this License to copy, modify and
+Derivative Material of Open Game Content; (h) "You" or               distribute any Open Game Content originally distributed
+"Your" means the licensee in terms of this agreement.                under any version of this License.
+
+2. The License: This License applies to any Open Game                10. Copy of this License: You MUST include a copy of this
+Content that contains a notice indicating that the Open              License with every copy of the Open Game Content You
+Game Content may only be Used under and in terms of this             Distribute.
+License. You must affix such a notice to any Open Game
+Content that you use. No terms may be added to or sub-               11. Use of Contributor Credits: You may not market or
+tracted from this License except as described by the License         advertise the Open Game Content using the name of any
+itself. No other terms or conditions may be applied to any           Contributor unless you have written permission from the
+Open Game Content distributed using this License.                    Contributor to do so.
+
+3. Offer and Acceptance: By using the Open Game                      12. Inability to Comply: If it is impossible for You to com-
+Content, you indicate your acceptance of the terms of this           ply with any of the terms of this License with respect to
+License.                                                             some or all of the Open Game Content due to statute, judi-
+                                                                     cial order, or governmental regulation then You may not
+4. Grant and Consideration: In consideration for agreeing to         Use any Open Game Material so affected.
+use this License, the Contributors grant You a perpetual,
+worldwide, royalty-free, non-exclusive license with the              13. Termination: This License will terminate automatically if
+exact terms of this License to Use, the Open Game Content.           You fail to comply with all terms herein and fail to cure
+                                                                     such breach within 30 days of becoming aware of the
+5. Representation of Authority to Contribute: If You are con-        breach. All sublicenses shall survive the termination of this
+tributing original material as Open Game Content, You rep-           License.
+resent that Your Contributions are Your original creation
+and/or You have sufficient rights to grant the rights con-           14. Reformation: If any provision of this License is held to
+veyed by this License.                                               be unenforceable, such provision shall be reformed only to
+                                                                     the extent necessary to make it enforceable.
+6. Notice of License Copyright: You must update the COPY-
+RIGHT NOTICE portion of this License to include the exact            15. COPYRIGHT NOTICE
+text of the COPYRIGHT NOTICE of any Open Game
+Content You are copying, modifying or distributing, and              Open Game License v 1.0a Copyright 2000, Wizards of the
+You must add the title, the copyright date, and the copy-            Coast, Inc.
+right holder's name to the COPYRIGHT NOTICE of any
+original Open Game Content you Distribute.                           System Reference Document Copyright 2000-2003,
+                                                                     Wizards of the Coast, Inc.; Authors Jonathan Tweet, Monte
+7. Use of Product Identity: You agree not to Use any                 Cook, Skip Williams, Bruce R. Cordell, based on original
+Product Identity, including as an indication as to compati-          material by E. Gary Gygax and Dave Arneson.
+bility, except as expressly licensed in another, independent
+Agreement with the owner of each element of that Product             Book of Templates, Copyright 2002, Silverthorne Games;
+Identity. You agree not to indicate compatibility or co-             author Ian Johnston.
+adaptability with any Trademark in conjunction with a
+work containing Open Game Content except as expressly                DragonMech Copyright 2004, Goodman Games
+licensed in another, independent Agreement with the
+owner of such Trademark. The use of any Product Identity             The Shardsfall Quest by Joseph Goodman, Copyright
+in Open Game Content does not constitute a challenge to              2004, Goodman Games; for more information, see
+the ownership of that Product Identity. The owner of any             www.goodman-games.com, or contact info@goodman-
+Product Identity used in Open Game Content shall retain              games.com
+all rights, title and interest in and to that Product Identity.
+                                                                     Mech Manual, by F. Wesley Schneider and Matt
+8. Identification: If you distribute Open Game Content, you          Sprengeler, Copyright 2004, Goodman Games
+must clearly indicate which portions of the work that you
+are distributing are Open Game Content.                              Rumors & Lies by Michael Hammes and Philip Reed,
+                                                                     Copyright 2005, Ronin Arts, based on material by Goodman
+                                                                     Games; for more information, see www.goodman-
+                                                                     games.com, or contact info@goodman-games.com.

@@ -1,0 +1,364 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Dream%20Pod%209/Gear%20Krieg/500%20-%20Gear%20Krieg%20Demo%20Game.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_500_gear_krieg_demo_game_pdf_20261218.pdf
+TITLE: 500 - Gear Krieg Demo Game.pdf
+
+DREAM POD 9
+
+                                                                                            DEMO GAME
+
+                             REFERENCE CHART                          DEFENSE ROLL                                                                    COMMAND POINTS
+
+TERRAIN COSTS                                                         Roll defending pilot's Skill (2 dice) plus these modifiers:                     �  Extra Action (no penalty)
+                                                                      � Maneuver
+                                                                      The current Maneuver rating of the vehicle                                      �  Defensive maneuvering (+2 to single defense roll)
+
+Terrain Type Walker MP Ground MP Obscurement                                                                                                          � Activate a Unit out of sequence (if it hasn't been activated already)
+
+Clear         1                      1                          0                                                                                     �  About-face (change facing 180�)
+
+Rough         1                      2                          0     � Defender's Movement
+
+Woodland      2                      3                          2     Last Move (cm) Defense Mdf.           Last Move (cm)            Defense Mdf.    Infantry ROF Bonus
+                                                                                                            5-6                                  +0
++1 elevation  +2                     +2                         0     0                                 -3  7-9                                  +1   Number of Troopers
+                                                                                                            10-19                                +2   1
+-1 elevation  +1                     0                          0     1-2                               -2                                            2-3                 ROF bonus
+                                                                                                                                                      4-7                             0
+                                                                      3-4                               -1                                            8+                             +1
+                                                                                                                                                                                     +2
+Clear         Rough            Jungle                           Road  � Arc of Attack                                              F                                                 +3
+
+                                                                                                            F                         F
+
+                                                                      Attack is from Front              -0
+
+ATTACK ROLL                                                           Attack is from Rear Flank -1
+
+Roll attacking pilot's Skill (2 dice +1) plus these modifiers:        Attack is from Rear               -2  RF                        RF
+� Fire Control
+The current Fire Control rating of the vehicle                                                                                     R
+� Weapon Accuracy
+The current Accuracy rating of the weapon                             FIRE ARC                                                                        www.dp9.com
+� Range
+                                                                                                 Front                                                     DP9-500, $0.95 us/can SRP
+
+                                                                                            Rear                                                      Gear Krieg and all distinctive logos and terms are trademarks of Dream
+                                                                                                                                                      Pod 9, Inc. Artwork �2001 Dream Pod 9, Inc. All rights reserved.
+Point Blank   +1               Long                             -2
+                                                                                                                                                                             PRINTED IN CANADA
+Short         +0               Extreme                          -3    DAMAGE VS ARMOR
+
+Medium        -1
+
+                                                                      Damage to Armor       Outcome                                   What Happens
+
+� Attacker's Movement                                                 Dam. < Base Armor No Effect           Nothing; armor is merely scratched
+
+Stationary    +2               Combat Speed                     +0    Dam.  Base Armor Light Damage Unit gets a Light Damage counter
+
+Half Combat Speed or less+1    Top Speed                        -3    Dam.  BaseArmor x 2 Heavy Damage Unit gets a permanent Heavy Dam. counter
+
+� Minus the Obscurement Total                                         Dam.  Base Armor x 3 Overkill                                Vehicle Destroyed
+
+
+
+
+Two-Fisted Action in a World at War!                       mapboard. After placing a Unit on the               Command Points
+                                                           mapboard, the Player must declare its initial
+Gear Krieg is a ruleset that allows the Players to re-     speed (stationary, Combat or Top speed). If,        Command Points represent the soldiers react-
+fight the battles of a war that never was. For the pur-    during the first round, a Unit is attacked before   ing to or anticipating the enemy's actions. CPs
+pose of the game, the troopers, vehicles and land          it has moved, it is treated as if it were moving    are valid for one round only, but are refreshed
+features are represented by counters. The locales          at the maximum number of centimeters pos-           during each new Initiative roll. A single Command
+where the battles will be fought are simulated on a        sible for its speed, for the purposes of Defense    Point may be used as an additional regular Ac-
+tabletop landscape, or an approximation of it. A ruler     rolls.                                              tion incurring no penalty. One Command Point
+(or other similar instrument of measure) is used to                                                            can be used to buy a +2 modifier to a single
+regulate movement or measure the range of the weap-        The Combat Round                                    Defense roll. A Command Point can be used to
+ons. The standard Combat Unit, represented by a                                                                activate a Unit out of sequence -- to get out of
+counter or miniature, is either a single vehicle or an     A tactical game is subdivided into combat           harm's way, for example. In the latter case, the
+infantry squad.                                            rounds that simulate approximately 30 seconds       Unit must not have been activated (i.e., moved)
+                                                           of real life events. During each combat round,      previously, and it cannot be moved again (though
+Measures and Scale                                         the following four steps occur in order.            it may act if it has any Actions left). Finally, a
+                                                                                                               Command Point may be used to turn a Unit
+Gear Krieg has been written with miniatures in mind        Step One -- Declaration Phase: both sides           around by up to 180 degrees, even if it has been
+and supports multiple game scales to fit Players' re-      declare any extra Actions and defensive ma-         activated before (and thus has no MP left). A
+sources. The scale of the battlefield differs from the     neuvers for the round. Each Unit gets one Ac-       Unit can use only one Command Point per round.
+scale of the Units, a common wargaming convention.         tion per turn, but can get more Actions by pe-
+Ground features, such as buildings and vegetation,         nalizing all its Attack die rolls for the entire    MOVEMENT
+are simplified representations of the "real" items, en-    round by one (1) for each additional Action
+larged for clarity. The rules are written in Measure-      taken. These additional Actions must be de-         A Unit can move a certain number of centime-
+ment Units (MUs) to accommodate multiple scales;           clared in this Step, even if they ultimately are    ters based on its Movement Points (MPs). The
+in this case, one MU equals one centimeter of table-       never used.                                         Unit's datacard contains the values for Combat
+top or map, or about 50 meters of scaled terrain. The                                                          Speed and Top Speed. Speeds are listed in
+actual position of the Unit is considered to be the ex-    Step Two -- Initiative Phase: initiative deter-     MPs; one MP equals movement across one cen-
+act center of the miniature representing it. All mea-      mines which side has the advantage during           timeter of clear ground, or about 6 kph. Infantry
+surements are taken from this center point.                the present round of combat. Each side rolls        do not have Top Speeds.
+                                                           two dice. Draws are rerolled. Record the MoS
+The time frame is 30 seconds per game turn (for this       of the Initiative roll. The Winner receives a num-  Combat Speed: a Unit normally receives a
+demo game), resulting in a speed of 6 kph per Move-        ber of Command Points equal to that MoS. The        number of Movement Points equal to its Com-
+ment Point (MP). More difficult types of terrain re-       Loser receives just one Command Point.              bat Speed value. Attacks can be made normally
+quire additional Movement Points to move through to                                                            at this rate of movement. Vehicles moving at
+simulate the reduced speed of the vehicle.                 The side with the fewest number of Combat           half their Combat Speed or less gain an addi-
+                                                           Units decides which side will play first. If both   tional +1 to their attack rolls. A Unit moving at
+BASIC GAME MECHANISMS                                      sides have the same number of Combat Units,         up to half Combat Speed can opt to move back-
+                                                           the winner of the die roll makes the decision.      ward instead of forward; reverse movement is
+Gear Krieg uses ordinary six-sided dice. When two                                                              not possible at higher speeds.
+or more dice are rolled simultaneously, their results      Step Three -- Activation Phase: the side
+are not added together: instead, the highest value         whose turn it is to play may move one of its        Top Speed: a Unit that expends its full Combat
+rolled is considered to be the outcome of the die roll.    Combat Units. Units that shift speeds (Com-         Speed MPs can shift to Top Speed. This must
+If more than one "6" is rolled, each extra "6" adds one    bat/Top) must declare so immediately after          be declared immediately after moving the Unit.
+(1) point to the total. If every die rolled turns up "1,"  movement. Actions, such as firing or activat-       The Unit is considered to be at Top Speed for
+the die roll is a fumble and an automatic failure. Un-     ing a system, may be resolved at any time           attack and defense purposes for the rest of the
+less otherwise mentioned, all die rolls are counted        before, during or after the movement. Attack        combat round. In subsequent combat rounds,
+this way. Modifiers can be added to the total of the       penalties are based on the Unit's total move-       the Unit receives MPs equal to its Top Speed;
+die roll. If negative modifiers lower the total below      ment.                                               the Unit must expend a number of MPs greater
+zero, the final result is always zero.                                                                         than its Combat Speed while moving at Top
+                                                           Each Unit moves and takes its Actions before        Speed. A Unit may return to Combat Speed af-
+In the introductory game, all crewmen are standard         another Unit is activated. If a Unit does not       ter any number of rounds of Top Speed move-
+pilots: they have a Skill level of 2 and their Percep-     move or act when activated, it cannot do so at      ment; simply declare the return to Combat
+tion Attribute is at +1. This means that whenever a        a later point in the round. At any time during      Speed immediately after moving the Unit. Play-
+Skill check must be made, two dice are rolled; a +1        the activated Unit's movement, any enemy Unit       ers should put a marker beside the vehicles
+modifier is added to the result when making a ranged       may use one (or more) of its Actions to fire or     moving at Top Speed as a reminder.
+attack (to account for the Perception Attribute).          perform a task against it (and only against it).
+                                                           Attacks may be directed at any point along the      Multiple Movement Systems: vehicles with
+If a Player's die roll is greater than his opponent's,     moving Unit's path, but the target Unit's full      multiple movement systems, such as walking
+the test succeeds. The degree of success is defined        movement counts towards its Defense roll.           and rolling, are able to switch modes. A Unit may
+by the Margin of Success (MoS), a value equal to the                                                           only switch modes while at Combat Speed, not
+difference between the two rolls. If a Player's die roll   Once the Unit has moved and acted (or for-          at Top Speed. During the switching round, the
+is less than his opponent's, the test fails. The degree    feited its chance to do either), the other side     initial movement mode is used to determine the
+of failure is defined by the Margin of Failure (MoF), a    activates one of its own Combat Units, which        available MPs. The Unit expends MPs as its
+value equal to the difference between the two rolls. If    may move and take Action. This exchange             original movement mode until the switch is de-
+the two die rolls are equal, a draw occurs. Draws are      goes back and forth until all have moved and        clared. The remaining MPs are expended at the
+won by the defender.                                       acted. A Unit may only be activated once per        terrain cost of the new movement mode. If the
+                                                           combat round. If one side no longer has any         Unit has already spent more MPs in movement
+Setting Up the Game                                        Combat Units left to activate, the opposing side    than it would have in the system it switches to,
+                                                           activates its remaining Combat Units one by         then it stops moving after the switch. A Unit with
+Each round represents about 30 seconds of battle-          one until they all have been activated.             multiple movement systems may only switch
+field time. Each centimeter on the map represents                                                              modes once per round. This option must be
+approximately 50 meters. Obviously, this means that        Step Four -- Miscellaneous Events Phase:            announced during the movement phase.
+the scale of the terrain and counters is not "accu-        during this phase, any unusual events, such
+rate;" if the latter were in scale, they would be handled  as long-range artillery and bombing attacks,        Turning] a Unit spends zero MP to turn 60 de-
+with fine tweezers! Any combat activity (shooting, line-   are resolved. Command Points go back to             grees or less; turning more than 60 degrees and
+of-sight, etc.) is measured and dealt with from the        zero. Any Action not spent at this point is lost.   up to 360 degrees (full spin) in a single turn costs
+centerpoint of the counter, with the exception of close    Repeat Steps 1 to 4 until the battle is resolved    one MP. Multiple turns can be performed along
+combat and cover, as explained later.                      or pre-planned objectives are met.                  a Unit's movement, as long as each turn is fol-
+
+The machines are set up on opposite sides of the
+
+
+lowed by at least one centimeter of forward move-           Defense Roll: targets rely on several modifi-      get may not be attacked more than once per
+ment before another turn is performed. In this intro-       ers to help them avoid shots. Refer to the De-     round by the same weapon.
+ductory game, Units may not turn more than 120              fense Roll table for the complete procedure. A
+degrees at a time while moving at Top speed.                target's speed affects how easy it is to hit. If   Saturation Fire: a burst fire weapon (ROF equal
+                                                            the defender has not moved yet in the round,       or greater than +1) can be used to saturate a
+Terrain: the Terrain table lists the MP cost to traverse    its last movement is used to determine the         1x1 centimeter mapboard area. The attacker
+the different types of terrain shown on the map. Cer-       modifier.                                          rolls his attack normally, except that half the
+tain types of terrain also reduce visibility: this is rep-                                                     weapon's ROF (rounded down) is added to the
+resented by the Obscurement score (more on this             MELEE ATTACKS                                      total. Do not use the ROF to increase the DM of
+later). The terrain on which more than half of the                                                             the attack. The attacker records the total attack
+counter rests counts as the terrain type which the          The old-fashioned close-in attacks are avail-      roll. Any unit in the hex or that enters the hex
+Unit currently resides in. In case of disagreement,         able to both infantry and walker vehicles. Ram-    later in the round must defend against this num-
+roll one die (1-3 owner's call, 4-6 opponent's call).       ming, punching, kicking and stomping are all       ber or be damaged. The total damage is equal
+                                                            used on the battlefield when ammo runs out.        to the defender's Margin of Failure times the
+Some terrain is treacherous and requires a Driving          All melee attacks use the attacker's Driving (or   Damage Multiplier of the weapon. There are two
+test to pass through: it is marked with a "D" beside        Infantry) Skill instead of the Gunnery Skill.      limitations to this type of fire: the saturation zone
+its MP cost. Roll the Driving Skill versus the terrain                                                         cannot be further than the medium range of the
+MP cost every time the Unit enters it or starts its move    Ramming: this is an Opposed Driving Skill roll.    weapon; and the weapon uses 30 shots (or 8
+in it. Failure means the vehicle has bogged down            Ramming inflicts collision damage on both the      rockets) per ROF point used. If the weapon does
+and stops there for the round.                              attacker and the defender; see the Ramming         not have this much ammo left, the result still
+                                                            Table. Each vehicle will take an amount of dam-    stands, (although the magazine is emptied). A
+Roads are designed to make travel easier for ground         age equal to the Margin of Success of the At-      least 10 rounds of ammunition (or 4 rockets) are
+vehicles by providing them with an ideal travel sur-        tack multiplied by its opponent's Impact Dam-      required to saturate a 1x1 centimeter zone.
+face. Any Ground vehicle traveling on a road gains          age Multiplier. Both vehicles stop at the colli-
+an additional number of MP equal to half of its cur-        sion point. Infantry cannot ram or be rammed.      DAMAGE
+rent speed (Combat or Top) rounded down to the
+nearest whole number. These free MPs must be ex-            Punching and [[Kicking]] are both standard at-     An attack's damage is equal to the weapon's
+pended on movement along the road or they are               tacks. The Damage Multiplier of a kick is equal    Damage Multiplier times the Margin of Success
+wasted.                                                     to the Size of the vehicle, while the Damage       of the attack roll. The final damage is compared
+                                                            Multiplier of a vehicle's punch is listed under    to the target's Armor rating. Check the Dam-
+COMBAT                                                      its Perks. To use a melee weapon, the pilot        age versus Armor table; only the most severe
+                                                            attacks normally: the weapon's Damage Mul-         of the possible results applies. Thus a unit that
+Combat is essentially divided into two distinct Ac-         tiplier (DM) is listed on the datacard. Infantry   sustains Heavy damage does not get Light
+tions: first to find the enemy, then to attack it. A Unit   melee assaults use grenades and bayonets;          damage as well.
+must be able to acquire its target. The ability to de-      their DM is x3.
+tect and target an opposing Unit is called having a                                                            Light Damage: Units that receive Light Dam-
+Line of Sight (LOS). In this demo game, all units           DEFENSIVE MANEUVERS                                age are mildly shaken up by the attack, but not
+have a Detection rating of 4 in daylight and 2 at night.                                                       seriously damaged. Make a note; if, at any time,
+                                                            "Defensive Maneuver" is the term used to de-       a unit accumulates two Light Damage hits, both
+Place the ruler on the center points of both Units. If it   scribe a Unit's extra efforts in looking for the   are immediately removed and replaced with a
+overlaps something, the target is in Concealment:           tiniest bit of cover, being more careful than      single Heavy Damage result. Light Damage has
+this is equal to the Obscurement value of all terrain       usual as they move and generally keeping their     no adverse effects, and a Light Damage unit
+directly between the two (round down to the nearest         heads down. A defensive maneuver must be           may operate at full power; the only danger is
+number). The Terrain table indicates the Obscure-           declared during Step 1 of the combat round.        that if the unit gets another Light Damage hit, it
+ment values for each type of terrain, per whole MU.         Performing Defensive Maneuvers adds a +3           will turn into Heavy Damage.
+If the Concealment is higher than the Detection value,      bonus to all defense rolls for the combat round,
+the Unit cannot be targeted.                                but forbids the Unit from taking any action that   Heavy Damage: Units that receive a Heavy
+                                                            round. Multiple "evasive maneuvers" cannot be      Damage result are permanently affected. All
+Firing Arcs: vehicles may only detect and target op-        declared to accumulate defensive bonuses.          values for MP allowance(s) and weapon dam-
+ponents that are within their weapons' firing arcs.         Defensive Maneuvers may not be taken while         age are halved, rounding up. A Heavy Damage
+There are six firing arcs: Forward (F), Right (Rt), Left    moving at Top Speed.                               result may not be removed; if a Unit ever has
+(L), Rear (Rr), Fixed Forward (FF) and Turreted (T).                                                           two Heavy Damage results placed on it, it is
+The first four are 180-degree arcs; side arcs include       BURST FIRE                                         Overkilled and immediately eliminated from the
+directly forward and backward. The fixed forward arc                                                           game in a spectacular explosion.
+is a 120-degree arc on a Unit's front facing. Turreted      Any weapon with a Rate of Fire (ROF) of 1 or
+arcs span 360 degrees. Infantry squads do not have          greater is capable of burst fire. Each point of    Overkill: an Overkill hit results in the vehicle
+facing or firing arcs, as the men can quickly turn          ROF used adds one (1) to the weapon's Dam-         being removed from play. The vehicle may be
+around, and may attack anything in a 360-degree arc.        age Multiplier. For every point of ROF used,       destroyed, or it may just have suffered enough
+                                                            10 rounds of ammunition are expended. The          damage to make it inoperable. The distinction
+RANGED ATTACKS                                              Player may elect not to use the weapon's en-       matters little -- the vehicle is out of play.
+                                                            tire ROF bonus to save ammo. Rockets and
+If a Unit has a Line of Sight to a target within its        missiles do not expend 10 rounds of ammo           INFANTRY RULES
+weapon's firing arc and range, it can attack that tar-      per point of ROF used. Instead, the number of
+get. An Opposed Skill test is required: the attacker        missiles used doubles for each point of ROF.       Machines are expensive and require mainte-
+uses his Unit's Gunnery Skill and the defender uses         Thus, ROF +1 = 2 missiles, ROF +2 = 4 mis-         nance, but humans need only food and moti-
+the Piloting Skill, both rolls modified by the appropri-    siles, ROF +3 = 8 missiles, ROF +4 = 16 mis-       vation to participate in a battle. Consequently,
+ate Attributes and situation modifiers. If the attacker     siles, and so on.                                  foot soldiers form a large percentage of the
+wins the Skill test, the attack succeeds. If the de-                                                           fighting forces. Unlike vehicle crews, infantry
+fender wins or if a draw occurs, the attack misses. A       Walking Fire: weapons capable of burst fire        are assigned one generic Infantry Skill to keep
+table contains a list of the modifiers to both rolls.       can be used to attack multiple targets in a        the game simple. This Skill serves for attack,
+                                                            single action. Walking fire must be declared       defense and other Action tests. Infantry squads
+Attack Rolls: combat is always harder under certain         first, before the attack. The Player then          are assumed to carry enough ammunition to
+conditions, easier under others. Modifiers resolve this     chooses his targets. A number of targets equal     last them through a battle.
+by introducing penalties and bonuses to each and ev-        to the weapon's ROF plus one may be at-
+ery combat roll. Refer to the Attack Roll table for the     tacked. For each extra target, the weapon's        The infantry datacard includes two groups of
+complete procedure. Every ranged weapon has a Base          ROF is reduced by one for damage purposes          columns that represent the soldiers. The first
+Range (BR); Short Range is equal to Base Range              (but not for ammo expenditure). All targets must   column in each group shows the type of weapon
+Medium is two times Base, Long is two times Medium,         be within the weapon's fire arc. Each separate     a particular trooper carries. The other is com-
+and Extreme is two times Long Range. Point Blank is         attack is rolled separately. Each individual tar-
+for close combat with counters in contact.
+
+
+posed of circles, each representing one dam-                                                                                                                                    contact                                                           Blank, Units                           For Point 0
+age point. When the infantry squad takes                                                                                                                                                                                                       must be in
+damage, cross out one of these boxes for
+each point of damage the Unit takes.                                                                                                                                            SHORT
+
+Movement: infantry squads on foot receive                                                                                                                                                                                                      SHORT                                     1
+2 Movement Points per turn. Infantry Units
+do not have Top Speeds, and always move                                                                                                                                         MEDIUM
+at Combat Speed. They use the Walker ter-
+rain movement costs, but they can always                                                                                                                                                                                                                                                 2
+move at least one centimeter per turn, re-
+gardless of terrain.                                                                                                                                                            LONG                                                           MEDIUM                                    3
+
+Attacks: infantry Units have one Action per                                                                                                                                                                                                                                              4
+squad, which is normally used to attack. In-
+fantry Units get one attack per weapon type                                                                                                                                                                                                                                              5
+per Action. All attack rolls are made with the
+Unit's Infantry Skill (with any applicable modi-                                                                                                                                EXTREME                                                        LONG                                      6
+fiers). Weapons of the same type must at-
+tack the same target. Massed attacks have                                                                                                                                                                                                                                                7
+a special Rate of Fire bonus: if two or more
+troopers are using the same weapon type,                        US INFANTRY                                        M11A3 GENERAL EARLY
+the value listed in the Infantry ROF Bonus
+table is added to the weapon's Rate of Fire.      Name:         Quality:     2 Armor:  0         Year In Service:  1941   Maneuver:  -1     Armor:  8/16/24                                                                                                                              8
+Infantry weapon ROF otherwise works as for                                                       Threat Value:        52
+vehicles.                                         Encumbrance: 0 Stamina:    3 TV:     40        Size:                 7                                                        Light Machine Gun (LMG) and Rifle ranges.
+                                                                                                 Crew:                 2
+Attacks against Infantry: due to their dis-       WEAP0NS:                         Range         PERKS & FLAWS            Fire Control: -1  Move: Walk 2/4, Gr. 3/5
+persed formation and ability to take advan-
+tage of cover, infantry do not suffer any de-     Name/Type:              Acc S/M/L/Ex Dam. ROF                           Sensors:   None   Deploy. Range: 75km
+fense modifiers for their slow movement: their    Rifle                    0 1/2/4/8 x2 0
+movement modifier is always 0. In addition,       Light MG                 0 1/2/4/8 x2 2                                 Comm.: -2/3km
+a -2 penalty modifier is applied to any Unit
+other than infantry squads attempting to tar-                                                                                                                                                                                                                                            9
+get them. Some vehicles are equipped with
+specialized anti-infantry weapons that ignore     DAMAGE TRACK  2 Rifl.      3 Rifl.             2 x Manipulator Arms (DM x4), Reinforced Armor (+1 Front), Decreased
+the -2 modifier due to their special targeting    1 Rifl.       5 Rifl.      6 Rifl.             Maneuver (-2 in Ground mode), Fuel Inefficient, Inefficient Controls,
+systems or method of attack. These weap-          4 Rifl.       8 Rifl.      9 Rifl.             Overheating, Poor Towing, Weak Point (-1 Armor on Movement)
+ons are marked with the letters "AI" (for "Anti-  7 Rifl.
+Infantry").                                       10 LMG                                         WEAPONS                                                                                                                                                                                 10
+
+Damage to Infantry: if an infantry squad is                                                      Name              Arc S M L Ex Acc DM # Ammo Spec
+hit, the total damage points caused by the
+attack are calculated normally. The excep-                                                       M4B Cannon        F 2 4 8 16 0 x5 1 8                                  ROF1
+tions to this rule are burst fire weapons, which
+add their ROF bonus to their Margin of Suc-                     US INFANTRY                      .30 LMG           F 1 2 4 8 0 x2 1 200 ROF2, AI
+cess instead of to the Damage Multiplier
+when using burst fire.                            Name:         Quality:     2 Armor:  0         Mk3W Grenades F - - - - -1 x8 - 3                                          AI
+
+A trooper is not considered to be a casualty      Encumbrance: 0 Stamina:    3 TV:     40                                                                                                                                                                                                11
+until his entire damage track is crossed out.
+The ROF bonus from mass attacks with in-          WEAP0NS:                         Range                           M11A3 GENERAL EARLY                                                                                                         EXTREME
+fantry weapons is reduced if casualties oc-
+cur. If the number of squad members with a        Name/Type:              Acc S/M/L/Ex Dam. ROF  Year In Service: 1941 Maneuver:     -1 Armor:      8/16/24                                                                                                                              12
+particular weapon drops below the 2, 4, or        Rifle                    0 1/2/4/8 x2 0
+8-member levels, the squad loses the asso-        Light MG                 0 1/2/4/8 x2 2
+ciated ROF bonus.
+                                                  DAMAGE TRACK  2 Rifl.      3 Rifl.             Threat Value:     52 Fire Control: -1 Move: Walk 2/4, Gr. 3/5
+Area Effect Weapons versus Infantry: in-          1 Rifl.       5 Rifl.      6 Rifl.
+fantry are very vulnerable to area effect         4 Rifl.       8 Rifl.      9 Rifl.             Size:             7 Sensors:        None Deploy. Range: 75km
+weapons. When a weapon with both the Anti-        7 Rifl.
+Infantry and Area Effect characteristics hits     10 LMG                                         Crew:             2 Comm.: -2/3km
+an infantry Unit, the damage is inflicted upon
+each trooper in the area of effect instead of                                                    PERKS & FLAWS                                                                                                                                                                           13
+working its way through the squad.
+                                                                GERMAN INFANTRY                  2 x Manipulator Arms (DM x4), Reinforced Armor (+1 Front), Decreased
+Pinned!: infantry Units that are attacked but                                                    Maneuver (-2 in Ground mode), Fuel Inefficient, Inefficient Controls,
+not damaged (MoS=0) receive a "Pinned!"                                                          Overheating, Poor Towing, Weak Point (-1 Armor on Movement)
+counter. If one or more troopers is wounded,
+the Unit receives two counters. Pinned Units      Name:         Quality:     2 Armor:  0         WEAPONS                                                                                                                                                                                 14
+may not move and receive a -1 modifier per
+counter to all their Actions. The Unit must       Encumbrance: 0 Stamina:    3 TV:     40        Name              Arc S M L Ex Acc DM # Ammo Spec
+spend an Action and pass an Infantry Skill
+test versus a Threshold equal to 4 to remove      WEAP0NS:                         Range         M4B Cannon        F 2 4 8 16 0 x5 1 8                                  ROF1
+one counter.
+                                                  Name/Type:              Acc S/M/L/Ex Dam. ROF  .30 LMG           F 1 2 4 8 0 x2 1 200 ROF2, AI
+                                                  Rifle                    0 1/2/4/8 x2 0
+                                                  Light MG                 0 1/2/4/8 x2 2        Mk3W Grenades F - - - - -1 x8 - 3                                          AI                                                                                                           15
+
+                                                  DAMAGE TRACK  2 Rifl.      3 Rifl.                               PzKpf V Ausf `B' VALKURIE                                    GRENADES Grenades can only be launched at a distance of 1 cm.                                            16
+                                                  1 Rifl.       5 Rifl.      6 Rifl.
+                                                  4 Rifl.       8 Rifl.      9 Rifl.
+                                                  7 Rifl.
+                                                  10 LMG                                         Year In Service: 1941 Maneuver:     -1 Armor:      8/16/24                                                                                    M4B Cannon./ 1.8 cm KwK77 Cannon Ranges.
+
+                                                                                                 Threat Value:     39 Fire Control: -1 Move: Walk 2/4, Gr. 3/5
+
+                                                                                                 Size:             6 Sensors:        None Deploy. Range: 60km
+
+                                                                GERMAN INFANTRY                  Crew:             2 Comm.: -2/2km                                                                                                                                                       17
+
+                                                  Name:         Quality:     2 Armor:  0         PERKS & FLAWS
+                                                  Encumbrance: 0 Stamina:    3 TV:     40
+                                                                                                 2 x Man. Arms (DM x4), Inefficient Controls, Poor Towing, Random Shutdown
+                                                  WEAP0NS:                         Range         (R1), Reinforced Armor (+2, Front), Weak Point (-1, Movement)
+
+                                                  Name/Type:              Acc S/M/L/Ex Dam. ROF  WEAPONS
+                                                  Rifle                    0 1/2/4/8 x2 0
+                                                  Light MG                 0 1/2/4/8 x2 2        Name              Arc S M L Ex Acc DM # Ammo Spec                                                                                                                                       18
+
+                                                  DAMAGE TRACK                                   1.8 cm KwK77 F 2 4 8 16 0 x5 1 20                                      ROF1
+                                                  1 Rifl.
+                                                  4 Rifl.       2 Rifl.      3 Rifl.             7.92mm LMG        F 1 2 4 8 0 x2 1 250 ROF2, AI
+                                                  7 Rifl.       5 Rifl.      6 Rifl.
+                                                  10 LMG        8 Rifl.      9 Rifl.             Grenades          F - - - - -1 x9 - 3                                      AI
+
+                                                                                                                                                                                                                                                                                         19
+
+                                                                                                                   PzKpf V Ausf `B' VALKURIE
+
+                                                                                                 Year In Service: 1941 Maneuver:     -1 Armor:      8/16/24                                                                                                                              20
+
+                                                                                                 Threat Value:     39 Fire Control: -1 Move: Walk 2/4, Gr. 3/5
+
+                                                                                                 Size:             6 Sensors:        None Deploy. Range: 60km
+
+                                                                                                 Crew:             2 Comm.: -2/2km
+
+                                                                                                 PERKS & FLAWS                                                                                                                                                                           21
+
+                                                                                                 2 x Man. Arms (DM x4), Inefficient Controls, Poor Towing, Random Shutdown
+                                                                                                 (R1), Reinforced Armor (+2, Front), Weak Point (-1, Movement)
+
+                                                                                                 WEAPONS
+
+                                                                                                 Name              Arc S M L Ex Acc DM # Ammo Spec                                                                                                                                       22
+
+                                                                                                 1.8 cm KwK77 F 2 4 8 16 0 x5 1 20                                      ROF1
+
+                                                                                                 7.92mm LMG        F 1 2 4 8 0 x2 1 250 ROF2, AI
+
+                                                                                                 Grenades          F - - - - -1 x9 - 3                                      AI
+
+                                                                                                                                                                                                                                                                                         23

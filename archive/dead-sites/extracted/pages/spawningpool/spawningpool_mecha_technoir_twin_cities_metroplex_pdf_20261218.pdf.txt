@@ -1,0 +1,807 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Technoir-Mechnoir/Technoir%20-%20Twin%20Cities%20Metroplex.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_technoir_twin_cities_metroplex_pdf_20261218.pdf
+TITLE: Technoir - Twin Cities Metroplex.pdf
+
+TWIN CITIES
+METROPLEX
+
+                                  A
+
+           TRANSMISSION
+
+
+The Twin Cities Metroplex Transmission is intended for use with the core rules
+found in Technoir, a high-tech hard-boiled roleplaying game by Jeremy Keller.
+
+Visit TechnoirRPG.com for more information and downloads.
+
+                   CREDITS
+
+WRITING, DESIGN, LAYOUT
+
+Jeremy Keller
+
+PLAYTESTING
+
+Lenny Balsera, Tracy Barnett, Daniel Bayn, Mark DiPasquale, Morgan Ellis,
+Colleen Riley, Kira Scott, Travis Scott
+
+                 CONTENTS
+
+         Exposition................................................... 3
+         Connections................................................ 4
+         Events.......................................................... 8
+         Factions....................................................... 8
+         Locations..................................................... 9
+         Objects........................................................ 9
+         Threats...................................................... 10
+
+                        Master Table
+
+               1               2                       3
+                                                       Kallico North
+1 Connections  Adrienne Chao   January Jade            Corporate Takeover
+2 Events                                               Daedalus Innovation
+3 Factions     Anti-Nano March The Big Blizzard        Mpls Skyway System
+4 Locations                                            The Device
+5 Objects      Archangels of S. Paul Cybertronic Sys.  Renegade Cyborgs
+6 Threats
+               Daedalus Arcology Light Rail Terminal
+
+               The Bag         Cyberbody
+
+               Angry Citizens  Bleeding Razors
+
+2 TECHNOIR
+
+
+               TECHNOLOGY
+
+It wasn't much of a leap for the Minnesota to go from the forefront of medi-
+cal devices--heartvalves, pacemakers, stents--to become the leading pioneer of
+cybertechnology in the United States. The twin cities of Minneapolis and Saint Paul
+are now the primary destinations for those who want to get spliced into some new
+hardware. Daedalus Innovation was the new megacorporate entity that emerged
+from the explosion.
+
+              ENVIRONMENT
+
+The upper midwest has seen some of the harshest winters over the past several years.
+It all but killed the independent and organic farms in the state. Daedalus built an
+arcology to keep their employees and facilities protected from the elements in one
+massive, self-contained monolith in Minneapolis. Those left outside have become
+tougher, harder.
+
+                   SOCIETY
+
+Last year, Daedalus Innovation laid off 80% of its workforce. Its completely robotic
+manufacturing facility and proprietary software do the work now. The sparsly
+populated arcology is being rennovated as a giant pleasure palace for the obscenely
+rich. Meanwhile the jobless masses out in the streets are growing fearful and getting
+desperate.
+
+                 [1D6 by 1D6]
+
+4                5                       6
+                                         Arma Winn
+Dok Petrov       Pen Re                  Twister
+                                         Siamese Syndicate
+The Hennepin Riots Sawyer Rose Incident  Uptown Market
+                                         Windrider 33
+Free Farmers     Project Rejuvination    WolfStrike One
+
+Nordeast Safehouse Pig's Eye Tavern
+
+Pulsecore Alpha  Tanser
+
+SecTec Complex Tm. Syndicate Assassins
+
+                                         Twin Cities 3
+
+
+               CONNECTIONS
+
+Adrienne Chao
+
+The heiress to the Siamese Syndicate.
+
+Coax           Deadly                               ______________________
+Detect         Clever                               ______________________
+Fight          Ruthless                             ______________________
+Hack           Fast                                 ______________________
+Move           ____________________                 ______________________
+Operate
+Prowl          Objects: knife, headjack, switchblade cycle
+Shoot
+Treat          Favors: date, shark
+
+January Jade
+
+A smuggler and gun dealer in Lowertown Saint Paul.
+
+Coax           Suave                                ______________________
+Detect         Fast                                 ______________________
+Fight          Sneaky                               ______________________
+Hack           ____________________                 ______________________
+Move
+Operate        Objects: stinger pistol, duster shotgun, hauler, specs
+Prowl
+Shoot          Favors: deal, fix (armor, guns, weapons)
+Treat
+
+Kallico North
+
+A local singer hitting it big on the Interface.
+
+Coax               Passionate                       ______________________
+Detect             Musical                          ______________________
+Fight              Sexy                             ______________________
+Hack               ____________________             ______________________
+Move
+Operate        Objects: specs, aCar
+Prowl
+Shoot          Favors: date, ride
+Treat
+
+4 TECHNOIR
+
+
+                    Adrienne Chao's Leads
+
+1d6 Un-connected                  Connected
+
+1 Arma Winn (connection)          Kallico North (connection)
+
+2 Corporate Takeover (event)      The Hennepin Riots (event)
+
+3 Archangels of Saint Paul (faction) The Siamese Syndicate (faction)
+
+4 Nordeast Safehouse (location)   Daedalus Arcology (location)
+
+5 Tanser (object)                 The Bag (object)
+
+6 Bleeding Razors (threat)        SecTec Complex Team (threat)
+
+                    January Jade's Leads
+
+1d6 Un-connected                  Connected
+
+1 Pen Re (connection)             Doc Petrov (connection)
+
+2 Twister (event)                 The Anti-Nano March (event)
+
+3 Cybertronic Systems (faction)   Archangels of Saint Paul (faction)
+
+4 Light Rail Terminal (location)  Nordeast Safehouse (location)
+
+5 Cyberbody (object)              The Device (object)
+
+6 WolfStrike One (threat)         Angry Citizens (threat)
+
+                    Kallico North's Leads
+
+1d6 Un-connected                  Connected
+
+1 Doc Petrov (connection)         Adrienne Chao (connection)
+
+2 The Hennepin Riots (event)      The Sawyer Rose Incident (event)
+
+3 Free Farmers (faction)          The Siamese Syndicate (faction)
+
+4 Uptown Market (location)        Pig's Eye Tavern (location)
+
+5 The Bag (object)                Windrider 33 (object)
+
+6 Syndicate Assassins (threat)    Bleeding Razors (threat)
+
+                                             Twin Cities 5
+
+
+Dok Petrov
+
+A cyber-surgeon with a bodyshop in the Minneapolis skyway.
+
+Coax        Knowledgeable               ______________________
+Detect      Practiced                   ______________________
+Fight       Calm                        ______________________
+Hack        ____________________        ______________________
+Move
+Operate     Objects: cyberarm, cybereye, headjack
+Prowl
+Shoot       Favors: fix (cybernetics), splice
+Treat
+
+Pen Re
+
+A cybernetics engineer working on a classified project.
+
+Coax            Analytical              ______________________
+Detect          Knowledgeable           ______________________
+Fight           Personable              ______________________
+Hack            ____________________    ______________________
+Move
+Operate     Objects: specs
+Prowl
+Shoot       Favors: date, splice
+Treat
+
+Arma Winn
+
+Owner of AllPawn in East St. Paul.
+
+Coax        Charming                    ______________________
+Detect      Quick                       ______________________
+Fight       Fearless                    ______________________
+Hack        ____________________        ______________________
+Move
+Operate     Objects: kevlar vest, barker pistol, specs, goblin
+Prowl
+Shoot       Favors: fence, ride, shark
+Treat
+
+6 TECHNOIR
+
+
+                      Dok Petrov's Leads
+
+1d6 Un-connected                  Connected
+
+1 January Jade (connection)       Pen Re (connection)
+
+2 The Anti-Nano March (event)     Twister (event)
+
+3 Daedalus Innovation (faction)   Cybertronic Systems (faction)
+
+4 Uptown Market (location)        Mpls Skyway System (location)
+
+5 Pulsecore Alpha (object)        The Device (object)
+
+6 Renegade Cyborgs (threat)       Syndicate Assassins (threat)
+
+                         Pen Re's Leads
+
+1d6 Un-connected                  Connected
+
+1 Arma Winn (connection)          Adrienne Chao (connection)
+
+2 Corporate Takeover (event)      The Big Blizzard (event)
+
+3 Daedalus Innovation (faction)   Project Rejuvination (faction)
+
+4 Pig's Eye Tavern (location)     Mpls Skyway System (location)
+
+5 Cyberbody (object)              Pulsecore Alpha (object)
+
+6 SecTec Complex Team (threat)    Renegade Cyborgs (threat)
+
+                      Arma Winn's Leads
+
+1d6 Un-connected                  Connected
+
+1 Kallico North (connection)      January Jade (connection)
+
+2 The Sawyer Rose Incident (event) The Big Blizzard (event)
+
+3 Project Rejuvination (faction)  Free Farmers (faction)
+
+4 Light Rail Terminal (location)  Daedalus Arcology (location)
+
+5 Windrider 33 (object)           Tanser (object)
+
+6 Angry Citizens (threat)         WolfStrike One (threat)
+
+                                             Twin Cities 7
+
+
+                   EVENTS
+
+The Anti-Nano March
+Protests against new nanotechnology legislation at the state capital.
+The Big Blizzard
+An overnight storm with high winds and record snowfall.
+Corporate Takeover
+Daedalus Innovation buys out corporate giant 3M.
+The Hennepin Riots
+Recently unemployed rise up in downtown, looting shops and setting fire to buildings.
+The Sawyer Rose Incident
+A riverboat unexplainably sinks into the Mississippi River.
+Twister
+A tornado touches down in the metro area.
+
+                  FACTIONS
+
+Archangels of Saint Paul
+A militant religious organization looking to cure the city of its sins.
+Cybertronic Systems
+A medical technology startup competing directly with Daedalus Innovation.
+Daedalus Innovation
+The largest corporation based in the Twin Cities Metroplex.
+Free Farmers
+A nomadic commune of renegade farmers.
+Project Rejuvenation
+An ecological action group watching and protesting corporate activities.
+The Siamese Syndicate
+Organized crime family prevalent throughout the Midwest.
+
+  8 TECHNOIR
+
+
+                 LOCATIONS
+
+Daedalus Arcology
+Once corporate habitat reworked into an opulent palace for Daedalus executives.
+
+Light Rail Terminal
+One of the many platforms used to access the Metro Light Rail System.
+
+Minneapolis Skyway System
+Enclosed corridors bridging downtown buildings with an array of shops and services.
+
+Nordeast Safehouse
+A dilapidated urban abode, perfect for hiding out.
+
+Pig's Eye Tavern
+A seedy bar with low-life regulars in Saint Paul.
+
+Uptown Market
+Street vendors and shady commerce packing the avenues of South Minneapolis.
+
+                  OBJECTS
+
+The Bag
+A suitcase full of cash.
+
+   fingerprints, linked, stolen
+
+Cyberbody
+A fully articulated humanoid drone.
+
+   articulate, cam, experimental, infrared, linked, mic, sonar-imaging
+
+The Device
+A bomb, active when implanted in the base of the skull.
+
+   condition monitor, explosive, linked, nerve-linked
+
+Pulsecore Alpha
+A revolutionary artificial heart prototype.
+
+   condition monitor, experimental, linked, nerve-linked, prototype
+
+Tanser
+An armored, four-spheel drive vehicle used to transport VIPs.
+
+   armored, heavy, linked, passengers, spheels
+
+Windrider 33
+A helicopter transporting black-market organs.
+
+   armored, cargo, linked, passengers, rotor-fans
+
+                                                              Twin Cities 9
+
+
+                  THREATS
+
+Angry Citizens
+An inflamed uprising of ordinary people.
+Bleeding Razors
+A bike gang out of North Minneapolis.
+Renegade Cyborgs
+Military-spec cyborgs escaped from a top-secret testing ground.
+SecTec Complex Team
+Private security assigned to guard and patrol corporate facilities.
+Syndicate Assassins
+A deadly team of covert killers.
+WolfStrike One
+A contracted SWAT team, specializing in raid and rescue scenarios.
+
+ 10 TECHNOIR
+
+
+                        Threat: Angry Citizens
+
+Heavies                                                 Object Pool
+
+Cathryn, rabble rouser                                  Duster shotgun
+                                                           loud, scattershot
+Coax                    Loud         ___________
+                                                        Stinger pistol
+Detect                  Bossy        ___________           small
+
+Fight                   Spatial      ___________        Baseball bat
+                                                           blunt
+Hack                    Clever       ___________
+                                                        Knife
+Move                    _________ ___________              sharp, small
+
+Operate                 Objects: stinger pistol, specs
+Prowl
+
+Shoot
+
+Treat
+
+Tom, bruiser            Strong       ___________        Stone
+Coax                    Tough        ___________           blunt, thrown
+Detect                  Quiet        ___________
+Fight                   Threatening  ___________        Specks
+Hack                    _________    ___________           cam, display, gesture
+Move
+Operate                 Objects: duster, specs          input, linked, mic, sound
+Prowl
+Shoot                                                   Medkit
+Treat                                                      bandages, linked, stims
+
+Henchmen                Luger, punk
+                        Coax
+Henry, protester        Detect
+Coax                    Fight
+Detect                  Hack
+Fight                   Move
+Hack                    Operate
+Move                    Prowl
+Operate                 Shoot
+Prowl                   Treat
+Shoot
+Treat
+
+    Dedicated               Angry
+_________________       _________________
+
+Objs: specs             Objs: knife, specs
+
+Sally, doctor           Mike, loudmouth
+Coax                    Coax
+Detect                  Detect
+Fight                   Fight
+Hack                    Hack
+Move                    Move
+Operate                 Operate
+Prowl                   Prowl
+Shoot                   Shoot
+Treat                   Treat
+
+    Attentive               Loud
+_________________       _________________
+
+Objs: specs, medkit     Objs: specs
+
+
+                     Threat: Bleeding Razors
+
+Heavies                          Confident  ___________             Object Pool
+                                 Fast       ___________
+Trillio, gangleader              Spatial    ___________             Duster shotgun
+Coax                             Clever     ___________                linked, loud, scattershot
+Detect                           _________  ___________
+Fight                                                               Jaguar smg
+Hack                 Objects: stinger pistol, duster shot-             burst fire, cam, linked
+Move                 gun, cybereyes, switchblade cycle
+Operate                                                             Stinger pistol
+Prowl                            Sexy       ___________                linked, small
+Shoot                            Reflexive  ___________
+Treat                            Agile      ___________             Knife
+                                 Sneaky     ___________                sharp, small
+Veda, razorgirl                  _________  ___________
+Coax                                                                Cyberarms
+Detect               Objects: knife, cyberarms, cybereyes,             agile, claws, detach-
+Fight                reflex stimulators
+Hack                                                                able, gesture input, linked,
+Move                             Zip, gunboy                        matched pair, nerve-linked
+Operate                          Coax
+Prowl                            Detect                             Cybereyes
+Shoot                            Fight                                 cam, display, gesture
+Treat                            Hack
+                                 Move                               input, matched pair, nerve-
+Henchmen                         Operate                            linked, ocular screen
+                                 Prowl
+Welksy, biker                    Shoot                              Reflex Stimulators
+Coax                             Treat                                 nerve-linked, reflexive,
+Detect
+Fight                                                               quick
+Hack
+Move                                                                Specs
+Operate                                                                cam, display, gesture
+Prowl
+Shoot                                                               input, linked, mic, sound
+Treat
+                                                                    Medkit
+                                                                       bandages, linked, stims
+
+                                                                    Switchblade cycle
+                                                                       3D-shocks, linked,
+
+                                                                    spheel, turbo
+
+    Fast                             Angry
+_________________                _________________
+
+Objs: stinger pistol, reflex     Objs: stinger pistol, jaguar smg,
+stimulators, switchblade cycle,  duster shotgun, cybereyes
+specs
+
+Jarul, stitch                    Sibo, geek
+Coax                             Coax
+Detect                           Detect
+Fight                            Fight
+Hack                             Hack
+Move                             Move
+Operate                          Operate
+Prowl                            Prowl
+Shoot                            Shoot
+Treat                            Treat
+
+    Steady                           Technical
+_________________                _________________
+
+Objs: stinger pistol, cyber arms, Objs: stinger pistol, cybereyes,
+switchblade cycle, specs, medkit reflex stimulators, switchblade
+
+                                        cycle, interface duds
+
+
+         Threat: Renegade Cyborgs
+
+Heavies                                           Object Pool
+
+Jack Simon, infiltrator class                     Stinger pistol
+                                                     cam, derma-linked, small
+Coax                     Sneaky  ___________
+                                                  Jaguar smg
+Detect                   Clever  ___________         burst fire, cam, implant,
+
+Fight                    Authorative ___________  nerve-linked
+
+Hack                     Reckless ___________     Knife
+                                                     derma-linked, sharp,
+Move                     _________ ___________
+                                                  small
+Operate  Objects: stinger pistol, knife,
+Prowl    bodysuit, cyberlegs, headjack,           Bodysuit
+Shoot    medkit                                      ballistic armor, condition
+Treat
+                                                  monitor, derma-linked
+Ona Re, decimator class
+                                                  Cyberarms
+Coax                     Strong  ___________         compartment, matched
+
+Detect                   Tough   ___________      pair, nerve-linked, strong,
+                                                  synthskin, tough
+Fight                    Persistant ___________
+                                                  Cyberlegs
+Hack                     Obedient ___________        agile, compartment, fast,
+
+Move                     _________ ___________    matched pair, nerve-linked,
+                                                  synthskin, tough
+Operate  Objects: jaguar smg, knife,
+Prowl    bodysuit, cyberarms, headlack
+Shoot
+
+Treat
+
+                                                  Headjack
+                                                     cerebral input, cochlear
+
+                                                  splce, derma-linked, ex-
+                                                  perimental, firewall, linked,
+                                                  nerve-linked, optical-splice,
+                                                  somatic-splice
+
+                                                  Medkit
+                                                     stims, bandages, linked
+
+
+                   Threat: SecTec Complex Team
+
+Heavies                    Authorative  ___________                   Object Pool
+                           Observant    ___________
+Leory, security chief      Confident    ___________                   Jaguar smg
+Coax                       Disciplined  ___________                      burst fire, cam, derma-
+Detect                     _________    ___________
+Fight                                                                 linked
+Hack                       Objects: stinger pistol, baton,
+Move                       kevlar vest, specs, medkit                 Stinger pistol
+Operate                                                                  cam, derma-linked, small
+Prowl
+Shoot                                                                 Baton
+Treat                                                                    blunt, derma-linked,
+
+Cypress, information specialist                                       stunning
+
+Coax                       Clever       ___________                   Kevlar vest
+                                                                         ballistic armor, condition
+Detect                     Technical ___________
+                                                                      monitor, derma-linked
+Fight                      Analytical ___________
+                                                                      Cybereyes
+Hack                       Logical ___________                           cam, display, infrared,
+
+Move                       _________ ___________                      matched pair, nerve-linked,
+                                                                      thermal imaging
+Operate                    Objects: stinger pistol, cybereyes,
+Prowl                      headjack                                   Headjack
+Shoot                                                                    cerebral input, cochlear
+
+Treat                                                                 splice, encrypted, experi-
+                                                                      mental, firewall, linked,
+Henchmen                   Peters, desk guard                         nerve-linked, optical splice,
+                           Coax                                       somatic splice
+Griffon, patroler          Detect
+Coax                       Fight                                      Specs
+Detect                     Hack                                          cam, derma-linked, dis-
+Fight                      Move
+Hack                       Operate                                    play, gesture input, linked,
+Move                       Prowl                                      mic, sound
+Operate                    Shoot
+Prowl                      Treat                                      Medkit
+Shoot                                                                    bandages, linked, stims
+Treat
+                                                                      Buzzer
+    Observant                  Disciplined                               cam, gun, infrared,
+_________________          _________________
+                                                                      linked, mic, rotor-fan,
+Objs: stinger pistol, jaguar smg, Objs: stinger pistol, kevlar vest,  thermal-imaging
+
+baton, kevlar vest, specs  specs                                      Griller
+                                                                         armored, cam, gun,
+Wilson, drone master       Rio, systems security
+Coax                       Coax                                       linked, mic, robot arm,
+Detect                     Detect                                     treads
+Fight                      Fight
+Hack                       Hack                                       Spyder
+Move                       Move                                          adhesive legs, cam,
+Operate                    Operate
+Prowl                      Prowl                                      linked, mic, small, syringe
+Shoot                      Shoot
+Treat                      Treat
+
+    Logical                    Sneaky
+_________________          _________________
+
+Objs: headjack             Objs: headjack
+
+
+                   Threat: Sydicate Assassins
+
+Heavies                            Confident    ___________            Object Pool
+                                   Authorative  ___________
+Saowaluk, leader                   Disciplined  ___________            Hawkeye rifle
+Coax                               Persistant   ___________               armor-piercing, cam,
+Detect                             _________    ___________
+Fight                                                                  derma-linked, large, long-
+Hack                   Objects: stinger pistol, knife,                 range, scope, silencer
+Move                   stealthsuit, cyberears, cybereyes,
+Operate                reflex stimulators                              Stinger pistol
+Prowl                                                                     cam, derma-linked,
+Shoot
+Treat                                                                  silencer, small
+
+Jainukul, hitman                   Strong       ___________            Katana
+Coax                               Tough        ___________               deadly, derma-linked,
+Detect                             Intuitive    ___________
+Fight                              Reflexive    ___________            sharp
+Hack                               _________    ___________
+Move                                                                   Knife
+Operate                Objects: hawkeye rifle, stinger                    derma-linked, sharp,
+Prowl                  pistol, knife, stealthsuit, cyberears,
+Shoot                  cybereyes, reflex stimulators                   small
+Treat
+                                                                       Stealthsuit
+Henchmen                           Montri, driver                         condition monitor,
+                                   Coax
+Wattana, sniper                    Detect                              derma-linked, thermal
+Coax                               Fight                               dampeners
+Detect                             Hack
+Fight                              Move                                Cyberears
+Hack                               Operate                                linked, matched pair, mic,
+Move                               Prowl
+Operate                            Shoot                               nerve-linked, sound
+Prowl                              Treat
+Shoot                                                                  Cybereyes
+Treat                                                                     cam, display, infrared,
+
+    Reflexive                          Ace                             matched pair, nerve-linked,
+_________________                  _________________                   sonar imaging, thermal-
+                                                                       imaging
+Objs: hawkeye rifle, stinger pis- Objs: stinger pistol, cyberears,
+tol, knife, stealthsuit, cyberears, cybereyes, reflex stimulators,     Reflex Stimulators
+cybereyes, reflex stimulators honda zoomer                                derma-linked, gesture
+
+                                                                       input, nerve-linked, reflex-
+                                                                       ive, quick
+
+                                                                       Honda Zoomer
+                                                                          automatic, linked,
+
+                                                                       spheels, turbo
+
+Pradchaphet, assassin              Kasemsarn, hacker
+Coax                               Coax
+Detect                             Detect
+Fight                              Fight
+Hack                               Hack
+Move                               Move
+Operate                            Operate
+Prowl                              Prowl
+Shoot                              Shoot
+Treat                              Treat
+
+    Precise                            Technical
+_________________                  _________________
+
+Objs: katana, knife, stealthsuit,  Objs: stinger pistol, stealthsuit,
+cyberears, cybereyes, reflex       cyberears, cybereyes, reflex
+stimulators                        stimulators
+
+
+                        Threat: WolfStrike One
+
+Heavies                 Confident    ___________                     Object Pool
+                        Authorative  ___________
+Captain Armond          Disciplined  ___________                     Barker pistol
+Coax                    Persistant   ___________                        linked, loud, powerful
+Detect                  _________    ___________
+Fight                                                                Duster
+Hack                    Objects: kevlar vest, barker pistol,            linked, loud, scattershot
+Move                    knife, specs, medkit
+Operate                                                              Hawkeye rifle
+Prowl                                                                   armor-piercing, cam,
+Shoot
+Treat                                                                large, linked, long-range,
+                                                                     scope
+Sergeant Brusel         Strong       ___________
+Coax                    Tough        ___________                     Jaguar smg
+Detect                  Intuitive    ___________                        cam, burst fire, linked
+Fight                   Reflexive    ___________
+Hack                    _________    ___________                     Knife
+Move                                                                    sharp, small
+Operate                 Objects: kevlar vest, barker pistol,
+Prowl                   duster shotgun, knife, cyberarm,             Kevlar vest
+Shoot                   specs                                           ballistic armor, condition
+Treat
+                                                                     monitor, linked
+Henchmen                Rico, pilot
+                        Coax                                         Cyberarm
+Simmons, driver         Detect                                          nerve-linked, linked,
+Coax                    Fight
+Detect                  Hack                                         spring-loaded
+Fight                   Move
+Hack                    Operate                                      Specs
+Move                    Prowl                                           cam, display, gesture
+Operate                 Shoot
+Prowl                   Treat                                        input, linked, mic, sound
+Shoot
+Treat                                                                Medkit
+                                                                        bandages, linked, stims
+    Reflexive               Ace
+_________________       _________________                            Hauler
+                                                                        armored, cam, cargo,
+Objs: kevlar vest, barker pistol, Objs: kevlar vest, barker pistol,
+                                                                     heavy, huge, linked, riot-
+specs, hauler, griller  specs, skyrabbit, hoveroid                   hose, treads
+
+Quint, sniper           Ferdinand, hacker                            SkyRabbit
+Coax                    Coax                                            burst-fire, cam, gun,
+Detect                  Detect
+Fight                   Fight                                        linked, rotorfans, thrusters
+Hack                    Hack
+Move                    Move                                         Buzzer
+Operate                 Operate                                         burst-fire, cam, infrared,
+Prowl                   Prowl
+Shoot                   Shoot                                        gun, linked, mic, rotor-fan,
+Treat                   Treat                                        thermal imaging
+
+                                                                     Griller
+                                                                        armored, burst fire, cam,
+
+                                                                     gun, linked, mic, robot arm,
+                                                                     treads
+
+    Precise                 Technical
+_________________       _________________
+
+Objs: kevlar vest, barker pistol, Objs: kevlar vest, jaguar smg,
+
+hawkeye rifle, specs    barker pistol, specs

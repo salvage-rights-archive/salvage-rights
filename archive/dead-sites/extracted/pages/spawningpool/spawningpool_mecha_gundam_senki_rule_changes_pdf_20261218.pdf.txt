@@ -1,0 +1,494 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Gundam/Gundam%20Senki%20Rule%20Changes.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_gundam_senki_rule_changes_pdf_20261218.pdf
+TITLE: Gundam Senki Rule Changes.pdf
+
+GUNDAM SENKI
+
+RX-78-2 Gundam
+
+TYPE    SKILL              MV TYPICAL PILOT INITIATIVE      POWER                   MA THRUSTER MA
+MS      MS Pilot                                            8
+                           -3    (9)             (5)                                6  10
+
+SERVOS & ARMOR
+
+2D6 2-4 5                  6     7-8 9           10-12
+
+Servo LL          LA       H     T        RA     RL
+
+SP      9L        9L       9L    9L       9L     9L
+
+Kills 7           7        6     12       7      7
+
+SHIELD
+
+TYPE              DA       TYPICAL SKILL  LOCATION      SP  KILLS SKILL
+                           (12)           1H
+Gundam Shield +3                                        7L  5      MS Melee
+
+STANDARD WEAPONS
+
+TYPE              WA       TYPICAL SKILL RANGE DAMAGE       SHOTS LOCATION             KILLS  SKILL
+                                                                                       3      MS Fighting
+Punch (Hand) �0            (9)            1      1+2        ---    RA                  3      MS Fighting
+                                                                                       3      MS Fighting
+Punch (Hand) �0            (9)            1      1+2        ---    LA                  3      MS Fighting
+                                                                                       5      Gunnery
+Kick (Foot)       �0       (9)            1      2+3        ---    RL                  2      MS Melee
+                                                                                       2      MS Melee
+Kick (Foot)       �0       (9)            1      2+3        ---    LL                  2      MS Melee
+
+2x60mm Vulcan �0           (9)            3      5MG        5      H
+
+Beam Saber* +1             (10)           1      12EM       ---    2H
+
+Beam Javelin* -2           (7)            1      14EM       ---    2H
+
+Javelin (Thrown) -2        (7)            3      14EM       ---    2H
+
+                           *Beam Saber can transform into Beam Javelin. Carries 2.
+
+OPTIONAL WEAPONS
+
+TYPE              WA       TYPICAL SKILL  RANGE  DAMAGE     SHOTS  LOCATION            KILLS  SKILL
+                           (11)           16     16         15EC   2H                  8      Gunnery
+Beam Rifle        +2       (9)            6      13         5      1H                  6      Missile
+                           (8)            2      9          ---    2H                  9      MS Melee
+Hyper Bazooka �0           (8)            2      11         ---    2H                  11     MS Melee
+                           (7)            2      4+2        1      1H                  4      MS Melee
+Gundam Hammer -1
+
+Hyper Hammer -1
+
+Shield (Thrown) -2
+
+SPECIAL ABILITIES
+Space Environmental Protection, Arctic Environmental Protection, Desert/Tropical Environmental Protection, Re-entry Environmental
+Protection, Ace Custom, Core Block System
+
+SPECS
+Height: 18 m
+Standard Weight: 43.4 t
+Maximum Weight: 60 t
+Generator Output: 1380 Kw
+Thruster Output: 55500 kg
+Armor Type: Luna Titanium
+First Appearance: TV
+
+Notes: When the Gundam's learning computer accumulated enough data (after the Odessa Operation) its MV increased to -2. After
+magnet coating was added its final MV became �0.
+
+
+GUNDAM SENKI
+
+RX-78NT-1 Gundam NT-1 (Alex)
+
+TYPE    SKILL MV     POWER MA               THRUSTER MA
+MS      MS Pilot �0                         11
+                     8        6
+
+SERVOS & ARMOR
+
+2D6 2-4 5            6        7-8 9             10-12
+
+Servo LL      LA     H        T             RA  RL
+
+SP      9L    9L     9L       9L            9L  9L
+
+Kills 7       7      6        12            7   7
+
+SHIELD
+
+TYPE          DA     LOCATION               SP  KILLS SKILL
+                     1H
+Custom Shield +3                            7L  5        MS Melee
+
+STANDARD WEAPONS
+
+TYPE          WA     RANGE    DAMAGE            SHOTS    LOCATION  KILLS  SKILL
+                     1        1+2               ---      RA        3      MS Fighting
+Punch (Hand) �0      1        1+2               ---      LA        3      MS Fighting
+                     1        2+3               ---      RL        3      MS Fighting
+Punch (Hand) �0      1        2+3               ---      LL        3      MS Fighting
+                     3        5MG               5        H         5      Gunnery
+Kick (Foot)   �0     7        6MG               4        RA        7      Gunnery
+                     7        6MG               4        LA        7      Gunnery
+Kick (Foot)   �0     1        12EM              ---      2H        2      MS Melee
+                     1        12EM              ---      2H        2      MS Melee
+2x60mm Vulcan �0
+
+90mm GatlingGun +1
+
+90mm GatlingGun +1
+
+Beam Saber    +1
+
+Beam Saber    +1
+
+OPTIONAL WEAPONS
+
+TYPE          WA     RANGE DAMAGE               SHOTS LOCATION     KILLS  SKILL
+                                                                   8      Gunnery
+Beam Rifle    +2     16       16                15EC 2H            4      MS Melee
+
+Shield (Thrown) -2   2        4+2               1        1H
+
+SPECIAL ABILITIES
+Space Environmental Protection, Ace Custom
+
+SPECS
+Height: 18 m
+Standard Weight:40.0 t
+Maximum Weight: 72.5 t
+Generator Output: 1420 Kw
+Thruster Output: 132000 kg
+Armor Type: Luna Titanium
+First Appearance: G-0080
+
+Note: The RX-78NT-1 does not include "Typical Skill" stats because the average pilot is unable to pilot it due to its agility and speed.
+
+
+GUNDAM SENKI
+
+RX-78NT-1�FA Gundam NT-1�FA
+
+TYPE    SKILL MV     POWER MA               THRUSTER MA
+MS      MS Pilot -5                         6
+                     8       4
+
+SERVOS & ARMOR       2-4 5                  6   7-8 9            10-12
+
+2D6                  LL      LA             H   T        RA      RL
+Servo
+SP (Chobham Armor)   6AB 6AB ---                6AB 6AB 6AB
+SP (Body)
+Kills                9L      9L             9L  9L       9L      9L
+
+                     7       7              6   12       7       7
+
+When the Chobham Armor is removed, use the stats for RX-78NT-1.
+
+SHIELD
+
+TYPE          DA     LOCATION               SP  KILLS SKILL
+                     1H
+Custom Shield +3                            7L  5        MS Melee
+
+STANDARD WEAPONS
+
+TYPE          WA     RANGE   DAMAGE             SHOTS    LOCATION       KILLS  SKILL
+                     1       1+2                ---      RA             3      MS Fighting
+Punch (Hand) �0      1       1+2                ---      LA             3      MS Fighting
+                     1       2+3                ---      RL             3      MS Fighting
+Punch (Hand) �0      1       2+3                ---      LL             3      MS Fighting
+                     3       5MG                5        H              5      Gunnery
+Kick (Foot)   �0     1       12EM               ---      2H             2      MS Melee
+                     1       12EM               ---      2H             2      MS Melee
+Kick (Foot)   �0
+                                                                        KILLS  SKILL
+2x60mm Vulcan �0                                                        8      Gunnery
+                                                                        4      MS Melee
+Beam Saber    +1
+
+Beam Saber    +1
+
+OPTIONAL WEAPONS
+
+TYPE          WA     RANGE DAMAGE               SHOTS LOCATION
+
+Beam Rifle    +2     16      16                 15EC 2H
+
+Shield (Thrown) -2   2       4+2                1        1H
+
+SPECIAL ABILITIES
+Space Environmental Protection, Ace Custom
+
+SPECS
+Height: 18 m
+Standard Weight:40.0 t
+Maximum Weight: 72.5 t
+Generator Output: 1420 Kw
+Thruster Output: 132000 kg
+Armor Type: Luna Titanium
+First Appearance: G-0080
+
+
+GUNDAM SENKI
+
+RX-79(G) Early-Production Type Gundam (Ground Combat Use)
+
+TYPE    SKILL MV      TYPICAL PILOT INITIATIVE             POWER MA               THRUSTER MA
+MS      MS Pilot -4                                                               8
+                      (8)             (4)                  8               5
+
+SERVOS & ARMOR
+
+2D6 2-4 5             6         7-8 9        10-12
+
+Servo LL      LA      H         T     RA     RL
+
+SP      10L 10L 10L 10L 10L 10L
+
+Kills 7       7       6         12    7      7
+
+SHIELD
+
+TYPE                  DA        TYPICAL SKILL LOCATION                     SP     KILLS SKILL
+
+Ground-Combat Shield  +2        (10)         LA                            6L     4   MS Melee
+
+STANDARD WEAPONS
+
+TYPE          WA      TYPICAL SKILL   RANGE  DAMAGE                        SHOTS LOCATION      KILLS  SKILL
+                      (8)             1                                                        3      MS Fighting
+Punch (Hand) �0       (8)             1      1+2                           ---    RA           3      MS Fighting
+                      (8)             1                                                        3      MS Fighting
+Punch (Hand) �0       (8)             1      1+2                           ---    LA           3      MS Fighting
+                      (8)             3                                                        5      Gunnery
+Kick (Foot)   �0      (6)             4      2+3                           ---    RL           2      Gunnery
+                      (9)             1                                                        2      MS Melee
+Kick (Foot)   �0      (9)             1      2+3                           ---    LL           2      MS Melee
+
+Chest Vulcan �0                              5MG                           5      T
+
+Multi-Launcher -2                            3BR1*                         10     T
+
+Beam Saber    +1                             12EM                          ---    2H
+
+Beam Saber    +1                             12EM                          ---    2H
+
+                                                           *Smoke charges or flares
+
+OPTIONAL WEAPONS
+
+TYPE          WA      TYPICAL SKILL   RANGE  DAMAGE                        SHOTS  LOCATION     KILLS  SKILL
+                      (8)             8      5MG                           5M     2H           5      Gunnery
+100mm MG      �0      (10)            18     10                            10M    2H           10     Gunnery
+                      (10)            16     16                            15EC   2H           8      Gunnery
+180mm Cannon +2       (6)             3      Sp. BR1                       1      2H           3      Missile
+                      (6)             7      15                            6      2H           7      Missile
+Beam Rifle    +2      (7)             5      13                            7M     1H           6      Missile
+                      (8)             1      8+2                           ---    1H           4      MS Melee
+Netgun        -2
+
+Missile Launcher -2
+
+Ground Bazooka -1
+
+Ground Shield �0
+
+SPECIAL ABILITIES
+Arctic Environmental Protection, Desert/Tropical Environmental Protection
+
+SPECS
+Height: 18.0 m
+Standard Weight: 52.8 t
+Maximum Weight: 73.0 t
+Generator Output: 1350 Kw
+Thruster Output: 52000 kg
+Armor Type: Luna Titanium
+First Appearance: 08th MS Team
+
+(Insert Netgun special rules here when I take the time to translate them. It looks like it's rolling a Power Rank check against a target
+number of 15 in order to free yourself from the net, but there are a lot of other things in the specifics.)
+
+
+GUNDAM SENKI
+
+RX-79(G)Ez8 Gundam Ez8
+
+TYPE    SKILL MV        TYPICAL PILOT INITIATIVE             POWER MA  THRUSTER MA
+MS      MS Pilot -3                                                    8
+                        (9)            (5)                   8  5
+
+SERVOS & ARMOR
+
+2D6 2-4 5               6       7-8 9                 10-12
+
+Servo LL      LA        H       T      RA             RL
+
+SP      10L 10L 10L 10L 10L 10L
+
+Kills 7       7         6       12     7              7
+
+SHIELD
+
+TYPE                    DA      TYPICAL SKILL LOCATION          SP     KILLS SKILL
+
+Ground-Combat Shield    +2      (11)                  LA        6L     4  MS Melee
+
+STANDARD WEAPONS
+
+TYPE          WA        TYPICAL SKILL  RANGE          DAMAGE    SHOTS  LOCATION     KILLS  SKILL
+                        (8)            1              1+2       ---    RA           3      MS Fighting
+Punch (Hand) �0         (8)            1              1+2       ---    LA           3      MS Fighting
+                        (8)            1              2+3       ---    RL           3      MS Fighting
+Punch (Hand) �0         (8)            1              2+3       ---    LL           3      MS Fighting
+                        (9)            3              5MG       5      H            5      Gunnery
+Kick (Foot)   �0        (11)           10AH           6D6MG     40     T            1      Gunnery
+                        (9)            1              12EM      ---    2H           2      MS Melee
+Kick (Foot)   �0        (9)            1              12EM      ---    2H           2      MS Melee
+
+2x60mm Vulcan �0                                                                           SKILL
+                                                                                           Gunnery
+12.7mm APMG +2                                                                             Gunnery
+                                                                                           Gunnery
+Beam Saber    +1                                                                           Missile
+                                                                                           Missile
+Beam Saber    +1                                                                           Missile
+                                                                                           MS Melee
+OPTIONAL WEAPONS
+
+TYPE          WA        TYPICAL SKILL  RANGE          DAMAGE    SHOTS  LOCATION     KILLS
+                        (8)            8              5MG       5M     2H           5
+100mm MG      �0        (10)           18             10        10M    2H           10
+                        (10)           16             16        15EC   2H           8
+180mm Cannon +2         (6)            3              Sp. BR1   1      2H           3
+                        (6)            7              15        6      2H           7
+Beam Rifle    +2        (7)            5              13        7M     1H           6
+                        (8)            1              8+2       ---    1H           4
+Netgun        -2
+
+Missile Launcher -2
+
+Ground Bazooka -1
+
+Ground Shield �0
+
+SPECIAL ABILITIES
+Desert/Tropical Environmental Protection, Ace Custom
+
+SPECS
+Height: 18.0 m
+Standard Weight: 52.8 t
+Maximum Weight: 73.0 t
+Generator Output: 1380 Kw
+Thruster Output: 52000 kg
+Armor Type: Luna Titanium
+First Appearance: 08th MS Team
+
+
+GUNDAM SENKI
+
+FA-78-1 Full Armor Gundam
+
+TYPE   SKILL MV            TYPICAL PILOT INITIATIVE  POWER MA      THRUSTER MA
+MS     MS Pilot -4                                                 10
+                           (8)            (4)        8      6
+
+SERVOS & ARMOR
+
+2D6           2-4 5             6         7-8 9      10-12
+
+Servo         LL           LA   H         T      RA  RL
+
+SP (FWS)      3AB 3AB ---                 3AB 3AB 3AB
+
+SP (Body)     9L           9L   9L        9L     9L  9L
+
+Kills         7            7    6         12     7   7
+
+STANDARD WEAPONS
+
+TYPE          WA           TYPICAL SKILL  RANGE  DAMAGE     SHOTS  LOCATION                                KILLS  SKILL
+                           (8)            1      1+2        ---    RA                                      3      MS Fighting
+Punch (Hand) �0            (8)            1      1+2        ---    LA                                      3      MS Fighting
+                           (8)            1      2+3        ---    RL                                      3      MS Fighting
+Punch (Hand) �0            (8)            1      2+3        ---    LL                                      3      MS Fighting
+                           (8)            3      5MG        5      H                                       5      Gunnery
+Kick (Foot)   �0
+
+Kick (Foot)   �0
+
+2x60mm Vulcan �0
+
+OPTIONAL WEAPONS
+
+TYPE          WA           TYPICAL SKILL  RANGE  DAMAGE     SHOTS  LOCATION                                KILLS  SKILL
+                           (11)           6      13         5M     T(FWS)                                  6      Missile
+Rocket Cannon +3           (10)           14     12CL2      15EC   RA(FWS)                                 6      Gunnery
+                           (11)           4      6MG        1      T(FWS)                                  3      Missile
+2bbl. Beam Gun +2          (11)           4      6MG        1      T(FWS)                                  3      Missile
+                           (11)           4      6MG        1      RL(FWS)                                 3      Missile
+RSh. Missile Bay +3        (11)           4      6MG        1      LL(FWS)                                 3      Missile
+
+LSh. Missile Bay +3
+
+RL Missile Bay +3
+
+LL Missile Bay +3
+
+SPECIAL ABILITIES
+Space Environmental Protection, Arctic Environmental Protection, Desert/Tropical Environmental Protection, Re-entry Environmental
+Protection, Ace Custom, Core Block System
+
+SPECS
+Height: 18 m
+Standard Weight: 62.5 t
+Generator Output: 1380 Kw
+Armor Type: Luna Titanium
+First Appearance: MSV
+
+Without the FWS its MV is -2.
+
+Note: The math for typical skills was off in the book; I have used what appear to be the correct numbers.
+
+
+GUNDAM SENKI
+
+FA-78-2 Heavy Gundam
+
+TYPE  SKILL MV             TYPICAL PILOT INITIATIVE     POWER MA  THRUSTER MA
+MS    MS Pilot -3                                                 12
+                           (9)            (5)           8  6
+
+SERVOS & ARMOR
+
+2D6 2-4 5                  6     7-8 9           10-12
+
+Servo LL      LA           H     T        RA     RL
+
+SP    10L 10L 10L 10L 10L 10L
+
+Kills 7       7            6     12       7      7
+
+STANDARD WEAPONS
+
+TYPE          WA           TYPICAL SKILL  RANGE  DAMAGE    SHOTS  LOCATION                                 KILLS  SKILL
+                           (9)            1      1+2       ---    RA                                       3      MS Fighting
+Punch (Hand) �0            (9)            1      1+2       ---    LA                                       3      MS Fighting
+                           (9)            1      2+3       ---    RL                                       3      MS Fighting
+Punch (Hand) �0            (9)            1      2+3       ---    LL                                       3      MS Fighting
+                           (9)            3      5MG       5      H                                        5      Gunnery
+Kick (Foot)   �0           (11)           18     14        20     T                                        7      Gunnery
+                           (10)           1      12EM      ---    2H                                       2      MS Melee
+Kick (Foot)   �0
+
+2x60mm Vulcan �0
+
+Beam Cannon +2
+
+Beam Saber    +1
+
+OPTIONAL WEAPONS
+
+TYPE          WA TYPICAL SKILL RANGE DAMAGE                SHOTS LOCATION                                  KILLS  SKILL
+                                                                                                           3      Gunnery
+Heavy Launcher 0           (9)            7      6MG       30     2H                                       6      Missile
+
+Heavy Launcher +3          (12)           4      6MG       3      2H
+
+      The Heavy Launcher contains a machine gun and missile launcher in the same weapon.
+
+SPECIAL ABILITIES
+Space Environmental Protection, Arctic Environmental Protection, Desert/Tropical Environmental Protection, Re-entry Environmental
+Protection, Ace Custom
+
+SPECS
+Height: 18.4 m
+Standard Weight: 52.2 t
+Armor Type: Luna Titanium
+First Appearance: MS-X
+
+Note: The math for typical skills was off in the book; I have used what appear to be the correct numbers.

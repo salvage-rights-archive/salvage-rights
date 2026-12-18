@@ -1,0 +1,790 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Collections/Anime%20%26%20Cartoon%20RPGs/3%29%20Common%20Tropes%20%26%20Themes/Mecha%20%26%20Kaiju/Technoir/Transmission%20-%20Hong%20Kong%20SAR.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_technoir_transmission_hong_kong_sar_pdf_20261218.pdf
+TITLE: Transmission - Hong Kong SAR.pdf
+
+HONG KONG
+
+SPECIAL ADMINISTRATIVE REGION
+
+                                   A
+
+            TRANSMISSION
+
+
+The Hong Kong Special Administrative Region Transmission is intended for use
+with the core rules found in Technoir, a high-tech hard-boiled roleplaying game by
+Jeremy Keller.
+
+Visit TechnoirRPG.com for more information and downloads.
+
+                           CREDITS
+
+Writing, Design
+Mark DiPasquale
+
+Advising
+Anders Smith
+
+Layout, Art
+Jeremy Keller
+
+Editing
+Colleen Riley
+
+           CONTENTS
+
+Exposition................................................... 3
+Connections................................................ 4
+Events.......................................................... 8
+Factions....................................................... 8
+Locations..................................................... 9
+Objects........................................................ 9
+Threats...................................................... 10
+
+                           Master Table
+
+               1                2                          3
+                                                           Tang Lam
+1 Connections  Woo Fat          Bluetooth Koi              HK Grand Prix
+2 Events                                                   The Clean
+3 Factions     Exposure         Four Knives                Consulate Row
+4 Locations                                                Locker Key
+5 Objects      28K              Bank of China              Int. Solutions
+6 Threats
+               Big Buddha       Bottoms Up
+
+               Airmask          Baba Yaba
+
+               Auspicious Trio  Brava18
+
+2 TECHNOIR
+
+
+               TECHNOLOGY
+
+Past investments allow SAR citizens free access to unparallelled Interface bandwidth,
+at least when the power's on: live Immatrix broadcasts are the latest luxury, allowing
+the audience to feel actors' every sensation in real time. 24/7 celebrity gossip feeds,
+bootlegs of L.A.'s latest, manhua webcomics, and mahjong gambling "schools" are
+welcome distractions from the squalor of life underground. Of necessity, the region
+is a hotbed of innovation for wearable air filtration gear.
+
+              ENVIRONMENT
+
+Hong Kong's "fragrant harbor" is a fetid mess; seasonal typhoons and pollution from
+mainland factories fuse into month-long acidic downpours, forcing the masses into
+warrens extending hundreds of meters into the bedrock. Only The Clean can afford
+the augmentations that keep unfiltered time outdoors non-lethal; everyone else
+makes do with coated raingear and filter-masks. When the Air Pollution Index dips
+low enough, the streets erupt in impromptu festival; there hasn't been a safe day in
+years.
+
+                   SOCIETY
+
+On the surface, the city is thriving. But triad and corporate corruption of gov-
+ernment officials has enmeshed the city in debt, and left it unable to maintain its
+infrastructure, negotiate with the mainland, enforce the law, or compete as a port.
+Periodic power outages turn the slums into a claustrophobic hell for hours at a time,
+with air filtration and temperature control limping along via jury-rigged batteries.
+
+4                [1D6 by 1D6]          6
+Derya Liddy                            C.N. Tai
+One Fine Day         5                 Wanchai Massacre
+Security Bureau      Billie Ng         Zeds
+Oxyvita              TKO               Redstar Tea House
+Octocard             Washingtons       Suzuki J-500
+Ku Tsang Club        The Peak          Skyblue Syndicate
+                     Pak Laio's Specs
+                     Outstanding Five
+
+                                       Hong Kong 3
+
+
+               CONNECTIONS
+
+Woo Fat
+
+Retired 28K enforcer turned Immatrix producer, fond of light-hearted comedies.
+
+Coax           Accurate              ______________________
+Detect         Charming              ______________________
+Fight          Fearless              ______________________
+Hack           Protective            ______________________
+Move           ____________________  ______________________
+Operate
+Prowl          Objects: baretta 92FS pistols, trenchcoat, reflex stimulators,
+Shoot          specs, buzzer drone
+Treat
+               Favors: date, shark
+
+Bluetooth Koi
+
+An old pro; black market guru and arms dealer for the Green Dragons.
+
+Coax           Experienced           ______________________
+Detect         Pragmatic             ______________________
+Fight          Superstitious         ______________________
+Hack           ____________________  ______________________
+Move
+Operate        Objects: duster, kevlar vest, cell phone
+Prowl
+Shoot          Favors: fence (armor, weapons), shark
+Treat
+
+Tang Lam
+
+Black market doc who horrifically nerve-damaged a starlet 20 years ago.
+
+Coax           Arrogant              ______________________
+Detect         Clinical              ______________________
+Fight          Paranoid              ______________________
+Hack           ____________________  ______________________
+Move
+Operate        Objects: scalpels, cybereyes, cyberhands, router patch, medkit
+Prowl
+Shoot          Favors: fence (cyberware, organs), splice
+Treat
+
+4 TECHNOIR
+
+
+                        Woo Fat's Leads
+
+1d6 Un-connected                Connected
+
+1 Billie Ng (connection)        Bluetooth Koi (connection)
+
+2 TKO (event)                   Wanchai Massacre (event)
+
+3 Bank of China (faction)       28K (faction)
+
+4 Big Buddha (location)         Bottoms Up (location)
+
+5 Pak Laio's Specs (object)     Locker Key (object)
+
+6 Skyblue Syndicate (threat)    The Outstanding Five (threat)
+
+                     Bluetooth Koi's Leads
+
+1d6 Un-connected                Connected
+
+1 C.N. Tai (connection)         Billie Ng (connection)
+
+2 Wanchai Massacre (event)      One Fine Day (event)
+
+3 28K (faction)                 Washingtons (faction)
+
+4 Consulate Row (location)      Redstar Tea House (location)
+
+5 Octocard (object)             Pak Laio's Specs (object)
+
+6 Ku Tsang Motorcycle Club (threat) Brava18 (threat)
+
+                       Tang Lam's Leads
+
+1d6 Un-connected                Connected
+
+1 Derya Liddy (connection)      C.N. Tai (connection)
+
+2 One Fine Day (event)          Hong Kong Grand Prix (event)
+
+3 The Clean (faction)           Security Bureau (faction)
+
+4 Oxyvita (location)            Big Buddha (location)
+
+5 Airmask (object)              Baba Yaba (object)
+
+6 The Auspicious Trio (threat)  Skyblue Syndicate (threat)
+
+                                           Hong Kong 5
+
+
+Derya Liddy
+
+Concierge and madam for Clean clients: exorbitant fees, superb service.
+
+Coax         Connected                                ______________________
+Detect       Elegant                                  ______________________
+Fight        Meticulous                               ______________________
+Hack         ____________________                     ______________________
+Move
+Operate      Objects: stinger, formalwear, specs, aCar
+Prowl
+Shoot        Favors: deal, fix (guns, armor, cybernetics)
+Treat
+
+Billie Ng
+
+Journalist for The HK Compact, a dissident linkcast.
+
+Coax         Healthy                                  ______________________
+Detect       Idealistic                               ______________________
+Fight        Alert                                    ______________________
+Hack         ____________________                     ______________________
+Move
+Operate      Objects: taser, specs, router patch, switchblade cycle, buzzer
+Prowl        drone
+Shoot
+Treat        Favors: date, ride
+
+C.N. Tai
+
+Independent mechanic and fixer, owns a cramped garage dockside.
+
+Coax         Small                                    ______________________
+Detect       Greedy                                   ______________________
+Fight        Technical                                ______________________
+Hack         ____________________                     ______________________
+Move
+Operate      Objects: barker, jumpsuit, cyberarms, headjack, multi-tool,
+Prowl        hauler, goblin, griller drones
+Shoot
+Treat        Favors: chop, fix (external computing, gear, drones), ride
+
+6 TECHNOIR
+
+
+                       Derya Liddy's Leads
+
+1d6 Un-connected                    Connected
+
+1 Tang Lam (connection)             Woo Fat (connection)
+
+2 Exposure (event)                  Four Knives (event)
+
+3 Washingtons (faction)             The Clean (faction)
+
+4 The Peak (location)               Consulate Row (location)
+
+5 Baba Yaba (object)                Octocard (object)
+
+6 International Solutions (threat)  Ku Tsang Motorcycle Club (threat)
+
+                        Billie Ng's Leads
+
+1d6 Un-connected                    Connected
+
+1 Woo Fat (connection)              Derya Liddy (connection)
+
+2 Four Knives (event)               TKO (event)
+
+3 Zeds (faction)                    Bank of China (faction)
+
+4 Redstar Tea House (location)      The Peak (location)
+
+5 Locker Key (object)               Suzuki J-500 exoskeleton (object)
+
+6 The Outstanding Five (threat)     International Solutions (threat)
+
+                         C.N. Tai's Leads
+
+1d6 Un-connected                    Connected
+
+1 Bluetooth Koi (connection)        Tang Lam (connection)
+
+2 Hong Kong Grand Prix (event)      Exposure (event)
+
+3 Security Bureau (faction)         Zeds (faction)
+
+4 Bottoms Up (location)             Oxyvita (location)
+
+5 Suzuki J-500 exoskeleton (object) Airmask (object)
+
+6 Brava18 (threat)                  The Auspicious Trio (threat)
+
+                                               Hong Kong 7
+
+
+                   EVENTS
+
+Exposure
+Five Clean athletes die when a hacker disables their implants during a cricket match.
+Four Knives
+A string of murders targeting journalists and bloggers sends the media into a frenzy.
+Hong Kong Grand Prix
+A motorcycle race draws riders and gamblers from around the world.
+One Fine Day
+Unusual weather clears the air for a day, and streets flood with celebrating citizens.
+TKO
+A fighter's heart attack during a live Immatrix-cast sends the audience into seizures.
+Wanchai Massacre
+A triad shootout in a crowded underground bazaar leaves dozens dead or wounded.
+
+                  FACTIONS
+
+28K
+The largest triad in Hong Kong, dominant in opiate trafficking and drug dealing.
+Bank of China
+This bank's "investments" are how the mainland influences SAR affairs.
+The Clean
+The city elite: extensive augmentations make them invulnerable to pollution.
+Security Bureau
+Understaffed government agency for law enforcement and immigration affairs.
+Washingtons
+The former Wo Shing To Triad, merged with Tongs in the US, Japan, and Europe.
+Zeds
+Private security firms used to maintain order.
+
+  8 TECHNOIR
+
+
+                 LOCATIONS
+
+Big Buddha
+Enormous bronze Buddha statue on Lantau Island, a popular tourist attraction.
+
+Bottoms Up
+Hip cantopop club in Kowloon, just across Victoria Harbor from Hong Kong Island.
+
+Consulate Row
+Upscale diplomatic enclave on Tsing Yi Island, haven for foreign agents.
+
+Oxyvita
+Ubiquitous and inexpensive chain of flavored oxygen bars, the city's only legal high.
+
+The Peak
+A pristine arcology capping the island's highest point, reserved for The Clean.
+
+Redstar Tea House
+Underground cafe popular with political dissidents, info workers, and artists.
+
+                  OBJECTS
+
+Airmask
+Inexpensive pollution protection used by anyone without Clean augmentations.
+
+   face mask, toxin-filter
+
+Baba Yaba
+Russian meth-derived stimulant, a sensation heightener for Immatrix performers.
+
+   addictive, gelcap, illegal, psychostimulant
+
+Locker Key
+Keyfile to a locker in Hong Kong International Airport, set to expire in 36 hours.
+
+   data, key, temporary
+
+Octocard
+Smart card used for anonymous payment, with a small fortune pre-paid onto it.
+
+   encrypted, fortune, linked, stolen
+
+Pak Laio's Specs
+Modded Alain Delon sunglasses, property of a murdered Green Dragon underboss.
+
+   antique, cam, derma-linked, mic, stolen, unique
+
+Suzuki J-500 Exoskeleton
+Strength augmenting forklift exoskeleton, used on the docks for decades.
+
+   blunt, cargo, forklift, glitchy, harness, linked, loud, strong, tough, treads
+
+                                                              Hong Kong 9
+
+
+                  THREATS
+
+The Auspicious Trio
+Triad contract killers for Clean customers with something to hide.
+Brava18
+Russian neo-Nazi gang exiled from Moscow; smugglers and human traffickers.
+International Solutions
+Cover office shared by foreign intelligence agents to cut down on expenses.
+Ku Tsang Motorcycle Club
+Recreational club for triad up-and-comers, common ground for negotiations.
+The Outstanding Five
+Pickpocketing street urchins led by a ruthless elderly crook.
+Skyblue Syndicate
+Upstart martial arts Immatrix studio, reliant on protection rackets for funding.
+
+ 10 TECHNOIR
+
+
+          Threat: The Auspicious Trio
+
+Heavies   Acrobatic ___________           Object Pool
+
+Fuxi      Fast             ___________    Baretta 92FS pistols
+Coax                                         derma-linked, loud,
+Detect    Large            ___________
+Fight                                     matched pair, powerful,
+Hack      Smart            ___________    small
+Move
+Operate   _________ ___________           Fencing shoes
+Prowl                                        derma-linked, magnetic,
+Shoot     Objects: beretta 92FS pistols,
+Treat                                     quiet, sharp
+          fencing shoes, pinstripe suit,
+Shennong                                  Pinstripe suit
+Coax      shades, airmask                    ballistic armor, stretchy,
+Detect
+Fight                                     stylish
+Hack
+Move      Accurate         ___________    Shades
+Operate   Fearless         ___________       cam, derma-linked,
+Prowl     Limber           ___________
+Shoot     Spatial          ___________    display, encryption, gesture
+Treat     _________        ___________    input, linked, mic, sound
+
+Huangdi   Objects: beretta 92FS pistols,  Airmask
+Coax      fencing shoes, pinstripe suit,     chameleonskin, derma-
+Detect    shades, airmask
+Fight                                     linked, face mask, stylized,
+Hack                                      toxin-filter
+Move
+Operate   Agile            ___________
+Prowl     Flexible         ___________
+Shoot     Lean             ___________
+Treat     Steady           ___________
+          _________        ___________
+
+          Objects: beretta 92FS pistols,
+          fencing shoes, pinstripe suit,
+          shades, airmask
+
+
+                                   Threat: Brava18
+
+Heavies                            Aggressive  ___________           Object Pool
+                                   Fanatic     ___________
+Vladimir, headman                  Huge        ___________           AK 2047 assault rifle
+Coax                               Obsessive   ___________              burst fire, explosive
+Detect                             _________   ___________
+Fight                                                                rounds, loud, stock
+Hack               Objects: ak 2047 rifle, monohatchet,
+Move               kevlar vest, specs, tats                          Monohatchet
+Operate                                                                 sharp, thrown
+Prowl
+Shoot                                                                Kevlar vest
+Treat                                                                   ballistic armor
+
+Nikolai, pilot                     Ace         ___________           Specs
+Coax                               Quick       ___________              display, gesture input,
+Detect                             Reckless    ___________
+Fight                              Strong      ___________           linked, sound, thermal-
+Hack                               _________   ___________           imaging
+Move
+Operate            Objects: monohatchet, kevlar                      Tats
+Prowl              vest, specs, tats, hauler, sikorsky S4               derma-linked,
+Shoot              helicopter
+Treat                                                                programable, tattoo,
+                                                                     ultraviolet
+Henchmen                           Grigori
+                                   Coax                              Hauler
+Anya                               Detect                               armored, cam, cargo,
+Coax                               Fight
+Detect                             Hack                              compartment, heavy, huge,
+Fight                              Move                              linked, thermal-imaging,
+Hack                               Operate                           treads
+Move                               Prowl
+Operate                            Shoot                             Sikorsky S4 helicopter
+Prowl                              Treat                                cam, cargo, linked,
+Shoot
+Treat                                                                passengers, rotor-fans,
+                                                                     thrusters
+
+    Precise                            Bloodthirsty
+_________________                  _________________
+
+Objs: ak 2047 rifle, kevlar vest,  Objs: ak 2047 rifle,
+specs, tats                        monohatchet, kevlar vest, specs,
+                                   tats
+
+The Beast                          Yuliya
+Coax                               Coax
+Detect                             Detect
+Fight                              Fight
+Hack                               Hack
+Move                               Move
+Operate                            Operate
+Prowl                              Prowl
+Shoot                              Shoot
+Treat                              Treat
+
+    Sadistic                           Fearless
+_________________                  _________________
+
+Objs: 2 monohatchets, kevlar       Objs: ak 2047 rifle,
+vest, tats                         monohatchet, kevlar vest, specs,
+                                   tats
+
+
+                   Threat: International Solutions
+
+Heavies               Calm        ___________                Object Pool
+                      Deadly      ___________
+Mikhail Krassilnikov  Precise     ___________                Armcannon
+Coax                  Respectful  ___________                   experimental, explosive
+Detect                _________   ___________
+Fight                                                        rounds, implant, long-range,
+Hack                  Objects: armcannon, eveningwear,       powerful, synthskin
+Move                  specs, volkswagen selene, hive drone
+Operate                                                      Stinger pistol
+Prowl                                                           silencer, small
+Shoot
+Treat                                                        Eveningwear
+                                                                ballistic armor,
+Janet Brumby          Charming    ___________
+Coax                  Mimic       ___________                chameleonskin, derma-
+Detect                Subtle      ___________                linked, firewall, stylish,
+Fight                 Trained     ___________                thermal dampeners
+Hack                  _________   ___________
+Move                                                         Cyberears
+Operate               Objects: stinger pistol, eveningwear,     high-frequency, low-
+Prowl                 cyberlarynx, headjack, router patch
+Shoot                                                        frequency, matched pair,
+Treat                                                        mic, nerve-linked, sound
+
+Henchmen              Reza Madhi                             Cyberlarynx
+                      Coax                                      mimic suite, nerve-linked
+Fran�oise Ladoux      Detect
+Coax                  Fight                                  Headjack
+Detect                Hack                                      cerebral input, cochlear
+Fight                 Move
+Hack                  Operate                                splice, derma-linked,
+Move                  Prowl                                  encryption, experimental,
+Operate               Shoot                                  firewall, gustatory splice,
+Prowl                 Treat                                  nerve-linked, olfactory
+Shoot                                                        splice, optical splice, somatic
+Treat                                                        splice
+
+    Smart                 Flexible                           Router patch
+_________________     _________________                         derma-linked,
+
+Objs: stinger pistol, headjack, Objs: stinger pistol,        encryption, firewall, linked
+
+router patch, volkswagen selene, eveningwear, headjack,      Specs
+                                                                cam, display, encryption,
+6 hive drones         router patch
+                                                             firewall, gesture input,
+Miguel Aquino         Stav Maselha                           linked, mic, sound
+Coax                  Coax
+Detect                Detect                                 Volkswagen Selene
+Fight                 Fight                                     armored, firewall, linked,
+Hack                  Hack
+Move                  Move                                   precise control, spheels,
+Operate               Operate                                thermal dampeners
+Prowl                 Prowl
+Shoot                 Shoot                                  Hive drone
+Treat                 Treat                                     cam, explosive, linked,
+
+                                                             mic, rotor-fan, small
+
+    Quick                 Patient
+_________________     _________________
+
+Objs: eveningwear, cyberears Objs: armcannons, cyberears
+
+
+                Threat: Ku Tsang Motorcycle Club
+
+Heavies                      Brutal       ___________           Object Pool
+                             Friendly     ___________
+Nick Tan, 28K                Instinctive  ___________           Shredder pistol
+Coax                         Practiced    ___________              flechettes, loud, powerful,
+Detect                       _________    ___________
+Fight                                                           scattershot
+Hack                         Objects: shredder pistol,
+Move                         chainhook, crashsuit, hardmask,    Spike pistol
+Operate                      balisong cycle                        armor-piercing, explosive
+Prowl
+Shoot                                                           rounds, scope
+Treat
+                                                                Chainhook
+Yangzi Lau, Celestial Protectorate                                 blunt, hook, linked,
+
+Coax                         Arrogant ___________               retractable cable
+
+Detect                       Daring       ___________           Crashsuit
+                                                                   ballistic armor, condition
+Fight                        Elegant ___________
+                                                                monitor, derma-linked,
+Hack                         Savvy        ___________           insulated, impact armor,
+                                                                linked
+Move                         _________ ___________
+                                                                Hardmask
+Operate                      Objects: spike pistol, crashsuit,     derma-linked, face mask,
+Prowl                        hardmask, balisong cycle
+Shoot                                                           stylized, toxin-filter
+
+Treat                                                           Balisong cycle
+                                                                   3D-shocks, customized,
+Henchmen                     Kwok Wu, Meihua Cartel
+                             Coax                               light, linked, loud, nano-
+Hing Lam, Green Dragons      Detect                             chaff, spheel, taserskin,
+Coax                         Fight                              tough, turbo
+Detect                       Hack
+Fight                        Move
+Hack                         Operate
+Move                         Prowl
+Operate                      Shoot
+Prowl                        Treat
+Shoot
+Treat
+
+    Aggressive                   Smooth
+_________________            _________________
+
+Objs: chainhook, crashsuit,  Objs: spike pistol, crashsuit,
+hardmask, balisong cycle     hardmask, balisong cycle
+
+Fen Chang, Triple Eights     Jue Hao, Washingtons
+Coax                         Coax
+Detect                       Detect
+Fight                        Fight
+Hack                         Hack
+Move                         Move
+Operate                      Operate
+Prowl                        Prowl
+Shoot                        Shoot
+Treat                        Treat
+
+    Impulsive                    Cautious
+_________________            _________________
+
+Objs: shredder pistol,       Objs: spike pistol, hardmask,
+
+chainhook, crashsuit, hardmask, balisong cycle
+
+balisong cycle
+
+
+                         Threat: The Outstanding Five
+
+Heavies                                                          Object Pool
+
+Gin Fa, twisted mentor                                           Chem-knife
+                                                                    sharp, small, syringe
+Coax                        Chilling ___________
+                                                                 Dipper's duds
+Detect                      Cunning ___________                     compartment, non-
+
+Fight                       Practiced ___________                descript
+
+Hack                        Unpredictable ___________            Jumpsuit
+                                                                    compartment, impact
+Move                        _________ ___________
+                                                                 armor
+Operate                     Objects: chem-knife, lupin by petit
+Prowl                       noir, cyberhand, eyepatch, 3 spyder  Lupin by Petit Noir
+Shoot                       drones                                  compartment, expensive,
+Treat
+                                                                 impact armor, non-descript,
+Diu, eldest                 Artful     ___________               trenchcoat
+Coax                        Flexible   ___________
+Detect                      Gaunt      ___________               Cyberhand
+Fight                       _________  ___________                  agile, cam, detachable,
+Hack
+Move                        Objects: jumpsuit, sneaks,           gesture input, linked, strong,
+Operate                     earworm                              synthskin, syringe, thrown
+Prowl
+Shoot                                                            Earworm
+Treat                                                               linked, mic, sound
+
+Henchmen                    Hai                                  Eyepatch
+                            Coax                                    cam, display, gesture
+Gau                         Detect
+Coax                        Fight                                input, infrared, linked, mic,
+Detect                      Hack                                 sonar-imaging, thermal-
+Fight                       Move                                 imaging
+Hack                        Operate
+Move                        Prowl                                Paperfront
+Operate                     Shoot                                   data storage, display,
+Prowl                       Treat
+Shoot                                                            e-ink, flimsy, linked, small
+Treat                           Observant
+                            _________________                    Specs
+    Brave                                                           display, guesture-input,
+_________________           Objs: dipper's duds, sneaks,
+                            earworm, specs                       linked, sound
+Objs: chem-knife, dipper's
+duds, sneaks, earworm       Tsat                                 Sneaks
+                            Coax                                    magnetic, quiet
+Lan                         Detect
+Coax                        Fight                                Spyder drone
+Detect                      Hack                                    adhesive legs, cam,
+Fight                       Move
+Hack                        Operate                              linked, mic, small, syringe
+Move                        Prowl
+Operate                     Shoot
+Prowl                       Treat
+Shoot
+Treat
+
+    Quick                       Smart
+_________________           _________________
+
+Objs: jumpsuit, sneaks,     Objs: dipper's duds, sneaks,
+earworm                     earworm, paperfront
+
+
+                       Threat: Skyblue Syndicate
+
+Heavies                                                          Object Pool
+
+Hong Janggun, director                                           Duster shotgun
+                                                                    loud, scattershot
+Coax                            Artistic ___________
+                                                                 Stinger pistol
+Detect                          Authoritative ___________           silencer, small
+
+Fight                           Pragmatic ___________            Jumpsuit
+                                                                    impact armor
+Hack                            Sharp      ___________
+                                                                 Welles by Petit Noir
+Move                            _________ ___________               ballistic armor, expensive,
+
+Operate                Objects: stinger pistol, welles by        stylish, suit
+Prowl                  petit noir, router patch, specs, aCar,
+Shoot                  4 buzzer drones                           Immatrix suite
+Treat                                                               cochlear splice, gesture
+
+Jan Lee, star                   Confident  ___________           input, gustatory splice,
+Coax                            Fast       ___________           nerve-linked, olfactory
+Detect                          Ripped     ___________           splice, optical splice, quick,
+Fight                           Tough      ___________           reflexive, somatic splice
+Hack                            _________  ___________
+Move                                                             Router patch
+Operate                Objects: immatrix suite, router              derma-linked,
+Prowl                  patch
+Shoot                                                            encryption, firewall, linked
+Treat
+                                                                 Specs
+Henchmen                        Feng Ho, special effects            cam, derma-linked,
+                                Coax
+Calli Cheung, heartbreaker      Detect                           display, firewall, gesture
+Coax                            Fight                            input, sound
+Detect                          Hack
+Fight                           Move                             Buzzer drone
+Hack                            Operate                             cam, gun, infrared,
+Move                            Prowl
+Operate                         Shoot                            linked, mic, rotor-fan
+Prowl                           Treat
+Shoot
+Treat
+
+    Stunning                        Precise
+_________________               _________________
+
+Objs: stinger pistol, immatrix  Objs: duster shotgun, jumpsuit,
+suite, router patch             router patch, specs, 5 buzzer
+                                drones
+
+Ma Khoo, the nice one           Wei Chow, the other one
+Coax                            Coax
+Detect                          Detect
+Fight                           Fight
+Hack                            Hack
+Move                            Move
+Operate                         Operate
+Prowl                           Prowl
+Shoot                           Shoot
+Treat                           Treat
+
+    Empathetic                      Cruel
+_________________               _________________
+
+Objs: immatrix suite, router    Objs: duster shotgun, immatrix
+patch, medkit                   suite, router patch

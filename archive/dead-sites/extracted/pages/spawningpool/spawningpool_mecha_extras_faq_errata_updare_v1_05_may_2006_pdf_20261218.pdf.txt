@@ -1,0 +1,1123 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Dream%20Pod%209/Silhouette%20core%20rules/Extras/FAQ%2C%20Errata%2C%20updare%20v1.05%20May%202006.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_extras_faq_errata_updare_v1_05_may_2006_pdf_20261218.pdf
+TITLE: FAQ, Errata, updare v1.05 May 2006.pdf
+
+SilCORE Rules FAQ/Errata/Update                 0.0 General Information
+Version: 1.05
+Updated: May 04, 2006                           0.1 Legal:
+By: John Buckmaster                             The Dream Pod 9 logo, Silhouette CORE and all
+(dp9.rules.support@gmail.com)                   other names, logos and specific setting terms are �
+                                                Dream Pod 9, Inc. All Rights Reserved
+Table of Contents
+                                                Heavy Gear, Jovian Chronicles, Gear Krieg, Tribe 8,
+0.0 General Info                                CORE Command, and all other proper names and
+            0.1 W hat's New?                    logos related to the game lines are trademarks of
+            0.2 Version History                 Dream Pod 9, Inc.
+            0.3 Contributors
+            0.4 General Notes                   `d20 System' is a trademark of Wizards of the Coast
+            0.5 Contact info                    �, Inc, is a subsidiary of Hasbro, Inc. Wizards of the
+                                                Coast � is a registered trademark of Hasbro, Inc.
+1.0 Basics
+            1.1 Complexity                      This document is created by a fan of the Silhouette
+            1.2 Rolling and Tests               Core Rules, for fans of these rules, and should not be
+                                                in no way construed as a legal challenge to those
+2.0 Character Design                            trademarks. This document may be distributed freely
+            2.1 Attributes                      in any medium so long as no profit is derived from
+            2.2 Skills                          the transaction, and the text is not altered. Though I
+                                                kind of doubt anybody is ever going to sell this thing
+3.0 Action                                      for a profit...
+            3.1 Maneuvers
+                                                0.0.2 Welcome!
+4.0 Mechanical Design                           This document is intended to be a useful resource list
+            4.1 Computers                       for the Silhouette player or GM. Like all games,
+            4.2 Scaling                         Silhouette has rules that need additional explanation
+            4.3 Perks and Flaws                 or interpretation, and this tries to cover that ground. If
+                                                you need a rules clarification that cannot be found in
+5.0 Mechanical Action                           this FAQ, please do not hesitate to ask your question
+            5.1 Detection                       on the appropriate mailing list (see 0.5 Contact
+                                                Information.) You will very likely get a useful
+6.0 Specialized Rules                           response, and your question will likely be added to
+7.0 Gamemastering                               the next version of the Rules FAQ.
+8.0 OGL Conversion
+                                                0.0.3 Layout
+            8.1 Character Conversion            This FAQ is laid out in a manner similar to the
+9.0 Errata                                      Rulebook. This was done in order to ease the use of
+                                                the FAQ. Simply go to the section of the FAQ
+            9.1 Softback Errata                 corresponding to where your question comes from in
+            9.2 Changes between Editions        the rulebook.
+            9.3 Hardback Errata
+            9.4 Updated Rules                   0.0.4 Updates
+10.0 New Optional Rules                         This document will be updated semi-regularly. This
+            10.1 Thresholds                     means:
+            10.2 Removing Complexity            1) Whenever a question is asked a lot.
+            10.3 Revised Complexity             2) People seem to be having a lot of trouble with a
+            10.4 Combining XP, ED, & GP         section of rules.
+            10.5 Revised XP costs               3) People ask for it.
+            10.6 Skills with Subskills          4) I get REALLY bored again.
+
+    A Note on Printing
+
+      This document is split up for ease of
+      printing. Look over this document before
+      printing to ensure you only print the
+      sections you need.
+
+
+0.1 What's New?                                              0.4.3 What if this FAQ doesn't cover my question?
+Clarified Duration, negative RoF, and a few minor            Well, there is the DP9 forum (see 0.5, Contact
+tweaks here and there                                        Information.), where we're glad to answer any
+                                                             relevant question. You can also e-mail the author to
+0.2 Version History                                          get a quick response.
+
+Version Notes                                                0.4.4 Why are the SilCORE rules missing so much
+                                                             stuff (magic, cyberware, psi powers, etc.)?
+Alpha. First run-through of the FAQ.                         Specialized rules, such as the above, are included in
+                                                             the Player's Handbook for the game line(s) that
+Beta Awaiting final answers and formatting                   require them. For example, the Tribe 8 PHB will
+                                                             contain rules for the magic system of the T8 world.
+1.0  First public release
+                                                             The SilCORE rulebook isn't intended to be a generic
+1.01 First corrections...                                    ruleset, but a core one -- an important distinction. It
+                                                             merely exists to save the trouble and expense of
+1.02 Added clarifications on missiles                        reprinting the same basic rules in each of the DP9
+                                                             game lines. It isn't a game of its own, merely the OS
+1.03 Corrected Missile type and RoF rules                    that the games themselves run on.
+
+1.04 LOADS of stuff                                          The web page will (and does!) have a variety of free
+                                                             resources for the game. See section 0.5.3 for details.
+1.05 Blorf
+                                                             UPDATE: Since so many people asked for them, the
+0.3 Contributors                                             generic weapon listing from the web page is now
+                                                             included in the Hardback edition of the Silhouette
+In no particular Order:                                      CORE Rules
+John Buckmaster, Author
+Marc-Alex Vezina, former Dream Pod 9 Guy                     0.5 Contact Information
+Everyone who helped out with the old FAQs,
+especially John D. Prins, who started it all.                0.5.1 A Note on Etiquette
+                                                             Please note that rude, derogatory, or otherwise
+Jason Andreson                                               impolite messages will not be responded to by the
+Andrew G. Paul                                               Author or by DP9. Be Polite!
+Nick Pilon
+Constantine Thomas AKA "Evil Doctor Ganymede"                0.5.2 Contacting the Author
+Chris Upchurch AKA Blackeagle                                John Buckmaster, the author of this FAQ and official
+"Riker"                                                      rules "guru," can be reached at
+C Love                                                       dp9.rules.support@gmail.com He's the one you want
+Oliver Bollmann AKA "Kannik"                                 to contact if you have a rules question.
+Gerald Rodberg
+Bryan Rombaugh                                               0.5.3 Contacting Dream Pod 9
+Epidiah_ravachol AKA "Eppy"                                  Dream Pod 9 can be reached on the web at
+The members of the various Mailing Lists and now the Forums  www.dp9.com by e-mail at support@dp9.com and by
+Patrick Bohnet                                               mail at the address found in the Credits section of any
+Stuart Elle                                                  DP9 product (near the Table of Contents.)
+And anyone else I forgot. (Sorry!)
+                                                             0.5.4 Mailing lists and forums.
+0.4 General Notes                                            The Mailing Lists are no longer in operation and have
+                                                             been replaced by the DP9 forums at
+0.4.1 Did you read the rulebook?                             http://www.dp9forum.com/ You can browse without
+It may seem a stupid question, but many of your              needing to log in or register.
+garden-variety rules questions can be answered
+quickly and easily by looking in the handy index and
+reading the appropriate section. This document
+should be the second thing you grab for when you
+have a question -- the rulebook being the first.
+
+0.4.2 Did you check the Errata?
+A lot of basic questions can be answered by simply
+checking the Errata, found in section 10 of this FAQ.
+
+
+1.0 Basics                                                   Items do not. Otherwise, if you were using a CPX 5
+                                                             item on a CPX 5 task, you'd get penalized twice and
+1.1 Complexity                                               that fails the logic test.
+
+1.1.1 What is Complexity?                                    Items may add or subtract from the skill roll if it says
+It is a measure of the combination of practical              so in the description, but they do not have a CPX to
+experience and theoretical knowledge that enables the        operate. Complexity is Task Complexity or how
+character to handle more complex tasks. This                 complex a task is.
+includes the character's versatility in that field, as well
+as the depth of knowledge he has related to that field.      1.1.5 What about Tech level and CPX?
+One thing that may help your understanding is to             Due to the way the initial example in the rulebook is
+think of it as your character's "technique" or               worded, many people think that a higher tech level is
+adaptability.                                                inherently "more complex" This is not true, for the
+                                                             same reason Items should not have Complexity.
+By contrast, your Characters skill level represents the      Tasks, regardless of the setting or situation have an
+skill ability, rather than the versatility. As an example.   inherent Complexity rating. Situation and tools
+A person with a skill of 2/1 would be competent in a         modify the Die roll and the threshold.
+limited Range of things, whereas a 2/5 would be
+competent at a wide variety of things.                       1.1.6 Why doesn't CPX apply to all opposed rolls,
+                                                             rather than just those of the same skill?
+1.1.2 OK then, how does CPX work?                            Originally, it was determined that this caused some
+Basically, in any opposed test where those involved          unbalanced combinations and problems, however
+are using the same skill, the difference between the         many people report playing it this way without
+lower CPX and the higher CPX is applied as a bonus           problems. You may wish to try applying CPX to all
+to the side with the higher CPX. This can be applied         rolls and going with whichever method works best in
+to multiple opposed situations like Initiative.              your game. Again, the optional replacement rules in
+                                                             Section 10.3 remedy this situation.
+In static tests vs. a threshold, or when the test sets a
+threshold, the GM sets a CPX based on the                    1.1.7 Can we get some examples of Task
+experience needed to complete the task effectively.          Complexities?
+Default for most tasks is CPX 1. The difference              The following is a general chart explaining the types
+between the CPX needed and the CPX of the                    of tasks that fall under each level of Task complexity.
+character is applied as a modifier. If the CPX needed        Note that a person with a Skill Complexity equal to or
+was 2, and the character had a CPX 1, the character          higher that the task Complexity can perform these
+would suffer a -1 modifier. If the character had a CPX       types of actions on a daily basis.
+of 3, he would get a +1 modifier.
+                                                             Task        Type
+1.1.3 Can it be used to represent other things?              Complexity
+It could be used to represent other things, but that is      1           Mundane, everyday tasks. Default
+entirely up to the Gamemaster or the Setting Books.          2           level for most tests
+Some settings will have different uses for the Cpx
+rating. For example, in CORE Command, the Cpx                3           Professional Level tasks that entail
+rating of the Quantek Skill determines how many                          interrelated aspects or more precision
+devices you can carry/control at once.                       4           than everyday tasks.
+
+All of the extra uses given in the Core Rules are            5           Tasks that require a great deal of
+simply extrapolations of the basic idea as explained in                  multitasking or precision to
+the Core rules or sections 1.1 of the FAQ. Note that                     accomplish
+we have included a set of optional changes to CPX
+later on in the FAQ (sections 10.2 and 10.3)                             Tasks that only Experts and
+                                                                         world-renowned practitioners can
+1.1.4 What about Item Complexity?                                        accomplish on a regular basis.
+Item Complexity is a misunderstanding of the way
+that Complexity works. Tasks have Complexity,                            Incredibly delicate or involved tasks
+                                                                         that experts rarely have the capability
+                                                                         of.
+
+
+1.2 Rolling and Tests                                    2.2.2 It states that "Languages" is (specific) but
+                                                         CPX is used to determine the number of languages
+1.2.1 When rolling Unskilled, what is my effective       you know. Which is correct?
+CPX Rating?                                              The language skill has been Reworked. Please see
+It's Always 1, by default.                               Section 9.4.1 of this document for the revised rules.
+
+1.2.2 What happens when I Add Emergency dice             2.2.3 What skill do I use to Pick Locks?
+when I don't have a skill?                               You would Use Traps or Sleight of Hand depending
+The first ED you spend raises you to skill 1 for that    on the methodology and the world.
+roll. (Unskilled is effectively skill 0).
+                                                         3.0 Action!
+1.2.3 What happens when I fumble?
+Two things. Your roll counts as a 1 plus whatever        3.1 Maneuvers
+modifiers you had, and something bad happens, like
+your gun jamming. In certain tests, this is dictated by  3.1.1 Various maneuvers call for `dropping' dice.
+the rules. Most of the time, the GM decides what the     How many dice can I drop?
+"bad thing" is.                                          All of them, if you want (although this would cause
+                                                         you to roll as unskilled.)
+1.2.4 Can I fumble and still succeed?
+Yes, if your modified roll was high enough.              3.1.2 Can I use Emergency dice to increase my
+                                                         skill when performing maneuvers?
+1.2.5 Can my roll be negative?                           Certainly.
+No. The lowest a roll can ever be modified to is zero.
+                                                         3.2 Modifiers
+1.2.6 Is rolling equal to the Threshold a
+success/What is MoS 0?                                   3.2.1 What do Armor Encumbrance, Accuracy
+Rolling exactly equal to the threshold or the opposing   and Parry mods do?
+roll is a tie. The Margin of Success is 0 and the        Armor Encumbrance is an action penalty and applies
+Margin of Failure is also Zero. By default, this means   to most rolls in combat and when restricted by armor
+the active person or attacker is unsuccessful (ties go   (use common sense). Strength will cancel
+to the "defender"). In some cases, a GM may rule that    Encumbrance penalties on a one for one basis, but
+this is enough to succeed at the task, but it is by no   negative Strength does not increase Encumbrance.
+means a good success. By the same token, the GM
+may rule that it is a marginal failure.                  Accuracy is applied to all attack rolls
+
+2.0 Character Design                                     Parry is used when parrying in melee combat. It
+                                                         simply adds to your melee roll to defend. Note that
+2.1 Attributes                                           this is Character scale only, and that vehicle scale
+                                                         parrying uses different rules due to the way vehicle
+2.1.1 How do you assign points to robot                  combat works
+characters?
+You use the Computer Skill Chart in Section 4.1.13,
+or assign CPs, depending on what your GM decides.
+
+2.2 Skills
+
+2.2.1 During character creation, are skills bought
+at a flat cost, or do you buy each level separately
+like when spending experience?
+During Character creation, you pay the flat rate as
+shown on the chart. For example, if you bought a
+skill at level 2, it would cost 4 points.
+
+
+4.0 Mechanical Design                                     4.3 Vehicular Perks and Flaws
+
+4.1 Computers                                             4.3.1 Which perks act as AUX systems?
+                                                          Accessories, Comm, Information Warfare, and
+4.1.1 How do you mix crew between                         Sensors. Arms also count if you are using the
+humans/aliens and sentient computers?                     advanced rules.
+Generate a common multiplier by assigning
+percentages of crew/AI. For example, a vehicle with       4.3.2 How do I represent old perks or flaws that
+2 humans (lvl2) and 5 AI crew (lvl 4), would have         are no longer in the rules?
+this modifier:                                            A perk or flaw with a differing name covers most of
+                                                          the old perks and flaws, with very few exceptions.
+((1) x 2/7) + ((8) x 5/7) = 0.285 + 5.714 = 5.999 = x6    The most commonly asked about are as follows:
+Crew multiplier                                           Acrobatic Handling: No longer exists, use a higher
+                                                          maneuver.
+Use the humans' skill levels for their own actions, and   Advanced Neural Net: Crew: Computer 1 (Dumb 2).
+the AI for the rest of the actions.                       Amphibious: Add Naval Movement/Submarine
+                                                          movement. HEP: Pressure may be added, if needed
+4.2 Scaling                                               for "bottom-crawling" or deep water amphibious.
+                                                          Audio system: Buy as per the accessories page.
+4.2.1 What qualities get multiplied when scaling to       Automation: Crew: Computer # = Rating (Dumb 2).
+Very Large or Gigantic?                                   Camo netting: This is something nearly every
+Cargo Bay, Accommodations/Passengers, Size,               vehicle can take advantage of in the appropriate
+Armor, Base Range, and Damage Multiplier.                 scenario. As such, it should be up to individual
+Remember to add in the Area Effect on weapons.            players when designing scenarios.
+                                                          Climbing Apparatus: Build as a system.
+4.2.2 What about Crew, does it get multiplied as          Geological Sensors: Laboratory: Natural Sciences
+well?                                                     (Earth).
+Technically Crew and Crew Accommodations are              Grapple Launchers: Build as a system.
+also larger, but this is ignored for combat and vehicle   High Capacity Computer: Computer Crew with
+stats. A vehicle with 2 crew would technically have       higher numbers or rating.
+20 if it were Very Large. For all intents and             M icro-lab: Laboratory Rating 0(allows you to do it
+purposes, it still only has 2 crew. Any damage that       without penalty)
+affects the crew will affect it as if it had 2 crew. The  M ine Detectors: Laboratory (Mine detection)
+vehicle would not get actions as if it had 20 crew, as    M inelaying equipment: Build systems with the
+the AE and scaling take this into effect without          Launcher/ Deployed Types
+having to do extra math.                                  M inesweeping Equipment: Build a system with the
+                                                          Minebuster perk.
+4.2.3 But if 1 crew is actually 10 in Very Large, or      Passenger Seating: List as Crew: Living X,
+1000 in Gigantic, how can I get a huge vehicle            Computer Y /Passengers Z
+with only 1 crew, "fluff" wise?                           Reactive Armor: Use Ablative and HEAT qualities
+Simply describe it as such, and assume the "extra         for Armor
+crew" is automated systems on the ship. The stats         Reduced G-Effect: Acceleration protection
+don't change.                                             Streamlining: Build the vehicle faster.
+                                                          Urban Friendly: It's fluff now.
+4.2.4 Is speed multiplied when scaling?                   Vehicle Bay: Use Cargo Bay
+No, the movement points remain the same. Actual           Defective Fire Control: Build a system with the
+speed may change if using a different size hex and        Random flaw
+movement type as described in section 5.2 of the          Inefficient Combat Computer: Reduce crew, or add
+SilCORE Rulebook, but your movement points                a computer with REALLY bad attributes.
+remain the same.
+
+
+4.3.3 Some Perks list things with negative cost.           round are resolved in the Miscellaneous events page,
+Are these applied to the perk total or the Flaw            and may be engaged with Anti-Missile fire as if they
+total?                                                     were a new attack. So Seeking(3) would attack once
+All items in the Perk and Flaw list with negative          in the round it was fired, and once in each of the two
+values are counted as Flaws and included in the Flaw       rounds afterwards. 3x Seeking(1) would get three
+calculations.                                              extra attacks in the round it was launched. 3x Seeking
+                                                           (4) would get three attacks per round for three rounds
+4.3.4 The Rating on Decoy system says it is the            after it was launched, and so on.
+number of uses and a Threshold. Which is
+correct?                                                   4..4.4 Do you need to buy ammunition for items
+In this case, both. The higher the rating, the better the  with Duration?
+Decoy and the higher the uses.                             Yes, Duration applies to each "Shot" fired.
+
+4.3.5 How does Fuel efficient affect Vehicles or           4.4.5 How do Perks and Flaws like hand-held,
+sections with deployment listed in hours?                  Hardpoint, Clumsy, Heavy and so on apply to
+It increases the deployment by the listed multiplier       weapons with multiple modes?
+while that vehicle/section is at combat speed. At Top      As weapons can theoretically change shape and size
+speed, it's assumed energy is being drawn for other        between modes, you must buy the perks or flaws
+uses. In a multi-section vehicle, sections count as        separately for each mode and they only apply when
+going the same speed as the rest of the vehicle for        that mode is used. In cases of switching a non-hand
+sake of simplicity.                                        held weapon mode to a hand-held weapon mode , you
+                                                           may not switch back to the non-hand-held mode
+4.3.6 Do you use the Accommodations Perk to                without the appropriate tools to re-attach the system.
+represent space used while operating the vehicle?
+No. Working space is assumed to be built in.               The exact workings of a system should be determined
+Accommodations only applies to room set aside for          on a world or design basis. The exception is
+bunking and recreation.                                    Redundant, which due to weapon damage rules must
+                                                           be bought for all modes.
+4.3.7 Do Defects apply to threat value?
+Yes. Once the initial design is done, calculate the TV     5.0 Mechanical Action
+of the vehicle with Defects included. Otherwise the
+TV does not accurately reflect the combat capabilities     5.1 Detection
+of the vehicle
+                                                           5.1.1 What's the range of unassisted vision?
+4.4 Systems                                                Unassisted vision is covered by the size-based
+                                                           detection ranges on page 106 of the Core Rules.
+4.4.1 How does linking a M issile System work?
+Missile systems of with the same characteristics are       5.1.2 Do hills and other elevation changes block
+linked for free. This means that as long as the Missile    sensors?
+Systems have the exact same profile, you do not pay        Yes. If the terrain is large enough to register on the
+for linking. If anything varies, you must pay for the      map, then it does block Sensors. The rules do state
+weapon link.                                               this, but are a bit unclear.
+
+4.4.2 Can Attenuating Damage be "negative," thus           5.2 Anti-M issile Fire
+adding to damage?
+Yes. The math works both ways. As an example               5.2.1 How does AM fire work?
+taking AD (-2), on a x8 weapon would mean you pay          AM Fire has been reworked to alleviate confusion
+for the weapon as if it were x10.                          and rules issues. See the errata portion of this
+                                                           document for more info.
+4.4.3 Can you clarify how Seeking weapons work?
+Seeking weapons use the same modifiers for all
+attacks. If Seeking is bought multiple times, it
+confers multiple attacks within a round. A higher
+rating for Seeking allows the system to attack again in
+subsequent rounds. Any attacks after the first in the
+
+
+5.3 Space Movement
+
+5.3.1 Do BPs count towards weight towed?
+Not if they are paid for with TV. BPs included in the
+TV formula are automatically included in the Size of
+the vehicle and as such are not towed.
+
+5.4 Damage
+
+5.4.1 Do Combo weapons count as 1 or 2 weapons
+for Damage purposes?
+One. All damage that applies to any weapon/system
+in a combination will apply to all of them.
+
+6.0 Specialized Rules
+
+No questions currently
+
+7.0 Gamemastering
+
+No questions currently
+
+8.0 OGL Conversion
+
+8.1 Character Conversion
+
+8.1.1 How do I convert between Hit Points and
+Stamina?
+There is no need. Hit Points (d20) are based on level
+and Constitution bonus. Stamina (Silhouette) is
+based off of your Attributes.
+
+
+9.0 Errata                                                 Page 79, Negative Rate of Fire
+                                                           Rather than showing the number of rounds to
+9.1 SilCORE Softback Errata                                recharge, it should be the following: Systems with
+The following errata applies to the first printing of the  negative RoF have limits on the number of times they
+Silhouette Core Rules (DP9-900):                           may fire in a round, regardless of actions taken. They
+                                                           me fired a maximum of once every X rounds where X
+Page 11, Design Notes:                                     equals the RoF without the negative. Thus a RoF of -
+Reference to the Appendix should be removed.               1 could fire a maximum of once a round and a -4
+                                                           could fire once every 4 rounds.
+Page 23, Design Notes:
+The double dashes (--) should be replaced with plus        Page 80, System Perks
+signs (+).                                                 "Attack/Target" is missing from the table, Cost is
+                                                           "See page 214."
+Page 33, Character Perks and Flaws:
+The costs were mistakenly left out. The full list with     "Attenuating Damage" is not a Perk, and should be
+costs can be downloaded from the FAQ/Errata page           moved to the System Flaws table.
+in the Support section of DP9's W ebsite (the same         Also, the page reference should be 213, not 214 as
+place you probably got this FAQ) or here:                  listed.
+http://www.dp9.com/Funhouse/Aids_CC.htm
+                                                           "Fire-Fighting" is missing from the list, and costs 1
+Page 60, under Recovery From Injuries:
+Healing Bruise Damage was accidentally left out.           Page 90, Self-Repair Systems:
+Healing times for Bruise Damage are listed in section      Replace the last sentence of first paragraph with:
+9.2                                                        "Multiply the TV and Cost by (rating +1) to get the
+                                                           final cost and TV."
+Page 65, Select Target Size
+The "Maximum Mass" formula should be "Minimum              Page 206, Vehicle Perks
+Mass." Anything lower than Size 2 (About 421 kg, or        "Pintle Mount," First Paragraph: "(count as Partially
+0.42 tons), is considered Size 1.                          Exposed Crew.) Remove the word "Partially"
+                                                           "Pintle Mount," Second Paragraph, Second Sentence:
+Page 70, Mechanical Design Perks List                      Currently reads as "Fire Control hits neither affect
+"Ram Plate" is missing from the Accessories list, and      pintle mounted weapons." Should be changed to:
+costs 4                                                    "Fire Control hits do not affect pintle mounted
+                                                           weapons
+"Airdroppables" on the Features List should be
+"Airdroppable."                                            Page 213, Inefficient Controls:
+                                                           Replace last sentence (including braces) with: "A
+Page 71, Mechanical Design Perks List:                     vehicle with Inefficient Controls requires an action to
+"Backups" is missing from the Reinforced Systems           pilot."
+Section. "Backups" costs 5
+                                                           9.2 Changes between the Printings
+"Thought Interface" heading is indented, and should        The following changes were made between the first
+not be.                                                    printing of the book (DP9-900) and the second
+                                                           printing (DP9-909):
+Page 78, 4.2.1 Basic Attributes:
+Missile is listed incorrectly, replace with:               Throughout:
+MISSILE: The system is a launcher containing one or        Most of the above errata were corrected. Examples
+more tubes. Each tube contains a rocket with some          and appendices were added to bring page count up.
+form of warhead (or multiple warheads) mounted on          These have been posted on the following page:
+said rocket. This launcher may have RoF. All               http://www.dp9.com/Support/faq.htm
+launchers with the same characteristics may be
+linked for free. Both individual missiles and RoF          Chapter 3:
+attacks may can be launched as one attack in a Swarm       Added 3.2.9 Jumping Rules:
+(linked attack). Missile systems may be defended
+against by anti-Missile Fire (AM Fire)
+
+
+To jump, a character must make an Athletics test,       Comms/Sensors Cost Multiplier:
+modified by Fitness the defensive modifier due to         Rating Cost Rating Cost
+movement. The Threshold is based on the difficulty
+of the terrain (slippery, rough, etc.). The MoS x 0.75  +5    10 -1           0.7
+is the number of meters jumped horizontally. Vertical
+distance is MoS x 0.25 in meters.                       +4    7    -2         0.5
+
+Added the following to 3.5.6, Recovering from           +3    5    -3         0.3
+Injuries
+"Flesh" Bruises disappear 1d6 hours after being         +2    3    -4         0.2
+received and "Deep" Bruises disappear 1d6 days after
+being received. Neither requires medical assistance to  +1    2    -5         0.1
+recover from.
+                                                        0     1
+Chapter 4:
+4.1.5 Special Case: Air:                                4.2.4
+Replaced the sentence "Many aircraft with Ground        Accuracy Muliplier table:
+speeds have the Reduced Maneuver Flaw." with:           The multiplier of -1 is now 0.7 rather than 0.67.
+
+In this case, the designer chooses a Top Ground         Ammunition Cost was changed. Use the following
+Speed (normally 1/2 to 1/3 of the Air Combat Speed      values instead:
+in kph). This must be higher than the Stall Speed of
+the vehicle (in kph). Top Ground Speed can only be      Uses  Cost Mult Uses            Cost Mult.
+used in a straight line, and Ground Combat Speed has
+a -3 Maneuver penalty. Unpowered Ground Speeds          1     0.1      50               1
+do not count towards DTV. Many aircraft with
+powered Ground speeds have the Reduced Maneuver         2     0.2      150              2
+Flaw. NOTE: while the text says "ground speed" it
+can actually be Naval or Ground                         4     0.3      600              3
+
+Reaction Mass sidebar, section 4.1.7                    9     0.5      2400             4
+Added the following to the sidebar:
+Note: See Space movement, section 5.2.3 for more        16    0.7      Unlimited        5
+information on burn points and their use in game.
+                                                                       (ranged)
+4.1.8 Select Perks and Flaws
+Comms Cost was changed, use the following instead:      25    0.9      Unlimited        2
+Cost = (Base Range (km)/10) x Comms Cost
+M ultiplier                                                            (melee)
+
+Sensors Cost was changed, use the following instead:    ECM/ECCM costs have been changed to:
+Cost = (Base Range (km)/2) x Sensors Cost               Range in KM + Rating
+Multiplier
+                                                        Chapter 5:
+                                                        Detection Rating, section 5.3.1:
+                                                        Changed "x2 for walker vehicles" to "x2 for
+                                                        non-prone walker vehicles"
+
+                                                        ECM - Degrade Sensors section 5.3.3
+                                                        Changed last line to:
+                                                        If failed or fumbled, add the MoF to the Concealment
+                                                        of the Unit targeted by Active Sensors (potentially
+                                                        failing LoS to target).
+
+                                                        5.4.2 Optional Rules: Capped Modifiers:
+                                                        Changed the line "Instead, take the best and the worst
+                                                        applicable" to "Instead take the best positive modifier
+                                                        and the worst negative modifier. If all modifiers are
+                                                        negative, take only the best one."
+
+
+9.3 SilCORE Hardback Errata
+The following errata applies to the second printing of
+the Silhouette Core Rules (DP9-909):
+
+Page 91, Rate of Fire, Chapter 4:
+Negative rate of Fire: Rather than showing the
+number of rounds to recharge, it should be the
+following: Systems with negative RoF have limits on
+the number of times they may fire in a round,
+regardless of actions taken. They me fired a
+maximum of once every X rounds where X equals the
+RoF without the negative. Thus a RoF of -1 could fire
+a maximum of once a round and a -4 could fire once
+every 4 rounds.
+
+Page 105, Core Concepts, Chapter 4:
+The formulas in the example are incorrect. They will
+be corrected in the online download of the examples
+once I get some time.
+
+Page 135, Core Concepts, Chapter 5
+Example: Repairing a Vehicle
+I missed adding in the size of the vehicle (6) to the
+number of labor points require. This would push the
+basic # up to 24, more than Jackie has in a single day,
+and as such, it would take 2 days anyway. (Note that
+had she actually been repairing the vehicle on Terra
+Nova, we'd use 36 hours in a day and lots of
+Cawfee).
+
+Page 162, Core Concepts, Chapter 6
+Example: Creating a Race
+I messed up on Costing. Each shift should be 10
+points. To correct, simply double all costs. Final cost
+should be 10 less CPs and 10 More Sps.
+
+
+9.4 Updated Rules                                        science skill, the player must specify what language
+                                                         they're buying. Players can "default" between
+The following Changes or additions have been             languages in the same way that they can default
+made to the rules and apply to both editions:            between any other specific subskill. Remember that
+                                                         the unfamiliarity penalty rules can be applied to
+9.4.1 Character Design                                   totally unfamiliar languages, or unfamiliar
+Section 2. 2.4/Appendix A, Skill List                    languages/dialects within a specific subskill. As there
+The following changes should be made to the skill list   is a wide variance in the number of languages
+to make it more consistent and useful:                   available within a setting and the grouping, exactly
+                                                         what the specific languages are varies. For a setting
+Skill Defaulting:                                        with few languages, players should have to buy
+For skills that are composed of multiple "specific"      individual languages, though they can default
+subskills, characters may use their skill in one         between them as usual. For settings with many
+specific subskill to "default" to other specific         languages, players should be able to buy families of
+subskills. The penalty for Defaulting is assumed to be   related languages, and be able to default between
+-2/-2 unless the optional rules from section 9.6 are     them as usual.
+being used.
+                                                         Characters begin with their native language or
+This works in general, but there are some cases where    language family at 2/1, or 2/2 if they are highly
+additional measures are necessary. If the character is   educated (KNO +1 or higher). Some languages may
+attempting to "default" to something similar but         not be available to all characters - whether or not a
+which he has no experience with, the GM may apply        character can learn a language is subject to the GM's
+an additional -1 or -2 penalty to the roll. If the       ruling.
+character is attempting to do something unfamiliar
+within a specific subskill that they know, the GM may    Performance Arts:
+apply the standard "defaulting" penalty until the        This is a catch-all Skill for performance arts of all
+character has familiarized themselves. Familiarization   shapes and sizes. The skill covers all aspects of live
+in this case merely requires time, not XP or ED, as      or recorded performance, including the ability to
+the character already knows the basic principles         criticize/evaluate, direct, act, or otherwise work in
+involved and just has to pick up the details of the      these media. When purchasing the Performance Arts
+particular situation.                                    skill, as when purchasing a science skill, the player
+                                                         must specify what form of art they're buying. The
+Athletics:                                               standard list is: theatrics, dance, singing, direction,
+High-complexity Athletics is not just "the ability to    and musical instruments, but others are possible.
+perform tumbling, balancing, or gymnastics." This is     Characters may "default" between specific areas as
+a specific facet of high-complexity Athletics, but is    usual.
+not the whole of it.
+                                                         The Threshold of Art tests is usually chosen by the
+Combat Sense:                                            player, and represents the quality of final product the
+High-complexity Combat Sense does not just               player is aiming for. The GM assigns a Complexity
+"represents the character's expertise in small-unit      threshold, based on an estimation of the complexity
+tactics." This is a specific facet of high-complexity    of the task facing the player - the sophistication of the
+Combat Sense.                                            techniques that will be used, the amount of
+                                                         concentration, the number of concurrent tasks, etc.
+Hand-to-Hand:                                            Criticism or evaluation (among other things) of a
+High-complexity Hand-to-Hand does not just               performance can be accomplished by changing the
+"implies that the character is using some form of        attribute used.
+martial arts". High-complexity hand-to-hand is often
+used to represent martial arts training, but it could    Social Sciences:
+represent other forms of brawling or fighting..          Contrary to what the description of the skill claims,
+                                                         Social Sciences (Psychology) is not just a
+Languages:                                               high-complexity skill. It is entirely possible, nay,
+This is the ability to communicate and be literate in a  likely, to have low-complexity Social Sciences
+language. Complexity applies as usual. When              (Psychology).
+purchasing the Languages skill, as when purchasing a
+
+
+Survival:                                                  9.4.2 Action
+The Survival skill allows the character to survive in      Section 3.2.1, Movement Types
+hostile environments. Survival includes hunting,           Swimming should be covered in 3.2, not 6.1. 3.2.10 is
+foraging, obtaining shelter and water, and assorted        added in below.
+safety precautions. Like sciences, each environment is
+bought as a different specific skill. Players can          Add 3.2.10 Swimming:
+"default" between these subskills as usual, though the     In water, Movement rates are much lower than
+GM might rule that some environments are too               running speeds. Divide the Standard move Rates by 4
+different to effectively default between. Valid            to get their equivalent while swimming. "Sprinting"
+environments are: sea, forest, plains, mountains,          would be an all-out swim, while Crawling would be
+urban (for those that can't use the standard methods of    roughly the same as treading water.
+obtaining a place to live and food), space, arctic,
+desert, and underwater, plus any setting-specific          While swimming, double all Action Penalties for
+environments.                                              Encumbrance. Fatigue will build up as per the fatigue
+                                                           rules in section 3.5.8
+Visual Arts:
+This is a catch-all skill for all forms of Visual Arts,    Section 3.3.3 of SilCORE:
+covering creation, evaluation, and criticism of visual     In Water:
+art. Each art is a separate field under the same skill.    Deeper water should require the Skill Athletics, not
+When purchasing the Visual Arts skill, as when             Swimming, as Swimming no longer exists as a skill.
+purchasing a science skill, the player must specify
+what form of Visual Art they're buying. The standard       9.4.3 Mechanical Design
+list is: calligraphy, painting, drawing, sculpture, and    Select Target Size, Section 4.1.2 of SilCORE:
+photography, but others are possible. Characters may       The "Maximum Mass" formula should be "Minimum
+"default" between specific areas as usual.                 Mass." Anything lower than Size 2 (About 421 kg, or
+                                                           0.42 tons), is considered Size 1.
+The Threshold of Art tests is usually chosen by the
+player, and represents the quality of final product the    Computer Crew (Section 4.1.13 of SilCORE)
+player is aiming for. The GM assigns a Complexity          Having computer Crew be immune to damage creates
+threshold, based on an estimation of the complexity        balance problems, as this allows crew that are
+of the task facing the player - the sophistication of the  immune to effects for the same cost as normal crew
+techniques that will be used, the amount of                who are.
+concentration, the number of concurrent tasks, etc.
+Criticism or evaluation (among other things) of a          Computer crew are affected by Crew hits, randomize
+piece of art can be accomplished by changing the           the damage between living Crew and Computer crew.
+attribute used.
+                                                           If you wish to have computer Crew be unaffected by
+Zero-G:                                                    crew hits, count the Computer Crew as double the
+This skill has been removed in favor of the Other-         actual number for TV purposes only. So if a tank had
+Environment Training perk.                                 2 computer crew that were immune to Crew hits, It
+                                                           would be calculated as if it had 4, but it would only
+Section 2.4/Appendix B and C, Perks and Flaws              get actions based on the 2 "actual crew members."
+Add the following perk:                                    Note the "immune to crew hits" in the record sheet.
+Other-Environment Training (2 per Environment):
+This Perk represents the training needed to operate
+effectively in a foreign environment, such as
+underwater, zero-G, or a gigantic spinning cylinder in
+space. It confers knowledge of the way the movement
+of objects changes and how to maneuver and work in
+the given environment. Characters without the
+necessary Perk suffer a -2 penalty to all physical
+actions while in the given alternative environment.
+The GM may lower this to -1 if the character has an
+OET perk for a similar alternative environment
+
+
+New/Revised Perks and Flaws (Section 4.1.8 of               9.4.4 System Design (Section 4.2 of SilCORE)
+SilCORE / Appendix D/E):                                    New/Revised System Types (Section 4.2.1 of
+                                                            SilCORE):
+(Accessory) Autopilot (5): These are simple devices
+that can keep a vehicle going in a straight line, avoid     MISSILE: The system is a launcher containing one or
+large obstacles, and steer towards a specified              more tubes. Each tube contains a rocket with some
+location. In game terms, it takes an action to engage       form of warhead (or multiple warheads) mounted on
+or disengage the autopilot, and while engaged, it adds      said rocket. This launcher may have RoF. All
+an additional action to the crew as they can                launchers with the same characteristics may be
+concentrate on other things. While active, the              linked for free. Both individual missiles and RoF
+autopilot can be used to keep a vehicle moving in a         attacks may can be launched as one attack in a Swarm
+straight line and may perform 60 degrees turns once a       (linked attack). Missile systems may be defended
+round as the player wishes. Autopilots are not              against by anti-Missile Fire (AM Fire)
+affected by Crew hits, cannot fire any weapons and
+dodge attacks as a Skill level 1 pilot                      LAUNCHER: Launcher systems are not really
+                                                            systems themselves. Instead, they are systems that
+All drones must have Autopilot. In this case, it            launch other systems. Launcher systems do no
+represents the interface necessary to remotely activate     damage, and thus should have a DM of x0. They also
+and control a Drone. If the Drone is meant to take          do not buy ammo (count as x1 Ammo mult). Instead,
+actions or do anything other than simple movement           a number of deployable subsystems are bought, one
+while not being operated by a remote controller, it         for each shot the Launcher can fire. When deploying
+must have computer crew.                                    systems, the Launcher's range is how far away it can
+                                                            deploy its submunition.
+(Feature) Infantry (1): Any weapon without the AI
+perk firing at infantry receives a -2 to hit. Rate of Fire  Any Perks or Flaws on the Launcher apply to the
+is added to the Margin of Success when attacking            deployment of the subsystem - Area Effect, for
+Infantry. Infantry Top speed and combat speed are           example, deploys the system throughout the area
+the same, and as such Infantry do not suffer penalties      effected. Launcher weapons will usually target a
+for moving at top speed, although they do gain              point. Launchers must have a sub-type. The sub-type
+bonuses for moving Half Combat and remaining                is the method the Launcher uses to deliver its payload
+stationary. Infantry are not penalized, nor benefit         (Missile, energy, etc.). If the Launcher has the Time
+from, defender movement modifiers. Infantry cannot          Delay flaw, the system will remain passive until its
+be larger than size 4. Most foot troopers should be         "counter" reaches zero, after which it will activate
+size 1, while power armored troops or cavalry will be       and operate as normal.
+larger. Counts as one (1) Perk.
+                                                            Launcher systems may Walk Fire with ROF by
+(Feature) Low Profile(2): The vehicle has a very low        deploying one subsystem per point of ROF.
+profile which make it easier to hide and conceal - for
+obvious reasons, bipedal mecha generally cannot be          DEPLOYED: Deployed systems are fired by
+designed this way. The vehicle gets +1 to                   Launchers. The system stays at the point it was
+Concealment while in cover (If intervening terrain has      deployed to by the Launcher, waiting for a chance to
+a total Obscurement value of 2 or more).                    attack or otherwise take action. It must have some
+                                                            kind of triggering mechanism - either Remote, Smart,
+(Sensors) Passive/Visual Only (see text): The sensor        or Proximity. The MoS of the original roll that
+system is limited to passive operation only, and also       deployed the system is used as the Threshold for any
+applies to Visual Only passive sensors that can only        necessary tests by the target. Deployed systems
+detect visible light (i.e. telescopic sights, vision        consume ammo normally.
+blocks). Sensors may not increase range. Reduced
+Sensor Cost: Sensor Cost x 0.5.                             The attack type is the type of the attack used by the
+(Note: This is included to account for enclosed             deployed system. Time Delay works a bit differently
+vehicles that possess a restricted visual field of view,    when applied to a Deployed system. Instead of acting
+or vehicles that otherwise lack an active system while      once, it will continue acting each time its "counter"
+still requiring more details than visual detection          reaches zero until it is out of ammo. Deployed
+can.)                                                       systems can be cleared by Minebuster attacks, but
+                                                            each area must be cleared separately.
+
+
+The Facing of a Deployed system is considered to be       plummeting to Earth. This bonus is negated if the
+the same direction as it was "fired" or placed. The       opponent is a redheaded male in a white unit. The
+Systems Arcs are determined based on that facing.         white unit will gain a +1 defense bonus against the
+                                                          Red Unit's counterattack if a Mystic Tuning Fork is
+New/Revised System Perks and Flaws (Section 4.1.8         present
+of SilCORE / Appendix F/G):
+                                                          DURATION: A system with Duration operates for a
+ANTI-INFANTRY: The system is specially designed           fix amount of time before it shuts down. It can be
+to affect character-sized targets. It can be swung        used any number of times per round once a point of
+around very fast and its tracking system can register     ammo is used to start the system, and remains active
+faint readings. It does not suffer the normal -2          for a number of rounds equal to its Rating. Once
+modifier when targeting Personal Scale targets, such      started, the system can be deactivated, and
+as characters. Anti-Infantry using ROF versus             reactivated, by spending one Action, but may only
+vehicles may not use it to add to the DM. They may        operate for total number of rounds equal to its Rating.
+still walk fire and saturate. Counts as one (1) perk.     If the system has more than one shot, the number of
+                                                          rounds it can be used is reset to its Rating if another
+ATTACK/TARGET: This Perk allows systems in one            point of ammo is used Counts as Rating Perks.
+environment (underwater, land, air, space) to attack
+targets in other environments (for example, a surface-    FRIEND-OR-FOE: The system has some means of
+launched anti-sub torpedo, noted as such:                 determining between an enemy or friendly unit
+Land/Underwater). Use the large scale available for       (choose when buying perk) when the system is
+attack purposes (for example, a gun with the Land/Air     activated, usually by another Perk. It will then
+Perk would use 250-meter Air measure for range            proceed to attack or act against that unit as usual.
+when firing against aircraft; a plane-mounted
+Air/Land gun would use the same). A system's              There are two choices for how the system determines
+"native" environment is free (Land/Land, for              who is attacked. The first requires the friendly unit to
+example); additional combinations count as one Perk.      have a working communications system (and defeat
+Systems that attempt to affect a target in another        any active ECM, if applicable) in order to be
+environment than the one they've been designed for        considered friendly by the system. The second uses
+get a -2 modifier to hit (for example, the torpedo        some other, completely reliable, method to tell friend
+above attempting to hit a surface target).                from foe. Counts as one (1) perk for the first variant
+                                                          and two (2) perks for the second.
+This perk also grants the appropriate type of sensors
+if the vehicle does not already have them. Thus a         By default, the system will affect every unit if it has
+plane with an Attack/Target: Air/Space would get          Area Effect or Wide Angle, so the system can also be
+spaceborne sensors and the ability to detect things in    set to effect enemy or friendly units only. The system
+space, even without space movement. This counts as        counts as an additional two (2) Perks if the system
+one (1) perk.                                             only affects enemy or friendly units.
+
+COUNTERATTACK: When active, instead of being              HEALING: Instead of doing damage, the system is
+used directly to attack, the system waits for an attack   used to heal the target. When healing a target, roll a
+to hit the unit carrying it. If the attack was launched   normal attack multiplying the DM by the Margin of
+by a unit within a number of hexes equal to the Perk      Success and compare the result to the target's armor.
+rating, the system will automatically attacks that unit.  Instead of inflicting damage, the attacker chooses a
+Standard penalties and bonuses apply. If the system       damage result from the System Damage Tables to
+does not have the Smart perk, an attack roll is made      repair, i.e. restore 1 MP instead losing 1 MP. Armor
+using one die when its activated and used for all         loss due to damage is also restored based on the level
+attacks made by the system, and is modified as            of damage restored. Units reduced to zero Armor
+necessary for the circumstances when the system           cannot be healed. A Healing system used on a squad
+actually attacks. The system consumes ammo as             functions by doing the reverse of damage. When
+usual. Counts as 1 + (Rating / 2) Perks.                  healing a character, the system's use is equivalent to
+                                                          DM + MoS days of healing with medical care.
+If the unit carrying this system is painted red and       Healing systems do not effect destroyed or dead units.
+piloted by a blond man, it gets +1 to the counterattack   Counts as two (2) Perks.
+roll. This increases to +3 if the system is an asteroid
+
+
+INDIRECT FIRE: The system can work indirectly: it          SEEKING: The system can try to affect a moving
+does not need a direct line of sight in order to work,     target more than once (e.g., missiles which turn and
+only a forward observer to tell it where to aim. The       twist back, or systems that won't fire until locked-on).
+system can also fire on targets at Artillery range         If the attack fails, the attacker may reroll it. If the
+(Base Range times 16).                                     target has already spent action(s) to either shoot
+                                                           down, parry, block or dodge the attack, it can defend
+MORALE: These systems affect a targeted unit's             itself again with the same method at no additional
+morale. The targeted unit must make an immediate           action cost.
+morale test with the rating of the perk as a modifier. If  Such a system can also be designed to attack over
+designed to decrease opponent's morale, the modifier       multiple turns. Unless the weapon has been
+is negative, if designed to boost morale, the modifier     destroyed, it may attack again at no action cost; each
+is positive. The system can be designed to do give         additional attack counts as one more Perk (i.e.
+both penalties and bonuses, in which case it must be       attacking over two rounds means Seeking-2 equals to
+declared which is being used when the "attack" is          three Perks).
+made. The perk costs 1+rating for singular modifier,
+and costs double for dual use.                             SHIELD (ENERGY) this a specialized Parry system
+                                                           and uses the same basic rules. An Energy Shield can
+PROXIMITY: A system with Proximity will attack             be switched on and off at the cost of one action; for
+any unit that comes within a number of hexes equal to      every round off, it regains one point of DM (if
+the Perks rating while the system is active. Zero-hex      previously damaged). A destroyed system cannot
+proximity systems only attack things that come within      regenerate.
+the same hex. Note that the system only attacks this
+unit - it does not attack all units within the area it is  An active energy field prevents weapon fire and
+watching. If the system does not have the Smart perk,      system uses by the protected unit(s), unless the shield
+an attack roll using one die is made when it is            is designed to allow it. Energy Shields with the "Area
+activated and this roll is used for all attacks made by    Effect" Perk allow other units within the AE radius to
+the system, modified as necessary for range,               benefit from its protection.
+movement, etc. When it attacks, the system consumes
+ammo as usual. Vehicle mounted Proximity systems           Energy Shield counts as two Perks (for costing
+can still be fired by the crew using an action. Counts     purposes) if capable of parrying just one of either
+as 2 + (Rating / 2) Perks.                                 Matter, Energy or Exotic system types and three
+                                                           Perks if it can block all attack types. If it allows
+RESURRECTION: A Resurrection system can                    weapons and systems to be used within its envelop, it
+reactivate a destroyed unit, but it cannot restore any     counts as an additional Perk.. If the Energy Shield is
+damage previous to it being destroyed. Roll a normal       designed to be used against only one type of attack,
+attack multiplying the DM by the Margin of Success         then it cannot parry the others -- they pass right
+and compare the result to the target's armor. If the       through.
+result is greater than or equal to the vehicle's Overkill
+threshold when it was destroyed, it is reactivated with
+all previous damage and at least one Crew. A
+Resurrection system does not affect squads. Units
+reduced to zero Armor cannot be resurrected. A
+system that has both the Resurrection and Healing
+Perks can only use one ability per use. Counts as two
+(2) Perks.
+
+SCALE: This system is built at a different Scale than
+the vehicle. (See section 4.3.2 for Scales). This
+counts as a Perk if the scale is increased and a Flaw if
+the scale is decreased. This cannot decrease scale to
+personal, or increase personal scale weapons to
+another scale, due to the way that personal scale
+weapons work, particularly in regards to range. This
+is worth 10 points for 1 scale Change, 100 for 2 scale
+changes, and 1000 for 3 scale changes.
+
+
+4.3.2 Large Vehicles                                     9.4.5 M echanical Action (Chapter 5 of SilCORE)
+Attacking multi-section vehicles:                        5.4 Actions
+If you can detect one or more individual sections        Add the following as a sidebar:
+independently, you may target any of the sections you
+can detect. If you can detect the vehicle as a whole,    Firing Arcs
+but not the section you wish to target you may fire at   Vehicles may only target opponents that are within
+the vehicle as a whole (use main hull for distance). In  their weapons' firing arcs there are six common firing
+this case hits are randomized as follows: Even attack    arcs: forward (F), right (Rt), left (L), rear (Rr), fixed
+rolls give the attacker choice of sections within the    forward and turreted (T). The first four are
+appropriate range band, odd attack rolls give the        180-degree arcs on their respective sides. Side arcs
+choice to the defender.                                  include directly forward and backward. The fixed
+                                                         forward arc is a 120-degree arc on the vehicles front
+Add the Size Category Huge and revise Gigantic:          facing. Note that side or rear fixed arcs are possible,
+                                                         but uncommon. Turreted arcs span 360 degrees. If a
+Huge                                                     weapon does not have a clearly stated arc, the default
+Huge vehicles are even larger than Very Large            is forward.
+Vehicles. Each point of Size, Armor, Base Range
+and DM is a Hundred times as big as a standard           Add the following as a sidebar:
+vehicle's. Design the Huge vehicle using the normal      Drones
+rules and use its stats versus other vehicles of the     Drones can operate as independent units, using their
+same category. When attacking a Very Large target,       computer's skills and actions if they have them. Any
+apply a -2 modifier, but multiply the BR and DM by       friendly unit with a communications system may
+Ten. For example, a Macro battleship's x15 Huge gun      attempt to take control of the Drone. If the drone is
+would cause x150 damage to the unfortunate target        remote-controlled, this requires a successful Info
+struck (x1,500 to characters, if they can be hit). Huge  Warfare check vs 1 + modifiers for Comms, range,
+vehicles cause large amounts collateral damage when      ECM, ECCM, etc. If the drone is wire-controlled, no
+firing weapons. They add three points of Area Effect     test is needed. The operator "transfers" some or all of
+(+3 if the system used already has an AE).               his actions to the drone, replacing all of the drone's
+                                                         actions and using the operators skill for those actions.
+Gigantic                                                 The transfer may give the drone more actions than it
+Gigantic vehicles are so large, they usually can only    starts with, and the drone may not use its own actions
+exist in space. They are the size of big buildings, or   while under the control of another unit.
+even asteroids. These rules can also be used to design
+space stations or space docks. Each point of Size,       If using remote-control, the operator suffers a -1
+Armor, Base Range and DM is a thousand times as          penalty due to lag time and if piloting through
+big as a standard vehicle's. Design the gigantic         satellite uplink, there is a -2 penalty for lag. Wire-
+vehicle using the normal rules and use its stats versus  guided drones suffer no penalties, but the wire can be
+other vehicles of the same category. When attacking a    cut. Each round the operator must make a piloting test
+Huge target, apply a -2 modifier, but multiply the BR    vs. the ground MP cost of the terrain the vehicle ends
+and DM by Ten. For example, a mega space                 in. If the test is failed, one action must be spent to
+battleship's x15 Gigantic gun would cause x150           free the wire, as it is now stuck. If the test is fumbled,
+damage to the unfortunate target struck (and,            the wire snaps and the vehicle is no longer capable of
+absurdly, x15,000 to characters, if they can be hit).    being controlled by the wire. Any damage effect that
+Gigantic vehicles cause truly massive collateral         would injure or kill the crew removes the drone's
+damage when firing weapons or using their onboard        ability to receive instruction, forcing it to rely on its
+equipment. They add five point of Area Effect (+5 if     own actions if it has any. Drones unable to act or
+the system used already has an AE).                      receive instructions are considered "destroyed" for
+                                                         tactical purposes. A Drone may only receive
+Alter the Chart to include Huge and note that BR for     instructions from one unit per turn, but a controlling
+personal scale is actually 1/50, not 1/10                unit may direct the actions of multiple Drones per
+                                                         turn.
+
+
+5.4.4 Special Attacks                                    other attacks within the Swarm are not affected. Units
+                                                         doing AM fire may attempt more than one AM Fire
+Burst Fire                                               per incoming Attack or Swarm, but this costs one
+Missile RoF is listed incorrectly, replace with:         action per additional attempt and only the highest AM
+Systems with the Missile type, as they are vulnerable    Threshold is taken.
+to anti-missile fire, do not follow the same RoF ammo
+consumption rules as other weapons. Instead, they        AM fire may be attempted to protect other units. This
+follow the exponential progression of 2^(RoF). So        requires an action and may only be attempted if the
+RoF +1 = 2 ammo, +2 = 4 ammo, +3=8 ammo, +4 =            unit being protected is within Range, Arc and
+16 and so on                                             Line-of-Sight of the unit attempting AM Fire. This
+                                                         must be declared before the attack or defense rolls of
+Indirect Fire                                            the units in question and the unit being protected must
+Remove "Indirect fire may not be used in the air or      not be within Point Blank Range of the system doing
+space, and suffers a -1 penalty in environment with      AM Fire. The AM Fire works as above, but the unit
+gravity of 0.5 gees or less, and -1 for each gee above   using AM fire applies a Range modifier based on the
+one." Indirect fire can function in other environments   distance between the unit doing AM Fire and the unit
+and any mods to rolls will be situation or scenario      being protected.
+specific.
+                                                         If the GM or both players in a tactical scenario agree,
+Anti-Missile fire                                        the following optional rule can be used: Rather than
+Units coming under attack from a Missile system may      apply the AM Threshold before the defense roll, the
+attempt to perform Anti-Missile Fire as a reaction to    defender may spend an action to defend first and
+the attack. This may be attempted once per incoming      apply the AM Threshold to the Attack's MoS. If the
+attack or Swarm without spending an action.              AM threshold does not destroy the incoming
+Additional attempts against the same attack or Swarm     Missiles, the attack continues at the original MoS and
+attack require spending one action per additional        with the altered ROF. In the case of a Swarm, each
+attempt (see below for more info). AM fire must be       "attack" is dealt with in this same manner. AM Fire
+declared before the defensive roll, and takes place      must still be declared before the defense roll and
+before the defensive roll. It may not be attempted       ammunition is still spent as normal.
+against attacks coming from point blank or Melee
+range.
+
+The unit attempting AM fire chooses the System with
+which they are firing and rolls Gunnery, adding
+Accuracy and ROF to the roll. Systems without the
+Anti-Missile perk suffer a minus six (-6) to this roll.
+Ammunition is spent as normal for the ROF
+expended. The total of this roll becomes the AM
+Threshold and the incoming Missile Attack is
+compared to this value to determine the effects of the
+AM Fire. If the Attack Roll is greater than the AM
+Threshold, the attack proceeds as normal against the
+defender. If the Attack roll is not greater than the AM
+Threshold, the MoF is subtracted from the incoming
+ROF. If the ROF reaches 0, or the attack was a
+singular missile, the attack is destroyed and does not
+make it to the defending unit. Against a Swarm
+attack, each attack in the Swarm is compared to the
+AM Threshold, but destroyed attacks do not count as
+missing the target for purposes of "breaking" the link,
+and thus further attacks within the link/swarm do not
+automatically fail. Weapons without a positive ROF
+may attempt AM Fire, but they may only Lower ROF
+by one, or destroy a singular Missile. Against Swarm
+attacks, this only counts towards the first attack. All
+
+
+10.0 Optional Rules                                      more likely to end up with superb results.
+
+All Rules presented in this section are optional and     These rules require a few changes to the setup of
+may only be used if the GM chooses so. Feedback
+regarding these rules is greatly appreciated.            skills and specializations as presented below:
+
+                                                         �  Skills range from Unskilled to level 5, rather
+
+10.1 Thresholds                                             than to level 10. Complexity takes over the
+Some players and GMs have noted that the thresholds
+seem a bit low for their relative tasks, given the          "skill variation"
+availability of bonuses. For those who feel that the
+Thresholds ought to be higher, here is a revised table,  �  Specializations add to the effective skill
+minus the long descriptions.
+                                                            level of the user, adding an extra die to the
+
+                                                            test rather than a +1 modifier. This can raise
+
+                                                            a skill to level 6, and applies for things
+
+                                                            based on skills such as AD, UD, and
+
+Old New                                                     athletics things, but only for the
+Thr. Thr.
+                  Type                                      specialization.
+      11
+      22             Effortless                          �  Deception attacks and Aiming are clarified
+      34               Routine
+      45                   Easy                             below, after opposed tests.
+      56
+      67             Moderate                            In static tests, Skill Complexity is compared to the
+      78         Challenging                             Task Complexity. If the Skill Complexity is lower,
+                                                         the difference is subtracted from the skill level of the
+      8 10            Difficult                          character, lowering the number of dice rolled. This
+               Very Difficult                            may only lower the skill to Unskilled. If the Skill
+    10 12                                                Complexity is higher, then the difference is applied as
+                    Extremely                            a positive modifier to the roll.
+    12 14             Difficult
+                                                         Example: Jason has a Skill of 2 and a Skill
+            Near Impossible                              complexity of 2. If he attempts a Complexity 1 task,
+             Pray for Divine                             he gets a +1 to his roll. However, if he attempts a
+                                                         Complexity 4 task, he would lose 2 die from his skill,
+                Intervention!                            effectively making him unskilled. If the task was a
+                                                         Complexity of 5, he would still only roll unskilled.
+10.2 Removing Complexity
+Some GMs and players find Complexity a bit too           In Opposed tests, the Task Complexity is assumed to
+Complex (excuse the pun).To remove Complexity,           be a base of 1. This works like static tests, but the
+simply decrease Skill points by 10 to 20 Points          Complexity level and modifiers apply to each person
+depending on the number of skills you want, and          involved. This applies to all opposed tests, regardless
+don't apply the Complexity Mechanic.                     of what skills are used. In the Case of a person doing
+                                                         a maneuver that used to involve dropping dice, the
+Languages and other skills that rely on Complexity to    Task complexity equals the complexity of the
+determine the number of something you                    Maneuver as listed below.
+know/own/can use are separate skills or based on
+Skill level as appropriate.                              Deception attacks/defenses (from 3.3.4 of
+                                                         SilCORE): Anyone may "bid up" the Task
+10.3 Revised Complexity                                  Complexity in order to make the test more difficult.
+The Current implementation of Complexity can             Start with the person with the lowest Complexity and
+occasionally create issues where there is when use in    move through Complexity order until no person
+opposed tests. As well, the CPX as a straight modifier   wishes to raise, or the Complexity of the Task hits 5,
+can create issues when modifiers compound.               then resolve the test as normal. This can also be
+                                                         effective when dealing with Samurai or gunfighter-
+Presented below is an optional revision to Complexity    style duels.
+based on the Character's Complexity rating
+increasing their MoS on when it's higher than the        Aiming: (from 3.4.2 of SilCORE): Aiming at a
+Task Complexity, while making their results more         location increases the Complexity of the shot rather
+random when it is below the Task Complexity. This is     than lower the skill directly. By default, the
+to represent tasks being outside of your experience      Complexity 1 shot is at the center of mass,. Aiming
+being more variable, while tasks well within it are
+
+
+for a torso sized object is Complexity 2, aiming at a  10.3.1 In-depth Combat
+limb or similar sized object is Complexity 3. Aiming   In-Depth Opposed tests are another advanced option.
+at a head-sized object is Complexity 4, and aiming at  The most obvious use for this is Combat, but certain
+a finger-sized object is Complexity 5. The person      other situations could use similar mechanics. The
+shooting may spend a number of combat rounds up to     following is presented for combat only, although a
+his skill level aiming to lower the complexity by one  GM may make up maneuvers and such for non-
+per round to a minimum of Complexity 1.                combat situations. As always, the GM rules whether
+                                                       or not these are to be used..
+Burst fire attacks may not be aimed, and you may
+ignore fumbles while aiming, as the act of aiming      In this option, each person in the combat chooses the
+implies greater than normal care and attention. The    maneuver they wish to perform and their task
+rules presented in section 3.3.4 of SilCORE regarding  Complexity is based on that maneuver. Each
+Wound Thresholds and Aiming remain the same.           maneuver provides certain benefits and drawbacks,
+                                                       and some state when they may be chosen. This
+                                                       creates more dynamic combats, but may be a bit
+                                                       confusing as each person has their own Task
+                                                       complexity. If a person is combining maneuvers, such
+                                                       as Paired Weapons with disarm, the Task complexity
+                                                       is equal to the highest of the two maneuvers plus one.
+                                                       Remember that when the chart says to use the rules
+                                                       for Deception attacks, aiming, etc, the Task
+                                                       Complexity is determined a per the notes on changes
+                                                       made to skills above.
+
+Maneuver  Usage    Task        Effect
+                   Complexity
+Aim       R        Special     Use rules for Aiming
+                   1
+All Out   D                    Must be declared before taking actions. Character spends all round Dodging and cannot
+                   1           take actions. +2 to defense rolls for duration of round.
+Dodge
+                               Must be declared before taking actions. Character spends all round Defending and cannot
+All out Parry M,D              take actions. +2 to Parry rolls for duration of round.
+
+Blind     H,M,C,D N/A          Use PER for any normal attack or maneuver. If your CPX and PER are high enough, it will
+Fighting                       cancel penalties cause by darkness
+          M        2
+Break                          Attack to break parrying weapon (not shields). If the defender parries rather than dodging,
+Weapon                         a successful Attack will cause damage to the parrying weapon. Damage that would cause a
+                               Flesh Wound to the user instead lowers the ACC and Parry of a weapon by -1. If the
+Charge    H,M,C    1           attack would have caused a Deep Wound, the weapon loses 2 points from ACC and Parry.
+                               If the attack would have cause an Overkill or if ACC or Parry reaches -5, the Weapon is
+Crush     H        1           useless.
+                   03/04
+Defender  D                    Declare Before Rolling Initiative. Requires clear path to opponent to run. Adds +1 to
+                               initiative and BLD+1 (min 1)to Damage rating of the Attack. If Mounted, use steed's BLD
+Disarm    H,M      3           instead of user's.
+Feint
+          H,M      Special     Adds 2 to UD if target successfully Grappled by the attacker before the Crush maneuver is
+                               attempted
+
+                               May be used instead of your normal action, and may occur before your initiative order.
+                               Spend an action to defend or parry an attack at one of your allies within Skill CPX - 1
+                               Meters. CPX 3 if parrying, CPX 4 if using Defense.
+
+                               Successful Attack (MoS 1+) disarms opponent. +1 to attack roll if it followed up a
+                               Weapon Catch or Grapple. -1 to Parry rolls this round
+
+                               Use Rules for Deception attacks.
+
+
+Flip         H    2        Attack flips or knocks opponent to the ground on MoS of 1+ and damage is halved.
+                           Attacker is a -1 to defend for duration of round, and gets +1 to the attack roll if target is
+Called Shot  H,M  Special  Grappled by the Attacker. Defender May use BLD instead of AGI to defend, if the
+                  2        defender uses BLD, add the defenders BLD to the DM after halving it.
+Grapple      H
+                           As Aiming, but for Hand-to-hand and Melee. This allows a free attack on the person
+Headbutt     H    3        performing the called shot if an attacker is within range
+
+Heavy Blow H,M    1        Successful Attack (MoS 1+) "entangles opponent. Grappled individuals may spend an
+                           action to attempt an opposed Strength Test to break free. The grapple may be stopped at
+Pommel/Flat/ M    2        any time if the attacker chooses. Armed opponents get +1 to defend against a grapple.
+                           Once Grappled, both the person grappling and the Grappled person suffer a -1 to defend
+hilt blow                  against attacks, and neither may parry.
+
+Paired       M    2        Attacker gains +2 to hit if opponent is grappled, opponent does not count armor unless
+                           wearing a helmet. If the attack does enough damage to cause at least Flesh wound result,
+Weapons/                   the defender will be stunned and lose an action. If the attack is Fumbled, the attacker also
+                           takes damage based to the MoF OR MoS, and will be stunned for an action
+Two weapon
+                           Declare Before Rolling Initiative. May give self penalty to initiative to gain the same bonus
+fighting                   to UD or AD based on skill used. -1 to defend and parry until attack is made.
+
+Quickdraw    M,R  3        Hitting someone with the flat of Blade, Pommel, etc. Damage counts as Blunt and is
+                           halved, doing only Bruise damage.
+Shieldbreaker M   2
+                           Using 2 weapons at same time. Use worst ACC, best damage and best parry. +1 modifier
+Weapon       M    4        to Parry
+
+Catch                      Draw and Use weapon in same action, -1 to Parry for round
+
+                           Attack to break shields. If the defender parries with a Shield rather than dodging, a
+                           successful Attack will cause damage to the Shield. Double damage for effects versus
+                           Shields, but not the wielder of said Shield.
+
+                           Successful parry entangles both the attacking and defending weapons until one side
+                           chooses to break the Catch. Breaking the Catch requires a successful opposed Strength
+                           roll.
+
+Usage lists when a maneuver may be attempted: D - Defense, H - Hand-to-Hand, M - Melee, R - Ranged, C -
+Mounted/Cavalry.
+
+10.4 Combining XP, ED, and Genre Points                 All XP costs are doubled. Emergency Dice spent on
+Experience points are generally rewarded for acting     the skill count as double XP towards the purchasing
+in character, roleplaying well, and successfully        of the skill or attribute, up to the current level of the
+completing missions. Normally this requires acting      skill, after that the ED count as 1 XP. Thus a person
+in-genre as well. As such, some groups may wish to      with a skill of 2, wishing to improve to level 3, and
+combine Experience Points/Emergency Dice and            who has spent 3 ED, would have the equivalent of 5
+Genre points. To do this, simply reward one or two      XP towards the 18 needed. The first two count as
+XP for acting in-genre, and allow the players to spend  double, and the remaining count on a one-for-one
+XP as genre Points at the rate of 2 XP == 1 GP.         basis. Tutoring works as normal.
+
+10.5 Experience Costs Changes.                          10.6 Skills with Subskills
+Some groups find that charging a number of              Skills with Subskills, such as the Sciences, May be
+Emergency Dice equal to the XP needed to reach the      combined into a singular skill in Cinematic Games.
+next level on top of the XP a bit expensive, even with  The penalties for defaulting to a different subskill
+Tutoring, while charging only the XP cost listed is a   are based on RDL. -1/-1 for Cinematic, -2/-2 for
+bit too cheap. Presented here is one possible solution  Adventurous and -3/-3 for gritty. A person may
+to that situation. It rewards in-game use more than     "tutor" himself in that skill as if he had that level for
+straight XP expenditure.                                teaching himself.

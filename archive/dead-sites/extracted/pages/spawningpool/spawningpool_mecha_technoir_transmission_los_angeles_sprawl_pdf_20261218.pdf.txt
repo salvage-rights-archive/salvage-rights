@@ -1,0 +1,823 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Collections/Anime%20%26%20Cartoon%20RPGs/3%29%20Common%20Tropes%20%26%20Themes/Mecha%20%26%20Kaiju/Technoir/Transmission%20-%20Los%20Angeles%20Sprawl.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_technoir_transmission_los_angeles_sprawl_pdf_20261218.pdf
+TITLE: Transmission - Los Angeles Sprawl.pdf
+
+los Angeles
+
+ Sprawl
+
+                 A
+      T R A NS M I SS I ON
+
+
+The Los Angeles Sprawl Transmission is intended for use with the core rules found
+in Technoir, a high-tech hard-boiled roleplaying game by Jeremy Keller.
+
+Visit TechnoirRPG.com for more information and downloads.
+
+                                BETA PLAYTEST VERSION
+
+                  Credits
+
+Writing, Design, Layout
+Jeremy Keller
+
+Development / Internal Playtesting
+Daniel Bayn, Mark DiPasquale, Colleen Riley
+
+External Playtesting
+Your name here! If you playtest this transmission, please email me at jeremy@cellar-
+games.com with your feedback and the name of everyone in your group which I will
+include in the credits of the final game. You will also receive a pdf copy of the final
+game and permission to share it with everyone who helped you playtest.
+
+Copyright 2011 Jeremy Keller. All rights reserved.
+
+                 Contents
+
+         Exposition................................................... 1
+         Connections............................................... 2
+         Events.......................................................... 6
+         Factions....................................................... 6
+         Locations.................................................... 7
+         Objects........................................................ 7
+         Threats................................................... 8-14
+         Master Table............................................. 14
+
+
+               Technology
+
+It's hard to tell in Los Angeles when reality bleeds into Immatrix: all five sense
+streaming through the Interface to playback an immersive experience anytime,
+anywhere. After decades of playing second fiddle to Vancouver, Los Angeles is back
+on top of the entertainment business and this is the new canvas upon which they
+exploit eager midwesterners and paint their lush paychecks.
+
+             Environment
+
+Los Angeles's perpetual problem is how it sits in a basin, trapped between moun-
+tains and the Pacific. And the earthquake prone landscape forces development to
+build out not up. Sprawled across the bottom of this bowl it sits under a sheet of
+smog. While once on the vangaurd of air-purifying technology and policy, a rash
+of politicians with a boner for deregulation has plummeted the city back into the
+haze.
+
+                  Society
+
+Somewhere behind the glitzy augmented reality billboards and posters is the shad-
+owy hard surface of the real city of angels. It's a city of gang violence, despairing im-
+migrants, and forsaken dreamchasers. They can try to cover it up with hot Interface
+graphics but the cold truth is always just one layer down, ready to bleed out into
+the open.
+
+A Technoir Transmission  1
+
+
+                        Connections
+
+Michelangelo Dumas
+
+A gangland instigator.
+
+Coax                    Clever             ______________________
+
+Detect                  Friendly           ______________________
+
+Fight                   Reflexive          ______________________
+
+Hack                    Sneaky             ______________________
+
+Move                    ____________________ ______________________
+
+Operate                 Objects: gatamatic pistol, knife, interface duds, specks
+Prowl                   Favors: date, shark
+Shoot
+
+Treat
+
+Pi Larson
+
+Beverly Hill's cybersurgeon to the stars.
+
+Coax                    Artistic           ______________________
+
+Detect                  Handsome           ______________________
+
+Fight                   Steady             ______________________
+
+Hack                    ____________________ ______________________
+
+Move                    Objects: cyberlegs, cybereye, headjack
+Operate                 Favors: splice
+Prowl
+
+Shoot
+
+Treat
+
+Syd Martini
+
+A drug and weapons runner found at the docks in Long Beach.
+
+Coax                    Stubborn           ______________________
+
+Detect                  Sneaky             ______________________
+
+Fight                   Confident          ______________________
+
+Hack                    ____________________ ______________________
+
+Move                    Objects: stinger pistol, hauler, headjack, hauler
+Operate                 Favors: deal, fix (guns, weapons), ride
+Prowl
+
+Shoot
+
+Treat
+
+2Los Angeles Sprawl
+
+
+Michelangelo Dumas's Leads
+
+1d6 Un-connected               Connected
+
+1 Killia Nine (connection)     Syd Martini (connection)
+
+2 Murder Scene (event)         Immatrix Shoot (event)
+
+3 The Kozenokes (faction)      The Cynners (faction)
+
+4 Alto Vallejo Reservoir (location) Saito Arena (location)
+
+5 Gatamatic (object)           The Serpent (object)
+
+6 Corrupt Cops (threat)        The Sunset Crew (threat)
+
+                      Pi Larson's Leads
+
+1d6 Un-connected               Connected
+
+1 Loren Truba (connection)     Michelangelo Dumas (connection)
+
+2 El Ni�o / La Ni�a (event)    Immatrix Premier (event)
+
+3 The Producers (faction)      Church of Astrology (faction)
+
+4 Hillside Home (location)     Angel Center (location)
+
+5 Sex File (object)            Executive Limousine (object)
+
+6 Starlight Watch (threat)     Tom and Dick (threat)
+
+                     Syd Martini's Leads
+
+1d6 Un-connected               Connected
+
+1 Trisko Valdez (connection)   Pi Larson (connection)
+
+2 Tremor (event)               High Speed Pursuit (event)
+
+3 The Truthseekers (faction)   Saito International (faction)
+
+4 LAX (location)               RIOT (location)
+
+5 Lamborghini Stella (object)  The Needle (object)
+
+6 Cyn Set (threat)             Devistation Dames (threat)
+
+A Technoir Transmission                                         3
+
+
+Killia Nine
+
+Sultry nightclub singer and gangster arm candy.
+
+Coax           Sexy                              ______________________
+
+Detect         Talented                          ______________________
+
+Fight          Quiet                             ______________________
+
+Hack           ____________________ ______________________
+
+Move           Objects: interface duds, specks
+Operate        Favors: date, deal
+Prowl
+
+Shoot
+
+Treat
+
+Loren Truba
+
+An illicit financier who owns a bar (The Truba Door) in West Hollywood.
+
+Coax           Large                             ______________________
+
+Detect         Aggressive                        ______________________
+
+Fight          Loud                              ______________________
+
+Hack           ____________________ ______________________
+
+Move           Objects: barker pistol, aCar, interface duds, specks
+Operate        Favors: ride, shark
+Prowl
+
+Shoot
+
+Treat
+
+Trisko Valdez
+
+Runs a chop shop out of Los Feliz.
+
+Coax           Bossy                             ______________________
+
+Detect         Ruthless                          ______________________
+
+Fight          Short                             ______________________
+
+Hack           ____________________ ______________________
+
+Move           Objects: kevlar vest, barker pistol, interface duds, specks
+Operate        Favors: chop, fix (drones), ride
+Prowl
+
+Shoot
+
+Treat
+
+4Los Angeles Sprawl
+
+
+                     Killia Nine's Leads
+
+1d6 Un-connected                 Connected
+
+1 Michelangelo Dumas (connection) Trisko Valdez (connection)
+
+2 Immatrix Shoot (event)         Immatrix Premier (event)
+
+3 Church of Astrology (faction)  The Kozenokes (faction)
+
+4 RIOT (location)                Hillside Home (location)
+
+5 Sex File (object)              The Needle (object)
+
+6 Devistation Dames (threat)     Tom and Dick (threat)
+
+                     Loren Truba's Leads
+
+1d6 Un-connected                 Connected
+
+1 Syd Martini (connection)       Killia Nine (connection)
+
+2 Murder Scene (event)           Tremor (event)
+
+3 The Producers (faction)        Saito International (faction)
+
+4 Saito Arena (location)         Alto Vallejo Reservoir (location)
+
+5 The Serpent (object)           Gatamatic (object)
+
+6 The Sunset Crew (threat)       Starlight Watch (threat)
+
+                  Trisko Valdez's Leads
+
+1d6 Un-connected                 Connected
+
+1 Pi Larson (connection)         Loren Truba (connection)
+
+2 High Speed Pursuit (event)     El Ni�o / La Ni�a (event)
+
+3 The Cynners (faction)          The Truthseekers (faction)
+
+4 Angel Center (location)        LAX (location)
+
+5 Executive Limosine (object)    Lamborghini Stella (object)
+
+6 Corrupt Cops (threat)          Cyn Set (threat)
+
+A Technoir Transmission                                             5
+
+
+                   Events
+
+El Ni�o / La Ni�a
+A wave of torrential rainstorms.
+High Speed Pursuit
+A fugitive on a switchblade is chased by Starlight Watch through the freeways of LA.
+Immatrix Premier
+A release of a new immersion experience at an old movie house on Hollywood Blvd.
+Immatrix Shoot
+On-location immersion recording of an action scene.
+Murder Scene
+A dead body is found in a Hollywood hotel room.
+Tremor
+A minor earthquake, powerful enough to set off car alarms and motion sensors.
+
+                 Factions
+
+Church of the Astrology
+A celebrity cult with secretive practices and agendas.
+The Cynners
+A violent street gang running most of South LA.
+The Kozenokes
+A crime family influential in local politics.
+The Producers
+A shadow-organization that pulls the strings.
+Saito International
+A multinational entertainment/media/technology conglomerate.
+The Truthseekers
+An anti-Interface action group.
+
+6Los Angeles Sprawl
+
+
+                Locations
+
+Alto Vallejo Dam and Reservoir
+Water supply and treatment center servicing a sizable portion of the city.
+
+Angel Center
+A volunteer-run street clinic on Fountain Avenue.
+
+Hillside Home
+An expansive house in Hollywood Hills, overlooking the city.
+
+LAX
+Los Angeles International Airport now offering Virgin Galactic service.
+
+RIOT
+The newest, most exclusive nightclub with the stubbornest bouncers.
+
+Saito Arena
+The proving ground for the recently legalized Blood Derby.
+
+                  Objects
+
+Executive Limosine
+Take to the streets in style and state-of-the-art-security
+
+   automatic, armored, firewall, linked, passengers
+
+Gatamatic
+A machine-pistol. The weapon of choice among the Cynners.
+
+   burst fire, fingerprints, linked, short range, small, unregistered
+
+Lamborghini Stella
+An extremely expensive Italian sports car.
+
+   aerodynamic, linked, precise control, spheels, turbo
+
+The Needle
+A syringe in a leather case, dosed with several milliliters of the Orion Pathogen.
+
+   pathogen, small, syringe
+
+The Serpent
+A synthetic snake used in an erotic dancer's act.
+
+   bite, constricting, linked, synthscales
+
+Sex File
+A solid-state chip containing raw immersion data of a celebrity's sexcapades.
+
+   derma-link, encrypted
+
+A Technoir Transmission                                                             7
+
+
+                   Threat: Corrupt Cops
+
+Heavies                                                  Object Pool
+
+Detective Coleson  Bossy        ___________              Barker pistol
+Coax               Clever       ___________                 linked, loud, powerful,
+Detect             Sneaky       ___________
+Fight              Weathered    ___________              short range
+Hack               _________    ___________
+Move                                                     Duster shotgun
+Operate            Objects: stinger pistol, interface       derma-linked, loud, scat-
+Prowl              duds, specks
+Shoot                                                    tershot, short range
+Treat
+                                                         Stinger Pistol
+Officer Himley                                              cam, derma-linked, small,
+Coax
+Detect                                                   short range
+Fight
+Hack               Analytical   ___________              Baton
+Move               Strong       ___________                 blunt, derma-linked,
+Operate            Threatening  ___________
+Prowl              Tough        ___________              melee, stunning
+Shoot              _________    ___________
+Treat                                                    Kevlar Vest
+                   Objects: barker pistol, cybereyes,       ballistic armor, condition
+Henchmen           interface duds, medkit, squard car
+                                                         monitor, derma-linked
+Officer Dent
+Coax                                                     Cybereyes
+Detect                                                      cam, eyeRez display,
+Fight
+Hack                                                     implant, nerve-linked,
+Move                                                     ir, matched pair, thermal
+Operate                                                  imaging
+Prowl
+Shoot              Brutal       ___________              Interface Duds
+Treat                                                       derma-linked, gesture
+                   Objects: barker pistol, duster shot-
+                   gun, interface duds, specs            input, touch feedback
+
+                                                         Specks
+                                                            cam, derma-linked,
+
+                                                         eyeRez display, linked, mic,
+                                                         pound sound
+
+                                                         Medkit
+                                                            bandages, linked, stims
+
+                                                         Squad Car
+                                                            armored, cam, linked,
+
+                                                         mic, turbo
+
+
+                                Threat: Cyn Set
+
+Heavies                         Fearless    ___________         Object Pool
+                                Violent     ___________
+Mars, set leader                Determined  ___________         Barker pistol
+Coax                            Funny       ___________            linked, loud, powerful,
+Detect                          _________   ___________
+Fight                                                           short range
+Hack               Objects: gatamatic pistol, duster
+Move               shotgun, cyberlegs, interface duds,          Duster shotgun
+Operate            specks, jacked aCar                             linked, loud, scattershot,
+Prowl
+Shoot                                                           short range
+Treat
+                                                                Gatamatic pistol
+Gorman, muscle                  Strong      ___________            burst fire, linked, short
+Coax                            Tough       ___________
+Detect                          Obedient    ___________         range, small
+Fight                           Quiet       ___________
+Hack                            _________   ___________         Knife
+Move                                                               melee, small, sharp
+Operate            Objects: gatamatic pistol, knife,
+Prowl              cyberarms, cybereyes, reflex stimula-        Cyberarms
+Shoot              tors, interface duds                            claws, detachable, im-
+Treat
+                                                                plant, linked, matched pair,
+Henchmen                        Bleed, hitter                   nerve-linked, strong
+                                Coax
+Irro, gang banger               Detect                          Cybereyes
+Coax                            Fight                              cam, eyeRez display,
+Detect                          Hack
+Fight                           Move                            implant, matched pair,
+Hack                            Operate                         nerve-linked
+Move                            Prowl
+Operate                         Shoot                           Cyberlegs
+Prowl                           Treat                              fast, implant, linked,
+Shoot
+Treat                                                           matched pair, nerve-linked
+
+    Unpredictable                   Precise                     Reflex stimulators
+_________________               _________________                  implant, nerve-linked,
+
+Objs: gatamatic pistol, reflex  Objs: gatamatic pistol, duster  reflexive, quick
+stimulators, interface duds,    shotgun, cybereyes, interface
+specks                          duds                            Interface duds
+                                                                   gesture input, linked,
+
+                                                                touch feedback
+
+                                                                Specks
+                                                                   cam, eyeRez display,
+
+                                                                linked, mic, pound sound
+
+                                                                Jacked aCar
+                                                                   hacked, linked, spheels
+
+Vabbel, driver                  Hoop, runner
+Coax                            Coax
+Detect                          Detect
+Fight                           Fight
+Hack                            Hack
+Move                            Move
+Operate                         Operate
+Prowl                           Prowl
+Shoot                           Shoot
+Treat                           Treat
+
+    Angry                           Dedicated
+_________________               _________________
+
+Objs: stinger pistol, cyber arms, Objs: gatamatic pistol,
+
+interface duds, specks, jacked cyberlegs, reflex stimulators,
+
+aCar                            interface duds, specks
+
+
+               Threat: Devistation Dames
+
+Heavies                                                            Object Pool
+
+Hedy Trauma                 Aggressive   ___________               Zap gauntlets
+Coax                        Charming     ___________                  linked, melee, stunning
+Detect                      Disciplined  ___________
+Fight                       Tough        ___________               Derby pads
+Hack                        _________    ___________                  impact armor, condi-
+Move
+Operate                     Objects: zap gauntlets, derby pads,    tion monitor, gesture input,
+Prowl                       derby helmet, hover skates             linked
+Shoot
+Treat                                                              Derby helmet
+                                                                      cam, eyeRez display,
+Pain Jane
+Coax                                                               impact armor, linked, mic,
+Detect                                                             pound sound
+Fight
+Hack                        Brutal       ___________               Hover skates
+Move                        Sexy         ___________                  hover, linked
+Operate                     Strong       ___________
+Prowl                       Tough        ___________               Interface duds
+Shoot                       _________    ___________                  gesture input, linked
+Treat
+                            Objects: zap gauntlets, derby pads,    Specks
+Henchmen                    derby helmet, hover skates                cam, eyeRez display,
+
+Apoca-lips                                                         linked, mic, pound sound
+Coax
+Detect                                                             Medkit
+Fight                                                                 bandages, linked, stims
+Hack
+Move                        Bomb Barbara                           Hauler
+Operate                     Coax                                      armored, cam, cargo,
+Prowl                       Detect
+Shoot                       Fight                                  heavy, huge, linked, treads
+Treat                       Hack
+                            Move
+                            Operate
+                            Prowl
+                            Shoot
+                            Treat
+
+    Tough                       Loud
+_________________           _________________
+
+Objs: zap gauntlets, derby pads, Objs: zap gauntlets, derby pads,
+
+derby helmet, hover skates  derby helmet, hover skates
+
+Missy Missile               Lulla, coach
+Coax                        Coax
+Detect                      Detect
+Fight                       Fight
+Hack                        Hack
+Move                        Move
+Operate                     Operate
+Prowl                       Prowl
+Shoot                       Shoot
+Treat                       Treat
+
+    Brutal                      Energetic
+_________________           _________________
+
+Objs: zap gauntlets, derby pads, Objs: interface duds, specks,
+
+derby helmet, hover skates  medkit, hauler
+
+
+                   Threat: Starlight Watch
+
+Heavies                             Authorative  ___________         Object Pool
+                                    Aggresive    ___________
+Captain Lewis                       Confident    ___________         Duster shotgun
+Coax                                Disciplined  ___________            derma-linked, loud, scat-
+Detect                              _________    ___________
+Fight                                                                tershot, short range
+Hack                    Objects: kevlar vest, stinger pistol,
+Move                    baton, interface duds, specks, squad         Stinger pistol
+Operate                 car                                             cam, derma-linked, small,
+Prowl
+Shoot                                                                short range
+Treat
+                                                                     Baton
+                                                                        blunt, derma-linked,
+
+                                                                     melee, stunning
+
+Detective Trype                     Alert        ___________         Kevlar vest
+Coax                                Analytical   ___________            ballistic armor, condition
+Detect                              Friendly     ___________
+Fight                               Observant    ___________         monitor, derma-linked
+Hack                                _________    ___________
+Move                                                                 Riot shield
+Operate                 Objects: stinger pistol, cybereyes,             melee, protective
+Prowl                   headjack
+Shoot                                                                Cybereyes
+Treat                                                                   cam, eyeRez display,
+
+Henchmen                            Benton, partner                  implant, nerve-linked,
+                                    Coax                             ir, matched pair, thermal
+Rufus, patroler                     Detect                           imaging
+Coax                                Fight
+Detect                              Hack                             Headjack
+Fight                               Move                                cerebral input, ex-
+Hack                                Operate
+Move                                Prowl                            perimental, implant, linked,
+Operate                             Shoot                            nerve-linked, cochlear
+Prowl                               Treat                            splice, encrypted, firewall,
+Shoot                                                                optical splice, somatic splice
+Treat
+                                                                     Interface duds
+    Aggresive                           Friendly                        derma-linked, gesture
+_________________                   _________________
+                                                                     input, touch feedback
+Objs: kevlar vest, stinger pistol,  Objs: kevlar vest, duster
+baton, interface duds, specks,      shotgun, stinger pistol, baton,  Specks
+squad car, hoveroid, medkit         interface duds, specks              cam, derma-linked,
+
+James, riot specialist              Darius, systems security         eyeRez display, linked, mic,
+Coax                                Coax                             pound sound
+Detect                              Detect
+Fight                               Fight                            Medkit
+Hack                                Hack                                bandages, linked, stims
+Move                                Move
+Operate                             Operate                          Squad car
+Prowl                               Prowl                               armored, cam, linked,
+Shoot                               Shoot
+Treat                               Treat                            mic, turbo
+
+                                                                     Hoveroid
+                                                                        cam, ir, linked, mic, ro-
+
+                                                                     torfan, short range, thermal
+                                                                     imaging
+
+    Disciplined                         Technical
+_________________                   _________________
+
+Objs: duster shotgun, stinger       Objs: headjack, hoveroid
+pistol, kevlar vest, riot shield
+
+
+                   Threat: The Sunset Crew
+
+Heavies                       Confident   ___________          Object Pool
+                              Clever      ___________
+Nevada, mastermind            Predictive  ___________          Stinger pistol
+Coax                          Alert       ___________             linked, short range,
+Detect                        _________   ___________
+Fight                                                          silencer, small
+Hack                          Objects: interface duds, specks
+Move                                                           Knife
+Operate                       Sexy        ___________             melee, small, sharp
+Prowl                         Friendly    ___________
+Shoot                         Charming    ___________          Cyberarm
+Treat                         Detailed    ___________             compartment, implant,
+                              _________   ___________
+Alaska, face                                                   nerve-linked, linked,
+Coax                          Objects: cyberears, cybereyes,   matched pair, spring-loaded,
+Detect                        interface duds                   synthskin
+Fight
+Hack                          Conneticut, hacker               Cyberears
+Move                          Coax                                implant, linked, matched
+Operate                       Detect
+Prowl                         Fight                            pair, mic, nerve-linked,
+Shoot                         Hack                             pound sound
+Treat                         Move
+                              Operate                          Cybereyes
+Henchmen                      Prowl                               cam, eyeRez display, im-
+                              Shoot
+Washington, thief             Treat                            plant, linked, matched pair,
+Coax                                                           nerve-linked, sonar imaging
+Detect
+Fight                                                          Interface duds
+Hack                                                              gesture input, linked
+Move
+Operate                                                        Specks
+Prowl                                                             cam, eyeRez display,
+Shoot
+Treat                                                          linked, mic, pound sound
+
+                                                               Hauler
+                                                                  armored, cam, cargo,
+
+                                                               heavy, huge, linked, treads
+
+                                                               Hoveroid
+                                                                  cam, ir, linked, mic,
+
+                                                               rotorfan, sonar imaging
+
+    Sneaky                        Technical
+_________________             _________________
+
+Objs: stinger pistol, cyberarm, Objs: knife, cyberears, cy-
+
+cybereyes, interface duds     bereyes, interface duds
+
+Alabama, muscle               Virginia, driver
+Coax                          Coax
+Detect                        Detect
+Fight                         Fight
+Hack                          Hack
+Move                          Move
+Operate                       Operate
+Prowl                         Prowl
+Shoot                         Shoot
+Treat                         Treat
+
+    Strong                        Reflexive
+_________________             _________________
+
+Objs: stinger pistol, knife,  Objs: stinger pistol, interface
+interface duds, specks        duds, specks, hauler, hoveroid
+
+
+         Threat: Tom and Dick
+
+Heavies  Aggressive   ___________               Object Pool
+         Authorative  ___________
+Tom      Loud         ___________               Barker pistol
+Coax     Tough        ___________                  linked, loud, powerful,
+Detect   _________    ___________
+Fight                                           short range
+Hack     Objects: barker pistol, knife, kevlar
+Move     vest, interface duds, specks, medkit,  Hawkeye rifle
+Operate  aCar                                      armor-piercing, cam,
+Prowl
+Shoot                                           large, linked, long range,
+Treat                                           scope
+
+Dick                                            Stinger pistol
+Coax                                               linked, short range,
+Detect
+Fight                                           silencer, small
+Hack
+Move     Confident    ___________               Knife
+Operate  Disciplined  ___________                  melee, sharp, small
+Prowl    Fast         ___________
+Shoot    Quiet        ___________               Kevlar vest
+Treat    _________    ___________                  ballistic armor, condition
+
+                                                monitor, linked
+
+         Objects: hawkeye rifle, stinger        Interface duds
+         pistol, knife, kevlar vest, interface     gesture input, linked,
+         duds, specks
+                                                touch feedback
+
+                                                Specks
+                                                   cam, eyeRez display,
+
+                                                linked, mic, pound sound
+
+                                                Medkit
+                                                   bandages, linked, stims
+
+                                                aCar
+                                                   automatic, linked, spheels
+
+
+                                                                                     Threats
+
+                                                                                                                                                    Corrupt Cops
+                                                                                                                                                                A pair of dangerous security officers and a detective on the take.
+                                                                                                                                           Cyn Set
+                                                                                                                                                      A roving group of Cynner thugs.
+                                                                                                                                  Devistation Dames
+                                                                                                                                            L.A.'s Blood Derby Team.
+                                                                                                                        Starlight Watch
+                                                                                                                                  Contracted security that patrol affluent neighborhoods.
+                                                                                                               The Sunset Crew
+                                                                                                                        A coterie of specialized thieves assembled for a heist.
+                                                                                                      Tom and Dick
+                                                                                                             A pair of hitmen.
+
+In public beta testing at TechnoirRPG.com
+
+                                                     Master Table [1D6 by 1D6]
+
+               1                       2             3              4                      5                    6
+               Michelangelo Dumas                                                          Loren Truba          Trikso Valdez
+1 Connections  El Ni�o / La Ni�a       Pi Larson     Syd Martini    Killia Nine            Murder Scene         Tremor
+2 Events       Church of Astrology                                                         Saito International  The Truthseekers
+3 Factions     Alto Vallejo Reservoir  High Speed Pursuit Immatrix Premier Immatrix Shoot  RIOT                 Saito Arena
+4 Locations    Executive Limosine                                                          The Serpent          Sex File
+5 Objects      Corrupt Cops            The Cynners   The Kozenokes  The Producers          The Sunset Crew      Tom and Dick
+6 Threats
+                                       Angel Center  Hillside Home  LAX
+
+                                       Gatamatic     Lamborghini Stella The Needle
+
+                                       Cyn Set       Devistation Dames Starlight Watch

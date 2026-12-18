@@ -1,0 +1,833 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Technoir-Mechnoir/Mechnoir%20-%20The%20Chosen.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_mechnoir_the_chosen_pdf_20261218.pdf
+TITLE: Mechnoir - The Chosen.pdf
+
+The Chosen
+
+         A MECHNOIR TRANSMISSION
+
+
+"The Chosen" Transmission is for use with the core rules found in Technoir, a high-tech,
+hard-boiled roleplaying game by Jeremy Keller and the Mechnoir Player's Guide.
+
+Visit TechnoirRPG.com for more information and downloads.
+
+                      CREDITS
+
+Writing, Design
+Mark DiPasquale
+
+Layout
+Jeremy Keller
+
+Playtesting
+Daniel Bayn, Jeremy Keller, Colleen Riley
+
+                     CONTENTS
+
+         Exposition.................................................................. 3
+         Connections...............................................................4
+         Events......................................................................... 8
+         Factions...................................................................... 8
+         Locations.................................................................... 9
+         Objects....................................................................... 9
+         Threats......................................................................10
+
+                         MASTER TABLE
+
+           1                2               3
+                                            Gabriel Cody
+1 Connections Amelia Grant  Ariane 6        Gift of the Damned
+                                            Edenists
+2 Events   Disfellowshipment Founder's Day  PS 147:18
+                                            Cherub buggy
+3 Factions Cleansers        Dierdras        Had's Handmaidens
+
+4 Locations The Joshua Fields Mount Zion
+
+5 Objects  The 8th Seal     Awake
+
+6 Threats  The Archangels   Caravan Nine
+
+2                           MECHNOIR TRANSMISSION
+
+
+                   TECHNOLOGY
+
+The Chosen are determined to create a world worthy of God's grace. They've started proj-
+ects to heat the polar ice caps, grow lichen fields to alter the albedo of the planet, bioen-
+gineer heartier crops, and even redirect solar energy via satellites. Cloning technology is
+their first priority, however: they've managed to reduce gestation time for new members to
+under five months. They use broad-wheeled solar-powered buggies to transport supplies,
+and rely on automated turrets and aircraft for defense, reserving their handful of rigs for
+all-out conflict.
+
+                   ENVIRONMENT
+
+Chosen communities are all alike: concentric geodesic domes ringing a hub used for
+shared worship, meals, and fabrication. Interiors are clean, with few walls and cloudy
+colored-glass mobiles, plants, and sunlamps hanging from domed ceilings. Besides the
+Mount Zion complex on Olympus Mons, the Chosen have scattered settlements and mines
+throughout the extinct volcanoes of the Tharsis region, and small terraforming outposts at
+each pole. They claim "stewardship" over the entire planet, not that anyone else cares.
+
+                      SOCIETY
+
+Descendents of a heretical evangelical sect, The Chosen believe Earth has irredemably
+fallen into Satan's control: everyone there is eternally damned, as is everyone born since
+the sect left for Mars. The 144 Founders of the colony were preserved by God, how-
+ever, and clones share in that redeemed state; all members of The Chosen are clones of a
+Founder, and are expected to serve the community as their predecessor did, often in the
+same role. Regular in-person meetings between elected elders settle regional and habitat
+business.
+
+4                [1D6 BY 1D6]       6
+Johnny 25                           Saul Colson
+Namedays           5                Tainted Seed
+Malcolms           Jordan 9         Witnesses
+Quivercreche       A Perfect Storm  Sheol
+Cornerstone        Twins            Watchtower
+Mizpah Fourteen    Satan's Alley    Seraphim
+                   Demonseed
+                   Pioneer Seven
+
+THE CHOSEN                                        3
+
+
+                      CONNECTIONS
+
+Amelia Grant
+
+Commander of the Chosen's armed forces, secret aficionado of damned music.
+
+Coax                  Ace                          ______________________
+Detect                Daring                       ______________________
+Fight                 Dedicated                    ______________________
+Hack                  Energetic                    ______________________
+Move                  ____________________         ______________________
+Operate
+Prowl                 Objects: stinger pistol, knife, flight suit, gazer transport
+Shoot
+Treat                 Favors: date, shark, stable
+
+Ariane 6
+
+PS 147:18 elder, constantly scrounging for supplies.
+
+Coax                  Calm                         ______________________
+Detect                Methodical                   ______________________
+Fight                 Persuasive                   ______________________
+Hack                  Responsible                  ______________________
+Move                  ____________________         ______________________
+Operate
+Prowl                 Objects: specs
+Shoot
+Treat                 Favors: fence, fix
+
+Founder Gabriel Cody
+
+The last living Founder, obsessed with keeping the Chosen safe.
+
+Coax                  Fatherly                     ______________________
+Detect                Paranoid                     ______________________
+Fight                 Revered                      ______________________
+Hack                  Sober                        ______________________
+Move                  ____________________         ______________________
+Operate
+Prowl                 Objects: stinger pistol, specs, luxurious home
+Shoot
+Treat                 Favors: date, shark
+
+4                     MECHNOIR TRANSMISSION
+
+
+                     AMELIA GRANT'S LEADS
+
+1d6 Un-connected              Connected
+
+1 Johnny 25 (connection)      Ariane 6 (connection)
+
+2 Gift of the Damned (event)  Disfellowshipment (event)
+
+3 Cleansers (faction)         Edenists (faction)
+
+4 Sheol (location)            Joshua Fields (location)
+
+5 Cherub buggy (object)       Demonseed (object)
+
+6 Seraphim (threat)           The Archangels (threat)
+
+                        ARIANE 6'S LEADS
+
+1d6 Un-connected              Connected
+
+1 Jordan 9 (connection)       Gabriel Cody (connection)
+
+2 Nameday (event)             Founder's Day (event)
+
+3 Witnesses (faction)         Dierdras (faction)
+
+4 PS 147:18 (location)        Mount Zion (location)
+
+5 Awake (object)              Cherub buggy (object)
+
+6 Pioneer Seven (threat)      Caravan Nine (threat)
+
+                     GABRIEL CODY'S LEADS
+
+1d6 Un-connected              Connected
+
+1 Saul Colson (connection)    Amelia Grant (connection)
+
+2 Founder's Day (event)       Tainted Seed (event)
+
+3 Malcolms (faction)          Twins (faction)
+
+4 Mount Zion (location)       Satan's Alley (location)
+
+5 Watchtower (object)         Awake (object)
+
+6 The Archangels (threat)     Mizpah Fourteen (threat)
+
+                        THE CHOSEN                       5
+
+
+Johnny 25
+
+Rig tech with a serious stimulant addiction.
+
+Coax         Clever                           ______________________
+Detect       Short                            ______________________
+Fight        Technical                        ______________________
+Hack         Twitchy                          ______________________
+Move         ____________________             ______________________
+Operate
+Prowl        Objects: knife, sealsuit, specs, repair kit, multitool
+Shoot
+Treat        Favors: deal, fix, stable
+
+Jordan 9
+
+Quivercreche doctor, secretly smuggling pregnant women out of Chosen territory.
+
+Coax         Empathetic                       ______________________
+Detect       Protective                       ______________________
+Fight        Steady                           ______________________
+Hack         Tough                            ______________________
+Move         ____________________             ______________________
+Operate
+Prowl        Objects: duster pistol, sealsuit, specs, cherub buggy
+Shoot
+Treat        Favors: deal, ride, splice
+
+Saul Colson
+
+Erratic roving surgeon, only clone of the Colson twins' suicidal older brother.
+
+Coax         Brilliant                        ______________________
+Detect       Envious                          ______________________
+Fight        Impulsive                        ______________________
+Hack         Stocky                           ______________________
+Move         ____________________             ______________________
+Operate
+Prowl        Objects: sealsuit, specs, med suite, cherub buggy
+Shoot
+Treat        Favors: fence, ride, splice
+
+6            MECHNOIR TRANSMISSION
+
+
+                      JOHNNY 25'S LEADS
+
+1d6 Un-connected             Connected
+
+1 Amelia Grant (connection)  Jordan 9 (connection)
+
+2 A Perfect Storm (event)    Nameday (event)
+
+3 Edenists (faction)         Malcolms (faction)
+
+4 Joshua Fields (location)   PS 147:18 (location)
+
+5 Cornerstone (object)       The 8th Seal (object)
+
+6 Mizpah Fourteen (threat)   Pioneer Seven (threat)
+
+                        JORDAN 9'S LEADS
+
+1d6 Un-connected             Connected
+
+1 Gabriel Cody (connection)  Saul Colson (connection)
+
+2 Tainted Seed (event)       Gift of the Damned (event)
+
+3 Dierdras (faction)         Witnesses (faction)
+
+4 Quivercreche (location)    Sheol (location)
+
+5 The 8th Seal (object)      Watchtower (object)
+
+6 Caravan Nine (threat)      Hadassah's Handmaidens (threat)
+
+                      SAUL COLSON'S LEADS
+
+1d6 Un-connected             Connected
+
+1 Ariane 6 (connection)      Johnny 25 (connection)
+
+2 Disfellowshipment (event)  A Perfect Storm (event)
+
+3 Twins (faction)            Cleansers (faction)
+
+4 Satan's Alley (location)   Quivercreche (location)
+
+5 Demonseed (object)         Cornerstone (object)
+
+6 Hadassah's Handmaidens (threat) Seraphim (threat)
+
+                         THE CHOSEN                      7
+
+
+                EVENTS
+
+Disfellowshipment
+
+An entire community is expelled from the faith after falling into depraved worship.
+
+Founder's Day
+
+Annual journey to the Mount Zion landing: all Chosen are expected to attend.
+
+Gift of the Damned
+
+Supplies from sect members left behind on Earth crash 2 klicks west of Mt. Zion.
+
+Nameday
+
+Birthday celebrations for a Founder; one clone is awarded the surname for a year.
+
+A Perfect Storm
+
+A global sandstorm and electrically charged tornadoes scour the planet for weeks.
+
+Tainted Seed
+
+Dozens of Colsons develop a crippling genetic disorder: DNA record sabotage?
+
+              FACTIONS
+
+Cleansers
+
+Vocal majority advocating for completely cleansing Mars of the damned.
+
+Dierdras
+
+Controversial clones of Dierdra Sterling, a stowaway on the Chosen's colony ship.
+
+Edenists
+
+Minority isolationists, keenly focused on terraforming efforts.
+
+Malcolms
+
+Clones of Founder Malcolm Loma, Ministers for every territorial patrol unit.
+
+Twins
+
+Paired clones of Founders Ann and Aaron Colson, twin autistic geneticists.
+
+Witnesses
+
+Border colonists attempting to convert the damned, against Chosen doctrine.
+
+8  MECHNOIR TRANSMISSION
+
+
+              LOCATIONS
+
+The Joshua Fields
+
+Sturdy solar panels blanketing the slopes of Mount Zion.
+
+Mount Zion
+
+Olympus Mons: tallest mountain in the solar system, site of the Founders' first colony.
+
+PS 147:18
+
+Ring of polar melting stations, hardened against the 250mph+ seasonal winds.
+
+Quivercreche
+
+Highly-automated facility for gestating and educating new Chosen until maturity.
+
+Satan's Alley
+
+A desolate canyon home to dust devils fierce enough to dismantle a rig in seconds.
+
+Sheol
+
+South polar region prone to explosive eruptions of CO2 and dark sand.
+
+               OBJECTS
+
+The 8th Seal
+
+Slang for chemical sterility treatments Chosen recieve on their 12th birthday.
+   fallible, small, sterilizing, syringe
+
+Awake
+
+E-ink magazine updated daily with devotionals, articles, news, and advice.
+   display, e-ink, flimsy, linked, read-only, small
+
+Cherub buggy
+
+Lightweight transports with broad inflatable wheels, often daisy-chained together.
+   balloon-wheels, cam, cargo, display, light, fast, linked, modular, solar-powered
+
+Cornerstone
+
+Fabricator used to create customized molecular chains, critical for survival.
+   experimental, huge, nanofactory
+
+Demonseed
+
+High-capacity datacube filled with pornography, music, and art from Earth.
+   data-storage, encrypted, illegal, small
+
+Watchtower
+
+Automatic borderpost turret, broadcasts scripture to jam radio frequencies.
+   cam, encrypted, jammer, linked, long-range, pulse laser, pulse laser, solar-powered
+
+THE CHOSEN  9
+
+
+               THREATS
+
+The Archangels
+
+The Chosen's best riggers, supported by their only heavy dropship.
+
+Caravan Nine
+
+Cherub caravan supplying Chosen colonies throughout the Tharsis region.
+
+Hadassah's Handmaidens
+
+Undercover agents using sex appeal to infiltrate and undermine the Damned.
+
+Mizpah Fourteen
+
+Monitors, technicians, and sys-admins for a 100 km stretch of Watchtowers.
+
+Pioneer Seven
+
+An ordinary territorial patrol unit.
+
+Seraphim
+
+Airborne strike team: stealthy approaches, precise destruction.
+
+10  MECHNOIR TRANSMISSION
+
+
+                      Threat: The Archangels
+
+Heavies               Aware   ___________            Object Pool
+
+Gabbi Chalinsky       Daring ___________             Flight Suit
+Coax
+Detect                Practiced ___________             display, emergency
+Fight                                                shute, gesture input,
+Hack                  Strong  ___________            impact armor, life support,
+Move                                                 linked, sound
+Operate               _________ ___________
+Prowl                                                Rig Control Suit
+Shoot            Objects: flight suit, korida
+Treat                                                   cerebral input, display,
+                 transport                           exoskeleton, gesture input,
+Michel Barnette                                      life support, linked, sound
+Coax                  Patient ___________
+Detect                Pensive ___________            Recke rig
+Fight                 Precise ___________
+Hack                  Prepared ___________              armor, armor, articulate
+Move                  _________ ___________          arms, cam, flame thrower,
+Operate                                              heavy, infrared, linked,
+Prowl            Objects: rig control suit, recke    mic, pulse laser, pulse
+Shoot            rig                                 laser, shields, sonar
+Treat                                                imaging, stabilizors,
+                      Sharp   ___________            thermal imaging
+Nora Gurianova
+Coax                  Sneaky ___________             Korida transport
+Detect
+Fight                 Socialable ___________            armor, armor, cam,
+Hack                                                 cargo, heavy, hover, huge,
+Move                  Steady  ___________            infrared, linked, mic,
+Operate                                              pod, pod, pulse laser,
+Prowl                 _________ ___________          pulse laser, pulse laser,
+Shoot                                                rotorfans, sonar imaging,
+Treat            Objects: rig control suit, recke    thermal imaging, thrusters
+
+Vladi Egorychev  rig
+Coax
+Detect                Accurate ___________
+Fight
+Hack                  Fearless ___________
+Move
+Operate               Quick   ___________
+Prowl
+Shoot                 Trained ___________
+Treat
+                      _________ ___________
+
+                 Objects: rig control suit, medkit,
+
+                 recke rig
+
+                              THE CHOSEN             11
+
+
+                               Threat: Caravan Nine
+
+Heavies                                                      Object Pool
+
+Dean 3, caravan leader                                       Knife
+                                                                small, sharp
+Coax                    Clever      ___________
+Detect                                                       Torres' Arm (cyberarm)
+Fight                   Fatherly ___________                    explosive rounds,
+Hack
+Move                    Observant ___________                gun, long-range, loud,
+Operate                                                      nerve-linked, powerful,
+Prowl                   Steady      ___________              synthskin
+Shoot
+Treat                   _________ ___________                Guardsuit
+                                                                ballistic armor, cam,
+                      Objects: knife, sealsuit, specs,
+                                                             condition monitor,
+                      cherub buggy                           display, exoskeleton,
+                                                             guesture input, kinetic
+Malcolm 28, minister                                         armor, linked, mic, sonar
+                                                             imaging, sound, strong,
+Coax                    Intuitive ___________                thermal imaging
+
+Detect                  Quick       ___________              Sealsuit
+                                                                condition monitor,
+Fight                   Sniviling ___________
+                                                             display, guesture input,
+Hack                    _________ ___________                life support, linked, mic,
+                                                             sound, toolkit
+Move                       _________ ___________
+Operate               Objects: sealsuit, specs, medkit,      Vestments
+Prowl                 vestments, cherub buggy                   display, embroidered,
+Shoot
+                                                             symbolic
+Treat
+                                                             Specs
+Henchmen                                                        cam, display, guesture
+
+Ken 26,  worker                Ken 44,  worker               input, linked, mic, sonar
+Coax                           Coax                          imaging, sound, thermal
+Detect                         Detect                        imaging
+Fight                          Fight
+Hack                           Hack                          Medkit
+Move                           Move                             bandages, painkillers,
+Operate                        Operate
+Prowl                          Prowl                         stims
+Shoot                          Shoot
+Treat                          Treat                         Cherub buggy
+                                                                balloon-wheels, cam,
+    Slow                            Strong
+_________________              _________________             cargo, display, fast, light,
+                                                             linked, modular, solar-
+Objs: sealsuit, cherub buggy   Objs: sealsuit, cherub buggy  powered
+
+Ana 19,  tech                  Ryan 19,  guard
+Coax                           Coax
+Detect                         Detect
+Fight                          Fight
+Hack                           Hack
+Move                           Move
+Operate                        Operate
+Prowl                          Prowl
+Shoot                          Shoot
+Treat                          Treat
+
+     Cautious                       Grizzled
+_________________              _________________
+
+Objs: sealsuit, specs, cherub  Objs: torres' arm, guardsuit
+buggy
+
+12                              MECHNOIR TRANSMISSION
+
+
+             Threat: Hadassah's Handmaidens
+
+Heavies                       Alluring ___________                 Object Pool
+
+Esther Berg                   Charming ___________                 Jumpsuit
+                                                                      condition monitor,
+Coax                          Manipulative ___________
+Detect                                                             cam, display, emergency
+Fight                         Tall   ___________                   shute, guesture input, life
+Hack                                                               support, mic, jetpack
+Move                          _________ ___________
+Operate                                                            Little Black Dress
+Prowl        Objects: esther's pearls, jumpsuit,                      condition monitor, data
+Shoot
+Treat        little black dress, specs, teardrop                   storage, distracting, cam,
+                                                                   mic
+             earring drones
+                                                                   Little Red Dress
+Adah Zerby                    Attentive ___________                   condition monitor,
+
+Coax                          Curvy  ___________                   compartment, distracting,
+Detect                                                             pheromone pump
+Fight                         Sexy   ___________
+Hack                                                               Dress of Many Colors
+Move                          Sly    ___________                      condition monitor,
+Operate
+Prowl                         _________ ___________                chameleonskin, fitted,
+Shoot                                                              guesture input, stylish,
+Treat        Objects: palmknife, spike ring,                       thermal dampeners
+
+             dress of many colors, specs                           Teardrop earring drone
+                                                                      adhesive legs, cam,
+Henchmen                            Electa 12
+                                    Coax                           disguised, encrypted,
+Esther 26                           Detect                         explosive, linked, tiny
+Coax                                Fight
+Detect                              Hack                           Esther's Pearls
+Fight                               Move                              devastating, encrypted,
+Hack                                Operate
+Move                                Prowl                          explosive, jewelry, linked,
+Operate                             Shoot                          small
+Prowl                               Treat
+Shoot                                                              Palmknife
+Treat                                    Exciting                     tiny, poisoned, sharp
+                                    _________________
+    Charming                                                       Spike ring
+_________________                   Objs: little red dress, tear-     disguised, jewelry, tiny,
+                                    drop earring drones
+Objs: esther's pearls, little red                                  syringe
+dress, specs
+                                                                   Specs
+Ruth 20                             Martha 34                         cam, display,
+Coax                                Coax
+Detect                              Detect                         encrypted, firewall,
+Fight                               Fight                          guesture input, linked,
+Hack                                Hack                           mic, sonar imaging,
+Move                                Move                           sound, thermal imaging
+Operate                             Operate
+Prowl                               Prowl
+Shoot                               Shoot
+Treat                               Treat
+
+     Sharp                               Flirtatious
+_________________                   _________________
+
+Objs: esther's pearls, palm-        Objs: little red dress, spike
+knife, jumpsuit, specs              ring, specs
+
+                                     THE CHOSEN                    13
+
+
+                    Threat: Mizpah Fourteen
+
+Heavies             Architect ___________                     Object Pool
+
+Johnny Root, admin  Calm       ___________                    Sealsuit
+                                                                 condition monitor,
+Coax                Meticulous ___________
+Detect                                                        display, guesture input,
+Fight               Technical ___________                     life support, linked, mic,
+Hack                                                          sound, toolkit
+Move                _________ ___________
+Operate                                                       Specs
+Prowl               Objects: specs, watchtowers                  cam, display, guesture
+Shoot
+Treat                                                         input, linked, mic, sonar
+                                                              imaging, sound, thermal
+Ana 5, coordinator  Authoritative ___________                 imaging
+
+Coax                Cautious ___________                      Medkit
+Detect                                                           bandages, painkillers,
+Fight               Critical ___________
+Hack                                                          stims
+Move                Strong     ___________
+Operate                                                       Repair Pack
+Prowl               _________ ___________                        analysis suite, arc-
+Shoot
+Treat               Objects: specs, watchtowers               welder, display, heavy,
+                                                              linked, nano-fabricator,
+Henchmen                       Ariane 13                      parts
+                               Coax
+Nedry 8                        Detect                         Vestments
+Coax                           Fight                             display, embroidered,
+Detect                         Hack
+Fight                          Move                           symbolic
+Hack                           Operate
+Move                           Prowl                          Cherub buggy
+Operate                        Shoot                             balloon-wheels, cam,
+Prowl                          Treat
+Shoot                                                         cargo, display, light, fast,
+Treat                               Exacting                  linked, modular, solar-
+                               _________________              powered
+    Handy
+_________________              Objs: sealsuit, specs, watch-  Watchtower
+                               towers                            cam, encrypted,
+Objs: sealsuit, specs, repair
+pack, multitool, cherub buggy                                 jammer, linked, long-
+                                                              range, pulse laser, pulse
+                                                              laser, solar-powered
+
+Gabriel 14                     Malcolm 22
+Coax                           Coax
+Detect                         Detect
+Fight                          Fight
+Hack                           Hack
+Move                           Move
+Operate                        Operate
+Prowl                          Prowl
+Shoot                          Shoot
+Treat                          Treat
+
+    Analytical                      Insightful
+_________________              _________________
+
+Objs: sealsuit, specs, watch-  Objs: sealsuit, specs,
+towers                         medkit, vestments, cherub
+                               buggy
+
+14                             MECHNOIR TRANSMISSION
+
+
+                              Threat: Pioneer Seven
+
+Heavies                       Accurate ___________          Object Pool
+
+Vladi 12                      Brave  ___________            Torres' Arm (cyberarm)
+                                                               explosive rounds,
+Coax                          Experienced ___________
+Detect                                                      gun, long-range, loud,
+Fight                         _________ ___________         nerve-linked, powerful,
+Hack                                                        synthskin
+Move                          _________ ___________
+Operate                                                     Flight Suit
+Prowl     Objects: rig control suit, recke                     display, emergency
+Shoot
+Treat     rig                                               shute, gesture input,
+                                                            impact armor, life support,
+Gabbi 29                      Alert  ___________            linked, sound
+
+Coax                          Impulsive ___________         Guardsuit
+Detect                                                         ballistic armor, cam,
+Fight                         Practiced ___________
+Hack                                                        condition monitor,
+Move                          _________ ___________         display, exoskeleton,
+Operate                                                     guesture input, kinetic
+Prowl                         _________ ___________         armor, linked, mic, sonar
+Shoot                                                       imaging, sound, strong,
+Treat     Objects: flight suit, gazer trans-                thermal imaging
+
+          port                                              Rig Control Suit
+                                                               cerebral input, display,
+Henchmen                      Ryan 38
+                              Coax                          exoskeleton, gesture input,
+Ryan 27                       Detect                        life support, linked, sound
+Coax                          Fight
+Detect                        Hack                          Medkit
+Fight                         Move                             bandages, painkillers,
+Hack                          Operate
+Move                          Prowl                         stims
+Operate                       Shoot
+Prowl                         Treat                         Vestments
+Shoot                                                          display, embroidered,
+Treat                              Protective
+                              _________________             symbolic
+    Patient
+_________________             Objs: torres' arm, guardsuit  Gazer transport
+                                                               armor, cam, hover,
+Objs: torres' arm, guardsuit
+                                                            huge, linked, mic, pod,
+Ryan 41                       Malcolm 35                    pulse laser, rotorfans,
+Coax                          Coax                          thermal imaging, thrusters
+Detect                        Detect
+Fight                         Fight                         Recke rig
+Hack                          Hack                             armor, armor, articulate
+Move                          Move
+Operate                       Operate                       arms, burst cannon, cam,
+Prowl                         Prowl                         flame thrower, heavy,
+Shoot                         Shoot                         infrared, linked, mic,
+Treat                         Treat                         shields, shovel, sonar
+                                                            imaging, stabilizors,
+    Violent                        Intense                  thermal imaging
+_________________             _________________
+
+Objs: torres' arm, guardsuit  Objs: guardsuit, vestments,
+                              medkit
+
+                                     THE CHOSEN             15
+
+
+                     Threat: Seraphim
+
+Heavies        Ace    ___________             Object Pool
+
+Amelia 6       Determined ___________         Flight Suit
+Coax                                             display, emergency
+Detect         Tough  ___________
+Fight                                         shute, gesture input,
+Hack           _________ ___________          impact armor, life support,
+Move                                          linked, sound
+Operate        _________ ___________
+Prowl                                         Rig Control Suit
+Shoot     Objects: flight suit, gazer trans-     cerebral input, display,
+Treat
+          port                                exoskeleton, gesture input,
+Nora 11                                       life support, linked, sound
+Coax           Fast   ___________
+Detect                                        Medkit
+Fight          Prepared ___________              bandages, painkillers,
+Hack
+Move           Sneaky ___________             stims
+Operate
+Prowl          _________ ___________          Dancer rig
+Shoot                                            armor, cam, boosters,
+Treat          _________ ___________
+                                              infrared, linked, mic,
+Nora 7    Objects: rig control suit, dancer   ostrich legs, pulse laser,
+Coax                                          sonar imaging, thermal-
+Detect    rig                                 dampeners, thermal
+Fight                                         imaging
+Hack           Aggressive ___________
+Move                                          Gazer transport
+Operate        Impulsive ___________             armor, cam, hover,
+Prowl
+Shoot          Sharp  ___________             huge, linked, mic, pod,
+Treat                                         pulse laser, rotorfans,
+               _________ ___________          sonar imaging, thermal
+Vladi 13                                      imaging, thrusters
+Coax           _________ ___________
+Detect
+Fight     Objects: rig control suit, dancer
+Hack
+Move      rig
+Operate
+Prowl          Focused ___________
+Shoot
+Treat          Quick  ___________
+
+               Trained ___________
+
+               _________ ___________
+
+               _________ ___________
+
+          Objects: rig control suit, medkit,
+
+          dancer rig

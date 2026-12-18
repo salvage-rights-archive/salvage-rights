@@ -1,0 +1,2167 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Collections/Anime%20%26%20Cartoon%20RPGs/3%29%20Common%20Tropes%20%26%20Themes/Mecha%20%26%20Kaiju/Mecha%20RPG/Mecha%20-%20Kaiju.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_mecha_rpg_mecha_kaiju_pdf_20261218.pdf
+TITLE: Mecha - Kaiju.pdf
+
+mecha:
+
+      kaiju
+
+                       by Jacob ross
+
+
+mecha:
+
+Kaiju
+
+                        By Jacob Ross
+
+Heroic                        Written by Jacob Ross
+Journey     Additional material provided by
+Publishing
+                 Wayne Humfleet and Chris Perrin
+                            Cover by Khairul Hisham
+
+            Art by Khairul Hisham and Sara Rude
+                               Edited by Chris Perrin
+
+                             Layout by Eloy Lasanta
+
+
+table of contents
+
+Dedication/Foreword........................4              Concerned Citizen.....................28
+Introduction.......................................5      Politician....................................28
+                                                        NPCs - Humans.............................29
+  What do I need to play Kaiju..........5                 Mr. Yamashida..........................29
+  Conventions Used in This Book.....5                     Kayleigh O'Hare........................29
+Running a Kaiju Game........................7             Sinya Tazaki...............................30
+  Types of Games..............................7           Otis Macmenamin.....................32
+  Sizing the Opposition.....................8             Eliza Broadmoor.......................33
+  A Good Story...................................8        The Prophet...............................35
+  Integrating Players.........................9         Kaiju Guardians.............................36
+  Integrating Kaiju.............................9         Kamizami..................................36
+Making Kaiju.....................................10       Suzumegane.............................36
+  Random Kaiju................................10          Vamaros.....................................37
+  Kaiju Descriptors...........................12          Atanithos..................................39
+  Buildings........................................16   Kaiju Titans...................................40
+  Linking...........................................16  Kaiju Champions............................41
+                                                          Taoitora......................................41
+     How does Linking work?...........16                  Kamak........................................42
+     Linking Compatibility................16              Rendaza....................................43
+     Operating a Mecha in a Link.....16                   The Prophet's Mecha...............43
+     An Example................................17       Special Rules.................................45
+     Extra Sturdiness........................18           Available Damage Types...........45
+     Linking and Character Generation....18               Available Configurations..........45
+Dreams of Ruin.................................19         New Configurations..................45
+  The Early Days..............................20          Buildings....................................45
+  Emergences..................................20          Mayhem....................................46
+  Rebel Networks and Celebrity Kaju..21                 Story Stages..................................47
+  The Harbinger................................21         Stage One: The Gathering........47
+  Models..........................................22      Stage Two: Stormfront............48
+     Experimental XJ-13....................22             Stage Three: Final Clash...........49
+     Lawbot......................................23       The Realm of Chaos and Order..49
+     Construction Mecha.................24                Gamemasters............................51
+     Military Walker MK II................25
+     Rebel.........................................26
+  Archetypes....................................27
+     Plucky Kid..................................27
+     Gearhead...................................27
+     Military Officer..........................27
+     Law Officer................................28
+
+
+Dedication/Foreword
+
+Dedication To Amy, and to our Little One. Thanks for the time that I needed.
+
+Foreword
+
+This book you are reading is a kai- Pacific Rim. Guillermo del Toro's beau-
+
+ju-sized step for Mecha.                    tiful epic masterpiece of giant robots
+
+When I first wrote the core book, I punching alien lizards in the face has
+
+had always hoped that maybe one day pushed the envelope of how cool me-
+
+someone would write a supplement for cha movies can be. My sincerest hope is
+
+it, but I was pretty sure it wasn't going that Hollywood will take notice and we
+
+to happen. It seemed like the wildest can soon expect a flood of giant robot
+
+dream imaginable that my little robot movies, or, at the very least, a sequel to
+
+game would inspire someone else to Robot Jox.
+
+write an entire setting.                    Still, while we're waiting for that day,
+
+Wildest dream come true...check. grab some dice and get ready for some
+
+A big thank you for this book goes non-stop giant space lizard fighting ac-
+
+out to Jacob. When I first envisioned tion.
+
+how I would write a kaiju supplement, Now, go fight!
+
+my ideas were pretty vanilla. I'm not
+
+a huge fan of the genre (I don't have
+
+anything against it, I just never really
+
+got into it), so my ideas were basically a
+
+reimagining of the Godzilla film starring
+
+Matthew Broderick plus giant fighty ro-
+
+bots. (And minus Matthew Broderick.)
+
+Thankfully, Jacob had other ideas
+
+which were far and away much cooler
+
+than mine and his game world is a lot
+
+more fun to play in. So to him, I give
+
+heartfelt thanks. I never want anything
+
+to be mediocre for Mecha and Jacob
+
+saved Kaiju from being just that.
+
+Thanks for this book also go out to
+
+                                   4
+
+
+                                          Introduction
+
+Introduction
+
+From the ocean, a giant lizard attacks
+
+a power station, causing an environ-       Conventions Used
+mental catastrophe.                            in This Book
+
+   A world government trades freedom         For ease of reference, the first time
+for luxury and hides the truth about the  a term is introduced in this book that is
+existence of huge creatures known as      not addressed in the core rule book, it
+kaiju.                                    will be written in bold.
+
+   People all around the world dream         Also, as in Mecha, for clarity in writ-
+that Taoitora is coming, bringing pain    ing, gender will be used to distinguish
+and death to us all.                      players from the Gamemaster (abbre-
+                                          viated GM.) When gender-specific pro-
+   And somewhere, Order and Chaos         nouns are used, he or his refers to the
+continue their eternal struggle.
+
+What do I need to                         players and their characters and she or
+    play Kaiju?                           her or hers always refers to the GM.
+
+                                             These gender distinctions are large-
+
+Kaiju is a supplement for the core Me- ly arbitrary and were chosen because I
+
+cha book. Playing Kaiju requires a copy (a male) identify with the players more
+
+of the core rules, especially the sections than the GM. The choice of pronoun
+
+on character creation, scene structure, should not be construed an attempt on
+
+and how to play. All of the rules from my part to limit one gender or another
+
+the core book are fully compatible with to a given role. Males can be GMs and
+
+this supplement.                          females can be players, but it will be
+
+Some of the rules reference Config- useful in later sections to distinguish
+
+urations presented in Mecha West, Me- between GM and player. In these cases,
+
+cha Combiners or Mecha Mercenaries. having two different sets of pronouns is
+
+If you don't have those books, though, a good way keep everything straight.
+
+don't worry. They are not required, but
+
+some of their special rules do add extra
+
+flavor to Mecha Kaiju.
+
+In addition to copies of this book
+
+and other Mecha books, you will need
+
+a good handful of six-sided dice (ab-
+
+breviated D6s), one or more copies of
+
+a Mecha character sheet (which can be
+
+downloaded from mecharpg.com), a
+
+writing utensil of some sort, and some-
+
+thing to represent Overdrive tokens.
+
+Of course, having a few other people
+
+and some snacks to play never hurts!
+
+                                      5
+
+
+
+
+Running a
+Kaiju Game
+
+   Running a game with kaiju is a little     Once character is a standard Pilot, and
+different than running a standard Me-        the second is a minor kaiju created by
+cha game. Kaiju are huge, overwhelm-         the player who is fighting for the good
+ing creatures that often attack solo.        guys. Then you can alternate between
+Most mecha games involve squads of           human and kaiju battles. This will allow
+relatively evenly matched mecha bat-         the players plenty of entertaining kaiju
+tling it out with all of the maneuvering     action without having to worry about
+and tactics that implies. Kaiju is a little  simple human Mecha eventually becom-
+different. Therefore, you have sever-        ing too powerful.
+al options with your preferred type of
+game and how you size the opposition.           Third, you can always forget the puny
+                                             humans! Let the players play as their
+Types of Games                               own kaiju, working to get stronger and
+                                             finally take on a larger kaiju, like Taioto-
+   As most fans of kaiju movies may          ra and his allies. You'd still use the same
+know, in almost any kaiju film, the kaiju    Link Stats (and only use Pilot stats for
+usually handily defeats any human forc-      out of combat rolls.)
+es. As the players will most likely not
+want that to be the outcome of each of          If you're doing this in Dreams of Ruin,
+their battles, this section will provide a   you can play kaiju growing in power un-
+few ideas for playing Mecha in a manner      til they are the undisputed ruler of the
+consistent with a kaiju film theme.          beasts. An easily-workable story for
+                                             this type of game would be four players
+   First, keep most of the Pilots' com-      acting as a Titan seeking to usurp one
+bat action against other human forces        of the mad Guardians and then to chal-
+because most of the time the Pilots will     lenge Taiotora to defend the planet.
+be fighting opponents on a more-or-
+less even footing. Have the players only        Fourth, let one or a few of the players
+very rarely encounter kaiju. Start them      to play psionic Pilots. These Pilots are
+off against a Titan or two (or the equiv-    not traditional Mecha Pilots, but rather
+alently powered opponent in a custom         characters who have formed a psychic
+setting) and give them a lot of time to      bond with a kaiju and who guide and en-
+power up before introducing larger kai-      courage it in battle. In game terms, this
+ju, such as the Guardians or Champions.      means that the Pilot and the kaiju both
+                                             share an Overdrive pool, and in most
+   Second, if you want, allow the play-      rounds, the Pilot will stay still (or even
+ers to control two different characters.     ride their kaiju), watching the battle
+                                             while the kaiju acts. The Pilot may, once
+                                             per battle, spend a point of Overdrive to
+
+7
+
+
+Running a Kaiju Game                          having to face it when it is stronger and
+                                              very mad.
+add their Intelligence to one of their kai-
+ju's stats for one round. While this may         Also, no matter how strong the kaiju
+seem at first to be very overpowered          foe, don't let it face the players alone
+compared to a regular Pilot and Mecha,        in any game with a Tactical Waypoint.
+remember that the psionic Pilot is stuck      At the very least throw in some mooks
+on the ground, not protected by a Me-         so that the kaiju doesn't get flanked or
+cha. If the Pilot is ever incapacitated or    overwhelmed by superior numbers.
+killed, then its linked creature will go
+berserk, attacking friend and foe alike,       A Good Story
+or it will simply run off, reeling from psy-
+chic shock.                                      While most RPG settings revolve
+                                              around the plot, as should a kaiju-based
+   Fifth, you can always underpower the       SRS, special attention must be given
+kaiju. However, keeping them awe-in-          to the kaiju themselves. Think back to
+spiringly large can be a fun challenge.       the last kaiju movie that you watched.
+                                              What do you remember most about the
+   Sizing the                                 film? Is it the dialogue, the story or the
+   Opposition                                 nuanced human characters? Or rather,
+                                              is the first thought in your mind of an
+   Unlike a lot of mecha games, deter-        enormous reptile breathing fire on his
+mining the strength of the opposite kai-      enemies?
+ju can be tricky. On one hand, kaiju are
+extremely powerful since they are sup-           Historically, great kaiju movies have
+posed to be the iconic enemies in the         striven to be fine films in their own right.
+game. On the other hand, players won't        Movies like Gojira teach lessons about
+want to be soundly defeated by superi-        the folly of hubris and the true weakness
+or foes for many battles.                     of humanity in the face of nature. As a
+                                              GM, you have an obligation to provide a
+   Feel free to start the players off         worthwhile story to your players. Keep
+against weaker foes and build up to the       in mind, though, that the most brilliant
+kaiju. However, once you put a kaiju          of stories will fall flat if it does not offer
+down on the bullseye battlemap, it can        a cast of truly spectacular kaiju. As with
+get killed. If that happens, don't worry      all things in life, balance is needed.
+about it, just file away the kaiju, make
+some changes to the character sheet              A truly compelling story will drive
+and have the kaiju return a few battles       your players to really appreciate your
+later. Only this time it will appear in a     hard work. Everything in kaiju films is
+new and more powerful form. Think             larger than life. Real-world problems
+Mecha-Ghidora or Gigan's chainsaw up-         work best if presented in an overly dra-
+grade from Godzilla vs. Mecha-Ghidora         matic manner. Pollution? Create a mon-
+and Godzilla Final Wars. The players will     ster from garbage! Famine? Use a lo-
+then have both a sense of accomplish-         cust-like kaiju swarm! Poverty? The kaiju
+ment from the achievement of taking           have come to level the infrastructure
+down a great kaiju and the dread of           of the rich and return everything to the
+
+8
+
+
+people! In good kaiju stories, the mon-               Running a Kaiju Game
+sters do not exist simply to smash. They
+are often representative of an issue fac-   Integrating
+ing society.
+                                                 Kaiju
+ Integrating
+     Players                                  Finally, the kaiju themselves must be
+                                           memorable. A truly fantastic monster is
+   In most kaiju films, human charac-      instantly recognizable and stands out
+ters take a secondary role to the ac-      from the rest. Therefore, when intro-
+tion. While this allows greater focus on   ducing the kaiju, describe in detail the
+the monsters, it would make for a poor     exact attributes of a monster. Any kai-
+role-playing experience.                   ju fan can tell Godzilla or King Ghidora
+                                           from their trademark roar or chirps.
+   The good news is that kaiju films do    A shadowed silhouette of the daikaiju
+have some advice for how to make hu-       is also distinct. If possible, draw a pic-
+mans the star. Some of the most mem-       ture of your monsters. Experiment with
+orable human characters in kaiju film-     sound effects to play for your players
+dom are Captain Gordon from Godzilla:      to reinforce the feeling of dread when
+Final Wars, Commander Tachibana from       your behemoth arrives for battle.
+Godzilla, Mothra, King Ghidora: Giant
+Monsters All-Out Attack, and, of course,      Also, despite their bestial appear-
+Doctor Serizawa from Gojira. Each of       ance, most monsters have complex and
+these characters shine because they        individual personalities. Is Mothra in To-
+show the same larger-than-life attributes  kyo? You can bet that she's protecting
+as their rubber-suited counterparts. For   her people from humanity. Does Gigan
+instance, Gordon, Tachibana and Seriza-    have his foe on the ropes? He will almost
+wa display incredible courage and are      certainly gloat about it and taunt his en-
+each willing to put their lives in mortal  emy. Is a child in peril? Gamera will be
+peril to save the Earth. Pilots should be  there! Your own monsters should also
+allowed and encouraged to display bet-     have believable motivations and per-
+ter-than-human feats of strength and       sonalities. If possible consider your own
+courage when appropriate.                  passions or those of your players and
+                                           assign personality traits to monsters
+                                           based on what they value or what they
+                                           fear.
+
+9
+
+
+   Making Kaiju
+
+   As for the rule mechanics behind                    Combat, which is set at 3 for nor-
+creating your own kaiju, follow these                  mal kaiju (for instance, Titans) or
+guidelines.                                            4 for kaiju bosses (for instance,
+                                                       Champions or Guardians.) Kaiju
+   1. All NPC kaiju are their own entity,              Combat replaces Mecha Combat
+        separate from a pilot (see Types               for all kaiju-related rolls.
+        of Games for a possible excep-
+        tion) and thus do not have Linked      Random Kaiju
+        Stats, only one set of stats reflect-
+        ing their capabilities.                   Kaiju come in many forms. If there
+                                               is one that makes particular sense for
+   2. They are all extremely tough and         the story, the GM should use that form.
+        automatically gain an additional       However, sometimes a GM won't have
+        Success on all Defense rolls. This     a clear idea of how the kaiju should look
+        Success does not count towards         or what abilities it might have. In this
+        earning Overdrive or Cutscenes.        case, GMs should feel free to consult
+                                               the following Kaiju creation table.
+   3. Lesser kaiju, known as Titans,
+        receive 24-28 points to distrib-          To use it, choose 1-3 descriptors for a
+        ute to their stats. Greater kaiju,     kaiju and use them to create your own
+        either Champions or Guardians,         giant beast. You can also roll a D66
+        receive 30 points to distribute.       twice to get two descriptors and use
+                                               that as the basis for a kaiju.
+   4. Kaiju have a number of "weap-
+        ons" equal to half their attack
+        rating (rounded up.)
+
+   5. Kaiju have one combat skill, Kaiju
+
+   1        2       3                          4       5       6
+
+1  Tank     Force   Axe                        Spikes  Strong  Climber
+
+2  Flier    Impact  Tail Forcefield                    Tough   Commander
+
+3  Fast     Fire Grapple Armor                         Smart   Howler
+
+4  Jumper Electric Extra                       Snake Regenerating Shark
+
+                    Arms
+
+5 Burrower  Acid    Claws                      EMP     Stable  Ice
+
+6  Long     Angry Large Swimmer Berserker                      Horns
+
+   Limbed
+
+                       10
+
+
+
+
+making kaiju                                   Claws - Big nasty claws rip into their
+                                            targets with the savage ferocity of a
+      Kaiju                                 predator. These claws cause extra dam-
+  Descriptors                               age in melee attacks and could even
+                                            help the Kaiju climb. Possible Configura-
+   Once a set of descriptors has been cho-  tion(s): Ripper, Slayer, Assassin
+sen, GMs can consult the following write
+ups for what those descriptors might           Climber - This creatures moves up
+mean. Each write up contains a story de-    the side of mountains and buildings like
+scription and a list of possible Configu-   it was walking. It can reach to top faster
+ration choices that GMs can use or they     then you can even think. Possible Con-
+should feel free to choose their own.       figuration(s): Bombardier, though with-
+                                            out its damage type restrictions.
+   Armor - Heavily armored with scales
+or plates of chitin, the kaiju can with-       Commander - This creature can co-
+stand a lot of physical damage. Possible    ordinate with other Kaiju to make dev-
+Configuration(s): Stalwart                  astating combined attacks. It doesn't
+                                            need to be smart, it could just be crafty,
+   Axe - the creatures hands or beak        but combine it with smart and watch
+form a powerful axe like weapon ca-         out. Possible Configuration(s): Scanner,
+pable of delivering crushing blows and      Analyzer
+opening up armor. Possible Configura-
+tion(s): Butcher, Brawler, Targeter            Electric - Electricity arcs and takes
+                                            out whatever is in its path shorting out
+   Acid - Acid oozes from the creatures     circuitry and overloading systems. Pos-
+pores or flies from its mouth. This terri-  sible Configuration(s): Assassin, Dis-
+ble organic attack melts armor and de-      truptor, Prowler
+stroys solids. Possible Configuration(s):
+Brawler, Burner                                EMP - An EMP burst is emitted either
+                                            from some form of antenna or the kai-
+   Berserker - The more damage the          ju's roar shuts down sensitive mecha
+kaiju takes, the angrier and the stronger   equipment. Either way, mecha are left
+it gets. One of these creatures can wipe    helpless. Possible Configuration(s): Dis-
+out a couple of mecha on their own, but     ruptor, Jammer
+combine this with Stable and Regener-
+ating and it will be unstoppable. Possi-       Extra Arms - Just what this says. Ex-
+ble Configuration(s): Berserker             tra arms allow a creature to make mul-
+                                            tiple attacks and can be combined with
+   Burrower - This Kaiju's claws can dig    other abilities like grapple, axe, etc. Pos-
+holes quickly, allowing it to traverse      sible Configuration(s): Supercharged,
+enemy positions easily and causing the      Berserker, Alpha Strike
+earth to buckle under their feet. Pos-
+sible Configuration(s): Prowler, Mine
+Layer
+
+12
+
+
+                                              making kaiju
+
+   Fast - Watch out! This Kaiju will move        Horns - Terrible sharp horns protrude
+from one side of the battlefield to the       from this creature's head, allowing it to
+other in a blink of an eye so that it can     make rend attacks or do extra damage
+hit its target and then and run out of the    when charging enemy units. Possible
+way of slower mecha. Possible Configu-        Configuration(s): Brawler, Slayer, Charger
+ration(s): Flanker, Booster
+                                                 Howler - The bellows, roars, and
+   Fire - Flaming death! This is the          growls that come out of this creature
+fire-breathing dragon of fantasy stories.     can shake a pilots nerves and cause ear
+Unarmored infantry have no chance             drums to rupture and bleed and even
+against this creature and its breath sets     cause soft tissues to explode. Possible
+whatever it hits on fire, like napalm. Pos-   Configuration(s): Assassin
+sible Configuration(s): Burner
+                                                 Ice - Cold emanates from this mon-
+   Flier - Wings of any shape from bat to     ster and can cause joints to freeze up
+moth carry allow this creature to easily      and slow of mechanical devices, and
+fly through the air, making it hard to hit    even allows the creature to freeze his
+and giving it more maneuverability. Of        enemies at a distance. Possible Config-
+course, the trade off is that it's easier to  uration(s): Distruptor, Ablative
+damage with a good hit. Possible Con-
+figuration(s): Hot Shot, Flanker                 Impact - Spitting or throwing rocks or
+                                              other solid matter the projectiles, this
+   Force - This Kaiju emits a beam of         Kaiju hits with can crumble armor and
+force like a laser striking unsuspect-        walls easily. Possible Configuration(s):
+ing Mecha from a distance and eating          Boomer, Alpha Strike
+through armor. Possible Configura-
+tion(s): Ripper, Snap Shot                       Jumper - Strong legs carry this mon-
+                                              strosity flying over the heads of ground
+   Forcefield - The monster generates         bound mecha without any effort. Watch
+its own force field, protecting it from       out for death from above attacks as it
+missile and ranged attacks. Possible          slams down upon your cockpit! Possible
+Configuration(s): Defender, ECM, Cov-         Configuration(s): Flanker, Charger
+ered, Hardened, Protected
+                                                 Large - The creature is supersized.
+   Grapple - the creature's limbs are de-     Deadly to smaller mecha. Possible Con-
+signed for grabbing on and crushing an        figuration(s): Stalwart or consider this
+opponent, allowing it to devour its prey      creature to be on Combiner scale
+easily, or crush them like a tin can. Pos-
+sible Configuration(s): Lasso, Disruptor         Long Limbed - Normal Kaiju have to
+                                              close with their enemies to use their me-
+                                              lee attacks, but not this one. He can hit
+                                              from distance, allowing him to attack
+                                              without being countered. Possible Con-
+                                              figuration(s): Brawler, Butcher, Berserker
+
+13
+
+
+
+
+   Regenerating - Damage dealt to this                               making kaiju
+creature heals up over time, allowing it
+to stay in the battle longer or run and         Strong - Muscles bulge on the crea-
+come back another day to try again. Fire     ture and its great strength can tear
+is the enemy of a regenerator. Possible      limbs off of mechas' bodies. The dam-
+Configuration(s): Engineer (but can          age delivered by this creature is enor-
+work on itself)                              mous. Possible Configuration(s): Rip-
+                                             per, Distruptor
+   Shark - The teeth on this creature
+are large and many. It can make a bite          Swimmer - the large fins at the end of
+attack that can take a chunk out of the      the monster's limbs allow it to swim and
+heaviest armored mecha. Possible Con-        breathe in water. It will try and draw its
+figuration(s): Prowler, Ripper               prey into its element and destroy it. Pos-
+                                             sible Configuration(s): Hot Shot, Prowl-
+                                             er, Bombardier
+
+   Smart - This monster is different.           Tail - Whipping around the creature,
+It thinks about its tactics and doesn't      its tail is to be feared because it can
+just blindly rush into battle. It analyzes   cause horrible damage to unsuspecting
+its opponents and looks for weakness-        mecha. Possible Configuration(s): Las-
+es and exploits them. There is nothing       so, Ripper
+scarier than a smart kaiju. Possible Con-
+figuration(s): Analyzer                         Tank - This Kaiju is big and slow. Lum-
+                                             bering across the battlefield, he can ab-
+   Snake - This Kaiju slides across open     sorb a lot of damage before being taken
+terrain fast and is hard to knock off of     down. Possible Configuration(s): Heavy
+it's feet since it doesn't have them. Pos-   Metal, Stonewall, Bulwark
+sible Configuration(s): Prowler, Heavy
+Metal                                           Tough - Like the tank, this Kaiju can
+                                             take a lot of damage. Possible Configu-
+   Spikes - The creature's body is filled    ration(s): Stalwart, Defender
+with spikes, allowing it to parry attacks
+and cause more damage with slamming             Whirlwind - The creature spins like
+attacks. A grappler with spikes is a thing   the Tasmanian devil or buffets you with
+to be feared on the battlefield. Possi-      its wings or strong breath, blowing ob-
+ble Configuration(s): Slayer, Defender,      jects and mecha this way and that mak-
+Hardened                                     ing it hard to stand. Possible Configura-
+                                             tion(s): Jackhammer, Disruptor
+   Stable - This creature can take its hits
+and keep on going even to the point of
+death. Possible Configuration(s): Stal-
+wart
+
+15
+
+
+making kaiju                               more pilots. Once Linked, the pilots will
+                                           be able to read each other's thoughts,
+    Buildings                              feel their fears, see their dreams, and
+                                           know their secrets. Again, it makes no
+   No kaiju game would be complete         difference mechanically, but this type
+without some terrain to smash. That's      of Linking makes for a good story and is
+why it's highly advisable to have build-   fertile ground for role playing.
+ings in your game. Buildings are covered
+briefly in Mecha book and there are         The Mechanics of
+new rules in the Special Rules section of       Linking: Link
+Dreams of Ruin.                                Compatibility
+
+     Linking                                  Before pilots get into their mecha
+                                           and start fighting, they must first de-
+   Given the popularity of a certain re-   termine how many of their Linked Attri-
+cent kaiju movie, Mecha Kaiju would not    butes are Link Compatible. Mechanical-
+be complete without rules for two pilots   ly, being Link Compatible means that all
+operating the same giant war machine.      pilots who operate the same unit Link
+In Kaiju, this is called "Linking."        their Stats the same way in their Link Ar-
+                                           ray. For instance, if all pilots link Agility
+   Linking can take many forms, but it     to Weapons and Intelligence to Technol-
+usually involves not one pilot, but sev-   ogy, those pilots are Link Compatible
+eral operating, communing or forming       for Attack and Engineering. (Depending
+symbiosis with the same mecha unit. It's   on the setting, it might be said they are
+not Combining, in which multiple pilots    50% Link Compatible or have two points
+join multiple mecha together to form a     of Link Compatibility.)
+super robot. With Linking, there is only
+one mecha with multiple pilots.               Two pilots can operate a mecha if they
+                                           have no Link Compatibility at all, but they
+  How Does Linking                         won't be as efficient as two pilots who
+          Work?                            have the exact same Link Array.
+
+   When using Linking in your games,        The Mechanics of
+GMs must decide how Linking works. Is              Linking:
+the mecha just so complex that it needs
+two operators to handle all the levers or  Operating a Mecha
+is there a more spiritual/communal as-           in the Link
+pect to the Link? This really has no me-
+chanical effect on play, but oftentimes       Once two or more pilots are operat-
+how Linking works affects the fiction of   ing a mecha in the Link, the way rolls
+the game.                                  work changes slightly. Instead of one
+                                           pilot rolling for Movement, Attacks,
+   Note to GMs: If you don't have any      Defense, Stability, etc., all pilots roll.
+strong ideas about how to make Linking     All may earn Overdrive if they roll over
+work, consider having the Link be a di-    5 Successes and all rolls can generate
+rect mental connection between two or
+
+16
+
+
+Cutscenes.                                                           making kaiju
+   However, only one result will be used
+                                             and both players roll. This time Day's
+as the final result. If the pilots are Link  player rolls 2 Successes, while Hunnam's
+Compatible for that Linked Stat, the         player rolls 4. Because the two pilots are
+higher number of Successes is used. If       Link Compatible, the Attack is Successful
+the pilots are not Link Compatible for       with 4 Successes.
+that Linked Stat, they must use the low-
+er number of Successes. Even if multiple        Fortunately, the kaiju beast rolls a
+players roll a Cutscene, the lowest roll is  measly 3 Successes for Defense and takes
+used for non-Link Compatible attributes.     a point of damage, however it passes its
+The exception to this rule is rolls during   Stability roll.
+a Cutscene itself. During a Cutscene, the
+highest roll is always used.                    On the Kaiju's turn, it moves back into
+                                             the Tactical Waypoint and Attacks Hika-
+   The good news, though, is that be-        rinotsurugi with a fiery breath weapon
+cause the pilots are synchronized and        for a whopping 7 Successes. That's bad,
+working closely together, they can           but Day and Hunnam are Link Compatible
+spend Overdrive on each other's rolls.       on Defense and both players grab their
+Also, perhaps even better, the lowest        dice.
+Stability roll is always used, no matter
+how Link Compatible the mecha's pilots          In a truly impressive display of dice
+are.                                         rolling that has the GM complaining
+                                             about loaded dice, Hunnam's player rolls
+      An Example                             8 Successes and Day's player rolls a whop-
+                                             ping 11! That's a Successful Defense at 11
+   Lieutenants Day and Hunnam are op-        Successes and two Cutscenes!
+erating the giant kaiju killer Hikarinot-
+surugi. They are Link Compatible for At-        Now for the Cutscenes. Day's player
+tack and Defense, but not Movement or        let's Hunnam go first, who decides to At-
+Engineering. On their turn, they decide      tack the Kaiju. Both players roll 7 Success-
+they are going to close with a giant kaiju   es, which turns out to be enough to hit
+who happens to be sitting on the Tactical    the kaiju and knock it back 5 Movement
+Waypoint.                                    Points. Next, Day decides he is going to
+                                             occupy the Tactical Waypoint, so he uses
+   To move, the players controlling Day      his Cutscene for Movement. Both players
+and Hunnam both roll. Day's player rolls     roll. This time Day's player rolls 2 Suc-
+5 Successes and Hunnam's player rolls 7.     cesses, but Hunnam's rolls 7. Normally,
+Both players collect a point of Overdrive    Hikarinotsurugi would only get to move
+for their Great Success, but Hikarinot-      2 Movement Points, but because this is a
+surugi will only have 5 Movement Points      Cutscene, the higher roll is always used.
+because Day and Hunnam are not Link
+Compatible. Fortunately, it's more than         Hikarinotsurugi uses a few of its 7
+enough to close to melee range and they      Movement Points to move into the Tacti-
+decide to use Sword of Light, a (Melee/0)    cal Waypoint and will win at the start of
+attack to hack the kaiju to bits. Both pi-   its next turn.
+lots are Link Compatible for Attack rolls
+                                                Note that had Day and Hunnam not
+                                             Successfully Defended, both players
+                                             would have rolled Stability and taken the
+                                             higher roll.
+
+17
+
+
+making kaiju                                      Linking and
+                                                   Character
+ The Mechanics of                                  Generation
+   Linking: Extra
+      Sturdiness                                Lastly, players may wonder about
+      (Optional)                             how to generate their characters if they
+                                             are sharing a mecha. Fundamentally,
+   As an added, optional rule, some GMs      there is no difference between gen-
+may want mecha operated by Linked pi-        erating a shared mecha or a personal
+lots to be a little sturdier than normal     mecha. Traits are still selected based on
+units. If so, a unit operated by Linked pi-  the unit's Configurations, Stat Optimiza-
+lots may ignore their first point of dam-    tions are spent the same way, etc.
+age in any battle. That damage requires
+no Stability Roll and does not check off
+a box on the Stability Track.
+
+18
+
+
+Dreams
+   of
+
+ Ruin
+
+           19
+
+
+Dreams of Ruin                                to blame the damage on faulty construc-
+                                              tion and to take legal measures to prevent
+   The Early                                  the few civilian witnesses to the incident
+       Days                                   from talking.
+
+   The political and social landscape of         Four months after the Kamizami in-
+Earth in the year 2113 is vastly different    cident, CDE was purchased by a private
+from 2013. Mankind is unified under a sin-    investor who began plans to bring a new
+gle World Government, crime has been          reactor online in a more isolated area. The
+largely eliminated due to the tireless ef-    investor, a man only known as Yamashida,
+forts of the Ministry of Domestic Peace,      made good on his promise to ensure the
+poverty has seen its end, and one nev-        safety of Japan while still providing for the
+er knows from day to day whether their        nation's energy needs.
+house will be leveled by a giant monster.
+                                                Emergences
+   The current situation finds its roots in
+the city of Tokyo, in the year 2076. During      Yamashida soon began investing out-
+the summer of that year, mega-corpora-        side of Japan. His advances in agriculture
+tion Chiba Development Enterprise acti-       wiped out famine in the third world, new
+vated their newly-built clean fusion reac-    forms of transport reduced pollution, and
+tor. The new technology provided safe,        the introduction of the Mecha revolution-
+environmentally friendly and cheap pow-       ized industry and law enforcement.
+er for their entire prefecture and great
+profits for CDE. Unfortunately, only three       Acting with industrialists from all corners
+days after coming on line, disaster struck.   of the globe, Yamashida and his associates
+                                              helped introduce and were instrumental in
+   An unknown creature rose from the          passing, the United World Government Act
+water of Tokyo Bay onto the shore. Stand-     at the United Nations. In the summer of
+ing 100 meters tall, it was a completely      2088 every country on Earth formally sub-
+unknown animal. Resembling a shark in         mitted to a unifying alliance. Headed by a
+vague respects, the beast made a beeline      president elected from one of the member
+for the reactor. As the creature's appear-    states, the UWG eliminated warfare and
+ance was totally unexpected, Tokyo was        large-scale organized crime. It also institut-
+unprepared for the assault and it was able    ed a system where the common citizen had
+to reach the reactor before the Japan         access to enough food, water, medicine
+Ground Self-Defense Force was activat-        and entertainment programming at the ex-
+ed. While the JGSDF did eventually arrive,    pense of personal liberties.
+they were not able to save the reactor,
+and the monster retreated.                       Still, what should have been heralded
+                                              as a golden age was clouded by a growing
+   The damage to Tokyo was severe.            unease. While Japan had not heard from
+While the destruction of the reactor did      Kamizami in twelve years, reports from
+not result in a city-leveling explosion, the  around the world indicated that other
+resulting radiation leaks meant that a        kaiju had emerged, attacking high-pop-
+quarter of the city had to be evacuated,      ulation centers and leaving devastation
+contained and demolished. A full-scale        behind. This would have been bad enough
+manhunt was launched, but there was no        on its own, but just as worrying as the at-
+sign of the beast, dubbed Kamizami by         tacks was the official response.
+the JGSDF. The government acted swiftly
+
+20
+
+
+   In the years leading up to the forma-                            Dreams of Ruin
+tion of the UWG, no national government
+had ever publicly acknowledged a kaiju at-     changing information despite MoI inter-
+tack, and all major media outlets remained     net crackdowns. Running their own net-
+silent despite their sensational nature.       works, these idealistic rogues hack MoI
+Before the development of the UWG, ci-         servers, find classified information and
+vilians only knowledge of kaiju was what       make it available to the public.
+they could glean from social media sites
+and low-quality viral video.                      While the MDP and the rest of the
+                                               UWG work to keep humans safe from
+   This was made worse in 2096. Follow-        kaiju, their ultra-strict methods and reg-
+ing his election, Ronaldo Rodrigues of         ulation have caused many to actually
+Brazil quickly established the Ministry of     root for the kaiju they see in pirated vid-
+Information (MoI), which initiated sweep-      eo files. In fact, the four kaiju who most
+ing security measures greatly restricting      frequently attack (and then attack only
+the online freedoms that most civilians        military targets) have shown themselves
+had enjoyed in previous years.                 to be far more powerful than other kai-
+                                               ju and have been dubbed the Guardians.
+   As kaiju attacks increased in frequen-      These four lizards have become celebri-
+cy, the Ministry of Domestic Peace intro-      ties far more popular than any politician.
+duced their new Mecha models designed
+to combat any threat from the feared be-       The Harbinger
+hemoths. The valiant men and women of
+the MDP daily pilot their Mecha to protect        While the actions of a scattered few
+important urban areas from the kaiju, and      governmental resisters and likable kaiju
+have succeeded in minimizing the worst         have given hope to many that freer days
+of the attacks.                                are coming, one ominous portent hangs
+                                               over the population. Ever since the winter
+   Elsewhere, civilians have to make due       of last year, 2112, billions of people have re-
+by surreptitiously converting industrial       ported having the exact same nightmares.
+and farm Mecha into fighting suits, scav-      It starts with visions of an enormous, ma-
+enging parts from whatever they can find       levolent entity whose form is only hinted
+to defend their meager properties and the      at through flashes of light in the shadows.
+lives of their families. Driven by the purest  Screams and a horrific, dissonant mu-
+form of desperation, many of these home-       sic score the vision while a hooded man,
+grown Mecha Pilots have succeeded in           whom every dreamer describes as "The
+killing scores of lesser kaiju that have be-   Prophet," casts his gaze upon the dream-
+come prevalent in recent decades.              er and says only, "Taiotora is coming."
+
+ Rebel Networks                                   What this dream means and why it
+                                               is plaguing mankind are questions that
+         and                                   nobody seems able to answer. Still, ev-
+                                               eryone is certain. Every night the far-off
+ Celebrity Kaiju                               nightmare form of Taiotora grows just a
+                                               little larger.
+   Just as ordinary citizens have turned
+to Mecha to protect themselves, others            It is this world that a group of brave
+have developed methods of freely ex-           Mecha Pilots must fight to save.
+
+21
+
+
+Dreams of Ruin: Models
+
+   Model: Experimental XJ-13
+
+   This model was developed specifically by Yamashida to level cities and instal-
+lations before the kaiju can reach them and become Enraged. It is presented to
+the public, however, as a search-and-rescue Mecha whose capabilities are used to
+swiftly search through rubble for survivors of attacks.
+Weapons: 2
+Armor: 2
+Technology: 3
+Speed: 1
+Stat Optimization Points: 3
+Weapons:
+Power Lance (0/Energy)
+Seeker Missile (2/Missile)
+Configurations:
+Charger
+Destructor
+
+                22
+
+
+                                                        Dreams of Ruin: Models
+
+            Model: Lawbot
+
+   The standard law enforcement Mecha. It is used as often to round up dissidents
+opposing the United World Government as it is to prevent real crimes. Ironically,
+it is also frequently stolen and used by resistance movements in their sabotage
+efforts.
+Weapons: 2
+Armor: 3
+Technology: 1
+Speed: 2
+Stat Optimization Points: 3
+Weapons:
+Net (1/Melee)
+Nightstick (0/Impact)
+Configurations:
+Disruptor
+Bulwark
+
+                23
+
+
+Dreams of Ruin: Models
+
+  Model: Construction Mecha
+
+   The most common Mecha used by the resistance because it is the easiest to
+acquire. It also seldom raises suspicion from the Ministry of Justice when seen
+walking the streets. The only problem is the base model's lack of ranged weapons
+forces it to go toe-to-toe with kaiju.
+Weapons: 2
+Armor: 2
+Technology: 2
+Speed: 2
+Stat Optimization Points: 3
+Weapons:
+Chain Saw (0/Energy)
+Claw (0/Melee)
+Configurations:
+Ripper
+Heavy Metal
+
+                24
+
+
+                                                        Dreams of Ruin: Models
+
+ Model: Military Walker MK II
+
+   Made for one mission, seek and destroy, this powerful model is capable of stand-
+ing against weaker Titans with little modification. Despite its firepower, the Military
+Walker Mk II is usually seen acting as an artillery unit and hanging back due to its
+slow speed and high range. The only resistance fighters to use this model are usu-
+ally military deserters.
+Weapons: 3
+Armor: 3
+Technology: 1
+Speed: 1
+Stat Optimization
+Points: 3
+Weapons:
+AR-45 Assault
+Rifle (3/Impact)
+Flamethrower
+(2/Energy)
+MK-Bar(0/Melee)
+Configurations:
+Berserker
+Slayer
+
+                25
+
+
+Dreams of Ruin: Models
+
+             Model: Rebel
+
+   A cobbled-together Mecha developed by the resistance. Able to take a beating
+and dish damage from a distance, the Rebel is equipped with external speakers
+which blare resistance propaganda to all innocent bystanders, warning them of the
+UWG's malicious intent.
+Weapons: 1
+Armor: 3
+Technology: 3
+Speed: 1
+Stat Optimizations Points: 3
+Weapons:
+The Voice of Truth
+(3/Sonic)
+Configurations:
+Supercharged
+Flanker
+
+                26
+
+
+                   Archetypes
+
+   Characters in Dream of Ruins are usu-       one with whom the others all try to make
+ally on the fringe. Hunted by their gov-       friends.
+ernment because they spread the word of
+kaiju or for other crimes, they find them-     Strength: 1
+selves thrown into battle against the Ti-      Agility: 1
+tans and Gaurdians.                            Intelligence: 4
+                                               Will: 2
+Plucky Kid                                     Stat Optimization Points: 3
+
+   "Not all of the kaiju are bad; one of them  Skills:
+is even my friend!"                            Mecha Combat 2
+                                               Personal Combat 1
+   The world may yet be saved by annoy-        Social 1
+ingly-optimistic children. They are usually    Field Ops 2
+na�ve and loud-mouthed, but provides a         Repair 3
+surprising amount of insight into kaiju be-    Medic 1
+havior. Some have even persuaded a kai-        Skill Points 3
+ju to cease its attacks with their innocent
+pleas.
+
+Strength: 1                                    Traits: Nerdy, Curious, Inquisitive, Fan-
+Agility: 3                                     boy/girl, Smelly, Anti-Social, Pedantic
+
+Intelligence: 2                                Military Officer
+Will: 2
+
+Stat Optimization Points: 3                    "My government betrayed me. I will not
+
+                                               rest until I have my revenge."
+
+Skills:                                        Experienced deserters from the mil-
+
+Mecha Combat 2                                 itary make the best soldiers. Of course
+
+Personal Combat 2                              each new deserter is initially viewed with
+
+Social 2                                       suspicion until she proves herself to be
+
+Field Ops 2                                    dedicated to the cause and not a secret
+
+Repair 1                                       infiltrator.
+
+Medic 1
+
+Skill Points 3                                 Strength: 3
+
+                                               Agility: 2
+
+Traits: Curious, Annoying, Plucky, Inexpe- Intelligence: 1
+
+rienced, Worldly, Conniving, Kindhearted Will: 2
+
+                                               Stat Optimization Points: 3
+
+Gearhead                                       Skills:
+                                               Mecha Combat 2
+   "Quit breakin' my work, will ya?"           Personal Combat 2
+   Kaiju are tough, and fighting them          Social 1
+causes a lot of damage to a Mecha. This        Field Ops 2
+makes the Gearhead among the most use-
+ful members of a resistance cell and the
+
+                             27
+
+
+Dreams of Ruin: Archtypes                      desperation, and even the most ordinary
+                                               person is capable of anything. In the wake
+Repair 2                                       of the kaiju incursions, more and more cit-
+Medic 1                                        izens have taken up arms to protect their
+Skill Points 3                                 homes. Although not trained for war, their
+                                               diverse background gives them access to
+Traits: Gruff, Militaristic, Confident, Stra-  a wide array of skills.
+tegic, Gung Ho, Tough, Aggressive
+                                               Strength: 2
+Law Officer                                    Agility: 2
+                                               Intelligence: 2
+   "To serve those in my precinct and pro-     Will: 2
+tect them from the lumbering kaiju!"           Stat Optimization Points: 3
+
+   Similar to the Military Officer, the Law    Skills:
+Officer often finds himself in conflict with   Mecha Combat 2
+kaiju. For her, it is a personal thing. The    Personal Combat 2
+monster has invaded her home territo-          Social 2
+ry, has destroyed the landmarks that she       Field Ops 1
+holds dear and has menaced her charges.        Repair 1
+Sadly, Law Officers who diligently investi-    Medic 2
+gate kaiju attacks usually find themselves     Skill Points 3
+running afoul of the Ministry of Justice and
+wind up on the run.                            Traits: Concerned, Curious, Troublemaker,
+                                               Pacifist, Passionate, Afraid, Determined
+Strength: 1
+Agility: 3                                     Politician
+Intelligence: 2
+Will: 2                                           "Read my lips, NO NEW KAIJU!"
+Stat Optimization Points: 3                       Stereotyped as a sleazy, spineless
+                                               gladhander, the average politician has no
+Skills:                                        desire to do anything more than make
+Mecha Combat 2                                 speeches and line his pockets. Some,
+Personal Combat 1                              however, are motivated by their ideals
+Social 1                                       and want to mobilize against the kaiju
+Field Ops 3                                    menace. Others, however, do it for show,
+Repair 2                                       hoping that the image of them in combat
+Medic 1                                        gear will further their political careers.
+Skill Points 3
+                                               Strength: 2
+Traits: Straight-laced, Dutiful, Protective,   Agility: 1
+Hardworking, Committed, Blunt, Hard            Intelligence: 1
+Case                                           Will: 4
+                                               Stat Optimization Points: 3
+Concerned Citizen
+
+   "If nobody else is going to save my
+home, it falls on me to do so!"
+
+   Just your average, everyday citizen.
+However, push someone to the brink of
+
+28
+
+
+Skills:                                                   Dreams of Ruin: NPCs
+Mecha Combat 2
+Personal Combat 2                             Medic 1
+Social 3                                      Skill Points 3
+Field Ops 1
+Repair 1                                      Traits: Liar, Smooth Talker, White Knight,
+                                              Blowhard, Cheesy, Trustworthy, Untrust-
+                                              worthy
+
+NPCs - Humans
+
+Mr. Yamashida-                                Defense: 6
+Visionary of History                          Engineering: 5
+                                              Movement: 3
+   In his late seventies, Junichiro Yamashi-
+da possesses the appearance, wit, energy      Skills (Yamashida is an ace):
+and physique of a much younger man. He        Mecha Combat: 3
+attributes all of this to his hard work; he   Personal Combat: 3
+has devoted his life to the single cause of
+elevating humanity above squalor, pover-      Mecha of choice: Experimental XJ-13
+ty, disease and war.
+                                              Weapons:
+   Yamashida quietly made his billions and    Power Lance (0/Energy)
+then burst onto the public scene when he      Seeker Missile (2/Missile)
+began to provide affordable clean energy      Laser Rifle (3/Energy)
+to the world. Yamashida's altruism direct-    Machine Gun (1/Impact)
+ly led to the founding of the United World
+Government and the driven philanthropist      Configurations:
+has had a central role in its administration  Charger
+from day one.                                 Destructor
+
+Strength: 2                                   Kayleigh O'Hare-
+Agility: 2                                    Optimistic Idealist
+Intelligence: 3
+Will: 4                                          A bright-eyed young girl from Port-
+                                              land, Kayleigh has lived her entire life in
+Weapons: 4                                    the beautiful forests of the Pacific North-
+Armor: 3                                      west. A psionically gifted youth, Kayleigh
+Technology: 3                                 has always felt attuned to the beautiful
+Speed: 1                                      wilds. Hiking one day, she happened upon
+                                              the waking form of Vamaros. Kayleigh
+Links:                                        reached out with her mind to bond with
+Attack-> Will                                 the noble beast, and since that day she
+Defense-> Intelligence                        and Vamaros have shared a connection.
+Engineering-> Agility
+Movement-> Strength                              Kayleigh realizes that not all of the at-
+                                              tacks blamed on Vamaros were his doing.
+Linked Stats:                                 While the kaiju has certainly destroyed his
+Attack: 8                                     share of human development, the vast
+
+                        29
+
+
+Dreams of Ruin: NPCs                       Shinya Tazaki-
+                                           Bitter Warrior
+majority of the reports on his activities
+are false. After trying to tell the media     Shinya is a grizzled, unhappy man. He
+the truth through legitimate channels,     was serving as a lowly lieutenant that
+Kayleigh finally joined the resistance to  fateful day when Kamizami first attacked
+clear her friend's name once and for all.  Tokyo. Shinya's unit provided the first
+                                           response to the attack and valiantly pro-
+Strength: 2                                vided the aid needed to ensure that the
+Agility: 4                                 devastation did not spread to catastroph-
+Intelligence: 2                            ic levels.
+Will: 3
+                                              Unfortunately, Shinya's girlfriend, Ma-
+Weapons: 3                                 yumi, was a causality of the attack. Short-
+Armor: 4                                   ly after the fighting, she died an agonizing
+Technology: 3                              death from radiation poisoning. Shinya
+Speed: 1                                   vowed that he would one day cause Kam-
+                                           izami to suffer tenfold what Mayumi had
+Links:                                     suffered.
+Attack-> Will
+Defense-> Agility                             Shinya became a high-ranking mem-
+Engineering-> Intelligence                 ber of the Ministry for Domestic Peace.
+Movement-> Strength                        For years he coordinated efforts against
+                                           the kaiju until he realized that the United
+Linked Stats:                              World Government seemingly had little in-
+Attack: 6                                  terest in killing the monsters. Shinya left
+Defense: 8                                 the MDP and began a resistance cell using
+Engineering: 5                             stolen MDP equipment and Mecha. He
+Movement: 3                                fights continually in Mayumi's name, hop-
+                                           ing to one day join her after finally aveng-
+Skills (Kayleigh is an ace):               ing her tragic death.
+Mecha Combat: 3
+Personal Combat: 2                         Strength: 4
+                                           Agility: 4
+Mecha of Choice: Experimental XJ-13        Intelligence: 1
+                                           Will: 2
+Weapons:
+Power Lance (0/Energy)                     Weapons: 4
+Seeker Missile (2/Missile)                 Armor: 4
+Logger Saw (0/Melee)                       Technology: 1
+                                           Speed: 2
+Configurations:
+Charger                                    Links:
+Destructor                                 Attack-> Strength
+                                           Defense-> Agility
+                                           Engineering-> Intelligence
+                                           Movement-> Will
+
+30
+
+
+
+
+Dreams of Ruin: NPCs                          Strength: 4
+                                              Agility: 2
+Linked Stats:                                 Intelligence: 2
+Attack: 8                                     Will: 3
+Defense: 8
+Engineering: 2                                Weapons: 2
+Movement: 4                                   Armor: 4
+                                              Technology: 2
+Skills (Shinya is an ace):                    Speed: 3
+Mecha Combat: 3
+Personal Combat: 3
+
+Mecha of choice: Military Walker Mk II        Links:
+                                              Attack-> Will
+Weapons:                                      Defense-> Strength
+AR-45 Assault Rifle (3/Impact)                Engineering-> Intelligence
+Flamethrower (2/Energy)                       Movement-> Agility
+MK-Bar(0/Melee)
+Ribbon (1/Impact)                             Linked Stats:
+                                              Attack: 4
+Configurations:                               Defense: 8
+Berserker                                     Engineering: 4
+Slayer                                        Movement: 5
+
+Otis MacMenamin-                              Skills (Otis is an ace):
+Simple Man                                    Mecha Combat: 3
+                                              Personal Combat: 3
+   Otis is a simple man with a simple pur-
+pose. Born into a long line of farmers, Otis  Mecha of choice: Construction Mecha
+would have been content to spend his life
+at the plow. However, because of the cha-     Weapons:
+os of constant kaiju attacks, that life has   Chain Saw (0/Energy)
+been denied him and Otis finds himself        Claw (0/Melee)
+fighting to protect his community.
+                                              Configurations:
+   When the various Ministries of the         Ripper
+UWG failed to protect his farmland from       Heavy Metal
+the pollution caused by the fighting be-
+tween kaiju and human forces, Otis co-        Claire Cocteau-
+vertly upgraded his farming Mecha. What       Cop on the Run
+once worked the earth to feed the popula-
+tion became a tool instead for its defense.      Clare Cocteau is an intimidating pres-
+                                              ence. At nearly seven feet tall, she towers
+   Otis is a large, kindly man who never-     over nearly everyone, a fact that she used
+theless has gained a reputation as a ruth-    to good effect as a police officer. She was
+less Titan hunter. He takes any refugees      fiercely devoted to the Ministry of Justice
+into his farmhouse who come his way and       and its mission, until she found herself on
+he is proud to say that nobody under his      the run as a fugitive.
+protection has ever fallen to the abomina-
+ble kaiju that plague his territory.
+
+                                        32
+
+
+   Set up by a spiteful gang in retaliation for               Dreams of Ruin: NPCs
+arresting their leader, Clare was forced to
+run from the law. Her friends on the force       Weapons:
+provided no help, as she soon discovered         Net (1/Melee)
+that she was one of the few non-corrupt of-      Nightstick (0/Impact)
+ficers within the Ministry.
+                                                 Configurations:
+   Claire fled her home city of Paris by         Disruptor
+night, taking her patrol Mecha after dis-        Bulwark
+abling its tracking system. Right now, all
+that she wants is to be able to stop run-        Eliza Broadmoor-
+ning. In order to pay for food and repairs,      Unlikely Pilot
+though, Claire freelances for various re-
+sistance cells. While she never goes with-          A socialite from the Belgravia neighbor-
+out, Claire longs for the day when she can       hood of London, Eliza Broadmoor never
+somehow clear her name and return to             thought that she would one day become
+the City of Light.                               a Mecha Pilot. Chiefly concerned with
+                                                 parties and charitable work, Eliza found
+Strength: 2                                      herself in the middle of a fierce melee be-
+Agility: 3                                       tween a local resistance Pilot and a Titan.
+Intelligence: 4
+Will: 2                                             When the Titan knocked down its op-
+                                                 ponent, the young heiress felt compelled
+Weapons: 2                                       to act. She quickly leapt into the cockpit to
+Armor: 3                                         aid the injured Pilot. Acting on the Pilot's
+Technology: 1                                    instruction, Eliza successfully, if clumsily,
+Speed: 3                                         managed to get the Mecha back to the lo-
+                                                 cal resistance headquarters. The Pilot was
+Links:                                           the cell leader, and in appreciation of her
+Attack-> Agility                                 efforts, made Eliza an honorary cell mem-
+Defense-> Intelligence                           ber.
+Engineering-> Strength
+Movement-> Will                                     Eliza is far from the ditzy blonde that
+                                                 she appears to be. She is a woman of ac-
+Linked Stats:                                    tion. She has funneled massive portions of
+Attack: 5                                        her fortune to better outfit her cell, and
+Defense: 7                                       she pilots her own Mecha on various mis-
+Engineering: 3                                   sions.
+Movement: 5
+                                                 Strength: 2
+Skills (Claire is an ace):                       Agility: 1
+Mecha Combat: 3                                  Intelligence: 4
+Personal Combat: 4                               Will: 4
+
+Mecha of choice: Law Bot                         Weapons: 2
+                                                 Armor: 4
+                                                 Technology: 4
+                                                 Speed: 1
+
+33
+
+
+
+
+Links:                                                       Dreams of Ruin: NPCs
+Attack-> Intelligence
+Defense-> Will                                     No one has seen his face, as the Proph-
+Engineering-> Strength                          et is always shrouded in a dark black cloak.
+Movement-> Agility                              His deep, echoing voice is the stuff of night-
+                                                mares. If he is not stopped, his mad ambi-
+Linked Stats:                                   tion will lead to the greatest era of suffer-
+Attack: 6                                       ing in the history of human civilization.
+Defense: 8
+Engineering: 6                                  Strength: 3
+Movement: 2                                     Agility: 2
+                                                Intelligence: 4
+                                                Will: 4
+
+Skills (Eliza is an ace):                       Weapons: 5
+Mecha Combat: 4                                 Armor: 5
+Personal Combat: 2                              Technology: 4
+                                                Speed: 3
+Mecha of choice: Rebel
+                                                Links:
+Weapons:                                        Attack-> Will
+The Voice of Truth (3/Sonic)                    Defense-> Agility
+Dueling Pistol (1/Impact)                       Engineering-> Intelligence
+                                                Movement-> Strength
+Configurations:
+Supercharged                                    Linked Stats:
+Flanker                                         Attack: 9
+                                                Defense: 6
+The Prophet-                                    Engineering: 8
+Herald of Taiotora                              Movement: 6
+
+   The Prophet is the most notorious man        Skills:
+on Earth. Thought at first to be a mass de-     Mecha Combat: 3
+lusion inspired by some strange environ-        Personal Combat: 4
+mental effect, his existence was proven
+when footage of him piloting a wicked           Mecha of choice: The Prophet's Mecha
+Mecha was leaked.
+                                                Weapons:
+   The Prophet is a menace to the entire        Scythe-whip (1/Melee)
+planetary population. By means of pow-          Scythe-whip (2/Melee)
+er granted to him by Taiotora, he coordi-       Cape Strike (0/Energy)
+nates the actions of Kamak and Rendaza          Dead Silence (0/Sonic)
+to simultaneously weaken Earth's ecolo-         Vile Darkness (4/Energy)
+gy, attack the Guardians and gather the
+power needed to open a portal to the            Configurations:
+realm of Chaos and Order. This same pow-        Charger
+er heightens his physical abilities, and he is  Destructor
+a match for any other human in both sin-
+gle combat and Mecha piloting.
+
+                        35
+
+
+Dreams of Ruin: Guardians
+
+      Kaiju Guardians
+
+   These are the four great kaiju who have reached celebrity status amongst the people.
+
+Kamizami                                      Stats:
+                                              Attack: 8
+   The first and greatest of the kaiju to     Defense: 9
+appear, Kamizami is a slumbering levia-       Engineering: 5
+than brought from the depths of the sea       Movement: 8
+to wreak vengeance on those who dis-
+
+turb his habitat. Like all Guardians he is a  Skills:
+sentient being, capable of making canny       Kaiju Combat: 4
+
+strategic choices in combat.
+
+Kamizami stands a towering 100 me- Weapons:
+
+ters tall at the crest of his head, while Roar (4/Sonic)
+
+his dorsal fin rises somewhat higher. Eye Burst (1/Energy)
+
+The kaiju looks like a bipedal shark. His Dorsal Strike (0/Melee)
+
+aspect is always intimidating, whether it Claw (0/Melee)
+
+is the sight of thousands of liters of wa-    Configurations:
+ter cascading from his silver scales as he    Heavy Metal
+rises from the depths or the sound of his     Assassin
+terrible roar as he smashes skyscrapers
+
+with his fists.
+
+  In combat, Kamizami relies mostly on Suzumegane
+
+melee attacks to devastate man-made The swiftest, most graceful kaiju
+
+structures and the occasional burst of to appear, Suzumegane is by far the
+
+superheated electrical plasma from his most beautiful, as well. A deceptively
+
+eyes. His moves are vaguely reminiscent fragile-looking creature, Suzumegane
+
+of karate and he never adopts a passive leaves every combat with an opponent
+
+role in combat.                               who will never again underestimate her.
+
+Out of the four Guardian kaiju, Ka- Suzumegane, or "Suzi", as she is
+
+mizami holds humanity in the lowest known by admirers, is 115 meters long,
+
+regard. He seldom, if ever, acts to pre- with most of this length being a forked
+
+serve human life. While some of his ac- tail resembling that of a scissor-tail kite.
+
+tions have led to benefits for human- Her wing span is equal to her length, but
+
+kind, this is due to the fact that it serves her torso is relatively small, only about
+
+Kamizami's agenda, rather than a fond- the size of Kamizami's head. Her most
+
+ness for humans. He prefers to swim the striking feature is the millions of tiny
+
+waters of the Pacific and Indian Oceans prismatic crystals that cover her wings
+
+and considers everything from Hawaii and tails. The crystals sing in the gusts
+
+west to India and from China south to and jets of wind where Suzi flies and
+
+Australia to be his own territory. Within cause hope in the hearts of her admir-
+
+this area, his name is always whispered ers and dread in her enemies. A brilliant
+
+in fearful tones.                             rainbow streaks across her moving form
+
+                                              and trails behind her as she flies.
+
+                              36
+
+
+   Suzi's less-than-formidable frame              Dreams of Ruin: Guardians
+makes her a poor melee combatant, at
+least as far as kaiju go. She is, however,   Vamaros
+not a pushover. Her forked tail gives her
+incredible agility while flying, allowing       A stalwart and implacable beast, Va-
+her to dodge many attacks. She is ca-        maros is a behemoth, towering over
+pable of causing great damage with her       most other kaiju. Gentle to his allies
+falcon-like screech that is augmented by     and those whom he chooses to protect,
+her crystalline scales. Because of this,     Vamaros is nevertheless a terrible foe.
+Suzi prefers to snipe from a distance,       He does not leave an enemy alive if he
+but will dive-bomb enemies who enrage        can help it, and will surely die one day
+her.                                         in combat, fangs bared as he attacks his
+                                             rival with the last of his strength.
+   Suzi does not share Kamizami's ha-
+tred of humanity, but she has little tol-       Vamaros is 150 meters tall and is the
+erance for human meddling in the nat-        most human-looking of the Guardians.
+ural world. Suzi lives mostly in Russia,     He looks like a hybrid of a wolf and a go-
+but she has been known to fly as far as      rilla, which has led many to believe he
+Spain in her travels. She will generally     was the original inspiration for the Sas-
+leave human settlements alone, but will      quatch myth. While he looks ungainly
+attack any intrusion into undeveloped        and slow with his long limbs and coating
+territory, such as logging operations in     of moss and lichen that grow on his fur
+virgin forest areas. She will also violent-  during his long hibernations, Vamaros
+ly attack any other kaiju who invades as     is very agile and a skilled melee fight-
+well.                                        er. While able to utilize a cold-breath
+                                             attack, Vamaros seldom does so, as he
+Stats:                                       prefers pummeling an opponent with
+Attack: 8                                    his bare hands or the trunk of a massive
+Defense: 10                                  tree.
+Engineering: 4
+Movement: 8                                     Vamaros seems to like some humans.
+                                             He seems to instinctively know when
+Skills:                                      children, the elderly or the infirm are in
+Kaiju Combat: 4                              danger and even while stomping a city
+                                             flat when fighting another kaiju, Vama-
+Weapons:                                     ros will never destroy a school or a hos-
+Tail (2/Impact)                              pital. He will attack any military facility
+Screech (3/Sonic)                            or fighting force, though. He prefers to
+Flying Assault (0/Melee)                     spend the summer months in his home
+Crystal Blur (1/Energy)                      at the base of Mount Hood in North
+                                             America and the winter months at
+Configurations:                              Chichen Itza in South America.
+Flanker
+Hot Shot                                     Stats:
+                                             Attack: 10
+                                             Defense: 6
+                                             Engineering: 7
+                                             Movement: 7
+
+37
+
+
+
+
+Skills:                                           Dreams of Ruin: Guardians
+Kaiju Combat: 4
+                                                Atanithos has yet to assault a human
+Weapons:                                     city directly. Each appearance that he
+Fangs (0/Melee)                              has made in an urban center has been
+Cold Breath (1/Energy)                       to challenge a kaiju already in the area.
+Batter Up! (0/Impact)                        He seldom loses a fight, but has never
+Powerful Kick (0/Melee)                      actually killed an opponent, either. Thus
+Devastating Punch (0/Melee)                  far, no one has been able to deduce the
+                                             logic behind his behavior. Atanithos
+Configurations:                              likes to stay in the Sahara desert and
+Slayer                                       can be tracked by following the trails of
+Ripper                                       glass and molten dunes that he leaves
+                                             in his wake.
+
+Atanithos                                    Stats:
+                                             Attack: 7
+   Mysterious and the least-known of         Defense: 9
+the Guardians, Atanithos rarely makes        Engineering: 8
+appearances in populated areas. With no      Movement: 4
+known loyalties or enemies, Atanithos
+may one day attack his fellow kaiju, re-     Skills:
+treat when it seems he has them on the       Kaiju Combat: 4
+ropes and retire for months on end only
+to return to aid that same kaiju in battle.  Weapons:
+                                             Spikes (1/Impact)
+   Atanithos is 40 meters tall and 90 me-    Lava Barf (2/Energy)
+ters long. He is insectoid, but does not     Claws (0/Melee)
+resemble any known Earth species ex-         Mandibles (0/Melee)
+cept for a vague resemblance to a scar-
+ab. His black exterior is a super-dense      Configurations:
+chitin carapace that shines like an oil      Flanker
+slick. Spikes at vital areas ensure that     Bulwark
+any kaiju who strikes Atanithos will pay
+for it dearly. He also has limited flight
+ability, although it is nothing compared
+to the graceful flight of Suzumegane.
+
+   Atanithos is capable of generating
+enormous amounts of heat, which al-
+lows him to shoot lava from his stomach
+at an enemy, burning them severely. His
+claws and mandibles will crush stone
+and shred metal with little effort. Know-
+ing that he is immune to much damage,
+Atanithos likes to grab an enemy and
+burn them or maul them as they strug-
+gle futilely.
+
+                             39
+
+
+Dreams of Ruin: Titans
+
+        Kaiju Titans
+
+   All kaiju who are neither one of the       er of the Guardians, Ranarg has become a
+four Guardians nor acting as Champion         powerful creature indeed.
+of the enemies of humanity are classified
+as Titans. Titans are considerably less fe-      Named for the sound of his discon-
+rocious and powerful than Guardians or        certing roar, Ranarg scurries quickly into
+Champions, but are still a threat to civili-  battle, spitting and biting with terrible
+zation. At any given moment there are up      venom. He has taken down far larger foes
+to two dozen Titans roaming the planet.       with a simple bite, running off and waiting
+                                              for the poison to do its work. Pilots who
+   Titans exist in this SRS as a means of     feel invulnerable against the poison in
+allowing the players to fight gigantic kaiju  their metal battle frames are in for a nasty
+at an early stage in the story without ruin-  shock when the caustic venom begins to
+ing the credibility of the Guardians or the   corrode their armor.
+Champions as endgame threats. Present-
+ed below is a table for generating Titans     Stats:
+on-the-fly.                                   Attack: 6
+                                              Defense: 8
+Sample Titan:                                 Engineering: 5
+Ranarg                                        Movement: 8
+
+   Ranarg began life as a simple Gila         Skills:
+monster. Content to spend his days laz-       Kaiju Combat: 3
+ing in the heat of the desert, Ranarg's
+inconsequential existence was dramati-        Weapons:
+cally altered when he came into contact       Terrible Scream (3/Sonic)
+with waste from a Yamashida plant in the      Bite (0/Melee)
+southwestern United States.                   Spit (1/Impact)
+
+   Ranarg's appetite became insatiable,       Configurations:
+and he began to grow to impossible di-        Slayer
+mensions as he ate. Topping out at 20 me-     Prowler
+ters tall, Ranarg became a fearsome Titan.
+Though he does not possess the raw pow-
+
+d6  Form           Disposition                         Powers
+
+1   Mythological                              Vicious  Electrical
+
+    creature
+
+2   Dinosaur                                  Jittery  Fire
+
+3   Primate        Protective                          Wind
+
+4   Sea Monster    Territorial                         Ice
+
+5   Bird-of-prey                              Kind     Poison
+
+6   Roll twice on  Lonesome                            Exotic (star plasma,
+
+    this column                                        dark matter, etc.)
+
+                   40
+
+
+                                    Dreams of Ruin: Champions
+
+Kaiju Champions
+
+Taoitora                                      while surrounded by enemies and uses
+                                              his tail to continue the fight while he
+   Taiotora is the ultimate human night-      dines at an almost leisurely pace. Each of
+mare. He is the scourge of planets and        set of his eyes are completely white, with
+he is headed straight for the Earth.          no visible irises or pupil and frequently
+                                              fire a deadly beam. The beams are ultra-
+   Taoitora is 200 meters tall at his shoul-  violet, having the same visible effect as a
+ders. He is roughly feline, with bile-col-    black light and cause horrendous pain in
+ored fur and two horrible tiger heads         their targets, usually incapacitating them
+that are always restlessly searching for      while the beast moves in for the kill.
+prey. His tail is too long for a feline, and
+seems to possess
+its own awareness,
+attacking targets
+behind him with
+a horrible venom-
+ous barb. Still, his
+worst feature does
+not cause fear,
+but rather dis-
+tress. Rather than
+a proud battle cry,
+each of Taoitora's
+heads emits a wail
+that sounds exact-
+ly like a woman
+screaming in ter-
+ror. This wail can
+be heard for miles,
+and its volume
+does not decrease
+with distance from
+the kaiju.
+
+   Taiotora fights
+like one would ex-
+pect from a cat:
+swiping, biting and
+pouncing. He is a
+blur in melee, stop-
+ping only to eat his
+fallen opponents.
+He will do this even
+
+41
+
+
+Dreams of Ruin: champions                  flesh and metal, the cobbled-together
+                                           product of the enhancements of dozens
+   Taiotora has not reached Earth. He      of grateful and fearful employers.
+has been headed here for centuries,
+after psionically detecting life. Now,        Kamak is an unrelenting opponent.
+Taiotora waits at the edge of the solar    He spins like a dervish, striking out with
+system, just outside the Oort cloud,       his four bladed arms, heedless of the
+waiting for some unknown reason.           danger to himself. Kamak also possess-
+                                           es a dangerous electromagnetic field
+Stats:                                     weapon, which causes chunks of earth
+Attack: 10                                 to erupt from beneath his opponents,
+Defense: 8                                 turning the ground itself into a weap-
+Engineering: 6                             on. While deadly, Kamak has a crip-
+Movement: 8                                pling weakness. He feels that there is
+                                           no true threat to him, so when he has
+Skills:                                    an opponent on the ropes, he will take
+Kaiju Combat: 4                            a moment to gloat, roaring and leap-
+                                           ing about to demoralize any onlookers.
+Weapons:                                   One day, he may find that he has made a
+Scream of the Dishonored Dead (5/Sonic)    deadly mistake.
+Tail Strike (1/Impact)
+Tail Barb (0/Impact)                          Kamak currently fights for Taiotora.
+Eye Beams (2/Energy)                       Kamak does not care for Taiotora's rea-
+Claws (0/Melee)                            sons, only that he will receive the ulti-
+                                           mate enhancements that Taiotora has
+Configurations:                            promised him. Meanwhile, he is a cere-
+Assassin                                   bral fighter and knows that a blow to an
+Berserker                                  enemy's psyche is just as painful as one
+                                           to his body. Kamak will ruthlessly target
+Kamak                                      major residential centers, leveling cities
+                                           while he laughs gleefully and flies away
+   The name Kamak is seared forev-         to cause more misery.
+er into the minds of the inhabitants of
+countless worlds. A sadistic monster,      Stats:
+Kamak fights for anyone willing to pay     Attack: 8
+him and is often used to attack a planet   Defense: 8
+as a vanguard and decimate its defens-     Engineering: 7
+es. In return, Kamak receives upgrades     Movement: 7
+to his cybernetics, unique trinkets or
+captives to torture for his amusement.     Skills:
+                                           Kaiju Combat: 4
+   Kamak is not a true kaiju, but the
+last survivor of a race of giants. He en-
+gineered the downfall of his fellows on
+a whim and has spent the last few cen-
+turies finding ever more creative ways
+to kill and tougher enemies to fight. He
+stands 80 meters tall, a mass of twisted
+
+42
+
+
+Weapons:                                        Dreams of Ruin: champions
+Blade Arm (0/Melee)
+Blade Arm (0/Melee)                         is slowly developing sentience. To what
+The Ground Itself (2/Impact)                path this will lead remains to be seen.
+Cyber Eye Ray (3/Energy)
+                                            Stats:
+Configurations:                             Attack: 6
+Flanker                                     Defense: 12
+Boomer                                      Engineering: 7
+                                            Movement: 5
+
+Rendaza                                     Skills:
+                                            Kaiju Combat: 4
+   An unknown quantity, Rendaza is
+about to make its entrance into the         Weapons:
+struggle for Earth. Created by The          Limb (0/Impact)
+Prophet using plans given to him by         Limb (0/Impact)
+Taiotora, Rendaza is the key to Taioto-     Hard Beam (4/Energy)
+ra's plans.
+                                            Configurations:
+   In its base form, Rendaza resembles      Prowler
+a mechanical eight-limbed starfish. It      Supercharged
+is 70 meters in diameter, but this base
+form is seldom seen. Instead, Rendaza       The Prophet's Mecha
+mounts tens of thousands of hard light
+projectors, scent synthesizers, acoustic       A tall, slender Mecha that resembles
+speakers and energy emitters. He uti-       no other earthly design, this mechanical
+lizes this equipment to alter its appear-   terror is a stalking nightmare. Because
+ance and abilities to appear like any oth-  the Prophet has duties to attend else-
+er kaiju that it has observed.              where, he seldom makes an appearance
+                                            in his Mecha. When he joins a battle,
+   Rendaza fights in the style of the kai-  onlookers and participants can be sure
+ju whom it is currently emulating. It will  that critical events are unfolding.
+spend a great deal of time tracking its
+target and observing every mannerism           Seemingly carved from obsidian,
+and ability. When observing, Rendaza        this spindly Mecha resembles nothing
+uses its projectors for stealth, remaining  so much as a black humanoid skeleton.
+undetected until it departs, ready to as-   Eyewitnesses claim that tiny blue sparks
+sume a new form for whatever mission        dance along or just below the surface
+it must accomplish.                         of its plating, but these sparks are not
+                                            evident in the few video and still images
+   Rendaza houses a battery capable of      available. A free-floating cape and cowl
+absorbing energy in many forms from         surround the Mecha, serving as a form
+kaiju or Mecha that it fights. This stored  of active armor, catching missiles and
+energy is being hoarded to accomplish       absorbing energy fire.
+Taiotora's goals, but exactly how this
+will happen is as yet unknown. Renda-          Whether moving normally or in com-
+za was built without a personality, but     bat, the Mecha makes no sound as it
+as it encounters various forms of life, it  hovers slightly above the ground. The
+
+                              43
+
+
+Dreams of Ruin: champions                Configurations:
+                                         Charger
+only noise is the eerie whisper-swish    Destructor
+of its flying scythe-whip. That and the
+screams of its victims.                  Weapons:
+                                         Scythe-whip (1/Melee)
+   While formidable, this Mecha does     Scythe-whip (2/Melee)
+not often see combat. If the tide turns  Cape Strike (0/Energy)
+against him, the Prophet will turn tail  Dead Silence (0/Sonic)
+and run. He fights only when necessary,  Vile Darkness (4/Energy)
+as the completion of his plan is more
+important than the outcome of a single
+battle.
+
+Weapons: 5
+Armor: 5
+Technology: 4
+Speed: 3
+
+44
+
+
+                                                 Special Rules
+
+special rules
+
+  Available                                 Destructor
+Damage Types
+                                               "An Enraged kaiju's nothing to sneeze
+                                            at. That's why we take down the build-
+
+Kaiju uses the standard damage ings. Yeah, we're doing the beast's work
+
+types from Mecha: Energy, Missile, Im- for it, but at least we're doing it on terms.
+
+pact, and Melee and also adds Sonic as a That's got to count for something, right?"
+
+damage type to pay homage to numer- -- Captain Jaysin Liebgott, 1st Divi-
+
+ous kaiju scream weapons.                   sion, United States Army
+
+                                            Traits: Constructive, Destructive
+
+Available                                      Description: Destructors are a build-
+                                            ing's worst nightmare, even more than
+
+Configurations                              a rampaging kaiju. Destructor come
+                                            equipped with special equipment: blast-
+   All Configurations from the core         ing charges, mining drills, dozer blades,
+book are allowed in this setting.           etc. that allow them to be especially le-
+
+                                            thal to buildings. Even more impressive,
+
+        New                                 they can make attacks against several
+Configurations                              buildings at once.
+
+                                               Game Effects: Spend 1 point of Over-
+                                            drive to active Destructor and make an
+
+Charger                                     Attack roll. This amount of damage is
+                                            applied to all buildings in the given Sec-
+   "Hey, the enemy smashed through the      tor. Destructor may only be used once
+building, why shouldn't we?"                per turn per Sector, however, it can be
+                                            used in multiple Sectors in a given turn
+   -- Claire Cocteau, formerly of the Min-  with each Sector getting an Attack roll.
+istry of Justice
+
+   Traits: Hurried, Relaxed
+
+   Description: Any mecha can smash             Buildings
+through a building, but Chargers do it in
+style. Whether they are better fortified       Buildings play a larger role in Kaiju
+to smash into a building, have special      than in other Mecha settings, so here
+battering rams, hooks, or other equip-      are optional rules that you can use when
+ment, a Charger is as much an enemy to      putting buildings into combat.
+the scenery around it as it is to the ene-
+mies it is trying to kill.                     First, the Gamemaster should indi-
+                                            cate how many buildings are in a given
+   Game Effects: Spend 1 point of Over-     Sector, how many Damage Points each
+drive to active Charger. For each sector    building has and whether they impede
+through which your character movies,        line of sight and/or movement. The
+you may make an unarmed Attack (roll        number of Damage Points doesn't need
+half your Attack dice) against every        to be share with players, but they will
+building in the sector.
+
+                           45
+
+
+Special Rules
+
+obviously know if the buildings block out of the Sector. When this is the case,
+
+line of sight or movement.                   the GM must indicate which sector is
+
+                                             impeded and from which direction(s),
+
+Damage Points                                movement is blocked. Units cannot
+                                             moved into the Sector from the imped-
+   Damage Points work just like damage       ed directions nor leave in those direc-
+against mooks. In other words, Damage        tions until the building is destroyed.
+Points are the number of Successes it
+
+takes to destroy the building and can
+
+range from 3 (an apartment building) to Destroying Buildings
+
+10 (a military bunker.) Damage to build- The player or NPC that destroys a
+
+ing is cumulative and buildings cannot building gains 1 Point of Overdrive.
+
+be healed in a turn.
+
+   Example: Kayleigh O'Hare's player de-          Mayhem
+cides he will have Kayleigh attack a sky-
+scraper. The Gamemaster determines              To represent both the high level of
+that the skyscraper has 8 Damage Points.     scenery destruction in kaiju films and
+On his attack, the player rolls four Suc-    the boost in power that kaiju receive
+cesses and tells the GM. She marks four      from eliminating modern infrastructure,
+points off the building and notes the sky-   the Mayhem mechanic has been de-
+scraper can take four more points before     vised. Mayhem acts to keep the action
+collapsing.                                  in this SRS in line with that of the great-
+                                             est kaiju movies.
+
+Line of Sight                                   In any round in which a kaiju specif-
+                                             ically targets and damages a building,
+   Sometimes buildings are so large that     they gain one point of Mayhem. If a kaiju
+you cannot see even a giant kaiju behind     attacks and damages a building on the
+it. When this is the case, it means that     round after he first gains a point of May-
+certain units will not be targetable on      hem, then he gains two points instead,
+the board. If the GM determines a build-     and on the third round he gains a three
+ing blocks of line of sight, then all units  points. When a kaiju gains a total of six
+in the Sector with the building cannot       points of Mayhem, he becomes Enraged.
+be targeted. Also, the Attacking player
+should trace a path using the shortest          An Enraged kaiju gains an additional
+range possible between the Attacker          point of Overdrive. On the round after he
+and the Defender. If that path crosses       becomes Enraged, the kaiju's Kaiju Com-
+a building blocking line of sight, the At-   bat skill is temporarily increased by one,
+tacker cannot make the Attack.               and any Cutscenes that the kaiju may
+                                             roll give a whole combat action, instead
+   Units in the Sector that blocks line of   of a half combat action. For Titans, the
+sight can still Attack so long as another    Enraged state passes after one round,
+Sector doesn't block line of sight.          whereas Guardians and Champions stay
+
+                                                      enraged for two. After the Enraged state
+
+Blocking Movement passes, Mayhem is reset to zero and the
+
+Some building will prevent move- process begins all over again.
+
+ment from a certain direction into and
+
+                            46
+
+
+             story stages
+
+  Story Stages are major arcs within a Stage One:
+
+campaign. They are presented to play-
+
+ers and GMs so that everyone is on the The Gathering
+
+same page about where the game starts
+
+and what might happen during a Kaiju        Initial Conditions
+campaign. These stages are just a sug-
+gestion and the GM should feel free to         The various Pilots may not know one
+tell whatever story she would like.         another at this point, and will likely have
+                                            to be introduced. One possibility for
+   Each stage lists three things: Initial   bringing together the group is utilizing
+Conditions, Types of Action, and Story      a shadowy patron who recruits the Pi-
+Milestones.                                 lots and acts as mission control. Anoth-
+                                            er idea is to begin in media res, placing
+   � Initial Conditions describe the        all of the Pilots together at the site of a
+        status of the setting at the start  kaiju attack.
+        of the stage. You should notice
+        that the stages build on each
+
+other so that the types of action           Types of Action
+and milestones from one stage
+should lead naturally to the next.             Hunting Titans, investigating the
+There are no rules that say a sto-          United World Government and its Min-
+ry has to go through each stage,            istries, clashes with other resistance
+or any of them. They are provid-            movements, scavenging upgrade parts.
+
+ed as a broad outline of how a
+
+game could go.                              Story Milestones
+
+� Types of Action list the differ- At this stage, players should be fa-
+
+ent battles that players should miliarized with the setting, one of a to-
+
+expect. GMs can use the Types talitarian utopia anticipating the apoc-
+
+of Action list to give them some alypse. Players should see that neither
+
+ideas of the types of battles they the UWG nor the industrialists led by
+
+can setup.                                  Mr. Yamashida are to be trusted. The
+
+� Lastly, the Story Milestones give Pilots will likely be hunting down dan-
+
+GMs some ideas of different gerous Titans, and should be hearing ru-
+
+things which might happen at mors about the locations and intentions
+
+each stage.                                 of the Guardians. While contact with
+
+                                            the Guardians should be limited, feel
+
+                                            free to tease future developments with
+
+                                            glimpses of the Guardians in action or
+
+                                            in cryptic psionic communications with
+
+                                            the great kaiju.
+
+                                            Beginning in this stage and continu-
+
+                                            ing until the very end of the game, on
+
+                                            her turn the GM should roll a d6 for each
+
+                47
+
+
+story stages                                 Types of Actions
+
+player. On a result of 1, that player's Pi-     Infiltrating and sabotaging military
+lot suffers from a visionary nightmare       installations and Yamashida plants and
+of Taiotora. Pilots having nightmares        laboratories, researching and seeking
+must engage in a "pre-scene" where           out the Guardians, recruiting new resis-
+they encounter the pyschic projection        tance members, negotiating between
+of Taiotora and/or the Prophet. After        rival cells.
+this, they must roll their Will, using the
+Willpower as their skill.                    Story Milestones
+
+   Failure on this roll means that in their     The Pilots will soon learn the nature
+Scene for this episode, their TN is in-      of the Guardians and of the nightmares
+creased by 1 if they choose a Social or      of Taiotora (see What's Really Going
+Field Ops Scene, or the number of Suc-       On? in the GM section). This knowledge
+cesses rolled is considered one fewer        can be gleaned from ancient archae-
+for Recovery or Repair Scenes. If a play-    ological sites guarded by the UWG or
+er has a psionic Pilot who has a night-      from downloading files on Yamashida
+mare, that Pilot suffers a penalty to their  servers.
+Will for the roll to resist the nightmare
+equal to the number of the current Sto-         Players should see their first action
+ry Stage.                                    with the Guardians, These will be major
+                                             encounters, almost always in high-pop-
+   By the end of this stage, Pilots former-  ulation areas. Psionic characters will be
+ly loyal to Yamashida and the UWG should     given flashes of insight into the Guard-
+be formally and publicly renounced as        ian minds, allowing them to perceive
+traitors, knowledge of resistance move-      that the Guardians are indeed not their
+ments should be open to the players and      true enemies. As the Guardians are op-
+the fact that Yamashida's technological      posed to the industrialization of the
+breakthroughs are making things worse        planet, an easy way to make allies of
+should be apparent.                          them is for the players to attack cities,
+                                             factories and the like. This of course will
+Stage Two:                                   raise questions about the morality of
+Stormfront                                   destroying innocent cities, as opposed
+                                             to evil UWG forces, in order to accom-
+Initial Conditions                           plish a hopefully greater good.
+
+   The Pilots are now active members of         Rendaza should make an appear-
+a resistance movement. They have had         ance, and it is best used in a scenario
+experience in combating weaker kaiju.        that brings the Guardians together.
+Barring the players' use of disguises,       Having Rendaza revealed as an impos-
+every encounter with the UWG will be         tor will serve to unite the Guardians
+hostile. As they are public enemies of       against a hated new foe. Kamak should
+the state, their options for carrying on     be making his rounds as well. To prevent
+a normal life are severely limited, but      Pilots and kaiju from teaming up against
+many sympathizers will provide for their     the Champions too easily, have the two
+basic needs.                                 Champions make attacks against differ-
+
+48
+
+
+ent areas of the planet simultaneously.                                story stages
+The party can be split up, with different
+groups allying with various Guardians.         their kaiju promoted to Guardian in-
+                                               stead of an NPC Titan. This must make
+Stage Three:                                   thematic sense, however. Each Guard-
+Final Clash                                    ian represents an element, so the pro-
+                                               moted Titan will have to fill in the same
+                                               role as their predecessor.
+
+Initial Conditions                             Story Milestones
+
+   Yamashida forces have finally suc-             This is going to be the shortest of all
+ceeded in weakening the force field            the stages. Once the world-devouring
+around the Oort cloud sufficiently for         menace touches down, it is only going
+Taiotora to pass through and approach          to be a matter of hours or days at the
+the Earth. Although many brave battles         most before the matter of Earth's sur-
+have been fought to prevent the terrible       vival is settled.
+Champion from arriving, those efforts
+have been for naught. Taiotora is near            The final battle should be the most
+and hope is dwindling. Regardless of           spectacular of the entire story. Taioto-
+whether or not it has been destroyed by        ra and his surviving minions are strug-
+the players, Rendaza has fully charged         gling mightily to destroy the Guardians
+and activated its special battery, tearing     so that the vile Champion can do away
+open a portal to the dimension where           with Order itself.
+Order and Chaos have been trapped for
+eons. It only requires the will of Taiotora       At the end of the battle, any surviv-
+to activate it and enter the dimension to      ing Guardians will regard the Pilots with
+completely eradicate Order.                    gratitude before moving on to slumber
+                                               once more. Whatever is next for the Pi-
+                                               lots is up to the group. Do they retire
+                                               now that the danger of the kaiju has
+
+                                               passed? Do they continue on in their
+
+Types of Actions                               efforts, now determined to bring about
+
+   It is entirely possible that the play-      a truly beneficial United World Govern-
+ers have advanced to this point but are        ment? Do they go their separate ways
+not powerful enough to stand against           or do they stay together? Whatever the
+Taiotora and his minions. If this is the       choice, the story is now finished. The
+case, there are several things that can        Pilots have proven to be brave until the
+be done to help them out.                      end, standing strong in the face of the
+                                               mightiest threats in the universe and
+   Any or all of the Guardians may have        prevailing.
+fallen in battle. To fill in this roster gap,
+
+the GM may "promote" any Titans pre-
+
+viously encountered to Guardian status.        The Realm of
+The fallen Guardian's elemental power          Chaos and Order
+is absorbed into the Titan, strengthen-
+ing it for its new role.                          The final battles of this SRS will take
+                                               place within the Realm of Chaos and
+   Any Pilots who are psionically con-         Order. For eons both have been locked
+trolling a Titan may, at their wish, have      away, with Chaos fighting bitterly to get
+
+                  49
+
+
+story stages
+
+Order to relent and break down the bar-       Prophet personally (at least 4 per map),
+riers that hold them both in place, while     then Taiotora will become infused with
+Order struggles to repair any damage          the power of Chaos, and will gain an
+done to their prison.                         extra Cutscene every time he gains a
+                                              Cutscene. The players may decide to lev-
+   The realms are mainly featureless.         el one or more white structures them-
+For the most part it is a flat stone bed      selves in order to prevent Taiotora from
+stretching to an infinite horizon. The sky    powering up. This will cause pain to the
+is always black and lightning strikes con-    Guardians, but it will prevent Taiotora
+stantly. Above the characters float giant     from powering up. All Guardians suffer
+stone slabs at various elevations and im-     -1 die per white structure destroyed in
+possible cloud-manifestations of earth.       the previous round.
+Where the landscape is damaged in bat-
+tle, holes form in the ground, revealing         In addition to the black and white
+that it is only about ten meters thick and    structures, there are several points of
+that it is just another floating slab in the  opalescent energy radiating above the
+unfathomably large void.                      ground. These points are manifestation
+                                              nodes. Manifestation nodes are points
+   Sparsely dotting the landscape are a       where either Chaos or Order can estab-
+series of structures. Some of these are       lish a firmer hold upon a small area of
+black, twisted, wrong-looking stone-          the Realm. In game terms, the Tactical
+work. Klein bottles, hyperbolic non-Eu-       Waypoint on any Bullseye Map within
+clidean structures and other shapes           the Realm of Chaos and Order will be a
+incomprehensible to the human brain           manifestation node. Controlling the Tac-
+twist and sway, watching and laughing         tical Waypoint means securing the area
+at the characters. Others are white.          for the force of Order, giving a brief re-
+These are obelisks, Moebius bands, pyr-       spite from combat.
+amids and the like, standing stalwart
+and radiating warm light.                        There are a total of three combats in
+                                              the Realm of Chaos and Order. If after
+   The structures represent various           two combats Taiotora has not fallen,
+machinations of Chaos and Order, man-         then at the beginning of the third com-
+ifested in forms visible to humans and        bat he will become permanently bound
+kaiju. These should dot the Bullseye          to the force of Chaos. Chaos Taiotora
+Map in the same manner as buildings on        receives an extra Cutscene every time
+Earth. When a Guardian destroys a black       that he receives a Cutscene. He also has
+structure, they gain Mayhem just as if        two extra boxes on his Stability Track.
+they had destroyed a building. Taiotora       These boxes do not count when making
+and the Prophet, although not Rendaza         Stability Checks. In fact, the first Stabili-
+or Kamak (if these two are somehow            ty Check isn't rolled until the third point
+present in the Realm) will suffer -1 die on   of damage is taking.
+all rolls per black structure destroyed in
+the previous round.                              If Chaos Taiotora is ever slain and
+                                              the Prophet or Kamak (but not Renda-
+   If the forces of Chaos destroy a white     za) are alive, then he will drain their life
+structure, then they gain Mayhem. Addi-       force, healing a number of boxes equal
+tionally, if all of the white structures on   to their remaining Stability. In a battle
+a map are destroyed by Taiotora or the
+
+              50
+
+
+                                           story stages
+
+with Chaos Taiotora, there is no Tactical  Order. Lesser avatars of the greater
+Victory. He must be destroyed utterly,     whole, they have been tasked with pro-
+and he will seek nothing less.             tecting the Earth, the key to the seal
+                                           that binds the two forces away. Their
+Gamemasters                                goal is to stop any machinations of
+                                           those who would release Chaos upon
+What's Really Going On?                    creation once more. Unfortunately all
+                                           four Guardians have damaged minds.
+   Great stalking monstrosities with       The final confrontation between Order
+ineffable motivations, a global govern-    and Chaos psychically wounded each of
+ment secretly run by a reclusive indi-     them, causing them to forget their iden-
+vidualist and a species-wide communal      tities. While united the four are an invin-
+nightmare. These are all elements of the   cible fighting force, at this point they are
+story, but a question has to be asked:     unaware of or do not trust each other.
+what does it all mean?
+                                              Taoitora, the last Champion of Chaos,
+   The awakening of the Guardians          has spent centuries seeking the loca-
+and the coming of Taiotora are events      tion of the seal. Having finally found it
+that trace their origins to the beginning  on the Earth, he has begun his plan for
+of time. Hundreds of millions of years     revenge. A force field erected by Order
+ago there existed two great Forces.        and maintained by the Guardians pre-
+Each was nameless, as they preceded        vents any Chaotic being from passing
+the existence of any species intelligent   through the Oort cloud of this solar sys-
+enough to comprehend their natures,        tem. The force field relies upon Order,
+and they are known today only as the       as represented by ecological harmony.
+Orderly Force and the Chaotic Force.       In order to deplete the field, Taiotora
+                                           has psionically recruited Mr. Yamashida
+   These Forces were personifications      to be his Prophet. Yamashida has done
+of light and dark, creation and decay,     well for his master, sowing fear and ma-
+order and chaos. Each was diametrical-     neuvering industry to the point where
+ly opposed to the other, and eventually    harmony will be upset so greatly that
+they began a war that lasted for eons,     Taoitora will be able to approach Earth.
+wiping out countless newly-formed wild
+worlds, until the Orderly Force man-          While Yamashida currently runs a
+aged to lock away the Chaotic Force in     clean energy program, his facilities are
+a secluded reality wholly separate from    stocked with dangerous material that
+this one.                                  is released when the facilities are de-
+                                           stroyed. Resistance fighters, Titans and
+   The cost of imprisoning Chaos was       even enraged Guardians are all unwit-
+that Order had to sacrifice its own free-  tingly playing a part in decaying the bar-
+dom. While far from ideal, Order's pur-    rier.
+pose was to give the lesser species a
+chance to escape Chaos' wrath, even if        Still, Yamashida is not alone. The
+that meant they would not benefit from     mercenary kaiju Kamak has been called
+Order's guidance.                          in to aid the mayhem, and to weaken or
+                                           kill any Guardians that he can. Rendaza,
+   The four Guardian kaiju are all that    built by Yamashida on Taiotora's orders,
+remain in this reality of the forces of
+
+51
+
+
+story stages                               release Chaos. Should this come to pass
+                                           then Chaos will surely triumph, as Order
+serves as an agent of obfuscation, us-     will be bereft of its avatars and assailed
+ing the forms of the Guardians to place    by merciless, nigh-omnipotent foes. The
+blame on them for the death of inno-       day that the Guardians fall is the day
+cents.                                     that all creation weeps in the face of un-
+                                           yielding doom.
+   When the barrier falls, Taiotora will
+assault the seal by opening a portal from     Okay pilot, there are kaiju roaming
+Earth. The power to open the portal will   free out there and order to save. Go
+come from Rendaza, who has been stor-      fight!
+ing energy collected from many battles
+for just this purpose. More than just
+opening the seal, Taiotora and his min-
+ions also plan to kill the Guardians and
+
+52

@@ -1,0 +1,657 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Dream%20Pod%209/Heavy%20Gear/9337%20-%20Heavy%20Gear%20Blitz%20Living%20Rulebook/Changes%20Log%20and%20Utopia%20Section%20%28feb18%29.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_9337_heavy_gear_blitz_living_rulebook_changes_log_and_utopia_sec_20261218.pdf
+TITLE: Changes Log and Utopia Section (feb18).pdf
+
+HGB Living Rulebook Utopia Section Ver. 2.1 February 2018 Update Changes Log
+
+We are rolling back our January 2018 Update to the previous Ver 2.0 (July 2016) of the rules after
+listening to player feedback. Join us each Friday on the Dream Pod 9 Facebook page for our new
+Feedback Friday post and have your say on the rules and future updates.
+
+This short Changes Log updates the Ver. 2.0 of the Heavy Gear Blitz Living Rulebook to Ver. 2.1 and
+only includes 2 new or updated models for Peace River and updates to the Utopia Section pdf, which
+follows this Changes Log. The Utopia section includes an new page with map of Utopia and ranks
+before the forces page and the model list pages which include several new Utopia models (MAR-DK
+& Gilgamesh) and variants for existing models. Plus VTOL to add to the Model Traits appendix and an
+update to the Silent Weapon Trait text.
+
+Peace River Models
+
+P134 Uhlan Change to:
+
+P136 Add new Black Wind VTOL (Beta):
+
+Utopia Models
+
+Add New P203 after P202 with Utopia Map and Rank Insignia.
+P205 Recce Armiger: Change LLC (Arm) to "LLC (Arm, Silent)".
+P205 All Recon N-KIDU Models: Change AR:3 to "AR:5". Add "(Silent)" to all weapons except LRP.
+P205 Missile Support Recce Armiger: Change LLC (Arm) to "LLC (Arm, Silent)".
+P205 All Support N-KIDU Models: Change AR:4 to "AR:6".
+P206 All Support N-KIDU Models: Change Type/Height to Vehicle 1".
+P206 Add new Mortar Support N-KIDU variant.
+P206 Add new MAR-DK Drone.
+P207 Add Commando Armiger VTOL upgrade.
+P207 Add new N-LIL (Commando N-KIDU VTOL upgrade).
+P207 All Commando N-KIDU Models: Change AR:3 to AR:5. Add "(Silent)" to all weapons except LRP.
+P207 All Commando N-KIDU Models: Change Type/Height to Vehicle 1.5".
+P207: Commando N-KIDU: Add upgrade: "Battery (Commando N-KIDU upgrade), +1TV, +LRP".
+Add P208 after P207 with new Gilgamesh Command Tank.
+
+Model Traits
+Add: "[VTOL] Vertical Take off and Landing: This model uses the VTOL vehicle special rules (See17.7)."
+
+Weapon Traits
+[Silent] Silenced: Replace all with "Attacking with a silenced weapon does not cause a model with the Stealth trait
+to lose the benefits of the Stealth trait."
+
+
+LivingRulebook Ver.2.1 UTOPIA - DRONES OF DESOLATION
+
+DRONES OF DESOLATIONUTOPIA
+
+                            Utopia no more, the years following Earth's withdrawal were a cruel time for the Utopians. Conflict
+                            arose and lead to total war with with all the horrors of nuclear and biological weaponry being used
+                            indescriminately, laying utter waste to a previously verdant planet. The world's population huddled
+                            in their bunkers and waited for the madness to end, but as the war ended the surface had become
+                            unlivable. The survivors chose to expand their massive bunkers and the development of the Deep
+                            Cities resulted.
+
+                                               Due to the necessity for preserving life, warfare in the post-Great War years was largely fought
+                    by automated drones, which increasingly became more and more sophisticated. When the CEF returned to Utopia, they
+                    encountered a devastated planet with superior technology compared to their own. Faced with the prospect of a force
+                    armed with superior technology, the CEF chose to ally themselves with the Utopians.
+
+200
+
+
+                              UTOPIA - DRONES OF DESOLATION LivingRulebook Ver.2.1
+
+COLONIZATION
+
+Discovered in 5435 A.D., the planet was initially considered not worth colonizing as the surface
+was simply barren rock that lacked any flora or fauna even though it resided in the solar system's
+life zone. After a number of years, the interest was renewed when a few mega-corporations on
+Earth looked at the possibility of terra-forming the planet for habitation.
+
+One of these companies was Wilder-Grosz, who purchased the planet eight years after its
+discovery. The corporation invested a tremendous amount of capital into terra-forming the
+planet using the latest techniques, and less than a century later the planet was ready for
+habitation by colonists. In 5509 A.D., the planet was opened for colonization, and massive
+waves of colonists traveled to Utopia to start a new life. Wilder-Grosz moved their entire
+corporation to the planet shortly after opening, and began the process of exploiting the planet
+to increase their profits.
+
+POST-CONCORDAT ERA
+
+After centuries of prosperity, Utopia faced a daunting future with the withdrawal of the Human Concordat. The unified
+government that had existed under Wilder-Grosz splintered into five major countries spread throughout the continents. The
+most aggressive of these nations, the Magnate City States, declared war on their neighbors, the Vanguard of Donovan. The
+resultant short war included the use of anti-matter bombs used to annihilate three of the Vanguard's largest cities. The panic
+that ensued from the bombings lead to the realignment of the five nations into three superpower nations and a bunker building
+mentality throughout the world.
+
+Decades later, a single terrorist act at an economic summit sent the relative peace of the world into a spiral of destruction the
+Utopians would call the Great War. Nuclear and biological weaponry were used indiscriminately, laying utter waste to the once
+verdant planet. The world's population huddled in their bunkers and waited for the madness to end, but as the war ended the
+surface had become unlivable. The survivors chose to expand their massive bunkers and the development of the Deep Cities
+resulted.
+
+In the centuries after the Great War, four major states developed to unify shattered countries. On the continent of Etrusca, the
+United Republic of Steelgate grew out of the Magnate City States to emerge as a resource-rich power under military control. In
+the southern part of the Etruscan continent, the Greenway Alliance came together from the surviving Wilder-Grosz city states,
+and benefited from their expertise in biological fields. On the continent of Sumer, the Industrial States of Kogland and the
+Independent States contested each other for superiority of the lands.
+
+Due to the necessity for preserving life, warfare in the post-Great War years was largely fought by automated drones, which
+increasingly became more and more sophisticated. When the CEF returned to Utopia, they encountered a devastated planet
+with superior technology compared to their own. Faced with the prospect of a force armed with superior technology, the CEF
+2nd Fleet chose to ally themselves with the Steelgate Republic rather than facing a unified planet as the 8th Fleet did on Terra
+Nova. The tactic worked exceedingly well; within nine months, the planet was totally subjugated by the CEF.
+
+After the conquest, the CEF continued their tactic of collaboration and brought Kogland, Greenway, and the Independent
+States under a single Colonial State with representatives from each faction. The resulting participation from all of the planet's
+governments was a marked increase in productivity and technological advancements. Within a few decades, Utopia became
+a principal source for rearming and equipping the second stages of the CEF. The efforts of Utopia were recognized by the CEF,
+and the Utopian Colonial Corps were created to offer the planet's powers access to off-planet resources.
+
+UTOPIAN COLONIAL CORPS
+
+Developed after the Utopian Colonial Senate passed a motion to centralize and standardize the planet's military, the Colonial
+Corps was key in bringing the modernization of Utopian forces. The War of the Alliance on Terra Nova had taught hard lessons
+to the CEF, and as plans developed for the second invasion, Steelgate and Kogland competed heavily to influence their CEF
+masters by developing and producing new weapons systems and armaments.
+
+Commonwealth Integrity Directorate, the political control mechanism of the CEF and the main force of control exerted on
+Utopia, saw an opportunity to exploit the competing factions into a joint development venture and eventual armament of the
+two countries' armies for the coming attacks on Terra Nova, Jotunheim, and New Jerusalem. Three Terran years prior to the
+second invasion of Terra Nova, the two largest factions of Utopia ceded nearly a third of their military to aid in the colonial
+expansion of the various systems. CID promised increased funding into the rebuilding and decontamination processes utilizing
+captured colonial material in exchange for the added troops and material.
+
+Armed with the new Armiger Automaton Controller units and advanced weapons systems, the new Utopian forces contributed
+significantly to the three planned invasion theaters.
+
+                                                  201
+
+
+LivingRulebook Ver.2.1 UTOPIA - DRONES OF DESOLATION
+
+             ARMIGER AUTOMATION CONTROLLER SUIT
+
+             DEVELOPMENT HISTORY
+
+             Utopia's military industrial capacity is more advanced than other colonies as the people were forced to adapt to the severe
+             conditions resulting from the nuclear devastation that killed much of the population and irradiated the surface of the once
+             verdant planet. To compensate for the loss of life, early Utopian scientists constructed drones and sealed environmental suits
+             called APES (Augmented Power Environmental Suits) for soldiers to operate on the harsh surface. Decades of constant warfare
+             honed the craft of the surviving states' military technology and would eventually lead to the development of NAI (Near Artificial
+             Intelligence) Matrices and their superior drone controller abilities.
+
+             The current leader of NAI technology is the Industrial States of Kogland, a collectivist high-technology nation located on
+             the continent of Sumer. The heavily industrialized state received many of the CEF's contracts in the years following Earth's
+             successful conquest of Utopia, and most of Earth's frames and hovertanks for the current push into Jotunheim, Terra Nova,
+             and New Jerusalem were manufactured in the non-stop factory complexes found in the deep cities of the state. Access to this
+             new technology and combat footage from the first invasion of Terra Nova aided engineers and scientists in designing a heavier,
+             more versatile platform to control the next generation NAI Automaton Drones.
+
+             When the NIC discovered the secret design process Kogland had begun, they chose to leak the information collected from
+             their spies to the United Republic of Steelgate's industries. The CEF approached the Viceroys of Steelgate's deep cities with a
+             proposal to award the lucrative contracts for refitting and arming the newly founded Utopian Colonial Corps. A fierce competitive
+             atmosphere emerged with corporate espionage rife in both factions' development. The stolen information resulted in identical
+             modular component points and NAI technology being integrated into the two chassis systems developed by both factions.
+
+             The recce (RE-101) and commando (CO-101) variants emerged from the first few  years of development. CEF 2nd Fleet
+             command saw the potential in both units and ordered the
+             addition of a fire support variant capable of greater
+             automaton control. The contract was awarded to both
+             factions in order to spur on the competitive design
+             process. The final variant (FS-101) of what would
+             be called the Armiger project, rolled out of the
+             Kogland factories in the fall of the following year
+             and the industrial state was awarded the bulk
+             of the armament contracts for the Utopian
+             Colonial Corps.
+
+UTOPIA       OPERATIONS HISTORY
+
+             The three variants have seen little field
+             service since their introduction; however,
+             testing in the wastes of Utopia have
+             shown a significant improvement over
+             the aging APES systems. Armiger pilots
+             in the Colonial Corps have complained
+             about the stifling cockpit design, and
+             jokingly refer to the interior as crypts
+             or coffins. The advanced NAI Matrices
+             have received high praise from all of
+             the pilots in the field on Terra Nova.
+
+             Nearly 600 Armiger Automaton
+             Controller Suits are in operation
+             throughout the desert planet acting
+             as the eyes of the many CEF Korps
+             campaigning across Terra Nova. Assisting
+             these pilots are thousands of NAI enabled
+             N-KIDU (Neural Kinetic Interceptor Drone
+             Unit) Automatons, a next generation
+             modular drone developed specifically for
+             the invasions.
+
+        202
+
+
+               UTOPIA - DRONES OF DESOLATION LivingRulebook Ver.2.1
+
+UTOPIA MAP:
+
+               UTOPIA CYLINDRICAL EQUIDISTANT PROJECTION
+
+RANK INSIGNIA
+
+                                                               UTOPIA
+
+                                                          203
+
+
+LivingRulebook Ver.2.1 UTOPIA FORCES
+
+UTOPIA       UTOPIA FORCES:
+
+             A Generic Utopia Force may be constructed using only the Utopia Models List. This is the default option and should be used when learning
+             the game rules.
+
+             All the models in the Utopia Models List can be used in any of the sub-lists below. These Sub-Lists allow players to add additional specialized
+             upgrades to their models as they collect their Force.
+
+             Utopia Special Rules:
+             These rules apply to any Utopia Force or Unit even if selected as Allies for another Force.
+
+               Armiger Rarity: Utopia units are limited to a maximum of 2 Armigers per unit, regardless of variant.
+
+               Drone Matrix: Utopia Primary units comprised only of N-KIDU models may have up to 8 actions. These units may have a Support unit that
+                   has up to � the number of actions of the Primary unit.
+
+               Limited Design: N-KIDU: N-KIDU models are limited to only the Anti-Aircraft upgrade from the Generic Upgrade List. N-KIDU models may
+                   not be Duelists.
+
+               Companions: N-KIDU: Armiger models with the Drone Bay trait may select N-KIDU models instead of Drones from the Generic Upgrade
+                   list. These N-KIDU models must match the Unit Availability requirements of the unit as normal, may not be docked, and do not count towards
+                   the maximum number of Actions in the unit. Companion models are not removed when the model they are attached to is destroyed.
+
+               Decoy: N-KIDU: Any Armiger, or N-KIDU commander, targeted by a Non-melee attack action may choose to redirect the attack to a friendly
+                   N-KIDU model within 3" of the target model. The attacker must have Lock to the Decoy model. Redirect the attack before measuring range
+                   for weapons.
+
+             All the models in the Utopia Models List can be used in any of the sub-lists below by allowing players to add additional specialized upgrades to
+             their models as they collect their Force.
+
+             SUB-LISTS:
+
+             UCFT - Utopian Combined Forces Troupe (Utopian Sub-List + Allies:CEF/Black Talon/Caprice/Eden):
+             The industrial powerhouse of the Colonies, Utopia uses advanced artificial intelligences to operate most of their manufacturing and fight
+             using the robotic vehicles called N-KIDUs. Though highly advanced, these drones still require the support of Human pilots in their Armiger
+             suits to function effectively.
+               Well Supported: Each Primary Unit in this Force may have two Support units. The number of actions in the Support units may not exceed the
+
+                   standard number of actions for a Support unit: Example: A Primary unit of 5 actions may have up to two Support units of up to 3 actions total.
+
+               Allies: Choose one CEF, Black Talons, Caprice, or Eden. This Force may select Support units from the chosen Faction Force list to
+                   attach to Utopian Primary units.
+
+             UCT - Utopian Commando Troupe (Utopian Sub-list):
+             Utopian Commando Troupes excel in attacking using many threat vectors at once to surround and overwhelm their targets. The Drones that
+             are chosen to join them are those that have developed stealthy personalities and a practical attitude to war.
+               Going Commando: The only Armiger models this Force may select are Commando Armigers.
+
+               Commander: All Commander models in this force must be upgraded to Veterans for +0TV.
+
+               Who Dares: Units with Commando Armigers may use the Pathfinder Reserve deployment option (See 15.1c)
+
+             URT - Utopian Recon Troupe (Utopian Sub-List):
+             Utopian Recce Troupes are filled with humans and drones that have a natural rapport with the wilderness. Liberated from their normal
+             underground environments, these units can undertake long missions and adapt well to any terrain and excel in stealth and assassination
+             missions.
+               Going Native: The only Armiger models this Force may select are Recce Armigers.
+
+               Commander: All Commander models in this force must be upgraded to Veterans for +0TV.
+
+               Quiet Death: Recce Armigers gain the Silent Trait on any Arm mounted weapons.
+
+             UST - Utopian Support Troupe:
+             The Utopians who serve in the Support Troupes have a healthy respect for firepower and its use. Often found with drones that also have a
+             penchant for excessive force, the Support Troupes believe that firepower is everything.
+               Going Boom: The only Armiger models this Force may select are Support Armigers.
+
+               Commander: All Commander models in this force must be upgraded to Veterans for +0TV.
+
+               Big Guns: Support Armigers may upgrade their MRP to MABM for +0TV or LATM for +1TV.
+
+        204
+
+
+                                                                  UTOPIA MODELS LIST LivingRulebook Ver.2.1
+
+Code Name:                   Recce Armiger               Code Name:           Recon N-KIDU
+Manufacturer:                   Kogland                  Manufacturer:   Steelgate Central Foundries
+Unit Type:                                               Unit Type:
+Height:                      Recon Armiger               Height:              Recon Drone
+Weight:                       4.4 meters                 Weight:               3.2 meters
+                               5,900 kg                                         2,400 kg
+
+One of the most advanced battle platforms ever           The Recon variant of the Neural Kinetic
+to be built, the RE-101 Recce Armiger was                Interceptor Drone Unit is one of the most
+designed specifically to support CEF efforts             common in the Utopian Colonial Corps. Primarily
+on Terra Nova by acting as an autonomous                 deployed in support of the RE-101, these drones
+reconnaissance unit. It is armed with advanced           also see use in Commando squads. N-KIDU
+laser weaponry and a vast assortment of                  [R]'s can be equipped with either comms gear
+auxiliary systems allowing it to operate with            or electronic warfare suites allowing them to
+virtually no support on the battle field.                effectively contribute to any engagement.
+
+Model                    TV UA MR AR H/S A GU PI EW      Weapons         Traits                Type/
+
+                                                                                               Height
+
+Recce Armiger 12 RC , GP W:5" 6 4 / 2 1 4+ 4+ 3+ LLC (Arm, Silent), Agile, Arms, ECM:2, Gear
+
+                             (0-1) H:8"                  MRP, LVB (Arm), Drone Bay:2, ECCM, 1.5"
+
+                                                         MHG             NCM:6", Sensors:18",
+
+                                                                         Stealth (Aux)
+
+Close Support 12 RC W:5" 6 4 / 2 1 4+ 4+ 3+ MRL (Arm), MRP, Agile, Arms, Drone Gear
+
+Recce Armiger                    H:8"                    LVB (Arm), MHG Bay:2, ECM:2, ECCM, 1.5"
+
+                                                                         NCM:6", Sensors:18",
+
+                                                                         Stealth (Aux)
+
+Missile Support 14 RC W:5" 6 4 / 2 1 4+ 4+ 3+ LLC (Arm, Silent), Agile, Arms, Drone Gear
+
+Recce Armiger                    H:8"                    LATM, LVB (Arm), Bay:2, ECM:2, ECCM, 1.5"
+
+                                                         MHG             NCM:6", Sensors:
+
+                                                                         18", Stealth (Aux)
+
+Model                    TV UA MR AR H/S A GU PI EW        Weapons              Traits         Type/           UTOPIA
+                                                                                               Height
+Recon N-KIDU 4 RC (0+), W:6" 5 4 / 2 1 5+ 4+ 5+           HIW (Silent)   Conscript, Comms:1,   Gear
+                                                                             Stealth, TD:1
+                             SK                           MIS (Silent)                           1"
+                                                                         Conscript, Comms:1,   Gear
+Hunter Recon 4 RC (0+), W:6" 5 4 / 2 1 5+ 4+ 5+          MIW (Frag, AI,      Stealth, TD:1       1"
+                                                             Silent)                           Gear
+N-KIDU                       SK                                          Conscript, Comms:1,     1"
+                                                          MIL (Silent)       Stealth, TD:1     Gear
+MP Recon 4 RC (0+) W:6" 5 4 / 2 1 5+ 4+ 5+                                                       1"
+                                                          HIW (Silent)   Conscript, ECM:1,     Gear
+N-KIDU                                                                         Stealth           1"
+                                                             +LRP
+Recon-ECM                4   RC W:6" 5 4 / 2 1 5+ 4+ 5+                  Comms:1, NCM:6",        -
+                                                                         SatUp:6+, Stealth
+N-KIDU
+                                                                                  -
+CommsRecon 2                 RC W:6" 5 4 / 2 1 5+ 4+ 5+
+
+N-KIDU
+
+Battery                  +1  -              -- - ----
+
+(Recon N-KIDU upgrade),
+
+                                                                                                          205
+
+
+LivingRulebook Ver.2.1 UTOPIA MODELS LIST
+
+             Code Name:          Support Armiger                                                         Code Name:             Support N-KIDU
+             Manufacturer:           Kogland                                                             Manufacturer:      Steelgate Central Foundries
+             Unit Type:                                                                                  Unit Type:
+             Height:             Support Armiger                                                         Height:                 Support Drone
+             Weight:               4.1 meters                                                            Weight:                  2.9 meters
+                                    7,100 kg                                                                                       2,500 kg
+
+             While sharing the base chassis of all Armiger        MAR-DK Walker & Ground Modes           Much like its recon variant the Fire Support
+             units, the FE-101 swaps the mobility of bipedal                                             N-KIDU is used in support of its Armiger
+             motive units for a pair of caterpillar tracks.       The MAR-DK is a new Utopian heavy      equivalent. The N-KIDU [F] can deliver a
+             This allows the unit to utilise weaponry that far    support drone design, equipped with    deadly rocket barrage or be armed with guided
+             surpasses its weight class. Due to its low profile   Medium Particle Accelerator and other  missiles for light anti armour work. Like the
+             the Armiger can be used aggressively as it uses      mission specific variant weapons.      FS-101, the N-KIDU [F] is mounted on a set
+             cover to position itself until ready to bring heavy                                         of caterpillar tracks for increased stability and
+             weapons to bear.                                                                            carrying capacity.
+
+             Model             TV UA       MR AR H/S A GU PI EW                                          Weapons            Traits                Type/
+
+                                                                                                                                                  Height
+
+             Support Armiger 13 FS , GP G:5" 8 5 / 1 1 4+ 5+ 5+ HRC (Arm), MGM, Arms, Autopilot, Drone Vehicle
+
+                                 (0-1)                            MRP, LVB (Arm) Bay:2, NCM:6", Offroad:2 1"
+
+             Missile Support 15 FS G:5" 8 5 / 1 1 4+ 5+ 5+ HRC (Arm), MATM, Arms, Autopilot, Drone Vehicle
+
+             Armiger                                              MRP, LVB (Arm) Bay:2, NCM:6", Offroad:2 1"
+
+             Sniper (Support +1  -         - - - - - - - -HRC, +MLC                                                         -
+
+             Armiger upgrade)                                                                            (Arm)
+
+             Model             TV UA MR AR H/S A GU PI EW                                                Weapons                  Traits          Type/
+                                                                                                           MRP              Conscript, Offroad:1  Height
+             Support N-KIDU 5 FS (0+) G:5" 6 4 / 2 1 4+ 5+ 5+                                             LATM              Conscript, Offroad:1  Vehicle
+                                                                                                           LGM              Conscript, Offroad:1
+             Battery Support 8 FS (0+) G:5" 6 4 / 2 1 4+ 5+ 5+                                               -              NCM:6", Offroad:1,      1"
+                                                                                                                                                  Vehicle
+             N-KIDU                                                                                                             SatUp:6+
+                                                                                                                                                    1"
+             Mortar Support 6 FS (0+) G:5" 6 4 / 2 1 4+ 5+ 5+                                                                                     Vehicle
+
+UTOPIA       N-KIDU                                                                                                                                 1"
+                                                                                                                                                  Vehicle
+             Comms Support 2     FS G:5" 6 4 / 2 1 4+ 5+ 5+
+                                                                                                                                                    1"
+             N-KIDU
+
+              Model            TV UA       MR AR H/S A GU PI EW                                          Weapons            Traits                Type/
+
+             MAR-DK                                                                                                                               Height
+
+             MAR-DK            18 GP, FS W:5" 8 5 / 1 2 4+ 5+ 5+ MPA (T),HRP (T,Link),                                      Stable                Gear
+             Barrage
+             MAR-DK                        G:6"                                                          LCW (T), APGL (T)                        2"
+             Bulwark
+             MAR-DK            18 FS W:5" 8 5 / 1 2 4+ 5+ 5+ MPA (T),MATM (T,                                               Stable                Gear
+              Node
+                                           G:6"                   Link), LCW (T), APGL (T)                                                        2"
+
+                               20 FS W:5" 8 5 / 1 2 4+ 5+ 5+ MPA (T),MRL (FT,AA,Link),                                      Stable                Gear
+
+                                           G:6"                                                          LCW (T), APGL (T)                        2"
+
+                               18 GP(CMD), W:5" 8 5 / 1 2 4+ 5+ 5+ MPA (T),HRP (T,Link), NCM:6", SatUP:5+, Gear
+
+                                 FS(CMD) G:6"                                                            LCW (T), APGL (T)  Stable                2"
+
+        206
+
+
+                                                                                        UTOPIA MODELS LIST LivingRulebook Ver.2.1
+
+Code Name:        Commando Armiger                                             Code Name:       Commando N-KIDU
+Manufacturer:           Kogland                                                Manufacturer:  Steelgate Central Foundries
+Unit Type:                                                                     Unit Type:
+Height:           Commando Armiger                                             Height:           Commnado Drone
+Weight:                5 meters                                                Weight:              2.3 meters
+                       6,200 kg                                                                      2,100 kg
+
+The most aggressive of the Armigers, the CO-                  N-LIL Drone      Armed with a bazooka for Anti-Gear operations
+101 is used for headhunting missions and             Commando N-KIDU Upgrade)  the Commando variant N-KIDU has been the
+performs well when paired with the N-KIDU                                      bane of Gear squads across Terra Nova. Fast,
+[C] variant. Similarly armed as its Recce cousin                               agile, and incredibly maneuverable the N-KIDU
+the CO-101 however sports better armour and                                    [C] variant NAI cores tend to display predatory
+is able to utilise a jump pack, making it a very                               behaviour and have been known to stalk their
+difficult target to track amid the chaos of battle.                            targets.
+
+Model             TV UA MR AR H/S A GU PI EW                                   Weapons        Traits                 Type/
+
+                                                                                                                     Height
+
+Commando 14 SK, W:5" 7 3 / 3 1 3+ 3+ 5+ MRL (Arm), MRP, Agile,Airdrop,Arms, Gear
+
+Armiger               GP(0-1) H:8"                                             LVB (Arm), LHG Drone Bay:2, Jetpack: 6", 1.5"
+
+                                                                                              NCM:6", Stealth (Aux)
+
+Grenadier 14 SK W:5" 7 3 / 3 1 3+ 3+ 5+ MGL (Arm), MRP, Agile,Airdrop,Arms,Drone Bay:2, Gear
+
+Commando Armiger                        H:8"                                   LVB (Arm). LHG Jetpack:6",NCM:6",Stealth (Aux) 1.5"
+
+Sniper Commando 14 SK W:5" 7 3 / 3 1 3+ 3+ 5+ MLC (Arm), MRP, Agile,Airdrop,Arms,Drone Bay:2, Gear
+
+Armiger                                 H:8"                                   LVB (Arm) Jetpack:6",NCM:6",Stealth (Aux) 1.5"
+
+Anti-Tank (Commando +1 SK               - - - - - - - -MRP, +LATM                             -
+
+Armiger upgrade)
+
+VTOL (Commando +2 VL (CMD) W:3" - - - - - -                                    -              +VTOL                  Gear
+
+Armiger upgrade)                        H:10"                                                                        1.5"
+
+Model             TV UA MR AR H/S A GU PI EW                                   Weapons        Traits                 Type/               UTOPIA
+
+                                                                                                                     Height
+
+Commando 5 SK(0+), H:8" 5 4 / 2 1 4+ 3+ 5+ BZ (AP:1, PEN:6, Conscript,Airdrop,Agile, Vehicle
+
+N-KIDU                FS                                                       Silent)        Jetpack: 6", Stealth 1.5"
+
+Commando- 7 SK, FS H:8" 5 4 / 2 1 4+ 3+ 5+ BZ (AP:1, PEN:6, Conscript,Airdrop,Agile, Gear
+
+ECM N-KIDU                                                                     Silent)        ECM:1, Jetpack: 6", 1.5"
+
+                                                                                              Stealth
+
+Comms Commando 3 SK, FS H:8" 5 4 / 2 1 4+ 3+ 5+                                -              Airdrop,Agile,Jetpack:6", Vehicle
+
+N-KIDU                                                                                        NCM:6",SatUp:6+,Stealth 1.5"
+
+EMT Commando 2 GP(0-1), SK(0-1), H:8" 5 4 / 2 1 4+ 3+ 5+                       -              Conscript, Airdrop, Vehicle
+
+N-KIDU                FS(0-1), RC(0-1)                                                        Agile, Jetpack: 6", 1.5"
+
+                                                                                              Recovery, Stealth
+
+Battery (Commando +1  -                 -- - ----                              +LRP           -                      -
+
+N-KIDU upgrade),
+
+N-LIL VTOL (Commando +3 VL(0+) H:10" - 3 / 3 - - - - +LRP (Haywire)-                          +VTOL                  Vehicle
+
+N-KIDU upgrade)                                                                                                      1.5"           207
+
+
+LivingRulebook Ver.2.1 UTOPIA MODELS LIST
+
+                                                                Gilgamesh side and rear views.
+
+             Code Name:          Gilgamesh Command Tank                                                          Gilgamesh with side Modules
+             Manufacturer:                  Various                                                                    Added and some
+             Unit Type:                                                                                                Drones for Scale.
+             Height:                      Heavy Tank
+             Weight:                      8.3 meters
+                                165,000 kg (with side modules)
+
+             The lumbering center piece of the Utopian battlefield, Gilgamesh Command
+             Tanks never operate alone. They are surrounded by an army of N-KIDU
+             Drones and Armigers who protect weak points, while the tank attacks.
+             Forward and rear track sections support the top center mounted turret.
+             And modules mounted to the sides of the tracks support additional weapon
+             options and increased drone carrying capability.
+
+             Model              TV UA MR AR H/S A GU PI EW                             Weapons                           Traits                           Type/
+                                                                                                                                                          Height
+               Gilgamesh 30 HT
+             Command Tank                                                                                                                                 Vehicle
+                                                                                                                                                           1.5"
+              (Unreleased)
+                                                                                                                                                          Vehicle
+             Gilgamesh Command              G:6" 11 6 / 4 3 4+ 6+ 5+ MRL (FT+F), MRC (FT+FF, Comms:1,MCV,OffRoad:2,                                        2.5"
+                Tank Body                                                                        Auto), MRC (FT+FF, Auto), Resist:H, Sensors:18", Stable
+                                                                                                 MRC (FT+B+L, Auto), MRC                                  Vehicle
+                                                                                                   (FT+B+R, Auto), APGL                                    2.5"
+
+             Engineering Vehicle +0                                                    -MRC (FT+B+L, Auto),      2x Mechanic (Transported model),
+             (Gilgamesh Command                                                        - MCR (FT+B+R, Auto),     Recovery, Transport (4 N-KIDU or
+             Tank Body Upgrade)                                                        +HCW (R, Reach:3", Link)
+                                                                                                                         1 Armiger)
+
+             Gilgamesh Command +16   (CMD)  11 6 / 2 2 4+ 6+ 4+ HPA (T, PEN:10), Attached: Gilgamesh
+             Tank Turret (Gilgamesh                                                       HRP (T, Link), 2x Command Tank Body, AMS
+             Command Tank upgrade)                                                         HMG (FT, Auto) (Aux), Comms:3, Init:2 (Aux),
+                                                                                                               NCM:18", Resist:H, SatUp:5+,
+                                                                                                                 Sensors:18", Stable, TD:1
+
+              Gilgamesh Support +8          11 6 / 2 2 4+ 6+ 5+ HSC (T, PEN:12, Attached: Gilgamesh Command
+             Tank Turret (Gilgamesh
+UTOPIA       Command Tank upgrade)                                                     Range:6-18 / 36"), Tank Body, AMS (Aux), NCM:9",
+
+                                                                                       HRP (T, Link), 2x Recovery, Resist:H, Sensors:18",
+
+                                                                                       HMG (FT, Auto)                    Stable, TD:1
+
+             Note: A Gilgamesh Command Tank must upgrade to have either a Command Tank Turret or a Support Tank Turret.
+
+             Model              TV UA MR AR H/S A GU PI EW                             Weapons                           Traits                           Type/
+
+                                                                                                                                                          Height
+
+             Mortar Support +8 HT (0-2) - 8 4 / 4 1 4+ 6+ 6+ MGM (T), MFM (T), Attached: Gilgamesh Vehicle
+
+             Module                                                                    HMG (L/R, Auto)                   Body, NAI, Stable                1"
+
+             Missile Support +10 HT (0-2) - 5 4 / 4 1 4+ 6+ 6+ MATM (T), MABM (T), Attached: Gilgamesh Vehicle
+
+             Module                                                                    MSAM (T), HMG (L/R, Auto) Body, NAI, Stable,TD:1 1"
+
+             N-KIDU Transport +2 HT (0+) - 5 4 / 4 1 4+ 6+ 6+ HMG (L/R, Auto) Attached:Gilgamesh Body,NAI, Vehicle
+
+             Module                                                                                              Stable,Transport:3 N-KIDU 1"
+
+        208  Note: A Gilgamesh may have 0, 2, or 4 modules attached to it. These modules count as a support unit for the Gilgamesh command tank that may have up to 4
+             actions. Modules mounted on the left side of the tank will have weapons with a L arc. Modules mounted on the right side of the tank will have weapons with a R
+             arc. Modules must be paired Left and Right but may be mounted on the front or rear set of tracks if only two modules are selected.
+
+
+                                                                        UTOPIA MODELS LIST LivingRulebook Ver.2.1
+
+Code Name:           Constable APE                           Code Name:      Man at Arms APE
+Manufacturer:            Various                             Manufacturer:        Various
+Unit Type:                                                   Unit Type:
+Height:            Augmented Infantry                        Height:        Augmented Infantry
+Weight:                3.4 meters                            Weight:            3.9 meters
+                         800 kg                                                  2,100 kg
+
+The APE is a form of hardened exoskeleton                    When firepower is more important that speed
+originally designed for harsh environment work               the Man at Arms APE is deployed to support
+but now adapted to military tasks. Their small               the Constables. Mounting large caliber weapon
+size and low weight mean they can execute                    for such a small suit, the Man at Arms also has
+dynamic maneuvers with their backpack                        impressive mobility for a support platform, able
+jet packs. Used for scouting missions and                    to relocate to high ground or to a flank easier
+commando operations the APE is a versatile                   than any other support unit.
+weapon platform.
+                                                Marshal APE
+
+Model            TV UA MR AR H/S A GU PI EW                  Weapons        Traits               Type/
+
+                                                                                                 Height
+
+Marshal APE 7 GP(CMD), W:6" 5 4 / 2 1 4+ 4+ 5+ LAC (Arm), LRP, APGL, Airdrop, Arms, Gear
+
+                   SK(CMD)                                   LVB (Arm)      ECM:1, ECCM, 1"
+
+                                                                            Jetpack:8", Stealth
+
+Constable APE 7 GP(0+) W:6" 5 3 / 3 1 4+ 4+ 6+ LAC (Arm), APGL, LVB Airdrop, Arms, Gear
+
+                                                             (Arm)          Jetpack:8", ECM:1, 1"
+
+                                                                            Stealth
+
+Ignus Constable 7  GP W:6" 5 3 / 3 1 4+ 4+ 6+ LFL (Arm), APGL, LVB Airdrop, Arms, Gear
+
+APE                                                          (Arm)          Jetpack:8", ECM:1, 1"
+
+                                                                            Stealth
+
+Suppressor 7       GP W:6" 5 3 / 3 1 4+ 4+ 6+ LGL (Arm), APGL, LVB Airdrop, Arms, Gear
+
+Constable APE                                                (Arm)          Jetpack:8", ECM:1, 1"
+
+                                                                            Stealth
+
+Model            TV UA MR AR H/S A GU PI EW                  Weapons        Traits               Type/              UTOPIA
+
+                                                                                                 Height
+
+Man at Arms 7 SK(0+) W:6" 6 3 / 3 1 4+ 5+ 6+ LAC (Arm), LRP, LVB Airdrop, Arms, Gear
+
+APE                                                          (Arm)          Jetpack:8", Stealth 1"
+
+Sniper Man at 8    SK W:6" 6 3 / 3 1 4+ 5+ 6+ MRF (Arm), LRP, LVB Airdrop, Arms, Gear
+
+Arms APE                                                     (Arm)          Jetpack:8", Stealth 1"
+
+Suppressor 8       SK W:6" 6 3 / 3 1 4+ 5+ 6+ LGL (Arm), LRP, LVB Airdrop, Arms, Gear
+
+Man at Arms APE                                              (Arm)          Jetpack:8", Stealth 1"
+
+Ignus Man at 7     SK W:6" 6 3 / 3 1 4+ 5+ 6+ MFL (Arm), LRP, LVB Airdrop, Arms, Gear
+
+Arms APE                                                     (Arm)          Jetpack:8", Stealth 1"
+
+                                                                                                               209

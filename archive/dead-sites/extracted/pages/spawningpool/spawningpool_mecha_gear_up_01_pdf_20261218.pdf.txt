@@ -1,0 +1,1489 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Dream%20Pod%209/Heavy%20Gear/Gear%20Up%2001.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_gear_up_01_pdf_20261218.pdf
+TITLE: Gear Up 01.pdf
+
+THE OFFICIAL DREAM POD 9 MAGAZINE
+
+Utopian Drones Primer
+
+Heavy Gear Blitz!
+
+Utopian Characters
+
+2nd edition rpg material
+
+Gambit Gear
+
+1000TV Tournament Ready
+Utopian BLITZ! Armies
+
+Doomsday Countdown
+
+Terra Nova Gambit
+
+  Issue 1 : Spring 2010
+
+
+Starter Armies                                            DP9-9067 North Starter Army - $110.00
+                            Locked & Loaded Rulebook (b&w), 12 minis: GP & Fire Support Squads, measuring tape)
+
+                                                         DP9-9068 South Starter Army - $110.00
+                             Locked & Loaded Rulebook (b&w), 11 minis: GP & Fire Support Cadres, measuring tape)
+
+                                                      DP9-9083 Peace River Starter Army - $110.00
+                            Locked & Loaded Rulebook (b&w), 10 minis: GP & Fire Support Squads, measuring tape)
+
+                                                    DP9-9188 Earth PAK/CEF Starter Army - $115.00
+                Locked & Loaded Rulebook (b&w), 47 minis: 2x LHT-67, 2x LHT-71, & GREL Infantry Platoon, measuring tape)
+
+                                                    2
+
+
+Meet The Pod                                                                            Gear Up : Issue 1Spring 2010
+
+Robert Dubois - President & Senior Editor                                               Welcome to the inaugural issue of the new Gear UP, Dream
+Forum Name: rdubois                                                                     Pod 9's Official Magazine! Inside these pages, you'll find
+One of Dream Pod 9's founding members and now its                                       an assortment of official materials for the Heavy Gear
+President, Robert has been a gamer since high school and                                Universe, as well as previews for upcoming products,
+enjoys attending conventions when he can find the time                                  tournament support, and optional rules for field testing.
+between projects. Plus, he really likes his "Pod God" title on
+the forum and being CEO of Paxton Arms in Heavy Gear.                                   The original Gear UP magazine was the fan club magazine
+                                                                                        put out by the company shortly after the release of Heavy
+                      Jason Dickerson - Line Developer                                  Gear. The first of the issues was released in April of 1996
+                      Forum Name: Autel                                                 and featured articles on leagues as well as information on
+                         Line Editor for Heavy Gear and the Asp Aficionado, Jason       regiments affiliated with the North and South.
+                         has been an active member of the Dream Pod community for
+                         years. In 1999, he was involved in the creation of the Hermes  The new magazine features similar traits, but expands on
+                         72 fan site and forums. He has written material in APA Gear    the original idea. Inside each quarterly issue you will find
+                         and Aurora Magazine. Jason lives in Middle Tennessee and       some of these elements:
+                         works with the local Pod Squad members in coordinating
+                         demo events at game stores and conventions.                      Heavy Gear Foundation: Heavy Gear 2nd Edition RPG
+                                                                                              support material.
+Greg Perkins - Artwork & Miniatures Painting
+Forum Name: Mason                                                                         Terra Nova Odyssey: An ongoing comic exploring
+Greg Perkins is trained as an architect and so is always                                      stories relating to the Heavy Gear Universe and
+moving back and forth from traditional and digital media.                                     History.
+On a given day you might find him 3D modelling new Heavy
+Gear units, designing regiment logos, painting miniatures,                                Skunkwerks Field Testing: Official Optional Rules for
+or doing post-production work on illustrations and photos.                                    Heavy Gear Locked & Loaded
+When not working on Pod productions, he can be found
+working on his collection of Grizzly variants.                                            Terra Nova War Stories: League Announcements,
+                                                                                              Support, Rankings, and Battle Reports.
+                      Mariko Kuwahara - Artwork
+                         After graduating in visual communication design, Mariko          Developer's Notes: Articles featuring new products
+                         moved to a suburb of Saitama with her cat where she enjoys
+                         playing video games and reading manga between creating           Official Errata
+                         masterpieces for Heavy Gear.
+                                                                                          Gambit Gear: Brad Bellows' 1000TV tournament-
+Daniel Hinds-Bond - Layout                                                                    ready armies.
+Forum Name: 007design
+A graphic designer, programmer, gamer, and just general                                   Intelligence Briefing: New Combat Groups or Vehicles
+geek-of-all-trades, Daniel lives near Philadelphia with his very                              to add to existing armies.
+understanding wife, Jessica.
+                                                                                        Enjoy exploring the pages!
+                      John Nguyen - Pod Squad Coordinator
+                      Forum Name: jnguyen                                               In This Issue
+                         John Nguyen is an attorney by trade and works full time at
+                         Dream Pod 9. He served briefly in the Canadian Forces. He is   Lance Commander Morgan Wilden  6
+                         Dream Pod 9's Pod Squad Coordinator (Pod Colonel).
+                                                                                        Captain Vassily Gregov         8
+Brad Bellows - Gambit Gear
+Forum Name: Gambit                                                                      Gambit Gear                    12
+A former nuclear engineer who now works with sewage;
+Brad lives in Ottawa, Ontario, Canada with his wife, three                              Terra Nova Odyssey             14
+kids, mortgage and car loan. A fan of Heavy Gear and
+Jovian Chronicles since the days of Mekton and Mecha                                    PK Equipment Layout            15
+Press, he currently spends his spare time playtesting
+new tactics and building new and improved army lists for                                Utopian Rules Primer           16
+Heavy Gear Blitz!
+                                                                                        Sin Cluster Template           18
+                                             3
+                                                                                        Field Testing                  20
+
+                                                                                        Errata                         23
+
+                                                                                        Product Catalog                25
+
+
+In the first days of the Second Invasion, Terra
+Nova was gripped in desperate fighting on
+multiple fronts; however, nowhere were the
+battles fiercer than in the Barrington Basin.
+Terra Nova Gambit - The War for Terra Nova
+Book 2 includes:
+ � Background Information on the CEF's
+
+     Utopian Colonial Corp Allies.
+ � Utopian Uniforms, Ranks, Insignia, and
+
+     Equipment
+ � Technical Data on the Armiger Auto
+
+     Control Suit and the N-KIDU Autos
+ � Technical Data on the refitted HC-3
+
+     Command and Reconnaissance Vehicle
+ � Rules for fielding Utopian Colonial Corp
+
+     Armies and the new CEF HC-3A.
+ � New Regiments of Note for the CEF,
+
+     Utopia, and Black Talon
+ � Advanced League and Campaign rules.
+ � Campaign Scenarios for the Barrington,
+
+     Space, and the Badlands Fronts
+ � Discover the fate of Colonel Arthur and
+
+     the Port Arthur Korps
+ � Datacards for each of the vehicles
+
+     presented in the books.
+
+aVAILABLE nOW
+
+ aT STORE.DP9.COM
+
+                                             4
+
+
+5
+
+
+Lan ce Commander M o rga n W ilden  Lance Commander Morgan Wilden
+
+                                    Born in the Independent Deep City of Ankara on Utopia nearly a year after the conquest of the planet by CEF forces, Morgan was raised by
+                                    her mercenary father and CEF mother, both of whom worked with a variety of groups throughout Utopia. When the CEF allied with Steelgate
+                                    forces and invaded the planet, Morgan's father was working in Olympia, Steelgate's capital. Throughout the nine month campaign, he
+                                    fought alongside the CEF units in his APES suit performing the role of scout.
+
+                                    With the campaign finished, Jace Wilden married the CEF officer he had been working with during the war. Due to official CEF policies
+                                    regarding fraternization with Utopians, Captain Mira Pollance was discharged from service. Morgan was born shortly after the marriage and
+                                    the precocious and odd little girl found herself growing up in a diverse household. Her father taught her his family business as soon as she
+                                    could reach the controls of his APES suit, and her mother taught her CEF tactical doctrines and the Siberian language.
+
+                                    By adulthood, Morgan had mastered the art of piloting the APES, but she was equally talented in drone operation and programming. When
+                                    the call went out for the Colonial Corps, Morgan applied immediately and was placed in the Armiger branch. Her aptitude for controlling
+                                    N-KIDU automatons was considered unusually high and within four years of joining, Morgan had been promoted to 2nd Lancer.
+
+                                    With the invasion of Terra Nova, the need for multi-linguistic officers was greater than ever. Morgan's skills in drone control and CEF tactics,
+                                    combined with fluency in Siberian put her in the leadership position that she currently holds.
+
+                                                                          Profession
+
+                                                                                                                        As an Armiger Pilot and a Platoon commander, Morgan has to
+                                                                                                                        excel at her chosen professions. Her platoon is currently engaged
+                                                                                                                        in commando operations in the Barrington Front on Terra Nova,
+                                                                                                                        and Morgan is discovering that the CEF's tactics are increasingly
+                                                                                                                        becoming troubling. The FLAIL units disturb her to no end and her
+                                                                                                                        sensitivities to Drones and artificial intelligences tell her that the
+                                                                                                                        FLAILS are not what they seem.
+
+                                                                          Attitudes
+
+                                                                                                                        Morgan has trouble interacting with other people. Her conversations
+                                                                                                                        border on the bizarre and inappropriate when it comes to everyday
+                                                                                                                        banter, leading some under her to wonder if she's entirely sane.
+                                                                                                                        While she values the men and women under her command,
+                                                                                                                        she prefers the company of her drones, each of which she has
+                                                                                                                        programmed with customized personalities, and when she is
+                                                                                                                        found inside of her Armiger suit, Morgan finds interactions with
+                                                                                                                        the other pilots much easier as she just considers them extensions
+                                                                                                                        of her NAI matrices.
+
+                                                                          Combat Reactions
+
+                                                                                                                        Morgan's formative years have been spent in training of one sort
+                                                                                                                        or another. If attacked, she would assess her chances of winning
+                                                                                                                        and fight to win. Inside of her Armiger suit, she is a terror on the
+                                                                                                                        battlefield. Her drone mastery skills allow her to coordinate more
+                                                                                                                        units than are possible by the specs of her Armiger suit and baffles
+                                                                                                                        even experienced pilots.
+
+                                                                          Contacts
+
+                                                                                                                        Jace Wilden (Age 25 UY, Specialties: Scouting and APES piloting)
+                                                                                                                        Father and mercenary pilot
+
+                                                                                                                        Mira Pollance (Age 22 UY, Specialties: Tactics)
+                                                                                                                        Morgan's Terran Mother and former CEF officer
+
+                                                                                                                        Tate Wilden (Age 9 UY, Specialties: Engineering, Computers)
+                                                                                                                        Morgan's younger brother.
+
+                                                                                                                        *UY - Utopian Years
+
+                                                                                 6
+
+
+                                                               Skill: NAI DRONE WRANGLING
+
+                                                               Related Stat: Creativity
+                                                               Complex: Y
+                                                               Specializations: N-KIDUs, Bug Series,
+                                                               Gilgamesh Class NAIs
+
+                                                               This skill is utilized by Utopian Armiger,
+                                                               APES, HC-3A, and Gilgamesh Drone Tank
+                                                               pilots and operators to manage large
+                                                               swarms of Near Artificial Intelligence
+                                                               Drones and Automatons. This skill is also
+                                                               used to maintain NAI Matrices and minor
+                                                               programming upgrades and wipes of an
+                                                               NAI's memory bank.
+
+                                                               Armiger Pilot SUit
+
+                                                               Mass: 2 kilograms
+                                                               Cost: 3,000 Krons
+                                                               Armor: 25
+                                                               Encumberance: 0
+                                                               Concealable: Somewhat
+                                                               Note: The Pilot Suit has a RSF Protection
+                                                               Rating of 5/rads per hour.
+
+                                                               With the helmet in place, the suit has an
+                                                               enclosed environmental system capable
+                                                               of supporting the wearer in a vacuum or in
+                                                               toxic locations for up to ten hours. Most
+                                                               pilots carry replacement cartridges for
+                                                               their helmets. Each cartridge is rated for an
+                                                               additional 10 hours of added protection. In
+                                                               addition, the wave dye material adds a degree
+                                                               of camouflage (+1 to Camouflage).
+
+               Attributes                                                  Vital Statistics
+                                                                                      12 Utopian Years
+AGI  1 APP     0 BLD       -1 CRE                2 FIT   0     Age                          1.72 meters
+                                                               Height                     63 kilograms
+INF  0 KNO     2 PER       1 PSY                 -1 WIL  0     Weight                               Black
+                                                               Hair Color                          Green
+STR  0 HEA     0 STA       20 UD                 3 AD    4     Eye Color
+
+Skill          CPLX Lvl +/- Skill                CPLX Lvl +/-                                              Heavy Gear RPG
+Mechanics               3 2 Communications         Y 32
+Tactics                 3 2 Computer               Y 32
+Notice                  2 1 Electronic Warfare     Y 32
+Combat Sense            2 1 Electronics            Y 22
+Leadership              2 0 Electronic Design      Y 22
+Survival                2 2 Mechanical Design      Y 22
+Camouflage              2 2 Navigation             Y 22
+Small Arms              2 1 Armiger Pilot          Y 42
+Parachuting             2 1 Armiger Gunnery        Y 21
+Melee                   2 1 NAI Drone Wrangling    Y 32
+Heavy Weapons           21
+First Aid               12
+Throwing                11
+Hand-to-Hand            11
+Dodge                   11
+
+                                        7
+
+
+Captain Vassily Gregov  Captain Vassily Gregov
+
+                        Vassily Gregov was born in the wintery wastelands in a small domed town near New Moscow on Earth. His parents were party members
+                        who served throughout the global conflict that brought the New Earth Commonwealth to power, and were influential in setting up the local
+                        garrisons. Vassily's father was a well respected officer in the NECAF (New Earth Commonwealth Armed Forces) and an avid outdoorsman.
+                        In his youth, Vassily would follow his dad on exploring the snow swept tundras in Siberia or the harsh mountains and deserts in Central
+                        Asia. When the CEF was formed to conquer the colonies, the young Vassily desperately wanted to join to see the new worlds, but his young
+                        age prevented him. His life changed a few years later with the news of the fleet's exploits.
+
+                        After the disastrous campaign waged by the 8th fleet on Terra Nova, the need to rearm and enlist new blood gave Vassily the opportunity to
+                        join the CEF. At the time, Vassily had been a member of NECAF and a patrol leader in the North American wastelands, but once he received
+                        his transfer, the young officer was sent to the colony of Caprice where he made his mark. His scout platoon was responsible for twenty two
+                        Liberati cells being found and destroyed in the two years on the inhospitable planet. The rogue elements of Caprice placed a tremendous
+                        bounty on his head and CEF command deemed it appropriate to transfer the talented officer to test out the refitted HC-3 vehicles on Utopia.
+
+                        His insight on scouting provided the developers with optimal loadouts and improvements to the HC-3 as well as the inclusion of the NAI
+                        Matrices. As a result of his participation in the testing, Vassily's combat group was the first to receive the new HC-3's.
+
+                                                        Profession
+
+                                                                                                Vassily is a company level officer in charge of a mix of Grels and human
+                                                                                                personnel, but he is also a member of the Party. He is on the surface a
+                                                                                                consummate example of what a proper CEF officer should be; however,
+                                                                                                Vassily has two terrible secrets that could mar his perfect image and get
+                                                                                                him discharged from his command. His Kassandra class Grell partner in his
+                                                                                                HC-3 who has followed him from post to post since his days in the NECAF is
+                                                                                                secretly his lover. He has kept her from undergoing repeated hypnotraining
+                                                                                                proscribed for Grels by manipulating the rotation. His second secret and one
+                                                                                                that would likely get him executed if discovered is the fact that he passed
+                                                                                                on information of the FLAIL program to Utopian rebels after discovering the
+                                                                                                program's source for upgrades.
+
+                                                        Attitudes
+
+                                                                                                Outwardly, Vassily is a hard man with little patience for incompetence and
+                                                                                                laziness. He admires the Grels' work ethic and efficiency over his human
+                                                                                                subordinates and makes a regular point of comparing the two to motivate
+                                                                                                the human members under his command. Under the gruff exterior is a man
+                                                                                                passionate about exploration. He joined the CEF to see new worlds and
+                                                                                                discover what the galaxy could offer him. Vassily loves being in the scouts
+                                                                                                since he has a greater deal of autonomy in the field.
+
+                                                        Combat Reactions
+
+                                                                                                Vassily is a trained soldier and is rarely found outside of his command.
+                                                                                                If attacked he would quickly take the fight to the aggressor and call for
+                                                                                                reinforcements. If retreat is needed he would reluctantly make the choice and
+                                                                                                fall back to a location where help could be waiting. Vassily is known to bears
+                                                                                                grudges for long periods of time and would likely hunt down anybody that
+                                                                                                would attack him or his men even after they escaped.
+
+                                                        Contacts
+
+                                                                                                Mikhail Gregov (Age: 63 TY, Specialties: Tactics and Scouting),
+                                                                                                Vassily's father and former NECAF Colonel
+
+                                                                                                Kassandra Kathi-8896 (Age: 10 TY, Specialties: Communications and
+                                                                                                Electronic Warfare) Vassily's Grel lover
+
+                                                                                                Coleen Gephardt (Age: 22 TY, Specialties: Espianoge and Guerilla Warfare)
+                                                                                                Utopian rebel contact
+
+                                                                                                Colonel Anya Volkof (Age: 46 TY, Specialties: Command and Tactics)
+                                                                                                Commander of the 878th HT Battlegroup and Vassily's commander.
+
+                                                                                                �TY - Terran Years
+
+                                                                     8
+
+
+                     Attributes                                                  Vital Statistics
+                                                                                             32 Terran Years
+AGI           1 APP  0 BLD       0 CRE                 2 FIT  1      Age                          1.88 meters
+                                                                     Height                      82 kilograms
+INF           1 KNO  0 PER       1 PSY                 0 WIL  0      Weight                              Blond
+                                                                     Hair Color                            Grey
+STR           0 HEA  0 STA       25 UD                 4 AD   5      Eye Color
+
+Skill                CPLX Lvl +/- Skill                CPLX Lvl +/-                                              Heavy Gear RPG
+Combat Sense                  3 1 Electronic Warfare     Y 32
+Leadership                    3 1 Gunnery (Ground)       Y 31
+Tactics                       3 2 Communications         Y 20
+Survival                      3 2 Human Perception       Y 20
+Camouflage                    3 2 Stealth                Y 21
+Small Arms                    3 1 NAI Drone Wrangling    Y 22
+Notice                        21
+First Aid                     20
+Streetwise                    21
+Swimming                      21
+Athletics                     21
+Parachuting                   21
+Melee                         21
+Drive                         21
+Dodge                         21
+Intimidate                    10
+Throwing                      11
+Hand-to-Hand                  11
+
+                                        9
+
+
+Operation: Drop Bears Dive
+
+An Exclusive eBook for the 08th Drop Bears Regiment
+
+available soon on drivethrurpg.com
+
+                                            10
+
+
+Barrington Gates. Baja. Red Cliffs. Battles that
+the 08th had paid for in blood against the CEF
+over thirty cycles ago and now the enemy had
+returned. Corporal Vandenbosche gripped the
+control sticks on either side of him in the dark
+cockpit of his Koala. Anger welled up inside of
+him as he thought of the loss of his family in the
+orbital bombardments dropped so casually on
+his home town.
+
+Today, he would repay the invaders. His regiment
+would drop from the skies and rain hell down
+upon the enemy. Looking through his Gear's
+omni-camera, Vandenbosche saw the green
+light and his squadron commander readying
+himself to jump from their Orca transport. As
+Sergeant Mason engaged his Gear's SMS and
+leaped out of the open bay door, he called over
+the radio, "Boys, I'll meet ya on the ground. Give
+'em hell!"
+
+Vandenbosche grinned at his sergeant's order
+and moved to position himself on the launch
+track. The clear blue skies seemed incredibly
+inappropriate for the bloody work in store for
+the Crazy Eights.
+
+The WFPA 08th Airborne Regiment is one of
+the oldest regiments in the Western Frontier
+Protectorate. As a distinguished regiment, the
+unit is instrumental in many of the key battles
+the league has waged and represents among
+the best examples of the WFPA's soldiers and
+traditions.
+
+Operation Drop Bears Dive explores this unique
+regiment's history and the developments they
+introduced to the battlefield. In this book you
+will find:
+
+ Unit History and Traditions
+
+ WFPA Ranks, Insignia, and Uniforms
+
+ 10 New Campaign Scenarios
+
+ War of the Alliance Rules for
+    Northern Leagues and the CEF
+
+ HACS-01 HG Para/AST Koala Development
+    History, Technical Data, and Variants
+
+ Five Special Characters with
+    RPG information and Blitz!
+    rules for fielding them.
+
+ A Bonus Southern City Militia Army List.
+
+                                           11
+
+
+Gambit Gear      CEF HOVER RECON GROUP
+
+                 1000 TV, Priority Level 3
+                 4 Combat Groups, 5 Command Points
+
+                 Rapid Recon & Patrol Squad (Specialist, 120 Base TV)
+
+                 Veteran
+
+                 Lead HC-3A is Army Commander
+
+                 2 HC-3A
+
+                 Options:
+
+                 Add +1 to Ld of lead HC-3A (+10)
+
+                 Add +1 to Def and Ld of lead HC-3A (+20)          150 TV Total
+
+                 Light Hovertank Squad (Core, 220 Base TV)         230 TV Total
+                    2 LHT-71
+                    Options:
+                    Swap all LPA for HGLC (+10)
+
+                 Interdiction Frame Squad (Auxillary, 205 Base TV)
+
+                 CF6-16
+
+                 F6-16
+
+                 2 BF2-21
+
+                 Options:
+
+                 Add MMP to 2 BF2-21 (+10)
+
+                 Add DMP to CF6-16 and F6-16 (+30)                 245 TV Total
+
+                 FLAIL Infantry Platoon (Specialist, 205 Base TV)  300 TV Total
+                    4 FLAIL Infantry Squads
+                    Options:
+                    Add 2 Light Mortar (+30)
+                    Add 2 Rocket Launcher (+20)
+
+                 TV Available for additional options                   75 TV
+
+                 Tactics:
+
+                 Use your speed and hover units to your advantage. Keep the
+                 RR&P and Frame squads at a distance to snipe and provide EW.
+                 Use your FLAIL-equipped units for close assault against enemies
+                 and objectives. Bring Earth's wayward children back into the fold!
+
+                 Purchases required to build this army:
+                 1 x CEF HC-3 Two-Pack
+                 2 x CEF/PAK LHT-71 Hovertank
+                 1 x CEF Interdiction Frame Squad Box
+                 1 x FLAIL Platoon Pack
+
+             12
+
+
+Colonial Corps Combat Platoon                                   Tactics:
+
+1000 TV, Priority Level 3                                       Your troupes are hard-hitting, but the drones are fragile. Avoid
+4 Combat Groups, 5 Command Points                               getting hit, if possible. Use the stealth Recce Troupe to snipe from
+                                                                a distance and designate targets for the Support Troupe's HGMs
+Armiger Automation Control Recce Troupe                         and AGMs. The Commando Troupe can rapidly speed over the
+(Auxiliary, 260 Base TV) Veteran                                terrain to exploit defensive weaknesses. The Armored Infantry
+Lead RE-101 is Army Commander                                   can be airdropped from reserve to seize objectives or cause major
+                                                                disruptions to enemy battle plans. Conquering Terra Nova is the
+   2 Armiger ACU RE-101                                         key to the salvation of your own planet.
+   4 N-KIDU [R]
+   Options:                                                     Purchases required to build this army:
+   Swap 2 N-KIDU [R] ECM(2) for ECM(3) (+10)                    1 x CO-101 Two-Pack 1 x N-KIDU [C] Four-Pack
+   Swap 2 N-KIDU [R] ECM(2) for TD(3) (+10)                     1 x FS-101 Two-Pack 1 x N-KIDU [F] Four-Pack
+   Add Stealth (2) to TD3 N-KIDU [R]s (+10)                     1 x RE-101 Two-Pack 1 x N-KIDU [R] Four-Pack
+   Add Stealth (4) to both RE-101s (+20)                        1 x Alpha Squad
+   Add Satellite Uplink to Lead RE-101 (+5)
+   Add +1 to Leadership of lead RE-101 (+10)  325 TV Total
+   Army Commander Upgrade: +1 to Ld (+10)
+
+Armiger Automation Control Support Troupe     260 TV Total
+(Auxiliary, 240 Base TV) Veteran
+
+   2 Armiger ACU FS-101
+   4 N-KIDU [F]
+   Options:
+   Swap 1 N-KIDU [F] MRP/9 for AGM (+10)
+   Add +1 Leadership to Lead FS-101 (+10)
+
+Armiger Automation Control Commando Troupe
+
+(Auxiliary, 250 Base TV)
+
+2 Armiger ACU CO-101
+
+4 N-KIDU [C]
+
+Options:
+
+Swap Lead CO-101 HGLC for LGL (+0)            250 TV Total
+
+Augmented Armored Infantry Troupe             65 TV Total
+(Auxiliary, 55 Base TV)
+
+   1 Marshall Golem
+   3 Constable Golems
+   Options:
+   Swap 1 Constable VLAC for LGL (+10)
+   Swap 1 Constable VLAC for MFL (+0)
+
+TV Available for additional options:          90 TV
+
+                                                            13
+
+
+Ter r a Nova Ody s s ey  Primary Solutions - Part 1                           Spartans
+
+                         Hear my story brothers and sisters. I will tell you
+                         something from the mists of time. There have always
+                         been warriors that have dominated their eras.
+
+                                                                                        Samurai
+
+                                                                              Vikings
+
+                                                                                        mongols
+
+                         But none have ever matched the Prime Knights.
+
+                         14
+
+
+Prime Knight Equipment
+
+             1
+                                                                      2
+                                                                                                                                                                8
+                                                                                                     9
+
+                                    3
+
+                                                              6
+                                                                                    7
+
+                                      4
+
+5A  5B
+
+1. Volgograd Gate (Volgate) Crest                               6. Armory Industries Series IV Nanite Housing Chamber
+2. Shelter Quarter/Camouflage Poncho                            7. Identification Badge
+3. Caliburn Systems MKIII Combat Knife                          8. Celestial Harmonics Combat Wave Communications System
+4. Integrated Composites Battle Pack System
+5. Integrated Composites Combat Harness (A. Complete; B. bare)  9. Armory Industries Series II Nanite Induction
+                                                                   and Rebreather System with Combat HUD.
+
+        15
+
+
+Utopian Drones  Utopian Special Rules Primer
+
+                With the release of Terra Nova Gambit, a new army was introduced for players to utilize in the first major invasion front of the new CEF
+                plans of conquest. Unlike the conquered Edenite forces, the Utopians enjoy a position akin to a lesser partnership to the CEF forces. The
+                Utopians primarily serve as flanking or forward reconnaissance units to the Earther's Korps, and on the table top battlefields, the Utopians
+                forces serve nicely in position as well, though they can easily be fielded as a full army on their own as well.
+
+                Central to the Utopian forces is the N-KIDU Automatons supported by manned Armigers and APES infantry. The N-KIDUs bring new
+                abilities to the field with their unique NAI (Near Artificial Intelligence) systems as well as their ability to perform Pin Point Barrages. As a
+                result of their limited artificial intelligence, N-KIDU's are completely different from Terra Novan drones. They are capable of operating as
+                individual units with their own actions and skills, but are governed by a few new rules.
+
+                N-KIDU systems have flexible skills derived form two sources in the game. This represents either a pool of shared processing power from
+                a Shared Intelligence Network (SIN) when four or more N-KIDUs are near each other or when they are under the influence of the NAI Matrix
+                devices installed on various manned vehicles, the foremost of these are the Armiger ACUs, which were designed specifically with this task.
+                Under normal circumstances a lone N-KIDU will only have basic skills (Attack, Defense, and EW at skill level 1), but while being boosted
+                through their SIN or NAI Matrix the skill levels are boosted temporarily (Attack, Defense, and EW to skill level 2). In addition to skill boosts,
+                the N-KIDUs generate basic abilities of command while in a SIN cluster (LD 1), or while under the influence of a NAI Matrix, the N-KIDUs
+                benefit from the leadership of the controlling unit.
+
+                To determine which N-KIDUs gain the skill boost, at the beginning of the combat turn check to see if they are within 10 inches from any
+                friendly unit equipped with an NAI Matrices or if four drones are within 10 inches of each other. Any N-KIDU units that meet these guidelines
+                is considered to be at the boosted skill for the duration of the turn. If a N-KIDU is out of range at the end of a turn, their skills revert back
+                to the basic skill level.
+
+                                                 SIN Cluster Example
+
+N-KIDUs                                                               At the start of Combat Turn 2, Greg checks to see which
+                                                                      of his N-KIDU's will be at the boosted range. He quickly
+Neural Kinetic Drone Interceptor Unit or more                         measures using either the template provided in this
+frequently just called N-KIDUs (pronunced                             issue or his measuring tape. He has carefully set up a net
+in-kee-do) are Near Artificial Intelligence                           of Armigers and Golems to cover most of his N-KIDUs,
+Automatons developed for the Utopian                                  but four of the N-KIDU's have fallen outside of the range
+Colonial Corps. These NAI's are housed in                             of the Armigers. He checks to see if these N-KIDU's are
+white plastic shells with small hover thrusters                       within 10 inches of each other. He breathes a sigh of
+intergrated into their systems. The NAI's act                         relief when he sees that they do. Since there are four
+as the pilot of the N-KIDUs and in the event of                       N-KIDUs, they are able to benefit from a SIN skill boost
+catastrophic malfunction or damage they are                           for this turn.
+capable of ejection. If using the new Survivor
+Upgrades in Terra Nova Gambit, the N-KIDUs                            The following Combat Turn, Greg checks his N-KIDUs
+are eligible for the skills and the optional                          again and notices that some of them have fallen outside
+ejection rules.                                                       of NAI Matrix influence. This time only three N-KIDUS
+                                                                      are within each other's influence. None of these drones
+                                                                      will benefit from any skill boost this turn.
+
+                NAI Matrix Skill Boost Example
+
+                Greg's Utopian forces have a number of units that have NAI Matrices either native to their system, such as the Armigers, or Golems that he
+                has upgraded with the option. Unlike a SIN, an N-KIDU only needs to be within 10 inches of a unit equipped with a Matrix to get the benefits
+                of the skill boost. Like the SIN Cluster, this measurement is done at the beginning of the Combat Turn.
+
+                                                 As seen in the photo, the N-KIDU Fs are in range of the Armiger FS, but the N-KIDU
+                                                 Ts have fallen behind. The N-KIDU Ts will not benefit from the Armiger's NAI Matrix.
+                                                 Greg looks to see if any other units equipped with a matrix are nearby. He notices that
+                                                 one of his Golems is near some of the N-KIDU Ts and measures to find that two of
+                                                 those units will fall in the influence zone and will benefit from a skill boost.
+
+                                                 In addition to variable skills, the N-KIDUs have a unique capability to make a
+                                                 simultaneous attack on a target by initiating a Pin Point Barrage. The benefits from
+                                                 this action is a temporary increase in the initiating drone's attack skill as well as giving
+                                                 the weapon system used in the attack the equivalent of a weapon link. This maneuver
+                                                 is particularly attractive to use against highly armored or high value targets. The
+                                                 downside to this action is the vulnerable situation the N-KIDUs are left in after firing
+                                                 the barrage. Since participating units need to be within 10" of the initiating N-KIDU,
+                                                 this cluster is wide open to retaliatory strikes by area of effect (AE) weaponry.
+
+                                                 16
+
+
+Step-By-Step Pin-Point Barrage Example
+
+John is fielding his N-KIDU SIN Clusters against a tank heavy Northern
+Guard force played by Robert. John has maneuvered his clusters to take
+out the Northern Guard's Army Commander, who is in an Aller Tank and
+on John's list as an objective target. Seeing an opportunity to engage in
+a Pin Point Barrage, John goes through the steps of initiating fire. His
+SIN Cluster is filled with 12 F type N-KIDUs equipped with MRP/9s.
+
+ 1. The initiating N-KIDU F gets a lock on an Aller, and chooses to
+      fire a direct shot at the Aller using the PPB rule.
+
+ 2. John can check to see if there are any other N-KIDU Fs within
+      10" of each other and have an action available to it.
+
+ 3. Next, John needs to see if all of the N-KIDU Fs are in range of
+      the Aller and able to acquire a Lock.
+
+ 4. Robert knows that this is a communications event and can be blocked with ECM so attempts to block
+      the Pin Point Barrage with ECM from his Cheetah.
+
+ 5. In this case, the N-KIDUs manage to overcome the ECM and since there are no interruptions, John
+      calculates the temporary attack bonus for the initiating drone as well as any bonuses or penalties from
+      the initiating drones weapons, movement, etc.
+
+ 6. For every 3 N-KIDUs participating in the barrage they increase their skill and link by +1. John then rolls
+      the initiating drones attack (For this example he'll use full ROF towards increasing damage). Given
+      the above example of a full twelve N-KIDU barrage, the MRP/9's would have a the equivalent of a four
+      weapon link. The initiating drone rolls his attack skill dice, which is currently a total of 6 (2 for base + 4
+      for the temporary PPB bonus) and does reasonably well scoring a total of 6 after all of the modifiers.
+
+ 7. The Aller at this point has to make four defense rolls against the 6 that the initiating N-KIDU rolled. It's
+      likely that it will take damage from this roll.
+
+ 8. At this point, all twelve N-KIDUs have expended their actions for the round and are likely in a formation
+      that will seriously put them in harms way from enemy AE weaponry.
+
+Utopian Armies
+
+The final feature of N-KIDUs is the N-KIDU Durability ability. There are a number of benefits from Durability. First, the N-KIDUs are immune
+from any penalties incurred from stun markers. Secondly, since the N-KIDUs are immune to stun effects, but can take a voluntarily take a
+stun token, they can perform a crash stop as detailed on Locked & Loaded pg. 19. This benefit allows a N-KIDU at combat speed to crash
+stop to stationary and fire without the stun penalty. The downside to this tactic is that the drone is left at stationary with related defense
+penalties.
+
+In addition to unique drones, the Utopians also have their Armigers, APES, and HC-3A's           Wave Dye
+equipped with NAI matrices allowing them to seize control of the N-KIDUs attached to their
+unit and to offer the a larger passive area for any N-KIDUs to utilize greater processing power  Developed in the last four years in the
+for upgraded skills.                                                                             state of Kogland, this durable material has
+                                                                                                 embedded reactive chemicals and nano-tube
+The Command and Control ability that NAI Matrix equipped units can initiate takes an action      architecture that allow the wearer to program
+to perform and is considered a communications event. This ability allows any single N-KIDU       the material to mimic local camouflage needs.
+under the direct command of the control unit to utilize the Armiger skills for the rest of the   A second generation wave dye was introduced
+combat turn. This ability is particularly useful for low number Pin Point Barrages or crucial    to some Pathfinder APES units prior to Terra
+attacks by N-KIDU [C] that might be out of range of any clusters or NAI influence. This ability  Nova's invasion. This material utilizes optical
+is enabled when the control unit activates.                                                      imaging to project the surroundings onto the
+                                                                                                 wave dye creating a nearly perfect illusion of
+That wraps it up for this primer. I hope you enjoy playing the Utopians as they aid the CEF in   invisibility over most of the armor skin.
+the conquest of Terra Nova. Keep an eye out for the next issue for more Utopian information
+and a super secret best friend of the N-KIDU.
+
+17
+
+
+    Utopia Sin Cluster Template
+
+    10" DIAMETER
+
+                  R                   H
+           AD                       E
+    IUS                          R
+                              E
+18                         N
+
+                     C E                 CO
+
+                                                     CLU
+                                                 ST
+                                             E R
+
+                                             SI N
+
+
+Utopia Sin Cluster Template
+
+              R                   H
+       AD                       E
+IUS                          R
+                          E
+                       N                              19
+
+                 C E                 CO
+
+                                                 CLU
+                                             ST
+                                         E R
+
+                                         SI N
+
+
+Field Tes t in g  Field Testing
+
+                  As part of a brand new series of articles look for new field testing optional rules. Forthcoming issues will feature more and more of these
+                  optional rules for you to try out with your games, and we welcome any feedback from your games on our forums at www.DP9forum.com.
+
+                  Optional Defense Modifiers: Tired of having your Mammoth blow up so quickly? Think Cheetahs and HC-3As are too hard kill? Try these
+                  rules. Instead of basing defensive scores on speed and maneuverability, take the speed modifiers out of the equation and base the modifiers
+                  on the 2nd Edition maneuver values only. If a unit is Stationary, it will incur a -1 penalty to its maneuver score in Walker Mode or a -2
+                  penalty when in Ground or Hover Mode. If at Combat Speed, the unit uses its maneuver value. Finally at Top Speed, the unit applies a +1
+                  to its maneuver score. For your convenience we have made all of the adjustments below along with some notes on every unit that has
+                  oddities associated with it. Some units can benefit from removing certain decreased maneuverability issues by paying an increased TV cost.
+
+                  Generic Units         Maneuver        Primary Movement  Secondary Movement  Notes
+                                                   0  Type Stop Cbt Top   Type Stop Cbt Top
+                  Model                           -1                                          No Change from Blitz
+                  Bricklayer                             W -1 0 1             G -2 -2 -1      No Change from Blitz
+                  Field Gun                   None                                            No Change from Blitz
+                  Infantry Squad              None       W 111                G 111
+                  ATV Infantry Squad          None                            G 001
+                  ORV Infantry Squad          None       W 111                G 111
+                  Sniper Squad                           W -1 0 1
+                  Stonemason                       0
+
+                  Northern Units        Maneuver        Primary Movement  Secondary Movement  Notes
+                                                  -2  Type Stop Cbt Top   Type Stop Cbt Top   Increase Maneuver to -1 for +10 TV
+                  Model                           -3
+                  Aller                           -1     W -2 -1 0            G -4 -2 -1
+                  Badger APC                      -1     W 123                G -5 -3 -2
+                  Bandit Hunter Klemm              2     W 012                G -3 -1 0
+                  Bear                             1     W 123                G -3 -1 0
+                  Black Cat                        2     W 123                G 023
+                  Bobcat                           2     W -3 -2 -1           G -1 1 2
+                  Cheetah                         -2     W -2 -1 0            G 023
+                  Cheetah Paratrooper             -1     W -2 -1 0            G 023
+                  Command Mammoth                  1     W -2 -1 0
+                  Den Mother                       1     W -2 -1 0        G -3 -1 0
+                  Ferret                          -1                      G -1 1 2 Maneuver was decreased to -1 in Walker Mode
+                  Ferret MkII                     -2     W -1 0 1         G -1 1 2 Maneuver was decreased to -1 in Walker Mode
+                  Grizzly                          0     W -1 0 1         G -3 -1 0
+                  Hardy Aller                      0     W -1 0 1         G -4 -2 -1
+                  Hunter                           0     W 012            G -2 0 1
+                  Hunter Commando                  1                      G -2 0 1
+                  Hunter Paratrooper              -1     W -2 -1 0        G -2 0 1
+                  Jaguar                          -1     W -2 -1 0        G -1 1 2
+                  Jaxon                           -1     W -3 -2 -1       G -3 -1 0
+                  Klemm                           -1     W -2 -1 0        G -3 -1 0
+                  Kodiak                          -2                      G -3 -1 1
+                  Mad Dog R                       -1     W 012            G -3 -1 0
+                  Mammoth                         -2     W -2 -1 0
+                  Mauler Bear                      1     W -2 -1 0        G -3 -1 1
+                  Naval Support Aller             -1     W -2 -1 0        G -4 -2 -1
+                  Panther                         -1     W 123            G -1 1 2
+                  Peacemaker Razorback            -1     W -1 0 1         G -3 -1 0
+                  Rabid Grizzly                    2     W -2 -1 0        G -3 -1 0
+                  Razorback                        0     W -3 -2 -1       G -3 -1 0
+                  Strike Cheetah                  -1     W -1 0 1         G 023
+                  Stripped Down Hunter            -2                      G -2 0 1
+                  Thunder Grizzly                  0     W -1 0 1         G -3 -1 0
+                  Thunderhammer                   -2     W -1 1 2
+                  Tiger                            0     W -2 -1 0        G -2 0 1
+                  Tyburr                           1                      G -4 -2 -1
+                  Weasel                           1                      G -2 0 1
+                  White Cat                                               G 012
+                  Wild Ferret                                             G -1 1 2 Maneuver was decreased to -1 in Walker Mode
+
+                                                                          20
+
+
+Southern Units        Maneuver        Primary Movement  Secondary Movement  Notes
+                                 1  Type Stop Cbt Top   Type Stop Cbt Top   Increase Maneuver to -1 for +10 TV
+Model                            0                                          Increase Maneuver to -1 for +5 TV
+Anolis R                         0     W 012                G -1 1 2
+Asp                              0     W -1 0 1             G -2 0 1
+Basilisk                         1     W -1 0 1             G -2 0 1
+Black Adder                      1     W -1 0 1             G -2 0 1
+Black Mamba                     -3     W 012                G -1 1 2
+Black Mamba MP                   1     W 012                G -1 1 2
+Caiman APC                      -1                          G -5 -3 -2
+Chameleon                        0     W 012                G -1 1 2
+Cobra MP                         0     W -2 -1 0            G -3 -1 0
+DartJager                       -2     W -1 0 1             G -2 0 1
+Desert Viper                     1     W -1 0 1             G -2 0 1
+Fire Dragon                     -2     W -3 -2 -1           G -4 -2 -1
+Green Mamba                     -1     W 012                G -1 1 2
+Hetairoi                        -1                          H -4 -2 -1
+Hittite                          1     W 012                G -3 -1 0
+Hun                              1     W 012                G -3 -1 0
+Iguana                           1     W 012                G -1 1 2
+Iguana Commando                  1     W 012                G -1 1 2
+Iguana MP                        0     W -1 0 1             G -1 1 2
+Iguana Paratrooper               0     W -1 0 1             G -1 1 2
+Jager                           -1     W -2 -1 0            G -2 0 1
+Jager Paratrooper               -2     W -3 -2 -1           G -2 0 1
+King Cobra                      -1     W -2 -1 0            G -3 -1 0
+Naga                             0     W -1 0 1             G -4 -2 -1
+Python                          -1                          G -3 -1 0
+Rattlesnake                     -2     W -3 -2 -1           G -2 0 1
+Recon Hun                        0     W -1 0 1             G -3 -1 0
+Sagittarius                      0     W -1 0 1
+Sidewinder                       1     W 012                G -2 0 1
+Silverscale                     -1     W -2 -1 0            G -2 0 1
+Snakeeye Black Mamba             0     W -1 0 1             G -1 1 2
+Spitting Cobra                  -2                          G -3 -1 0
+Stripped Down Jager                                         G -2 0 1
+Visigoth                                                    G -4 -2 -1
+
+Peace River Units     Maneuver        Primary Movement  Secondary Movement  Notes
+                                -1  Type Stop Cbt Top   Type Stop Cbt Top
+Model                           -1                                          Maneuver was decreased to -1 in Ground Mode
+Cataphract                       0     W -2 -1 0            G -3 -1 0       No Change from Blitz
+Crusader MkIV                          W -2 -1 0            G -3 -1 0       Increase Maneuver to -1 for +10 TV
+Coyote                      None       W -1 0 1             G -3 -1 0       Maneuver was decreased to -1 in Ground Mode
+Heavy Weapons Squad             -3     W 111
+Hoplite APC                      1                          G -5 -3 -2      No Change from Blitz
+Pit Bull                        -2     W 012                G -2 0 1
+Red Bull MkII                    1     W -3 -2 -1           G -4 -2 -1
+Shinobi                          1     W 012                G -1 1 2
+Skirmisher                             W 012                G -1 1 2
+Spotter Squad               None       W 111
+Warrior                          0     W -1 0 1             G -2 0 1
+Warrior MkIV                     0     W -1 0 1             G -2 0 1
+
+PAK Units             Maneuver        Primary Movement  Secondary Movement  Notes
+                                -1  Type Stop Cbt Top   Type Stop Cbt Top
+Model                                                                       No Change from Blitz
+Badlands Python             None       W -2 -1 0            G -3 -1 1       No Change from Blitz
+GREL Infantry Squad         None       W 111                                Increase Maneuver to 0 for +10 TV
+GREL Morgana Squad                     W 111                H -4 -2 -1      Increase Maneuver to +1 for +5TV
+HPC-64                          -2                          H -2 0 1        Increase Maneuver to -1 for +5 TV
+HC-3A                            0                          H -4 -2 -1      Increase Maneuver to -1 for +5 TV
+HT-68                           -2                          H -4 -2 -1      Increase Maneuver to 0 for +5 TV
+HT-72                           -2                          H -3 -1 0       Increase Maneuver to 0 for +5 TV
+LHT-67                          -1                          H -3 -1 0
+LHT-71                          -1
+
+                                                        21
+
+
+Field Tes t in g  CEF Units             Maneuver        Primary Movement  Secondary Movement  Notes
+                                                   0  Type Stop Cbt Top   Type Stop Cbt Top   Maneuver was decreased to -1 in Hover
+                  Model                                                                       Mode but can return to 0 for +5TV
+                  BF2-19 Battle Frame              0     W -1 0 1             H -2 -1 0       Maneuver was decreased to -1 in Hover
+                                                                                              Mode but can return to 0 for +5TV
+                  BF2-21 Battle Frame              0     W -1 0 1             H -2 -1 0       Maneuver was decreased to -1 in Hover
+                                                                                              Mode but can return to 0 for +5TV
+                  BF6-16 Battle Frame              0     W -1 0 1             H -2 -1 0       Maneuver was decreased to -1 in Hover
+                                                                                              Mode but can return to 0 for +5TV
+                  BF2-25 Battle Frame         None       W -1 0 1             H -2 -1 0       No Change from Blitz
+                                              None                                            No Change from Blitz
+                  FLAIL Infantry Squad        None       W 111                H 111           No Change from Blitz
+                  FLAIL Morgana Squad         None       W 111                                No Change from Blitz
+                  GREL Infantry Squad                    W 111                H -4 -2 -1      Increase Maneuver to 0 for +10 TV
+                  GREL Morgana Squad              -2     W 111                H -2 0 1        Increase Maneuver to +1 For +5TV
+                  HPC-64                           0                          H -4 -2 -1      Increase Maneuver to -1 for +5 TV
+                  HC-3A                           -2                          H -4 -2 -1      Increase Maneuver to -1 for +5 TV
+                  HT-68                           -2                          H -3 -1 0       Increase Maneuver to 0 for +5 TV
+                  HT-72                           -1                          H -3 -1 0       Increase Maneuver to 0 for +5 TV
+                  LHT-67                          -1
+                  LHT-71
+
+                  Caprice Units         Maneuver        Primary Movement  Secondary Movement  Notes
+                                                  -1  Type Stop Cbt Top   Type Stop Cbt Top   Increase Maneuver to 0 for +10TV
+                  Model                            0
+                  Ammon Mount                      1     W -2 -1 0
+                  Aphek Mount                     -2     W -1 0 1
+                  Bashan Mount                     0     W 012
+                  Hamath APC                       0     W -3 -2 -1
+                  Kadesh Mount                    -1     W -1 0 1
+                  Meggido Mount                          W -1 0 1
+                  Moab Mount                             W -2 -1 0
+
+                  Black Talon Units     Maneuver        Primary Movement  Secondary Movement  Notes
+                                                   2  Type Stop Cbt Top   Type Stop Cbt Top   Maneuver was decreased to -1 in Ground Mode
+                  Model                            0                                          Increase Maneuver to -1 for +10 TV
+                  Dark Cheetah                     0     W 123                G 023
+                  Dark Cobra                      -3     W -1 0 1             G -2 0 1        Maneuver was decreased to -1 in Ground Mode
+                  Dark Coyote                      1     W -1 0 1             G -3 -1 0
+                  Dark Hoplite                     0                          G -5 -3 -2
+                  Dark Jaguar                      1     W 012                G -1 1 2
+                  Dark Kodiak                      0     W -1 0 1             G -2 0 1
+                  Dark Mamba                       1     W 012                G -1 1 2
+                  Dark Naga                        1     W -1 0 1             G -3 -1 0
+                  Dark Skirmisher                  1     W 012                G -1 1 2
+                  Eagle Trooper                    1     W 012                G -1 1 2
+                  Owl C3                           2     W 012                G -1 1 2
+                  Raptor Commando                  0     W 012                G -1 1 2
+                  Raven Scout                            W 123                G 023
+                  Vulture                                W -1 0 1             G -2 0 1
+
+                  Eden & Utopian Units                  Primary Movement  Secondary Movement
+                                                      Type Stop Cbt Top   Type Stop Cbt Top
+                  Model                 Maneuver                                              Notes
+                                                         W -1 0 1             H -2 -1 0
+                  Constable             0                W -1 0 1             H -2 -1 0       Maneuver was decreased to -1 in Hover
+                                                         W -1 0 1                             Mode but can return to 0 for +5TV
+                  Marshal               0                W -1 0 1             H -2 0 1        Maneuver was decreased to -1 in Hover
+                                                                                              Mode but can return to 0 for +5TV
+                  Man at Arms           0                W -1 0 1
+                                                                                              Maneuver was decreased to -1 in Hover
+                  Armiger CO-101        0                 G -2 0 1                            Mode but can return to 0 for +5TV
+                                                          G -2 0 1
+                  Armiger RE-101        0                 H -2 -1 0                           Increase Maneuver to +1 for +5TV
+
+                  Armiger FS-101        0                W -1 0 1
+                                                         W -1 0 1
+                  N-KIDU [F]            0                W -1 0 1
+                                                         W -1 0 1
+                  N-KIDU [C]            0                W -1 0 1
+
+                  N-KIDU [R]            0
+
+                  N-KIDU [T]            0
+
+                  Constable             0
+
+                  Marshal               0
+
+                  Man at Arms           0
+
+                  HC-3A                 0
+
+                                                                          22
+
+
+Locked & Loaded                                                        Page 108:
+                                                                       High Technology - The arcs and characteristics of the Hetairoi HPLC
+Page 28:                                                               swap should be the same as for the Fire Dragon (T, no reloads, AA),
+Ramming Addendum: If the Ram is successful and the models are          not as listed, which is for the Saggitarius LPLC (FF, no Reloads).
+withing 4 size categories of each other, both Models will drop one
+speed band and gain a Stun counter. If the models exceed four sizes    Page 152:
+of each other, the speed and stun penalties are not applied. Note      Booby Traps: Infantry units may take the HG (Limited Ammo 3)
+that Stationary Models will remain Stationary. Rams are considered     option for +5TV per squad
+to have the Armor Crushing Trait.
+                                                                       Page 154:
+Page 71:                                                               Under Troopers Add: Dartjager 35TV (S)
+WFPA Exchanges: While the downgrade swaps are mandatory in             Under Troopers Add: Asp 15TV (S)
+non-veteran combat groups, the downgrade swaps are optional for
+veteran swaps. Veteran upgrade options are available to swapped        Page 181:
+models if they qualify for the swap.                                   The TD of the Recon Drone should be a rating (2).
+
+Downgraded units for the WFP do not qualify for any swaps that         Page 183:
+the original unit had access to it, except in specific instances that  The stealth rules in Locked and Loaded 1.1 revision are the correct
+it's mentioned (Bear/Grizzly; and on field armor Mad Dog/Jaguar).      rules and reprinted below for convenience:
+They do qualify for any weapon swaps that say "Any gear equipped
+with xx weapon may swap it for xx weapon for xx TV. For example,       (AUX) Stealth (X): The Model is designed to absorb sensors
+the Autocannon to LGL swap in the vet Dragoon squads. The              or otherwise be very effective at hiding. At Night or when there
+downgraded units could qualify for that if they meet the standards.    is existing Concealment, the rating of this Perk is added to the
+                                                                       Concealment Total. For Models with Large Sensor Profile, each trait
+                                                                       applies only when stated in the perk or flaw description. If both
+                                                                       apply, subtract the Large Sensor Profile rating from the Stealth
+                                                                       rating to obtain the total Concealment Modifier.
+
+                                                                       Return to Cat's Eye
+
+                                                                       Page 39:
+                                                                        1. Caprician Infantry Platoon contains the climbing equipment
+
+                                                                             option twice (second and last options).
+                                                                        2. The Hamath APC may not take ORVs.
+
+                                                                       Page 55:
+                                                                       Black Talons general options as a veteran option, from 3 to 4
+                                                                       should read from 2 to 3.
+
+                                                                        Terra Nova Gambit                                                   Errata
+
+                                                                           Page 19:
+                                                                           Airdroppable for N-KIDU [T] & [R] is a Veteran option on Recce
+                                                                           Troupes.
+
+                                                                           Page 21:
+                                                                           Airdroppable for N-KIDU [T] & [R] is a non-veteran option on
+                                                                           Augmented Armored Infantry Troupes.
+                                                                           Add under non-veteran options: Any Golem may upgrade their EW
+                                                                           Skill to 2 for +5TV.
+
+                                                                           Page 23:
+                                                                           RR&P Satellite Uplink should cost +10TV.
+                                                                           HC-3A - Remove Vulnerable to Haywire.
+
+                                                                           Page 33:
+                                                                           Stand and Deliver should read 1" instead of x inches.
+
+                                                                           Datacards:
+                                                                           Armiger FS-101: Physical Attack should be x6
+                                                                           HC-3A: Remove Vulnerable to Haywire.
+
+                                                                       23
+
+
+E-Books  Available for download now from
+
+         The Art of Heavy Gear, Volume 1 - $22.00
+          The first in a new series of Full Color Dream Pod 9
+          Artwork E-Books. This first volume of The Art of Heavy
+          Gear is 220 pages long with 576 pieces of artwork and
+          descriptions. Including Cover Art, Settings, Characters,
+          Action Scenes, Gears, Striders, Vehicles, Aircraft, and
+          Fauna some of which were never used in our printed
+          books. The artwork has been saved at 150 dpi with
+          the maximum quality setting used for compression. To
+          ensure the highest quality product for our customers.
+
+                                                                                              The Art of Heavy Gear, Volume 2 - $22.00
+                                                                                                       The second in our new series of Full Color Artwork
+                                                                                                       E-Books. The Art of Heavy Gear Volume 2 is 220 pages
+                                                                                                       long with 444 pieces of artwork and descriptions.
+                                                                                                       Including Cover Art, Settings, Characters, Action
+                                                                                                       Scenes, Gears, Striders, Vehicles, Spacecraft, Drones,
+                                                                                                       and Fauna. The artwork has been saved at 150 dpi with
+                                                                                                       the maximum quality setting used for compression. To
+                                                                                                       ensure the highest quality product for our customers.
+
+                                                    24
+
+
+DP9-9155c Terra Nova Gambit: The War for Terra Nova Book 2 - $30.00
+                         54 pages, Full Color, Softcover
+
+   DP9-9181 Earth Commando Armiger Two Pack - $20.95            DP9-9184 Earth Commando Drones Eight Pack - $22.95
+(2 Commando Armigers, weapons & datacards - Utopia Force)      (8 Commando Drones, weapons & datacards - Utopia Force)
+
+   DP9-9182 Earth Recce Armiger Two Pack - $20.95               DP9-9184 Earth Recce Drones Eight Pack - $22.95         Featured Products
+(2 Recce Armigers, weapons & datacards - Utopia Force)         (8 Recce Drones, weapons & datacards - Utopia Force)
+
+   DP9-9183 Earth Support Armiger Two Pack - $29.95              DP9-9184 Earth Support Drones Eight Pack - $22.95
+(2 Support Armigers, weapons & datacards - Utopia Force)       (8 Support Drones, weapons & datacards - Utopia Force)
+
+                                                           25
+
+
+Featured Products  DP9-9189 Eden & Utopia Decals Pack - $5.95      DP9-9176 Earth HC-3 Command & Recon
+                                                                           Hovercar Two Pack - $22.95
+                                                                           (2 Hovercards & datacards)
+
+                   DP9-9174 North Koala Two Pack - $29.95                  DP9-9140 South Naga Strider Two Pack - $38.95
+                              (2 Koalas & datacards)               (1 mini plus parts to make Long Fang, Command or Dark Naga,
+
+                                                                                     plus extra weapons & datacard)
+
+                   DP9-9180 North Dingo Two Pack - $29.95          DP9-9177 South Silverscale Two Pack - $18.95
+                              (2 Dingos & datacards)                            (2 Silverscales, datacards)
+
+                                                               26
+
+
+Heavy Gear Blitz! Books
+
+Code  Item                                                                                                      SRP (USD)
+                                                                                                                     $35.00
+DP9-9996s Heavy Gear Blitz! Locked & Loaded - Rulebook Rev 1.1 (Softcover) 204 pages, Black & White                  $70.00
+                                                                                                                     $25.00
+DP9-9996c Heavy Gear Blitz! Locked & Loaded - Rulebook Rev 1.1 (Softcover) 204 pages, Full Color                     $45.00
+                                                                                                                     $30.00
+DP9-9034 Black Talon - Return to Cat's Eye (Softcover) 124 pages, Black & White                                      $30.00
+
+DP9-9034c Black Talon - Return to Cat's Eye (Softcover) 124 pages, Full Color                                   SRP (USD)
+                                                                                                                    $110.00
+DP9-9097c Shattered Peace - The War for Terra Nova Book 1 (Softcover) 54 pages, Full Color                           $39.95
+                                                                                                                     $40.95
+DP9-9155c Terra Nova Gambit - The War for Terra Nova Book 2 (Softcover) 54 pages, Full Color                         $49.95
+                                                                                                                     $39.95
+Heavy Gear Blitz! NORTHERN MINIATURES                                                                                $19.95
+                                                                                                                     $17.95
+Code  Item                                                                                                           $17.95
+                                                                                                                     $18.95
+DP9-9067 North Starter Army (Locked & Loaded Rulebook b&w ver. 12 minis: G.P. & Fire Support Squads, tape)           $17.95
+                                                                                                                     $18.95
+DP9-9021 North G.P. Squad (box set, 5 minis, datacards)                                                              $18.95
+                                                                                                                     $17.95
+DP9-9024 North Strike Squad (box set, 5 minis, datacards)                                                            $17.95
+                                                                                                                     $17.95
+DP9-9027 North Fire Support Squad (box set, 5 minis, datacards)                                                      $19.95
+                                                                                                                     $18.95
+DP9-9045 North Recon Squad (box set, 5 minis, datacards)                                                             $18.95
+                                                                                                                     $23.95
+DP9-9065 North Weapons and Bits Pack (weapons and customization parts)                                               $17.95
+                                                                                                                     $19.95
+DP9-9038 North Hunter Two Pack (2 random Hunters, headhunter head, guns, datacards)                                  $18.95
+                                                                                                                     $29.95
+DP9-9104 North Hunter Paratrooper Two Pack (2 Hunter Paratroopers, datacards)                                        $29.95
+                                                                                                                     $29.95
+DP9-9111 North Hunter Commando Two Pack (2 Hunter Commandos, datacards)                                              $49.95
+                                                                                                                     $14.95
+DP9-9116 North Stripped Down Hunter Two Pack (2 Stripped Down Hunters, datacards)                                    $44.95
+                                                                                                                     $40.95
+DP9-9041 North Jaguar Two Pack (2 random Jaguars, guns, datacards)                                                   $34.95
+                                                                                                                     $24.95
+DP9-9047 North Grizzly Pack (1 random Grizzly, guns, datacard)                                                       $24.95
+                                                                                                                     $21.95
+DP9-9050 North Cheetah Two Pack (2 random Cheetahs, guns, datacards)                                                 $21.95
+                                                                                                                     $21.95
+DP9-9113 North Cheetah Paratrooper Two Pack (2 Cheetah Paratroopers, datacards)                                      $18.95
+                                                                                                                     $19.95
+DP9-9057 North Ferret Two Pack (2 random Ferrets, guns, datacards)
+
+DP9-9062 North Kodiak Pack (1 mini, datacard)
+
+DP9-9098 North Tiger Two Pack (2 Tigers, guns, datacards)
+
+DP9-9106 North Bobcat Two Pack (2 Bobcats, datacards)
+
+DP9-9108 North Razorback Two Pack (2 Razorbacks, datacards)
+
+DP9-9117 North Weasel Two Pack (2 Weasels, datacards)
+
+DP9-9118 North Panther Two Pack (2 Panthers, datacards)
+
+DP9-9096 North Black Cat Two Pack (2 Black Cats, datacards)
+
+DP9-9126 North Bear/Den Mother/Mad Dog R Two Pack (2 Bears or 2 Mad Dogs or 1 Den Mother & 1 other, datacards)
+
+DP9-9174 North Koala Two Pack (2 Koalas, datacards)
+
+DP9-9180 North Dingo Two Pack (2 Dingo, datacards)
+
+DP9-9147 North Mammoth Strider Custom Pack (1 resin mini with customization parts, 2 datacards)                              Product Catalog
+
+DP9-9148 North Mammoth Strider Upgrade Pack (Resin parts to upgrade upto 3 Mammoths)
+
+DP9-9054 North Thunderhammer Strider (1 mini, datacard) - Resin Miniature
+
+DP9-9161 North Aller Main Battle Tank Custom Pack (1 Resin Mini with customization upgrade parts, datacard)
+
+DP9-9060 North Klemm Light Tank Two Pack (2 minis, datacards)
+
+DP9-9120 North Aller Upgrade Two Pack (Resin parts to upgrade upto 4 Allers)
+
+DP9-9122 North Klemm Upgrade Two Pack (Resin parts to upgrade upto 8 Klemms)
+
+DP9-9035 North Infantry Platoon (40 Infantry, 12 hex bases and platoon datacard)
+
+DP9-9069 North Infantry on ATVs Platoon (12 Wallaby ATVs, 12 hex bases and platoon datacard)
+
+DP9-9159 North Antelope Jeep Squad Pack (3 Antelope Jeeps and 3 hex bases)
+
+DP9-9071 North Badger APC Pack (1 mini, datacard)
+
+DP9-9081 North Field Gun Two Pack (2 guns, 2 infantry and 2 round bases, datacard)
+
+Catalog Updated: April 2010                                           27
+
+
+Product Catalog  Heavy Gear Blitz! SOUTHERN MINIATURES
+
+                 Code  Item                                                                                                                               SRP (USD)
+                                                                                                                                                             $110.00
+                 DP9-9068 South Starter Army (Locked & Loaded Rulebook b&w ver. 11 minis: G.P. & Fire Support Cadres, tape)                                    $39.95
+                                                                                                                                                               $40.95
+                 DP9-9022 South G.P. Cadre (box set, 5 minis, datacards)                                                                                       $49.95
+                                                                                                                                                               $39.95
+                 DP9-9025 South Strike Cadre (box set, 5 minis, datacards)                                                                                     $19.95
+                                                                                                                                                               $17.95
+                 DP9-9028 South Fire Support Cadre (box set, 4 minis, datacards)                                                                               $17.95
+                                                                                                                                                               $17.95
+                 DP9-9046 South Recon Cadre (box set, 5 minis, datacards)                                                                                      $18.95
+                                                                                                                                                               $18.95
+                 DP9-9066 South Weapons and Bits Pack (weapons and customization parts)                                                                        $17.95
+                                                                                                                                                               $17.95
+                 DP9-9039 South Jager Two Pack (2 random Jagers, Command Jager head, guns, datacards)                                                          $19.95
+                                                                                                                                                               $18.95
+                 DP9-9043 South Stripped Down Jager Two Pack (2 Stripped Down Jagers, guns, datacards)                                                         $18.95
+                                                                                                                                                               $18.95
+                 DP9-9105 South Jager Paratrooper Two Pack (2 Jager Paratroopers, datacards)                                                                   $19.95
+                                                                                                                                                               $18.95
+                 DP9-9042 South Black Mamba Two Pack (2 random Black Mambas, guns, datacards)                                                                  $19.95
+                                                                                                                                                               $29.95
+                 DP9-9048 South Spitting Cobra Pack (1 random Spitting Cobra, guns, datacard)                                                                  $18.95
+                                                                                                                                                               $18.95
+                 DP9-9049 South Iguana Two Pack (2 random Iguanas, guns, datacards)                                                                            $17.95
+                                                                                                                                                               $18.95
+                 DP9-9114 South Iguana Paratrooper Two Pack (2 Iguana Paratroopers, datacards)                                                                 $38.95
+                                                                                                                                                               $24.95
+                 DP9-9063 South King Cobra Pack (1 mini, datacard)                                                                                             $40.95
+                                                                                                                                                               $34.95
+                 DP9-9099 South Sidewinder Two Pack (2 Sidewinders, guns, datacards)                                                                           $24.95
+                                                                                                                                                               $24.95
+                 DP9-9107 South Basilisk Two Pack (2 Basilisks, datacards)                                                                                     $34.95
+                                                                                                                                                               $21.95
+                 DP9-9109 South Anolis Two Pack (2 Anolis, datacards)                                                                                          $21.95
+                                                                                                                                                               $21.95
+                 DP9-9110 South Black Adder Two Pack (2 Black Adders, datacards)                                                                               $22.95
+                                                                                                                                                               $19.95
+                 DP9-9112 South Desert Viper Two Pack (2 Desert Vipers, datacards)                                                                             $44.95
+                                                                                                                                                               $10.95
+                 DP9-9119 South Snakeye Black Mamba Two Pack (2 Snakeye BMs & parts to convert to Green Mambas, datacards)
+
+                 DP9-9091 South Python Two Pack (2 Pyhtons, datacards)
+
+                 DP9-9124 South Cameleon Two Pack (2 Cameleons, datacards)
+
+                 DP9-9145 South Dart Jager Two Pack (2 Dart Jagers, datacards)
+
+                 DP9-9146 South Asp Two Pack (2 Asps, datacards)
+
+                 DP9-9177 South Silverscale Two Pack (2 Silverscales, datacards)
+
+                 DP9-9140 South Naga Strider Custom Pack (1 mini,conversion parts to make Long Fang, Command or Dark Naga, plus extra weapons, datacard)
+
+                 DP9-9055 South Sagittarius Strider (1 mini with extra weapons, datacard) - Resin Miniature
+
+                 DP9-9162 South Visigoth Main Battle Tank Custom (1 Resin Mini with customization upgrade parts, dcard)
+
+                 DP9-9061 South Hun Light Tank Two Pack (2 minis, datacards)
+
+                 DP9-9121 South Visigoth Upgrade Two Pack (Resin parts to upgrade upto 6 Visigoths)
+
+                 DP9-9123 South Hun Upgrade Two Pack (Resin parts to upgrade upto 6 Huns)
+
+                 DP9-9163 South Hetairoi Hovertank (Resin Mini, extra weapon and extra parts, datacard)
+
+                 DP9-9036 South Infantry Platoon (40 Infantry, 12 hex bases and platoon datacard)
+
+                 DP9-9070 South Infantry on ATVs Platoon (12 Jackrabbit Bikes, 12 hex bases and platoon datacard)
+
+                 DP9-9160 South Elan Jeep Squad Pack (3 Elan Jeeps and 3 hex bases)
+
+                 DP9-9072 South Caiman APC Two Pack (2 minis, datacards)
+
+                 DP9-9082 South Field Gun Two Pack (2 guns, 2 infantry and 2 round bases, datacard)
+
+                 DP9-9100 South Fire Dragon Strider (1 mini, datacard) - Resin Miniature
+
+                 DP9-9164 South M.P. Shield Five Pack (5 part sprus with M.P. Shield, Fragcannon and Police Lights)
+
+                                                                                          28                                 Catalog Updated: April 2010
+
+
+Heavy Gear Blitz! PEACE RIVER AND BADLANDS MINIATURES
+
+Code  Item                                                                                                           SRP (USD)
+                                                                                                                        $110.00
+DP9-9083 Peace River Starter Army (Locked & Loaded Rulebook b&w ver. 10 minis: G.P. & Fire Support Squads, tape)          $39.95
+                                                                                                                          $40.95
+DP9-9020 Peace River G.P. Squad (box set, 5 minis, datacards)                                                             $49.95
+                                                                                                                          $39.95
+DP9-9023 Peace River Strike Squad (box set, 5 minis, datacards)                                                           $17.95
+                                                                                                                          $17.95
+DP9-9026 Peace River Fire Support Squad (box set, 5 minis, datacards)                                                     $18.95
+                                                                                                                          $18.95
+DP9-9044 Peace River Patrol Squad (box set, 5 minis, datacards)                                                           $18.95
+                                                                                                                          $29.95
+DP9-9037 Peace River Warrior Two Pack (2 random Warriors, Cheiftain head, guns, datacards)                                $49.95
+                                                                                                                          $21.95
+DP9-9040 Peace River Warrior IV Two Pack (2 random Warriors IV, Cheiftain IV head, guns, datacards)                       $23.95
+                                                                                                                          $29.95
+DP9-9064 Peace River Crusader Pack (1 mini, guns, datacard)                                                               $18.95
+
+DP9-9084 Peace River Skirmisher Two Pack (2 minis, guns, datacards)                                                  SRP (USD)
+                                                                                                                     $115.00
+DP9-9085 Peace River Pit Bull Two Pack (2 minis, guns, datacards)                                                    $55.95
+                                                                                                                     $59.95
+DP9-9086 Peace River Cataphract Pack (1 mini, guns, datacard) - Resin Miniature                                      $49.95
+                                                                                                                     $34.95
+DP9-9030 Peace River: Red Bull MkII Strider (1 mini, datacard) - Resin Miniature                                     $34.95
+                                                                                                                     $17.95
+DP9-9087 Peace River Infantry Platoon (40 Infantry, 12 hex bases and platoon datacard)                               $17.95
+                                                                                                                     $19.95
+DP9-9088 Peace River Hoplite APC Two Pack (2 minis, datacards)                                                       $22.95
+                                                                                                                     $29.95
+DP9-9103 Peace River Coyote Strider (1 mini, datacard) - Resin Miniature                                             $29.95
+                                                                                                                     $20.95
+DP9-9125 Peace River Shinobi Two Pack (2 Shinobi, datacards)                                                         $24.95
+                                                                                                                     $22.95
+Heavy Gear Blitz! EARTH CEF / PAK MINIATURES                                                                         $21.95
+                                                                                                                     $24.95
+Code  Item
+                                                                                                                     SRP (USD)
+DP9-9188 Earth PAK/CEF Starter Army (L&L Rulebook b&w ver. 47 minis: 2xLHT-67, 2xLHT-71 & Grel Inf. Platoon, tape)   $20.95
+                                                                                                                     $20.95
+DP9-9168 Earth Interdiction Frame Squad (boxset, 4 minis, datacards)                                                 $29.95
+                                                                                                                     $22.95
+DP9-9170 Earth Heavy Frame Squad (boxset, 4 minis, datacards)                                                        $22.95
+                                                                                                                     $22.95
+DP9-9172 Earth Kommando Frame Squad (boxset, 4 minis, datacards)                                                     $20.95
+                                                                                                                     $22.95
+DP9-9089 Earth HT-68 Hovertank (1 New Larger Mini, extra parts, datacard)
+
+DP9-9090 Earth HT-72 Hovertank (1 New Larger Mini, datacard)
+
+DP9-9093 Earth LHT-67 Light Hovertank (1 of the old HT-68 minis, datacard)
+
+DP9-9094 Earth LHT-71 Light Hovertank (1 of the old HT-72 minis, datacard)
+
+DP9-9095 Earth HPC-64 Hover APC/Command (1 of the old HPC-64 minis, extra command part, datacard)
+
+DP9-9176 Earth HC-3 Command & Recon Hovercar Two Pack (2 Hovercars, datacards)
+
+DP9-9132 Earth Type F6-16 Frame Two Pack (2 minis, extra parts, datacards)
+
+DP9-9133 Earth Type F2-21 Frame Two Pack (2 minis, extra parts, datacards)
+
+DP9-9134 Earth Type F2-19 Frame Pack (1 mini, extra parts, datacard)
+
+DP9-9165 Earth Type F2-25 Frame Two Pack (2 mini, extra parts, datacards)
+
+DP9-9092 Earth Grel Infantry Platoon (43 Grels, 13 hex bases, 2 platoon datacards)
+
+DP9-9154 Earth Grel Infantry on Hoverbikes Platoon (12 Hoverbikes, 12 hex bases)                                                  Product Catalog
+
+DP9-9142 Earth Flail Platoon Pack (12 Mordred & 1 Morgana Flails, 13 hex bases & platoon datacard)
+
+Heavy Gear Blitz! Eden & Utopia MINIATURES
+
+Code  Item
+
+DP9-9181 Earth Commando Armiger Two Pack (2 Commando Armigers, weapons & datacards - Utopia Force) 
+
+DP9-9182 Earth Recce Armiger Two Pack (2 Recce Armigers, weapons & datacards - Utopia Force) 
+
+DP9-9183 Earth Support Armiger Two Pack (2 Fire Support Armigers, weapons & datacards - Utopia Force) 
+
+DP9-9184 Earth Commando Drones Eight Pack (8 Commando N-KIDU Drones, weapons & datacards - Utopia Force) 
+
+DP9-9185 Earth Recce/Trooper Drones Eight Pack (8 Recce/Trooper N-KIDU Drones, weapons & datacards - Utopia Force) 
+
+DP9-9186 Earth Support Drones Eight Pack (8 Fire Support N-KIDU Drones, weapons & datacards - Utopia Force) 
+
+DP9-9166 Earth Alpha Squad Pack (4 Constable & 1 Marshall Golem, weapons & datacards - Conquered Eden Force) 
+
+DP9-9167 Earth Beta Squad Pack (3 Man-at-Arms & 1 Marshall Golem, weapons & datacards - Conquered Eden Force) 
+
+                              Available to Black Talon Armies                        Available to CEF Armies
+
+Catalog Updated: April 2010                                               29
+
+
+Product Catalog  Heavy Gear Blitz! CAPRICE MINIATURES
+
+                 Code  Item                                                                                                      SRP (USD)
+                                                                                                                                      $29.95
+                 DP9-9127 Caprice Moab Mount Pack (1 mini, extra weapon parts, datacard) - Resin Miniature                            $23.95
+                                                                                                                                      $21.95
+                 DP9-9129 Caprice Bashan Mount Two Pack (2 minis, extra parts, datacards)                                             $19.95
+                                                                                                                                      $25.95
+                 DP9-9130 Caprice Kadesh Mount Pack (1 mini, extra parts, datacard)                                                   $29.95
+                                                                                                                                      $19.95
+                 DP9-9152 Caprice Aphek Mount Pack (1 mini, extra parts, datacard)                                                    $21.95
+
+                 DP9-9153 Caprice Meggido Mount Pack (1 mini, extra parts, datacard)                                             SRP (USD)
+                                                                                                                                      $11.95
+                 DP9-9131 Caprice Ammon Mount Pack (1 mini, extra parts, datacard) - Main Body in Resin, other parts in metal.        $19.95
+                                                                                                                                      $19.95
+                 DP9-9141 Caprice Hamath APC Pack (1 Hamath APC, datacard) - Resin Miniature                                          $10.95
+                                                                                                                                      $10.95
+                 DP9-9158 Caprice Infantry Platoon (40 Infantry, 12 hex bases and platoon datacard)                                   $24.95
+                                                                                                                                      $11.95
+                 Heavy Gear Blitz! MISC.                                                                                              $11.95
+                                                                                                                                      $21.95
+                 Code  Item                                                                                                           $19.95
+                                                                                                                                      $18.95
+                 DP9-998 Heavy Gear Blitz Counter Pack (5 sets)                                                                        $5.95
+                                                                                                                                       $5.95
+                 DP9-9029 Blitz Weapons Pack (includes guns to upgrade older minis)                                                    $5.95
+                                                                                                                                       $5.95
+                 DP9-9115 Blitz Air Strike Counter Pack (3 North, 3 South, 3 PR and 3 Earth aircraft plus 12 flight bases)             $5.95
+                                                                                                                                       $5.95
+                 DP9-9056 Drones Pack (9 minis)                                                                                        $5.95
+                                                                                                                                       $5.95
+                 DP9-9053 Stone Heads Two Pack (2 Stone Head Terrain Features) - Resin Miniature                                      $11.95
+                                                                                                                                      $11.95
+                 DP9-9007 4 Stone Heads Pack (4 Stone Head Terrain Features) - Resin Miniature                                        $11.95
+
+                 DP9-9008 Destroyed Hunter Diorama - Resin Miniature
+
+                 DP9-9014 Destroyed Jager Diorama - Resin Miniature
+
+                 DP9-9101 Defense Turret Two Pack - Resin Bases and Metal Parts
+
+                 DP9-9102 Camel Truck Two Pack - Resin Miniature
+
+                 DP9-9151 Bricklayer & Stone Mason Engineering Gears Pack
+
+                 DP9-9076 North Decals Pack (decals for 10 minis)
+
+                 DP9-9077 South Decals Pack (decals for 10 minis)
+
+                 DP9-9078 Peace River Decals Pack (decals for 10 minis)
+
+                 DP9-9143 Peace River Logo 2 Decals Pack (decals for 10 minis)
+
+                 DP9-9144 Earth / PAK Decals Pack (decals for 10 minis)
+
+                 DP9-9178 Caprice Decals Pack (decals for 10 minis)
+
+                 DP9-9179 Black Talon & Terra Nova Factions Decals Pack
+
+                 DP9-9189 Eden & Utopia Decals Pack
+
+                 DP9-9073 Slotted Hex Bases (x25)
+
+                 DP9-9074 40mm Round Bases (x15)
+
+                 DP9-9075 Flight Bases (x15)
+
+                                                      Available to Black Talon Armies                 Available to CEF Armies
+
+                                                                                                                               Catalog Updated: April 2010
+
+                       Produced & Published by:                    Visit Us On The Web At www.dp9.com
+                                                                         and dp9forum.com
+                       Dream Pod 9, Inc.
+                       5000 Iberville, Suite 328                                 Ordering Contact: Robert Dubois
+                       Montr�al, Qu�bec, H2H 2S6                                     Email: rdubois@dp9.com
+                       CANADA
+                       Phone: (514) 523-1350

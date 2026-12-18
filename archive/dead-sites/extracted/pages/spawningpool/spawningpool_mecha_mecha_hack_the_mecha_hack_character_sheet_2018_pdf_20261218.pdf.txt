@@ -1,0 +1,77 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Collections/Anime%20%26%20Cartoon%20RPGs/3%29%20Common%20Tropes%20%26%20Themes/Mecha%20%26%20Kaiju/Mecha%20Hack/The%20Mecha%20Hack%20-%20Character%20Sheet%20%5B2018%5D.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_mecha_hack_the_mecha_hack_character_sheet_2018_pdf_20261218.pdf
+TITLE: The Mecha Hack - Character Sheet [2018].pdf
+
+CALLSIGN           PILOT                  /             /
+CHASSIS            LEVEL
+                                         ARMOR POINTS  HIT POINTS
+
+ POWER    HIT DIE         DAMAGE DIE                   REACTOR DIE
+MOBILITY                  PILOT ABILITY
+
+                          CHASSIS ABILITIES
+
+SYSTEM
+
+                          EQUIPMENT
+
+PRESENCE
+
+          MODULES
+
+The Mecha Hack � 2018 Absolute Tabletop, LLC. Permission is granted to photocopy this document for personal use.
+
+
+    PLAYER AID                               DISTANT
+
+              MAKING A TEST                     FAR
+                                                NEAR
+Roll a d20:                                    CLOSE
+   � Success: rolling under the
+      corresponding attribute.
+   � Failure: rolling equal to or over the
+      corresponding attribute.
+   � Critical Success: 1; Critical Failure:
+       20
+
+               ON YOUR TURN                                   DISTANCE
+
+Take any two actions:                            � Close locations don't require a
+   � Move to a near location.                        move action to reach.
+   � Attack an enemy in range.
+   � Test an attribute to complete a             � Near locations require 1 move
+      task.                                          action.
+   � Use pilot, chassis, or module
+      abilities.                                 � Far locations require 2 move
+                                                     actions.
+If you take the same action twice, you
+must roll your reactor die.                      � Distant locations require 3 or
+You can do any number of mundane                     more move actions.
+actions.
+                                                            OVERHEATED
+               REACTOR DIE
+                                                 � You cannot take actions.
+You must roll your reactor die when:             � You have disadvantage on all tests.
+   � You take critical damage.                   � You skip your next turn.
+   � You take the same action twice.
+   � An ability directs you to.                               DISABLED
+   � The GM directs you to.
+                                                 � You cannot take actions until
+If you roll a 1 or 2, downgrade your                 repaired.
+reactor die to the next lowest die.
+If you roll a 1 or 2 on a d4 reactor die,        � You automatically fail all tests until
+you are overheated.                                  repaired.
+
+              ARMOR POINTS                       � You must roll on the Disabled
+                                                     Mecha table.
+When you take damage, you can choose
+to spend a number of APs to reduce that                    GAMEPLAY TIPS
+damage by an equal amount. APs regain
+after a rest.                                Seek cover from ranged attacks. Utilize
+                                             both actions every turn. Try to avoid
+                                             rolling your reactor die more than once
+                                             per turn. Don't forget to use support and
+                                             utility abilities. Strategize together!
+
+The Mecha Hack � 2018 Absolute Tabletop, LLC. Permission is granted to photocopy this document for personal use.

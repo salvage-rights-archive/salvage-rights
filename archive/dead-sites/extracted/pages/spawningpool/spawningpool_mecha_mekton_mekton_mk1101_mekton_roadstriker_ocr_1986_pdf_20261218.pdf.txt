@@ -1,0 +1,2334 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Collections/Anime%20%26%20Cartoon%20RPGs/3%29%20Common%20Tropes%20%26%20Themes/Mecha%20%26%20Kaiju/Mekton/Mekton/MK1101%20Mekton%20-%20Roadstriker%20%5BOCR%5D%5B1986%5D.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_mekton_mekton_mk1101_mekton_roadstriker_ocr_1986_pdf_20261218.pdf
+TITLE: MK1101 Mekton - Roadstriker [OCR][1986].pdf
+
+MK 1101  R. TALSORIAN GAMES, INC.
+         P.O. Box 2288, Aptos, CA.
+         95001-2288
+
+
+ROADSTRIKER CONTENTS
+
+ 0.1 Introduction                            6.1 Damage
+ 0.2 Roadstriker Terminology                         6.11 MEKTONS Hit by Roadstrikers
+ 1.0 Constructing Roadstriker Types                  6.12 Roadstrikers Hit by MEKTONS
+                                                     6.13 Roadstrikers vs Roadstrikers
+         1.10 Mechabikes                             6.14 Damage Blowthrough
+         1.12 Powered Armor Suits
+         1.13 Mechacars                      6.2 Damage Effects
+         1.14 Mechatrucks                    7.0 Knockback Effects
+ 1.2 Powerplants                             8.0 Ramming
+        1.12 Optional Power Rules
+1.3 Sensors                                          8.01 Ramming Classes
+1.4 Wheels & Movement Systems                        8.02 Calculating Ram Displacement
+        1.41 Mechacar & Truck Wheels                 8.03 Ram Displacement
+        1.42 Mechabikes & Trikes                     8.04 Collision Damage to Objects
+        1.43 Ground Effect Fans             9.0 Repair
+        1.44 Ziprollers                              9.01 Battlefield Repairs
+        1.45 Jumpjets                                9.02 Patching
+1.5 Armoring Your Unit                               9.03 Replacing
+1.6 Weapons                                          9.04 Major Repair
+        1.61 Striker to MEKTON Weapons
+        1.62 Striker to Striker Weapons     ADVANCED TRANSFORMABLES
+1.7 Weapons Table                           0.1 Introduction
+2.0 Options                                  1.0 Multiform Types
+        2.01 Camouflage                     2.0 Components
+        2.02 Silent Running
+        2.03 Targeting Scopes                        2.01 Streamlining
+        2.04 Night Driving System                    2 02 Environmental Sensors
+        2.05 Submersible Options                    2.03 Pressure Hull
+        2.06 Ejection Seats                         2.04 Tank Armor Plate
+        2.07 Hydroslick Jets                         2.05 Metaform Arm/Talons
+        2.08 Bogg Sprayer                           2.06 Walkerform Legs
+        2.09 Radios                                  2.07 Walkerform Arms
+        2.10 Extended Sensors                        2.08 Rotorblades
+3.0 Combat Rules                                     2.09 Beast Strength
+        3.01 Hex Size                                2.10 Ground Effect Fan Nacelle
+        3.02 Terrain Classes                         2.11 Water Turbines
+        3.03 Time                           3.0 Multiform Types
+        304 Turns                                   3.01 Tank
+        3.05 Facing                                 3.02 Submarine
+        3.06 Units in the Same Hex                  3.03 Surface Craft
+        3.07 Firing Arc                             304 As:ro Fighter
+4.0 Movement and Movement Allowance                 3.05 Walkerform
+4.1 General Movement                                3.06 Helicopter
+4.2 Changing Facing                                 3.07 Avianform
+        4.21 Swerving                               3.08 Beastform
+        4.22 "Bandit" 8 "Bootlegger" Turns          3.09 Humanoid
+        4.23 Vehicle "Jumps"                3.1 Armoring Your Multiform
+        4.24 Piloting Rolls                 3.2 Weapons
+        4.25 Control Loss                   3.3 Weight Calculation
+        4 26 Maneuver Points                3.4 Multiform Building Example
+4.3 Other Movement Forms                    4.0 Targeting Your Multiform Unit
+        4.31 Fan Equipped Units             5.0 Exotic Multiforms
+        4.32 Swimming Units
+        4.33 Submerged Units                CONCEPTS & DESIGN: Mike Pondsmith, Derek
+        4.34 Jump Jets                      Quintanar
+        4.35 Dragging & Towing              WRITTEN BY: Mike Pondsmith
+        4.36 Falling Units                  WITH: Derek Quintanar & Ellen Guon
+        437 Orientation After Falls
+5.0 Attacking                               ILLUSTRATION: Jason Waltrip, Michael Ebert
+        5.01 Line of Sight                  COVER: Michael Ebert
+        5.02 Ranges
+        5.03 Optional Rangefinding          PRODUCTION: The Graphic Mercenaries
+        5.04 Actions
+        5.05 Targeting Choices              PLAYTESTERS: Adrian Kaehler, Russ Huber, Lars
+6.0 Random Targeting & Damage Allocation    Mapstead, Dave Friedman, Rob Mace, Jason Stouffer,
+        6.01 Grenade Targeting              Will Moss.
+        6.02 Optional Autocannon Fire
+        6.03 Strike & Dismember             ROADSTRIKER" & MEKTONTM are Registered
+        6.04 Judo Throws                    Trademarks of the R. Talsorian Game Company, Inc.
+        6.05 Knockovers
+        6.06 Grabs, Trips & Pins            COPYRIGHT 1986, R. Talsorian Games, Inc.
+
+
+0.1 INTRODUCTION                                                    1.0 CONSTRUCTING ROADSTRIKER
+                                                                   TYPES
+Roadstrikers are a class of small, lightweight mecha designed
+for crowd management, battle support, and covert operations.        The Roadstrikers listed below are the basic, stripped chassis
+Roadstrikers are always some form of vehicle, either a car,         forms of their individual classes. You will need to purchase
+motorbike, or truck, with the ability to reconfigure into a basic   WHEELS. WEAPONS, ARMOR and OPTIONS separately (not
+humanoid mecha form.                                                to mention that flashy paint job and custom Vazool-skin
+                                                                    upholstery you were planning to get down in the Southern
+0.2 ROADSTRIKER TERMINOLOGY                                        Archipelago).
+
+These are terms you will encounter in these rules directly         1.10 CLASS ONE A: MECHABIKES
+relating to Roadstriker class mecha.
+                                                                   These are small, two-wheeled type "motorcycles" with the
+Base Cost: This is how much the stripped Roadstriker body          ability to reconfigure into a humanoid mecha suit. The lowest
+costs. Roadstriker Construction Points are worth exactly one-      two classes of this type (Light Bike & Striker), require that the
+third that of MEKTON Construction Points.                          driver be wearing full COMBAT ARMOR, to allow the bike to
+                                                                   mesh over the driver's body without crushing it. Light Bikes
+Torso, Limb and Head Hits: This is how much damage (in             and Striker Bikes do not augment the driver's own strength
+hits) each area can take.                                          or speed, but do supply augmented torso armor protection
+                                                                   for the driver as well as a platform for carrying heavier
+Torso Spaces: These are spaces built into the torso areas          weaponry than usual.
+of your Roadstriker. These may be used for either weapons
+or jump-jet systems (described later).                             Medium and Heavy Bikes are designed to fully enclose the
+                                                                   rider's body -- as a result, combat armor need not be worn
+Pass: This is the number of passengers (including the driver)      while transforming. These configurations give the rider in-
+which the Roadstriker can carry while in vehicle mode. It may      creased strength (see STRIKE & DISMEMBER, 6,03) as well
+carry one-half this amount when in humanoid form. Extra            as full armor protection.
+passengers onboard during a transformation must get out of
+the Roadstriker or risk being crushed by reconfiguring inter-      1.12 CLASS ONE B: POWERED
+nal machinery. Roadstrikers have a lot of extra machinery          ARMOR SUITS
+which takes up the place of potential passengers.
+                                                                   These are non-transformable, humanoid suits designed to pro-
+Vehicle Mode: This is when the Roadstriker is converted to         tect infantry units in mecha assaults. They provide full body
+its wheeled or fanned equivalent of a common road vehicle.         coverage. NOTE: These units are too massive to be worn
+Powered Armors, of course, have no vehicle mode                    either inside or astride of any other mecha unit!
+
+Max Hand Weapons: This is the maximum number of hand               1.13 CLASS TWO: MECHACARS
+held weapons the unit may carry into combat. These weapons
+are assumed to be clipped (in a non-functional manner) to          Mechacars are much larger, more durable Roadstriker
+the outer body of the mecha when not in use. The only time         variants. They may carry passengers and cargo, and an in-
+when hand weapons may be used while in vehicle form is             creased number of heavy weapons. Note that in their usual
+in the case of BIKES, when ONE weapon may be clipped to            format, mechacars do not resemble the average automobile
+the front of the bike for use. 2 handed weapons count as two       -- you will have to spend additional Construction Points to
+weapons.                                                           modify your vehicle to pass as a normal street car.
+
+Max Armor: This is the heaviest armor which may be placed          1.14 CLASS THREE: MECHATRUCKS
+on this particular Roadstriker type.
+                                                                   Not as common as mechacars and bikes, mechatrucks are
+                                                                   usually used in industrial, military or semi-military applications.
+
+
+MECHABIKE         BASE     TORSO   LIMB  HEAD   TORSO   PASS    MAX   MAX
+                  COST       HITS  HITS  HITS   SPACES        ARMOR   HW
+   CLASS                                                   2
+                    8         4       -      -       1     2       L    1
+   Lt. Bike         10        6             -        1     2       L    2
+   Striker          12        8       4     2        1     2      M     2
+   Medium           14         10     3     3        2            M     2
+   Heavy                             4
+
+POWERED ARMOR SUIT
+
+CLASS             BASE     TORSO   LIMB  HEAD   TORSO   PASS    MAX   MAX
+                  COST      HITS   HITS  HITS   SPACES        ARMOR   HW
+                                                           1
+Lt. Suit          15           10   5       3        2     1       L    2
+                              20     10     6        2            M     3
+Hvy. Suit         25
+
+MECHACAR            BASE   TORSO   LIMB  HEAD   TORSO   PASS    MAX   MAX
+                    COST    HITS   HITS  HITS   SPACES        ARMOR   HW
+    CLASS                                                 2
+                      16      12     6      4        2     2      M     2
+    Sports             16     14     7      5        2    4       M     3
+    Compact           20      16     8      6        3    4       M     3
+    Medium Car        22      18    9       7        4    6       H     3
+   Wagon/luxury       24      20     10     8        4            H     3
+    Limo/MiniVan
+
+
+MECHATRUCK      BASE      TORSO  LIMB                            HEAD  TORSO    PASS        MAX    MAX
+                COST       HITS  HITS                            HITS  SPACES             ARMOR    HW
+   CLASS                                                                           6
+                  28         24    12                              9        4      6            H    4
+   Van            30         26    13                              10       4                SH      4
+   Road hauler
+
+1.2 POWERPLANTS                                                  1) Either in the FRONT of the vehicle, the BACK of the vehi-
+                                                                     cle, or the MlDSECTION of the vehicle. You may have up
+Each Roadstriker type is powered by energy fuel cells (for a         to 2 pairs in each of these areas, for a maximum number
+more detailed description, see the side article,                     of 12 on a single vehicle.
+ROADSTRIKER POWER SYSTEMS). Each Roadstriker class
+requires two fuel cells for operation. Each type has its own     2) You must designate these wheels as equal right and left
+size of cell -- these are not interchangeable with other types.      side pairs. You may not design units with an inner and
+Fuel cells cost 1 Construction Point (10cr), and are rated in        outer wheel pair (see illustrations). All wheels are con-
+what are called OUTPUT HOURS (OH). One Output Hour is                sidered to be facing outside.
+equal to the amount of power required to operate that type
+of Roadstriker tor one full hour of continuous operation (360                              WHEEL CONFIGURATION
+game turns). These ratings are:
+
+Mechabikes                        6hrs
+Mechacars                        8 hrs
+Mechatrucks                      10hrs
+Powered Armor                     6hrs
+
+1.21 OPTIONAL P O W E R DRAW RULES                                     TYPE     COST PER  HITS PER
+                                                                                  WHEEL    WHEEL
+We have arbitrarily set the total number of times in which jump        Normal
+systems and energy weapons may be activated in a single                Armored         1        5
+game. However, in a long term campaign, you may wish to                                2        7
+consider the information on ROADSTRIKER POWER
+SYSTEMS. In our optional rules, each particular weapon or        1.3 SENSORS
+jumpjet unit draws power from the main fuel cells. In addi-
+tion, every 36 turns, the Roadstriker consumes 10% of an Out-    All units (excepting Light & Striker Bikes) have a VISUAL sen-
+put Hour maintaining movement, sensors, servos and other         sor pack, which projects a 180-degree view around the
+basic systems. When a fuel ceil has reached 0 Output Hours,      Roadstriker, superimposing a targeting scope upon demand.
+the Roadstriker is out of power and 'alls ignominously to the    Range is 50 hexes. This pack is always mounted in the head.
+ground until recharged.                                          When in vehicle mode, you may choose, of course, to use
+                                                                 windows (bikes don't even have those!), but if your sensors
+SYSTEM TYPE               POWER DRAIN                            are destroyed while in humanoid mode, you are effectively
+                                                                 blinded and must apply modifiers as described in MEKTON
+Every 36 turns of combat  10% of 1 OH                            (pg. 29, Para 4). Sensor costs are assumed in the basic unit
+Laser Gun (per shot)      10% of 1 OH                            price and may take 2 hits.
+Plasma Gun (per shot)     20% of 1 OH
+Jump Jets (per hex)       20% of 1 OH                            1.4 WHEEL MOVEMENT SYSTEMS
+
+Energy Sword (per turn)           per hex                        The next step in designing your Roadstriker is to decide ex-
+                          10% of 1 OH                            actly how it moves when not in its humanoid configuration.
+                                                                 In most cases, (his movement will involve wheels. There are
+1.41 MECHACAR & TRUCK WHEELS                                     two types of wheels: Normal and Armored. Note that Powered
+                                                                 Armor Suits may not use wheels.
+When constructing wheeled mechacars and trucks, you must
+place your wheels in one of the following configurations:
+
+
+1.42 MECHABIKES & TRIKES                                         1.6 WEAPONS
+
+These units must be configured in one of two ways: one wheel     In combat situations, taking a single Striker up against a
+in front, one wheel in back, or two wheels in back, one wheel    MEKTON is like tackling an elephant with a popgun.
+in front.                                                        Roadstriker class units are designed for close infantry com-
+                                                                 bat and anti-personnel work, rather than mass combat attacks.
+1.43 GROUND EFFECT FAN SYSTEMS                                   Unless attacking in a fairly large group, Roadstrikers will not
+                                                                 stand a chance against MEKTONS.
+The majority of Striker vehicles are equipped with wheels, but
+you may opt to replace those wheels with ground effect fans      Because of this, Roadstrikers carry two types of weapons. One
+instead (you may not have both). These fans enable the vehi-     type is limited in attacks and accuracy, are primarily designed
+cle to hover 2 feet off of the surface, giving it better speed   to be used against MEKTONs. The other (while they could
+and movement capabilities. These fan units directly replace      be used in a pinch against MEKTONs), are mostly designed
+wheels, and are always considered to be in one of the follow-    to tackle other Striker type units.
+ing configurations;
+                                                                 1.61 STRIKER TO MEKTON WEAPONS
+    Mechacars: 2 fans front, 2 fans back
+    Mechatrucks: 2 fans front, 2 fans middle,                    GUIDED MISSILE PACK: Two wire guided, anti-MEKTON
+                                                                 missiles, ready to fire. Rate of fire is one per action. You may
+                          2 fans back                            carry one reload. Range: 4 hexes.
+    Mechabikes: 1 fan front, 1 fan back
+    Mecha"trikes": 1 fan front, 2 fans back                      PLASMA GUN: The standard anti-MEKTON plasma weapon,
+                                                                 with a once every other turn rate of fire. Range: 6 hexes.
+The base cost of a fan system is 3 per fan. Fans may take
+5 hits each, Powered Armor Suits may NCT have fan systems.       ROCKET POD: Fires salvoes of 5, 2 salvos per turn maximum.
+                                                                 (-10% in the second salvo.) Roll once to hit, then roll 1D10
+1.44 ZIPROLLERS                                                  divided by 2 (round all fractions UP) to see how many of the
+                                                                 salvo hit. Each hit does 8 hits. All rockets in a salvo hit the
+These are small roller wheels which may only be placed in        same location. No reloads. Range: 3 hexes.
+the footplates of Powered Armor Suits, allowing them to "zip"
+over terrain at a rate of speed higher than normal humanoid      GRENADE LAUNCHER: Can fire one grenade per action.
+walking. No other unit type may use them. Cost is 2. Ziprollers  Normal high explosive grenade does 1 Kill (10 hits). (See
+have no separate hit value, but are destroyed when the legs      GRENADE TARGETING, 6.01.)
+are.
+                                                                 1.62 STRIKER TO STRIKER WEAPONS
+1.45 JUMPJETS
+                                                                 SMALL LASER GUN: Fires once per action. 20 shots/ unless
+This system allows a Roadstriker the ability to "jump" over      using rules for Optional Power Draw (1.21). Range: 4 hexes.
+intervening hexes, up to 4 hexes per action, for a total of 20
+hexes per game. This movement does not count against             ENERGY SWORD: Pumped plasma version of personal
+regular MA. Jumpjet actions are not like conventional flight,    energy sword, unusable by anything less than a Light Bike
+in that the unit must takeoff from one hex and land in another   armored man; power given off would sizzle arm. Range: 1 hex.
+hex in the same action. The unit may never rise higher than
+1 hex off of the surface at any time, and may not hover.         SHIELD: Smaller version of standard MEKTON shield. Can
+                                                                 parry or bash with it. May take up to 20 hits.
+Jumpjets may also choose to use Rule 1.21 (Optional Power
+Draw Rules), paying for jumpjet movement as defined therein.     LIGHT AUTOCANNON: Fires up to 3 bursts per action (roll-
+However, note that in this variation, overall Output Hours will  ing for each burst separately, with a -10 modifier for each
+be drastically consumed! Jumpjets may be placed in any type      consecutive burst). You may fire a total of 9 bursts per reload.
+of Roadstriker, including POWER SUITS, but may only be           Each burst does 8H. Each burst must be targeted separate-
+employed when the mecha is in a humanoid configuration.          ly. For a more advanced form of autocannon fire, see Optional
+Cost is 6.                                                       Rule 6.02. Range: 4 hexes.
+
+1.5 ARMORING YOUR UNIT                                           MAGNETIC GRAPPLES: Cables with flat, electro-static
+                                                                 adhesive heads. Attacks as a GRAB (for a weapon), a TRIP,
+This is the next step in designing your Roadstriker. Unlike      or a PIN. Range: 1 hex.
+MEKTON Construction, where armor is purchased for each
+individual area, Roadstriker armor is purchased as an all-over   HAND FLAMER: One shot per action, but has 50% chance
+covering, giving equal protection to each area.                  of igniting struck area, causing 1 Hit residual damage for
+                                                                 1D10/2 additional turns. No reloads. Range: 2 hexes.
+TYPE        COST  STOPPING
+                    POWER                                        1.7 WEAPON TABLE
+Light         4
+Medium        8         4H                                       The following table lists the weapon types, ranges, damages
+Heavy         12        6H                                       and accuracies of weapons covered in these rules. These
+Superheavy    14        8H                                       weapons are designed to interface with similar weapon
+                       10H                                       classes in MEKTON, pg. 15.
+
+
+WEAPON            RANGE CAN BE USED W/A DAMAGE COST HITS SHOTS
+
+Missile Pack      4  1H or T                                    20  10H      4      2
+
+Plasma Gun        6  T or 2H                                    30  20H      6      5
+
+Rocket Pod        3  2H or T/V                                  30  8Hper    6      3
+
+Grenade Launcher  2  1H or T/V                                  40  10H      5      4
+
+Laser Gun         4  1H or T/V                                  50  8H       3      20
+Energy Sword
+Shield            1  1H                                         50  8H       1      10
+Lt. Autocannon
+Mag. Grapples     1  1H                                         50  4H +     2  20
+Flamer
+                  4  2H or T/V                                  40  8Hper    4      -
+
+                  1  T/V                                        50           1      2
+
+                  2  1H or T/V                                  50  6H + 1H  3      10
+
+1H, 2H: These weapons may be carried in one or two hands respectively. Your Roadstriker must be in humanoid
+form to use them. 2H weapons count as two hand-carried weapons.
+T: These weapons must be mounted in a torso space and used while the Roadstriker is in humanoid form.
+T/V: These weapons must be mounted in a torso space, but may be used in either vehicle or humanoid forms.
+BIKES: Bikes may clip one 1H weapon to the front of their vehicle form (see page 1).
+Per: per hit or burst, not salvo.
+
+All Reloads cost 1, take no spaces. Only autocannons, grenade launchers and missile packs may be reloaded.
+All Weapons have 5 hits, unless otherwise marked.
+
+2.0 OPTIONS                                                     a cost of 2 Construction Points each. Activated by a hidden
+                                                                trigger (or from a hand held radio sending unit at an addi-
+Like any good auto show-corn, we'd like to offer a lew options  tional 2 C.P.), the seat rockets the occupant 10 meters
+to the discriminating mecha buyer. Option costs should be       skyward, dropping him 1 hex behind the vehicle.
+added to the overall cost of constructing your unit, and are
+primarily designed to be used in a roleplaying context.         2.07 HYDROSLICK JETS
+
+2.01 CAMOUFLAGE OPTION                                          This system sprays a fine mist of frictionless liquid 1 hex direct-
+                                                                ly behind the vehicle. Any unit passing through this con-
+Your unmodified Roadstriker has a basic 30% chance of pass-     taminated hex must make a Piloting Roll to avoid Control Loss
+ing a casual Notice roll as a normal vehicle. To increase this  (4.25). You may cover 1 hex per turn, up to 6 hexes. Hydroslick
+chance, you can buy points of CAMOUFLAGE OPTION. This           evaporates in 10 turns. Cost is 4.
+makes you unit look more like what it is supposed to resem-
+ble in its "street" form. You must pay 1 point to decrease an                              HYDROSLICK DEPLOYMENT
+observer's NOTICE roll by -10%. At 100%, your Roadstriker
+is virtually indistinguishable from any standard street model   2.08 BOGG SPRAYER
+of vehicle.
+                                                                A thick, gel-like substance which acts as a form of superglue.
+2.02 SILENT RUNNING OPTION                                      Units passing through a "bogged" hex pay tor movement at
+                                                                a rate of 4MA per hex travelled. Bogg is deployed exactly as
+This option is usuable on wheeled vehicles only, and allows     hydroslick, but does not evaporate. Cost is 5.
+you to move more silently. The cost is 1 point for every -10%
+modifier on listener's Notice Roll.                             2.09 RADIO
+
+2.03 TARGETING SCOPE OPTION                                     This option allows communication up to 25km distant, block-
+                                                                ed only by sizable mountain ranges, buildings or amounts of
+Increases percentage to hit by 10%. Cost 2.                     metal. Cost is 1.
+
+2.04 NIGHT DRIVING SYSTEM                                       2.10 EXTENDED SENSORS
+
+Infrared headlights will light a road area 100 meters long and  This special sensor pack contains the following sensor addi-
+50 meters wide. Additional IR sensitive sensor cameras and      tions (primarily tor roleplaying): 1) A shotgun mike, which
+an IR polarized windscreen allow unit to maneuver without       allows user to overhear a whispered outdoors conversation
+using visible light, Cost 6.                                    at 200 meters, or any normal conversation through a stan-
+                                                                dard sheetrock wall at 100 meters. 2) A thermosensing
+2.05 SUBMERSIBLE OPTION                                         camera, allowing a heat-shape image to be filmed outdoors
+                                                                up to 100 meters away, or through glass up to 10 meters away.
+Usable by mechacars, Mechatrucks and Powered Armors on-         3} Tracking system and four "bugs," allowing user to locate
+ly, this allows your striker to submerge in any or all rivers,  and follow tracer up to 4km. Cost is 8.
+shallow or ocean hexes. Integral lifesupport system carries
+air for 4 hours. Cost 4.
+
+2.06 EJECTION SEATS
+
+You may opt to replace any or all of your standard seats at
+
+
+3.0 COMBAT RULES                                                  3.03 TIME
+
+In general, the combat rules for Roadstrikers are identical to    Time is as in MEKTON, (Pg. 24, para 1) but ROADSTRIKERS
+those for MEKTONs. Where there are exceptions, we have            will always move before all MEKTONs, and after all men do.
+annotated the specific rules change and its reference in the      All Roadstrikers will move in the following order -- BIKES and
+original MEKTON rulebook.                                         POWERED ARMOR SUITS first, CARS second, and TRUCKS
+                                                                  last. Among each class, order will be determined by the
+3.01 HEX SIZES AND SCALES                                         highest MCS (or PILOTING Roll), as in MEKTON. You may
+                                                                  choose to use the optional rules for Varying Reaction Rolls
+In this specific rules set, 1 hex = 50 meters. One Movement       in MEKTON (Pg. 24, Para. 5).
+Allowance Point (MA) is equal to 1 hex. Because of this reduc-
+tion in scale, FOREST and CITY terrains will be dealt with        3.04 TURN ORDER
+on an individual tree-by-tree, building-by-building basis. Units
+must either go around such obstructions or blast them down.       Turns are as in MEKTON (Pg. 25, Para. 2) with
+                                                                  ROADSTRIKERS able to do one of the following in a turn:
+3.02 TERRAIN CLASSES
+                                                                  1) Move up to full Movement Allowance and take 1 action.
+Terrain in these rules is defined as:
+OPEN ground is any free and clear terrain, including roads,       2) Up to � full Movement Allowance interrupting that move-
+field3, hard packed mud and earth. Movement is 1 MA to 1          ment at any time to take 2 actions.
+hex travelled.
+                                                                  3) Not move at all and take 3 actions.
+RUBBLED ground is any rock, wreckage or rubble strewn
+ground, making footing uncertain. Movement is 2 MA to 1 hex.      In addition to any standard MEKTON action, Roadstrikers may
+                                                                  also RECONFIGURE (or "transform"} as one action. They
+WATER includes RIVERS, OCEANS, and SHALLOWS. Only                 may also, when equipped with Jumpjets, JUMP once per turn
+submersible type Roadstrikers may cross water.                    as one action.
+
+ELEVATIONS are in 50 meter increments. Thus, a level 4            3.05 FACING
+elevation is 200 meters high. It takes 1 MA to rise or fall one
+elevation. DEPRESSIONS are like elevations, but annotated         Facing is essentially the direction in which the front of your
+in negative values.                                               unit is pointed. The "front" of your vehicle or unit is defined
+                                                                  in the illustrations below. Roadstrikers must always declare
+                                                                  facing towards one of the six possible sides of a hex.
+
+                                                                                                                REAR
+
+RUBBLED           WATER
+
+                                                                  FRONT
+
+ELEVATIONS  OPEN
+
+
+3.06 UNITS IN THE SAME HEX                                       4.2 CHANGING FACING (Turning)
+
+In the reduced scale (1 hex = 50 meters) used in these rules,    Humanoid forms may change facing at no MA cost. However,
+only one unit may occupy a given hex at one time. Other units    vehicle formed Roadstrikers must pay 1 MA per hex side
+may fire into any of the six surrounding walls of the hex pro-   rotated, and may only change 1 hex side for each hex moved.
+viding line of sight is not blocked.
+                                                                 4.21 SWERVING
+3.07 FIRING ARC
+                                                                 Swerving allows you to move to a hex 35 degrees to either
+Roadstrikers in vehicle form may only fire out of the front hex  side of your forward facing (see illustration), with your forward
+in which they are facing (illustration). However, humanoid       facing unchanged. There is no additional MA cost for a
+formed Roadstrikers may attack in the 3 front hexes.             swerve.
+
+                              FIRING ARC                         4.22 "BANDIT" OR "BOOTLEGGER"
+
+4.0 MOVEMENT & MOVEMENT                                          TURNS
+ALLOWANCE
+                                                                 This maneuver allows a Roadstriker to reverse its facing 180
+Below are listed movement allowances 'or all Roadstriker         degrees in a minimum amount of distance. The unit moves
+class mecha. Note that Humanoid Roadstrikers have a much         in a straight line along 4 hexes, changing it's facing one hex
+lower movement than humanoid MEKTONS. This is based              side per hex travelled (see illustration). Only mechacars and
+on the fact that Roadstrikers (being much shorter) have a        trucks may use this maneuver
+much smaller stride. However, the much lighter wheeled vehi-
+cle types are able to move over terrain much faster than wheel-                                                  BANDIT
+ed or tracked MEKTONs. All MEKTON M.A.'s remain as in
+MEKTON, pg. 26.                                                  4.23 VEHICLE "JUMPS"
+
+      MOVEMENT ALLOWANCE TAB LE                                  If planning an "Evil Kneivel" stunt jump, the following
+                                                                 guidelines apply to Roadstrikers.
+TYPE                      MOVE
+                                                                 1) You must have a takeoff run equal to the distance you in-
+In Wheeled Vehicle Forms         6                               tend to jump. You MUST jump from one hex to another, main-
+                                                                 taining your original facing throughout the jump.
+In Fan Vehicle Farm              8
+                                                                 2) Your takeoff area must be of an equal or higher elevation
+In Humanoid Form                 2                               than your landing area. It may NOT be higher than 1 eleva-
+                                                                 tion level over your landing point.
+Powered Armor Suits              2
+                                                                 3) If using Optional Piloting Roll Rules (4.24), you must make
+P.A.S.'s with Ziprollers         4                               a Piloting (or MCS) Roll to see if you successfully make the
+                                                                 jump without augering in. Unsuccessful rolls result in the unit
+4.1 GENERAL MOVEMENT                                             coming to rest at the far side of the jump, but on it's back.
+                                                                 (Consult the RAMMING section, 8.0, as if hitting CONCRETE).
+You may move a Roadstriker through any hex in which it is
+directly lacing (3.05), as long as the hex is not occupied by    4) You must have a landing "runout" area equal to your takeoff
+any other unit or obstruction. A hex is occupied if any part     run. Also, your landing point must be of a height equal or lower
+of an obstruction intersects the hex line. To move around an     than your takeoff point.
+obstacle in your path, you must either change facing (turn)
+or swerve.                                                       START        END
+
+In these rules, acceleration and deceleration are not con-              JUMP
+sidered as factors. However, if using the optional rules on
+Piloting Rolls (4.24). Referees may choose to require drivers
+to make Piloting Rolls whenever an emergency stop seems
+appropriate.
+
+
+5) You may NOT make a jump longer than your maximum                             MAJOR SKID
+MA in a turn.
+                                                                  MINOR SKID
+6) Powered Armor may use this rule in a "running jump" with
+a -10% penalty on pilot roll.
+
+7) Roadstrikers must stay in vehicle form while jumping.
+
+4.24 OPTIONAL RULE: PILOTING ROLLS
+
+This rule is designed to be primarily applicable in roleplay-
+ing situations, where a Referee's discretion may call for a
+"Piloting Roll" to be made. This may be any previously men-
+tioned maneuver or a specific situation, such as an emergen-
+cy stop. The pilot of the vehicle must make a percentage roll
+equal to or lower than his Piloting Skill (or MCS if he has no
+Skills). This roll is modified by road conditions, driver condi-
+tion, type of maneuver and other factors. Unsuccessful
+Piloting Rolls should consult section 4.25 for results.
+
+CONDITION                        MODIFIER                                                                   ROLL
+                                                                                                   Move 1 hex for every 2 rolls.
+Rubbled Terrain                       - 5
+Icy, wet or slick surface             -10                         RESOLVING VEHICLE ROLLS: To resolve a vehicle roll, you
+Hydroslicked Surface                  -20                         will:
+Each additional facing
+                                      - 5                         1) Roll 1D10/2 (odd values round down). This is how many
+   change made in the same turn       -10                         times your unit has rolled.
+Pilot wounded
+Road obscured by fog.                 -10                         2) For each time unit rolls, take 5 hits of torso damage.
+                                      -25
+   darkness, smoke                                                3) Consult Section 4.37 to determine orientation after your roll.
+"Bandit" or "Bootlegger"
+                                                                  4.26 MANEUVER POINTS
+As the main emphasis of ROADSTRIKER is on mecha-to-
+mecha combat, not vehicle driving skills, we recommend that       Specialized handling options can increase your chances of
+you use this and other related rules sparingly for "effect" in    making Piloting rolls in these situations. These options are
+roleplaying situations.                                           reflected in MANEUVER POINTS. You may increase the base
+                                                                  Maneuverability of your particular vehicle by applying Con-
+4.25 CONTROL LOSS                                                 struction Points (which are then credited to your Piloting or
+                                                                  MCS rolls in these situations). 1 Construction Point is equal
+Units which make unsuccessful Piloting Rolls risk a chance        to 1 Maneuver Point.
+of losing control. To determine the outcome, do the following:
+                                                                  VEHICLE TYPE  MAX # MAN. POINTS
+1) Roll 1D1Q                                                                            ALLOWED
+
+2) For each hex of movement travelled previous to the failed      Mechabike     30
+roll, add 1 to your die roll.
+                                                                  Mechacar      20
+3) If maneuver was "Bandit" turn, add 2
+                                                                  Mechatruck    10
+4) If maneuver was a Turn, add 1
+                                                                  4.3 OTHER MOVEMENT FORMS
+5) Consult Control Resolution Table.
+                                                                  Other forms of movement include ground effect fans, swim-
+6) Check diagrams of Resolutions and move units                   ming and submerged movement, jump jets, dragging and
+accordingly.                                                      towing, and falling units.
+
+7) It Resolution results in collision, see RAMMING, 8.0,          4.31 FAN EQUIPPED UNITS
+
+CONTROL RESOLUTION                                                Fan equipped Roadstrikers may move over all rubbled or water
+                                                                  terrains as if on Open ground. They may not, however, FLY
+DIE ROLL  RESOLUTION                                              over obstacles.
+     1-5    Minor Skid
+    6-11    Major Skid                                            4.32 SWIMMING UNITS
+    12+
+          Vehicle Rolls                                           Only Roadstrikers with Submersible options may swim. Swim-
+                                                                  ming here is defined as moving along the surface of the water,
+                                                                  not necessarily in a paddling motion. They may swim in any
+                                                                  water terrain type (River, Shallow or Ocean). They may swim
+                                                                  in either humanoid or vehicle configurations.
+
+                                                                  4.33 SUBMERGED UNITS
+
+                                                                  Submerged movement is as in MEKTON, Pg. 27, Para. 7, but
+                                                                  may only be done in RIVER or SHALLOWS hexes. Only
+
+
+submersible optioned Roadstrikers may submerge.                   4.37 ORIENTATION AFTER A FALL
+
+4.34 JUMPJETS                                                     To determine orientation after falling:
+
+Roadstrikers with Jumpj9is may JUMP, a move allowing them         1) Roll 1D10, On an even roll, unit is now on it's back. On
+to leap over up to 4 intervening hexes (see 1.45), paying this    an odd roll, unit is now on it's front (vehicles with fans or
+cost out of their JUMP allotment or from their Fuel Cell OH       wheels down).
+(depending on rule3 employed). They must land at the end
+of the jump, pointing in the original direction of facing before  2) Roll 1D10 again, and consult following diagram. Unit's new
+the jump. Jumping is considered to be one action, and you         facing is along the designated hex face.
+may only jump ONCE per turn.
+
+4.35 DRAGGING & TOWING                                            4.38 FALLING ON OTHER UNITS
+
+Roadstrikers may drag and tow as in MEKTON, Pg. 27, Para.         Falling on other units is considered as if it were a RAMMING
+9, when two Roadstrikers are dragging one another. However.       attack (8.0). Failing is considered to have occurred as if from
+MEKTONS may actually pick up and carry Roadstrikers (or           a distance of 1 hex (50 meters); use this value when com-
+even throw them, if in a bad mood).                               puting damage as in 8.02, Part #1. Displaced units move along
+                                                                  the line of the throw, as if it were a normal ram.
+              MEK WE IGHT
+                                                                  5.0 ATTACKING
+CLASS of                        134-200+
+Striker                                                           In general, attacks are carried out as in MEKTON, Pgs. 28-31,
+                                  1 Hand                          with the following changes and modifications.
+                                  1 Hand
+                                 2 Hands                          5.01 LINE OF SIGHT
+
+                                                                  In this rule set, wo have restricted line of sight to VISUAL
+                                                                  targeting. Visual line of sight is defined as a straight line be-
+                                                                  tween target and attacker, which does not intersect any
+                                                                  obstacle, and which is encompassed by the particular unit's
+                                                                  FIRING ARC (as defined in 3.07). You may not acquire any
+                                                                  target which is blocked by any intervening elevation, building,
+                                                                  tree or obstacle.
+
+                                                                  Line of sight exists from the center of the attacker's hex to
+                                                                  the center of the target's hex. If LOS is not obvious, place
+                                                                  a straight edge between both points. If the edge intersects
+                                                                  an obstacle, line of sight is blocked. The exception to this is
+                                                                  if a target or attacker is ON the obstacle (such as a MEKTON
+                                                                  on a hill). In these cases, LOS is not blocked (See illustration).
+
+              1-66     67-133
+
+Bikes/P.A.S.  2 Hands  1 Hand
+Cars          2 Hands  2 Hands
+Trucks        Cannot   2 Hands
+
+                 Lift
+
+4.36 FALLING UNITS
+
+Falling can happen if the Roadstriker has the misfortune to
+De used as art "improvised throwing weapon by an enraged
+MEKTON pilot. MEKTONS may throw Roadstriker units 1 hex
+in any direction of the MEKTON's firing arc. Thrown units take
+10 hits damage on impact to all areas, distributed based on
+current configuration:
+
+IN BIKE FORM: (Including Light and Striker Bikes when in
+humanoid Forms): All areas, including pilot's 6 areas of body).
+
+IN ALL HUMANOID FORMS OR IN CAR/TRUCK FORMS:
+All areas, excluding pilot. If equipped with Jump Jets, a unit
+may make a Piloting Roll (or a roll less than or equal to his
+MGS) to land safely and avoid damage.
+
+
+5.02 RANGES                                                      CARS, TRUCKS
+                                                                 IN VEHICLE CONFIG.
+Ranges listed in Roadstriker are what are called FUNC-
+TIONAL ranges. This means the best average for both              Roll  Location
+penetration and accuracy. For a more complex way of using
+ranged weapons (Guns, Missiles, Rockets or any other fired       1-3   Torso
+weapon), you may wish to consider the optional rangefinding
+rules below.                                                     4-5   Front (Arms - Attacker's Choice)
+
+5.03 OPTIONAL RANGEFINDING RULES                                 6-7   Rear (Legs - Attacker's Choice
+
+In this rules variant, the listed ranges become "best case"      8-9   Wheel or Fan (Attacker's Choice
+ranges, not the extreme weapon ranges. You may choose to
+extend or enhance the range and accuracy of firing weapons       10    Weapon
+by doing the following:
+                                                                 BIKES IN
+1) At � of the functional range, add 10% to your attack roll.    VEHICLE CONFIG.
+
+2) For every hex BEYOND the functional range, subtract 10%       Roll  Location
+from your attack roll.
+                                                                 1-2   Front (Arms - Attacker's Choice)
+5.04 ACTIONS
+                                                                 3-4   Rear (Legs - Attacker's Choice)
+Roadstrikers may, as actions choose to:
+                                                                 5-6   Wheel or Fan (Attacker's Choice)
+1) Fire any or all rocket pods or missiles.
+                                                                 7-8   Torso
+2) Fire 1 hand or rifle type weapon.
+                                                                 9     Driver/Passenger (Attacker's
+3) Use 1 striking type weapon once.
+4) Make 1 grappling attack (on anything Roadstriker size or            Choice)
+less).
+                                                                 10    Weapon
+5) Make 2 striking attacks (using any combination of arms
+or legs, but not head).                                          ALL ST RIKERS IN
+                                                                 HUMAN OID CONFIG., INCL.
+5.05 TARGETING CHOICES                                           PERSO NAL ARMORS
+
+In these rules, you may choose to aim at one particular area
+of a target, (with appropriate Modifiers) or roll randomly. You
+may use all Combat Modifiers from MEKTON, Pg. 29, as well
+as adding the following Attack Modifiers:
+
+                                                                 Roll  Location
+
+Roadstrikers                                                     1     Head
+
+Target is MEKTON               +30                               2     Rt. Arm
+
+MEKTON attacking                                                 3     Lft. Arm
+
+Humanoid Formed Roadstriker                                      4     Lft. Leg
+
+or Powered Arnor Suit          -20                               5     Rt. Leg
+
+Roadstriker making aimed shot                                    6-7   Torso
+
+for Head, Weapon or Sensor     -20                               8     Jumpjets
+
+Roadstriker making aimed shot                                    9     Weapon
+
+(or Arm or Leg                 -10                               10    Sensor
+
+Roadstriker making aimed
+
+shot for Torso                 -5                                6.01 GRENADE TARGETING
+
+6.0 RANDOM TARGETING & DAMAGE                                    Grenades differ from other weapons in that they affect
+ALLOCATION                                                       MEKTONS differently than they effect Roadstrikers A suc-
+                                                                 cessful grenade attack against a Roadstriker means that the
+When computing randomly rolled damage locations,                 grenade entered the hex in which the target is, delivering a
+Roadstrikers attacking MEKTONS will use the basic                random cloud of shrapnel over the area. To locate this
+TARGETING TABLES for MEKTON (Pg. 29-30)- Attacks bet-            damage, the attacking unit rolls twice randomly on the ap-
+ween Roadstrikers, or MEKTONS attacking Roadstrikers must        propriate targeting table, delegating the damage in 5 hit in-
+use a targeting table consistent with the current configura-     crements to each area.
+tion of the Roadstriker.
+                                                                 Grenades employed against MEKTONS are exploding against
+Note that in the cases of legs, arms, fans, or wheels, the at-   a much larger specific surface area. Therefore, damage Ioca-
+tacker may choose to assign damage to right or left areas.       tions are rolled randomly once, with the full 10 hits (1 Kill) go-
+                                                                 ing to that designated area.
+
+
+6.02 OPTIONAL AUTOCANNON FIRE                                    a weapon that causes 15 hits of damage will cause (he ar-
+                                                                 mor to drop 1, with the remaining damage (if any), continu-
+In this rule, autocannons and other "machinegun" type            ing through to the servo. Servo damage is also cumulative
+weapons are treated as an area effect, with damage being         -- remember, 10 Hits = 1 Kill. Of course, with the weapon
+dealt with as in the following cases:                            doing a mere 2 or 3 hits, it may take quite a while to actually
+                                                                 hurt anything.
+Case 1: Autocannons
+                                                                 6.12 ROADSTRIKERS HIT BY MEKTONS
+1a) Roadstrikers against Roadstrikers. All damage is bro
+ken into 4 hi( blocks. Each block is randomly rolled on the      MEKTON level weapons are far more dangerous than
+appropriate Targeting Table.                                     Roadstriker weapons -- as a result, they knock Roadstriker
+                                                                 armor down faster as well. As a standing rule, for every 2
+1b) Roadstrikers against MEKTONS. All damage does                KILLS of damage a MEKTON weapon is capable of doing,
+directly to one area. This area may be selected randomly or      the armor of the struck Roadstriker will drop 1 level (round
+be targeted, using proper modifiers for targeted fire.           odd values up). This means that Plasma Gun that causes 2K
+                                                                 will reduce a SUPERHEAVY level armor form 10 to 9, but
+Case 2: Machine Rifles                                           a Plasma RIFLE (4K) will reduce that armor from 10 to 8! A
+                                                                 6K Missile Rack would reduce our Superheavy armor from
+2a) MEKTONS against Roadstrikers. All damage automati-           10 to 7. (Yeah, it sounds pretty awful doesn't it? Just remem-
+cally goes into the torso area.                                  ber that in most cases, a 6K missile launcher will deliver 60
+                                                                 hits of damage, 10 of which are stopped by your armor --
+2b) MEKTONS against MEKTONS. Roll 1D10. 1 - 5 , all              the rest will vaporize you into next week. We WARNED you
+damage goes directly to one area of the target. This area may    that Roadstrikers weren't designed to tackle MEKTONS head
+be randomly rolled or targeted. On a 6 - 1 0 , the damage        to head!)
+breaks into 2 groups of 3 Kills each. Each group is rolled ran-
+domly on the appropriate targeting table.                        6.13 ROADSTRIKERS VS ROADSTRIKERS
+
+6.03 STRIKE & DISMEMBER DAMAGE                                   In these situations, armor proceeds exactly as in MEKTON
+                                                                 combat. The Stopping power of the armor is subtracted from
+Roadstrikers do STRIKE and DISMEMBER damage based                the weapon damage, with the rest going through to the servo.
+on the following table:                                          The armor drops 1 for each hit.
+
+TYPE                    STRIKE  DISMEMBER                        6.14 DAMAGE BLOWTHROUGH
+Lt. Bike, Striker Bike       *          *
+Med. Bike, Heavy                                                 When damage slams through a MEKTON servo, there's a
+                            6           4                        lot of room for it to rattle around. But even the largest
+   Bike, Lt. & Med.                                              Roadstriker is not much larger than a family automobile --
+   P. Armors                8           6                        when the damage breaks through the servo, it has to go
+Sport, Compact,             10          8                        someplace. To resolve this, we have BLOWTHROUGH rules.
+   Medium, Wagons,
+   Luxury                                                        Whenever an arm, leg or head servo has taken more than
+Limo, Mini Van, Van                                              it's maximum damage, that servo becomes scrap metal and
+   Roadhaulers                                                   is no longer useable. Weapons may not be targeted to it; it
+                                                                 may not be used as a shielding or parrying device. When a
+*according to driver's body type, MEKTON, pgs 57,42.             TORSO servo takes more than its full amount, the remainder
+                                                                 is allocated in the following manner:
+6.04 JUDO THROWS
+                                                                 a) The Torso servo is now destroyed. The Roadstriker may
+Judo thrown units (Pg. 31, Para 2) will be considered as         no longer fire or move.
+KNOCKED OVER, and will not be moved into an adjacent
+hex. They will take no damage.                                   b) Subtract the remaining hits the torso had from the damage
+                                                                 done. The remainder is the amount of blowthrough. For
+6.05 KNOCK OVERS                                                 each individual point of blowthrough, roll 1D10 and designate
+                                                                 it's location on the table below:
+You may only KNOCK OVER (PG. 31, Para. 5) humanoid con-
+figured Roadstriker units (however, knockback from weapon        ROLL  AREA HIT
+attacks may flip a vehicle configured unit. See 7.1). Stomp-
+ing causes damage as a STRIKE. MEKTONS may STOMP                   1   Pilot's Head
+on Roadstrikers. Roadstrikers stomping on MEKTONS must             2   Pilot's Torso
+make a saving throw against delusions of grandeur.                 3   Pilot's Rt. Arm
+                                                                   4   Pilot's Rt. Leg
+6.06 GRABS, TRIPS OR PINS                                          5   Pilot's Lft. Arm
+                                                                   6   Pilot's Lft Leg
+These are as in MEKTON, pg. 31.                                  7-8   Controls
+                                                                 9-10  Passengers, if any
+6.1 DAMAGE                                                             (roll 1D10 for location of hit)
+
+In general, Damage operates as in MEKTON, Pgs. 29-31,            Note: If you roll Passenger, have each roll 1D10, with lowest
+with the following changes and modifications:                    roll taking the flak. You may then roll on a normal targeting
+                                                                 table to determine where the passenger took it. This rolling
+6.11 MEKTONS HIT BY ROADSTRIKERS                                 down damage is going to take a little time, but relax -- if your
+                                                                 torso's destroyed, you aren't going anywhere anyway . . .
+MEKTON armor will be unaffected by Roadstriker level
+weapons until a cumulative total of 1 KILL of damage has
+been caused. For example, a weapon that causes 5 hits of
+damage will not cause MEKTON armor to drop its Stopping
+Power until it has struck the armor at least twice. However,
+
+
+7.0 DAMAGE EFFECTS                                              CLASS 4: Mechacars; Wagons to Mini vans, Jets, Large trees
+                                                                CLASS 5 Vans, Roadhaulers. Brick walls
+When a Roadstriker has lost all of its wheel pairs in a par-    CLASS 6: Fan Attackers. Tanks, Huge trees
+ticular area (Front or Back), it must reconfigure to its
+humanoid mode in order to move. The same is true for            CLASS 7: All MEKTONS, Concrete structures
+Ground Effect Fans. Piloting Rolls against wheel hits are a!
+the discretion of the Referee                                   8.02 CALCULATING RAM DAMAGE
+
+When a Roadstriker has lost use of its legs, it may either      Each unit has a ramming class value from 1 to 7.
+CRAWL, or reconfigure to its vehicle mode and use that type     To see how much damage YOU do to your target,
+of movement (or Jumpjets, if present).                          1) Add 1 for every 1 hex between units involved in ram.
+When in humanoid mode, all wheels and fans automatically        2) Subtract 2 for tail end collisions.
+retract into the main torso and are not targetable or useable.  3) Subtract 1 for sideswiping collisions.
+On the other hand, JUMPJETS are only useable in humanoid        4) Add 2 for head on collisions.
+configuration.                                                  5) Subtract 1 if you are stationary.
+                                                                6) Multiply this result by your RAMMING CLASS NUMBER.
+7.1 KNOCKBACK EFFECTS                                           Then do the same for your target to see how much damage
+                                                                YOU take.
+When units are throwing large amounts of high explosives
+around, residual knockback effects occur. To determine the      For example, we have three units crashing into each other;
+extent and effect of knockback, you will:                       a light bike (class 1), a medium mechacar (class 4) and a
+                                                                MEKTON (class 6). The MEKTON is stationary, the other units
+1) Identify your unit's Ramming Class (8.1)                     are hitting from either side at a speed of 5 hexes each.
+                                                                The Mechacar does 5 x 4 - 20 Hits
+2) Find a damage value on the Knockback Table correspond-
+ing to the amount taken in the attack.                          The Bike does 5 x 1 = 5 Hits
+                                                                The MEKTON does (5 - 1) x 6 = 24 hits to each. The
+3) Check the diagrams below to locate unit's new position.      Mechacar is badly hurt, and the Mechabike is destroyed. The
+                                                                MEKTON has taken a total of 2 kills in one leg. and 5 hits
+             DAM AGE TAKEN                                      in the other. No problem.
+
+CLASS 1-4 5-10 1Kill 2KIIIS 3Kills 4+Kills
+
+     1S         K KB       KS     KB    KB
+     2S         SK         KB
+     3S         SS                KB    KB
+     4N         SS          K
+                NS          S     KB    KB
+     5N         NN          S
+     6N         NN          S     K     KB
+     7N         S=S!agger   N
+N=No Effect  over in same  1 hex  S     K
+K=Knocked    then knocked  hex
+back 1 hex,                over   S     S
+
+                                  S     S
+
+                                  back
+
+                                  KB=knocked
+
+5.0 RAMMING
+
+Whenever units attempt to crash into each other, a ramming
+situation occurs. Ramming will always occur torso to torso
+with one exception -- if a Roadstrikers target is a MEKTON
+with legs, the rammer must strike one of the legs of the
+MEKTON. You may not use Jump Jets to ram.
+
+8.01 RAMMING CLASSES
+
+Each Unit or structure in the game has a RAMMING CLASS,
+based upon it's relative weight and size.
+
+CLASS 1: Lt. Bikes. Striker Bikes. Sheetrock walls
+
+CLASS 2: Medium & Heavy Bikes, All PA. Suits, Small trees
+
+CLASS 3: Mechacars; Sports to Medium
+
+
+8,03 CALCULATING RAM                                                 1 Hit of damage to the designated part, up to one-half of the
+                                                                     part's ORIGINAL Hit value. Example: You set out to repair
+DISPLACEMENT                                                         an Armored Wheel. You may repair up to 3 hits to this wheel,
+                                                                     taking 3 turns to do so.
+It's impossible for two objects to occupy the same space at
+one time -- therefore it is assumed that ramming units will          9.03 REPLACING
+displace each other from hexes in which ramming has
+occurred. This depends a great deal upon the relative sizes          Each unit has a designated amount of STORAGE SPACE for
+of the participants. After a ramming action, consult the table       spare parts. This space may not be used (or any other pur-
+below:                                                               pose. Each part stored takes up 1 point of this Storage Space
+                                                                     (such as 1 wheel = 1 space, or 1 piece of replacement leg
+R/C OF    RAMMING CLASS OF TARGET                                    armor takes 1 space}. You must buy replacement parts before
+ATTACKER  12 3 4 5 6 7                                               entering combat. It takes 1 turn to replace a part.
+
+1         DD B                  B BBB                                UNIT         SPACE POINTS
+                                BBBB
+2         DD D                  DBBB                                 Mechabikes             2
+                                DDBB                                 Mechacars              4
+3         DD D                  D .D D B                             Mechatrucks            6
+                                DDDB
+4         DDD                   D DD D
+                             hex directly opposite
+5         DD D
+                             one hex opposite of
+6         DD D
+
+7         DD D
+
+D = Target is displaced one
+
+of direction of ram.
+
+B = Attacker bounces back
+
+direction of ram.
+
+8.04 COLLISION DAMAGE TO OBJECTS
+
+This is very important if you're planning on running down the
+occasional tree or wall.
+
+TYPE                         KILLS                                   Another option is to steal parts off another damaged unit. The
+                                                                     unit must be of the exact classification as your unit (such as
+Sheetrock                       1                                    Light Bike to Light Bike), and must be inoperative at the time
+Trees (small)                   1                                    (no fair stealing hubcaps off a moving mechacar!). It takes
+Trees (large)                   2                                    1 turn to remove the part and another turn to install it.
+Most wood structures          4-5
+Brick                           6                                    9.04 MAJOR REPAIR
+Concrete                        8
+Steel                           10                                   Major repair includes such things as building, rebuilding, or
+                                                                     modifying an existing unit. You may NOT do this under bat-
+9.0 REPAIR                                                           tlefield conditions, and you MUST have access to a full repair
+                                                                     shop to do this (for more on repair shops, see the articles on
+There are two types of repairs to be considered in Roadstriker.      PORTABLE SHOPS and MECHA SUPPORT VEHICLES). Dif-
+The first, BATTLEFIELD REPAIRS, are simple patch jobs that           ficulty of obtaining parts or of making certain repairs is best
+may serve to temporarily replace damaged armor or integral           adjudicated by the Referee of your particular game, but in
+components of the unit. The other type, MAJOR REPAIR,                general, you may apply the following guidelines:
+requires more time and usually full shop facilities.
+                                                                     1) Parts cost 10 crowns for every point of value (1 crown is
+9.01 BATTLEFIELD REPAIRS                                                equal to 10 U.S. dollars). A medium mechabike, for exam-
+                                                                         ple, would cost about 22 Construction Points, which is
+These repairs may replace damaged armor or wheels, but                  about $2,200.00 dollars.
+not servo parts. You must take one full turn, doing nothing
+else in that turn, to attempt battlefield repairs. You must specify  2) In general, it takes about 3 days for a home-shop mechanic
+exactly what you are repairing; i.e., what particular piece of           to build a mechabike, 6 to build a mechacar, and 8 to build
+armor covering what servo, or which wheel is being repaired.             a mechatruck. Referees should feel free to vary this
+You may opt to try and PATCH (restoring a small number of                amount based on the amount of complexity in the planned
+points back to the damaged area), or REPLACE (if you have                Roadstriker.
+previously bought spare parts and have designated them as
+stored somewhere on your Roadstriker).                               3) While parts are usually common, Referees should feel free
+                                                                        to apply availability modifiers based on the sophistication
+9.02 PATCHING                                                           and complexity of the part. The ability to procure a par-
+                                                                        ticular part at a decent price will take a bit of roleplaying
+For every turn spent patching, you may automatically restore            ana a judicious use of the player's Streetwise and Persua-
+                                                                        sion Skills. Don't just give them the part. You have a
+                                                                        glorious roleplaying opportunity here; make the most of it!
+
+
+HEAD        TORSO   PASS      MAX     MAX          MOVEMENT ALLOWANCE
+HITS        SPACES          ARMOR     HW           Vehicle Form
+                                                    Humanoid Form
+CLASS       BASE    TORSO   LIMB
+            COST      HITS  HITS                    POWER
+
+                                             HITS PER
+                                              WHEEL
+
+ TYPE       HITS    ARMOR   STOPPING
+                              POWER
+  Head
+Rt. Arm
+
+  Lft. Arm
+  Lft. Leg
+  Rt. Leg
+  Torso
+  Jumpjets
+  Sensor
+
+WEAPON              RANGE   CAN BE USED W/A  DAMAGE  COST  HITS        SHOTS
+
+OPTIONS                                                          COST
+
+
+BIRTH OF THE ROADSTRIKER                                             INTERCEPTOR  POINTS
+
+Most people tend to assume that MEKTONS are constructed              Luxury Car .................................................................. 22
+in secret government bases, designed by military staffs skilled
+in warfare technology and tactics. The mundane truth is that         6 Armored Wheels (4F, 2B).......................................... 12
+the majority of mecha are constructed by a number of powerful
+industrial complexes; huge corporations similar to the               Heavy Armor. . . . . . . . . . ....... ...................................... 12
+Lockheeds, IBMs or General Dynamics of 20th century Earth.
+As with any type of advanced hardware, the cost of building          Grenade Launcher (T/V)............................. ..................... 5
+is something the average man on the street can hardly dream
+of affording. This is, until LJ-10.                                  2 Rocket Pods (T) .........................................................12
+
+LJ-10 was formed in 2490 by a group of dissatisfied young            Laser Gun (1H) .............................................................. 3
+mecha designers originally employed by the gigantic Nissian
+Advanced Technologies Corporation, supplier of most of the           Jumpjets............................................................................... 6
+Elaran Government's mecha. U-10's ten founding members,
+led primarily by the brilliant and somewhat temperamental            TOTAL.......................................................................... 72
+Lian Jariten, deserted N.A.T.C. in what was later described
+as the "Payday Massacre." and within a month had set up              SHADOW       POINTS
+a small factory on the island of Kalia. Their program was
+simple -- to design a small, advanced MEKTON prototype               Medium Car .................................................................20
+which would be accessible to the common man.
+                                                                     4 Normal wheels (2F, 2B) ............................................... 4
+Their first model, dubbed ROADHAULER class one, was an
+all utility mecha about eight feet tall, with the ability to recon-  Medium Armor .............................................................. 8
+figure itself into a small flatbed truck. ROADHAULERS proved
+to be exceptionally useful in business, construction and fac-        2 Lasers........................................................................ 6
+tory situations. Later in the same year, the civil government
+of Kalia commissioned LJ-10 to design a larger version of the        1 Laser (1H) .................................................................. 3
+ROADHAULER as an all purpose police vehicle. With the
+completion of the prototype, the ROADSTRIKER class was               Camouflage Option (20%)............................................. 2
+born.
+                                                                     Jumpjets........................................................................ 6
+In the past five years, LJ-10 has successfully built and
+marketed a wide variety of ROADSTRIKER class mecha, all              TOTAL ..........................................................................49
+based on a standard humanoid form with vehicle alternates.
+While a small MEKTON will cost several million, a basic              BLUE 5-5     POINTS
+Roadstriker may only cost thousands, and may even be pur-
+chased used. While not an everyday sight, many designs are           Luxury Car .................................................................. 22
+employed in police work, factory handling, fire-and-rescue
+work, and military field support. Many wealthy individuals also      2 Wheels (F) ................................................................. 2
+purchase units for their own recreational use or personal pro-
+tection. With the Roadstriker class, the MEKTON World has            2 Armored Wheels (R)................................................... 4
+finally met the Everyday World.
+                                                                     Heavy Armor................................................................12
+PORTASHOPS
+                                                                     2 Missile Packs (T)......................................................... 8
+With the sort of abuse Roadstrikers take, it was only a
+matter of time before someone invented the                           2 Reloads ..................................................................... 2
+PORTASHOR Porta-shops are fairly large, box like units
+about 2 meters by 2 meters by 1 meter, on a 2 wheeled                2 Rocket Pods (T) ........................................................12
+or fanned trailer. They may be towed by any
+Roadstriker unit Medium Class and above. Inside a                    1 Plasma Gun (2H) .................................... ................. 6
+Portashop, you're likely to find cutting tools, a full set
+of hand tools, a compressor powered set of air tools,                Camouflage Option (10%) .............................................1
+a collapsible rack for underbody work, and shop lights,
+all powered for a 6 hour period by 2 fuel cells.                     TOTAL ......................................................................... 69
+Portashops cost between 400 and 500 crowns, and
+are usually owned by private techs who make a living
+doing "along-the-highroad" repairs.
+
+
+WC                        BEDRM.                                                       MECHA SUPPORT VEHICLES
+     BEDRM.
+                               LAB                                                     The elite of Roadstriker owners will often own a MECHA SUP-
+   LOUNGE                STORAGE                                                       PORT VEHICLE to repair his expensive unit. This vehicle is
+                                                                                       usually a large truck or van equipped with full shop facilities,
+                             SHOP                                                      working racks, and garaging facilities for one or more units.
+                                                                                       Most advanced police or military units will have access to a
+ROADHAULER, MILITARY VERSION        POINTS                                             MSV, usually kept in a backup position during an important
+                                                                                       mission or battle. There are three types of MSV: the BASIC
+Roadhauler ................................................................ 30         (a van with garage space for 1 heavy bike type Roadstriker
+                                                                                       and a portashop), the ADVANCED (a truck with spaces for
+10 Armored Wheels (2F, 4M, 4B)............................20                           two units of Limo class or lower, portashop facilities, and some
+                                                                                       sleeping facilities), and the ELITE (with all of the above, plus
+S. Heavy Armor ..........................................................14            living spaces, lab spaces and parts storage bays). With a price
+                                                                                       tag of between 800 to 20,000 crowns, a MSV isn't just an in-
+3 Rocket Pods (T/V) .................................................. 18              vestment -- it's a lifestyle.
+
+Plasma Gun (T)........................................................... 6            HIGHWAYS IN THE MEKTON WORLD
+
+Light Autocannon (1H) ............................................... 4               In the earliest days of Algolian civilization, roads were a ma-
+                                                                                      jor problem. Travelers kept getting eaten by the wildlife. This
+1 Laser (1H) ................................................................ 3       dismal state of affairs required some major adaptations in
+                                                                                      transportation, and many of the earliest Algolian vehicles
+Grenade Launcher (1H) ..............................................5                 resembled tanks more than anything else.
+
+Radio ............................................................................ 1  In the late Nucleonic Age, the great Kargan builder Errina
+                                                                                      Kendar came up with the novel idea of elevating all Kargan
+TOTAL ....................................................................... 101     intercity routes on pillars some forty feet in the air. High above
+                                                                                      the ravenous crowd of native predators, people could go about
+ROADHAULER, CIVILIAN VERSION        POINTS                                            their daily business 'airly unmolested (the occasional lightning
+                                                                                      hawk attack was considered to be the luck of the draw). With
+Roadhauler . . . . . . . ................................................... 30       this innovation, regular intercity transportation and commerce
+                                                                                      finally became practicable. All major intercity highways are
+6 Fans (2F, 2M, 2B) .................................................. 18             now elevated to heights between fifteen and forty feet above
+                                                                                      ground level, depending on the relative terrain and the ferocity
+Light Armor ..................................................................4       of the wildlife. These highways, known as HIGHROADS, are
+                                                                                      usually smooth, well banked for high-speed transport, and
+1 Laser (T/V) .................................................................3      have four lanes, two in each direction. Highroads connect only
+                                                                                      major cities, with smaller connecting roads running between
+Radio ............................................................................1   these cities and smaller towns. Within the vast arcology cities,
+                                                                                      roads are integrated into the design of the living spaces. Some
+TOTAL .........................................................................56     are elevated, passing over or through buildings. Others are
+                                                                                      underground parkways, crossing the city through express tun-
+LIGHT ROADARMOR, TYPE 1             POINTS                                            nels. Inner city roads are usually two lanes wide, with a low
+                                                                                      central divider separating directions.
+Striker Bike.................................................................10
+                                                                                      While intercity road transport is relatively safe, intercity road
+2 Wheels (1F, 1B) ........................................................ 2          building is not. Older roadworkers still recall the harrowing
+                                                                                      ten year ordeal of building the Arcadian Highroad between
+Light Armor ................................................................. 4       Arcada and Loriel. Attacks by looter packs, wild predators,
+                                                                                      Kargan saboteurs and violent weather killed close to nine hun-
+Laser Gun (1H) ........................................................... 3          dred roadworkers before the highroad was completed. Even
+                                                                                      now, repair workers receive extreme hazard pay for even the
+Missile Pack (1H) ........................................................ A          most minor Highroad upkeep.
+
+Jumpjets ...................................................................... 6     There are 3 major Highroads in Elara. The ANDORAN
+                                                                                      HIGHROAD runs from the western city of Andor to Kandar.
+                                                                                      The GREAT HIGHROAD travels from Kandar to Arcol, pass-
+                                                                                      ing through Koriel and Loriel to connect with the ARCADIAN
+                                                                                      HIGHROAD. A new highroad running from Arcada to Keor is
+                                                                                      now under construction, but is yet unnamed.
+
+                                                                                      In the Kargan Empire, the KARGOL HIGHROAD connects the
+                                                                                      cities of Bendak and Kargol. This connects at Kargol with the
+                                                                                      EMPEROR'S HIGHROAD running along the coast to the
+                                                                                      cities of Korthad, Kerriss and Kardak. While a highroad from
+                                                                                      Kimir to Kerriss has been started, repeated attacks by the
+                                                                                      nomadic Shafirin have brought work to a standstill -- one com-
+                                                                                      mon assignment for novice Kargan mecha pilots is guarding
+                                                                                      roadcrews on this highroad. At this time, the major access
+                                                                                      to Kimir is the INNER SEA HIGHROAD, which travels from
+                                                                                      Bendak eastward along the coast to Kimir.
+
+Radio ........................................................................... 1
+
+TOTAL ........................................................................ 30
+
+
+ROADSTRIKER POWER SYSTEMS                                        While fuel cells longevity is normally not a question in the
+                                                                 COMBAT version of ROADSTRIKER, it's virtually important
+Because Roadstrikers are so much smaller than MEKTONS,           in a roleplaying context. Fuel cells are rated in what are called
+they are unable to use a standard fusion furnace for power.      OUTPUT HOURS. Each Output Hour is the rated amount re-
+Instead, these units make use of a system of "fuel cells" for    quired to run that type of Roadstriker for one full hour of con-
+power. A central core of radioactive isotopes releases a con-    tinuous operation. Output Hour Ratings are:
+stant barrage of alpha particles. The heat produced uses ther-
+mocouple technology to generate electrical current, which is     Mechabike     16 hrs
+then stored in a battery located in the base of the fuel cell,   Mechacar       8 hrs
+The electrical energy is drained off by the servos, engines      Mechatruck    10 hrs
+and weapons of the Roadstriker, usually in a 6-10 hourperiod     Powered A.S.   6 hrs
+of operation. At this point, a fresh fuel cell can be inserted,
+or the old one removed and allowed to recharge its battery       Certain weapons, such as lasers and energy swords, draw
+section (about 6 hours). A fuel cell may be recharged in this    power directly off of the Roadstrikers fuel cells. Direct use of
+manner about 10 times before it is exhausted.                    voltage in these amounts is extremely expensive: it takes 1
+Because of the radioactive isotopes used in fuel cells, they     tenth of an OH to fire a laser once, or maintain an energy
+are always carefully sealed at the factory and cannot be         swordblade for a single turn. One battle can wipe out your
+opened by anything short of a fusion cutting torch. Any un-      ability to make a fast and speedy retreat. So be smart -- and
+protected lifeform (this means anything NOT encased in full      always buy a second set of ceils just in case!
+radiation suit) within ten square feel of an opened fuel cell
+will die of radiation poisoning within 12 hours. Opening cells   MECHABIKERS
+is NOT recommended.
+                                                                 As Roadstriker Class vehicles became more accessible to the
+As a safeguard against this deadly side effect, the chambers     average citizen,-it was inevitable that Looter "wanna-bes"
+in which fuel cells are inserted into a Roadstriker are always   would begin to appear. Within a few months of the first reports
+made of an incredibly dense metal indestructable by existing     of mechabike and mechacar thefts, police of all nations began
+weapons technology. Secondary compartments can hold one          facing the threat of organized mechabike gangs.
+set of backup cells in readiness. Each class of Roadstriker
+(Mechabike, Mechacar, Mechatruck and Powered Armor Suit)         Mechabikes, much like their less well-off motorbike counter-
+has its own size of fuel cell -- they are not interchangeable.   parts, live to ride. The biggest difference is that motorbikes
+New cells may be purchased at any government approved            can't pick up a fan car and toss it off the road. Because
+mecha dealer at a cost of 10 crowns with exchange of the         mechabikes are expensive to maintain, most mechabiker
+old cores (there is an additional 5cr. core charge if an ex-     clubs automatically turn to crime. Armed robbery when you're
+change unit cannot be produced).                                 encased in twelve feet of armor and servo is a major tempta-
+                                                                 tion. Drug and weapon smuggling, using lightly armored and
+                                                                 highly mobile mechacars is another favorite activity, with the
+                                                                 take being split with major crime syndicates who employ the
+                                                                 gangs as runners, strong arm men and gofers.
+
+                                                                 Occasionally, like a high tech version of The Wild Ones, a
+                                                                 mechagang will take over an unprotected town and terrorize
+                                                                 the helpless inhabitants. By the time police or freelancer
+                                                                 forces arrive, the gang has stripped the town and vanished.
+
+                                                                 Currently, mechabike gangs operate underground in most ma-
+                                                                 jor cities, though their actions are understandably more limited
+                                                                 in the oppressive Kargan Empire (where mere possession of
+                                                                 an unauthorized mecha may result in execution). In the Em-
+                                                                 pire, mechagangs are usually composed of groups of spoiled
+                                                                 young noblemen, whose positions make them relatively
+                                                                 invulnerable to the common police officer. Wherever they are,
+                                                                 most mechabikers are fond of colorful gang symbols, threaten-
+                                                                 ing names, and have a tendency towards wearing combat ar-
+                                                                 mor in public places (the best way to avoid road rash when
+                                                                 rolling a mechabike). The best way to deal with a mechabiker
+                                                                 is to avoid him. The next best way is to shoot him.
+
+                                                                 MECHACOPS
+
+                                                                 With the invention of the ROADSTRIKER, MEKTON-world
+                                                                 police suddenly could walk a beat one minute and engage
+                                                                 in high speed pursuit the next; all with the flip of the transfor-
+                                                                 mation levers. The first units were produced by the LJ-10 facili-
+                                                                 ty for the government of Kalia, and spread like wildfire to the
+                                                                 police forces of many other nations. It was just in the nick
+                                                                 of time. By the time the first Mechabiker bands had begun
+                                                                 to appear, there were nearly enough Roadstriker-trained police
+                                                                 to handle the onslaught.
+
+                                                                 Police Roadstrikers come in a variety of formats, but three
+                                                                 types are the most common. The PatrolBike, based on a
+
+
+Striker Class Bike, is primarily used to "walk" local                                 MECHACOP CHARACTERS
+neighborhood beats. The Enforcement Patroller, based
+on a Heavy Class Bike, is used in patrolling highways and                             Law enforcement on Algol in many ways resembles
+freeways. The Interceptor Patrol Car, based on a                                      the organization of a military unit more than it does a
+Medium Class mechacar, is the standard investigator                                   police force. Most Algolian cities divide their law
+and detective work vehicle.                                                           enforcement duties into Tactical Areas, or "beats",
+                                                                                      covering roughly a quarter of a city. Within the "beat", there
+                                                                                      are usually three to four Enforcement Teams who divide
+                                                                                      the policework of the beat equally between themselves,
+                                                                                      often on a block by block area.
+
+                                                                                      Each Enforcement Team consists of a Commanding
+                                                                                      Officer or Inspector, two or three Detective Officers, and
+                                                                                      a varying number (4-6) Patrol Officers. Each team member
+                                                                                      has a strong grounding in POLICE SKILLS, as well as
+                                                                                      one or more Specialist Areas (such as INVESTIGATION,
+                                                                                      TACTICAL, UNDERCOVER WORK, MEDIATION and
+                                                                                      WEAPONS). When creating a "mechacop" character, you
+                                                                                      should allot your Skill Points to reach these minimum
+                                                                                      standards:
+
+                                                                                      POLICE SKILLS (All mechacops must have these)
+
+                                                                                      Handgun: 40%      Hand to Hand: 35% Dexterity: 35%
+                                                                                      Notice; 35%       Gen'l Knowl: 35% Streetwise: 35%
+                                                                                      Social: 30%       Interrogation: 35% Persuasion: 35%
+                                                                                      Piloting: 35%     Medical: 30%
+
+                                                                                      SPECIALIST SKILLS
+
+ENFORCER BIKE  POINTS                                                                 Investigation
+                                                                                      Investigators are the detectives of Algol, rooting out mysteries
+Heavy Bike ..................................................................14       and solving crimes, A good investigator will spend a lot of
+                                                                                      time out on the "beat," hunting down clues and checking
+2 Armored Wheels (1F, 1B) ......................................... 4                 out leads.
+
+Medium Armor.............................................................. 8
+
+Laser Gun (1H).............................................................. 3        Notice: 50%       Streetwise: 50% Gen'l Knowl: 40%
+
+Silent Running Option (20%) ........................................2                 Interrogation: 50% Persuasion: 40%
+
+Beam Saber (1H) ......................................................... 1           Undercover
+                                                                                      Undercover mechacops stop crime by infiltration,
+Rocket Pod (T/V) ...........................................................6         shadowing, pretending to be criminals, "Sting" operations,
+                                                                                      etc. They spend most of their time out on the street, mixing
+Missile Pack (T) ........................................................... 4        with the bad guys and setting them up for a fall.
+
+Extended Sensors ........................................................8
+
+Targeting Scope Opt on ............................................ 2
+
+Radio .............................................................................1
+
+TOTAL ........................................................................ 53     Notice: 50% Interrogation: 35% Streetwise: 55%
+                                                                                      Disguise: 30% Avoid Pursuit: 35% Infiltration: 40%
+CRUSHER MKII   POINTS                                                                 Persuasion: 40%
+                                                                                      Mediation
+Medium Bike ............................................................... 12        Mediators are the problem solvers -- usually everything from
+                                                                                      domestic arguments to gang wars fall into their jurisdiction.
+2 Wheels (1F, 1B) ......................................................... 2         As much of the MEKTON-world crime is related to major
+                                                                                      crime guilds, mediators often end up keeping the guilds from
+Light Armor ...................................................................4      getting out of hand.
+
+Laser Gun (1H).............................................. ...............3
+
+Beam Saber (1H) ......................................................... 1
+
+Rocket Pod (T/V)...........................................................6
+
+TOTAL .......................................................................28
+
+                                                                                      Notice: 50%       Streetwise: 35% Persuasion: 50%
+
+PATROL BIKE    POINTS                                                                 Weapons
+
+Medium Bike................................................................12         Weapons Officers are specialists in armament and combat.
+
+2 Armored Wheels (1F, 1B)..........................................4                  They are usually responsible for repairing vehicles,
+
+Medium Armor..............................................................8           weapons, armor; designing new police units and weapons,
+
+Laser Gun (1H) ............................................................. 3        etc.
+                                                                                      Mechanical: 35% Electrical: 35%
+Silent Running Option (20%) ....................................... 2                                                  Mecha Tech: 40%
+
+Beam Saber (1H)..........................................................1            Handgun; 40% Blades: 35%         Rifle: 30%
+
+Mag. Grapples (T) ........................................................1           Programming: 35%
+
+Extended Sensors ........................................................8
+
+Targeting Scope Option................................................2
+
+Radio ............................................................................ 1
+
+TOTAL ......................................................................... 42
+
+
+V.O.F.A.M. TYPE MILITARY POWERED ARMOR POINTS                                          MILITARY ROADSTRIKER UNITS
+Light Suit .......................................................................15
+Light Armor ...................................................................4       Before the invention of the Roadstriker class, the average
+Plasma Gun (2H) ..........................................................6            MEKTON-world infantryman was in a sorry state. Outflanked
+or                                                                                     by fan attacker tanks on one side, and stomped by gigantic
+1 Grenade Launcher (1H) ..............................................5                MEKTONS on the other, he was usually reduced to huddling
+1 Energy Sword (1H) .....................................................1             in a foxhold somewhere, hoping the bigger guns wouldn't
+Missile Pack (T) ............................................................4         notice him. Then came Roadstrikers.
+Ziprollers .......................................................................4
+Jumpjets ........................................................................4     To a large extent, military Roadstriker units have largely replac-
+                                                                                       ed standard infantry on the battlefield -- in fact, in some
+Targeting scope............................................................. 2         cases, they have replaced MEKTONS as  major force for tak-
+Radio .............................................................................1   ing and holding ground. Units are divided into two types --
+Submersible Option .......................................................4            Mecha Vehicle Squads and Powered Armor Squads.
+TOTAL............................................................................ 44
+                                                                                       Powered Armor Squads are usually made up of five men, four
+                                                                                       wearing Light Suit Power Armor equipped with Plasma Guns
+                                                                                       or missile packs. In addition, they may also carry light autocan-
+                                                                                       nons for anti-personnel work. The fifth man is usually the
+                                                                                       Squad Leader, and wears Heavy Suit type Armor with addi-
+                                                                                       tional rocket packs. Four Powered Armor Squads make up
+                                                                                       a Powered Armor Platoon, while four Platoons make up a
+                                                                                       Company. A normal assault on an infantry-held position will
+                                                                                       employ about two Platoons at any one time, supported by
+                                                                                       MEKTONS only when the opposition is well dug in.
+
+                                                                                       Mecha Vehicle Squads are usually based on a combination
+                                                                                       of Medium Mechabikes and Medium Cars. Each Squad nor-
+                                                                                       mally has four Bike elements armed with a combination of
+                                                                                       Missile Packs and Grenade launchers, with two Mechacar
+                                                                                       elements (2 men per each, one of whom is the Squad Leader)
+                                                                                       with Missile Packs. Rocket Pods and two or three Autcan-
+                                                                                       nons. Mecha Vehicle squads are used to make lightning at-
+                                                                                       tacks against enemy scout teams, headquarters units and
+                                                                                       supply bases. They are normally not supported by MEKTONS
+                                                                                       -- if the opposition is too stiff, they use their speed and
+                                                                                       maneuverability to escape.
+
+                                                                                       Roadstriker units are often supported by non-combatant units,
+                                                                                       including Military portashops, Mecha Support Vehicles, and
+                                                                                       Roadhaulers used to load, and transport supplies from
+                                                                                       basecamp to basecamp. All in all, the Roadstriker has made
+                                                                                       itself at home in the militaries of most MEKTON-world nations,
+                                                                                       After all; a Roadstriker isn't much of a chance, but at least
+                                                                                       it's a fighting chance.
+
+MILITARY MECHABIKE     POINTS
+
+Heavy Bike ....................................................................14
+
+Fans (1F, 1B) ................................................................. 6
+
+Medium Armor...............................................................8           ROADSTRIKER MILITARY CHARACTERS
+
+1 Autocannon (1H) ........................................................3            When playing military Roadstriker groups, you should allot
+                                                                                       your skills to reach these minimum standards:
+1 Grenade Launcher (1H) ..............................................5
+
+Rocket Pod (T/V) ...........................................................6
+
+Missile Pack (T) ............................................................4
+
+Targeting Scope Option.................................................2
+
+Radio ............................................................................. 1  BASIC WARRIOR (Private)
+
+Jumpjets ........................................................................6
+
+TOTAL............................................................................ 55   Handgun: 35% Rifle; 35%  Dexterity: 30%
+
+MILITARY ROAD VEHICLE  POINTS                                                          Piloting: 40% Survival: 30% Hand to Hand: 35% All
+
+Medium Car................................................................. 20         Other Mecha Combat Skills: at least 32%
+
+6 Armored Wheels (2F, 4B) ...........................................12                SQUAD LEADER (Sergeant)
+
+Medium Armor ..............................................................8
+
+1 Autocannon (1H) ........................................................3            Handgun: 45% Rifle: 40%  Dexterity: 40%
+
+1 Grenade Launcher (1H) ..............................................5
+
+1 Rocket Pod (1H) .......................................................6             Piloting: 50% Survival: 35% Hand to Hand: 45%
+
+Plasma Gun (T) ............................................................6           Infiltration: 35% Persuasion; 35% All Other Mecha Combat
+
+Rocket Pod (T/V) ...........................................................6          Skills: at least 40%
+
+Missile Pack (T) ............................................................4
+
+Targeting Scope Option .................................................2
+
+Radio ............................................................................. 1
+
+Jumpjets ........................................................................6
+
+TOTAL............................................................................ 79
+
+
+0.1 INTRODUCTION                                                  re-conform to a roughly torpedo shaped torso with fins and
+                                                                  rudders. When in flying forms, these parts re-conform to
+Transformation or multiforming is an ability designed into a      shape cowlings and wind resistance reducers. This also alters
+MEKTON unit allowing it to shift configuration from several       WINGS to resemble either aircraft or avian forms, depending
+different forms. In MEKTON, we introduced a simplified form       on what type you have taken. In boat forms, this gives your
+for building one of three basic multiformed types. The expan-     MEKTON a somewhat PT boat like shape with an open deck
+sion for this, small vehicle types, is covered in the first sec-  to carry troops (they may not be carried below). COST:
+tions of this supplement. In this second section, we'll cover     5. KILLS: 0
+the possibilities of advanced multiforming MEKTONS.
+                                                                  2.02 ENVIRONMENTAL SENSORS
+1.0 MULTIFORM TYPES
+                                                                  These are specially adapted sensors allowing your MEKTON
+The format of this construction system allows you to build        to sense and acquire targets in adverse environments. When
+almost any combination of multiform abilities your games          used underwater, these sensors employ sonar and magne-
+might demand; however, to preserve some play balance, we          tometer technologies. In space, they use DeBroglie wave
+have limited the TYPES of forms to 9 basic Categories. Com-       detectors, radar and spectragraphic readouts. COST 2 KILLS:
+bined with ROADSTRIKER (Small transformable vehicles be-          Add 1 to Sensors.
+ing a tenth type), these categories cover almost all of the com-
+mon shape-changing mecha types, with the exception of 100         2.03 PRESSURIZED HULL
+foot guns, cameras, and microscopes. Soft core reality will
+only stretch so f a r . . .                                       This adaptation reinforces your torso and body areas to hold
+                                                                  air in and water/vacuum out. You may use this option for sub-
+Each type of form has a certain number and type of com-           marines or flying craft. COST: 6 KILLS: 0
+ponents you must purchase in order to take 1hat form. For
+example, a submarine would require:                               2.04 TANK ARMOR PLATE
+
+                     1) Environmental Sensors                     This is a special, hardened armor plate which slides up and
+                     2) Underwater Turbines                       over the dorsal surface of your mecha. The plate weighs 4.
+                     3) Streamlining                              This armored plats allows you to divide all torso damage (while
+                     4) Pressurized Hull                          in TANK form) by 2 (round odd values down). COST: 8 KILLS:
+                     5) Torso                                     0, but allows torso to divide armor by 2.
+
+2.0 MULTIFORM COMPONENTS                                          2.05 METAFORM ARM/WINGS
+
+Listed below are the types of components available to build       These arms have special structures allowing them to flatten
+MULTIFORM UNITS. When constructing non-specialized                into wing surfaces in lieu of adding a set of regular wings.
+legs, arms, wings, torsos, jets, tracks, wheels and heads, use    COST: Add 2 to base cost of arm servo. KILLS: 0.
+the servos listed in pgs. 13-15, MEKTON. Modification costs
+are then added to this base value. You must also provide          2.06 METAFORM ARM/TALONS
+points tor a HYDRAULIC SYSTEM (1), SENSORS (1) and a
+POWERPLANT (as described in MEKTON, pg. 7).                       These arms may restructure themselves into front legs with
+                                                                  talons on the ends, but only in Beast or Animal forms. COST:
+2.01 STREAMLINING                                                 Add 2 to cost of arm servo. KILLS: 0
+
+This is what allows your MEKTON to slip silently and smoothly     2.07 WALKERFORM LEGS
+through air and water. When in submarine form, these parts
+                                                                  This option allows your legs to fold with knee joints reversed,
+                                                                  making them hovering platforms. You must have a jet system
+                                                                  in your legs. COST: Add 2 to base cost of leg servo. KILLS: 0
+
+
+MULTIFORMS             FLYING M/A          GROUND M/A                            PILOT DATA
+                                                                     React. SPD.
+                                                                     Con Points
+                                                                     Weight
+
+                                                                     Pilot MCS
+
+Cons t r u c t i o n D a t a & I n t e r n a l S y s t e m s
+
+     part type  class  location    spaces cost                kills  armor   stopping  cost
+                                                                      class    Power
+sensor
+hydraulics
+powerplant
+pilot
+torso
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+
+                        W e a p o n Da ta  Location #Shots           Range Damage Kills
+                       Weapon Cost W/A
+
+MEKTON DRAWING
+
+
+2.08 WALKERFORM ARMS                                               Disadvantages: Easier to hit than a submarine. Cannot leave
+                                                                  water. May only use torso weapons.
+This option increases the angle of your arms so that they may
+be used around your reconfigured legs. COST: Add 2 to base        3.04 ASTRO FIGHTER
+cost of arm servo. KILLS: 0
+                                                                  Advantages: Ability to fly at extremely fast speeds (16 MA).
+2.09 ROTORBLADES                                                   -10 to be hit by all units, based on speed. Disadvantages:
+                                                                   Must always move at least 4 MA. Fighters may only change
+These are 4-bladed rotors which are retracted when not in         facing by one hex side per turn, at a cost of 1 MA. May only
+helicopter form. Assumed in this is a second, smaller blade       use wing, torso and head mounted weapons. May not hover.
+for turning and stabilization. COST: 2 KILLS: 2
+                                                                  COMPONENTS; 1) Streamlining- 2) Wings or Metaform
+2.10 BEAST STRENGTH SERVOS                                        Arm/Wings. 3) Jet System (must be in legs). 4) Pressuriz-
+                                                                  ed Hull. 5) Legs (where Jets are placed), 6) Torso.
+These servos reconfigure your arms and legs into a compact,
+more efficient and powerful package. Your Strength is increas-    3.05 WALKERFORM
+ed. (Add +5 to Striking attacks, and add 2 Kills to Striking
+damage) and your reactions quicken (Add +10 to your Reac-         Advantages: Walkers combine the best parts of Fighter and
+tion Speed). The process of this restructuring makes it im-       Humanoid Forms. May hover, paying 1 MA. May change fac-
+possible to apply Beast Strength while in other modes, COST        ing as many hex sides per turn as needed, paying 1 MA for
+Add 2 to the base cost of each and every servo used in your       each change. May use all weapons, no matter where located.
+MEKTON, on top of any METAFORM costs incurred. KILLS: 0           Disadvantages: Cost of all the components. Slower speed
+                                                                  than Fighter (14 MA).
+2.11 GROUND EFFECT FAN NACELLE
+                                                                  COMPONENTS: 1) Streamlining. 2) Wings (May not use
+This unit may be placed on tanks to provide faster movement       Metaforms). 3) Jet System (must be in legs). 4) Pressurized
+than regular tracks. The nacelle lifts the vehicle up to 1 meter  Hull. 5) Legs (where Jets are placed). 6) Torso. 7) Arms (may
+(3.2 feet) off of the surface, whether the surface is ground or   not use Metaform).
+water. COST: 6 KILLS: 6. This area may be armored with any
+armor up to Mediumweight.                                         3.06 HELICOPTER
+
+2.12 WATER TURBINES                                               Advantages: May hover, paying no MA. May change facing
+                                                                  to any direction in a hex as often as needed, paying no MA.
+These are turbine jets designed for water use, and are re-        When hovering, may add +5 to attacks. Disadvantages:
+quired to propel your MEKTON on or in water. COST:                Slower than Fighters or Walkers (10 MA). May only use head,
+2 KILLS: 4                                                        torso weapons. May not rise higher than 10 hexes in air.
+
+3.0 MULTIFORM TYPES                                               COMPONENTS: 1) Streamlining. 2) Torso. 3) Rotors.
+
+Listed below ere all types of multiforms available. We have       3.07 AVIANFORM
+listed each type in terms of its required components, major
+advantages, major disadvantages, abilities and costs,             Advantages: Avian, Dragon or birdlike forms take the advan-
+                                                                  tages of BEAST STRENGTH, combined with the speeds of
+3.01 TANK                                                         flying units. Your Strength is increased (Add +5 to Striking
+                                                                  attacks, and add 2 Kills to Striking damage) and your reac-
+Advantages: A special armored dorsal plate rises from the         tions quicken (Add +10 to your Reaction Speed). You may
+interior of the tank and protects the back from damage (divide    strike with your wings. You do not need an extra flight system,
+all torso damage hits by 2, rounding decimal values down).        as you move by flapping your wings. Disadvantages: May not
+Disadvantages: Limited to attacks with TORSO weapons on-          use hand weapons. Not as fast as Fighters (10 MA). May not
+ly, May not use any other types. Slower than other units          utilize jet or fan systems for extra flight speed. Must always
+(Treads, Wheels at 4, GE fans at 6).                              expend at least 1 MA to stay airborne, which may be expended
+                                                                  in hovering, but not in changing facing. May change facing
+COMPONENTS: 1) Tank Armor Plate 2) Tracks, Wheels or              by moving forward 1 hex, then changing facing by 1 hexside,
+GE Fan Nacelle, mounted in torso. 3) Torso (as in MEKTON,         at a cost of 1 MA.
+pg. 13).
+                                                                  COMPONENTS: 1) Torso. 2) Metaform Legs. 3) Pressuriz-
+3.02 SUBMARINE                                                    ed Hull. 4) Hull. 5) Beast Strength Servos. 6) Streamlin-
+                                                                  ing. 7) Wings, or Metaform Arms/Wings.
+Advantages: Ability to move undetected in Ocean Hexes, and
+at a -50% to observer's Notice Roll in Shallows hexes. +5         3.08 BEASTFORM
+to all attacks while submerged. +2 to Movement Allowance
+while submerged. Disadvantages; May not leave water, or           Advantages: Combined strength and power in the optimum
+enter river hexes. May not use guns or plasma weapons while       form. With this type, you may build any quad or multilegged
+submerged. While submerged, laser range and damages are           creature, with the exception of ape forms (which are con-
+divided by 2. Missiles are unaffected. May only use torso         sidered HUMANOID). Your Strength is increased (Add +5 to
+weapons.                                                          Striking attacks, and add 2 Kills to Striking damage) and your
+                                                                  reactions quicken (Add +10 to your Reaction Speed). Disad-
+COMPONENTS: 1) Pressurized Hull. 2) Water Turbines. 3)            vantages: May not use hand weapons, grappling attacks.
+Streamlining. 4) Environmental Sensors, 5) Torso (as in
+MEKTON, pg. 13).                                                  COMPONENTS: 1) Torso. 2) At least 4 Legs, or front legs with
+                                                                  Metaform Arm/Talons). 3) Beast Strength Servos. 4) Head.
+3.03 SURFACE CRAFT
+                                                                  3.09 HUMANOID
+Advantages: Faster movement on surface of water (add+2
+to MA when on Ocean, Shallows or River hexes). Can carry          Advantages: May use all weapons types. Optimum form for
+10 men (per ton of mass), making it capable of transporting
+a Troop unit and temporarily "borrowing" their firepower.
+
+
+most roleplaying missions, as can pick things up, do grappl-      to be until after we've worked out the unit's weight.
+ing attacks, etc, Disadvantages: May not use Beast Strength
+Servos. May not fly as fast as most flying forms,                 Step 3: Now armor the MEKTON. We have 6 areas to cover
+                                                                  (head, torso, 2 arms, 2 legs). We must make the armor of equal
+COMPONENTS; 1) Torso. 2) Two legs. 3) Two arms. 4) Head.          strength on all areas, and it cannot be more than 2 classes
+                                                                  higher than the lowest rated servo (which is STRIKER). We
+3.1 ARMORING YOUR MULTIFORM                                       choose Medium Striker armor at 4 Construction Points. Our
+                                                                  armor total is 24 (4 pts x6 areas). We've now used 76 points
+Because multiforms must change and shift servo segments           (24+52).
+so readily, they must employ the same level of armor on all
+servo components. Example: You build a Multiform with the         Step 4: The next step is weapons. First of all, let's look a!
+following abilities: HUMANOID, ASTRO FIGHTER and SUB-             how many spaces we have to place weapons in. Each arm
+MARINE. It will have the following types of servos: 1) Head.      or leg has 1. The torso has 2. The head has 1. We know that
+2) Torso. 3) Wings. 4) Legs. 5) Head, Each one of these           the jet system will take up both leg spaces, leaving us with
+must be covered by equal types of armor. As you may not ar-       5 remaining. We decide to allot the weapons like so:
+mor a part with an armor more than two classification levels
+higher than the servo, your servos will naturally have to be          1) 2 hands, one on each arm (1 pt each).
+within one level of each other.                                       2) 300mm gun in torso, for our tank form (4 pts).
+                                                                      3) Missile rack in torso, for our fighter form (2 pts)
+3.2 WEAPONS                                                           4) Plasma rifle in our head (4 pts).
+
+Weapons may be selected as in MEKTON, pg. 15. Servo               In addition, we'll buy three hand weapons and a couple
+spaces are as defined in MEKTON rules, pg. 15.                    reloads, one for each gun type.
+
+3.3 WEIGHT CALCULATION                                                5) 15 mm gun (2 pts).
+                                                                      6) Energy Melee Weapon (2 pts).
+Weight in Multiform is calculated exactly as MEKTON weight.           7) Melee Weapon (1 pt).
+As you add servos, each adds a weight value (equal to the             8) 2 reloads (1 pt each).
+part's COST). You do not, however, count SENSORS,
+HYDRAULICS, FLIGHT SYSTEMS, TRACK or WHEEL                        Our weapons total is 18. Our overall total is now 94 (75+18).
+SYSTEMS, TURBINES or GE FAN SYSTEMS.
+                                                                  Step 5: Now we can calculate WEIGHT. We will subtract all
+Note that special modifications to servos, such as BEAST,         the values for sensors, hydraulics, streamlining, and
+METAFORMED or WALKERFORMED servos add 2 to the                    pressurization (total=13). Our unit weighs 81 pts (94-13).
+weight of the servo altered. TANK ARMOR weighs 8.                 Armed with a weight, we can swiftly determine a general value
+ROTORBLADES weigh 2. Pressurization and streamlining add          for our powerplant, Jets and Tracks.
+no weight to your unit.
+                                                                  We're going to spend at least 10 points on our powerplant,
+3.4 MULTIFORM BUILDING EXAMPLE                                    which will bring our weight to 91. To lift 91 points, you need
+                                                                  a jet system with a cost of 11. The powerplant will have to come
+In our example, we will build a fairly simple, three form         up to cover it. The next step is one at a cost of 12. This kicks
+MEKTON. The forms we have chosen are TANK (with tracks),          the weight up 2 more points for a total of 93. Our
+HUMANOID, and ASTROFIGHTER.                                       Mediumweight Jets can carry this easily, and a Mediumweight
+STEP 1: Make a list of all the components needed for each         Track system will also suffice. Our overall cost is 125 Con-
+form. Now look your list over to see what components are com-     struction Points (12+11+8+94).
+mon among the forms. For example:
+
+TANK (torso, tank armor, tracks)
+HUMANOID (torso, 2 arms, 2 legs, head)
+FIGHTER (torso, 2 legs, 2 wings, pressurized hull, stream-
+lining, jets)
+
+The common components are torso and 2 legs. A little think-
+hg tells us that we could get around the arms and wings by
+buying the metaformed arm/wing package. We'll need to
+decide exactly what level servo we'll use as the basis for each
+of these, then add whatever modification costs are applicable
+(like the +2 for Metaforming). In our example, we decide on
+a Medium Striker Torso (8 pts), and Striker legs and arms (4
+limbs =16+4 for the Metaforming=20).
+
+In addition, like all MEKTONS, we'll need sensors (1 pt),
+hydraulics (1 pt) and a powerplant. Because the most expen-
+sive part on this MEKTON will be its Tracks and Jets, we can't
+ really estimate a powerplant cost until we have the general
+weight of the rest of the MEKTON. So we'll skip powerplant
+costs till later. Our total is now up to (8+20+1+1) 30 Con-
+struction Points.
+
+Step 2: List all of the special parts you'll need for each form.
+We'll need tank armor (8 pts), a head (we choose a Striker
+ head at a cost of 3), a pressure hull (6 pts) and streamlining
+(5 pts). Our total is now 52. (30+8+3+6+5). We'll also need
+tracks and jets, but we can't determine how big they'll need
+
+
+4.0 TARGETING YOUR MULTIFORM UNIT                                   4 points devoted to limbs. Divide these sort of values by two
+                                                                    -- as right and eft side limbs. Obviously, heads get their own
+Now !hat you've built a multiform, you have to determine how        section.
+to destroy it. Multiform targeting requires a very specialized
+table to allow for changes in type. The following table reads       b) Weapons: As a rule, weapons are harder to hit, because
+as so: Section A is the specific areas of the body. Section         they're smaller. We suggest you devote 10% (1 point) to cover
+B is the type of Multiform. To randomly determine location          the ability to hit any or all weapons, and let your opponent
+of damage, you will roll 1D10 and consult Section B for the         choose which one was hit.
+form the target is currently in. Follow across the table until
+you hit the box where the die roll value is contained. This is      c) Movement systems: These are normally integrated into
+the location of the hit.                                            another servo, but things like GE fans and tracks stick out
+
+                                                                    SECTION A
+
+SECTION B  *move.  torso  Head                                      L. limb    R.limb  rotor  weapons  wings
+Humanoid    syst.   1-4     5                                         6-7       8-9    7-9         10
+Tank         1-4   5-8      9                                                                          8-10
+Sub          1-4   5-8                                                  5         6              9-10  9-10
+S. Craft     1-4   5-10     4                                         4-5       6-7                10  8-10
+A Fighter           1-4     5
+Walker              1-3                                                 5         6                7
+Heli                1-6                                               6-7       8-9                8
+Avian               1-3                                                                            10
+Beast               1-4                                                                            7
+                                                                                                   10
+
+ *Move System encompasses any track, wheel or GE Fan                further, and may deserve their own targeting value (this is up
+Nacelle.                                                            to you). We normally assign this between 1 and 4 points.
+Note: Humanoids with wings should roll the wings as if left
+or right side limbs.                                                d) Torso: In our book, torsos usually get a flat base of be-
+                                                                    tween 40 and 50% (4-5 points) of the overall MEKTON, with
+5.0 EXOTIC MULTIFORMS                                               whatever odd leftover points (after allotting everything else)
+                                                                    going also to the torso.
+The design of exotic multiforms (such as the ever popular
+giant-truck-that-turns-into-a-robot-then-a-camera). is a section
+far loo diverge to be distilled into a mere rules set (after all,
+there are thousands of you, and only about a dozen of us.
+Your imaginations have the drop on us...). To those wishing
+to stretch the bounds of anime physics (not to mention player
+credulity), we offer the following guidelines.
+
+    1) Clearly determine what (if any) advantage this new form
+    will give your MEKTON. Write it down concisely. For ex-
+    ample, if your new form will make your MEKTON faster,
+    don't just say that -- say "This will make my MEKTON
+    move at a +2 on its MA."
+
+    2) Take the new form idea to the Referee of your game. If
+    you have no Referee, you may wish to consult with all of
+    the other players in the game. Have the Referee determine
+    what such a transformation will cost. Will it involve existing
+    Multiform systems? Will it require new options? If so, what
+    will the overall package cost per term?
+
+    3) Pay the costs and write out a MULTIFORM TACTICAL
+    SHEET as usual, making sure to detail the new forms and
+    advantages or the back of the sheet (just in case we meet
+    you at a tournament and demand to see your
+   documentation).
+
+    4) With the aid of your Referee, design a targeting table
+   for these exotic forms. You'll find that the system below
+   will reasonably cover all but the most bizarre constructions.
+   The table should be based on 1D10. As a rule, we suggest
+   that you allot the percentages of the table in these rough
+   amounts:
+
+a) Limbs, wings, heads: Each one is worth 10% or 1 point.
+This means that if you have two arms and two legs, you'll have
+
+
+A MODULE FOR ROADSTRIKER
+
+There's a syndicate war going on. You've known it for              There's one way to stop it. Get Takamura before the Guild has
+months. In every back alleyway and illegal bar in the vast         to. They won't thank you for it, but maybe you'll head the war
+mega city of Arcadia, the word is out. The Takamura Gang           off in time.
+Is going up against the Crime Guild, and it's going to be
+bloody.                                                            0.1 ADVENTURE SUMMARY
+
+Someone's going to have to stop it before the whole city           In this adventure, the PC's (player characters) are undercover
+goes up in flames -- before the crime lords go down to             cops in the MEKTON-world megacity of Arcadia. Up until the
+the mats and start putting their illegal mecha in the              last year, all the crime in Arcadia was controlled by the vast
+streets. That somebody is you. You're mechacops. It's              and powerful Crime Guild, a Mafia-like organization with
+your job.                                                          worldwide operations. The Crime Guild, while illegal, has
+                                                                   never been a big police problem before. So far, the players
+Here's what little you do know. Up until last year, all the crime  have arrested a few drug smugglers, occasional enforcers and
+in the arcology of Arcadia was controlled by the Crime Guild       small time thugs -- but the big Guild Lords are almost always
+-- that shadowy organization of cutthroats and gangsters who       untouchable. The Arcadia Police Unit has a policy of "if you
+have their lingers in every illegal operation in the MEKTON-       keep your people under control, we'll ignore the Guild's
+world. A year ago, Eji Takamura was a minor syndicate sec-         shadier business operations."
+tor boss, handling the two crown gambling rackets and other
+things the big guys didn't bother themselves with. But he got      Last year, Eji Takamura, a local crime boss muscled into Guild
+ambitious. First, a few Guild couriers got fried with high power   operations in Arcadia. His methods were brutal, and so were
+lasers. Then, certain operations stopped paying protection to      his people. Inevitably, the Guild will move in force to wipe
+The Guild. When the syndicate bosses sent out their enforcers,     Takamura out -- and this means a major war in|the streets.
+they didn't come back. Now the word is on the street -- Ar-        If the Mechacops of the Arcadian force could bust Takamura
+cadia is Takamura turf.                                            first, the major violence could be averted. To pull it off, the
+                                                                   PCs need to get Takamura on a major charge -- something
+It's only a matter of time before the Guild comes in force to      that'll stick.
+take care of Takamura. Nobody, but nobody messes with the
+Guild. As cops, you know you aren't going to be able to tackle     One of Takamura's biggest operations is the smuggling of
+them either. Maybe it's better if they just take Takamura out      L'shan, a highly addictive, mind altering drug. In this adven-
+of the picture -- at least the Guild keeps it's members in line.   ture, the PCs will:
+But there are these rumors on the street. Takamura isn't go-
+ing to go down easy. Takamura's got weapons. Takamura's               1) Confront a major Guild crime lord with their plan, in order
+got Roadstrikers. Takamura's got MEKTONS. Suddenly, it                to get information on Takamura's known operations. This
+looks like a minor gang squabble is going to explode into             isn't as easy as it looks. It's going to involve a lot of serious
+major war.                                                            deal-making with the Guild Lord, and not making the fatal
+                                                                      error that gets the team greased.
+
+
+   2) Set up an operation to bust Takamura's lower echelon                    ARCADIAN POLICE CODE
+   of enforcers to force him into the open. Most crime lords
+   work through a web of flunkies, who can afford to "take            The Civil Government of Arcadia and the Royal
+   a fall." The best way to get Takamura to do something il-          Chancellors Office do hereby proclaim that all duly
+   legal is to remove the majority of flunkies, forcing him to        appointed law enforcement officers must:
+   do it himself. The Team has learned from the Guild Lord
+   the location of the secret warehouse where Takamura stores         a) Identify themselves as police officers when mak-
+   the L'shan. All they have to do is stake it out, wait for the      ing arrests or demanding entry.
+   main lieutenants to go there, and arrest the whole bunch
+   a! once. Of course, it isn't going to be easy, with the sort       b) Must give warning to a suspect if Intending to
+   of weaponry these thugs have . . .                                 hold the suspect at gunpoint. (This may be as sim-
+                                                                      ple as yelling, "FREEZE! POLICE OFFICERS!").
+   3) Catch Takamura in the act of picking up the huge drug
+   shipment enroute to Arcadia and close him down. The                c) May not fire unless the suspect actually makes
+   pickup is usually outside the city about twenty kilometers         an attempt to draw or use a weapon.
+   down the vast, elevated ARCADIAN HIGHROAD. Smug-
+   glers bring their trucks up the Highroad to this point, then       d) If the attack is made without weapons, police of-
+   transfer the drugs to Takamura's waiting mechacars. A good         ficers must attempt to use hand-to-hand or other
+   team of cops should be able to take them. Are the PCs good         restraining methods. They may NOT shoot.
+   enough? They'd better be . . .
+                                                                      e) Must not use weapons or police equipment in any
+0.2 PLAYER CHARACTERS                                                 manner which would endanger Innocent bystanders.
+                                                                      (This means no hot pursuit chases UNTIL you've
+ARCADIAN DEATHROAD is designed for a group of 4-6                     turned on your lights and siren!)
+MEKTON players. If you have decided to generate your own
+player characters, they must have the minimum skills                  f) Actions which are contrary to this Code are
+described in the article on MECHACOPS in ROADSTRIKER.                 punishable by suspension, dismissal from the Force.
+They should also have some Skills in one or more of the               or criminal prosecution and imprisonment.
+Specialist Options in the same section, as each adventure
+segment will test different abilities. We've provided 6                            SIGNED
+pregenerated Characters in this adventure -- the perfect pic-                      CHANCELLOR of the SEVEN KINGDOMS
+tures of hardbitten, super-tough vice cops in a tough and
+dangerous modern city. The Lifepath information for these         0.3 NON PLAYER CHARACTERS
+characters, as well as their weapons, habits and preferences
+may be grafted onto player-provided characters to give the        Throughout this adventure, your Mechacop Team will be run-
+adventure more flavor.                                            ning into a colorful cast of thugs, cops, informers and other
+                                                                  lowlifes. These NON PLAYER CHARACTERS will all be por-
+It's important to remind your players that they're Mechacops      trayed by the Referee (or any convenient friends looking for
+-- not some mecha jockey in a hot battlesuit. This means that     a chance to check out their acting skills. If the Referee is will-
+they will have to be moderately responsible for their actions:    ing, they may even pilot enemy mecha in the combats of this
+they can't just randomly run around rocket-pistoling any con-     adventure). We've compiled an extensive Rogue's Gallery in
+venient target. On the wall of the 24th Tactical Sector Head-     the section below. Each character outline contains informa-
+quarters (where the PCs normally are based), is a now grimy       tion on weapons and personal Statistics, as well as how he
+copy of the Police Code. The parenthesized areas are com-         or she can be played -- we call this section Stage Directions.
+ments later added by the Chief Inspector of the 24th to clarify
+points to the more bullheaded members of the force.
+
+DEKKER
+
+Dekker spends the majority of his off-hours sitting
+in dimly lit bars looking for trouble. Never the
+sort to do things halfway, Dekker is the first to
+kick in a door, pick a fight, or total his mechabike
+doing something reckless. BODY TYPE: Strong SKILLS:
+All Basic Police Skills, plus Specialist Skills in
+Weapons (see pg. 20). All other Mecha Comabt Skills
+35. WEAPONS: Rocket Pistol w/laser sight, 9mm
+Automatic. ARMOR: Combat Armor & Helmet.
+
+BLAYNE
+Why Blayne is a cop is a mystery the rest of the
+team has never been able to figure out. He claims to
+be entirely neutral about everything. But deep in-
+side, Blayne hates to see helpless people getting
+hurt. It makes him mad. Once he caught his neighbor
+kicking his dog, and in retaliation Blayne drove his
+mechabike over the guy's car. BODY TYPE: Average
+SKILLS: All Basic Police Skills, plus Specialist
+Skills in Investigation (see pg. 20). All other
+Mecha Combat Skills 35. WEAPONS: 9mm Automatic
+w/laser sight, Needle Gun. ARMOR: Flack Jacket ft
+Helmet.
+
+
+                          CROCKER
+                          One half of the Interceptor crew, Crocker is always
+                           "laid back". No one can remember a time when he
+                          wasn't wearing expensive sunglasses, even on night
+                          stakeouts. Not to mention the snappy tailored
+                          jackets. Crocker is really, really smooth. Watch
+                          him. BODY TYPE: Strong SKILLS: Basic Police
+                          Skills, plus Specialist Skills in Undercover (See
+                          pg. 20). All other Mecha Combat Skills 35. WEAPONS:
+                          Rocket Pistol w/laser sight, 9mm Automatic, Needle
+                          Gun. ARMOR: Flack Jacket, Pants.
+
+ CHANDLER
+ The other half of the Interceptor crew, Chandler is
+ also the Team's ladies man. Good looks, winning
+ smile and lost of roguish charm-- no one on the Team
+ would ever leave him alone with a girlfriend for
+ more than 4 seconds. The flip side to Chandler is
+ his professional image. Cool, competent and a little
+ ruthless. BODY TYPE: Strong SKILLS: All Basic
+ Police Skills, plus Specialist Skills in Undercover
+  (see pg.20). All other Mecha Combat Skills
+ 35. WEAPONS: 9mm Automatic, Submachine gun. ARMOR:
+ Flack Jacket, Pants.
+
+                         HAMMERMAN
+                         An ex-mecha pilot from the Elaran Defense Force,
+                         Hammerman quit because the EDF Marines weren't tough
+                         enough. Pain bother Hammerman? Naw. Exhaustion bot-
+                         her him? No problem. Feelings, emotions? Don't make
+                         me laugh. Get outa my way--I've got thugs to arrest.
+                         BODY TYPE: Very Strong SKILLS: All Basic Police
+                         Skills, plus Specialist Skills in Undercover (see
+                          pg. 20). All other Mecha Combat Skills 35. WEAPONS:
+                          Rocket Pistol, Submachine gun. ARMOR: Combat Armor 3
+                         Helmet.
+
+NICK
+Nick wanted to be a private aye, but he couldn't
+make a living at it. So he became a cop. Fond of
+long internal monologues about "life in the naked
+arcology", he's the only member of the Team with a
+romantic streak. A talented sleuth of sorts, he's
+usually the first to pick up on clues and other bite
+of information. BODY TYPE: Average SKILLS: fill
+Basic Police Skills, plus Specialist Skills in
+Investigation (see pg. 20). All other Mecha Combat
+Skills 35. WEAPONS: 9mm Automatic w/laser sight,
+Knife. ARMOR: Flack Jacket, Pants, Helmet. Armor &
+Helmet.
+
+                          SHARD
+                          Build Lord and disputed ruler of the Orcadian Undei--
+                          world, Shard is a dangerous tempered albino man with
+                          glittering red eyes. When playing Shard, be sure to
+                          emphasize his soft, steely voice and deceptively
+                          languid manner. BODY TYPE: Average SKILLS: Handgun
+                          38, Hand to Hand 36, Dexterity 40, Interrogation 50,
+                          Streetwise 60 WEAPONS: 5mm Automatic w/laser sight.
+                          ARMOR: None.
+
+
+                        KARRINNA GALTHEY
+                        Karrinna is a quiet, dark-haired ex-lawyer, now
+                        handling Shard's more legitimate operations.
+                        Normally efficient and forbidding, she occasionally
+                        regrets over becoming involved with the Guild. BODY
+                        TYPE: Average SKILLS! Handgun 30, Hand to Hand 32,
+                        General Knowledge 60, Persuasion 50, Dexterity 34,
+                         Interrogation 40 WEAPONS: 9mm Automatic ARMOR:
+                        None.
+
+TAKAMURA
+Ambitious, murderous, and rock hard, Takamura deals
+in L'Shan, gambling, illegal loans, and hot mecha
+parts, all run from behind the scenes. Walks with a
+Blight limp from a gunshot wound in the foot, drinks
+heavily, collects weapons, and has an explosive
+temper. BODY TYPE: V. Strong SKILLS: Handgun 60,
+Hand to Hand 56, Dexterity 50, All Mecha Combat
+Skills 50 WEAPONS: 9mm Automatic w/laser sight.
+ARMOR: None.
+
+                          SLAM & DAK
+                          Slam likes big weapons and has an itchy trigger
+                          finger. His voice is rough and his manner abrupt.
+                          Dak is Slam's right hand man, with a specialty in
+                          machineguns. He squints, due to an eye injury. He
+                          dislikes annoyances and usually disposes of them
+                          with a few quick bursts. BODY TYPE: Both are Average
+                          SKILLS: Rifle 50/55, Hand to Hand 45, Dexterity 40
+                          WEAPONS: 9mm automatic w/laser sight. ARMOR: Both
+                         wear Flack Jackets, Pants.
+
+GRON & BRAK (Basic Thugs)
+These two are typical examples of BASIC THUGS. Dull,
+unimaginative guys with big muscles and guns. Thugs
+don't have personalities, so you'll have to fake it.
+BODY TYPE: V. Strong SKILLS: Handgun 40, Blade 30,
+Hand to Hand 35, Dexterity 35, All Mecha Combat
+Skills 35 WEAPONS) Rocket Pistols w/laser sight,
+Fighting Knives. ARMOR: Combat Armor 1 Helmet.
+
+                           DEI & TAAK
+                           Dei is the smallest of the Gang, and the meanest. He
+                           likes knives (Blade Skill 50). And guns. And roc-
+                           kets. Taak is Takamura's main man, and the leader of
+                           the smuggling team. Handsome, blonde, and a ladies
+                           man (He's currently chasing Karrinna Galthey). He
+                           plans to take over the Gang when Takamura falls.
+                           BODY TYPES: Weak/ Average SKILLS: Handgun 45/45,
+                           Hand to Hand 30/35, Dexterity 45/40, Interrogation
+                           30/48 WEAPONS: Submachine gun/ 9mm Automatic
+                           w/laser sight. ARMOR: Flak Jacket/None.
+
+
+0.4 MECHA UNITS                                                    ALL PLAYERS: "As all of you turn around and notice, a black,
+                                                                   lowstung vehicle careens around the corner. It's backblast
+ARCADIAN DEATHROAD has been designed to make use                   knocks Player #6's mechabike to one side -- it hurtles down
+of pregenerated Roadstrikers, as described in this section.        the middle of the street. Each of you recognize it as a very
+While you may wish to design our own mecha, we strongly            small MEKTON; a torso mounted on two fan powered legs,
+advise using these to contribute to play balance.                  about 10 tons. It thunders up the street. The woman with the
+                                                                   packages screams and drops her expensive shopping bags
+0.5 MAPS & COUNTERS                                                all over the sidewalk. The mechabiker gang all sit up on their
+                                                                   bikes -- one of them powers up. The drug dealer near the
+There are two combat maps tor this adventure, as well as           gallery turns. His eyes widen -- he tries to throw himself to
+several smaller Reference Maps for player use. These maps,         the ground. There is a tremendous hammering noise as the
+depicting the area of the Highroad and the interior of             twin machine rifles mounted in the MEKTON's torso zap the
+Takamura's warehouse, are stapled into the middle section          dealer. The front of the gallery collapses into rubble -- you
+�f this book, along with other general combat maps and             can hear screams from inside. The MEKTON carooms off the
+counters. Gently pry the staples holding the booklet together,     opposite side of the street, it's legs knocking two cars flying
+and remove these maps. Refold the staples. You're now ready        into shop windows. It kicks in it's fans, hurtles over the park,
+to take on Organized Crime.                                        and drops away down the face of the dam, gone. There's no
+                                                                   way you can follow -- YOU haven't got jets . . .
+     COMMERCIAL TEASER: "STRIKER
+                  STREET BLUES"                                    "You run over to the drug dealer's body. You roll him over,
+                                                                   and recognize the face. It's one of Takamura's men."
+1.0 ON THE STREET
+                                                                        EPISODE ONE: "MY ANIME VICE"
+Like the beginning of any TV show, we'll want to get the
+players involved from the start, Below is a map of three blocks    2.0 THE 25th TACTICAL SECTOR
+of the Arcadian arco-city. Randomly assign your players a          HEADQUARTERS
+number from 1 to 6. Read each one in turn the following
+information.                                                       The Referee should read the following text aloud to the
+                                                                   players to describe the Headquarters:
+PLAYER #1:"You're standing on the street corner, writing out
+a parking ticket on a double parked fan car. Your mechabike        "It's two hours after the battle on Sylvani Boulevard. The
+is parked about four feet away. The driver of the fan car, an      firemecha have cleared the rubble and the Medfech Teams
+attractive young woman in expensive clothes, has just walked       have cleared the survivors. The six of you are headed in to
+out of a glitzy boutique -- her arms are filled with packages.     make your reports.
+She gives a little squeal of dismay and hurries over to try to
+talk you out of the ticket. What are you going to do?"             'The lower half of Headquarters is an underground parking
+                                                                   garage where you store your mecha when off duly. The next
+PLAYER #2: "You and Player #3 are sitting in your Intercep-        level is the detention cells, the crime lab, and the library com-
+tor mechacar, parked across the street from a trendy art           puter. The upper floor is an open space with only one enclosed
+gallery. You've been staking this area out since midmorning,       office, the Chief Inspector's Office. The rest is a maze of dull
+looking for the well known drug dealer who often makes drops       beige partitions, desks and office machines, all lit with a sort
+to his high class clientele from this location. You see him walk-  of greenish track lighting. As you walk into the main floor, Tac
+ing up the street towards you, on the gallery side of the road.    Officer Aldiss is waiting for you. 'Heard ya had a little excite-
+Do you want to wait and catch him in the act?"                     ment on the Street today,' he says. 'The Chief wants to talk
+                                                                   to you guys in his office. Better move it. I'll bring ya some
+PLAYER #4: "You and Player #5 are about three blocks away,         kava in a minute.'
+your mechabikes sitting in a small park at the end of the street.
+The park faces the water side of the huge city, which is built     "The Chief Inspector's Office is a glassed in area about ten
+into a dam overlooking the sea of Emmeris. Also in the park        by twelve. The furniture is old -- mostly a huge steel desk,
+are three mechabiker wannabees -- fairly middle class kids         some uncomfortable chairs. The Chief is about fifty, heavy
+or mechabikes, who are part of a gang called the Road-             set, looks like a rock with arms. He motions you to sit down.
+masters. As mechabikers go, they're pretty harmless -- they        'Give me your report,' he says."
+do a little parts stealing and occasionally harrass other
+teenagers at the local equivalent of a high school. You think      After the players have made whatever report they can
+they might have some hot mechaparts on their bikes. Going          muster, the Chief continues:
+to check?"
+                                                                   "The word's out on the Street that Takamura's finally expelled
+PLAYER #6; "You've just finished a patrol of the upper edge        the Crime Guild. You and I both know they aren't going to
+of your Team's 'beat'. You're rounding the corner on your bike,    take this without a fight. That scene on Sylvani Boulevard was
+when suddenly something rockets onto the street, spinning          just the worst of an escalating war that's been going on for
+your bike. Make a piloting roll to avoid crashing onto the         the last month. It's just the first time anyone's used anything
+sidewalk."                                                         BIG. It won't be the last, at this rate."
+
+                                                                   " 'Here's where you guys come in. I want you to get Takamura
+                                                                   before the Guild has to level Arcadia to get him. If you can
+                                                                   get a charge against him -- anything -- even spitting on the
+                                                                   sidewalk, I'II do my best to make it stick. I want it legal. I don't
+                                                                   want him dead -- I want him on ice. You're the best
+                                                                   Mechateam I've got. Can you do it?'
+
+                                                                   "Tactical thinks the best way to nail Takamura is to use the
+                                                                   Guild against him. Aldiss thinks you may be able to convince
+                                                                   One Of the Guild Lords to give you some inside information
+
+
+on Takamura's operations. But you'll have to play it smart.       relating to other aspects of the case. In either case, your
+You can't just blast your way in. This is the Guild. You'll have  players will probably be wise to take notes.
+to play it their way. Any questions?' "
+                                                                  NAIT
+Here are answers to the most common questions your                 "Nait runs a small time mecha parts fencing operation. When
+players will ask:                                                 you hunt him down at his scrap yard, he is affable - until you
+                                                                  ask him about the Guild. Then he says; 'Look, I don't know
+Q: What Kind of equipment can we get access to?                   nothin' about the Guild. But a week ago, one of Takamura's
+A: You've got your bikes and cars. Also, each Officer may draw    lieutenants wuz in here, looking to buy a used Roadstriker.
+from the Police Armory the following: 1) One 9mm automatic        He didn't say what he wanted it for, but he wanted if in two
+with gunsight and 5 clips; 2) Arm, Leg and Chest Guards with      days. I sold it to him, and that wuz it. I don't want no part of
+optional helmet; 3) One communicator; 4) One tape recorder        this whole Guild-Takamura war, see? Just leave me out of it!' '
+for taking statements; 5) One pair handcuffs; 6) One medical
+kit                                                               TOBY KALIL
+                                                                  "Toby Kali! runs a local Guild hangout, the EDGEWATER
+Q: What Kind of backup can we get?                                CLUB (a natural name for a bar built into the side of a dam).
+A: You're the best team we have. Nobody could back you up         He doesn't have any leads on Guild operations right now, but
+any better. Besides, the smaller an operator!, the better --      he does tell you that the word is out that Takamura recently
+do you want it to get out that we're working to do the Guild's    raided an old battlefield site north of Keor, and brought back
+dirty work for them?                                              'something big.' "
+
+Q: Can we kill Takamura?                                          PLOOKO THE KNIFE
+A: I said, I want him alive. You're cops, not assassins.          "You find Plooko in his usual backroom booth in the (Organ's
+                                                                  Skull Tavern. Plooko is an ex Guild enforcer, now making a
+0; What kind of stuff does Takamura have access to?               quick crown strongarming gamblers on the mecha-race cir-
+A: If we knew that, we wouldn't need the Guild. Mechabikes        cuit. As usual, Plooko cons you out of a smoke and offers you
+for certain. Some Mechacars. Maybe MEKTONS. Upwards               a drink of whatever foul brew he's currently drinking. He tells
+of a hundred gang members.                                        you, 'Yeah, I did some work for Takamura about a year ago
+                                                                  -- before he honked the Guild. We was running stuff out of
+Q: How do we contact the Guild?                                   an import-export firm; it was legit on the front and crooked
+A: If I knew that, I'd do this job myself. You know the Street    down at the warehouse. Guy who ran it was named Shard;
+-- get on out there and scare up some informants. And good        I never saw him personal, y' understand, but that's the name
+luck -- you're going to need it.                                  he works under."
+
+2.1 OUT ON THE STREET AGAIN                                       MACLAURIN
+                                                                  Maclaurin is an ex-cop whose specialty was cracking Guild
+In this section of the adventure, the PCs will have to sift       operations in Arcadia. He was pretty good at it -- so good
+through their possible informants for a lead to the Guild         that eventually he quit the force and went underground to
+Chief in the area. Some of the leads will pan out: others         avoid Guild reprisals. You get an address for him from a buddy
+will be dead ends. To get the PCs Into the proper mental          in Tactical. It's a small townhouse apartment on the better
+framework for grilling a few lowlifes read the following          side of the City.
+aloud:
+                                                                  "As you knock on the door of Maclaurin's flat, the door swings
+"You're streetwise, tough-guy cops; you've got eyes and ears      open. Light from the hallway spills into the room. You see a
+all over the City. It's just a matter of time before someone      sofa, two chairs, a stereo (still on), and a body lying face down
+brings in some information you can use. But where do you          on the beige carpet. It looks as if Maclaurin has taken two
+start - who are you going to check out? You go over your          or three rocket-pistol rounds.
+informants and come up a few good possibles. Now the only         CLICK! Behind you, the door to the cross-hall apartment
+question is, which ones and in what order?"                       opens. There are two men there, dressed in dark clothes and
+                                                                  carrying submachine guns. They open fire."
+Read the following list of informants to your players and
+ask them which ones they intend to check out:                     It didn't take long for the Guild to figure out that the PCs
+                                                                  were snooping around their operations. The local Guild
+    NAIT Small time mecha parts fence with Guild
+    connections.
+
+    MCLAURIN; Ex-Tac Squad cop specializing in Guild
+   operations.
+
+   TOBY KALIL: Nightclub owner with a large Guild
+   clientele.
+
+    PLOOKO THE KNIFE: Ex-Guild enforcer, now freelance.
+
+    ISSAC THE TECH: Renegade computer tech and in-
+   formation seller.
+
+As Referee, you'll read the background section for each
+informant as the PCs talk to them. Many of the informants
+have only partial information. Others have information
+
+
+Lord decided to eliminate two problems at once. The two           On the back side of the card is a single handwritten word:
+assassins are SLAM and DAK (described In Section 0.3).
+The apartment hallway can be seen in the map section.
+If the players are able to survive the encounter and arrest
+their assassins, the will find the following card on Slam's
+body.
+
+                 Arcadian Trade & Export                                                           "Shard-
+               2157 Skypillar Way, Arcada
+                                                                  2.2 THE CRIME LORD
+                          33-30-2222                              In this part of the adventure, tipped off by their various infor-
+                                                                  mants and by the mysterious business card, the mechacop
+On the back of the card is written:                               team pays a visit to what they suspect is the stronghold of
+                                                                  a Guild Crime Lord.
+             "I want them taken care of.
+                             Quietly.                             Read this section aloud:
+                                          -- Shard"
+                                                                  "2157 Skypillar is an eleven story office building of blue glass,
+ISSAC THE TECH                                                    steel and granite from the Crystal Sea region. As you approach
+The glaring while light hurts your eyes as you enter the Com-     the expensively appointed lobby, you see a wide semicircular
+puter Room in the basement of the City Building. You don't        wood desk with an attractive and smiling receptionist. On the
+come there often -- the techs look at you mechacops like          wall behind her, the building directory shows 10 floors listed,
+you're carrying the Tandar Plague. The only techie you talk       with Acardian Trade & Export on the 10th, A public elevator
+to down here is Fast Issac. Issac works for the City Govern-      on the far wall shows numbers for floors 1 through 10. A private
+ment, but in his spare time he runs an information and gossip     express elevator stands to the right of the public one. This
+brokerage for the Street. He swaps information for favors, elec-  may possibly lead to the 11th floor. Closer examination shows
+tronic parts, and other information "You want the major front     that a special key will be required to activate this particular
+for the Guild drug operation, eh?" he says, the white light       elevator.
+bouncing back off his glasses. "Can do." He rummages in
+a nearby file and comes up with a small white rectangle of        In response to your direct inquiries after Corbett Verne, you
+paper. It's a business card. "Try this," he grins. The card       are politely told that he is currently in a meeting and will be
+reads:                                                            unavailable. However, if you wish, you may speak to his assis-
+                                                                  tant, Karrinna Galthey. The receptionist is pleasant but firm."
+                         Corbett Vern
+                 Arcadian Trade & Export                          Direct inquiries for "Shard" will get an immediate
+               2157 Skypillar Way, Arcadia                        response -- a dozen large men (basic thugs from Section
+                                                                  0.3) with ominous bulges will materialize around the Team
+                          33-30-2222                              and "suggest" they leave. Firmly. The showing of a Police
+                                                                  ID badge will also elicit the same response. There are
+                                                                  enough innocent bystanders around to generally
+                                                                  discourage a firefight in the lobby of an office building.
+
+                                                                  However, if the players DO choose to speak with Karrinna
+                                                                  Galthey, the receptionist will smile, and speak briefly in-
+                                                                  to her intercom. "Miss Galthey asks you to please come
+                                                                  up, gentlemen" says the receptionist. "Her offices are on
+                                                                  the tenth floor -- you may take the elevator on the left.
+                                                                  Thank you."
+
+                                                                  Read your players the following description:
+
+                                                                  "The office you enter is about twenty by twenty, paneled in
+                                                                  wood. There are comfortable chairs and a bar to one side.
+                                                                  Next to the bar is a heavy wood door into another room --
+                                                                  it's closed."
+
+                                                                  At this point, have Players with Notice skills over 50 make
+                                                                  a roll. Slip those who make the roll a note with the follow-
+                                                                  ing information on it: "There are gunslits along three of
+                                                                  the walls, and some cleverly hidden observation cameras
+                                                                  at the corners of the room." Continue reading your
+                                                                  description:
+
+
+"From the long windows, you car. see the view over the dam-     "Shard smiles. It's a cold, metallic kind of smile. 'This poten-
+cily towards the sea. Sealed at the uncluttered marble desk     tial gang war, as you call it, is the business of the Guild and
+is a slim, blue-haired woman in her 30's. She rises. 'How may   no other party. . . . But the waste of men and materials... if
+I help you today, gentlemen (and ladies)? Or is this something  that could be avoided and we could get down to business as
+which requires Mr. Verne's attention?' '                        usual . . . I think I will help you gentlemen, despite your...
+                                                                hmm . . . police association. This once, mind you. I rather like
+If the players insist on seeing Verne, Galthey will say         the idea of the Arcadian Police coming to me for favors...'
+"Gentlemen, I am Mr. Verne's main executive officer.             He gets up, walks over to a nearby cabinet. He pushes a hid-
+Because of his busy schedule, anything which concerns           den button, and the top unfolds to reveal a computer screen.
+him goes through me first. Therefore, until you state your       He reads a single line of coded data displayed there.
+business to me, Mr. Verne will be unavailable. You're
+choice.' "                                                       "He says, 'Takamura's main warehouse is at 1500 Seaview,
+                                                                 in the storage levels of the City. Word has it he'll be expect-
+Galthey is firm on this. Threats of police action will only      ing a large shipment in a few days, but where and when is
+make her laugh a delightful, musical laugh. She could           something he doesn't feel inclined to tell us. You ought to have
+have any one of the Team killed on sight -- the cops don't       enough time to round up part of his organization at the
+worry her. Physical threats will get the team gunned down       warehouse, and flush him out in the open when he makes
+Instantly by the half dozen hidden weapon slits. If the         the pickup.' He watches you a long time as you note the in-
+players announce their police connections, she will also        formation. Finally, he says, 'Don't make the mistake of think-
+laugh -- she already knows THAT. If the players tell her        ing this changes our business relationship. I expect never to
+their business openly, she will listen attentively, then say,   have to see any of you again. Good day, gentlemen.' He turns
+'I see, gentlemen. Perhaps Mr. Verne will be interested in      back to the musical player and the girl.
+hearing you." She looks up at one of the monitor earners.
+'Mr. Verne?' she says." Read the following:                     Galthey leads you down the stairs, to the elevator, and wishes
+                                                                you good day. The interview is definitely over."
+"A voice says from a hidden desk speaker, 'Yes, Karrinna,
+I would like to speak with them. Send them up.' The heavy               EPISODE TWO: "MEKTON P.I."
+wooden door opens with a click and a muted putt of air. There
+is a spiral staircase in an alcove beyond, leading upwards.     In this part of the adventure, the PCs will begin to take the
+Galthey motions you to go up first.                             Takamura operation apart from the inside, starting with a major
+                                                                bust atone of the gang's key drug warehouses. During a mid-
+2.3 SHARD'S STRONGHOLD                                          nignt stakeout, they'll see and confront the main enforcers
+                                                                of the Takamura mob, get down to some intense striker-to-
+Read this to the players.                                       striker combat, and hopefully arrest the ringleaders when it's
+                                                                all over. If, of course, it isn't all over for THEM by the end of
+"You enter a room about half again as wide as the first. It's   the bust.
+obviously the sitting room of a luxury apartment. There are
+couches, chairs, and a large piano-like instrument. Seated      3.0 THE STAKEOUT
+at this instrument is a tall, white haired man with red eyes.
+He has an obvious bearing of one used to ruthless power and     Read this to the players, allowing them to position their
+command. Leaning over him is a violet eyed beauty with grey-    characters on the overview mop of the area as you begin:
+silver hair. Her eyes have the wide, slightly bewildered look
+of a L'shan addict. Both of them are dressed in expensive       "For the past day, you've been staking out the warehouse
+lounging robes. 'Good morning, gentlemen,' he says. 'I see      at 1500 Seaview, wailing for a sign of life. Most of the time,
+you've passed my little test. I am Corbett Verne -- perhaps     the only people you've seen are the aged watchman who
+you also know me as Shard.' He watches you closely. 'What       tends the place, and an occasional band of hidemice steal-
+do you need from me?' he says, in a tone that is more of a      ing the odd bit of hardware. It's midnight, and two of the three
+command than a question.'                                       moons are up, casting weird double shadows on the pave-
+                                                                ment. Suddenly, headlights come around the corner. A
+If the players stall or try to fabricate, Shard will keep       Mechacar and four Mechabikes pull up, One converts to
+pushing at them until he has the entire story. Read the         humanoid form and unlocks the padlock you've been trying
+following:                                                      to crack for the last two hours. The Mechabike slides up the
+                                                                big garage doors to the warehouse, waits till the others roll
+                                                                in, then slides the door back down. He stands guard outside
+                                                                the door. Inside the warehouse, lights go on."
+
+                                                                At this point, the PCs will probably want to: 1) wait to see
+                                                                if anymore fish take the bait, or 2) kick in the doors and
+                                                                come in shooting. Remind them again of their civic
+                                                                responsibilities toward the Police Code, then let 'em go.
+
+                                                                3.01 THE GUARD
+
+                                                                GRON, the guard at the door, is equipped with a Heavy Striker
+                                                                Bike, known commercially as a CRUSHER MKII. The Crusher
+                                                                is NOT equipped with extended sensors, but does have a
+                                                                radio. It won't take a let to disable him, but any weapons fire
+                                                                will alert his companions inside the warehouse.
+
+
+3.02 THE WAREHOUSE                                                      2) SOLVENT BARRELS
+                                                                        These are stacked two meters high, so that vehicle formed
+Read this aloud:                                                        units may hide behind them, but humanoid units may have
+                                                                        their heads, arms and torso targeted. If they are knocked
+ "As you enter the warehouse, you see a large, open area,               over, they will fill that hex with a corrosive liquid that will
+roughly L-shaped. Along one side of the L are (our heavy metal          cause a cumulative 2 hits of damage to wheels, fans of legs.
+                                                                        If they are fired into, there is a 50% chance they will ex-
+racks, filled with boxes of parts. At the lower corners of this         plode into flames, causing damage equivalent to 1 Kill to
+L are two stacks of metal drums, painted green and marked               all units in the adjacent (roll as a grenade hit) 6 hexes, and
+"Flammable". At the upper end of the L, there is a glass walled         residual 2 hits of flame damage for 2 turns thereafter.
+office overlooking the main warehouse; the door is closed and
+looks far too small to allow a Roadstriker unit to pass through.        3) FACTORY WASTE
+                                                                        This is spilled industrial products with the consistency of
+"Parked in the upper part of the L, the mechacar (aces                  Bogg -- the legendary anti-mecha stickum. Units entering
+towards the northside rolling door. It is in vehicle form. It's         these hexes must pay 4 MA for each hex traversed.
+two drivers are in the middle of the room, directing an
+unloading operation. At point B are three mechabikes in                 4) SHIPPING OFFICE
+humanoid form. They have just finished loading a cargo of               A desk, two old chairs, and a tacky calendar with an
+sealed boxes out of the trunk of the mechacar and are plac-             overstacked pink-haired pinup from the June issue of AR-
+ing them on the floor at point D. You recognize these as the            MORED CUTIES (the Magazine for sophisticated MEKTON
+temperature-controlled cases in which liquid L'shan is ship-            pilots).
+ped."
+                                                                        5) DRUG SHIPMENT
+3.03 GANG FORCES AND STRATEGY                                           10 cases of prime cut, totally pure L'shen. A one way trip
+                                                                       to Hades for 50,000 lucky addicts. Each case can take the
+The gangsters have come well prepared for any conflict. The            equivalent of 5 Hits -- a couple of missile shots would
+CRUSHER MKII unit piloted by the guard outside is one of               destroy the evidence forever. Go ahead.
+three of this type. The mechacar is of the SHADOW type. In
+addition, TAAK, the gangleader and driver of the mechacar,           3.05 MAKING THE BUST
+as well as his other THUGS, are also well-armed with a variety
+of personal weapons and the inclination to use them.                 if the PCs are able to destroy (or make inoperative) enough
+                                                                     gangster vehicles to give themselves a two Roadstriker
+Faced with a police raid, the gangleaders will first and             advantage, there Is a 50% chance the smugglers will sur-
+foremost attempt to fight their way out. After all, they didn't      render on the spot. If the PCs are able to get a three vehi-
+get where they are today by being pushovers. For the first six       cle advantage, there is a 70% chance the baddies will give
+turns, they will devote all of their energies to trying to waste     up automatically.
+the mechacop team. If combat lasts beyond this point, they
+will attempt to: 1) destroy the evidence; 2) try to make a break     In the sad event that the CRIMINALS get the upper hand,
+for it. Therefore, it's vitally important that the PCs take posses-  or in the event that there are no gang survivors from whom
+sion of and protect at least one case of L'shan. Otherwise,          to learn the location and time of the Big Drop, the Referee
+they have no evidence and the smugglers will go free. They           should read the following to the players at the conclusion
+will also need to capture at leas! one suspect alive in order        of the episode.
+to find out when and where the big drop Is.
+                                                                     "You stagger into the Headquarters Motorpool at dawn, holes
+3.04 INTERIOR TERRAIN & COVER                                        all through your units (and maybe your skins). There's an
+                                                                     envelope pinned to your tac group's bulletin board. Inside is
+   1) WAREHOUSE RACKS                                                a computer card, which says "TOMORROW. THOUSAND-
+  These are 4 meter tall metal racks, filled with parts and          FOOT-BRIDGE. MIDNIGHT. YOU OWE ME. ISSAC."
+  storage bins. Units behind these may not be fired at. Units
+  which land on top of these racks will crush the rack, which            EPISODE THREE: "THE BIG DROP"
+  automatically changes the hex terrain to RUBBLED
+  GROUND.                                                            4.0 INTERROGATION
+                                                                     If the players have been able to arrest at least one live
+                                                                     suspect, read the following passage aloud:
+
+                                                                     "You've just spent five hours in a hot, stuffy interrogation
+                                                                     room, grilling the survivor(s) of the warehouse bust in teams.
+                                                                     Nobody gets any sleep -- least of all you. Finally, you get
+                                                                     some information. The big shipment is tomorrow night. Twenty
+                                                                     clicks down the Highroad, at Thousand-Fool-Bridge, you
+                                                                     check out a roadmap of the area; start making plans, you've
+                                                                     got about twelve hours to get ready for it. You figure you can
+                                                                     waste three hours of that on sleep and a meal. Maybe a shave.
+                                                                     If you ever shave, that is.
+
+                                                                     At this point, allow the PCs to make preparations for the
+                                                                     final assault. Mecha damage may be repaired, weapons
+                                                                     reloaded, damaged may be repaired, weapons reloaded,
+                                                                     damaged body armor replaced. They may also examine
+                                                                     the Road Map, but without seeing the placement of the
+                                                                     Takamura forces.
+
+
+ 4.01 THE DROP                                                     getaway). 2) Capture at least part (if not all) of the drug ship-
+                                                                   ment. 3) Get the cuffs on Takamura. This means someone's
+ In this section, the PCs will try to intercept Takamura's L'shan  going to have to get out of the suit and go hand to hand with
+ drop on the Arcadian Highroad, a tour-lane freeway elevated       Takamura.
+ forty feet above the rocky, mountainous Mirion Pass region.
+ Takamura has chosen this region because it's elevation makes      5.0 THE WRAP UP
+ it impossible to be ambushed. It's going to require a face to
+ face attack, with a free-for-all over a very small space.         At the end of the confrontation, read one of the most ap-
+                                                                   propriate Resolutions to the players. If the players are all
+ Read this aloud:                                                  killed, skip this step. It'll only rub things in more . . .
+
+ "It's midnight, and you're out on the Arcadian Highroad, better      1) Takamura Gets Away.
+ known to the locals as the Arcadian Deathroad. The moons              "Well, you gave it a good shot,' says Chief Inspector as
+are down, and the skies are dark with a heavy, ominous over-          you stagger back into Headquarters. Maybe the breaks will
+cast. You roar around the last major bend before you hit the         fall the other way, and the gang war won't be as bad as
+Thousand-Foot-Bridge. You see headlights; vehicles up                we thought.' But you know he's lying. It's going to be Sylvani
+ahead. It would have been nice to get more backup, but they'd         Boulevard all over again, on a City-wide scale You grit your
+probably get in the way anyway. No problem. You can han-             teeth, and get ready to face the Street again. If you wanted
+dle it. You're the best damned mechacops on the planet. It's          it easy, you would have just joined the military instead of
+time to prove it."                                                    being a cop."
+
+4.02 GANG FORCES AND TACTICS                                          2) The PCs Bust Takamura
+                                                                      " ' You pulled it off men, and against some pretty tough
+The Takamura Gang has brought a team of 7 Roadstrikers               opposition too, I might add.' Police work like that deserves
+for use on this smuggling operation. Two of these are stock          to be recognized. I'm promoting each of you to Detective.
+SHADOW roadsters, driven by DEI and BRAK, and are                    You'll pick up your new mecha from the Pool in the morn-
+designed for high speed pursuit and protection. A more ex-           ing, and you can start on your new assignment tomorrow.
+pensive BLUE 5-5 luxury model is being driven by Takamura,            It's going to be a tough one. We need someone to clean
+and is obviously his personal vehicle. Next to this is the used       up what's left of the Takamura Gang before they can get
+ROADHAULER mentioned by Nait. The remaining units are                 reorganized. Think you can do it?"
+of the CRUSHER MKII type currently favored by the gang.
+These are being driven by THUGS.                                      3) The PCs Kill Takamura
+
+The drugs have already been loaded onto the Roadhauler                " 'Well, it wasn't the best solution, but at least it's a solu-
+-- it may not change configuration without dumping it's load.        tion,' says the Chief. 'You did a good job considering the
+All units are currently in vehicle form, preparing to make the       odds, and I think it should be recognized, I'm promoting
+run northwards to the city and safety. Their main objective           each of you to Detective. You can start on your new assign-
+will be to get past the PCs and lose themselves in the lower          ment tomorrow. It's going to be a tough one. We need some-
+sections of Arcadia -- before any backup forces or roadblocks        one to clean up what's left of Takamura Gang before they
+can be called in.                                                     can get reorganized. Think you can do it?"
+
+4.03 TERRAIN AND OBSTACLES                                         5.01 EDUCATION POINTS AWARDED
+
+The map of this confrontation represents one sectional             Referees should award the players these additional skill
+kilometer of the highway running north-south. This section         points in the following areas:
+is elevated 50 meters form the surface. Units which leave the
+roadway into the shaded areas on either side are considered        Beam Weapon +2      Handgun +2
+to have fallen 50 meters to the rocks and brush below. They                            Hand to Hand +1
+may reenter if equipped with Jumpjets. When mapping this           Missile Weapons +2   Dexterity +2
+combat, gang units will begin at the SOUTH side of the road-                           Infiltration +1
+way section and fight their way to the NORTH side. When they       Grappling       +1
+have fought their way off the map, they will reenter the map
+on the south side again (having entered a new 1 km. sec-           Piloting +3
+tion). This process will continue until the combatants have
+fought their way across the map 20 times -- in short, the 20       Persuasion +1
+kilometers from the Bridge to Arcada. At this point, the
+Takamura gang will have successfully made its way to safety.       If the PCs CAPTURE Takamura, add the following benefits:
+
+The objective of the PCs is to make sure that Takamura and         A) Each member gets an additional 4 points to distribute
+the Roadhauler, at least, don't make it. To do this, they must:    to any skills they wish.
+1) Destroy Takamura's vehicle (at least enough to stop a
+                                                                   B) The team is moved up into two passenger Interceptor
+                                                                   Squad cars.
+
+                                                                   Now go on out there and Keep those mean streets safe. We're
+                                                                   counting on you. Aloha.
+
+
+NOTES
+
+
+NOTES
+
+
+                              CUT & GLUE TO CARDBOARD
+CUT OUT & MATCH ARROWS

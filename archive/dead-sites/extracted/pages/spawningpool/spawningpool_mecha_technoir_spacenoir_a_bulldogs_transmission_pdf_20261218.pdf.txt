@@ -1,0 +1,1155 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Collections/Anime%20%26%20Cartoon%20RPGs/3%29%20Common%20Tropes%20%26%20Themes/Mecha%20%26%20Kaiju/Technoir/Spacenoir%20-%20A%20Bulldogs%21%20Transmission.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_technoir_spacenoir_a_bulldogs_transmission_pdf_20261218.pdf
+TITLE: Spacenoir - A Bulldogs! Transmission.pdf
+
+Spacenoir Copyright � 2017 Galileo Games. All rights reserved.
+
+Spacenoir is for use with the core rules found in Technoir, a hightech hard-boiled roleplaying game
+by Jeremy Keller. Visit TechnoirRPG.com for more information and downloads.
+
+Space imagery
+
+Infrared Eagle Nebula [M16], courtesy NASA/JPL-Caltech
+Tarantula Nebula, courtesy NASA/CXC/PSU/L.Townsley et al.
+NGC 281, courtesy NASA/CXC/CfA/S.Wolk
+Galactic Center, courtesy NASA/CXC/UMass/D. Wang et al. (x-ray), NASA/ESA/STScI/D.Wang et al. (optical), NASA/JPL-
+
+   Caltech/SSC/S.Stolovy (infrared)
+Infant Stars in the Small Magellanic Cloud, courtesy NASA, ESA and A. Nota (STScI/ESA)
+Sculpting the Landscape, courtesy NASA,ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope
+
+   Orion Treasury Project Team
+NGC 6240, courtesy NASA/CXC/SAO/E.Nardini et al (x-ray), NASA/STScI (optical)
+NGC 602, courtesy NASA/CXC/Univ.Potsdam/L.Oskinova et al (x-ray), NASA/STScI (optical), NASA JPL-Caltech (infrared)
+SXP 1062, courtesy NASA/CXC/Univ.Potsdam/L.Oskinova et al & ESA/XMM-Newton (x-ray), AURA/NOAO/CTIO/Univ.
+
+   Potsdam/L.Oskinova et al. (optical)
+The Dusty Galaxy NGC 1316, courtesy NASA, ESA, and The Hubble Heritage Team (STScI/AURA)
+Over the Edge, courtesy NASA,ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion
+
+   Treasury Project Team
+
+Cover image � Can Stock Photo / AtelierSommerland
+
+http://www.galileogames.com
+
+
+                  WRITING
+
+                       BRIAN ENGARD
+
+                             EDITING
+
+                                       ! JEREMY MORGAN
+
+LAYOUT & GRAPHIC DESIGN
+
+          DENAGH DESIGN
+
+
+CONTENTS
+
+Exposition ............................................................................. 1
+Connections .......................................................................... 2
+Events .................................................................................. 5
+Factions................................................................................ 5
+Locations .............................................................................. 6
+Objects ................................................................................. 6
+Threats ................................................................................ 7
+
+
+TECHNOLOGY                                                                                     EXPOSITION
+
+Technology in the Frontier Zone varies a great deal. Some worlds are advanced, brimming
+with technology that borders on magic, while the inhabitants of others eke out a meager
+existence with tools not much more advanced than our own. One commonality exists,
+though: space flight is possible, real, and common. Even the relatively poor can afford to go
+off-world once in a while, and many businessmen and...entrepreneurs have their own ships
+with which they conduct business. Laser guns, blasters, cybernetic implants, advanced
+AIs: all of these things are a reality in the Frontier Zone.
+
+ENVIRONMENT
+
+Planets range from lush and fertile to openly hostile to organic life. Ice planets, jungle
+planets, and desert planets are all found here, along with myriad space stations and inhab-
+ited asteroids. Many people live in their ships, and most ships are perfectly livable. Ships
+include cabins that, while not spacious, are comfortable enough for long flights. Artificial
+gravity, hydroponic gardens, and environment recyclers make extended stays on these
+ships not just possible but the norm.
+
+SOCIETY                                                                                        SENSOR CORDO
+
+In the Frontier Zone each system-and in some cases, each planet-governs itself. This                INTERDICTION FLEET
+means that laws vary wildly; some planets are orderly, strict, and somewhat safe while
+others are lawless and incredibly dangerous. The Frontier Zone itself is a buffer between        !
+two vast galactic empires locked in an uneasy truce; in many ways it is all that prevents               !
+outright war.
+
+1 CONNEC-           1           2         3            4           5           6               TERACI
+   TI0NS     SQUISHY                                         SILAS TIEGE
+                          RYLA       OBROM�     DOCTOR                    TWIST
+2 EVENTS     INFORMATION  MEAGER                MODORION     TERRORIST    BALLAST
+3 FACTIONS   STOLEN                  PIRATE                  BOMBING
+             G'N'VA       OFFICIAL   RAID       STOLEN       THE UNION    TREATY
+4 LOCATIONS  MERCHANTS'   MURDERED              SHIPMENT     OF THE       VIOLATION
+5 OBJECTS    BANK                    THE                     SALDRALLA
+             ARSUBAR      THE BAR-   FALLON     THE DEVAL-   JOB TOWER    TRANS-
+6 THREATS    HOT CARGO    RACADO     SYNDICATE  KAMANCHAN    STINGER      GALAXY
+                          PIRATES               REPUBLIC                  PGC
+             CREW OF THE              G'N'VA                 THE RED
+             FIRESTARTER  APOLLONIA             INFOCITY     CRESCENTS    STAKES
+                                     LOCK
+                          INCRIMI-   SPOOFING   SECURITY                  NEURO-
+                          NATING     KIT        DRONE                     COMM
+                          DATA
+                                     THE        THE FIST OF               QUIETUS
+                          PODGE'S    CLEANERS   KAMANCH
+                          CREW
+
+                                                1 NEW LONDON SYSTEM
+
+
+CONNECTIONS                          CONNECTIONS
+
+                                     SQUISHY
+
+                                     Tetsuashan scrapyard owner with a nasty reputation.
+
+                                     COAX:        + CLEVER                                                          -
+
+                                     DETECT:      + CONNECTED                                                       -
+
+                                     FIGHT:       + INSCRUTABLE                                                     -
+
+                                     HACK:        + UNFORGIVING                                                     -
+
+                                     MOVE:        +                                                                 -
+
+                                     OPERATE:
+
+                                     PROWL:       OBJECTS: Scatterblaster, Defense Screen, Toolkit
+
+                                     SHOOT:       FAVORS: CHOP, FENCE, FIX (guns, gear)
+
+                                     TREAT:
+
+THE VAS! NTULL ZONE HAZARDOUS ENTRY  1D6      UNCONNECTED                          CONNECTED
+                                     1        OBROM� (CONNECTION)                  DOCTOR MODORION (CONNECTION)
+                                     2        STOLEN SHIPMENT (EVENT)              PIRATE RAID (EVENT)
+                                     3        THE FALLON SYNDICATE (FACTION)       THE BARRACADO PIRATES (FACTION)
+                                     4        ARSUBAR (LOCATION)                   JOB TOWER (LOCATION)
+                                     5        HOT CARGO (OBJECT)                   LOCK SPOOFING KIT (OBJECT)
+                                     6        CREW OF THE FIRESTARTER (THREAT)     THE CLEANERS (THREAT)
+
+                                     RYLA MEAGER
+
+                                     Information broker for the Fallon Syndicate.
+
+                                     COAX:        + SNEAKY                                                          -
+
+                                     DETECT:      + UNTHREATENING                                                   -
+
+                                     FIGHT:       + QUICK                                                           -
+
+                                     HACK:        + DANGEROUS                                                       -
+
+                                     MOVE:        +                                                                 -
+
+                                     OPERATE:
+
+                                     PROWL:       OBJECTS: Blast Pistol, Ballistic Cloth
+
+                                     SHOOT:       FAVORS: DATE, DEAL, SHARK
+
+                                     TREAT:
+
+     KARATON                         1D6      UNCONNECTED                          CONNECTED
+                                     1        SILAS TIEGE (CONNECTION)             TWIST BALLAST (CONNECTION)
+BOUNTY: 5000                         2        INFORMATION STOLEN (EVENT)           OFFICIAL MURDERED (EVENT)
+                                     3        G'N'VA MERCHANTS' BANK (FACTION)     THE UNION OF THE SALDRALLA (FACTION)
+                                     4        APOLLONIA (LOCATION)                 INFOCITY (LOCATION)
+                                     5        INCRIMINATING DATA (OBJECT)          SECURITY DRONE (OBJECT)
+                                     6        THE RED CRESCENTS (THREAT)           QUIETUS (THREAT)
+
+2
+
+
+OBROM�                           + HUGE                                       -                                 CONNECTIONS
+
+Smuggler and crack pilot.        + CUNNING                                    -
+COAX:
+DETECT:                          + FRIENDLY                                   -
+FIGHT:
+HACK:                            + OPPORTUNISTIC                              -
+MOVE:
+OPERATE:                         +                                            -
+PROWL:
+SHOOT:                           OBJECTS: Cutlass, Blast Rifle, Ship (the Golden Eagle)
+TREAT:                           FAVORS: FIX (weapons, guns), RIDE
+
+1D6      UNCONNECTED                            CONNECTED
+1        TWIST BALLAST (CONNECTION)             SQUISHY (CONNECTION)
+2        TERRORIST BOMBING (EVENT)              TREATY VIOLATION (EVENT)
+3        THE DEVALKAMANCHAN REPUBLIC (FACTION)  TRANSGALAXY PGC (FACTION)
+4        G'N'VA (LOCATION)                      STAKES (LOCATION)
+5        STINGER (OBJECT)                       NEUROCOMM (OBJECT)
+6        PODGE'S CREW (THREAT)                  THE FIST OF KAMANCH (THREAT)
+
+DOCTOR MODORION
+
+Unlicensed underground surgeon.
+
+COAX:                            + PATIENT                                    -
+
+DETECT:                          + INTELLIGENT                                -                                 IGHT HAZARDASS 4 DEBR
+                                                                              - FL CLEROUTE REC
+FIGHT:                           + CAUTIOUS                                                                     !R
+
+HACK:                            + CALCULATING                                -
+
+MOVE:                            +                                            -
+
+OPERATE:
+
+PROWL:                           OBJECTS: Blast Pistol, Medkit
+
+SHOOT:                           FAVORS: DEAL, SPLICE
+
+TREAT:
+
+1D6      UNCONNECTED                         CONNECTED
+1        SQUISHY (CONNECTION)                TWIST BALLAST (CONNECTION)
+2        OFFICIAL MURDERED (EVENT)
+3        THE FALLON SYNDICATE (FACTION)      TREATY VIOLATION (EVENT) !
+4        JOB TOWER (LOCATION)                THE DEVALKAMANCHAN REPUBLIC (FACTIONL)EGION E
+5        NEUROCOMM (OBJECT)
+6        THE FIST OF KAMANCH (THREAT)                                                 XITRICTED SPAC
+
+                                                                                                           RES
+                                             APOLLONIA (LOCATION)
+                                             HOT CARGO (OBJECT)
+                                             THE CLEANERS (THREAT)
+
+                                                                                         AUGIE-23
+
+                                                                NEW LONDON SYSTEM                               MARA'S WOR
+
+                                                                                                                3
+
+
+PEOPLE & PLACES                      SILAS TIEGE
+
+                                     Crooked TransGalaxy exec.
+
+                                     COAX:                      + CHARMING                                       -
+
+                                     DETECT:                    + CONNECTED                                      -
+
+                                     FIGHT:                     + WEALTHY                                        -
+
+                                     HACK:                      + MANIPULATIVE                                   -
+
+                                     MOVE:                      +                                                -
+
+                                     OPERATE:
+
+                                     PROWL:                     OBJECTS: Blast Pistol
+
+                                     SHOOT:                     FAVORS: DATE, SHARK
+
+                                     TREAT:
+
+THE VAS! NTULL ZONE HAZARDOUS ENTRY  1D6      UNCONNECTED                       CONNECTED
+                                     1        DOCTOR MODORION (CONNECTION)      OBROM� (CONNECTION)
+                                     2        INFORMATION STOLEN (EVENT)        TERRORIST BOMBING (EVENT)
+                                     3        G'N'VA MERCHANTS' BANK (FACTION)  THE UNION OF THE SALDRALLA (FACTION)
+                                     4        INFOCITY (LOCATION)               G'N'VA (LOCATION)
+                                     5        STINGER (OBJECT)                  INCRIMINATING DATA (OBJECT)
+                                     6        CREW OF THE FIRESTARTER (THREAT)  THE RED CRESCENTS (THREAT)
+
+                                     TWIST BALLAST              + SLIPPERY                                       -
+
+                                     Casino mogul on Stakes.    + SHARP                                          -
+                                     COAX:
+                                     DETECT:                    + RUTHLESS                                       -
+                                     FIGHT:
+                                     HACK:                      + OPPORTUNISTIC                                  -
+                                     MOVE:
+                                     OPERATE:                   +                                                -
+                                     PROWL:
+                                     SHOOT:                     OBJECTS: Flechette Pistol, Ballistic Cloth
+                                     TREAT:                     FAVORS: DATE, SHARK
+
+     KARATON                         1D6      UNCONNECTED                       CONNECTED
+                                     1        RYLA MEAGER (CONNECTION)          SILAS TIEGE (CONNECTION)
+BOUNTY: 5000                         2        PIRATE RAID (EVENT)               STOLEN SHIPMENT (EVENT)
+                                     3        TRANSGALAXY PGC (FACTION)         THE BARRACADO PIRATES (FACTION)
+                                     4        ARSUBAR (LOCATION)                STAKES (LOCATION)
+                                     5        HOT CARGO (OBJECT)                LOCK SPOOFING KIT (OBJECT)
+                                     6        PODGE'S CREW (THREAT)             QUIETUS (THREAT)
+
+4
+
+
+EVENTS                                                                                        FLIGHT HAZARASTEEVENTS & LOCATIONS
+                                                                                                    ! FIE
+INFORMATION STOLEN
+                                                                                           LONELY ROCK
+A very important piece of information is stolen.
+
+OFFICIAL MURDERED
+
+An important and high-ranking official in one of the Pangalactic Corps is found murdered.
+
+PIRATE RAID
+
+The Barracado Pirates are raiding a nearby planet.
+
+STOLEN SHIPMENT
+
+A shipment of high-value goods is out there, up for grabs.
+
+TERRORIST BOMBING
+
+An important space station is bombed by parties unknown.
+
+TREATY VIOLATION
+
+One of the Empires is violating the Treaty of Arsubar.
+
+FACTIONS
+
+G'N'VA MERCHANTS' BANK
+
+The largest financial institution in the Galaxy.
+
+THE BARRACADO PIRATES
+
+The most feared and dangerous pirate gang in the Galaxy.
+
+THE FALLON SYNDICATE
+
+Powerful organized crime family based on Job Tower.
+
+THE DEVALKAMANCHAN REPUBLIC
+
+A militaristic theocracy that owns a third of the Galaxy.
+
+THE UNION OF THE SALDRALLA
+
+A vast Galactic empire run by the Saldrallans.
+
+TRANSGALAXY PGC
+
+A large, powerful, and influential Pangalactic Corporation.
+
+                                                                                                              5
+
+
+LOCATIONS & OBJECTS    LOCATIONS
+
+                       ARSUBAR
+
+                       An incredibly populous and famous planet in the Galactic Central Point system.
+
+                       APOLLONIA
+
+                       The famed pleasure satellite.
+
+                       G'N'VA
+
+                       The largest of Arsubar's moons, and home to the Galactic Stock Exchange.
+
+                       INFOCITY
+
+                       A massive computer and space station the size of a small moon.
+
+                       JOB TOWER
+
+                       A satellite in the GCP where everyone goes to get work.
+
+                       STAKES
+
+                       A planet where everything is for sale and you can indulge any vice.
+
+ TERACI                OBJECTS
+
+   CUSTOMS CHECKPOINT  HOT CARGO
+
+!                      Sixteen crates of extremely valuable-and extremely illegal-wares.
+
+                       + ILLEGAL, IMPRINTED, LARGE, STOLEN, VALUABLE
+
+                       INCRIMINATING DATA
+
+                       A datapad containing video recordings of a compromising nature.
+
+                       + ENCRYPTED, LEVERAGE, SMALL, VALUABLE
+
+                       LOCK SPOOFING KIT
+
+                       A mini-computer used for bypassing electronic security.
+
+                       + ADAPTIVE SUBROUTINES, ANTI-SEC, SMALL
+
+                       SECURITY DRONE
+
+                       An automated security robot.
+
+                       + ALERT, BLAST, GUNS, QUICK
+
+                       STINGER
+
+                       A quick and agile fighter ship.
+
+                       + AGILE, FAST, LASER TURRETS, MISSILES, SHIELDS
+
+                       NEUROCOMM
+
+                       A metal crown that allows for telepathic communication.
+
+                       + EXPERIMENTAL, PSYCHIC, SILENT
+
+6
+
+
+THREATS                                                       FLIGHT HAZARASTETHREATS
+                                                                    ! FIE
+CREW OF THE FIRESTARTER
+                                                           LONELY ROCK
+A rival Class D Freight crew.
+
+PODGE'S CREW
+
+A crew of ruthless pirates.
+
+THE CLEANERS
+
+A group of professional killers for the Fallon Syndicate.
+
+THE FIST OF KAMANCH
+
+An elite Templari military group.
+
+THE RED CRESCENTS
+
+Hired mercenaries.
+
+QUIETUS
+
+Black ops for the Saldrallan government.
+
+                                                                              7
+
+
+                       THREAT: CREW OF THE FIRESTARTER
+
+THREATS                HEAVIES    + TOUGH                -
+
+                       BARKER     + MENACING             -
+
+                       COAX:      + WEATHERED            -
+                       DETECT:
+                       FIGHT:     + VIOLENT              -
+                       HACK:
+                       MOVE:      +                      -
+                       OPERATE:
+                       PROWL:     OBJECTS: Flechette Pistol, Defense
+                       SHOOT:               Screen
+                       TREAT:
+
+                       MS. HOBB   + HUGE                 -
+
+                       COAX:      + QUICK                -
+                       DETECT:
+                       FIGHT:     + SCARRED              -
+                       HACK:
+                       MOVE:      + DANGEROUS            -
+                       OPERATE:
+                       PROWL:     +                      -
+                       SHOOT:
+                       TREAT:     OBJECTS: Chainaxe, Power Armor
+
+                       HENCHMEN
+
+                       SHAWPROWL
+
+                       COAX:      + ACE                  -
+
+                       DETECT:
+
+ TERACI                FIGHT:
+
+   CUSTOMS CHECKPOINT  HACK:
+
+!                      MOVE:
+
+                       OPERATE:
+
+                       PROWL:     OBJECTS: Blast Pistol
+
+                       SHOOT:
+
+                       TREAT:
+
+                       CALLIA     + AGILE                -
+
+                       COAX:      OBJECTS: Blast Rifle, Ballistic Cloth
+                       DETECT:
+                       FIGHT:
+                       HACK:
+                       MOVE:
+                       OPERATE:
+                       PROWL:
+                       SHOOT:
+                       TREAT:
+
+8
+
+
+THREAT: PODGE'S CREW                                      FLIGHT HAZARASTE
+                                                                ! FIE
+HEAVIES         + CUTE                          -                         THREATS
+                                                       LONELY ROCK
+PODGE           + SHORT                         -
+                                                        9
+COAX:           + SADISTIC                      -
+DETECT:
+FIGHT:          + UNPREDICTABLE                 -
+HACK:
+MOVE:           +                               -
+OPERATE:
+PROWL:          OBJECTS: Flechette Pistol, Neutron
+SHOOT:                     Scrambler, Ballistic Cloth
+TREAT:
+
+HENCHMEN
+
+KILLBOT   9000
+
+COAX:           + PRECISE                       -
+DETECT:
+FIGHT:          OBJECTS: Scatterblaster, Mini-
+HACK:                      Missile Launcher, Defense
+MOVE:                      Screen
+OPERATE:
+PROWL:
+SHOOT:
+TREAT:
+
+BASSESH         + INTELLIGENT                   -
+
+COAX:           OBJECTS: Cutlass, Blast Pistol
+DETECT:
+FIGHT:
+HACK:
+MOVE:
+OPERATE:
+PROWL:
+SHOOT:
+TREAT:
+
+GALRO�          + SNEAKY                        -
+
+COAX:           OBJECTS: Laser Sniper Rifle
+DETECT:
+FIGHT:
+HACK:
+MOVE:
+OPERATE:
+PROWL:
+SHOOT:
+TREAT:
+
+
+                       THREAT: THE CLEANERS
+
+THREATS                HEAVIES   + EFFICIENT                        -
+
+                       HOWROWL   + COLD                             -
+
+                       COAX:     + DEADLY                           -
+                       DETECT:
+                       FIGHT:    + LITHE                            -
+                       HACK:
+                       MOVE:     +                                  -
+                       OPERATE:
+                       PROWL:    OBJECTS: Cutlass, Ballistic Cloth
+                       SHOOT:
+                       TREAT:
+
+                       HENCHMEN  + DEADEYE                          -
+
+                       KAVIS     OBJECTS: Blast Pistol, Laser
+                                            Sniper Rifle
+                       COAX:
+                       DETECT:   + MAVERICK                         -
+                       FIGHT:
+ TERACI                HACK:     OBJECTS: Blast Pistol, Defense
+                       MOVE:                Screen, Grav Sled
+   CUSTOMS CHECKPOINT  OPERATE:
+                       PROWL:
+!                      SHOOT:
+                       TREAT:
+
+                       SSALATH
+
+                       COAX:
+                       DETECT:
+                       FIGHT:
+                       HACK:
+                       MOVE:
+                       OPERATE:
+                       PROWL:
+                       SHOOT:
+                       TREAT:
+
+10
+
+
+THREAT: THE FIST OF KAMANCH                                FLIGHT HAZARASTE
+                                                                 ! FIE
+HEAVIES
+                                                        LONELY ROCK
+LIEUTENANT VENDRIS                                                         THREATS
+                                                         11
+COAX:              + DECISIVE                        -
+
+DETECT:            + AUTHORITATIVE                   -
+
+FIGHT:             + IMPATIENT                       -
+
+HACK:              + MARTIAL                         -
+
+MOVE:              +                                 -
+
+OPERATE:
+
+PROWL:             OBJECTS: Blast Rifle, Defense
+
+SHOOT:                      Screen
+
+TREAT:
+
+SERGEANT  BALAR'N
+
+COAX:              + HARSH                           -
+DETECT:
+FIGHT:             + STRONG                          -
+HACK:
+MOVE:              + DISCIPLINED                     -
+OPERATE:
+PROWL:             + INSPIRING                       -
+SHOOT:
+TREAT:             +                                 -
+
+                   OBJECTS: Blast Pistol, Chainaxe,
+                              Defense Screen
+
+HENCHMEN
+
+CORPORAL KEZZ'TH
+
+COAX:              + QUIET                           -
+
+DETECT:
+
+FIGHT:
+
+HACK:
+
+MOVE:
+
+OPERATE:
+
+PROWL:             OBJECTS: Blast Rifle, Ballistic
+
+SHOOT:                      Cloth
+
+TREAT:
+
+PRIVATE   MAR'N
+
+COAX:              + TECHNICAL                       -
+DETECT:
+FIGHT:             OBJECTS: Blast Pistol, Toolkit,
+HACK:                         Lock Spoofing Kit
+MOVE:
+OPERATE:
+PROWL:
+SHOOT:
+TREAT:
+
+
+                       THREAT: THE RED CRESCENTS
+
+                       HEAVIES
+
+                       CAPTAIN   BARTLETT
+
+THREATS                COAX:               + GREGARIOUS                    -
+                       DETECT:
+                       FIGHT:              + COMMANDING                    -
+                       HACK:
+                       MOVE:               + FUNNY                         -
+                       OPERATE:
+                       PROWL:              + ACCURATE                      -
+                       SHOOT:
+                       TREAT:              +                               -
+
+                                           OBJECTS: Laser Sniper Rifle,
+                                                      Neutron Scrambler,
+                                                      Power Armor
+
+                       EX-920              + PROGRAMMED                    -
+
+                       COAX:               + TOUGH                         -
+                       DETECT:
+                       FIGHT:              + POWERFUL                      -
+                       HACK:
+                       MOVE:               + CALCULATING                   -
+                       OPERATE:
+                       PROWL:              +                               -
+                       SHOOT:
+                       TREAT:              OBJECTS: Blast Rifle, Chainaxe
+
+                       HENCHMEN            + SMART                         -
+
+ TERACI                MASTERS             OBJECTS: Flechette Pistol, Cutlass,
+                                                      Defense Screen
+   CUSTOMS CHECKPOINT  COAX:
+                       DETECT:
+!                      FIGHT:
+                       HACK:
+                       MOVE:
+                       OPERATE:
+                       PROWL:
+                       SHOOT:
+                       TREAT:
+
+12
+
+
+THREAT: QUIETUS                                     FLIGHT HAZARASTE
+                                                          ! FIE
+HEAVIES   + CHARMING      -                                         THREATS
+                                                 LONELY ROCK
+SASSIEN   + SILENT        -
+
+COAX:     + PRAGMATIC     -
+DETECT:
+FIGHT:    + CUNNING       -
+HACK:
+MOVE:     +               -
+OPERATE:
+PROWL:    OBJECTS: Cutlass, Defense Screen
+SHOOT:
+TREAT:    + BURLY         -
+
+BRUGA     + MENACING      -
+
+COAX:     + QUICK-WITTED  -
+DETECT:
+FIGHT:    + MERCILESS     -
+HACK:
+MOVE:     +               -
+OPERATE:
+PROWL:    OBJECTS: Flechette Pistol, Neutron
+SHOOT:               Scrambler, Ballistic Cloth
+TREAT:
+
+                                                 13
+
+
+GENERATION  GENERATION
+
+IFONG       1. SELECT THREE TRAINING PROGRAMS
+   KENRICK
+            Pick three programs that your protagonist has undergone from the tables below, one from
+            each table. These represent your Species, your Troubled Past, and your Job on the ship
+            you now call your home. You must pick one program from each table; you may not pick
+            the same program twice.
+
+            2. DETERMINE VERB RATINGS
+
+            Fill in the first box on each verb on your protagonist sheet. For each program, fill in an
+            additional box for each of the three verbs it teaches.
+
+            3. SELECT ADJECTIVES
+
+            For each training program, select one of the listed adjectives that best describes your protag-
+            onist and write it down on your sheet next to a +. You can also come up with your own.
+            Mark both boxes next to that adjective to indicate that it is locked.
+
+            4. SELECT THREE CONNECTIONS
+
+            Pick connections from the previous chapter. Write down the name of each connection. You
+            can (and should) also add your fellow protagonists to your connections list. You must add
+            the captain to your list.
+
+            5. ASSIGN RELATIONSHIP ADJECTIVES
+
+            Go around the table. When it's your turn, pick a relationship adjective from the
+            "Relationship Adjectives" section on page 5 of the Technoir Player's Guide and assign it to
+            one of the characters on your connections list. Repeat as often as necessary for everyone
+            to get at least one relationship adjective. Feel free to assign these adjectives to other player
+            characters, and assigning one to the captain can make for some interesting times.
+
+            6. CREATE SHIP
+
+            Name your ship; make it something good. Then choose six ship programs from page 16.
+            You can choose the same one up to three times. Each time a program is chosen, add one
+            tag to your ship. Write these on the ship sheet.
+
+            7. PURCHASE OBJECTS AND UPGRADE SHIP USING KREDS
+
+            You start with 10 Kreds. Buy objects from the catalog in this booklet by paying the listed
+            cost. Write the object and its tags on your protagonist sheet. You can buy additional
+            upgrade tags for 1 Kred each. Objects with the implant tag cost 5 Kreds to install. You
+            may also add additional tags to your ship at a cost of 1 Kred each; write them on the
+            ship sheet. Connections with the shark, fix, chop, or splice favors can provide loans and
+            discounts. Tell the GM whenever you want to call in a favor. Each connection can be used
+            to call in 2 favors maximum.
+
+            8. FINISH THE PROTAGONIST
+
+               Name your character. Write a short description. Start with three Push dice.
+
+14
+
+
+TRAINING PROGRAMS                                                             THE DARKGRAVITATIONA
+                                                                                  ! ANOMALY
+SPECIES        VERBS (INCREASE EACH    ADJECTIVES (PICK ONE)                            CAR       GENERATION
+               BY 1)
+ PROGRAM       COAX, MOVE, OPERATE     ADAPTABLE, APPROACHABLE, ENTHUSIASTIC
+               COAX, DETECT, FIGHT     SCARY, VOLATILE, TOUGH
+  ARSUBARAN    COAX, DETECT, PROWL     SNEAKY, CHARMING, CLEVER
+  HACRAGORKAN  HACK, OPERATE, TREAT    SQUISHY, TECHNICAL, INSCRUTABLE
+  KEN REEG     FIGHT, OPERATE,SHOOT    SMALL, CUDDLY, MEAN
+  TETSUASHAN   HACK, MOVE, OPERATE     ARTIFICIAL, EQUIPPED, PROGRAMMED
+  URSEMINITE   FIGHT, MOVE, OPERATE    STRONG, SURPRISING, LOYAL
+  ROBOT        DETECT, FIGHT, PROWL    PRAGMATIC, UNSETTLING, INTELLIGENT
+  DOLOM        COAX, FIGHT, SHOOT      SUPERIOR, MARTIAL, DISCIPLINED
+  SALDRALLAN   MOVE, PROWL, SHOOT      QUICK, AGILE, HONORABLE
+  TEMPLAR
+  RYJYLLIAN
+
+TROUBLED PAST
+
+PROGRAM        VERBS (INCREASE EACH    ADJECTIVES (PICK ONE)
+               BY 1)
+PIRATE         FIGHT, SHOOT, OPERATE   VIOLENT, SCARY, RUTHLESS
+SMUGGLER       COAX, PROWL, OPERATE    WITTY, RESOURCEFUL, SNEAKY
+FUGITIVE       FIGHT, MOVE, PROWL      WARY, TOUGH, QUICK
+EXILE          HACK, MOVE, SHOOT       INDEPENDENT, UNCONVENTIONAL,
+                                       DETERMINED
+GRIFTER        COAX, HACK, PROWL       CHARMING, CUNNING, OPPORTUNISTIC
+GAMBLER        COAX, DETECT, FIGHT     IMPULSIVE, PERCEPTIVE, SUBTLE
+MERCENARY      FIGHT, SHOOT, TREAT     HARD, STRONG, TOUGH
+
+JOB            VERBS (INCREASE EACH    ADJECTIVES (PICK ONE)
+               BY 1)
+ PROGRAM       COAX, DETECT, OPERATE   AUTHORITATIVE, INSPIRING, DETERMINED
+               HACK, SHOOT, OPERATE    DEXTEROUS, STEADY, ACE
+  CAPTAIN      DETECT, MOVE, OPERATE   TECHNICAL, STRONG, INTUITIVE
+  PILOT        DETECT, HACK, SHOOT     EDUCATED, TECHNICAL, QUICK
+  ENGINEER     DETECT, MOVE, SHOOT     PRECISE, GUNG-HO, MARTIAL
+  TECH         COAX, PROWL, TREAT      SAVVY, CONNECTED, CHARMING
+  GUNNER       DETECT, OPERATE, TREAT  INTELLIGENT, PRECISE, EDUCATED
+  BROKER
+  DOCTOR
+
+                                                                              KALADASH SYSTEM
+
+                                                                                 15
+
+
+                   SHIP
+
+                   When you create your ship, everyone gets a chance to participate in its creation. Go around
+                   the table taking turns choosing a Ship's Past program until six have been chosen. You can
+                   choose the same one up to three times; each time you choose a program, add one tag from
+                   that program to the ship. You should have six tags when you're done; you can add more
+
+                   with Kreds at the cost of 1 Kred per tag added (you can do this after purchasing gear).
+
+                   These tags need not come from the list below.
+
+       GENERATION  PROGRAM        TAGS (PICK ONE)
+                   FREIGHT CARGO  CARGO HOLD, BIG, STURDY, SPACIOUS, REGISTERED
+                   COMBAT         LASER TURRETS, ION CANNON, HULL PLATING, SHIELDS
+                   LUXURY         ROBOT BUTLER, FOOD SYNTHESIZER, COMFORTABLE, WELL-APPOINTED
+                   TRANSPORT      PASSENGER QUARTERS, REC ROOM, DINING ROOM, MED BAY
+                   SURVEY         SENSORS, CONNECTED, EXTENDED LIFE SUPPORT, CRYO-TUBES
+                   CRIME          HIDEY-HOLES, WELL-ARMED, FAST, REPUTATION
+                   SCIENCE        SCIENCE BAY, PROBE BOTS, INFOLINK, CRYO STORAGE
+
+IFONG
+
+KENRICK
+
+ 16
+
+
+                                                                                                                         KAM
+
+OBJECTS                                                                                        UBERSTRA         OBJECTS
+
+Objects are your stuff. High-tech devices that gain you advantage over your enemies. Each    HYPERSPACAEZARD
+object has a handful of tags that describe its abilities.                                  NAVIGATION H! THRU 82
+
+GUNS
+
+BLAST PISTOL
+A pistol that shoots a metal slug enveloped in energy.
+Tags: + BLAST, LOUD
+Base Cost: 2
+
+BLAST RIFLE
+The standard rifle of the Galaxy.
+Tags: + BLAST, LARGE, LONG-RANGE, LOUD, STOCK
+Base Cost: 5
+
+SCATTERBLASTER
+A gun that shoots in a spread pattern.
+Tags: + BLAST, LOUD, SCATTERSHOT
+Base Cost: 3
+
+FLECHETTE PISTOL
+A pistol that shoots a swarm of tiny explosive needles.
+Tags: + EXPLOSIVE ROUNDS, FLECHETTE, POWERFUL, SCARY
+Base Cost: 4
+
+LASER SNIPER RIFLE
+An elegant rifle lethal at long-range.
+Tags: + LARGE, LASER, LONG-RANGE, POWERFUL, SCOPE, SILENT, STOCK
+Base Cost: 7
+
+MINI-MISSILE LAUNCHER
+A huge weapon that fires tiny missiles.
+Tags: + ANTI-VEHICLE, EXPLOSIVE ROUNDS, GUIDANCE SYSTEM, LARGE, LONG-
+
+RANGE, LOUD, POWERFUL, SPLASH DAMAGE
+
+Base Cost: 8
+
+GUN UPGRADES:
+
++ ARMOR-PIERCING, CAM, EXPLOSIVE ROUNDS, IMPLANT, LASER-SIGHT, SCOPE,
+SILENCER
+
+WEAPONS
+
+CUTLASS
+A pirate's weapon of choice for close combat.
+Tags:+ SHARP
+Base Cost: 1
+
+CHAINAXE
+Picture an axe. Now add a chainsaw.
+Tags: + DEADLY, LOUD, SCARY
+Base Cost: 3
+
+                                                                                                                17
+
+
+ANSON'S WORLD                NEUTRON-SCRAMBLER
+TIMOUNRTYE: 2750             Generates a shaft of energy that disrupts organic targets at an atomic level.
+                BLACK BATON  Tags: + ANTI-ORGANIC, DEADLY, POWERFUL, SCARY
+   BO                        Base Cost: 4
+
+WEST KENNEBUNK               WEAPON UPGRADES:
+
+       BRIANNA               + IMPLANT, VIBRO
+
+       UNITED                PERSONAL DEFENSE
+
+M SYSTEM                     BALLISTIC CLOTH
+                             Little more than reinforced clothing.
+                             Tags: + BALLISTIC ARMOR
+                             Base Cost: 1
+
+                             DEFENSE SCREEN
+                             A belt-mounted force-field generator.
+                             Tags: + SMALL, SHIELDS
+                             Base Cost: 2
+
+                             POWER ARMOR
+                             A suit of full armor with built-in shield generator and strength-enhancing servos.
+                             Tags: + LARGE, POWERFUL, RAY-COATING, ARMORED, SHIELDS
+                             Base Cost: 5
+
+                             PERSONAL DEFENSE UPGRADES:
+
+                             + ENVIRO-SUIT, IMPLANT, RAY-COATING, SHIELDS, STEALTH FIELD
+
+                             GEAR
+
+                             MEDKIT
+                             A kit containing basic medical supplies.
+                             Tags: + BANDAGES, STIMS
+                             Base Cost: 2
+
+                             TOOLKIT
+                             All the tools you need for basic repairs.
+                             Tags: + PARTS, TOOLS
+                             Base Cost: 2
+
+                             INFOCITY TEMPLATE BOOK
+                             A book-like device that allows you access to the information stored in the Infocity.
+                             Tags: + INFOLINK, SMALL
+                             Base Cost: 2
+
+                             UPGRADES:
+
+                             + RESTRICTED CLEARANCE
+
+18
+
+
+VEHICLES                                                                                         TAGSREGINA
+
+HOVERCYCLE                                                                                       ACTIVE BATTL!
+A single-occupant vehicle that hovers quickly over the ground.                                    LUNA
+Tags: + AGILE, HOVER, TURBO
+Base Cost: 13                                                                                          GEIST
+
+GRAV SLED                                                                                        19
+A small overland vehicle that can seat up to four.
+Tags: + CARGO, HOVER, LONG-RANGE, PASSENGERS
+Base Cost: 14
+
+VEHICLE UPGRADES:
+
++ ARMORED, BURST-FIRE, GUN, HEAVY, HUGE, LONG-RANGE
+
+TAGS
+
+Tags describe the capabilities and features of objects. Here are definitions of each tag listed
+with the objects in the previous section.
+
+3D-shocks: a 2-axis suspension system
+agile: flexible limb articulation that can perform complicated positioning
+anti-organic: a weapon designed to deal maximum damage to soft targets
+anti-vehicle: a gun that is designed to deal heavy damage to vehicles (requires gun cate-
+gory or tag)
+armor-piercing: fires ammunition designed to penetrate ballistic armor
+armored: a thick shell that protects from ballistic and impact attacks
+ballistic armor: protective garments designed to stop bullets
+bandages: cloth or spray to bind wounds
+blast: a gun that shoots a tiny metal projectile surrounded by plasma (requires gun cat-
+egory or tag)
+blunt: a weapon designed to inflict crushing trauma on its target
+burst fire: sprays a cluster of bullets (requires gun category or tag)
+cam: bi-lens camera system capturing stereoscopic eyeRez video images
+cargo: can be used to transport large, heavy crates
+cow catcher: attaches to the front of a vehicle to push away obstacles
+deadly: a weapon designed to inflict fatal wounds
+display: high resolution imaging projected into the viewer's vision
+encryption: protects stored data from being read or manipulated
+enviro-suit: a suit that allows survival in hostile environments
+experimental: state-of-the-art but untested technology
+explosive rounds: fires rounds that explode on impact
+firewall: protective software to prevent hacking
+flechette: a gun that fires a swarm of tiny needles (requires gun category or tag)
+gun: adds a mounted firearm to a vehicle or drone
+guidance system: a weapon that can guide itself to its target
+harness: straps and rigging worn to suspend the wearer comfortably
+heavy: weighs more than other objects in its category
+hover: a device that uses anti-gravity fields to hover above the ground
+huge: significantly larger than other objects in its category (trumps large)
+impact armor: protective garments designed to stop blunt and sharp attacks
+implant: an object not puposefully cybernetic is installed inside the body
+
+
+            infrared: senses light beyond the human-visible spectrum
+
+            infolink: a wireless link to the Infocity
+
+            large: bigger than other objects in its category
+
+            laser: a gun that fires a focused beam of light (requires gun category or tag)
+
+            laser-sight: projects a harmless laser for accurate aiming
+
+            STATION B3loud: makes a high volume, imposing noise long-range: fires projectiles over long distances (requires gun category or tag)
+
+            matched pair: the object comes with an mirrored twin
+
+            mic: a sensitive omni-directional microphone
+
+            parts: spare parts for repairing machines
+
+            passengers: can transport more people than just a pilot/copilot
+
+            plow: attached to the front of a vehicle to push away snow or other debris
+
+            powerful: a gun that fires high-caliber rounds
+
+            protective: a barrier to shield the user from attacks
+
+            ray-coating: special armored coating that is resistant to lasers
+
+            reach: a melee weapon that is longer than most
+
+            retractable cable: a length of steel cable that winds up with a small motor
+
+TAGS        riot-hose: a non-lethal weapon to push back pedestrians
+
+            rotor-fan(s): rotor blades housed in a cylindrical shell
+
+            scattershot: sprays projectiles in a widening pattern (requires gun category or tag)
+
+            scary: a weapon, tool, or vehicle that inspires fear
+
+            scope: an aiming mechanism with zoom lenses
+
+            sharp: designed to cut or pierce a target
+
+            shields: a device that projects an energy shield to protect anything inside
+
+STATION B3  silencer: gun attachment that dampens noise (incompatible with burst fire,
+            loud, scattershot)
+            silent: a gun that is silent without requiring a silencer (incompatible with loud
+
+            or scattershot)
+
+            small: reduced in size, generally concealable
+
+            sonar-imaging: emits and senses sound waves, presents data visually
+
+            sound: three-dimensional, immersive audio playback
+
+            splash damage: a weapon that deals damage to a radius rather than a single target
+
+            spring-loaded: stores kinetic energy to be released at an opportune time
+
+            stealth field: a field that bends light, rendering a person or object nearly invisible
+
+STATION B3  stims: a dosage of steroids to jumpstart the adrenaline system
+            stock: an attachment for a gun to help hold it steady against the shoulder
+
+            strong: limb articulation that can apply great force
+
+            syringe: a needle that can deliver a dose of a drug
+
+            thermal dampeners: coolant used to fool thermal sensors
+
+            thermal-imaging: heat sensors displayed as a visual overlay
+
+            thrown: a weapon that is hurled at a target
+
+            thrusters: jets that provide increased speed in the air
+
+            tools: tools for repairing machines
+
+            treads: traction system to provide mobility over rough terrain
+
+            tough: can endure large amounts of wear and impact
+
+STATION B4  turbo: engine enhancement that provides increased speed over smooth streets
+            vibro: a weapon that vibrates at high frequency, allowing it to deal more damage
+
+20

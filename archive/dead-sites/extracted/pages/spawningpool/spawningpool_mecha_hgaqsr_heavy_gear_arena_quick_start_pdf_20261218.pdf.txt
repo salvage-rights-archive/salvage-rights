@@ -1,0 +1,1337 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Dream%20Pod%209/Heavy%20Gear/HGAQSR%20-%20Heavy%20Gear%20Arena%20Quick%20Start.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_hgaqsr_heavy_gear_arena_quick_start_pdf_20261218.pdf
+TITLE: HGAQSR - Heavy Gear Arena Quick Start.pdf
+
+QUICK START RULES
+
+
+basic rules  INTRODUCTION                                                         has been completed, the second player takes his turn
+
+             Welcome to Heavy Gear Arena, the fast-paced                          to activate a model.
+             competitive world of Gear Dueling. A world where
+             multi-ton humanoid robotic vehicles fight in steel                   Players alternate activating one model at a time until
+             and concrete arena's for the entertainment of the
+             crowd.                                                               all models have been activated.
+             Dice & Rolling
+             s Heavy Gear Arena uses normal 6-sided dice. The                     s Once all models have been activated, the round
+             number of dice to be used in a roll is either specified
+             or based on the models skill rating.                                 is complete and moves into the miscellaneous phase
+
+                                                                                  where status effects, if any, are resolved.
+
+                                                                                  Movement
+
+                                                                                  s Gears move using movement points. A models
+
+                                                                                  movement points (MP) are determined by its current
+
+                                                                                  speed and movement mode.
+
+             Rolling 2D6                                  Example                 s At the start of its activation, a model must declare
+
+                                       When two or more dice are rolled           its speed. Additionally, a model may only change its
+
+             +               =5 together, the result of the roll is the           speed normally by one level per turn.
+
+                                       highest face value of any single           s A model must also declare its movement type at
+
+                                       dice.                                      the start of its activation if it is eligible to do so.
+
+                                       If more than one "6"is rolled, each        s Unless stationary, a model must move at least 1".
+
+                                       extra "6" adds 1 to the result. For
+
+             +               =7 instance, rolling 2D6 and getting                 If at top speed, a model must move at least 1" above
+
+                                       face values of 6 and 6 would count         their combat speed rating.
+
+                                       as a result of 7.
+
+                             Fumble If every dice shows a "1", the dice           s Unless in walker mode, a model must first shift to
+
+             +               =0 roll is a Fumble, and always counts               stationary before moving in reverse.
+
+                                       as a final result of 0.
+
+                                                                                  s Before making a turn, a model must first move
+
+                             Unskilled Roll When rolling 0D6 (if the Skill is 0,  the minimum distance (forward or in reverse)
+
+                                       or modifiers reduce the Skill to 0),       determined by its movement type. A turn is a single
+
+             +               =3 roll 2D6 and take the lowest face
+
+                                       value. If either dice shows a 1,           60� facing change ( one hex facing), use the following
+
+                                       count the result as a Fumble.              table to determine turning arcs by movement type:
+
+                             (+Mod) Modifiers to the result of a roll are         Movement Type               Turning arcs
+
+                                       listed as +x (for a bonus) or -x (for
+
+             +               +2 =7 a penalty). Add the modifier to the                                        Unrestricted, any number
+                                                                                                              of turns
+                                       result of the roll, using the sum as       Stationary Walker
+
+                                       the final result.
+
+                             (-Mod) If the dice roll number is reduced            Combat Speed Walker         Unrestricted, any number
+                                                                                                              of turns
+                          +  -3 =0 below zero, count the final result
+
+                                       as 0.
+
+             s If a roll beats a threshold or an opposed roll the                 Top Speed Walker            1 turn arc per 2 inches
+
+             difference is referred to as a Margin of Success                     Stationary Ground           2 turn arcs only
+
+             (MOS). Inversely, if a roll FAILS to beat a threshold                Combat Speed Ground         1 turn arc per 2 inches
+
+             or opposed roll, the difference is referred to as a                  Top Speed Walker            1 turn arc per 3 inches
+
+             Margin of Failure (MOF).                                             s Use the following table to determine the MP cost when
+
+             Game Setup                                                           traveling through terrain:
+
+             Arena is recommended to be played on a 3'x3'                         Terrain                          MP Cost
+
+             surface with a lot of terrain. Unless otherwise                      Clear                            1MP
+
+             stated, all measurements are in inches. Players take                 �Soft                            2MP
+
+             turns deploying their teams, alternating one model                   �Rough/Dense                     3MP
+
+             at a time. All models respective speed and movement                  �Very Rough/Very Dense           4MP
+
+             modes are determined during                                          � Increase cost by 1MP for Soft when in Walker
+                                                                                  mode
+             deployment.
+
+             Rounds                                                                � Decrease cost by 1MP for Rough and Very
+                                                                                   Rough when in Walker mode
+             s A game will last either the number of rounds
+                                                                                  s Any terrain type may be declared difficult or
+             specified by the match type or by the players                        dangerous terrain. A model entering or starting its
+                                                                                  moveme in difficult or dangerous terrain must pass a
+             themselves. The players roll off to determine who                    Piloting Ski check or immediately drop to stationary
+                                                                                  and take one box of damage. Difficult terrain has a
+             starts the game. The player with the highest roll                    threshold of 3 and dangerous terrain a thresholdof5.
+
+             goes first.
+
+             s Players activate one model at a time by moving
+
+             and completing its actions. Once a model's activation
+
+2
+
+
+Actions                                              s A successful combo check generates a free action    basic rules
+All models are required to spend an action for the   (free strike) that can be only be used to make an
+following:                                           attack. This action must be expended or forfeited
+s Starting a combo chain                             before moving onto the next combo in the chain.
+s Attacking                                          s Effects and bonuses that are generated from
+s Using special actions                              combos only apply to the free attack (free strike)
+s Using a perk or talent that requires an action as  generated unless specified.
+specified                                            Defensive Combo Chains
+s Using active lock or forward observation The       s A model may spend an action at any time to go into
+following does not require a model to spend an       defensive mode.
+action:                                              s While in defensive mode a model may use defensive
+s Defending against an attack (ranged anmelee)       combo's vs any opposing model attempting a combo
+s Moving at top speed                                chain within its melee range.
+s Using a perk or talent that does not specify the   s A model may attempt a number of defensive
+need for an action                                   combo's equal to its DUEL skill +1.
+                                                     s If a model fails a combo check for any reason it
+                                                     may not use any more defensive combo's for that
+                                                     round.
+
+Combo Chains
+s A duelist may chain a number of
+combo's equal to his DUEL skill +1. A duelist
+must attempt more then 1 combo for it to be
+considered a chain. Declare the number of combo's
+to be chained before commencing the chain.
+s To attempt a combo, a player must roll their DUEL
+skill with the following
+modifiers added to the
+roll:
+s Maneuver value
+s Talent effects
+s Previous combo effects
+(if applicable)
+s +1 if a Duelist has
+reached level 3 of that
+Family of combo's
+s +2 if a Duelist has
+reached level 4 of that
+Family of combo's
+
+    These bonuses are not
+cumulative with each other.
+
+                                                     Black Mamba                                           3
+
+
+basic rules  Talents                                                         No Cover                    Some Cover
+             s Unless specified talents DO NOT require an action
+             to be spent to use.
+             Attacking & Defending
+             s Roll a number of dice equal to the Gunnery skill for
+             ranged attacks
+             s Roll a number of dice equal to the Piloting skill for
+             melee attacks
+             s Roll a number of dice equal to the Piloting skill to
+             defend vs attacks.
+             Attack Modifiers
+             Use the modifiers below when making an attack, all
+             modifiers are cumulative:
+
+             *Use only the Melee attack modifiers for melee attacks.
+
+             Range
+
+             Target is up to the end of Short range           0
+
+             Target is up to the end of Medium                -1
+
+             Target it up to the end of Long range            -2             Partial Cover                            Full Cover
+
+             Movement                                Fire Control Rating +1  Defensive Modifiers
+             Stationary                              Fire Control Rating     Use the modifiers below when Defending, all modifiers
+             Combat Speed                            Fire Control Rating -1  are cumulative
+             Top Speed
+                                                                                                  Defense Modifiers
+
+              Cover                                                          Stationary Walker                                    -1
+              Open Target
+              Target has some Cover                                    +1    Stationary Ground or Hover                           -2
+              Target is in Partial Cover                                  0
+              Target is in Full Cover                                    -1  Combat Speed                                         0
+              Target is behind any Solid Cover                           -2
+              Scenario Effects, Perks or Flaws                               Top Speed                                            +1
+              Accuracy of Weapon                              Additional -1
+              Vehicle Fire Control Rating at Current Speed    Variable       Attack directed at Defender's Rear Arc (Rear -1
+                                                              Variable       180�)
+             *Use only the Melee modifiers for melee defense  Variable
+                                                                             Defender does not have Lock to Attacker              -1
+
+                                                                             Attacked from above                                  -1
+
+                                                                             Larger Size                                +1
+                                                                             Weapon Accuracy                          Varies
+
+                                                                             *Use only the Melee modifiers for melee defense.
+
+                                                                             Damage
+                                                                             s A model takes a box of damage on its damage track
+                                                                             if the DM(of the weapon)x MOS of attack equals or
+                                                                             exceeds its armor.
+                                                                             s If DM x MOS of an attack is double the defending
+                                                                             models armor, it takes 2 boxes. If triple it takes 3
+                                                                             boxes so on and so forth.
+                                                                             s A model that has all its boxes in its damage track
+                                                                             marked then it is destroyed and becomes terrain and
+                                                                             provides partial cover.
+                                                                             s If a model take damage equal too or greater then
+                                                                             its overkill value (the second number in the armor
+                                                                             column) the model is destroyed and removed from
+
+                                                                                      play.
+
+4                          Hunter XMG
+
+
+Rate of Fire                                                                        Area Effect                                             basic rules
+s A model may use ROF to increase the DM of a                                       s Weapons with Blast, AE or ROF can generate
+weapon.                                                                             an area of effect. The radius of the area effect is
+s A model may use ROF to attack an area with a                                      determined by the Blast/AE rating and the amount of
+spray attack. 1 point of ROF adds 1" to the spray                                   ROF used. An area effect generated by ROF is called
+attack area. A spray attack *may be used to attack                                  spray.
+any point up to the end of weapons medium range.                                    s Find the center of the target and measure out the
+See Area Effect for further details on using spray.                                 Blast/AE rating or amount of ROF used in inches.
+s A model that successfully defends vs a spray                                      s If using Blast or AE, ALL models with any part
+attack suffers from no additional effects that the                                  within the radius are effected by the attack.
+attack might generate. It just misses.                                              s If using ROF to generate a spray, only models that
+s Use the following table when using ROF to                                         the attacker has lock to are effected by the attack.
+determine out of ammo results.                                                      Spray attacks do not bend around cover nor do they
+                                                                                    effect models in full-solid cover.
+RoF Used                    Out of Ammo                                             s If a weapon has both the ROF and AE traits any
+                                                                                    spray generated by ROF adds to the AE rating of the
+None (RoF 0)                   Fumble                                               weapon.
+Less than half               2 or less                                              s If a spray is used together with an IF attack,
+Half or more                 3 or less                                              treat the spray as if it were AE instead.
+Full RoF with RoF 1 weapon   3 or less                                              Thrown & Placed Weapons
+Full RoF                     4 or less                                              s A thrown weapon follows the same rules for
+                                                                                    Indirect Fire. Halve the deviation distance when using
+                                                                                    thrown weapons.
+                                                                                    s A model may place a weapon along the path of its
+                                                                                    movement, This location is marked with a token and
+                                                                                    it detonates during the miscellaneous phase.
+                                                                                    The attack is made is made with a skill of 2 and
+                                                                                    counts as coming from below, defenders suffer a -1
+                                                                                    penalty to their defense rolls but to not from any
+                                                                                    other arc penalties such as from the rear.
+                                                                                    Weapon Arcs
+                                                                                    s Right, Left, Front , Rrear arcs are all set at 180�.
+
+  *SpSrpayraisy aisradriuasdieuqsuaelqtuoatl hteo RthoFe oRfotFheofwtehaepowneapon
+
+Indirect Fire
+s A model may make an IF attack as long as it has
+lock to its target. If lock cannot be achieved normally
+a model must attempt an active lock.
+s An IF attack must attack a model. Roll Gunnery
+vs a threshold of 4 and use the attack modifiers to
+determine placement.
+s If MOS is achieved the attack lands on target. If
+there is no MOS the attack deviates 1d6 +MOF in
+a random direction. Roll 1d6 to determine direction
+with 1 being directly behind the target in a straight
+line from the attacker.
+s Any models under the effected area must defend
+vs the raw die roll for placement.
+
+                                                                                                                                            5
+
+
+combo moves  Pugilist Form
+
+                                                          Level 1                                                             Level 3
+
+                                                                  Threshold: 3                                                        Threshold: 5
+
+             Fast Punch                                                          Cockpit Strike
+
+             Prerequisite: Fist                                                  Prerequisite: Fist
+                A quick punch that is more powerful than a Jab Punch, but           A successful strike results in the defender having to make a
+
+             just as accurate. Damage Rating is equal to the Size of the unit    health check after the game as well as receiving a stun counter.
+             -1 and has an Acc of +1.                                            This effect may only be used once per unit. Only one forced
+                                                                                 health check may be in effect per game.
+             Punch Through
+                                                                                 Engine Punch
+             Prerequisite: Chassis Reinforcement, Spikegun,
+             Heavy Spikegun                                                      Prerequisite: In the Rear Arc of the Targeted Gear
+                                                                                    A successful hit from the Duelist will result in standard punch
+                Add the Armor Piercing trait to the attack.
+                                                                                 damage, but will also cause the defending Gear to drop a speed
+             Hook Punch                                                          band. If the unit is at Stationary already, the unit will not be able
+                                                                                 to move during the next turn.
+             Prerequisite: Fist
+                Punching Strike generates a Stun Counter on top of normal        Power Punch
+
+             damage.                                                             Prerequisite: None
+                                                                                    The Duelist makes a punch attack by throwing their Gear's full
+             Headbutt
+                                                                                 weight into the punch. Damage is equal to twice the Size rating
+             Prerequisite: None                                                  of the Gear with an Acc -1.
+                The Defender loses the ability to use Rally for the remainder
+                                                                                 Pummel 'Em
+             of the turn.
+                                                                                 Prerequisite: Fist
+                                                          Level 2                   The Duelist makes a number of punching strikes equal to their
+
+                                                                  Threshold: 4   Dueling skill. The first strike's damage is equal to the Size of the
+                                                                                 Gear, Acc -1.
+             Grapple Swing
+                                                                                                                              Level 4
+             Prerequisite: Grapple
+                The Attacker throws the unit into a wall or another Gear within                                                       Threshold: 6
+
+             melee range. The defender takes damage as an unintentional          Critical Hit
+             impact and also generates a Stun Counter.
+                                                                                 Prerequisite: Fist
+             Crush Punch                                                            The Duelist has learned how to strike crucial systems in the
+
+             Prerequisite: Fist                                                  opponent's Gear. Their punch will do damage equal to three
+                The punch attack is less accurate, but more powerful             times their Gear's Size Rating with an Acc -1
+
+             destroying armor in the process of the hit. Damage is equal to      Thousand Fist Strike
+             Size. Acc-1. Add the Armor Crushing trait to the punch.
+                                                                                 Prerequisite: Fist
+             Fox Punch                                                              The Attacker may make a number of punch attacks equal to
+
+             Prerequisite: Fist                                                  their dueling skill. If all of the hits strike with a MoS of 1, the
+                This fast punch seemingly comes out of nowhere. Defenders        attacker earns an additional Rep Point.
+
+             incur a penalty of -2 against this punch attack.                    Thundersmash
+
+             Knife Punch                                                         Prerequisite: Fist
+                                                                                    The duelist strikes their opponent's own electronics systems
+             Prerequisite: Fist
+                Extending the Gears fingers straight out, the hand becomes       adding a Haywire Effect to their strike. Additionally, the defender
+                                                                                 must make a Piloting roll against the attacker's combo check
+             as deadly as some bladed weapons. Add 3 to the base damage of       result or be considered knocked down.
+             the punch for the remainder of the combo chain.
+                                                                                 Haymaker
+
+                                                                                 Prerequisite: Fist
+                                                                                    The attacker generates an AE attack equal to their Melee
+
+                                                                                 Range. The attacker is unaffected by the attack.
+
+6
+
+
+                 Offensive Movement                                                                                                                combo moves
+
+Level 1                                                                    Level 3
+
+Threshold: 3                                                               Threshold: 5
+
+Motive Operandi                                                            Skid and Crash
+
+  Prerequisite: Movement                                                     Prerequisite: Ram Plate or Shield; Ground Movement
+     As long as the Gear is moving, add +1 to all attack rolls.                 The Duelist's Gear must be at least at combat speed in Ground
+
+  Overclock                                                                  mode to perform this controlled ram. If the roll succeeds, the
+                                                                             attacking duelist takes no damage in the ram, but does receive a
+  Prerequisite: Stationary                                                   stun counter. The defending unit receives damage normally. Both
+     If the Gear is at stationary and is not grappled, the duelist can       units drop their speed to stationary. If the Skid and Crash fails to
+                                                                             connect, the duelist must make an immediate Dueling roll against
+  shift to combat speed.                                                     a threshold of 4 or crash. Treat the crash as a unintentional ram
+                                                                             with half damage. The unit immediately becomes stationary and
+  Jumpback Attack                                                            the duelist receives a stun counter.
+
+  Prerequisite: Target in the Rear Arc                                       Low Tackle
+     The Duelist moves past the target and attacks from the
+                                                                             Prerequisite: Combat Movement or higher
+  rear with a fast mid movement 180 degree facing change to                     A successful tackle combo attack knocks down the enemy unit
+  put the target's back in the Duelist's line of sight. Once the
+  shot has been resolved, Duelist may change their facing up to              making it stationary.
+  an additional 180 degrees. The defender suffers an additional -1
+  penalty to its defense roll.                                               Piercing Ram
+
+  Hook Attack                                                                Prerequisite: Combat Movement or higher
+                                                                                Add Armor Piercing to the Ram attack damage against the
+  Prerequisite: Moving
+     An attack that the duelist uses their arm to hook their                 opponent.
+
+  opponent as they move by. The duelist drags the opponent with              Shot Put
+  him a number of inches equal to the MoS. The target must then
+  make a defense check (Threshold 3) or be knocked down one                  Prerequisite: Combat Movement or higher
+  speed band.                                                                   Effects: The Duelist rushes at the target and grapples the
+
+Level 2                                                                      target while moving. The target is then launched in a direction of
+                                                                             the duelist's choosing up to the duelist's size rating + the MoS
+Threshold: 4                                                                 of the combo check. If the thrown Gear hits another Gear or wall
+                                                                             treat the hit as an unintentional impact. The thrown Gear must
+  Bump In                                                                    make a defense check at a threshold of 5. If the roll fails the unit
+                                                                             is considered knocked down.
+  Prerequisites: Counter
+     With a short burst of speed, the defending duelist may                Level 4
+
+  attempt to break a melee combo chain with a controlled tackle.           Threshold: 6
+  If the Bump In succeeds against the opposing duelist then their
+  chain is stopped and the opponent receives a stun counter. If the          Power Dive
+  duelist using Bump in has a shield or buckler they may add the
+  shield's damage rating to their dueling roll as a modifier.                Prerequisite: Jump
+                                                                                The duelist leaps into the air and lands in the middle of a group
+  Ram Through
+                                                                             of targets. The duelist's attack generates an AE rating equal to
+  Prerequisite: Ram Plate or Shield                                          their MoS. The attack is Acc 0 with a damage equal to the size
+     Using the shield or a ram plate, the duelist clears a way for           of the Gear plus half the distance of the jump.
+
+  their Gear to move through. The Duelist can move an opponent               Ram & Run
+  to the left or right arc up to the MoS on their combo check
+  if they succeed in an attack. Both units are treated as taking             Prerequisite: Combat Speed or better. Ram Plate or Shield
+  ramming damage.                                                               The duelist may ram the enemy without taking any damage to
+
+  Skid Fall                                                                  themselves or slowing down.
+
+     The duelist dives at the feet of Gears and plows through                Running Attack
+  anything in its path. The Duelist can strike a number of units
+  within the MoS of the roll in a straight line. The Duelist makes a         Prerequisite: Top Speed
+  single attack roll. Each Gear in the line of attack makes a defense           Running in a straight line, the duelist can make melee attacks
+  roll. If the defense roll fails, the Defender takes Duelist's Gear's
+  Size+2 in damage as well as having to make a Piloting skill roll           on any targets within their melee range.
+  against a threshold of 4. If the Defender fails the Piloting skill roll
+  the unit is knocked down.                                                  Run and Gun
+
+  Flying Tackle                                                              Prerequisite: Top Speed
+                                                                                Add a bonus modifier equal to the MoS from the combo check
+
+                                                                             on a ranged attack.
+
+   The Duelist can make a ram attack that has reach. Add the
+MoS to the Duelist's Melee Range. Add the MoS to the ram
+damage on a successful hit.
+
+                                                                                                          7
+
+
+combo moves  Sword Form
+
+                                                          Level 1                                                             Level 3
+
+                                                                  Threshold: 3                                                        Threshold: 5
+
+             Powerthrust                                                         Precision Strike
+
+             Prerequisite: Bladed Vibro Weapon                                   Prerequisite: Bladed Weapon
+                The player may take up a penalty to their combo and add the         If the Duelist makes their combo check, they can reserve a
+
+             equivalent penalty to their damage rating on a successful check.    re-roll on an attack roll during their chain. If an attack fails to
+                                                                                 strike with their Bladed weapon attack then they may re-roll
+             Flat of the Blade                                                   their attack. The second roll's results supersede the initial rolls
+                                                                                 results.
+             Prerequisite: Bladed Vibro Weapon
+                A stun token is generated against the defender if the attacker   High Stab
+
+             manages to damage their opponent.                                   Prerequisite: Bladed Weapon
+                                                                                    The duelist targets the enemy's torso and cockpit. A
+             Thrust and Twist
+                                                                                 successful attack does normal damage and gives the defending
+             Prerequisite: Bladed Vibro Weapon                                   duelist a stun counter. Add +1 to any health checks in post
+                Destroys 1 point off of the base armor with a successful hit.    game wrap up to the target.
+
+             Insulting Slaps                                                     High Form
+
+             Prerequisite: Bladed Vibro Weapon                                   Prerequisite: Bladed Weapon
+                Add an extra Rep Point if the chain is completed. The attack        The duelist may add a +1 Modifier to all of their Defense
+
+             does not generate any damage but must hit.                          Checks till the end of their combo chain.
+
+                                                          Level 2                Low Form
+
+                                                                  Threshold: 4   Prerequisite: Bladed Weapon
+                                                                                    The duelist may add a +1 Modifier to all of their Combo
+             Vibrostab
+                                                                                 Checks till the end of their Combo Chain.
+             Prerequisite: Bladed Vibro Weapon
+                The duelist uses a bladed vibro weapon to create a deadly                                                     Level 4
+
+             strike against a target. Add +2 to the damage rating of the                                                              Threshold: 6
+             vibro weapon for the remainder of the combo chain.
+                                                                                 Spin Attack
+             Lethal Thrust
+                                                                                 Prerequisite: Bladed Weapon
+             Prerequisite: Bladed Weapon                                            The Duelist makes a bladed weapon attack that gives his
+                The Duelist that hits with a lethal thrust add +4 to their base
+                                                                                 attack an AE rating equal to their Melee Range. The Duelist is
+             weapon damage.                                                      unaffected by the attack.
+
+             Berserk                                                             Rapid Slash
+
+             Prerequisite: Bladed Weapon                                         Prerequisite: Bladed Weapon
+                The Duelist makes a check against the threshold and gains a         The Duelist makes a number of blade strikes equal to their
+
+             number melee attacks equal to the Margin of Success. These          Dueling skill.
+             attacks have an additional Acc penalty of -1.
+                                                                                 Vibrochop
+             Vibrokill
+                                                                                 Prerequisite: Bladed Vibro Weapon
+             Prerequisite: Vibro Weapon                                             The duelist can target an enemy Gear's arm and attempt
+                Double the Vibro Weapon's Damage if the Duelist makes their
+                                                                                 to chop it off. If the Margin of Success is 2 or less then the
+             Threshold check.                                                    opposing gear takes damage as normal. If the attack is 3 or more
+                                                                                 then the attack succeeds in removing the targeted arm and any
+                                                                                 weapons it was carrying as well as normal damage. The arm may
+                                                                                 be picked up by another gear and used as a club at this point
+                                                                                 with a Damage rating of x9 and an Acc of -1.
+
+                                                                                 Disarm
+
+                                                                                 Prerequisite: Bladed Vibro Weapon
+                                                                                    The duelist may make a number of blade strikes equal to the
+
+                                                                                 MOS of the combo check. The attacks cause no damage but if the
+                                                                                 MOS of the attacks is 3 or greater they will destroy a weapon of
+                                                                                 the attacking duelists choice. If all attacks successfully destroy a
+                                                                                 weapon gain 1 additional Rep point.
+
+8
+
+
+Ranged Offense                                                                                                                             combo moves
+
+Level 1                                                                Level 3
+
+Threshold: 3                                                           Threshold: 5
+
+  Spray Fire                                                             Trick Shot
+
+  Prerequisites: Ranged Weapon with RoF                                  Prerequisite: Ranged Weapon
+     Firing a burst from a ranged weapon, the duelist that succeeds         The Duelist can ricochet a shot off of a wall to hit targets
+
+  against the threshold may add a +1 Acc to the weapon that was          around a corner. The Duelist can direct fire at a target that is
+  fired on the next attack.                                              behind cover as long as they are within two inches of the edge
+                                                                         of the terrain that is providing them cover. Defenders receive
+  Feeling Lucky Punk?                                                    Partial Cover bonus against Trick Shots.
+
+  Prerequisite: Ranged Weapon                                            Walking Fire
+     The Duelist can add the Melee trait to one ranged weapon for
+                                                                         Prerequisite: Ranged Weapon with RoF
+  a number attacks equal to the MoS.                                        The Duelist can hit a number of targets which they have a
+
+  Quick Load                                                             combat lock on equal to their RoF rating plus the MoS.
+
+  Prerequisite: Ranged Weapon with Reloads                               Make `em dance
+     The Duelist can reload their weapon without having to expend
+                                                                         Prerequisite: Ranged Weapon with RoF
+  an action.                                                                A successful attack forces the target to move backwards
+
+  Gun Play                                                               equal to the MOS of the combo check. The attack causes no
+                                                                         damage.
+  Prerequisites: Ranged Weapon
+     The Duelist makes a flashy attack that's a crowd pleaser. If        Impossible Disarm
+
+  the Duelist completes their combo chain add an extra Rep point.        Prerequisite: Ranged weapon
+                                                                            A successful attack with MOS 3 or more destroys a
+Level 2
+                                                                         manipulator held weapon in addition to causing damage.
+Threshold: 4
+                                                                       Level 4
+  Lethal Fire
+                                                                       Threshold: 6
+  Prerequisites: Ranged Weapon
+     Add +4 to the base damage of a single Ranged Weapon                 Shooting Star
+
+  attack if the Threshold Check is made.                                 Prerequisites: Two Manipulator Held Weapons with RoF
+                                                                            The Duelist uses both their hand held weapons at full RoF and
+  Double Tap
+                                                                         fire's in a 360 degree arc. The Duelist can target a number of
+  Prerequisites: Ranged Weapon                                           enemies in the arc equal to total RoF expended for both weapons.
+     The Duelist may reroll their attack if it the attack misses.        They may make a single attack on each available target.
+
+  The second roll's results must be used even if the second roll is      Head Shot
+  worse than the original roll.
+                                                                         Prerequisite: Ranged weapon & stationary
+  Burst Fire                                                                A successful attack forces a health check adding -2 to the
+
+  Prerequisites: Ranged Weapon with RoF                                  final result.
+     The duelist can increase the Area of Effect from RoF by their
+                                                                         Woo Factor
+  Margin of Success against the threshold for the next attack.
+                                                                         Prerequisite: Hand held ranged weapon with ROF, Jump/
+  Infilade                                                               Flip & top speed
+
+  Prerequisite: Ranged Weapon with RoF                                      The Duelist model may ignore the penalty of attacking at top
+     The Duelist generates raking fire that causes their targets to      speed for the number of attacks equal to the MOS of the combo
+                                                                         check. In addition, the duelist does not run out of ammo during
+  duck for cover. The Duelist can designate a number of targets          these attacks. Limited Ammo weapons does not benefit from the
+  in equal to his RoF. The targets suffer -1 to all their Dueling and    out of ammo benefit, but does benefit from the speed modifier
+  attack skill checks for the remainder of the turn.                     benefit.
+
+                                                                       Critical Hit
+
+                                                                       Prerequisite: Ranged Weapon
+                                                                          Successfully making the Combo Check gives the AP trait to a
+
+                                                                       single Ranged Weapon for the rest of the combo chain.
+
+                                                                                                                            9
+
+
+HIRED GUNSDanghen Jarak
+                                                                                                                                                                                                         Skills
+    Danghen and his sister Maena were, until the last                                                                                                                                                            Gunnery 4
+
+    few cycles, fugitives from Northern military and law                                                                                                                                                         Piloting     4
+
+    enforcement. In TN1933, Danghen's hot temper and disgust                                                                                                                                                     Dueling      4
+
+    with his regimental commander in the Northern Guard's                                                                                                                                                        Rally        2
+
+    17th Heavy Gear Regiment resulted in his desertion into
+
+    the Badlands with Northco's experimental Hunter XMG. For                                                                                                                                                   Age 47
+    cycles, Danghen wandered around the deserts fighting in                                                                                                                                                               Cycles
+    underground duels to earn money and parts for his highly
+    specialized Gear. His reputation had been well known during                                                                                                                                                Hiring Rate 50K
+    his term of service in the Northern Guard, but after his
+                                                                                                                                                                                                               Threshold      4
+
+    desertion it grew into legendary proportions. In the cycle                                                                                                                                                   Affiliation
+    after his departure, Danghen's twin sister, Maena, also
+    deserted from her regiment to join her brother. The two                                                                                                                                                      Northco
+
+    siblings were inseparable while fighting criminals, law
+
+    enforcement agents, and even former military friends.
+
+       When the Interpolar War erupted in TN1936, the siblings joined the Khayr ad-Din
+    Army (KADA) at the urging of their former mentor, Katryne Sanz. Since their service
+    with KADA, the siblings have reached out to their former affiliations to secure a peaceful
+    resolution to their criminal past. Naed Stamens, their long time friend and Treasurer of
+    the United Mercantile Federation, secured an amnesty for the twins as well as a source
+    of income from Northco after his election in TN1945. Northco engineers were desperate
+    to collect the data from Danghen's cycles fighting in their prototype machine, and eagerly
+    accepted the solution on the condition that the duelist would give them access to their
+    data and any future data collected in the ring. With the information obtained from the
+    Hunter XMG's ONNet, the engineers were able to fix problems plaguing their more
+    advanced XMG model. The fixes resulted in the XMG entering into the Northern Guard
+    and UMFA's service.
+
+       Danghen's hot headedness has been tempered by his cycles in hiding. The brutal
+    honesty of the arena and cycles of service in KADA have altered his perception of what
+    personal honor. One thing Danghen realizes more than ever is that he would not have
+    survived without his sister's help. Not only do the pair share the bond of twins, but the
+    Jarak siblings have forged a bond only found by fighting side by side against overwhelming
+    odds.
+
+       After his amnesty, Danghen took one more life-altering turn. His former lover, Dafnae
+    Cornice, a duelist from 39th Northern Guard Heavy Gear Regiment, left the service
+    and joined Danghen in Khayr ad-Din in TN1940, and after cycles of indecision, Danghen
+    proposed to Dafnae. The couple married in TN1945 in a simple ceremony attended by a
+    few friends from KADA and former friends from the twins' days in the Northern Guard.
+
+    Talents
+
+    Hunter Specialization: Danghen is adept at piloting all Hunters, J�gers,
+    Warriors, and their Variants. Add a +1 modifier to all Dueling and Defense rolls that
+    Danghen makes while in these vehicles.
+
+    MAC Specialization: Danghen is an expert with all forms of autocannons. Add a
+    +1 modifier to all attacks with Autocannons.
+
+    Hard to Kill: Danghen has been known to evade the worst situations with an uncanny
+    sense of survival. Danghen may re-roll his defense roll once per turn. Even if the result is
+    worse than her initial roll, Danghen is stuck with the second roll.
+
+    Twin Affinity: As long as his sister is active on the board, Danghen can automatically
+    perform combo moves with Maena without having to roll to initiate.
+
+    Hiring Restrictions
+
+    Danghen may not be hired if the team is associated with Paxton or Territorial Arms.
+    If the hiring threshold is reached, then Danghen is hirable.
+
+10
+
+
+Team Name                                                           Player Name
+
+Duelist Name: Danghen Jarak                                         Gear Model: Hunter XMG
+
+Class: Hired Guns                                    Gunnery 4           Movement                                               Armor 16 /64     Action
+                                                     Piloting 4
+Title:                                               Dueling 4      Walker 4 / 7                                                         Damage    2
+                                                     Rally 2        Ground 6 / 13
+Duelist Level: 4                                                                                                                S S LL HH CC       Size
+
+                                                                    Maneuver                                          +2        Class Trooper      6
+
+Base Pay:                                       Salary Cap:1,004K           TopCOST F l aw s P e r k s Def Mods     WG          Detect 4         Market
+                                                                           Cbt                                      +1 +1
+Duelist Rep:                                         Unspent:              Stop                                                 Sensors    +1    218K
+                                                                                                                     Maneuver
+Talents [page 30-32]                                                                                                            Fire Con. +1     Rarity
+                                                                                                                    -1 -2
+   Hunter Specialization                                                                                                                         B.L.E.
+
+Level 4 Level 3 Level 2 Level 1                                                                                  Arms, Emergency Medical
+
+                                 MAC Specialization
+
+                                                                                                                    Gear Weapons & Components Total
+
+                                 Hard to Kill                                                                    218K +         296K           = 524K
+
+                                                                    Slots Available
+
+                                                                                                                 #       Component/Effect        Cost/NA
+
+                                 Twin Affinity                                                                   1 Advanced Actuators              95K
+                                                                                                                 2 Reloads (LGL)                   15K
+                                                                                                                                                   4K
+Standard Combos [Page 67]                                                      Type 1                            3 Chain Sword                     16K
+                                                                                                                 4 Ram Plate
+TH 3 - Jabbing Punch, Kick, Disrup-
+                                                                                                                 5
+tive Fire, Jump
+                                                                                                                 6                                         � Copyright 2011 Dream Pod 9, Inc. Permission granted to photocopy for personal use.
+
+TH 4 - Parry, Grapple                                                                                            7
+
+TH 5 - Eject                                                                                                     8
+
+TH 6 - Suppresive Fire                                                         Type 4 Type 3 Type 2              1
+                                                                                                                 2
+Combo Moves [page 68-76]
+
+                          Combo Family
+
+Level 4 Level 3 Level 2 Level 1  Pugilist Form                                                                   1 MRP / 36                      89K
+
+                                 Offensive Movement                                                              2 MAC                           26K
+                                 Pugilist Form
+                                                                                                                 1
+
+                                 Offensive Movement                                                              2
+
+                                 Pugilist Form                                 Manipulator                       Class Arc Component             Cost
+                                 Offensive Movement
+                                                                                                                   2 F LGL                       51K
+                                                                                                                   2F
+   Pugilist Form
+   Offensive Movement
+
+Weapons
+
+                                 Name  Arc Acc       Range     Dam                                                  Notes                 RoF Slot Rarity
+
+MAC                                            F 0 18 / 72 /  x10                                                                         1 2C
+                                                                                                                                          2 3U
+LGL                                            F -1 6 / 24 /  x15 IF, AE 2                                                                0 3 C
+                                                                                                                                          01 C
+MRP / 36 F -1 12 / 48 /  x18 IF
+
+Chain Sword F 0                                      Melee       x9 Melee, Overkill
+
+Rep 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+
+HIRED GUNSYang Jownz
+                                                                                                                                                                                     Skills
+                                                                                                                                                                                              Yang Jownz was born into the       Gunnery 4
+                                                                                                                                                                                           absolute squalor that is Loyang
+                                                                                                                                                                                           in the Mekong Dominion. His life      Piloting   4
+                                                                                                                                                                                           would have been just like any other
+                                                                                                                                                                                           street urchin trying to survive       Dueling    4
+                                                                                                                                                                                           in the toxic environment except
+                                                                                                                                                                                           for a chance encounter with           Rally      3
+                                                                                                                                                                                           Commandant Aristride Lazarus,
+                                                                                                                                                                                           Commandant of the MILICIA's           Age       46
+                                                                                                                                                                                           Special Intervention Unit, an elite          Cycles
+                                                                                                                                                                                           force of military operatives. Yang's
+                                                                                                                                                                                           attempted pick pocket failed to       Hiring Rate 50K
+                                                                                                                                                                                           impress the Commandant, but the
+                                                                                                                                                                                           look of determination in the young    Threshold  4
+                                                                                                                                                                                           boy drew the hardened commander
+                                                                                                                                                                                           Yang's future. Taking the boy under       Affiliation
+                                                                                                                                                                                           able student.                         Territorial Arms
+
+                                                                                                                                                                                                                                 into taking an interest in
+                                                                                                                                                                                                                                 his wing. Yang proved an
+
+                                                                                                                                                                                              Commandant Lazarus had Jownz placed with the 19th Heavy
+                                                                                                                                                                                           Gear Regiment stationed out of the Mekong Dominion, and the
+                                                                                                                                                                                           young man proved to be a superb pilot and leader. Within a few
+                                                                                                                                                                                           cycles, Yang had risen to the position of the regiment's duelist.
+                                                                                                                                                                                           The cycles leading up to the Interpolar War were difficult for
+                                                                                                                                                                                           the young man and when his friends in the SIU abandoned the
+                                                                                                                                                                                           Southern military and escaped into the Badlands. Torn between
+                                                                                                                                                                                           his loyalty to his mentor and the close friends he had developed,
+                                                                                                                                                                                           Yang chose to follow his own beliefs and followed his friends into
+                                                                                                                                                                                           the Badlands. The journey led him to Khayr ad-Din, where he
+                                                                                                                                                                                           joined up with KADA to protect his new home.
+
+                                                                                                                                                                                              KADA proved to be a good fit for the pensive young soldier.
+                                                                                                                                                                                           Jownz had never looked for glory in the military, but protecting
+                                                                                                                                                                                           the people and his comrades aided his sense of purpose. After
+                                                                                                                                                                                           the cycles of serving in KADA, Yang shifted into reserve status.
+                                                                                                                                                                                           Funding issues kept him and others from serving full time.
+                                                                                                                                                                                           Bothered by the lack of funding and worrying for the safety of
+                                                                                                                                                                                           his adopted home, Yang chose to reluctantly participate in the
+                                                                                                                                                                                           Arena fights in order generate money for KADA's operations. So
+                                                                                                                                                                                           far his duels have been complete sell outs and wildly popular on
+                                                                                                                                                                                           the Hermes 72 networks. The funds Yang has earned have given
+                                                                                                                                                                                           KADA a necessary boost, but Yang finds himself less and less on
+                                                                                                                                                                                           the field and more in the arena.
+
+                                                                                                                                                                                           Talents
+
+                                                                                                                                                                                           Eye of the Storm: Once per turn, Yang can take a stun
+                                                                                                                                                                                           counter off of a team mate.
+
+                                                                                                                                                                                           LAC Specialization: Yang is an expert with all forms of
+                                                                                                                                                                                           autocannons. Add a +1 modifier to all attacks with Autocannons.
+
+                                                                                                                                                                                           Hard to Kill: Yang has been known to evade the worst
+                                                                                                                                                                                           situations with an uncanny sense of survival. Yang may re-roll his
+                                                                                                                                                                                           defense roll once per turn. Even if the result is worse than his
+                                                                                                                                                                                           initial roll, Yang is stuck with the second roll.
+
+                                                                                                                                                                                           Melee Expert: Yang may re-roll his melee attack or combo
+                                                                                                                                                                                           rolls once per turn. If he re-rolls, she must take the second
+                                                                                                                                                                                           result even if the roll is worse.
+
+                                                                                                                                                                                           Hiring Restrictions
+
+                                                                                                                                                                                              Yang will not work for any team with Northern ties, Mandeers
+                                                                                                                                                                                           affiliation, or Paxton. He will also not work for anybody with
+                                                                                                                                                                                           criminal ties.
+
+12
+
+
+Team Name                                                             Player Name
+
+Duelist Name: Yang Jownz                                              Gear Model: Black Mamba
+Class: Hired Guns
+                                                     Gunnery 4            Movement                                Armor 19 /95                 Action
+Title:                                               Piloting 4
+                                                     Dueling 4        Walker 5 / 9                                         Damage                2
+Duelist Level: 4                                     Rally 3          Ground 7 / 14
+                                                                                                                  SSLH C                         Size
+Base Pay:                                      Salary Cap: 988K       COST F l aw s P e r k s Def ModsManeuver +1 Class Heavy
+                                                                                                                                                 6
+Duelist Rep:                                         Unspent:                           WG                        Detect 3
+                                                                              Top +1 +1                           Sensors +1                   Market
+Talents [page 30-32]                                                                                              Fire Con. +1
+                                                                             Cbt Maneuver                                                       266K
+   Eye of the Storm
+                                                                             Stop -1 -2                                                        Rarity
+
+                                                                                                                                                Rare
+
+Level 4 Level 3 Level 2 Level 1                                                                         Arms, Autopilot, Armor Refit,
+                                                                                                        Advanced Armor Plating, Field Armor 2
+
+                                 LAC Specialization
+
+                                                                                                           Gear Weapons & Components Total
+
+                                 Hard to Kill                                                           266K +           232K     = 498K
+
+                                                                      Slots Available
+
+                                                                                                        #       Component/Effect               Cost/NA
+
+   Melee Expert                                                       Type 1                            1 Armor Refit                            22K    � Copyright 2011 Dream Pod 9, Inc. Permission granted to photocopy for personal use.
+                                                                                                        2 Advanced Armor Plating                 25K
+Standard Combos [Page 67]                                                                               3 Vibro Rapier                           4K
+TH 3 - Jabbing Punch, Kick, Disrup-                                                                     4 Reloads (LAC)                          10K
+tive Fire, Jump                                                                                         5 Hand Grenades (3)                      7K
+TH 4 - Parry, Grapple                                                                                                                            7K
+TH 5 - Eject                                                                                            6 Hand Grenades (3)
+TH 6 - Suppresive Fire                                                                                                                           8K
+Combo Moves [page 68-76]                                                                                7                                        89K
+
+                          Combo Family                                                                  8                                        Cost
+
+   Sword Form                                                         Type 4 Type 3 Type 2              1                                        20K
+   Ranged Offense                                                                                       2                                        45K
+   Sword Form
+   Ranged OffenseLevel 4 Level 3 Level 2 Level 1                                                        1 Field Armor 2
+   Sword Form                                                                                           2 MRP / 36
+   Ranged Offense
+   Sword Form                                                                                           1
+   Ranged Offense                                                                                       2
+
+Weapons                                                               Manipulator                       Class Arc Component
+
+                                                                                                          2 F LAC
+                                                                                                          2 F Buckler
+
+                                 Name  Arc Acc       Range       Dam                                       Notes               RoF Slot Rarity
+
+LAC                                            F 0 12 / 48 /  x8                                                               2 2C
+MRP / 36                                       F -1 12 / 48 /  x18 IF                                                          0 3 C
+
+Vibro Rapier F +1                                    Melee       x6 Melee, Armor Piercing                                      01 R
+
+Buckler                                        F -1 Melee Size+1 Melee, Special                                                01 C
+
+HG (6)                                         F -1 Thrown x15 Thrown, AE 2                                                    0 1 C
+
+Rep 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+
+
+Weapons                                         Weapon Name              Code                   Market Cost Rarity Slot Acc Range Damage RoF Notes
+
+                   CANNONS & RECOILESS WEAPONS  Light Machine Gun        LMG                    13K                   C 1 0 6 / 24 / - x3       4 AI, M
+
+                                                Heavy Machine Gun        HMG                    14K                   C 1 0 6 / 24 / - x4       3 AI, M
+
+                                                Frag Cannon              FGC                    50K                   C 2 +1 6 / 24 / - x7      2 AI, M
+
+                                                Very Light Rifle         VLR                    8K                    C 1 0 12 / 48 /  x6       0
+
+                                                Light Rifle              LRF                    15K                   U 2 0 18 / 72 /  x8       0
+
+                                                Medium Rifle             MRF                    28K                   U  2 0 24 / 96 /  x10     0
+
+                                                Heavy Rifle              HRF                    35K                   R  3 0 24 / 96 /  x12     0
+
+                                                Deployable Pack Gun      DPG                    9K                    C 1 -1 12 / 48 /  x8      2 M, Disposable
+
+                                                Light Anti Air Cannon    LAAC                   25K                   R 2 (2) 0 12 / 48 /  x8   6 AA
+
+                                                Medium Anti Air Cannon MAAC                     31K                   R 2 (2) 0 18 / 72 /  x10  4 AA
+
+                                                Heavy Anti Air Cannon    HAAC                   40K          BL 3 (3) 0 18 / 72 /  x12          3 AA
+
+                                                Very Light Autocannon    VLAC                   14K                   C 1 0 12 / 48 /  x6       2
+
+                                                Light Autocannon         LAC                    20K                   C 2 0 12 / 48 /  x8       2
+
+                                                Medium Autocannon        MAC                    26K                   C  2 0 18 / 72 /  x10     1
+
+                                                Heavy Autocannon         HAC                    34K                   C  3 0 18 / 72 /  x12     1
+
+                                                Very Heavy Autocannon VHAC                      49K                   R  4 0 18 / 72 /  x15     1
+
+                                                Very Light Field Gun     VLFG                   92K                   R  4 -1 30 / 120 /  x20   0 IF
+
+                                                Light Field Gun          LFG                    153K                  R  5 0 30 / 120 /  x22    0 IF, AE1
+
+                                                Heavy Field Gun          HFG                    324K (3K/Shot) BL 6 0 48 / 192 /  x28           0 IF, AE1, EA
+
+                                                Very Heavy Field Gun     VHFG                   523K (4K/Shot) BL 7 0 60 / 240 /  x33           0 IF, AE2, EA
+
+                                                Snub Cannon              SC                108K (3K/Shot)** R 3,4 -1 6 / 24 /  x28              0 EA
+
+                                                Harpoon Gun              HPG                    25K                   R 3 0 6 / 24 / - x9       0 M, OS, GR, CG
+
+                                                Light Panzerfaust*       LPZF                   9K                    C  2 -1 6 / 24 / - x10    0 M, One Shot
+
+                                                Medium Panzerfaust*      MPZF                   18K                   C  2 -1 6 / 24 / - x15    0 M, One Shot
+
+                                                Heavy Panzerfaust*       HPZF                   33K                   C  2 -1 12 / 48 / - x20   0 M, One Shot
+
+                                                Rapid Fire Bazooka       RFB                    43K                   U  2 0 6 / 24 /  x14      2
+
+                                                Light Bazooka            LBZK                   39K                   U  2 0 12 / 48 /  x15     0
+
+                                                Medium Bazooka           MBZK                   68K                   R  3 0 12 / 48 /  x20     0
+
+                                                Heavy Bazooka            HBZK                   106K                  R  4 0 12 / 48 /  x25     0
+
+                                                *Panzerfaust Racks have 3 Panzerfausts for both Slot and Market Cost
+
+                                                **3 shots included in Slot Cost. Each additional Slot increases capacity by 3 more shots.
+
+                                                Weapon Name              Code                   Market Cost Rarity Slot Acc Range Damage RoF Notes
+
+    ROCKETS & MISSILES                          Very Light Rocket Pod    VLRP 8,32,128 22K,26K,36K C 1,2,2 -1 6 / 24 /  x8 3,4,6 IF
+
+                                                Light Rocket Pod         LRP 16,24,32 30K,35K,40K,46K C 1,2,3 -1 6 / 24 /  x12 2,3,4 IF
+
+                                                Medium Rocket Pod        MRP 9,18,36 66K,81K,89K C 1,2,3 -1 12 / 48 /  x18 1,3,4 IF
+
+                                                Heavy Rocket Pod         HRP 18,48              102K,112K             U 3,4 -1 18 / 72 /  x20 3,4 IF
+
+                                                Incendiary Rocket Pod    IRP 10,20,30 46K,53K,61K R 1,2,3 -1 6 / 24 /  x13 1,2,3 IF, SB
+
+                                                Heavy Incendiary Rocket Pod HIRP 24,48          91K,108K     BL 3,4 -1 18 / 72 /  x16 3,4 IF, SB
+
+                                                Anti-Gear Missile        AGM                    32K (1K/Shot) R 2* +1 18 / 72 /  x15            0 IF, G, EA
+
+                                                Anti-Tank Missile        ATM                    109K (3K/Shot) BL 2,4** +1 18 / 72 /  x25       0 IF, G, EA
+
+                                                Heavy Anti-Tank Missile  HATM                   171K (4K/Shot) BL 6 +1 30 / 120 /  x30          0 IF, G, EA
+
+                                                *AGMs have a maximum capacity of 3 but may have up to 9 shots added (for a total of 12) for a cost of 1 slot per two shots.
+
+                                                **Represents single-shot and three-shot mounts
+
+                                                Weapon Name              Code                   Market Cost  Rarity Slot Acc Range Damage RoF Notes
+                                                                                                    10K
+    SUPPORT WEAPONS                             Light Flamer             LFL                        32K               U 3 +1 3 / 12 / - x5      0 IF, SB, M
+                                                                                                    61K
+                                                Medium Flamer            MFL                        59K               U 4 +1 4 / 16 / - x7      1 AE1, IF, SB, M
+                                                                                                   123K
+                                                Heavy Flamer             HFL                        45K               R 4 +1 6 / 24 / - x9      2 AE2, IF, SB, M
+                                                                                                    82K
+                                                Light Guided Mortar      LGM                       131K               R  3 -1 18 / 72 /  x15    0 IF, MR, AE1
+                                                                                                    51K
+                                                Heavy Guided Mortar      HGM                        80K      BL 4 -1 30 / 120 /  x20            0 IF, MR, AE2
+
+                                                Light Field Mortar       LFM                                          U  3 -1 24 / 96 /  x15    0 IF, MR, AE3
+
+                                                Medium Field Mortar      MFM                                          R  4 -1 30 / 120 /  x20   0 IF, MR, AE3
+
+                                                Heavy Field Mortar       HFM                                          R  5 -1 36 / 144 /  x25   0 IF, MR, AE4
+
+                                                Light Grenade Launcher   LGL                                          U  3 -1 6 / 24 /  x15     2 IF, AE2
+
+                                                Heavy Grenade Launcher HGL                                            R  4 -1 12 / 48 /  x20    1 IF, AE2
+
+    GRENADES                                    Weapon Name              Code                   Market Cost Rarity Slot Acc Damage         Notes
+                                                                                                                                           Thrown, AE2
+                                                Hand Grenade             HG                     7K                    C 1* -1 x15          Thrown, AE2
+                                                                                                                                           Thrown, AE1, Haywire
+                                                Heavy Hand Grenade       HHG                    10K                   U 1** -1 x25         Thrown, AE2, Sustained Burn
+
+                                                Haywire Grenade          HWG                    9K                    R 1* -1 x10
+
+                                                Incendiary Grenade       IG                     12K                   U 1** -1 x12
+
+14                                              *Each slot represents 3 grenades carried.  **Each slot represents 2 grenades carried
+
+
+Weapon Name            Code                    Market Cost        Rarity Slot Acc Range Damage RoF Notes                                 weapons
+                                                   43K                                                                                   Advanced Weapons
+Light Particle Accelerator LPA                    128K            BL 4 (4) +1 12 / 48 /  x10                   0 MB1, H, ES
+                                                   72K
+Heavy Particle Accelerator HPA                    371K            BL 6 (4) +1 18 / 72 /  x15                   0 MB1, H, ES
+                                                   52K
+Light Railgun          LRG                         76K            BL 5 (4) 0 30 / 120 /  x14                   2 ES
+                                                   79K
+Heavy Railgun          HRG                        104K            BL 6 (4) 0 60 / 240 /  x35                   0 ES
+                                                  107K
+Sniper Laser Cannon    SLC                        151K            BL 3 (3) +1 30 / 120 /  x12                  0 MB1, ES
+
+Heavy Gatling Laser Cannon HGLC                                   BL 3 (3) +1 12 / 48 /  x16                   1 MB3, ES
+
+Light Laser Cannon     LLC                                        BL 5 (4) +1 30 / 120 /  x16                  0 MB2, ES
+
+Heavy Laser Cannon     HLC                                        BL 6 (5) +1 30 / 120 /  x20                  0 MB3, ES
+
+Light Pulse Laser Cannon LPLC                                     BL 5 (4) +1 18 / 72 /  x20                   0 MB3, ES
+
+Heavy Pulse Laser Cannon HPLC                                     BL 6 (5) +1 18 / 72 /  x24                   0 MB4, ES
+
+Weapon Name            Code                    Market Cost        Rarity    Slot Acc  Damage  Notes
+                                                    3K              C        10          x8   Melee
+Vibro Blade            VB                           4K              R        1 +1        x6   Melee, Armor Piercing
+                                                    4K              U        10          x9   Melee
+Vibro Rapier           VR                           6K              R        2 +1       x12   Melee, Armor Crushing
+                                                   10K              R        40         x15   Melee
+Vibro Sword            VS                           2K              C      1 (M) -1      x9   Melee, Armor Crushing
+                                                    8K              C        3 -1       x13   Melee, Armor Crushing
+Vibro Katana           VK                           5K              C        2 -1       x12   Melee, Armor Crushing, Reach
+                                                    8K              U        1 +1        x7   Melee, Armor Crushing
+Heavy Vibro Sword      HVS                          4K              C        10          x9   Melee, Overkill
+                                                    7K              U      1 (M) 0      x11   Melee, Overkill
+Mace                   MA                          15K              C        20         x14   Melee, Overkill
+                                                    4K              U        1 +1        x7   Melee
+Hammer                 HA                           9K             BL     1,2 (M) +1     x7   Melee, Reach, Haywire, ES, Grapple
+                                                    8K              R        3 -1       x14   Melee, Reach
+Staff                  ST                           1K              C        10               Melee                                      Melee Weapons
+                                                    4K              U        10       Size+1  Melee
+Mauler Fist            MF                           9K              R        2 -1       x10   Melee
+                                                    5K              U        2 -1       x15   Melee, Armor Crushing
+Chain Sword            CS                          45K              C        1 -1       x12   Melee, Special*
+                                                  100K              C      2 (M) -2           Melee, Special*
+Buzz Saw               BS                           5K              U        3 -1     Size+1  Melee, Reach, One Shot
+                                                    6K             BL        3 -1     Size+3  Melee, Reach, One Shot, Haywire
+Heavy Chain Saw        HCS
+                                                                                        x13
+Vibro Claw             VC                                                               x13
+
+Haywire Whip           HWP
+
+Vibro Halberd          VH
+
+Chassis Reinforcement  CR
+
+Spike Gun              SKG
+
+Heavy Spike Gun        HSKG
+
+Vibro Axe              VA
+
+Buckler                BUCK
+
+Shield                 SHLD
+
+Lance                  LA
+
+Haywire Lance          HLA
+
+*Adds a Sturdy Box to the Gear's damage track
+
+Component Name         Cost Rarity Slot Notes                     Component Name      Cost Rarity Slot Notes
+
+Advanced Controls 100K BL 5 Add 1 Extra Action                    Acrobatic Handling 90K BL 3 +1 to Melee Attack & Defense
+
+Advanced Armor Plating 25K C 3 Add 1 Sturdy Box                   Improved Engine     22K U 2 Add +2 to all Movement Speeds
+
+Reinforced Cockpit 35K U 2 Add Reinforced Cockpit                 Enclosed Cockpit    25K C 2 Remove Exposed Cockpit
+
+Advanced Neural Net 92K BL 2 Add Advanced Neural Net              Sensor Modernization 33K U 2 Remove Defective Active Sensors
+
+Rugged Movement 28K R 4 Add Rugged Movement                       Improved Off Road 42K R 3 Add Improved Off Road                        Components & Enhancements
+
+Backup Comms           24K U 2 Add Backup Comm                    Backup Sensors      32K U 2 Add Backup Sensors
+
+Shielded Aux           19K R 2 Remove Exposed Auxiliary           Modernized Fire Control 28K U 2 Remove Defective Fire Control
+
+Ram Plate              16K C 2 Add Ram Plate to Front Arc         EMP Shielding       14K U 1 Remove Vulnerable to Haywire
+
+Emergency Medical 42K R 3 Add Emergency Medical                   Sensor Boom         69K BL 2 Add Sensor Boom
+
+Improved Rear Defense 50K R 2 Add Improved Rear Defense           Armor Refit         22K U 1 Remove Weak Rear Facing
+
+Oil Slick              15K U 1 Add Oil Slick (3) Perk             Smoke Grenades      10K C 1 Add Smoke (3) Perk
+
+Sniper                 35K R 1 Add Sniper Trait to a Weapon       Pistol Grip         15K U - Add Pistol Perk to an Autocannon
+
+Component Name         Market Cost             Rarity Slot Notes
+Advanced Actuators
+Advanced Fire Control           95K            BL 3 Add +1 to Maneuverability (Max +2)
+Advanced Sensors
+Field Armor I                   88K            BL 2 Add +1 to Fire Control (Max +1)
+Field Armor II
+Field Armor III                 40K            R 2 Add +1 to Sensors (Max +2 Total) and Detect
+Stabilizer
+Shielded Weapons                5K             C 1 Add +1 to Armor, Does Not Stack with Field Armor II or III
+Target Designator
+Extra Magazines                 8K             C 2 Add +2 to Armor, Does Not Stack with Field Armor I or III
+
+                                12K            C 3 Add +3 to Armor, Does Not Stack with Field Armor I or II
+
+                                30K            U 3 Add Stabilizer Perk to a weapon
+
+                       9K/Weapon               C 1 Reroll any defense rolls pertaining to weapon destruction. Second result must stand.
+
+                                58K            R 1 Add the Target Designator (2) Perk
+
+                       5K x Slot Rating of Weapon C 1 Manipulator Held Weapons Only. Allows Reloads.                                                                15
+
+
+reference flow chart      Combat Lock                                                                             Indirect FIRE                                                     Thrown weapons
+                                                                                              A unit that achieves Active Lock receives a free action that allows it   To use a thrown weapon at an opposing unit, your attacking unit
+                                                                                              to use Indirect Fire.                                                    must first achieve Combat Lock or Active Lock. Only weapons
+                                                                                              Any unit may also use Indirect Fire if it receives target coordinates    with the Thrown Weapon trait [T] may be thrown.
+                                                                                              from a Forward Observation from another unit.
+                            Target concealed                       Target in open             Only weapons with the Indirect Fire trait [IF] may be fired indirectly.
+                      Determine cover value.               Combat Lock achieved.
+                                                                                                                                                                                  Roll against Threshold of 4 [5+]
+                      Detect rating of attacker exceeds                Attack!                                                                                         Apply the movement modifiers to attacker.
+                      cover value of target?
+
+                                    No                                   Yes                                Roll against Threshold of 4 [5+]                           Miss                             Hit
+                                                           Combat Lock achieved.              Apply the movement modifiers to attacker.
+                      Distance in inches from the                                             Target Designated Forward Observation gives a +1 to attacks with                                          Proceed to Damage
+                      attacker to target equal or less                 Attack!                weapons having the Guided trait [G].
+                      than the size rating of the target?
+                                                                                                           Miss                                Hit                                         Attack Deviation
+                      No                                   Yes                                                                   Defender rolls against                The center of the attack deviates [1D6+the Margin of Failure
+                                                                                                    Attack Deviation             unmodified attack                     of the miss]�2 in a random direction determined in 60�
+                                                                                              The attack deviates 1D6+the                                              increments around the intended target.
+                                                                                              Margin of Failure of the miss in
+                                                           Combat Lock achieved.              random direction determined
+                                                                                              in 60� increments around the
+                                                           Attack!                            intended target.                                                                               Area of Effect
+                                                                                                                                                                       Additional units under the blast radius must roll against the
+                                                                                                                                                                       unmodified result of the previous threshold roll.
+
+                         CHOOSE ANOTHER TARGET                  Active Lock                                                                                                       Miss                              Hit
+                      Repeat the steps for Combat Lock     Spend an action to attempt                                                                                  Unless your unit has additional  Proceed to Damage
+                      for the next target.                 Active Lock.                                                                                                actions, it may only complete
+                                                                                                                                                                       its movement before its
+                                                                                                                        Area of Effect                                 activation is concluded.
+                                                                                              Does the attack possess the Area of Effect trait [AE]?
+
+                                                           Roll Rally + Sensor bonus against  No                                             Yes
+                                                           cover rating of the target.
+                                                                                              Defender rolls against
+
+                                                                                              unmodified attack
+
+                                  Failure                             Success                                            Blast Radius
+                          Activation concluded             Gain a free action that can be     Additional units under the blast radius [Check the weapon for the
+                      Unless your unit has additional      used to do one of the following:   AE radius rating in inches] must roll against the unmodified result of
+                      actions, it may only complete its    � Forward Observe the target       the previous threshold roll.
+                      movement before its activation is    � Indirectly Fire at the target
+                      concluded.                           � Attack with a thrown weapon
+
+                                                                                                           miss                                Hit
+                                                                                              Unless your unit has additional    Defender rolls against
+                                                                                              actions, it may only complete its  unmodifed attack
+                                                                                              movement before its activation
+                                                                                              is concluded.
+
+                                             Direct fire                                              Melee Attack                                                     Combo Moves
+                      To fire directly at an opposing unit, your attacking unit must first    Target must be within Unit's Melee Range.
+                      achieve Combat Lock                                                     (Dueling Skill + 1 Inch + Any Reach)
+
+                                             Determine Modifiers                                                      Does weapon have the                              Duelist spends an action and declares the number of
+                      � Cover modifiers                                                                                    Melee Trait?                                Combos they are going to attempt to Chain, chooses a
+                      � Range modifiers
+                      � Weapon accuracy Modifiers                                                                     Yes             No                                  Combo from their list and declares their choice.
+                                                                                                                 No penalty      -1 penalty
+                                                      attack                                                                                                            Duelist rolls their Dueling Skill against the Combo's
+                      The attacker applies modifiers to their roll                                                   Determine Modifiers                                Threshold. Applying modifiers from the following:
+                      The defender applies the modifiers to their roll                                               � Maneuver Score                                   � Gear's Maneuver Score
+                      Did the attacker roll exceed the defender roll?                                                � Speed Band                                       � Duelist Talens
+                                                                                                                     � Weapon Accuracy                                  � Combo Effects with Carry Over (Does not apply
+                                                                                                                     � Size
+                                                                                                                                                                           to the first combo)
+                                                                                                                 Roll Opposed Piloting Skill
+                                     No                                   Yes                                                                                                Threshold Met                 Threshold not met
+                      Unless your unit has additional      Proceed to Damage.                                                                                          Duelist generates free Action    Combo Chain ends
+                      actions, it may only complete its
+                      movement before its activation                                                                                                                   Duelist performs the Attack appling benefits of
+                      is concluded.                                                                                                                                    Combo and starts the next Combo in the chain.
+
+                                                                                              Margin of Success                  MoF of 0 or less
+                                                                                              Proceed to Damage                     Attack Failed
+
+16
+
+
+                     TWO PLAYER STARTER KIT
+
+                                                                                   Heavy Gear Arena is a fast paced, highly customizable
+                                                                                   tactical battle game set in the award winning Heavy
+                                                                                   Gear setting. For centuries, Terra Nova's best pilots
+                                                                                   have taken their Gears, advanced robotic fighting
+                                                                                   machines, and pitted them against each other in
+                                                                                   the world of sports dueling. Only the best stay in
+                                                                                   the games and earn their legendary reputations.
+                                                                                   Of course, reputations only get you so far. Winning
+                                                                                   equals' money for upgrading your team and its
+                                                                                   equipment, the support of your adoring fans brings
+                                                                                   fame and more importantly the corporate sponsors,
+                                                                                   or just the thrills, pilots come from all over to find the
+                                                                                   thing they're desperate for in Khayr ad-Din.
+
+                                                                                                 s Full-content small-format rulebook
+                                                                                                 s 4x "Hired Gun" duelist miniatures
+                                                                                                 s Tape measure
+                                                                                                 s 4x six-sided dice
+
+$65.00 [CAD]
+DP9-9210
+
+Download our FREE, quarterly e-magazine, Gear       Join us on facebook to meet other players, find
+Up, hosted at www.DriveThruRPG.com, for loads       your local POD SQUAD and get the latest on
+of articles, an exclusive Heavy Gear comic, new     new releases, conventions, and events.
+field testing rules, 2nd Edition RPG support, info
+on new and upcoming releases and a complete
+product listing.
+
+While you're there, check out over 200 Dream
+Pod 9 e-books for sale, including the full color
+HEAVY GEAR BLITZ! LOCKED & LOADED
+rulebook.
+
+                                                                                                                                               17
+
+
+                                   Art & Designs copyright 2011 DREAM POD
+                                   9, INC.DREAM POD 9, HEAVY GEAR BLITZ!
+                                   and other names, specific game terms, and
+                                   logos are copyright 2011, DREAM POD 9,
+                                   INC. All rights reserved. No part of this book
+                                   may be reproduced without written
+                                   permission from the publisher, except for
+                                   datacards and gaming resource sheets for
+                                   game play and short excerpts for review
+                                   purposes. Any similarities to actual
+                                   characters, situations, institutions,
+                                   corporations, etc. (without satirical intent)
+                                are strictly coincidental.
+
+                                Writers:
+                                Jason Dickerson
+                                Saleem Rasul Abdul Aziz
+
+                                Copy Editing:
+                                Dimitri Achminov
+
+                                Layout Artist:
+                                James Paquette
+                                Daniel Hinds-Bond
+
+                                Cover Artwork:
+                                Mariko Shimamoto
+                                Greg Perkins
+
+                                Interior Artwork:
+                                Avelardo Paredes
+                                Mariko Shimamoto
+                                Greg Perkins
+
+Produced and Published by
+Dream Pod 9
+5000 Iberville, Suite 328
+Montr�al, Qu�bec, H2H 2S6
+CANADA
+DP9-HGAQSR

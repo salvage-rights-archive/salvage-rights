@@ -1,0 +1,515 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Mekton/Mekton%20Zeta/Mekton%20Zeta%20Mekton%20Alpha.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_mekton_zeta_mekton_zeta_mekton_alpha_pdf_20261218.pdf
+TITLE: Mekton Zeta Mekton Alpha.pdf
+
+Mekton Alpha
+
+           A Free Introduction to Mekton Zeta
+
+By Christian Conkle  Trial by Fire
+
+                     Lt. Donchoi Yuh gripped the controls of his Rapier and
+                     swung it around so fast its servos groaned in
+                     complaint. He opened fire at his pursuer. It was the
+                     Vermilion Ace! The Vermilion Ace had claimed the
+                     lives of several of Donchoi's friends. His giant red
+                     Gorgon-class mecha was the scourge of the entire
+                     Earth Defense Force, and now he was after Donchoi!
+                     His autocannon sprayed hundreds of rounds at the
+                     giant robot bearing down on him. Amazingly, the
+                     Gorgon nimbly dodged the fire and kept coming!
+
+                     Donchoi cursed and pushed the Rapier into a collision
+                     course. The Vermilion Ace veered upwards, and
+                     Donchoi's rapier followed. Suddenly, the Vermilion
+                     Ace's Gorgon spun about, kicking Donchoi's Rapier in
+                     the "head", sending its sensors spinning. The Rapier
+                     fell away for a moment as the Vermilion Ace swooped
+                     around for another attack.
+
+                     Donchoi managed to regain control of his spinning
+                     humanoid giant just in time to see the Vermilion Ace
+                     bearing down on him with guns blazing. Donchoi
+                     quickly shifted the Rapier into a zig-zag evasive
+                     maneuver, but it was too late. He could hear several
+                     rounds ping-pang off the Rapier's torso armor, then
+                     came the dreaded "TUNK! TUNK! TUNK!" of dreaded
+                     armor breaches, followed by a shower of sparks inside
+                     the cockpit and a violent cacophony of noise as
+                     internal damage control sensors wailed and readouts
+                     flashed red. Donchoi had lost some lateral maneuver
+                     verniers in the attack, but worst of all, his Autocannon
+                     was now useless!
+
+                     "I've had enough of this!" Donchoi exclaimed as he
+                     pushed his controls forward full blast. The thrusters on
+                     the Rapier's back roared to life and he rammed into
+                     the Vermilion Ace. The Rapier's arm servos grabbed
+                     the red Gorgon's gun by the barrel and wrested it
+                     away. With another roar from the main thrusters,
+                     Donchoi screamed in fury as he swung the gun around
+                     like a club onto the Gorgon's "head". The impact caved
+                     in the Gorgon's sensors and sparks flew from the
+                     delicate servo-mechanisms underneath. Then, still
+                     enraged, Donchoi used both of the Rapier's arms to
+                     grab the Gorgon by it's breast-plate and swing it
+                     around. The breast-plate ripped off and the Gorgon
+                     flew away, revealing the exposed cockpit underneath.
+                     To Donchoi's shock and horror, the pilot of the
+                     Gorgon, the Vermilion Ace, was his lover, Lt. Mariko
+                     Lim, thought killed at the Battle of Mars months ago!
+
+
+M e k t o n A l p h a A Free Introduction to Mekton Zeta
+                                                                                                                          By Christian Conkle
+
+What is Mekton Alpha?                                      instead. The stories, plots, and characters rival or
+                                                           surpass many Hollywood live-action films, without the
+Mekton Alpha is a free introductory set of rules to the    crippling budget.
+popular Mekton Zeta Role-Playing Game.
+                                                           Dice: Two kinds of dice are used in Mekton, the six-
+These rules will give you a taste of the actual game,
+but just a taste. One can run a fun mini-RPG session       sided die and the ten-sided die. Use of these dice are
+with nothing but these rules, but the full Mekton Zeta     abbreviated as either d6 or d10. If a number precedes
+rules provide 1000 times more detail, more                 the d, roll that many dice and total the results. For
+explanation, and more fun.                                 example, 3d6 means roll 3 six-sided dice and total
+                                                           their results. If a number indicates to add or subtract
+What is Mekton Zeta?                                       from the dice, then add or subtract that value from the
+                                                           result. For example, 3d6+3 means roll 3 six-sided dice,
+Mekton Zeta is the Anime Mecha Role-Playing Game           total their results, and add 3 to the total.
+by R.Talsorian Games. Using Mekton Zeta, several
+players and a Game Master gather together to               Really Quick Example
+recreate the action, romance, and adventure of
+Japanese Mecha Anime.                                      GM: "You round the corner and find yourself
+                                                           surrounded by 10 enemy guards, what do you do?"
+Mekton Zeta is a stand-alone book, providing
+everything necessary to play. Mekton Zeta Plus adds        Player 1: "My character prefers peaceful resolutions,
+even more to the game with extremely flexible and
+detailed mecha generation rules.                           so she'll try to bluff her way out of it, exclaiming, `Help!
+                                                           We're lost and we need to get to the shuttle bay!'"
+What is a Role-Playing Game?
+                                                           Player 2: "I'll play along, `Uh, yeah. We must have
+A Role-Playing Game, or RPG, is a game in which            taken a wrong turn back there. Where are we?'"
+several friends get together and take control of
+imaginary characters in a story created and                GM: "The Guards look at each other, confused. Your
+maintained by a Game Master.                               escape has not been noticed yet, and there's a
+                                                           reasonable chance they might mistake you for lost
+Terms                                                      civilians. Both of you roll a skill check using your
+                                                           Empathy plus Fast Talk skill vs. a difficulty of 15."
+Player: The human being controlling the character.
+He/She speaks for the character, makes the                 Player 1: "My Empathy is 4, about average, and my
+character's decisions, and rolls dice for that character.  Fast Talk skill is 5, that's a total of 9.." (rolls a ten-
+                                                           sided die) ".. I rolled an 8, that's a total of 17!"
+Game Master: The human being who acts as a
+referee between players, and as the director of the        Player 2: "My Empathy is 6, above average, and my
+story. The Game Master, or GM, speaks for all Non-         Fast Talk skill is 2, for a total of 8, er.." (rolls a ten-side
+Player Characters, makes their decisions, and rolls for    die) "..I rolled a 3! That's a total of 11! We're doomed!"
+them.
+                                                           GM: "Maybe, maybe not. The guards look sternly at
+Character: The imaginary person upon who's life and
+adventures the game chronicles. There can be several       your for a moment before their leader steps forward.
+characters in a role-playing game, each with their own     He's pauses menacingly, then points down the hall,
+imaginary emotions, opinions, and motivations.             saying, `The shuttle bay is down that way. Follow the
+                                                           blue lines.' As you begin to walk past, he puts his arms
+Mecha: Generic term from Japanese Anime fandom             out, stopping Character 2, `Hold on there a minute. I'd
+that refers to any mechanical device used in an anime.     like to see your ID.' What do you do?"
+Usually, this refers to vehicles and giant robots.
+                                                           Player 2: "Uh oh. I say, `Uh, ID, officer? Yes, it's right
+Anime: Japanese cartoons. Anime is to Japan as big-
+budget Hollywood movies are to America. In other           here somewhere.' I look like I'm searching, stalling for
+words, Japan can't afford to make live-action science-
+fiction movies with lots of SFX, so they animate them      time. I drop some papers on the floor, the ones we
+
+                                                           stole from that laboratory? I lean down to pick it up.
+
+                                                           When I get up, I rush into him, hoping to knock him
+
+                                                           over!"  ...To be Continued!
+
+2
+
+
+M e k t o n A l p h a A Free Introduction to Mekton Zeta
+                                                                                                                          By Christian Conkle
+
+Character Concepts                                         Mecha Concepts
+
+Statistics: Statistics are numerical values that define    CP (Construction Points): A measure of how
+a character. How smart is the character? How strong        powerful a mecha is. The GM can use this value to
+is the character? How fast is the character? These         compare two mecha, or the GM can allow a player to
+Statistics answer these questions by assigning a value     build a mecha by keeping it under a certain amount.
+from 1 to 10.
+                                                           Kill: An abstract unit of large-scale damage, equal to
+� Attractiveness: How good looking is the character?       25 Hits. All Mecha damage is measured in Kills. Kills
+� Body Type: How strong and resilient is the               are abbreviated as "K".
+
+  character?                                               SP (Stopping Power): A measure of the mecha's
+                                                           armor. This many Kills is subtracted from all damage
+� Cool: How well can the character stand up to             the mecha takes to that servo. However, whenever a
+  pressure and stay in control?                            servo is hit, the SP of that servo is reduced by 1.
+
+� Empathy: How friendly or charismatic is the              MV (Maneuver Value): A measure of how
+  character?                                               maneuverable the mecha is. This value is added to the
+                                                           pilot's skill rolls while in the mecha. MV is almost
+� Intelligence: How smart is the character?                always a negative value.
+� Luck: How often to unexpected good things happen
+                                                           MA (Movement Allowance): How fast the mecha is.
+  to the character?                                        A mecha can move this many hexes and perform no
+                                                           other action, or half this many hexes and perform one
+� Movement Allowance: How fast is the character?           other action.
+� Reflexes: How dexterous and nimble is the
+                                                           Range: The distance a weapon can accurately shoot a
+  character?                                               target in hexes.
+
+� Technical Ability: How good is the character with        BV (Burst Value): Used for auto-firing weapons. If the
+  machines?                                                attacker's roll beat the defender's evasion roll, as
+                                                           many shots hit as the difference between the rolls, up
+Stun: A number that the character must roll or less        to the BV of the weapon.
+
+with a d10 whenever their character might be stunned       Damage: The destructive power of a weapon,
+or knocked unconscious.                                    measured in the amount of Kills subtracted from the
+                                                           target's Structure before Armor.
+Hits: The amount of damage a character's body parts
+can take before being useless, in the case of limbs, or    WA (Weapon Accuracy): Added to the attacker's skill
+dead, in the case of the head or the torso.                roll when attacking with that weapon.
+
+Damage: An abstract measure of how lethal a weapon         Space: Each weapon or equipment takes up space in
+is. A weapon's damage is listed as the number of dice      the servo or limb. Each servo can mount as many
+to roll. The amount rolled is then subtracted from a       spaces as it has Kills. If the mecha has hands, a hand
+character's limb's Hits (see above).                       can carry as many extra spaces as the arm has.
+
+Skills: Any special training the character possesses.      Servo: A moveable limb connected to the torso. A
+The character might know how to pilot a mecha, or          servo can be an arm, a leg, or a rotating sensor turret
+how to fix a computer monitor. Each skill is listed with   otherwise known as a head. Each servo is rated by the
+a numerical value of 1 to 10, similar to Statistics.       amount of Kills it can lose before being inoperable, in
+                                                           the case of limbs or head, or destroyed, in the case of
+Skill Rolls: Whenever the outcome of a character's         the torso
+
+action is uncertain or in dispute, the player should
+make a skill roll. A skill roll is made by selecting the
+appropriate Skill value + the appropriate Statistic value
++ 1d10 vs. a Difficulty value chosen by the GM.
+
+Difficulty: A numerical value representing the relative
+complexity or importance of a character's action.
+
+Easy               10
+
+Average            15
+
+Difficult          20
+
+Very Difficult     25
+
+Nearly Impossible  30
+
+                                                           3
+
+
+M e k t o n A l p h a A Free Introduction to Mekton Zeta
+                                                                                                                          By Christian Conkle
+
+Example Characters                            "The Vermilion Ace"
+Lt. Donchoi Yuh
+
+Age: 21                                       Age: 28
+
+Stats    Intelligence        Head    6 Hits   Stats    Intelligence        Head    5 Hits
+         Cool                Torso  12 Hits            Cool                Torso  10 Hits
+8        Reflexes            R.Arm            8        Reflexes            R.Arm
+9        Attractiveness      L.Arm   9 Hits   7        Attractiveness      L.Arm   7 Hits
+10       Empathy             R.Leg   9 Hits   10       Empathy             R.Leg   7 Hits
+8        Tech Ability        L.Leg   9 Hits   9        Tech Ability        L.Leg   7 Hits
+8        Luck                Stun    9 Hits   10       Luck                Stun    7 Hits
+7        Movement Allowance                   5        Movement Allowance
+9        Body Type                         6  10       Body Type                         5
+8        Psi Potential*                       6        Psi Potential*
+7                                             4
+0                                             10
+
+Skills                              Level     Skills                              Level
+
+Aircraft/Shuttle Pilot                    9   Zero-Gee                                  4
+Zero-Gee Maneuver                         5   Awareness                                 4
+Awareness                                 5   Seduction                                 3
+Basic Repair                              3   Dodge & Escape                            4
+Seduction                                 2   Handgun                                   2
+Dodge & Escape                            4   Healing*                                  4
+Driving                                   3   Telepathy*                                5
+Expert: Tactics                           4   Danger Sensing*                           3
+Handgun                                   3   Emotion Scan*                             2
+Human Perception                          2   Telekinesis*                              2
+Hand-to-Hand                              3   Hand-to-Hand                              2
+Leadership                                5   Mecha Piloting                          10
+Mecha Piloting                          10    Mecha Fighting                            5
+Mecha Fighting                            6   Mecha Melee                               8
+Mecha Melee                               7   Mecha Gunnery                             9
+Mecha Gunnery                             8   Mecha Missiles                            9
+Mecha Missiles                            8   Personal Grooming                         4
+Personal Grooming                         1   Wardrobe & Style                          2
+Wardrobe & Style                          2   Persuasion                                4
+Persuasion                                2   Human Perception                          5
+
+Weapons  WA Range Damage Shots                Weapons        WA Range Damage Shots
+                                              Combat Pistol
+Combat Pistol +1 15/100 2d6 15                Sword          +1 15/100 2d6 15
+
+                                                             +1 2          2d6    -
+
+                                              *For more on Psychics, see Mekton Zeta Plus.
+
+4
+
+
+M e k t o n A l p h a A Free Introduction to Mekton Zeta
+                                                                                                                          By Christian Conkle
+
+Creating Mecha                                          4. Purchase Weapons and Hands: Use the chart
+                                                            below and assign each weapon to a servo.
+One of the key strengths of the Mekton system is the        Remember, weapons and hands require Spaces in
+ability for Players and Game Masters to create new          the servo in which they are placed. A weapon's
+custom mecha. Although these rules cannot recreate          Space requirement can be lowered by increasing
+the flexibility and comprehensiveness of the Mekton         it's CP cost by 0.5 CP per Space reduced.
+Zeta or Mekton Zeta Plus rules, the following should
+provide a taste of how the process works.               5. Determine Weight: Add up all the Kills of all the
+                                                            servos and divide by 2, this is the weight of the
+1. Pick a Torso: Choose a base frame size for your          mecha in tons. Now add the weight of the weapons.
+
+Mecha.                                                  6. Purchase Thrusters: The CP cost for thrusters
+                                                            equals the mecha's weight x 0.0375 x desired flight
+Class                  Structure/ CP Cost                   MA. Thrusters require Spaces in the servo in which
+                                                            they are placed. Thrusters require as many
+Med.Striker                      8                          Spaces as their CP cost, but, unlike Weapons,
+                                                            Thruster Spaces can be distributed among different
+Hvy.Striker                      10                         Servos. Assign an amount of MA to each location
+                                                            of Thrusters. Should the servo that contains those
+Med.Weight                       12                         Thrusters be destroyed, the mecha's Flight MA is
+                                                            reduced by that amount.
+Lt.Heavy                         14
+                                                        7. Determine Cost: Add up all the CP costs of the
+Med.Heavy                        16                         mecha. This is the total CP cost. It's okay to round
+                                                            to the nearest integer.
+2. Add Limbs: Add arms legs, and a head to your
+                                                        8. Determine Statistics: Use the following table to
+     torso. A limb may not be more than 1 level higher       determine the mecha's ground MA and MV.
+     or lower than the torso it's attached to.
+
+Class          Head      Arm            Leg                          Mecha MA and MV chart
+               Kills/    Kills/        Kills/
+Med.Striker  CP Cost   CP Cost       CP Cost
+Hvy.Striker
+Med.Weight        4         5             5
+Lt.Heavy          5         6             6
+Med.Heavy         6         7             7
+                  7         8             8
+                  8         9             9
+
+3. Add Armor: Purchase armor plating for the torso           Weight      MA*     MV
+     and each limb. Armor may not be more than 2
+     levels above that of the servo it is protecting.        01-19t      6       -1 to REF
+
+                                                             20-29t      5       -2 to REF
+
+                                                             30-39t      5       -3 to REF
+
+Class                  SP/ CP Cost                           40-49t      4       -4 to REF
+Med.Striker                   4
+Hvy.Striker                   5                              50-59t      4       -5 to REF
+Med.Weight                    6
+Lt.Heavy                      7                              60-69t      3       -6 to REF
+Med.Heavy                     8
+                                                             70-79t      3       -7 to REF
+
+                                                             80-89t      2       -8 to REF
+
+                                                             90-99t      2       -9 to REF
+
+                                                             100t +      2       -10 to REF
+
+Weapons      Range WA Damage BV Shots Weight                             Spaces  CP Cost
+                                                                         1       1.5
+Hand         1         +0 1K         0                  Na   0.5t        4       5
+                                                                         5       6
+Med. Beam Gun 7        +1 3K         0                  inf  1.5t        10      13
+                                                                         4       4
+Autocannon   4         -2 2K         8                  10   1.0t        15      15
+
+Hvy. Autocannon 7      -1 6K         4                  10   3.0t
+
+Rocket Launcher 7      +0 4K         0                  10   1.5t
+
+Bazooka      17        +0 12K        0                  10   6.0t
+
+Reloads for weapons with limited shots cost 10% of the weapon's CP cost
+
+                                                                                             5
+
+
+Mekton Alpha                                                                     A Free Introduction to Mekton Zeta
+                                                                                                      By Christian Conkle
+
+Mecha Examples
+
+Rapier                                                         The Vermilion Ace
+
+Name: Defense Mekton "Rapier"                                  Name: Assault Mekton "Gorgon"
+
+Weight: 44.5t Cost: 153 CP                                     Weight: 56.5t Cost: 141 CP
+
+MV: -4            Land MA: 4         Flight MA: 8              MV: -5            Land MA: 4         Flight MA: 8
+
+Servos and Armor  Class       Space     Cost  Armor  Cost      Servos and Armor  Class       Space     Cost  Armor  Cost
+SP Kills Servo                                                 SP Kills Servo
+                  Med. Str.   4/4       4     5      Hvy.Str.                    Hvy. Str.   4         4     7      Lt.Hvy.
+5 4 Head          Hvy. Str.   6/1       6     5      Hvy.Str.  7 5 Head          Med. Wt.    7         7     7      Lt.Hvy.
+5 6 R.Arm         Hvy. Str.   6/1       6     5      Hvy.Str.  7 7 R.Arm         Med. Wt.    7         7     7      Lt.Hvy.
+5 6 R.Arm         Lt.Hvy.     8/3       8     5      Hvy.Str.  7 7 R.Arm         Lt.Hvy.     9         9     7      Lt.Hvy.
+5 8 R.Leg         Lt.Hvy.     8/3       8     5      Hvy.Str.  7 9 R.Leg         Lt.Hvy.     9         9     7      Lt.Hvy.
+5 8 R.Leg         Med.Wt.     12/0      12    5      Hvy.Str.  7 9 R.Leg         Med.Wt.     14        14    7      Lt.Hvy.
+5 12 Torso                                                     7 14 Torso
+
+Movement Systems                                               Movement Systems
+
+System            Location Spaces CP                           System            Location Spaces CP
+
+Thruster (2MA) Torso 2               2                         Thruster (2MA) Torso 5               5
+
+Thruster (3MA) R.Leg 6               6                         Thruster (3MA) R.Leg 6               6
+
+Thruster (3MA) L.Leg 6               6                         Thruster (3MA) L.Leg 6               6
+
+Armamment         Location   Spaces     CP Cost    Weight      Armamment         Location   Spaces     CP Cost    Weight
+Weapons                                                        Weapons
+                  R.Arm      1          1.5        0.5t                          R.Arm      1          1.5        0.5t
+Right Hand        L.Arm      1          1.5        0.5t        Right Hand        L.Arm      1          1.5        0.5t
+Left Hand         R.Arm      4          4          1.5t        Left Hand         R.Arm      4          4          1.5t
+Rocket Launcher   L.Arm      4          4          1.5t        Rocket Launcher   L.Arm      4          4          1.5t
+Rocket Launcher   R.Leg      4          4          1.5t        Rocket Launcher   Torso      5          6          1.0t
+Rocket Launcher   L.Leg      4          4          1.5t        Autocannon        Handheld   26         15         6.0t
+Rocket Launcher   Torso      5          6          1.0t        Bazooka
+Autocannon        Torso      5          6          1.0t
+Autocannon        Handheld   10         5          3.0t
+Hvy. Autocannon
+
+6
+
+
+Mekton Alpha                                                     A Free Introduction to Mekton Zeta
+                                                                                      By Christian Conkle
+
+Combat                                                     If the defender's total is higher than the attacker's total,
+                                                           the attack has missed, move on to the next action or
+Combat plays a large role in anime and, thus, is           the next character in initiative order.
+important to many Mekton games as well. The
+following basic rules provide a hint at how conflicts are  If the attacker's total is higher than the defender's total,
+resolved in Mekton. Both man-to-man combat and             the target has been hit! Move on to step 4.
+mecha-to-mecha combat are resolved using the same
+basic rules.                                               Step 4. Resolve Damage
+                                                           If a mecha or character is hit by a weapon, the mecha
+Step 1. Determine Order (Initiative)                       or character takes damage. The first step is to
+Each combatant rolls 1d10 and adds their characters        determine the location of the hit. Use the following
+Reflexes, modified by their mecha's Maneuver Value if      table to determine location:
+piloting Mecha. The highest result goes first, with each
+combatant following in descending order.                   1d10  Location         Result
+                                                           1     Head
+Step 2. Actions                                                                   The Head takes damage after armor
+On his/her turn, in addition to automatically being able   2-6   Torso            protection
+to move their character or Mecha up to half its MA, the                           The Torso takes damage after armor
+player may choose to either move and attack, or attack     7-8   Right Side Limb  protection
+twice.                                                                            A Right Limb takes damage after
+                                                           9-0   Left Side Limb   armor protection
+� Move: each character or mecha may move its                                      A Left Limb takes damage after
+     remaining MA.                                                                armor protection
+
+� Attack: each character or mecha may attack 1             If the attacker's roll beat the defender's roll by 10 or
+     target in a single action.                            more, then the attack ignores armor and damage is
+                                                           done directly to the location hit.
+Step 3. Resolve Attacks
+Determine whether the target character or mecha is         If the mecha's head loses all its Kills, then the mecha's
+within range and is not obscured by any obstacles or       sensors have been destroyed and it is effectively blind.
+terrain.                                                   Subtract 6 from all rolls made by the pilot of that
+                                                           mecha. Likewise, any weapons in the head are
+If so, then the attacker rolls 1d10 and adds the result    destroyed as well.
+to their Reflexes + Appropriate Weapon or Fighting
+skill taking into account the weapon's WA and the          If one of the mecha's arms loses all its Kills, the arm is
+mecha's MV.                                                destroyed along with any weapons attached to that
+                                                           arm.
+Appropriate Weapon or Fighting Skills include:
+Handgun: used with pistols.                                If one of the mecha's legs loses all its Kills, the leg is
+Rifle: used with rifles.                                   destroyed along with any weapons or thrusters in that
+Autoweapons: used with machineguns.                        leg. The mecha falls and loses the ability to walk. If
+Melee: used with clubs, swords, and axes.                  flying, the mecha loses an amount of flight MA equal
+Hand-to-Hand: used with punches and kicks.                 to the MA provided by the thrusters in that leg.
+Mecha Gunnery: used with cannons and lasers.
+Mecha Missiles: used with rockets and missiles.            If the mecha's torso loses all its Kills, then the mecha
+Mecha Melee: used with giant swords and axes.              is destroyed and the pilot must make a successful
+Mecha Fighting: used with mecha hand-to-hand.              Reflexes +1d10 vs. a difficulty of 10 to eject to safety.
+
+The target then rolls 1d10 and adds the result to their    For characters, if they lose all the Hits in their Head or
+Reflexes + Appropriate Evasion skill, taking into          Torso, they are dead. If they lose all the Hits in an arm
+account the mecha's MV if piloting Mecha, or +             or leg, that limb is useless and their Reflexes are
+Acrobatics otherwise.                                      halved.
+
+Appropriate Evasion Skills include:                        Step 5. Continue until each Combatant has acted,
+Dodge & Escape: for Character combat.                      then repeat from Step 1.
+Mecha Piloting: for Mecha combat.
+
+                                                                                                                       7
+
+
+Mekton Alpha                                                A Free Introduction to Mekton Zeta
+                                                                                 By Christian Conkle
+
+Battle of Space Habitat Gamma                               Credits and other Information
+
+This is a sample scenario that pits Lt. Donchoi Yuh         Mekton Zeta rules written by Mike Pondsmith, Mike
+against his arch nemesis, the Vermilion Ace.                MacDonald, Benjamin Wright, and Mark Schumann.
+
+This scenario will require one photocopied sheet of         Mekton Alpha written, illustrated, and edited by
+hex paper and two playing pieces. Label each of the         Christian Conkle.
+faces of the graph paper North, South, East, and
+West. On the West face, choose one hex to be the            Mekton Zeta and Mekton Zeta Plus are trademarks
+"Airlock". Choose one playing piece to be Lt. Yuh, and      of R. Talsorian Games, Inc and are copyright 1995. All
+the other to be the "Vermillion Ace".                       trademarks and copyrights used without expressed
+                                                            permission. This document is by no means a
+In this scenario, The Vermilion Ace has found itself        challenge to any copyright, trademark, or authorship.
+stranded inside the orbiting Space Habitat Gamma,
+which has been retaken by the Earth Defense Force.          I have the utmost respect for the creators of the
+Lt. Yuh has finally tracked the Ace down and has it         original Mekton Zeta and only wish to improve upon
+cornered. The only way out is through a complicated         their outstanding work.
+airlock which leads to deep space. Unfortunately for
+the Vermilion Ace, it will take several minutes to open     Mekton Zeta and Mekton Zeta Plus can be
+the airlock, and Lt. Yuh is not likely to let it escape so  purchased from R.Talsorian Games at
+easily. The situation has led to a showdown between         http://www.talsorian.com
+Lt. Yuh and the Vermilion Ace.
+                                                            Lt. Donchoi Yuh and Lt. Mariko Lim can be found in
+The scenario opens with Lt. Yuh stationed by the            Mecha Manual 2: Invasion Terra Files by Craig
+airlock and the Vermilion Ace, piloted by the               Sheely. I have taken liberties with the characters and
+brainwashed Mariko Lim, at point A on the far side of       plot of that setting for dramatic purposes.
+the map. This is the narrow end of the long cylindrical
+space habitat, so the north end of the map connects to
+the south end. Any movement or weapons fire going
+off the north end of the map carries over to the south
+end. The east end of the map goes deeper into the
+colony. Any unit moving off the east end of the map
+can be considered retreating and out of the scenario.
+
+The Vermilion Ace must stand by the airlock for 5
+continuous turns to open the hatch.
+
+If the Vermilion Ace retreats, Lt. Yuh wins.
+
+If the Vermilion Ace is destroyed, Lt. Yuh discovers the
+truth that his lover has been brainwashed and is now
+dead. Neither side wins.
+
+If the Rapier is destroyed, Mariko Lim realizes that she
+has killed her lover and breaks her brainwashing,
+turning against her Imperial overlords. Neither side
+wins.
+
+If the Vermilion Ace manages to escape through the
+airlock without killing Lt. Yuh, Lt. Lim wins.
+
+8

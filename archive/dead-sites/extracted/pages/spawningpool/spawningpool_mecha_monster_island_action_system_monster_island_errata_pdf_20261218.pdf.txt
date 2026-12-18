@@ -1,0 +1,142 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Collections/Anime%20%26%20Cartoon%20RPGs/3%29%20Common%20Tropes%20%26%20Themes/Mecha%20%26%20Kaiju/Monster%20Island/Action%20System%20-%20Monster%20Island%20Errata.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_monster_island_action_system_monster_island_errata_pdf_20261218.pdf
+TITLE: Action System - Monster Island Errata.pdf
+
+Monster IslandTM
+
+ The Game of Giant Monster Combat
+
+     Rules                       Errata                     v1.0
+
+Credits
+
+Author: Patrick Sweeney
+Editor: Patrick Sweeney
+Graphic Design: Patrick Sweeney
+
+Monster Island: The Game of Giant Monster Combat and UN Science Alert Corps are trademarks owned by Firefly Games (www.firefly-
+games.com). Copyright � 2002 by Firefly Games. All rights reserved under international copyright conventions.
+All situations, incidents and persons portrayed are fictional and any similarity without satiric intent to individuals living or dead is strictly
+coincidental.
+Action! System copyright 2001-2002 by Gold Rush Games (www.goldrushgames.com). All rights reserved. Action! System, Fast
+Action!, Action! Packed, Action! Ready, the Action! System logo and all associated marks are owned by Gold Rush Games and are
+used under license. Visit www.action-system.com for additional Action! System product and licensing information.
+
+    Introduction                                            are distributed under agreement by Gold Rush
+                                                            Games and fulfilled by Tundra Sales Organization.
+  This is the official errata file for MONSTER ISLAND: THE
+GAME OF GIANT MONSTER COMBAT. It contains clarifica-          Check out the Firefly Games website at www.firefly-
+tions and corrections to the rules printed in the book.     games.com.
+This errata file follows the organization and format of
+the book for ease of use.                                        Rounding
+
+    About Monster Island                                      In MONSTER ISLAND: THE GAME OF GIANT MONSTER
+                                                            COMBAT, all fractions are always rounded up to the
+  MONSTER ISLAND: THE GAME OF GIANT MONSTER COMBAT          next full number to maximize the mayhem
+is a 32-page game of creating and fighting giant
+monsters imprisoned on a tropical island by the UN            Example: A kaiju does half its Strength score in dice
+Science Alert Corps. The game includes a cardstock          of damage in hand-to-hand combat. Since we always
+insert of foldable color monster figures, or you can        round up, a kaiju with a Strength 9 would do 5d6
+play using your own toy monsters, plastic dinosaurs         damage.
+or stuffed animals. Stock # FGS1001, ISBN 1-
+890305-37-5, SRP $9.95.                                      Creating Monsters
+
+     About Firefly Games                                      This chapter of MONSTER ISLAND: THE GAME OF GIANT
+                                                            MONSTER COMBAT explains how to create giant mon-
+  Firefly Games is the creation of game industry            sters.
+veteran Patrick Sweeney. Established in January
+2002, Firefly Games produces inexpensive, exciting          Powers
+games with broad appeal inside and outside the
+adventure game industry core market. Our products             This section addresses questions on the various
+                                                            Powers available during monster creation as well as
+
+
+including a Power inadvertantly omitted from the           Buying this Power with Throw adds +2d6 per point
+rules.                                                   spent to the damage done by thrown objects, as
+                                                         normal.
+
+                                                           This Power cannot be purchased with Trip or Block.
+
+      Hey, did you see that? His heat ray's              Running                                   1/3"
+      gotten stronger.
+                                                         This Power was inadvertantly omitted from MONSTER
+      -- Godzilla vs. Destroyer (1995)
+                                                         ISLAND: THE GAME OF GIANT MONSTER COMBAT, although
+Blast
+                                                         it is referenced elsewhere in the rules.
+  While the Power of Blast can only be used every
+other Turn in combat, a kaiju with two separate Blasts   Your kaiju can run faster than other giant creatures.
+could fire one Blast one Turn, then the other in the
+next Turn while the first recharges, and so forth.       This might represent sheer speed, multiple legs or
+
+Entangle                                                 extra-long strides.
+
+  Other kaiju have a +2 to hit monsters that are         Running costs 1 point for every 3" of extra ground
+Entangled.
+                                                         movement. Running adds to your kaiju's Move score.
+  Damage done to an Entangle is cumulative -- that
+is, the trapped monster need not overcome the points           Fighting
+in the Entangle all at once to break free.
+                                                           This chapter of MONSTER ISLAND: THE GAME OF GIANT
+  Example: Arachnea the giant spider shoots webbing      MONSTER COMBAT contains rules for fights between
+at Kajiro. The attack hits, and Arachnea's player rolls  kaiju entrapped on the island.
+her monster's Entangle 3d6 for 15 points. With a
+mighty roar, Kajiro attempts to break free using its     Movement
+strength and its player rolls 10 damage. Kajiro
+remains entangled, but the webbing now has only 5          Here are some additions and clarifications to the
+points left.                                             Movement rules.
+
+  An Entangled kaiju may be hit by more Entangles.       Facing
+However, subsequent Entangles add only 1 point per
+die to the strength of the Entangle. Otherwise, a kaiju    Your kaiju can change its facing -- that is, which
+could spend the entire game trying to break free of      direction it faces -- without expending any inches of
+dozens of points worth of Entangles, which wouldn't      movement. But it can only do so while moving.
+be much fun for anyone.
+                                                           Example: Anne decides her kaiju is going to turn
+  Example: After Kajiro tries to escape, Arachnea        around and move to attack a different enemy during
+shoots more webbing at the fierce kaiju. Since the       its Turn. Turning around costs her monster no inches
+original Entangle is still in effect at 5 points,        of movement.
+Arachnea's player does not roll her kaiju's Entangle
+3d6. She instead adds 3 points to the existing En-         After Anne finishes her monster's Turn, another
+tangle for a new total of 8. Kajiro must now overcome    player's kaiju moves up behind it for a sneak attack.
+8 points to escape instead of 5.                         Anne would like to have her monster turn around to
+                                                         negate the bonus for attacking from behind, but
+Hand-to-Hand Attack                                      cannot since her kaiju is done moving this Turn.
+
+  This Power normally provides bonus damage dice         Flying                        Right now we're
+when your kaiju attacks using a certain maneuver,                                      just the flying
+such as Strike or Ram. Some maneuvers, however,            For ease of play, a kaiju   turtle patrol.
+do no damage, requiring additional explanation:          with the Power of Flying
+                                                         can take off or land in-      -- Gamera:
+  Buying this Power with a Grab action gives your        stantly -- that is, without   Guardian of the
+kaiju bonus dice when determining damage from a          spending movement inches      Universe (1985)
+squeeze. It also adds to the dice rolled to determine    gaining or losing altitude.
+whether the grabbed foe breaks free.                     When a monster begins
+                                                         flying, it moves immediately
+  Buying this Power with a Shove gives your kaiju a      to 6" altitude. When it
+bonus +2" per level to the distance that enemies are     lands, it moves immedi-
+knocked back.                                            ately to ground level.
+
+                                                           Landing ends a flying
+
+
+kaiju's Turn. A monster cannot fly, land, then begin       Actions
+flying again in the same Turn.
+                                                             Here are some additions and clarifications to the
+  A flying kaiju cannot rest to recover lost Life points.  Movement rules.
+Monsters must land to rest.
+                                                           Block
+Leaping
+                                                             Your kaiju can only attempt to block one attack per
+  A kaiju with the Power of Leaping can try to land on     Turn. Subsequent attacks are unaffected by the
+another monster, injuring it. Treat this as a Ram          block. After all, it's a 100-foot-tall monster, not a
+attack.                                                    martial arts action star!
+
+Wading
+
+  Wading rules are covered in the ESCAPE FROM
+MONSTER ISLAND expansion.
+
+I think the worst is over.
+-- Godzilla vs. Destroyer (1995)

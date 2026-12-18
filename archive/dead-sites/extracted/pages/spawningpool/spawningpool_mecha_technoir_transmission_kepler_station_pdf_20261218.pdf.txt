@@ -1,0 +1,822 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Collections/Anime%20%26%20Cartoon%20RPGs/3%29%20Common%20Tropes%20%26%20Themes/Mecha%20%26%20Kaiju/Technoir/Transmission%20-%20Kepler%20Station.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_technoir_transmission_kepler_station_pdf_20261218.pdf
+TITLE: Transmission - Kepler Station.pdf
+
+KEPLER
+
+STATION
+
+                                  A
+
+           TRANSMISSION
+
+
+The Kepler Station transmission is intended for use with the core rules found in
+Technoir, a high-tech, hard-boiled roleplaying game by Jeremy Keller.
+
+Visit TechnoirRPG.com for more information and downloads.
+
+                   CREDITS
+
+Writing, Design, Layout
+Justin Alexander
+Art
+Sarah Holmberg
+Editing
+Colleen Riley
+Playtesting
+Mark Redacted, Karina Grimaldi, Sarah Holmberg, Cynthia Hornbeck, Katlin
+Walsh, Paul Steffens, Anne Wylder
+
+                 CONTENTS
+
+         Exposition................................................... 3
+         Connections................................................ 4
+         Events.......................................................... 8
+         Factions....................................................... 8
+         Locations..................................................... 9
+         Objects........................................................ 9
+         Threats...................................................... 10
+
+                            Master Table
+
+               1             2                           3
+                                                         Hanako Kerper
+1 Connections  Ashoka Dunai  Fahima Abujamal             Stowaways
+2 Events                                                 Methuselah Families
+3 Factions     Shore Leave   Turn-Around                 2nd Stalk Constr. Zone
+4 Locations                                              Martian Data
+5 Objects      Steiner Technology Patthar Industries     Over-Under Gang
+6 Threats
+               Oxygen Processing 30k Mile High Club
+
+               Oxygen Mask   Union Handshaker
+
+               Methuselah Bodyguards Nirmalata Fragment
+
+2 TECHNOIR
+
+
+               TECHNOLOGY
+
+It takes just over a full day for one of the massive climbers to claw its way up the `stalk
+from the peaks of Kilimanjaro fifty thousand kilometers below. Steiner Technology
+keeps twelve of them in rotation, but you've got to space `em out to control the
+oscillations and with only one `stalk in operation they all have to arrive before you
+can turn them around. That means ten days of backbreaking labor for the orbitmen
+on Kepler Station, followed by two days off while Kilimanjaro does its turn-around.
+
+              ENVIRONMENT
+
+Kepler Station is more than just a highway to the solar system. It's a city in space.
+A population of 20,000 lurks within its spheres and cylinders of plascrete, rock,
+and steel, with at least another 10,000 in transit through the station at any time.
+Conditions are crowded and the unwanted slip through the cracks into the crazy
+warrens left in the wake of the station's aggressive, chaotic expansion (which has
+only accelerated in order to counterweight the new `stalk in its descent).
+
+                   SOCIETY
+
+Out on the edge of Kepler's rocks--in the `skirts, as they say, where the air leaks and
+the radiation is harder--you'll find the orbitmen and the milling mass of the work-
+ing class. Down in the core are the playgrounds of the rich and powerful; luxurious
+bubbles tucked safely away from the world. In between are the old tunnels, a buffer
+of the poor and desperate.
+
+      The multi-corps of the Beanstalk Project keep promising that things will get
+better when the second `stalk gets dropped. But there are plenty of people who
+remember that they said the same thing about the first `stalk getting finished and
+nothing's gotten easier. It's child's play to stare up at the stars and imagine that things
+will be simpler up there, but once you've hit the void you'll find all the same old
+problems.
+
+                 [1D6 by 1D6]
+
+4                5                      6
+                                        Nneka Nosipho
+Herberto Guerino Lilibet Catalono       Cimmerian Orbits
+                                        Mazdoor Sangh
+Murder Scene     Shuttle Explosion      Lana's Holosuites
+                                        Jupiter Diamond
+Orbital Cartels  Kepler Busn. Bureau    United Orbitmen
+
+Copernicus Pod   Coffin Hostels
+
+Polytitanium     Methuselah Cryo-Crypt
+
+Patthar Black Baggers Steiner Security
+
+                                        Indianapolis 3
+
+
+                 CONNECTIONS
+
+Ashoka Dunai
+
+A friendly customs agent with shady contacts.
+
+Coax             Gregarious                    ______________________
+Detect           Meticulous                    ______________________
+Fight            Cautious                      ______________________
+Hack             Sneaky                        ______________________
+Move             ____________________          ______________________
+Operate
+Prowl            Objects: barker pistol, cybereye (infrared, sonar-imaging)
+Shoot
+Treat            Favors: fence, fix (drones, guns)
+
+Fahima Abujamal
+
+An old-fashioned private detective with a reputed heart of gold.
+
+Coax             Connected                     ______________________
+Detect           Paranoid                      ______________________
+Fight            Stylish                       ______________________
+Hack             Intuitive                     ______________________
+Move             ____________________          ______________________
+Operate
+Prowl            Objects: kevlar vest, specs, stinger, switchblade cycle (linked,
+Shoot            spheel, turbo)
+Treat
+                 Favors: deal, ride
+
+Hanako Kerper
+
+Japanese-German drug dealer, sliding between the station's ethnic communities.
+
+Coax             Ruthless                      ______________________
+Detect           Precise                       ______________________
+Fight            Calm                          ______________________
+Hack             Ironic                        ______________________
+Move             ____________________          ______________________
+Operate
+Prowl            Objects: cybereyes (matched pair), headjack, Jaguar SMG
+Shoot            (implant, laser sight, nerve-linked), reflex stimulators
+Treat
+                 Favors: deal, shark
+
+4 TECHNOIR
+
+
+                 Ashoka Dunai's Leads
+
+1d6 Unconnected                   Connected
+
+1 Hanako Kerper (connection)      Nneka Nosipho (connection)
+
+2 Shore Leave (event)             Stowaways (event)
+
+3 Steiner Technology (faction)    Orbital Cartels (faction)
+
+4 Copernicus Pod (location)       Coffin Hostels (location)
+
+5 Martian Data (object)           Polytitanium Shipment (object)
+
+6 Over-Under Gang (threat)        United Orbitmen Enforcers (threat)
+
+                 Fahima Abujamal's Leads
+
+1d6 Unconnected                   Connected
+
+1 Herberto Guerino (connection)   Ashoka Dunai (connection)
+
+2 Shuttle Explosion (event)       Cimmerian Orbits (event)
+
+3 Mazdoor Sangh (faction)         Kepler Business Bureau (faction)
+
+4 Oxygen Processing Plant (location) 30,000 Mile High Club (location)
+
+5 Polytitanium Shipment (object)  Jupiter Diamond (object)
+
+6 Nirmalata Fragment (threat)     Over-Under Gang (threat)
+
+                 Hanako Kerper's Leads
+
+1d6 Unconnected                   Connected
+
+1 Ashoka Dunai (connection)       Lilibet Catalono (connection)
+
+2 Cimmerian Orbits (event)        Turn-Around (event)
+
+3 Kepler Business Bureau (faction) Mazdoor Sangh (faction)
+
+4 Lana's Porn Holosuites (location) Copernicus Pod (location)
+
+5 Union Handshaker (object)       Oxygen Mask (object)
+
+6 United Orbitmen Enforcers (threat) Steiner Security (threat)
+
+                                  Indianapolis 5
+
+
+Herberto Guerino
+
+High-priced escort with a long list of multi-corp clients.
+
+Coax              Sexy                       ______________________
+Detect            Savvy                      ______________________
+Fight             Passionate                 ______________________
+Hack              Gorgeous                   ______________________
+Move              ____________________       ______________________
+Operate
+Prowl             Objects: spyder drone
+Shoot
+Treat             Favors: date, ride
+
+Lilibet Catalono
+
+A tunnel splicer performing cybersurgery for the underbelly of the station.
+
+Coax              Short                      ______________________
+Detect            Seductive                  ______________________
+Fight             Clever                     ______________________
+Hack              Technical                  ______________________
+Move              ____________________       ______________________
+Operate
+Prowl             Objects: cyberhands (detachable, dexterous, matched pair),
+Shoot             headjack, medkit
+Treat
+                  Favors: deal, fix (cybernetic implants), splice
+
+Nneka Nosipho
+
+Assistant to the multi-corp station master.
+
+Coax                  Meticulous             ______________________
+Detect                Predictive             ______________________
+Fight                 Musical                ______________________
+Hack                  Prepared               ______________________
+Move                  ____________________   ______________________
+Operate
+Prowl             Objects: cyberear, specs
+Shoot
+Treat             Favors: date, shark
+
+6 TECHNOIR
+
+
+                 Herberto Guerino's Leads
+
+1d6 Unconnected                   Connected
+
+1 Nneka Nosipho (connection)      Hanako Kerper (connection)
+
+2 Murder Scene (event)            Shore Leave (event)
+
+3 Orbital Cartels (faction)       Patthar Industries (faction)
+
+4 Second Stalk Constr. Zone (location) Oxygen Processing Plant (location)
+
+5 Martian Data (object)           Methuselah Cryo-Crypt (object)
+
+6 Methuselah Bodyguards (threat) Patthar Black Baggers (threat)
+
+                 Lilibet Catalono's Leads
+
+1d6 Unconnected                   Connected
+
+1 Fahima Abujamal (connection)    Herberto Guerino (connection)
+
+2 Stowaways (event)               Murder Scene (event)
+
+3 Patthar Industries (faction)    Methuselah Families (faction)
+
+4 Coffin Hostels (location)       Lana's Porn Holosuites (location)
+
+5 Methuselah Cryo-Crypt (object) Oxygen Mask (object)
+
+6 Steiner Security (threat)       Methuselah Bodyguards (threat)
+
+                 Nneka Nosipho's Leads
+
+1d6 Unconnected                   Connected
+
+1 Lilibet Catalono (connection)   Fahima Abujamal (connection)
+
+2 Turn-Around (event)             Shuttle Explosion (event)
+
+3 Methuselah Families (faction)   Steiner Technology (faction)
+
+4 30,000 Mile High Club (location) Second Stalk Constr. Zone (location)
+
+5 Jupiter Diamond (object)        Union Handshaker (object)
+
+6 Patthar Black Baggers (threat)  Nirmalata Fragment (threat)
+
+                                  Indianapolis 7
+
+
+                   EVENTS
+
+Shore Leave
+The colony cruiser SS New London docks, flooding the station with military grunts
+and greasy workers.
+
+Turn-Around
+When the twelfth climber reaches Kepler, the workers brace for one last backbreaking
+shift as the cargo turns around to flow back down the `stalk.
+
+Stowaways
+Oxygen masks clinging to their faces, the daring or desperate have reached Kepler
+Station by hiding in storage containers.
+
+Murder Scene
+Atmospheric sensors trigger and the environmental techs find a dead body jammed
+into the station ducts.
+
+Shuttle Explosion
+A tour shuttle operated by Counterweight Adventures! explodes.
+
+Cimmerian Orbits
+Kepler's power systems are compromised by hackers, triggering rolling brownouts.
+
+                  FACTIONS
+
+Steiner Technology
+The German-based multi-corp who owns the majority of the Beanstalk Project.
+
+Patthar Industries
+Indian multi-corp with ties to the Methuselahs. Brought onboard to help realize the
+stalled second `stalk project.
+
+Methuselah Families
+Cryo-preserved scions overseeing vast corporate wealth from beyond a frozen almost-
+grave.
+
+Orbital Cartels
+Ironclad monopolies ruling over colonial trade, created by the corporate pioneers of
+lawless space.
+
+Kepler Business Bureau
+An alliance of station proprietors trying not to be trampled by the multi-corps.
+
+Mazdoor Sangh
+Illegal union struggling to crack the multi-corp lockout on orbital labor organization.
+
+  8 TECHNOIR
+
+
+                 LOCATIONS
+
+Oxygen Processing Plant
+
+Tightly packed racks of genomed grass, waving softly in the breath of the station.
+
+30,000 Mile High Club
+
+A swank night club catering to the local elite and the better sort of tourists.
+
+Second Stalk Construction Zone
+
+The massive carbon-spindles must keep rolling at the center of vast new infrastructure.
+
+Copernicus Shipping Pod
+
+A huge shipping pod from Copernicus Station above Panama, docked at lock SA-06.
+
+Coffin Hostels
+
+Thousands of two-square-meter capsules. Intended for short stays; now serving as
+long-term housing.
+
+Lana's Immersion Porn Holosuites
+
+When augmented reality isn't enough, these metamorphic chambers provide a sensual
+touch. Home of the Gyration Station.
+
+                  OBJECTS
+
+Oxygen Mask
+
+Standard-issue oxygen mask suitable for emergency situations.
+   condition monitor, derma-linked, toxin filter; broken
+
+Union Handshaker
+
+Cheap transmitter that can exchange encrypted transmissions via touch.
+   derma-linked, encrypted, firewall
+
+Martian Data
+
+A solid-state chip containing mysterious data from a Martian satellite.
+   encrypted, stolen
+
+Polytitanium Shipment
+
+A pallet of smart nanoconstruction material.
+   heavy, huge
+
+Methuselah Cryo-Crypt
+
+Sophisticated cryogenic chamber preserving the wealthy of yesterday to rule over the
+corporate fiefdoms of tomorrow.
+
+   armored, condition monitor, protective
+
+Jupiter Diamond
+
+An invaluable scientific sample retrieved from the impossible depths of the gas giant.
+   huge
+
+                                                           Indianapolis 9
+
+
+                  THREATS
+
+Methuselah Bodyguards
+Elite protectors of their cryogenic masters, whether serving those who have awakened
+or safeguarding those who sleep through the cold years.
+Nirmalata Fragment
+An experimental AI program conducted on Kepler to avoid Earth-bound regulation.
+The researchers don't realize that a fragment of Nirmalata has escaped data contain-
+ment and used station nano-constructors to begin building bodies for itself.
+Over-Under Gang
+Orphan kids turned pickpockets.
+Patthar Black Baggers
+Infiltrators and hackers specialized in corporate intelligence and the disruption of
+those acting against corporate interests.
+Steiner Security Team
+Serving corporate interests, protecting corporate property, and busting the heads of
+wannabe unionists.
+United Orbitmen Enforcers
+Illegal union skull-crackers, disrupting corporate interests, protecting union members,
+and applying pressure on orbitmen who won't sign up.
+
+ 10 TECHNOIR
+
+
+         Threat: Methuselah Bodyguards
+
+Heavies  Professional ___________               Object Pool
+
+Chandra  Omnipresent ___________                ARX-21
+Coax                                               burst fire, large, long-
+Detect   Muscular ___________
+Fight                                           range, loud, stock
+Hack     Wary       ___________
+Move                                            Barker pistol
+Operate  _________ ___________                     loud, powerful
+Prowl
+Shoot    Objects: ARX-21, emergency             Emergency beacon
+Treat    beacon, subdermal armor                   implant, linked, signal
+
+Taj      Slim       ___________                 Reflex stimulators
+Coax     Suave      ___________                    implant, nerve-linked,
+Detect   Deceptive  ___________
+Fight    Deadly     ___________                 reflexive, quick
+Hack     _________  ___________
+Move                                            Shuriken
+Operate  Objects: barker pistol, emergency         sharp, small, thrown
+Prowl    beacon, reflex stimulators, shuriken,
+Shoot    specs                                  Specs
+Treat                                              display, firewall, gesture
+
+                                                input, linked, mic, sound
+
+                                                Subdermal armor
+                                                   ballistic armor, impact
+
+                                                armor, implant
+
+
+                   Threat: Nirmalata Fragments
+
+Heavies                                                                                          Object Pool
+
+Arabasut                                                                                         Cyberbrain
+                                                                                                    cerebral input,
+A frail humanoid figure, its translucent, porcelain-like panels molded to resemble smooth,
+artistic muscles. Almost insectile in its movements.                                             encryption, firewall, linked,
+                                                                                                 nerve-linked
+Coax                            Graceful ___________
+                                                                                                 Duster
+Detect                          Inhuman ___________                                                 implant, loud, nerve-
+
+Fight                           Fast             ___________                                     linked, scattershot
+
+Hack                            Calculating ___________                                          Ebon armor
+                                                                                                    protective, stealthy,
+Move                            _________ ___________
+                                                                                                 thermal dampeners, tough
+Operate            Objects: cyberbrain, porcelain
+                                                                                                 Holographic face
+Prowl              armor, sonic screamer                                                            3D, lifelike
+
+Shoot                                                                                            Porcelain armor
+                                                                                                    deflective, frictionless,
+Treat
+                                                                                                 protective
+Kokutan
+                                                                                                 Sonic screamer
+A squat, heavyset figure framed like the action figure of a boxer. Its black, metallic skin         deafening, disruptive
+glitters like starlight.
+                                                                                                 Tiger 9
+Coax                            Strong           ___________                                        burst fire, implant, laser
+
+Detect                          Heavy            ___________                                     sight, nerve-linked
+
+Fight                           Mute             ___________
+
+Hack                            Obstinate ___________
+
+Move                            _________ ___________
+
+Operate            Objects: cyberbrain, duster, ebon
+Prowl              armor
+Shoot
+
+Treat
+
+Henchmen                                         Ysei                                            Wasp shocker
+                                                                                                    electric, touch
+Jiki                                             A collective of small, white globes which roll
+                                                 in formation.
+A large ellipsoid with a translucent,
+porcelain-like surface and discrete hover-jets.  Coax
+                                                 Detect
+Coax                                             Fight
+Detect                                           Hack
+Fight                                            Move
+Hack                                             Operate
+Move                                             Prowl
+Operate                                          Shoot
+Prowl                                            Treat
+Shoot
+Treat
+
+    Hover                                            Small
+_________________                                _________________
+
+Objs: cyberbrain, porcelain                      Objs: cyberbrain, holographic
+armor, sonic screamer, Tiger 9                   face, porcelain armor, wasp
+                                                 shocker
+
+
+                           Threat: Over-Under Gang
+
+Heavies                    Reckless   ___________              Object Pool
+                           Charming   ___________
+Camilo, the Leader         Rough      ___________              Burner-com
+Coax                       Honest     ___________                 display, disposable,
+Detect                     _________  ___________
+Fight                                                          gesture input, linked
+Hack                       Objects: burner-com, descent line,
+Move                       katana, knife                       Crude medkit
+Operate                                                           bandages, stims
+Prowl
+Shoot                                                          Descent line
+Treat                                                             harness, linked,
+
+Doug, the Vice President                                       retractable cable
+
+Coax                       Loyal      ___________              Fleabit (the Robo-Dog)
+                                                                  cam, compartment,
+Detect                     Scrappy ___________
+                                                               condition monitor, fast,
+Fight                      Optimistic ___________              linked
+
+Hack                       Filthy     ___________              Katana
+                                                                  deadly, sharp
+Move                       _________ ___________
+                                                               Knife
+Operate                    Objects: burner-com, descent line,     sharp, small
+Prowl                      Fleabit (the Robo-Dog)
+Shoot                                                          Slingshot
+                                                                  blunt, small
+Treat
+                                                               Specs
+Henchmen                                                          display, gesture input,
+
+Butch                      Crankpot                            linked, sound
+Coax                       Coax
+Detect                     Detect
+Fight                      Fight
+Hack                       Hack
+Move                       Move
+Operate                    Operate
+Prowl                      Prowl
+Shoot                      Shoot
+Treat                      Treat
+
+    Scarred                    Clever
+_________________          _________________
+
+Objs: burner-com, descent line, Objs: descent line, specs
+knife
+
+Roach                      Woim
+Coax                       Coax
+Detect                     Detect
+Fight                      Fight
+Hack                       Hack
+Move                       Move
+Operate                    Operate
+Prowl                      Prowl
+Shoot                      Shoot
+Treat                      Treat
+
+    Runty                      Loyal
+_________________          _________________
+
+Objs: descent line, knife  Objs: crude medkit, descent
+                           line, sling shot
+
+
+                   Threat: Patthar Black Baggers
+
+Heavies                       Gifted     ___________              Object Pool
+                              Focused    ___________
+Tamal, the Hacker             Prepared   ___________              Cybereyes
+Coax                          Frigid     ___________                 cam, display, infrared,
+Detect                        _________  ___________
+Fight                                                             matched pair, nerve-linked,
+Hack                        Objects: external processor,          sonar-imaging, thermal-
+Move                        headjack, SkyRabbit                   imaging
+Operate
+Prowl                                                             Duster shotgun
+Shoot                                                                loud, scattershot
+Treat
+                                                                  External processor
+Agneya, the Infiltrator                                              encrypted, fast, firewall,
+
+Coax                          Stealthy ___________                linked
+
+Detect                        Short      ___________              Headjack
+                                                                     cerebral input, cochlear
+Fight                         Charismatic ___________
+                                                                  splice, encryption,
+Hack                          Philosophical ___________           experimental, firewall,
+                                                                  linked, nerve-linked, optical
+Move                          _________ ___________               splice
+
+Operate                     Objects: cybereyes, pheromone         Medkit
+Prowl                       glands, stinger                          bandages, linked, stims
+Shoot
+
+Treat
+
+Henchmen                      Penkar Twins                        Pheromone glands
+                              Coax                                   emotion control, implant,
+Durvasas                      Detect
+Coax                          Fight                               nerve-linked
+Detect                        Hack
+Fight                         Move                                Router patch
+Hack                          Operate                                derma-linked,
+Move                          Prowl
+Operate                       Shoot                               encryption, firewall, linked
+Prowl                         Treat
+Shoot                                                             Secure headjack
+Treat                             Synced                             cerebral input, derma-
+                              _________________
+    Paranoid                                                      linked, encryption,
+_________________             Objs: duster shotgun,               experimental, nerve-linked
+                              stealthsuit, stinger, white duster
+Objs: router patch, secure    jacket                              SkyRabbit
+headjack                                                             cam, linked, rotor-fans,
+
+"Doc" Kalkin                                                      stealth mode, thrusters
+Coax
+Detect                                                            Stealthsuit
+Fight                                                                derma-linked, linked,
+Hack
+Move                                                              thermal dampeners
+Operate
+Prowl                                                             Stinger
+Shoot                                                                silencer, small
+Treat
+                                                                  White duster jacket
+                                                                     distinctive, impact armor
+
+    Intense
+_________________
+
+Objs: brass knuckles, medkit
+
+
+                   Threat: Steiner Security Team
+
+Heavies                   Inscrutable  ___________          Objects
+                          Confident    ___________
+Erik Pelzer               Poetic       ___________          ARX-21
+Coax                      Sudden       ___________             burst fire, large, long-
+Detect                    _________    ___________
+Fight                                                       range, loud, stock
+Hack                      Objects: collapsible Jaguar SMG,
+Move                      slim kevlar, specs                Barker pistols
+Operate                                                        loud, matched pair,
+Prowl
+Shoot                                                       powerful
+Treat
+                                                            Baton
+Kara Schor                Impressive   ___________             blunt
+Coax                      Beautiful    ___________
+Detect                    Icy          ___________          Collapsible Jaguar SMG
+Fight                     Brutal       ___________             burst fire, collapsible,
+Hack                      _________    ___________
+Move                                                        linked, scope, silencer
+Operate                   Objects: ARX-21, slim kevlar
+Prowl                                                       DAR sniper rifle
+Shoot                                                          cam, large, laser sight,
+Treat
+                                                            linked, long-range, scope,
+Henchmen                                                    silencer
+
+Catharina                 Margot                            Griller
+Coax                      Coax                                 armored, burst fire, cam,
+Detect                    Detect
+Fight                     Fight                             gun, linked, mic, rubber
+Hack                      Hack                              bullets, treads
+Move                      Move
+Operate                   Operate                           Monorunner
+Prowl                     Prowl                             (spheelcycle)
+Shoot                     Shoot
+Treat                     Treat                                3D-shocks, linked,
+                                                            spheel, turbo
+    Voluptuous                Keen
+_________________         _________________                 Operator specs
+                                                               cam, display, gesture
+Objs: barker pistols, slim kevlar, Objs: DAR sniper rifle,
+                                                            input, linked, performance
+Monorunner                stealthsuit                       monitor, sound, tactical
+                                                            overlay
+Ruprecht                  Sophia
+Coax                      Coax                              Slim kevlar
+Detect                    Detect                               ballistic armor, concealed
+Fight                     Fight
+Hack                      Hack                              Specs
+Move                      Move                                 display, gesture input,
+Operate                   Operate
+Prowl                     Prowl                             linked, sound
+Shoot                     Shoot
+Treat                     Treat                             Stealthsuit
+                                                               linked, thermal
+
+                                                            dampeners
+
+    Strong                    Dexterous
+_________________         _________________
+
+Objs: baton, slim kevlar  Objs: griller, operator specs
+
+
+               Threat: United Orbitmen Enforcers
+
+Heavies                         Acidic      ___________      Object Pool
+                                Ruthless    ___________
+Brygida                         Convincing  ___________      Barker pistol
+Coax                            Logical     ___________         loud, powerful
+Detect                          _________   ___________
+Fight                                                        Baseball bat
+Hack               Objects: knife, specs, 3 spyder              blunt
+Move               drones
+Operate                                                      Buzzer drone
+Prowl                           Gruff       ___________         cam, gun, linked, mic,
+Shoot                           Angry       ___________
+Treat                           Vicious     ___________      rotor-fan
+                                Heavy       ___________
+Carolus                         _________   ___________      Cyberleg
+Coax                                                            nerve-linked, strong
+Detect             Objects: baseball bat, iPatch
+Fight                                                        Knife
+Hack                            Helmi, HQ coordinator           sharp, small
+Move                            Coax
+Operate                         Detect                       iPatch
+Prowl                           Fight                           derma-linked, display,
+Shoot                           Hack
+Treat                           Move                         gesture input, implant,
+                                Operate                      linked, sound
+Henchmen                        Prowl
+                                Shoot                        Specs
+Bryan, rookie                   Treat                           display, gesture input,
+Coax
+Detect                                                       linked, sound
+Fight
+Hack                                                         Spyder drone
+Move                                                            adhesive legs, cam,
+Operate
+Prowl                                                        linked, mic, small
+Shoot
+Treat
+
+    Trusting                        Brainy
+_________________               _________________
+
+Objs: barker pistol, knife, specs Objs: buzzer drone, specs
+
+Muhammad, lookout
+Coax
+Detect
+Fight
+Hack
+Move
+Operate
+Prowl
+Shoot
+Treat
+
+    Nervous
+_________________
+
+Objs: barker pistol, cyberleg,
+specs

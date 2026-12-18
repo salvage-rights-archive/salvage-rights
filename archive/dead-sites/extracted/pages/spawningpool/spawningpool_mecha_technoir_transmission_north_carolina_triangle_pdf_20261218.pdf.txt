@@ -1,0 +1,828 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Collections/Anime%20%26%20Cartoon%20RPGs/3%29%20Common%20Tropes%20%26%20Themes/Mecha%20%26%20Kaiju/Technoir/Transmission%20-%20North%20Carolina%20Triangle.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_technoir_transmission_north_carolina_triangle_pdf_20261218.pdf
+TITLE: Transmission - North Carolina Triangle.pdf
+
+THE GREATER
+
+TRIANGLE
+
+OF NORTH CAROLINA
+
+                   A
+         TRANSMISSION
+
+
+The Greater Triangle Transmission is intended for use with the core rules found in                      , a high-
+tech hard-boiled roleplaying game by Jeremy Keller.
+Visit TechnoirRPG.com for more information and downloads.
+
+                                CREDITS
+
+Writing, Layout
+
+Ryven Cedrylle
+
+Design
+
+Jeremy Keller
+
+Art
+
+Kaitlynn Peavler
+
+Internal Playtesting
+
+Kyrinn Eis, Seth Blevins, Casey Peavler, John Mauney, Lexton Collins
+
+Special Thanks To:
+
+Jeremy Keller
+
+A                   Production
+
+                  CONTENTS
+
+                Exposition..................................................................... 3
+                Connections.................................................................. 4
+                Events............................................................................ 8
+                Factions......................................................................... 8
+                Locations.......................................................................9
+                Objects.......................................................................... 9
+                Threats.......................................................................... 10
+                Master Table..................................................................10
+                Tags............................................................................... 11
+
+   2
+
+
+               TECHNOLOGY
+
+In the late 1900's, corporations took advantage of low taxation and many hundred acres of available
+land in the mid-eastern region of North Carolina to create Research Triangle Park. The goal of the
+development was to create an aesthetically attractive area in which large companies could perform
+their R&D with physical and political privacy. Though the original tenants were diverse, large
+pharmaceutical firms eventually dominated the region pushing out all commerce that did not
+support their functioning. These firms still stand, though most have branched out into related fields
+such as genetic engineering and mega-agriculture. The ever-looming influence of the Bible Belt plus
+good old Southern tradition prevented 'artificial' life technologies such as cybernetics or electronic
+subdermal implants from taking root in favor of more 'natural' or 'organic' methods. Attaching a
+bionic arm may be a social faux pas, but regrowing one using 'all-natural' and 'locally produced'
+pharmaceuticals (actually synthesized from various non-native plant and animal species raised in a
+lab or greenhouse) seems perfectly fine around these parts. In fact, it's quite amazing what folks will
+accept as "natural" sometimes.
+
+              ENVIRONMENT
+
+Residents of the Triangle take great pride in what they call their 'pristine wildernesses.' Most of the
+time these supposed 'preservations' are in fact built around megacorp headquarters or universities,
+both as a display of influence and a buffer against spies, protesters and the government. Stray too far
+and you will soon end up in what's now simply called the Interior - the former cities of Raleigh,
+Durham, Cary, Morrisville, Carrboro and Chapel Hill. This sprawling mass of haphazard urban
+planning houses most of the middle and lower class populations and service industries. While not
+terribly dirty, the Interior is vastly overcrowded and unpleasant to view since much of the original
+natural beauty was transplanted for 'protection.'
+
+                  SOCIETY
+
+The relative affluence of the Triangle during the difficult economic times of the early 21st century
+attracted a wide variety of emigrants from across wildly different cultures and backgrounds.
+Unfortunately, some of these cultures did not mesh well together and racial tensions reignited,
+further aggravated by a new structure of ethnic social stratification. Well-educated immigrants from
+East Asia - particularly Chinese and Indian - took the lion's share of the high-paying technical
+pharmaceutical work. The "native" population, most of which had some combination of Caucasian,
+African and Hispanic heritage, failed to catch up to the rapidly progressing technology and were
+largely relegated to unskilled labor. Reaction to the Asian immigration influx created 'purist' groups
+among each of the various "native" ethnicities. The purist groups tend to be small due to the difficulty
+of proving single-ethnic heritage but the few that exist can be vicious.
+
+                                                                  THE TRIANGLE 3
+
+
+Muralikrishna Upasani CONNECTIONS
+
+A high-level research scientist at Nimbus Pharmaceuticals.
+
+COAX     11333      Snarky
+DETECT   11133      Detail-Oriented
+FIGHT    13333      Steady
+HACK     11333
+MOVE     13333  Objects: medkit, SkyRabbit, specs
+OPERATE  11133  Favors: deal, ride shark
+PROWL    13333
+SHOOT    13333
+TREAT    11113
+
+Michele Pennington
+
+Former Navy Seal turned stay-at-home mom... supposedly.
+
+COAX     11333      Tenacious
+DETECT   11333      Protective
+FIGHT    11133      Saucy
+HACK     13333
+MOVE     11333  Objects: stealthsuit, stinger, baton
+OPERATE  13333  Favors: fix (guns, weapons), fence
+PROWL    11333
+SHOOT    11133
+TREAT    11333
+
+Shan Chen
+
+Professional Escort - in every sense ofboth words.
+
+COAX     11133      Smooth
+DETECT   11333      Alluring
+FIGHT    11333      Professional
+HACK     13333
+MOVE     11133  Objects: ARX-21, reflex stimulators, switchblade motorcycle
+OPERATE  13333  Favors: date, ride
+PROWL    13333
+SHOOT    11133
+TREAT    11333
+
+4
+
+
+Muralikrishna Upasani's Leads
+1d6 Un-connected                     Connected
+
+1 Shan Chen (connection)             Sandra San Jacinto (connection)
+
+2 Sex Scandal (event)                Pharmaceutical Recall (event)
+
+3 VistaBank (faction)                P.G. Cardinal Pharma (faction)
+
+4 Moore Square (location)            Silver Finch Winery (location)
+5 The Number (object)                Black Glove Orchid (object)
+
+6 Intoxicated Revelers (threat)      T-Killers (threat)
+
+                    Michele Pennington's Leads
+1d6 Un-connected                     Connected
+
+1 Rev. RubyAnn Rhodeen (connection)  "Demon" Stevie Jones (connection)
+
+2 Poor Harvest (event)               A House Divided (event)
+
+3 Triangle Chamber (faction)         CaroLiberation Party (faction)
+
+4 The Beltline (location)            Umstead National Park (location)
+5 Cacalackey BBQ Sauce (object)      Silent Consuela (object)
+
+6 Furyies (threat)                   Derrin Law Offices (threat)
+
+1d6 Un-connected              Shan Chen's Leads
+
+                                                  Connected
+
+1 Michele Pennington (connection)    Muralikrishna Upasani (connection)
+
+2 Purist Riot (event)                Failed Experiment (event)
+
+3 The Blue Committee (faction)       Gardeners of Eden (faction)
+
+4 Franklin Street (location)         Erimus Stadium (location)
+5 Stormy (object)                    Ram's Horn (object)
+
+6 CyberPak (threat)                  Raging Bulls (threat)
+
+                                                             THE TRIANGLE 5
+
+
+Sandra San Jacinto
+
+A body modifications artist operating out ofthe Orange sector ofthe Interior.
+
+COAX     13333      Particular
+DETECT   11333      Discreet
+FIGHT    13333      Savvy
+HACK     11113
+MOVE     11333  Objects: medkit, knife, barker, Kevlar vest, cyberhand, headjack
+OPERATE  11333  Favors: fix (cybernetics), splice
+PROWL    11133
+SHOOT    13333
+TREAT    11333
+
+Rev. RubyAnn Rhodeen
+
+Shepherd ofthe First Fellowship ofVictory - Yates Temple campus.
+
+COAX     11133      Spiritual
+DETECT   11133      Dauntless
+FIGHT    13333      Charismatic
+HACK     13333
+MOVE     11333  Objects: baton
+OPERATE  11333  Favors: shark, date, fence
+PROWL    11333
+SHOOT    13333
+TREAT    11133
+
+"Demon" Stevie Jones
+
+Technician at Lloyd's Auto and illegal street racing champion.
+
+COAX     13333      Daredevil
+DETECT   11333      Dextrous
+FIGHT    11333      Gearhead
+HACK     11133
+MOVE     11333  Objects: goblin muscle car, switchblade motorcycle, spyder
+OPERATE  11113  Favors: chop, ride
+PROWL    13333
+SHOOT    11333
+TREAT    13333
+
+6
+
+
+                  Sandra San Jacinto's Leads
+1d6 Un-connected                      Connected
+
+1 Muralikrishna Upasani (connection)  Rev. RubyAnn Rhodeen (connection)
+
+2 Pharmaceutical Recall (event)       Poor Harvest (event)
+
+3 CaroLiberation Party (faction)      The Blue Committee (faction)
+
+4 Erimus Stadium (location)           Moore Square (location)
+5 Silent Consuela (object)            Cacalackey BBQ Sauce (object)
+
+6 T-Killers (threat)                  Furyies (threat)
+
+Rev. RubyAnn Rhodeen's Leads
+1d6 Un-connected                      Connected
+
+1 "Demon" Stevie Jones (connection)   Shan Chen (connection)
+
+2 A House Divided (event)             Sex Scandal (event)
+
+3 P.G. Cardinal Pharma (faction)      Triangle Chamber (faction)
+
+4 Silver Finch Winery (location)      Franklin Street (location)
+5 Black Glove Orchid (object)         The Number (object)
+
+6 Derrin Law Offices (threat)         Intoxicated Revelers (threat)
+
+1d6 Un-connected"Demon" Stevie Jones' Leads
+                                      Connected
+
+1 Sandra San Jacinto (connection)     Michele Pennington (connection)
+
+2 Failed Experiment (event)           Purist Riot (event)
+
+3 Gardeners of Eden (faction)         VistaBank (faction)
+
+4 Umstead National Park (location)    The Beltline (location)
+5 Ram's Horn (object)                 Stormy (object)
+
+6 Raging Bulls (threat)               CyberPak (threat)
+
+                                                           THE TRIANGLE 7
+
+
+                   EVENTS
+
+Pharmaceutical Recall
+
+A lot ofcommon drug is recalled when patients begin to experience bizarre side effects.
+
+A House Divided
+
+UNC squares offagainst Duke in an ACC sporting event.
+
+Sex Scandal
+
+A prominent regional figure is accused ofcrossing taboo moral or ethic lines.
+
+Purist Riot
+
+A purist group attempts to lay claim to a certain section ofthe Interior.
+
+Failed Experiment
+
+Genetic experimentation has gone awry; the results are about to be made public.
+
+Poor Harvest
+
+Sporadic rainfall and a resistant insect invasion threatens the food and water supply.
+
+                 FACTIONS
+
+P.G. Cardinal Pharma
+
+The largest pharmaceutical megacorp in the Triangle.
+
+VistaBank
+
+Specializes in business and research loans. They own some small bit ofnearly everything.
+
+Triangle Chamber
+
+A formerly respected volunteer organization whose glory days seem well behind them.
+
+CaroLiberation Party
+
+Fledgling political party insistent on the necessity ofsecession for survival.
+
+Gardeners of Eden
+
+A religious organization dedicated to the purity ofnatural life. It manages to be remarkably
+cruel, yet non-violent.
+
+The Blue Committee
+
+Composed ofrepresentatives from all the major universities, this informal network effectively
+controls the direction ofeducation and research for the state.
+
+  8
+
+
+                LOCATIONS
+
+Franklin Street
+
+College hangout street, known for its seedy dives and colorful characters.
+
+Moore Square
+
+The seat ofthe state government - whatever that's worth nowadays.
+
+The Beltline
+
+Series ofstate multi-levelled freeways that circle the Interior.
+
+Silver Finch Winery
+
+One ofthe last independent wineries in the Triangle.
+
+Erimus Stadium
+
+Multi-purpose sports arena which hosts nearly all minor and major league events.
+
+Umstead National Park
+
+One ofthe last remaining public forests. All manner ofillicit dealings occur here.
+
+                  OBJECTS
+
+Ram's Horn
+
+Blanked stem cells used to create organic prosthetics.
+  delicate, small, organic
+
+Stormy
+
+Named for a local sports mascot, this genetically-engineered pig is worth big money.
+  heavy, large, smart, linked
+
+The Number
+
+Electronic key to a major CEO's bank account, currently on a portable drive.
+  encryption, firewall, tough
+
+Silent Consuela
+
+A top-secret energy weapon stolen from nearby Ft. Bragg.
+  energy weapon, stolen, powerful, laser-sight, silencer
+
+Cacalackey BBQ Sauce
+
+The newest street drug. Rumor says is was leaked as a cheap way to do human testing.
+  experimental, drug, quick, reflexive, popular
+
+Black Glove Orchid
+
+A rare plant specimen; its extract can be both poison and medicine.
+  toxic, stims, organic, medicinal
+                                                                  THE TRIANGLE 9
+
+
+                  THREATS
+
+CyberPak
+
+A cabal ofhackers based out ofNC State University.
+
+Derrin, Derrin and Derrin Law Offices
+
+Legal counsel for most megacorps in the Triangle. They have significant dirt on nearly all ofthe
+circuit judges.
+
+T�Killers
+
+Corporate mercernaries specializing in pharma and biotech black ops.
+
+Furyies
+
+Humans with animal-derived implants who now feel more beast than beauty.
+
+Raging Bulls
+
+Violent ethnic purist street gang.
+
+Intoxicated Revelers
+
+They're drunk or high or.. something. It's kind ofhard to tell which.
+
+                  Master Table [1d6 by 1d6]
+               1                     2                     3
+
+1 Connections  Muralikrishna Upasani Michele Pennington Shan Chen
+2 Events
+3 Factions     Pharmaceutical Recall A House Divided Sex Scandal
+4 Locations
+5 Objects      P.G. Cardinal Pharma VistaBank              Triangle Chamber
+6 Threats
+               Franklin Street       Moore Square          The Beltline
+1 Connections
+2 Events       Ram's Horn            Stormy                The Number
+3 Factions
+4 Locations    CyberPak              Derrin Law            T-Killers
+5 Objects
+6 Threats      4                     5                     6
+               Sandra San Jacinto    Rev. RubyAnn Rhodeen  "Demon" Stevie Jones
+               Purist Riot           Failed Experiment     Poor Harvest
+                                     Gardeners of Eden
+               CaroLiberation Party  Erimus Stadium        Blue Committee
+               Silver Finch Winery   Cacalackey BBQ Sauce  Umstead National Park
+               Silent Consuela       Raging Bulls          Black Glove Orchid
+               Furyies                                     Intoxicated Revelers
+
+10
+
+
+                    TAGS
+
+Some of the objects in this Transmission use unique tags. The descriptions of these tags are found
+here. Some tags mention that they trump other tags. Remember that this means the trumped tag
+can't be used to defend against an action using the trumping tag.
+calming: optimizes a sound for the most pleasant harmonics
+chemical sensor: detects trace amounts ofairborne chemicals
+coiling: can be rolled up or tucked without hindering function
+delicate: subject to damage under even normal conditions
+drug: will apply the "high" negative tag as though given by a Dealer
+energy weapon: weapon utilizing electricity, photons or fire (trumps ballistic and impact armors)
+fast-healing: passively promotes rapid healing ofwounds and injuries
+fine-control: can be used to mark a very specific target or relay a complex message
+frequency modulation: alter the tone and pitch ofsounds to match a desired pattern
+heightened balance: augments the inner ear function for superior balance and spatial orientation
+high-frequency: receives and/or creates sound above normal human range
+low-frequency: received and/or creates sound below normal human range
+medicinal: useful for treating pathogens like bacteria or viruses
+organic: tissue indistinguishable from normal body tissue without surgical examination
+plume-dispersion: can be used to mark a wide area or multiple targets
+popular: in high demand across the population; as good as Kreds
+prehensile: another limb that articulates as well as an arm
+smart: an object or entity raised to human-level intelligence
+toxic: causes damage by ingestion, inhalation or absorption
+Upgrades with the organic tag such as venom glands and tails are implanted using the deal favor
+instead of splice.
+
+                                                                  THE TRIANGLE 11
+
+
+Heavies                           Threat: CyberPak                    Object Pool
+
+L33tPlaYa, alpha 1              Trigger-Happy                       Headjack
+COAX 1 1 1 3 3                  Suspicious                            cerebral input,
+DETECT 1 1 3 3 3                Bombastic
+FIGHT 1 1 3 3 3              Objects: headjack, stinger, buzzer     experimental, linked, nerve-
+HACK 1 1 1 1 3                                                      linked
+MOVE 1 1 3 3 3                  Quick                               Stinger
+OPERATE 1 1 3 3 3               Thorough
+PROWL 1 3 3 3 3                 Confident                             small
+SHOOT 1 1 1 1 3              Objects: cybereyes, flexisteel gloves  Buzzer
+TREAT 1 3 3 3 3              router patch, goblin musclecar
+Gam3f13nd, alpha 2                                                    camera, linked, mic,
+COAX 1 1 3 3 3                                                      rotor-fan
+DETECT 1 1 1 3 3                                                    Cybereyes
+FIGHT 1 1 1 3 3
+HACK 1 1 1 3 3                                                        cam, display, nerve-
+MOVE 1 1 3 3 3                                                      linked, matched-pair
+OPERATE 1 1 1 1 3                                                   Flexisteel gloves
+PROWL 1 1 3 3 3
+SHOOT 1 3 3 3 3                                                       blunt, strong
+TREAT 1 3 3 3 3                                                     Goblin musclecar
+
+Henchmen                       R3n3gad3, beta 2                       linked, passengers,
+                                                                    spheels, turbo
+Blac0ps76, beta 1              COAX 1 3 3 3 3                       Medkit
+COAX 1 3 3 3 3                 DETECT 1 1 3 3 3
+DETECT 1 1 3 3 3               FIGHT 1 1 1 3 3                        bandages, linked, stims
+FIGHT 1 3 3 3 3                HACK 1 1 1 1 3                       Specs
+HACK 1 1 1 3 3                 MOVE 1 1 1 3 3
+MOVE 1 1 3 3 3                 OPERATE 1 3 3 3 3                      display, gesture input,
+OPERATE 1 3 3 3 3              PROWL 1 3 3 3 3                      linked, sound
+PROWL 1 1 1 3 3                SHOOT 1 3 3 3 3                      Knife
+SHOOT 1 1 3 3 3                TREAT 1 1 3 3 3
+TREAT 1 1 1 3 3                                                       sharp, small, derma-
+                                  Wild                              linked
+   Loyal                                                            Vocaloid
+
+Obj: medkit, stinger, specs    Obj: knife, specs                      calming, frequency
+                                                                    modulation, loud
+W1zzard, gamma                 R0ut3r, gamma                        Spyder
+
+COAX 1 1 1 1 3                 COAX 1 3 3 3 3                         camera, linked, adhesive
+DETECT 1 1 3 3 3               DETECT 1 1 3 3 3                     legs, mic, small, thermal
+FIGHT 1 3 3 3 3                FIGHT 1 1 3 3 3                      imaging, sonar imaging
+HACK 1 1 1 3 3                 HACK 1 1 1 3 3
+MOVE 1 1 3 3 3                 MOVE 1 1 3 3 3
+OPERATE 1 3 3 3 3              OPERATE 1 1 1 1 3
+PROWL 1 1 3 3 3                PROWL 1 3 3 3 3
+SHOOT 1 1 3 3 3                SHOOT 1 1 3 3 3
+TREAT 1 3 3 3 3                TREAT 1 3 3 3 3
+
+   Keen                           Hyperactive
+
+Obj: specs, stinger, vocaloid  Obj: specs, spyder
+
+
+       Threat: Derrin, Derrin and Derrin                     Law Offices
+Heavies                                                          Object Pool
+
+Jaci Derrin, senior partner                                   Jacobson's organ
+COAX 1 1 1 1 1 Studious                                          organic, chemical sensor
+DETECT 1 1 1 1 3 Stoic
+FIGHT 1 3 3 3 3 Comely                                        Stinger
+HACK 1 1 3 3 3                                                   small
+MOVE 1 1 3 3 3
+OPERATE 1 1 1 3 3 Objects: specs, vocaloid, aCar              Switchblade motorcycle
+PROWL 1 1 3 3 3                                                  3-d shocks, linked,
+SHOOT 1 3 3 3 3
+TREAT 1 3 3 3 3                                               spheel, turbo
+Kelly Derrin, senior partner                                  Pinna musculature
+COAX 1 1 1 1 3 Dramatic
+DETECT 1 1 1 3 3 Sly                                             organic, mic, high-
+FIGHT 1 1 3 3 3 Sharp                                         frequency, low-frequency
+HACK 1 1 1 3 3                                                Router patch
+MOVE 1 1 3 3 3
+OPERATE 1 1 3 3 3                                                derma-linked, linked,
+PROWL 1 1 3 3 3 Objects: spyder, specs, stinger               encryption, firewall
+SHOOT 1 1 3 3 3 switchblade motorcycle                        Manual-drive car
+TREAT 1 3 3 3 3
+                                                                 passengers, spheels,
+Henchmen                       Rosa Vargas, paralegal         turbo
+                               COAX 1 1 3 3 3                 Subdermal memory
+Trisha Derrin, junior partner  DETECT 1 1 1 1 3
+COAX 1 1 1 1 3                 FIGHT 1 1 3 3 3                   small, nerve-linked,
+DETECT 1 1 3 3 3               HACK 1 1 1 3 3                 derma-linked, cerebral
+FIGHT 1 3 3 3 3                MOVE 1 1 3 3 3                 input
+HACK 1 3 3 3 3                 OPERATE 1 3 3 3 3              Specs
+MOVE 1 1 1 3 3                 PROWL 1 3 3 3 3
+OPERATE 1 3 3 3 3              SHOOT 1 1 3 3 3                   display, gesture input,
+PROWL 1 1 3 3 3                TREAT 1 3 3 3 3                linked, sound
+SHOOT 1 3 3 3 3                                               Vocaloid
+TREAT 1 1 1 3 3                   Ruthless
+                                                                 calming, frequency
+   Ambitious                                                  modulation, loud
+                                                              Spyder
+Obj: specs                     Obj: Jacobson's organ, pinna
+                               musculature                       camera, linked, adhesive
+Rajesh Sawant, associate       Leif Gundersson, intern        legs, mic, small, thermal
+COAX 1 1 1 3 3                 COAX 1 1 1 3 3                 imaging, sonar imaging
+DETECT 1 1 3 3 3               DETECT 1 1 3 3 3
+FIGHT 1 3 3 3 3                FIGHT 1 1 3 3 3
+HACK 1 1 1 3 3                 HACK 1 1 1 3 3
+MOVE 1 1 3 3 3                 MOVE 1 3 3 3 3
+OPERATE 1 3 3 3 3              OPERATE 1 1 1 1 1
+PROWL 1 1 3 3 3                PROWL 1 3 3 3 3
+SHOOT 1 3 3 3 3                SHOOT 1 3 3 3 3
+TREAT 1 1 1 3 3                TREAT 1 3 3 3 3
+
+   Unassuming                     Solid
+
+Obj: specs, router patch       Obj: specs, manual-drive car, baton
+subdermal memory
+
+
+Heavies                             Threat: T�Killers                Object Pool
+
+Mbalia, squad leader             Deadeye                           ARX-21
+COAX 1 1 1 3 3                   Calculating                         burst fire, long-range,
+DETECT 1 1 1 3 3                 Intimidating
+FIGHT 1 1 1 1 3               Objects: ARX-21, duster shotgun      loud, large, stock
+HACK 1 1 3 3 3                Kevlar vest, synthscales, medkit     Jaguar smg
+MOVE 1 1 3 3 3
+OPERATE 1 3 3 3 3                                                    burst fire
+PROWL 1 3 3 3 3                                                    Duster shotgun
+SHOOT 1 1 1 1 3
+TREAT 1 3 3 3 3                                                      loud, scattershot
+                                                                   Sonic grenade
+Ghanta, second-in-command
+COAX 1 1 3 3 3 Quick                                                 loud, thrown
+DETECT 1 1 1 1 3 Thorough                                          Kevlar vest
+FIGHT 1 1 1 3 3 Confident
+HACK 1 1 3 3 3                                                       ballistic armor, conditon-
+MOVE 1 1 1 3 3                                                     monitor
+OPERATE 1 3 3 3 3                                                  Synthscales
+PROWL 1 1 3 3 3 Objects: jaguar submachine gun, sonic
+SHOOT 1 1 1 3 3 grenade, Kevlar vest, synthscales                    organic, impact armor
+TREAT 1 3 3 3 3                                                    Pinna musculature
+
+Henchmen                           Nonoyama, pilot                   organic, mic, high-
+                                   COAX 1 1 3 3 3                  frequency, low-frequency
+Velazquez, reconnaisance           DETECT 1 1 1 3 3                Jacobson's organ
+COAX 1 3 3 3 3                     FIGHT 1 1 3 3 3
+DETECT 1 1 1 3 3                   HACK 1 3 3 3 3                    organic, chem sensor
+FIGHT 1 1 3 3 3                    MOVE 1 3 3 3 3                  SkyRabbit
+HACK 1 3 3 3 3                     OPERATE 1 1 1 1 3
+MOVE 1 1 1 3 3                     PROWL 1 3 3 3 3                   cam, linked, rotorfan,
+OPERATE 1 1 3 3 3                  SHOOT 1 1 1 3 3                 thrusters, passangers, gun,
+PROWL 1 1 1 3 3                    TREAT 1 3 3 3 3                 burst fire
+SHOOT 1 1 3 3 3                                                    Medkit
+TREAT 1 3 3 3 3                       Ace
+                                                                     organic, bandages, stims,
+   Stealthy                                                        fast-healing
+                                                                   Cybereyes
+Obj: Jacobson's organ, pinna       Obj: SkyRabbit, duster shotgun
+musculature, stinger, synthscales                                    cam, nerve-linked,
+Sutter, sniper                     das Choudri, support            sonar-imaging, themal-
+COAX 1 3 3 3 3                     COAX 1 3 3 3 3                  imaging, infrafed
+DETECT 1 1 1 3 3                   DETECT 1 1 3 3 3                Sniper rifle
+FIGHT 1 1 3 3 3                    FIGHT 1 1 3 3 3
+HACK 1 3 3 3 3                     HACK 1 3 3 3 3                    large, long-range,
+MOVE 1 1 3 3 3                     MOVE 1 1 1 3 3                  silencer, stock, powerful
+OPERATE 1 3 3 3 3                  OPERATE 1 1 3 3 3               Stealthsuit
+PROWL 1 1 3 3 3                    PROWL 1 3 3 3 3
+SHOOT 1 1 1 1 1                    SHOOT 1 1 3 3 3                   linked, themal
+TREAT 1 3 3 3 3                    TREAT 1 1 1 1 3                 dampeners
+
+   Calm                               Intuitive
+
+Obj: sniper rifle, cybereyes       Obj: medkit, duster shotgun
+stealthsuit
+
+
+Heavies                      Threat: Furyies                       Object Pool
+
+Tigress, den mother      Stocky                                  Heightened pheromones
+COAX 1 1 1 3 3           Territorial                               organic, fine-control,
+DETECT 1 1 1 3 3         Maternal
+FIGHT 1 1 1 1 3       Objects: Jacobson's organ, pinna           plume dispersion
+HACK 1 3 3 3 3        musculature, heightened pheromones,        Claws or Fangs
+MOVE 1 1 1 3 3        claws, tail, nictitating membrane
+OPERATE 1 3 3 3 3        Lithe                                     organic, sharp
+PROWL 1 1 1 1 3          Dominant                                Tail
+SHOOT 1 3 3 3 3          Paternal
+TREAT 1 3 3 3 3       Objects: Jacobson's organ, pinna             organic, heightened
+Wolf, den father      musculature, heightened pheromones,        balance
+COAX 1 1 1 1 3        claws, tail, facilitated appendix          Nictitating membrane
+DETECT 1 1 3 3 3
+FIGHT 1 1 1 1 3                                                    organic, protective,
+HACK 1 1 3 3 3                                                   toxin-filter (eyes only)
+MOVE 1 1 1 3 3                                                   Facilitated appendix
+OPERATE 1 3 3 3 3
+PROWL 1 1 3 3 3                                                    organic, toxin-filter
+SHOOT 1 3 3 3 3                                                  Synthscales
+TREAT 1 1 3 3 3
+                                                                   organic, impact armor
+Henchmen                       Fox, public relations             Pinna musculature
+                               COAX 1 1 1 1 3
+Jackal, comic relief           DETECT 1 1 1 3 3                    organic, mic, high-
+COAX 1 1 1 3 3                 FIGHT 1 3 3 3 3                   frequency, low-frequency
+DETECT 1 3 3 3 3               HACK 1 1 3 3 3                    Jacobson's organ
+FIGHT 1 1 3 3 3                MOVE 1 1 3 3 3
+HACK 1 1 1 3 3                 OPERATE 1 3 3 3 3                   organic, chem sensor
+MOVE 1 1 1 3 3                 PROWL 1 1 1 3 3                   Specs
+OPERATE 1 3 3 3 3              SHOOT 1 3 3 3 3
+PROWL 1 1 1 3 3                TREAT 1 3 3 3 3                     display, gesture input,
+SHOOT 1 3 3 3 3                                                  linked, sound
+TREAT 1 3 3 3 3                   Clever                         Vocaloid
+
+   Witty                                                           calming, frequency
+                                                                 modulation, loud
+Obj: Jacobson's organ, specs,  Obj: Jacobson's organ, vocaloid,  Venom gland
+claws                          pinna musculature, tail
+Viper, enforcement             Binturong, quartermaster            organic, toxic, bite-
+COAX 1 3 3 3 3                 COAX 1 1 1 3 3                    delivery
+DETECT 1 1 1 3 3               DETECT 1 1 3 3 3                  Prehensile tail
+FIGHT 1 1 1 1 3                FIGHT 1 1 3 3 3
+HACK 1 3 3 3 3                 HACK 1 3 3 3 3                      organic, heightened
+MOVE 1 1 3 3 3                 MOVE 1 1 1 3 3                    balance, coiling, prehensile
+OPERATE 1 3 3 3 3              OPERATE 1 1 3 3 3
+PROWL 1 1 1 3 3                PROWL 1 3 3 3 3
+SHOOT 1 3 3 3 3                SHOOT 1 3 3 3 3
+TREAT 1 1 3 3 3                TREAT 1 1 1 3 3
+
+   Calm                           Intuitive
+
+Obj: Jacobson's organ, fangs   Obj: Jacobson's organ,
+synthscales, venom gland       prehensile tail
+
+
+Heavies                      Threat: Raging Bulls                     Object Pool
+
+Beast, disciplinarian        Brutal                                 Goblin musclecar
+COAX 1 3 3 3 3               Sadistic                                 linked, passengers,
+DETECT 1 1 3 3 3             Bulky
+FIGHT 1 1 1 1 3           Objects: goblin musclecar, nail bat,      spheels, turbo
+HACK 1 1 3 3 3            duster shotgun, riot shield               Nail bat
+MOVE 1 1 1 1 3
+OPERATE 1 1 1 3 3            Flamboyant                               blunt, large, sharp
+PROWL 1 1 3 3 3              Hot-headed                             Tail
+SHOOT 1 1 3 3 3              Destructive
+TREAT 1 1 3 3 3           Objects: flamethrower, goblin               organic, heightened
+Blaze, communications     musclecar, flexisteel gloves, cybereyes   balance, coiling
+COAX 1 1 1 3 3                                                      Duster shotgun
+DETECT 1 1 3 3 3
+FIGHT 1 1 3 3 3                                                       loud, scattershot
+HACK 1 3 3 3 3                                                      Riot shield
+MOVE 1 1 1 3 3
+OPERATE 1 1 1 3 3                                                     protective
+PROWL 1 1 1 3 3                                                     Flamethrower
+SHOOT 1 1 1 3 3
+TREAT 1 3 3 3 3                                                       energy weapon
+                                                                    Flexisteel gloves
+Henchmen                  Famine, saboteur
+                          COAX 1 1 1 1 3                              blunt, strong
+War, instigator           DETECT 1 1 1 1 3                          Cybereyes
+COAX 1 1 1 3 3            FIGHT 1 3 3 3 3
+DETECT 1 1 3 3 3          HACK 1 3 3 3 3                              cam, display, nerve-liked,
+FIGHT 1 1 1 3 3           MOVE 1 1 3 3 3                            ocular screen, matched pair
+HACK 1 3 3 3 3            OPERATE 1 3 3 3 3                         Specs
+MOVE 1 1 3 3 3            PROWL 1 1 1 3 3
+OPERATE 1 3 3 3 3         SHOOT 1 3 3 3 3                             display, gesture input,
+PROWL 1 1 3 3 3           TREAT 1 3 3 3 3                           linked, sound
+SHOOT 1 1 1 3 3                                                     Vocaloid
+TREAT 1 3 3 3 3              Eager
+                                                                      calming, frequency
+   Impetuous                                                        modulation, loud
+                                                                    Barker pistol
+Obj: barker pistol, knife, aCar Obj: vocaloid, aCar, knife
+                                                                      loud, powerful
+Pestilence, infiltration  Plague, clean-up                          aCar
+COAX 1 1 3 3 3            COAX 1 3 3 3 3
+DETECT 1 1 3 3 3          DETECT 1 1 1 3 3                            automatic, linked,
+FIGHT 1 1 3 3 3           FIGHT 1 3 3 3 3                           passengers, spheels
+HACK 1 1 3 3 3            HACK 1 1 3 3 3                            Knife
+MOVE 1 1 1 3 3            MOVE 1 3 3 3 3
+OPERATE 1 3 3 3 3         OPERATE 1 1 3 3 3                           sharp, small
+PROWL 1 1 3 3 3           PROWL 1 3 3 3 3                           ARX-21
+SHOOT 1 3 3 3 3           SHOOT 1 1 1 1 1
+TREAT 1 1 1 3 3           TREAT 1 1 3 3 3                             burst fire, long-range,
+                                                                    loud, large, stock
+   Deceptive                 Heartless
+
+Obj: aCar, tail, specs, barker pistol Obj: ARX-21, aCar, cybereyes
+
+
+Heavies            Threat: Intoxicated Revelers                    Object Pool
+
+Waseem                                                       aCar
+COAX 1 1 3 3 3 Angry
+DETECT 1 1 3 3 3 Proud                                       automatic, linked
+                                                             passengers, spheels
+FIGHT 1 1 1 3 3 Obnoxious
+HACK 1 3 3 3 3
+MOVE 1 1 1 3 3                                               Claws
+                                                             organic, sharp
+OPERATE 1 1 1 3 3 Objects: aCar, bat
+PROWL 1 1 3 3 3                                              Tail
+SHOOT 1 1 3 3 3
+TREAT 1 1 1 3 3                                              organic, heightened
+                                                             balance
+Raul
+COAX 1 1 1 3 3 Mischievous                                   Bat
+DETECT 1 1 3 3 3 Mouthy                                      blunt
+FIGHT 1 1 3 3 3 Educated
+HACK 1 1 1 1 3                                               Medkit
+MOVE 1 1 3 3 3                                               bandages, linked, stims
+OPERATE 1 1 3 3 3
+PROWL 1 1 3 3 3 Objects: specs, bat                          Synthscales
+SHOOT 1 1 1 3 3                                              organic, impact armor
+TREAT 1 3 3 3 3
+                                                             Cyberhand
+Henchmen                                                     nerve-linked, dextrous,
+Kelsay             Jordan                                    detachable
+COAX 1 1 1 1 3     COAX 1 1 3 3 3
+DETECT 1 1 1 3 3   DETECT 1 3 3 3 3
+FIGHT 1 3 3 3 3    FIGHT 1 3 3 3 3                           Subdermal memory
+                                                             small, nerve-linked,
+HACK 1 1 3 3 3     HACK 1 1 1 3 3                            derma-linked, cerebral
+MOVE 1 3 3 3 3     MOVE 1 1 1 3 3
+OPERATE 1 1 1 3 3  OPERATE 1 3 3 3 3                         input
+
+PROWL 1 3 3 3 3    PROWL 1 1 1 3 3                           Specs
+SHOOT 1 3 3 3 3    SHOOT 1 3 3 3 3
+TREAT 1 1 3 3 3    TREAT 1 1 1 3 3                           display, gesture input,
+                                                             linked, sound
+Stalwart                  Cool
+                                                             Router patch
+Obj: aCar, medkit  Obj: specs, cyberhand                     derma-linked, linked,
+
+Jemel Evgeny encryption, firewall
+COAX 1 3 3 3 3     COAX 1 1 3 3 3
+DETECT 1 3 3 3 3   DETECT 1 3 3 3 3
+FIGHT 1 1 1 3 3    FIGHT 1 1 1 1 1
+HACK 1 1 1 1 3     HACK 1 3 3 3 3
+MOVE 1 1 1 3 3     MOVE 1 1 3 3 3
+OPERATE 1 1 1 3 3  OPERATE 1 1 3 3 3
+PROWL 1 3 3 3 3    PROWL 1 1 3 3 3
+SHOOT 1 3 3 3 3    SHOOT 1 3 3 3 3
+TREAT 1 3 3 3 3    TREAT 1 1 3 3 3
+
+Competitive               Fit
+
+Obj: subdermal memory, router Obj: tail, synthscales, claws
+patch, specs, aCar

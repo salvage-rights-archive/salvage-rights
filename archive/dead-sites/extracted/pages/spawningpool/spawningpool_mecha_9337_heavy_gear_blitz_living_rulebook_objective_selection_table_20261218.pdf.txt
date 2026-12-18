@@ -1,0 +1,52 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Dream%20Pod%209/Heavy%20Gear/9337%20-%20Heavy%20Gear%20Blitz%20Living%20Rulebook/Objective%20Selection%20Table%20and%20Cards%20Sheet.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_9337_heavy_gear_blitz_living_rulebook_objective_selection_table_20261218.pdf
+TITLE: Objective Selection Table and Cards Sheet.pdf
+
+Living Rulebook Ver. 2.0  OBJECTIVE SELECTION TABLE & CARDS
+Living Rulebook Ver. 2.0
+
+Objective Selection Table 15.3:
+
+#* Objective              Random Mirrored                             Objective Selection Method            Selected: Requires matching UA)
+                                                   Random Individual: Re-roll if UA does not match**        SK, SF, MN
+1 Assassinate                        -             SK, SF, MN                                               RC, PT, CV, HV
+                                                   RC, PT, CV, HV                                           GP, SK, ST, PT, HV
+2 Recon                              -             GP, SK, ST, PT, HV                                       GP, FS, ST, MT, HT, IN
+                                                   GP, FS, ST, MT, HT, IN                                   GP, SK, PT, LT, CV, IN
+3 Break the Line                     -             GP, SK, PT, LT, CV, IN                                   GP, FS, ST, MT, HT
+                                                   GP, FS, ST, MT, HT
+4 Hold                               -
+
+5 Capture                            -
+
+6 Wipe Them Out                      -
+
+*Casualties is always an objective.
+**Only re-roll once.
+
+#1 - Assassinate                                   #2 - Recon                                               #3 - Break the Line
+
+Assassinate (UA: SK, SF, MN): Destroy the          Recon (UA: RC, PT, CV, HV): Succeed in                   Break the Line (UA: GP, SK, ST, PT, HV): Have
+highest ranked enemy Commander model               using a Detailed Scan action to target any               one Combat Group with 50% or more of its starting
+to complete this objective. If the enemy           two enemy models (See 7.6). These models                 number of actions in an enemy deployment zone
+Commanding Officer is not deployed on the          must be from different units unless facing a             in the Cleanup phase of the last Round.
+Battlefield during deployment, randomly select     Force with only one unit. Note: Enemy models
+a Commander who has been deployed as the           includes destroyed enemy models.                                   #6 - Wide Them Out
+target. If no Commanders are deployed in the
+first Round randomly choose one in the earliest                  #5 - Capture
+Cleanup phase possible.
+
+                #4 - Hold
+
+Hold (UA: GP, FS, ST, MT, HT, IN): Before          Capture (UA: GP, SK, PT, LT, CV, IN): Before             Wipe Them Out (UA: GP, FS, ST, MT, HT):
+deployment, place two 40mm Hold objective          deployment your opponent must place two 40mm             Randomly select one deployed enemy combat
+markers outside your deployment zone. These        objective markers outside their deployment zone.         group in the cleanup phase of the first round.
+objectives must not be within 12" of each          These objectives must not be within 12" of each          The objective is successful if the combat
+other, or a board edge, and must be placed         other, or a board edge, and must be placed at            group is reduced to 50% or less of its starting
+at ground level. Select one objective secretly     ground level. Secretly select one of these objectives    number of actions. If no Combat Groups are
+to be the real Hold objective. The objective is    to to be your capture objective. Control this objective  deployed in the first Round randomly choose
+achieved if you Control this objective at the end  for two consecutive Cleanup phases to complete           one in the earliest Cleanup phase possible.
+of the game.                                       the objective.
+
+                                     Permission granted to photocopy or printout for personal use.

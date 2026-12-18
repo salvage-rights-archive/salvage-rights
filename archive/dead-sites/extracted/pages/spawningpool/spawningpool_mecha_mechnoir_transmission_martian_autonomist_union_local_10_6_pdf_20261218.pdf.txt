@@ -1,0 +1,814 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Technoir-Mechnoir/Mechnoir%20-%20Transmission%20-%20Martian%20Autonomist%20Union%2C%20Local%2010-6.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_mechnoir_transmission_martian_autonomist_union_local_10_6_pdf_20261218.pdf
+TITLE: Mechnoir - Transmission - Martian Autonomist Union, Local 10-6.pdf
+
+Martian Autonomist
+ Union, Local 10-6ers
+
+                 Six
+          The
+
+       A MECHNOIR TRANSMISSION
+
+
+The "Martian Autonomist Union" Transmission is for use with the core rules found in
+Technoir, a high-tech, hard-boiled roleplaying game by Jeremy Keller and the Mechnoir
+Player's Guide.
+
+Visit TechnoirRPG.com for more information and downloads.
+
+                      CREDITS
+
+Writing, Design
+Mark DiPasquale
+
+Layout
+Jeremy Keller
+
+Playtesting
+Daniel Bayn, Jeremy Keller, Colleen Riley
+
+                     CONTENTS
+
+         Exposition.................................................................. 3
+         Connections...............................................................4
+         Events......................................................................... 8
+         Factions...................................................................... 8
+         Locations.................................................................... 9
+         Objects....................................................................... 9
+         Threats......................................................................10
+
+                        MASTER TABLE
+
+           1               2                3
+                                            Reapo
+1 Connections Cass Ali     Quen Ying        Patch Day
+                                            Canaries
+2 Events   Cave-In         Diesel Sweeties  Ironfields
+                                            SL-1 Special
+3 Factions Abacusses       Bobs             Kaminsky's Legion
+
+4 Locations Asshole        Grue Country
+
+5 Objects  Kadmon Circuit  Kuzma's Father
+
+6 Threats  Carpenter's Raiders Infaux Sec
+
+2                          MECHNOIR TRANSMISSION
+
+
+                   TECHNOLOGY
+
+The anarcho-communist Sixers know rigs better than anyone: former techs, builders and
+truckers, they used modded mining and construction rigs to overthrow their corporate
+bosses, then created TALLY, an Artificial Intelligence, to ensure work was shared fairly for
+a change. TALLY scores each Sixers's work and resource usage; programming changes are
+reviewed and voted on by the entire faction.
+
+                   ENVIRONMENT
+
+Most Sixer communes are deep underground to protect against radiation, nestled in
+extinct lava tubes and ancient caves, using nuclear reactors to keep the lights on and
+surface elevators running. Interiors are mostly quickcrete and iron, with sturdy bulkheads
+and tunnels hidden behind elaborate augmented reality overlays. Emptied gas pockets
+and mining tunnels serve as impromptu stadiums for the weekend fights.
+
+                      SOCIETY
+
+"10-6" is old slang for "busy": TALLY keeps folks honest, and honest work keeps everyone
+alive. Weekend fights, both unarmed and in rigs, help blow off steam and settle argu-
+ments, and ubiquitous Interface links let Sixers to flirt, vote, and gossip even while rigged
+up. A knack for making do with what ya got earns friends and keeps scores up: TALLY
+loves efficiency. Every Sixers's expected to be a rigger, a comrade, and a revolutionary:
+loafers, luddites, and lurkers don't last long.
+
+4              [1D6 BY 1D6]       6
+Redeye                            UpgrayD
+Shaky Pyramid    5                Whistle Week
+Exiles           Softy Heisler    Hollers
+Route 6          Signal Lost      The Tsar
+Brewteria        Grinders         Rumble truck
+The Kimes        Sixer U          The Underminers
+                 The Gusev Doozy
+                 Sol's Glory
+
+MARTIAN AUTONOMIST UNION          3
+
+
+           CONNECTIONS
+
+Cass Ali
+
+Undefeated rig fighter, and don't you forget it. Loyal as hell, but hard to impress.
+
+Coax       Ace                          ______________________
+Detect     Cocky                        ______________________
+Fight      Relentless                   ______________________
+Hack       ____________________         ______________________
+Move       ____________________         ______________________
+Operate
+Prowl      Objects: duello suit, reflex stimulators, skulljack, arena
+Shoot      warsaw
+Treat
+           Favors: fence, ride, stable
+
+Quen Ying
+
+Promoter, bookie, and fight fixer, not that anyone's ever proved the last one.
+
+Coax       Calculating                  ______________________
+Detect     Generous                     ______________________
+Fight      Intimidating                 ______________________
+Hack       ____________________         ______________________
+Move       ____________________         ______________________
+Operate
+Prowl      Objects: stinger pistol, envirosuit, specs
+Shoot
+Treat      Favors: date, shark, stable
+
+Reapo
+
+Splicer and organ dealer. Don't ask too many questions about the merchandise.
+
+Coax       Practiced                    ______________________
+Detect     Precise                      ______________________
+Fight      Sociopath                    ______________________
+Hack       ____________________         ______________________
+Move       ____________________         ______________________
+Operate
+Prowl      Objects: envirosuit, cybereyes, cyberhands
+Shoot
+Treat      Favors: fix (external computing, implants, weapons), splice
+
+4          MECHNOIR TRANSMISSION
+
+
+                         CASS ALI'S LEADS
+
+1d6 Un-connected                Connected
+
+1 Quen Ying (connection)        Softy Heisler (connection)
+
+2 Whistle Week (event)          Diesel Sweeties (event)
+
+3 Grinders (faction)            Exiles (faction)
+
+4 Sixer U (location)            Asshole (location)
+
+5 SL-1 Special (object)         The Gusev Doozy (object)
+
+6 Sol's Glory (threat)          Infaux Sec (threat)
+
+                        QUEN YING'S LEADS
+
+1d6 Un-connected                Connected
+
+1 Redeye (connection)           Cass Ali (connection)
+
+2 Shaky Pyramid (event)         Patch Day (event)
+
+3 Bobs (faction)                Abacusses (faction)
+
+4 Grue Country (location)       Grue Country (location)
+
+5 The Gusev Doozy (object)      Rumble truck (object)
+
+6 The Underminers (threat)      Carpenter's Raiders (threat)
+
+                         REAPO'S LEADS
+
+1d6 Un-connected                Connected
+
+1 Cass Ali (connection)         UpgrayD (connection)
+
+2 Signal Lost (event)           Cave-In (event)
+
+3 Exiles (faction)              Hollers (faction)
+
+4 Asshole (location)            Sixer U (location)
+
+5 Kadmon Circuit (object)       Brewteria (object)
+
+6 Carpenter's Raiders (threat)  The Kimes (threat)
+
+MARTIAN AUTONOMIST UNION                                      5
+
+
+Redeye
+
+Slacker, hookup and hustler; hasn't slept in years, rumors say.
+
+Coax           Gaunt                     ______________________
+Detect         Manic                     ______________________
+Fight          Sharp                     ______________________
+Hack           ____________________      ______________________
+Move           ____________________      ______________________
+Operate
+Prowl          Objects: jaguar smg, trader's duds, cyberlungs, reflex
+Shoot          stimulators
+Treat
+               Favors: Deal, Fence, Fix
+
+Softy Heisler
+
+Retired rumbler and owner of the Endathaline pub, always a sucker for a sob story.
+
+Coax           Compassionate             ______________________
+Detect         Massive                   ______________________
+Fight          Trusting                  ______________________
+Hack           ____________________      ______________________
+Move           ____________________      ______________________
+Operate
+Prowl          Objects: thumpin stick, trader's duds, cyberhand, "Ol Betsy"
+Shoot          rumble truck
+Treat
+               Favors: ride, shark
+
+UpgrayD
+
+Shy but inventive kid, the first Mars-born Sixer and a genius with implants.
+
+Coax           Celebrity                 ______________________
+Detect         Gawky                     ______________________
+Fight          Technical                 ______________________
+Hack           ____________________      ______________________
+Move           ____________________      ______________________
+Operate
+Prowl          Objects: trader's duds, headjack, "Nurse Jane" spider-doc
+Shoot          drone
+Treat
+               Favors: date, splice
+
+6              MECHNOIR TRANSMISSION
+
+
+                         REDEYE'S LEADS
+
+1d6 Un-connected              Connected
+
+1 Reapo (connection)          Quen Ying (connection)
+
+2 Cave-In (event)             Whistle Week (event)
+
+3 Canaries (faction)          Bobs (faction)
+
+4 Route 6 (location)          Ironfields (location)
+
+5 Brewteria (object)          Kuzma's Father (object)
+
+6 Kaminsky's Legion (threat)  Sol's Glory (threat)
+
+                      SOFTY HEISLER'S LEADS
+
+1d6 Un-connected              Connected
+
+1 UpgrayD (connection)        Reapo (connection)
+
+2 Diesel Sweeties (event)     Signal Lost (event)
+
+3 Hollers (faction)           Canaries (faction)
+
+4 The Tsar (location)         Route 6 (location)
+
+5 Kuzma's Father (object)     SL-1 Special (object)
+
+6 The Kimes (threat)          Kaminsky's Legion (threat)
+
+                         UPGRAYD'S LEADS
+
+1d6 Un-connected              Connected
+
+1 Softy Heisler(connection)   Redeye (connection)
+
+2 Patch Day (event)           Shaky Pyramid (event)
+
+3 Abacusses (faction)         Grinders (faction)
+
+4 Ironfields (location)       The Tsar (location)
+
+5 Rumble truck (object)       Kadmon Circuit (object)
+
+6 Infaux Sec (threat)         The Underminers (threat)
+
+MARTIAN AUTONOMIST UNION                                  7
+
+
+                EVENTS
+
+Cave-In
+
+A lava tube collapses, breaching a commune and killing hundreds in an instant.
+
+Diesel Sweeties
+
+A well-liked Holler's beau gets exiled, and disappears the next day.
+
+Patch Day
+
+After months of debate, TALLY gets a massive rewiring, and promptly crashes.
+
+Shaky Pyramid
+
+A score-exploiting ponzi scheme falls apart, and half a commune's scores zero out.
+
+Signal Lost
+
+A team of experienced Canaries are found dead in their rigs, seemingly untouched.
+
+Whistle Week
+
+A week-long celebration of the Martian new year; time for fights, food, and booze!
+
+              FACTIONS
+
+Abacusses
+
+Programmers and politicos, always pushing for one patch or another for TALLY.
+
+Bobs
+
+Construction workers and architects, you can spot em by their swank living quarters.
+
+Canaries
+
+Explorers, miners, and prospectors; it's risky work, but survivors score big.
+
+Exiles
+
+Fools that let their score hit zero, kicked out until they bring something useful back.
+
+Grinders
+
+Fighters and tinkerers who splurge their score on upgraded cyberware and personal rigs.
+
+Hollers
+
+Rumble truck drivers, known for yakking it up on the long trips between communes.
+
+8  MECHNOIR TRANSMISSION
+
+
+              LOCATIONS
+
+Asshole
+
+The Arsia Mons commune, where the revolution began, destroyed by The Chosen.
+
+Grue Country
+
+Maze-like complex of interconnected extinct lava tubes, kilometers below the surface.
+
+Ironfields
+
+MMORPG wildly popular with Sixer kids, especially `cause most parents hate it.
+
+Route 6
+
+Well-travelled weeks-long convoy route from one end of Sixer territory to the other.
+
+Sixer U
+
+Modified Rumble truck used as a mobile school, rotates between habitats.
+
+The Tsar
+
+Defunct railgun. Launched cargo into orbit daily, til the revolution shut `er down.
+
+               OBJECTS
+
+Brewteria
+
+Bacteria gene-hacked to convert biomass into godawful alcohol. Drinkable, barely.
+   bacteria, cheap, fermenter, hacked
+
+The Gusev Doozy
+
+Flawless diamond a meter across, in a crater three days away from the nearest commune.
+   huge, jewel, unique
+
+Rumble truck
+
+Massive long-haul transports, used in convoys for shipping between communes.
+   armored x2, cargo x2, heavy, huge, linked, plow, robot arms, slow, spheels
+
+Kadmon Circuit
+
+One-of-a-kind reflex stimulator set, shipped all the way from Earth.
+   degenerative, guesture input, nerve-linked, reflexive, turbo, unique
+
+Kuzma's Father
+
+Enough Orion Pathogen to kill three communes, disguised as a Rumble truck fuel tank.
+   canister, disguised, encrypted, large, linked, pathogen
+
+SL-1 Special
+
+Rig reactor with twice the output of standard models, when it's not exploding.
+   efficient, engine, experimental, powerful, unstable
+
+MARTIAN AUTONOMIST UNION  9
+
+
+               THREATS
+
+Carpenter's Raiders
+
+Exile gang hijacking Rumble convoys.
+
+Infaux Sec
+
+The loyal opposition: master hackers tasked with exposing exploits in TALLY's code.
+
+Kaminsky's Legion
+
+Self-appointed rig patrol unit slash vigilante posse.
+
+The Kimes
+
+Extended family of cannibalistic gamblers, thieves, scammers, and smugglers.
+
+Sol's Glory
+
+Dojo of obsessive 3MA Grinders. (Martian Mixed Martial Arts: rigs and hand to hand)
+
+The Underminers
+
+Corporate agent provocateurs, sabotaging the Union by any means necessary.
+
+10  MECHNOIR TRANSMISSION
+
+
+                Threat: Carpenter's Raiders
+
+Heavies         Brutal  ___________              Object Pool
+
+Kilo Carpenter  Cunning ___________              Handcannon
+Coax                                                armor-piercing,
+Detect          Daring ___________
+Fight                                            bayonet, explosive rounds,
+Hack            Terrifying ___________           long-range, loud, powerful
+Move
+Operate         _________ ___________            Wrecker blade
+Prowl                                               deadly, large, sharp,
+Shoot           Objects: handcannon,
+Treat                                            two-handed
+                handcannon, raider control rig,
+Awli                                             Raider control rig
+Coax            Kilo's warsaw rig                   cerebral input, derma-
+Detect
+Fight           Accurate ___________             linked, display, guesture
+Hack                                             input, life support,
+Move            Quick   ___________              makeshift armor, sound
+Operate
+Prowl           Quiet   ___________              Awli's Warsaw
+Shoot                                               armor, armor, articulate
+Treat           Reckless ___________
+                                                 arms, cam, derma-linked,
+Peel            _________ ___________            heavy, linked, mic, pulse
+Coax                                             laser, thermal dampeners
+Detect          Objects: handcannon, raider
+Fight                                               battered
+Hack            control rig, Awli's warsaw rig
+Move                                             Peel's Warsaw
+Operate         Brutal  ___________                 armor, armor, articulate
+Prowl
+Shoot           Destructive ___________          arms, cam, derma-linked,
+Treat                                            heavy, infrared, linked,
+                Fearless ___________             mic, sonar imaging, spikes
+Nailz
+Coax            _________ ___________               leaky reactor
+Detect
+Fight           _________ ___________            Kilo's Warsaw
+Hack                                                armor, armor, articulate
+Move            Objects: wrecker blade, raider
+Operate                                          arms, cam, burst cannon,
+Prowl           control rig, Peel's warsaw rig   crane, derma-linked,
+Shoot                                            heavy, linked, rail cannon,
+Treat           Nutz    ___________              shovel
+
+                Nutz    ___________                 garish
+
+                Nutz    ___________              Nailz' Warsaw
+                                                    armor, armor, articulate
+                _________ ___________
+                                                 arms, cam, derma-linked,
+                _________ ___________            heavy, linked, machine
+                                                 gun x4, mic, sawblades
+                Objects: wrecker blade, raider
+                                                    cracked
+                control rig, Nailz' warsaw rig
+
+MARTIAN AUTONOMIST UNION                         11
+
+
+Heavies       Threat: Infaux Sec           Object Pool
+
+Parov         Creative ___________         Goonade
+              Experienced ___________         grenade, immobilizing,
+Coax          Obsessive ___________
+Detect        Paranoid ___________         messy, non-lethal
+Fight         _________ ___________
+Hack     Objects: goonades, sneaksuit,     Sneaksuit
+Move     headjack, router patches             chameleonskin,
+Operate
+Prowl         Brilliant ___________        condition monitor,
+Shoot         Observant ___________        custom, derma-linked,
+Treat         Perverse ___________         life support, mic, thermal
+              Puppeteer ___________        dampeners
+NENDN         _________ ___________
+         Objects: jgoonade, sneaksuit,     Headjack
+Coax     headjack, router patches, cherub     cerebral input, cochlear
+Detect   buggy, glider drones
+Fight                                      splice, derma-linked,
+Hack                                       encryption, firewall,
+Move                                       gustatory splice, olfactory
+Operate                                    splice, optical splice,
+Prowl                                      somatic splice
+Shoot
+Treat                                      Router patch
+                                              derma-linked,
+
+                                           encryption, flammable,
+                                           firewall, linked
+
+                                           Cherub buggy
+                                              balloon-wheels, cam,
+
+                                           display, fast, linked,
+                                           passengers, solar-powered,
+                                           stolen, transmitter
+
+                                           Glider drone
+                                              adhesive legs, delta-
+
+                                           wing body, encryption,
+                                           firewall, linked, mic,
+                                           rotor-fan, silent, thermal
+                                           imaging
+
+12       MECHNOIR TRANSMISSION
+
+
+          Threat: Kaminsky's Legion
+
+Heavies   Bold        ___________             Object Pool
+
+Kaminsky  Loud        ___________             Spike pistol
+Coax                                             armor-piercing, derma-
+Detect    Vengeful ___________
+Fight                                         linked, explosive rounds,
+Hack      Violent ___________                 long-range, scope
+Move
+Operate   _________ ___________               Reflex stimulators
+Prowl                                            gesture input, nerve-
+Shoot     Objects: spike pistol, sixer suit,
+Treat                                         linked, quick, reflexive
+          Kaminsky's truck
+Cutter                                        Cyberarms
+Coax      Eager       ___________                matched pair, nerve-
+Detect
+Fight     Graceful ___________                linked, spring-loaded,
+Hack                                          strong
+Move      Intuitive ___________
+Operate                                       Cybereyes
+Prowl     Vicious ___________                    infrared, matched pair,
+Shoot
+Treat     _________ ___________               nerve-linked
+
+Ret       Objects: spike pistol, reflex       Sixer suit
+Coax                                             cerebral input,
+Detect    stimulators, sixer suit, Cutter's
+Fight                                         condition monitor, display,
+Hack      warsaw rig                          gesture input, life support,
+Move                                          linked, sound, toolkit
+Operate   Patient ___________
+Prowl                                         Kaminsky's truck
+Shoot     Relentless ___________                 armor, armor, cargo,
+Treat
+          Tough       ___________             heavy, huge, linked,
+Trin                                          machine gun, machine
+Coax      _________ ___________               gun, plow, pod, pod, slow,
+Detect                                        spheels
+Fight     _________ ___________
+Hack                                          Cutter's Warsaw
+Move      Objects: spike pistol, cyberarms,      armor, armor, articulate
+Operate
+Prowl     sixer suit, Ret's thatcher rig      arms, cam, flamethrower,
+Shoot                                         heavy, infrared, linked,
+Treat         Accurate ___________            mic, sawblades, sonar
+               Precise ___________            imaging, thermal imaging
+              Trained ___________
+               _________ ___________          Ret's Thatcher
+               _________ ___________             armor, armor, burst
+          Objects: spike pistol, cybereyes,
+          sixer suit, Trin's warsaw rig       cannon, cam, crane,
+                                              heavy, huge, linked, long
+                                              range rockets, mining drill,
+                                              mic, missile battery, quad
+                                              legs, shovel
+
+                                              Trin's Warsaw
+                                                 armor, armor, articulate
+
+                                              arms, burst cannon,
+                                              burst cannon, cam,
+                                              heavy, linked, machine
+                                              gun, machine gun, mic,
+                                              sawblades
+
+MARTIAN AUTONOMIST UNION                      13
+
+
+         Threat: The Kimes
+
+Heavies  Cruel            ___________      Object Pool
+
+Big Tom  Manipulative ___________          Cleaver
+Coax                                          deadly
+Detect   Welcoming ___________
+Fight                                      Smartspear
+Hack     Thoughtful ___________               collapsable, deadly,
+Move
+Operate  _________ ___________             derma-linked, reach,
+Prowl                                      sharp
+Shoot    Objects: cleaver, trader's duds,
+Treat                                      Spike ring
+         sealsuit, cybereye, "The Redsky"     disguised, jewelry,
+Nanny
+Coax     rumble truck                      small, stolen, syringe
+Detect
+Fight    Crafty           ___________      Sixer suit
+Hack                                          cerebral input,
+Move     Deadly ___________
+Operate                                    condition monitor, display,
+Prowl    Polite           ___________      gesture input, life support,
+Shoot                                      linked, sound, toolkit
+Treat    Predictive ___________
+                                           Trader's duds
+Nell     _________ ___________                durable, impact armor,
+Coax
+Detect   Objects: spike ring, sixer suit,  inconspicuous, pockets
+Fight
+Hack     "Yaga's Hut" thatcher rig         Cybereye
+Move                                          cam, display, guesture
+Operate       Passionate ___________
+Prowl         Predatory ___________        input, nerve-linked, ocular
+Shoot         Patient ___________          screen
+Treat         _________ ___________
+              _________ ___________        "The Redsky" rumble truck
+Reynard  Objects: smartspear, sixer suit,     armor, armor, bar,
+Coax     gazer transport
+Detect                                     dining room, heavy, huge,
+Fight    Agile            ___________      living quarters, meat
+Hack                                       locker, slow, spheels
+Move     Charming ___________
+Operate                                    "Yaga's Hut" Thatcher rig
+Prowl    Smooth ___________                   armor, armor, armor,
+Shoot
+Treat    _________ ___________             boosters, cam, heavy,
+                                           huge, infrared, linked,
+   14    _________ ___________             mining drill, mic, quad
+                                           legs, rail cannon, thermal
+         Objects: spike ring, sixer suit,  dampeners, thermal
+                                           imaging
+         gazer transport
+                                           Gazer dropship
+                                              armor, cam, hover,
+
+                                           huge, linked, mic, pod,
+                                           pulse laser, rotorfans,
+                                           sonar imaging, thermal
+                                           imaging, thermal
+                                           dampeners, thrusters
+
+                                              stolen, battered,
+                                           unlinked
+
+                       MECHNOIR TRANSMISSION
+
+
+         Threat: Sol's Glory
+
+Heavies      Acrobatic ___________         Object Pool
+              Creative ___________
+Revani        Inspiring ___________        Bola
+Coax          Focused ___________             entangling, magnetic,
+Detect        _________ ___________
+Fight    Objects: batons, duello suit,     thrown
+Hack     cybereyes, reflex stimulators,
+Move     skulljack, arena warsaw rig       Baton
+Operate                                       blunt, dense
+Prowl    Experienced ___________
+Shoot                                      Smartrope
+Treat    Mesmerizing ___________              blunt, derma-linked,
+
+Loup     Prepared ___________              retractable cable
+Coax
+Detect   Quick  ___________                Cybereyes
+Fight                                         cam, display, matched
+Hack     _________ ___________
+Move                                       pair, nerve-linked, ocular
+Operate  Objects: bola, duello suit,       screen
+Prowl
+Shoot    cybereyes, reflex stimulators,    Reflex Stimulators
+Treat                                         nerve-linked, reflexive,
+         skulljack, arena warsaw rig
+Parr                                       quick
+Coax          Balanced ___________
+Detect        Evasive ___________          Skulljack
+Fight         Precise ___________             cerebral input, derma-
+Hack          _________ ___________
+Move          _________ ___________        linked, encryption,
+Operate  Objects: batons, duello suit,     firewall, impact armor,
+Prowl    cybereyes, reflex stimulators,    nerve-linked, somatic
+Shoot    skulljack, arena warsaw rig       splice
+Treat
+         Calm   ___________                Duello Suit
+Sys                                           claws, derma-linked,
+Coax     Creative ___________
+Detect                                     impact armor, life support,
+Fight    Sneaky ___________                light, strong
+Hack
+Move     _________ ___________             Arena Warsaw
+Operate                                       armor, armor, articulate
+Prowl    _________ ___________
+Shoot                                      arms, cam, customized,
+Treat                                      heavy, linked, mic,
+                                           pristine, sawblades
+
+         Objects: smartrope, duello suit,
+
+         cybereyes, reflex stimulators,
+
+         skulljack, arena warsaw rig
+
+MARTIAN AUTONOMIST UNION                   15
+
+
+Heavies      Threat: The Underminers                               Object Pool
+
+Phil Kimby      Amoral ___________                                 Armcannon
+                 Charming ___________                                 explosive rounds,
+Coax             Determined ___________
+Detect          Trained ___________                                implant, long-range,
+Fight            _________ ___________                             nerve-linked, powerful
+Hack        Objects: stinger pistol, eveningwear,
+Move        rig control suit, headjack, router                     Stinger pistol
+Operate     patch, satchel charges, dancer rig                        silencer, small
+Prowl
+Shoot                                                              Eveningwear
+Treat                                                                 ballistic armor,
+
+Carry                          Ace     ___________                 chameleonskin, derma-
+                                                                   linked, stylish, thermal
+Coax                           Predictive ___________              dampeners
+Detect
+Fight                          Savvy   ___________                 Rig Control Suit
+Hack                                                                  cerebral input, display,
+Move                           Strong  ___________
+Operate                                                            exoskeleton, gesture input,
+Prowl                          _________ ___________               life support, linked, sound,
+Shoot                                                              toolkit
+Treat       Objects: eveningwear, rig control suit,
+                                                                   Cyberears
+            cyberears, headjack, router patch,                        high-frequency, low-
+
+            dancer rig, hive drones                                frequency, matched pair,
+                                                                   mic, nerve-linked, sound
+Henchmen                            Graves
+                                    Coax                           Headjack
+Burr                                Detect                            cerebral input, cochlear
+Coax                                Fight
+Detect                              Hack                           splice, derma-linked,
+Fight                               Move                           encryption, experimental,
+Hack                                Operate                        firewall, gustatory splice,
+Move                                Prowl                          nerve-linked, olfactory
+Operate                             Shoot                          splice, optical splice,
+Prowl                               Treat                          somatic splice
+Shoot
+Treat                                    Pragmatic                 Router patch
+                                    _________________                 derma-linked,
+    Accurate
+_________________                   Objs: armcannons,              encryption, firewall,
+                                    eveningwear, headjack, router  linked
+Objs: stinger pistols, headjack     patch, satchel charge
+
+Pall                                Krau                           Satchel charge
+Coax                                Coax                              encrypted, explosive,
+Detect                              Detect
+Fight                               Fight                          linked, tiny
+Hack                                Hack
+Move                                Move                           Hive drone
+Operate                             Operate                           cam, explosive, linked,
+Prowl                               Prowl
+Shoot                               Shoot                          mic, rotor-fan, small
+Treat                               Treat
+                                                                   Dancer rig
+     Remorseless                         Steady                       armor, cam, boosters,
+_________________                   _________________
+                                                                   infrared, linked, mic,
+Objs: headjack, router patch,       Objs: stinger pistol,          ostrich legs, pulse laser,
+hive drones                         eveningwear, satchel charges   sonar imaging, stolen,
+                                                                   thermal dampeners,
+                                                                   thermal imaging

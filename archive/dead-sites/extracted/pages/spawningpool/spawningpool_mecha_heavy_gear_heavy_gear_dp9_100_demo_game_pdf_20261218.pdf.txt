@@ -1,0 +1,360 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Dream%20Pod%209/Heavy%20Gear/Heavy%20Gear/Heavy%20Gear%20DP9-100%20-%20Demo%20Game.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_heavy_gear_heavy_gear_dp9_100_demo_game_pdf_20261218.pdf
+TITLE: Heavy Gear DP9-100 - Demo Game.pdf
+
+TM
+
+                               AN INTRODUCTION TO THE HEAVY GEAR WORLD
+
+                               This introductory game contains a basic version of the Heavy Gear tabletop rules that is easy to learn and fast to play. It
+                               does not require the use of the rulebook or any of the other Heavy Gear supplements. The Heavy Gear Demo Game
+                               includes ten cut-out Gear counters, one color arena map and a condensed version of the tactical rules. All you need is
+                               pen, paper and a few six-sided dice!
+
+                               REFERENCE CHART                                   DEFENSE ROLL                                                                    COMMAND POINTS
+
+                                                                                 Roll defending pilot's Skill (2 dice ) plus these modifiers:                    �                 Extra Action (no penalty)
+                                                                                 � Maneuver
+TERRAIN COSTS                                                                    The current Maneuver rating of the vehicle                                      �               Defensive maneuvering (+2 to single defense roll)
+
+Terrain Type           Walker MP                Ground MP       Obscurement                                                                                      � Activate a Unit out of sequence (if it hasn't been activated already)
+Clear                      1                        1                 0
+Rough                      1                        2                 0                                                                                          �                 About-face (change facing 180�)
+Wall                      n/a                      n/a
+Climb up Wall              +2                       +2           Blocks LOS      � Defender's Movement
+Climb down Wall            +1                       0                 0
+                                                                      0          Last Move (cm)        Defense Mdf.    Last Move (cm)             Defense Mdf.
+                                                                                                                       5-6                                  +0
+                                                                                 0                          -3         7-9                                  +1   WEAPON TABLE
+                                                                                                                       10-19                                +2
+                                                                                 1-2                        -2
+
+                                                                                 3-4                        -1                                                   Name          Code Acc. BR Dam. RoF Ammo Special
+
+                                                                LEVEL 1                                                                                          Light Autocannon LAC 0 2 x8 +2 60  -
+
+Clear                  Rough                    Wall            Elevation level  � Arc of Attack                                               F                 Light Rocket Pack LRP/24 -1 1 x12 +3 24 Ind.Fire
+
+                                                                                                                       F                          F              Vibro Sword   VB 0 Melee x8 0 n/a  -
+
+                                                                                 Attack is from Front       -0
+
+ATTACK ROLL                                                                      Attack is from Rear Flank  -1                                                   Hand Grenade (1) HG 0 Melee x15 -1 n/a Single Use
+
+                                                                                 Attack is from Rear        -2         RF                         RF             Medium Rocket Pack MRP/18 -1 2 x18 +3 18 Indirect Fire
+
+Roll attacking pilot's Skill (2 dice +1) plus these modifiers:                                                                                 R                 Snub Cannon   SC -1 1 x28 0 3      -
+
+� Fire Control                                                                   Forward Fire Arc                                                                Light Bazooka LBZK 0 2 x15 0 10    -
+
+The current Fire Control rating of the vehicle
+
+� Weapon Accuracy                                                                                                                                                   www.dp9.com
+
+The current Accuracy rating of the weapon
+
+� Range                                                                                                     Dead Zone
+
+Point Blank            +1                  Long                 -2                                                                                                     DP9-100, $0.95 us/can SRP
+
+Short                  +0                  Extreme              -3               DAMAGE VS ARMOR
+
+Medium                 -1
+
+                                                                                 Damage to Armor            Outcome                            What Happens
+                                                                                                                            Nothing; armor is merely scratched
+� Attacker's Movement                                                            Dam. < Base Armor          No Effect        Unit gets a Light Damage counter
+                                                                                                                       Unit gets a permanent Heavy Dam. counter
+Stationary             +2                  Combat Speed         +0               Dam.  Base Armor Light Damage                                                   Heavy Gear and all distinctive logos and terms are trademarks of Dream
+                                                                                                                                             Vehicle Destroyed   Pod 9, Inc. Artwork �2001 Dream Pod 9, Inc. All rights reserved.
+Half Combat Speed or less +1               Top Speed            -3               Dam.  Base Armor x 2 Heavy Damage                                               CGI Artwork �2001 Adelaide Productions.
+
+� Minus the Obscurement Total                                                    Dam.  Base Armor x 3 Overkill                                                                          PRINTED IN CANADA
+
+
+
+
+LET'S MASH SOME METAL!                                  The machines are set up on the starting grids on    Step Four -- Miscellaneous Events Phase: dur-
+                                                        opposite sides of the mapboard. After placing a     ing this phase, any unusual events, such as long-
+You're holding in your hands the perfect train-         Unit on the mapboard, the Player must declare       range artillery and bombing attacks, are resolved.
+ing tool to become the pilot of a Heavy Gear, a         its initial speed (stationary, Combat or Top        Command Points go back to zero. Any Action
+five-meter tall humanoid Unit with as much fire-        speed). If, during the first round, a Unit is at-   not spent at this point is lost. Repeat Steps 1
+power as a 20th-century tank, but with uncanny          tacked before it has moved, it is treated as if it  to 4 until the battle is resolved or pre-planned
+agility thrown in. This document contains a             were moving at the maximum number of centi-         objectives are met.
+map, counters and simplified rules designed spe-        meters possible for its speed, for the purposes
+cifically to teach you the ropes of Heavy Gear,         of Defense rolls.                                   COMMAND POINTS
+2nd Edition.
+                                                        THE COMBAT ROUND                                    Command Points represent the pilots reacting
+Make copies of the rules and datacards, then cut                                                            to or anticipating the enemy's actions. CPs are
+out the counters, the map and the reference             A tactical game is subdivided into combat rounds    valid for one round only, but are refreshed dur-
+screen using sharp scissors. It's a good idea to        that simulate approximately 30 seconds of real-     ing each new Initiative roll. A single Command
+print a separate copy of the rules and the screen       life events. During each combat round, the fol-     Point may be used as an additional regular Ac-
+to have them handy during the game. A few six-          lowing four steps occur in order.                   tion incurring no penalty. One Command Point
+sided dice will also be required.                                                                           can be used to buy a +2 modifier to a single
+                                                        Step One -- Declaration Phase: both sides de-       Defense roll. A Command Point can be used to
+The characteristics of two of the most common           clare any extra Actions and evasive maneuvers       activate a Unit out of sequence -- to get out of
+Gears are provided; each Player can control one         for the round. Each Gear gets one Action per        harm's way, for example. In the latter case, the
+or several Gears. All Gears have a cost listed as       turn. The pilot can get more Actions by penaliz-    Unit must not have been activated (i.e., moved)
+"Threat Value;" each side should have the same          ing all his Attack die rolls for the entire round   previously, and it cannot be moved again
+amount of points to spend to ensure that the            by one (1) for each additional Action taken. These  (though it may act if it has any Actions left).
+battle is fair. Each Player should have a Heavy         additional Actions must be declared in this Step,   Finally, a Command Point may be used to turn a
+Gear datacard for each Unit counter in play (make       even if they ultimately are never used.             Unit around by up to 180 degrees, even if it has
+copies as needed). Players can also modify the                                                              been activated before (and thus has no MP left).
+weapons load of their Gear; simply recalculate          Step Two -- Initiative Phase: initiative deter-     A Unit can use only one Command Point per
+the Threat Value.                                       mines which side has the advantage during the       round.
+                                                        present round of combat. Each side rolls two dice.
+GAME SYSTEM BASICS                                      Draws are rerolled. Record the MoS of the Initia-   MOVEMENT
+                                                        tive roll. The winner receives a number of Com-
+Heavy Gear uses ordinary six-sided dice. When           mand Points equal to that MoS. The loser re-        A Unit can move a certain number of centimeters
+two or more dice are rolled simultaneously, their       ceives just one Command Point.                      based on its Movement Points (MPs). The Unit's
+results are not added together: instead, the high-                                                          datacard contains the values for Combat Speed and
+est value rolled is considered to be the outcome        The side with the fewest number of Combat Units     Top Speed. Speeds are listed in MPs; one MP equals
+of the die roll. If more than one "6" is rolled,        decides which side will play first. If both sides   movement across one centimeter of clear ground, or
+each extra "6" adds one (1) point to the total.         have the same number of Combat Units, the win-      about 6 kph.
+If every die rolled turns up "1," the die roll is a     ner of the die roll makes the decision.
+fumble and an automatic failure. Unless other-                                                              Combat Speed: a Unit normally receives a num-
+wise mentioned, all die rolls are counted this          Step Three -- Activation Phase: the side whose      ber of Movement Points equal to its Combat
+way. Modifiers can be added to the total of the         turn it is to play may move one of its Combat       Speed value. Attacks can be made normally at
+die roll. If negative modifiers lower the total         Units. Units that shift speeds (Combat/Top) must    this rate of movement. Vehicles moving at half
+below zero, the final result is always zero.            declare so immediately after movement. Actions,     their Combat Speed or less gain an additional
+                                                        such as firing or activating a system, may be       +1 to their attack rolls. A Unit moving at up to
+In the introductory game, all crewmen are stan-         resolved at any time before, during or after the    half Combat Speed can opt to move backward
+dard pilots: they have a Skill level of 2 and their     movement. Attack penalties are based on the         instead of forward; reverse movement is not
+Perception Attribute is at +1. This means that          Unit's total movement.                              possible at higher speeds.
+whenever a Skill check must be made, two dice
+are rolled; a +1 modifier is added to the result        Each Unit moves and takes its Actions before        Top Speed: a Unit that expends its full Combat
+when making a ranged attack (to account for             another Unit is activated. If a Unit does not move  Speed MPs can shift to Top Speed. This must be
+the Perception Attribute).                              or act when activated, it cannot do so at a later   declared immediately after moving the Unit. The
+                                                        point in the round. At any time during the acti-    Unit is considered to be at Top Speed for attack
+If a Player's die roll is greater than his opponent's,  vated Unit's movement, any enemy Unit may use       and defense purposes for the rest of the combat
+the test succeeds. The degree of success is de-         one (or more) of its Actions to fire or perform a   round. In subsequent combat rounds, the Unit
+fined by the Margin of Success (MoS), a value equal     task against it (and only against it). Attacks may  receives MPs equal to its Top Speed; the Unit
+to the difference between the two rolls. If a Player's  be directed at any point along the moving Unit's    must expend a number of MPs greater than its
+die roll is less than his opponent's, the test fails.   path, but the target Unit's full movement counts    Combat Speed while moving at Top Speed. A
+The degree of failure is defined by the Margin of       towards its Defense roll.                           Unit may return to Combat Speed after any num-
+Failure (MoF), a value equal to the difference be-                                                          ber of rounds of Top Speed movement; simply
+tween the two rolls. If the two die rolls are equal,    Once the Unit has moved and acted (or forfeited     declare the return to Combat Speed immediately
+a draw occurs. Draws are won by the defender.           its chance to do either), the other side acti-      after moving the Unit. Players should put a
+                                                        vates one of its own Combat Units, which may        marker beside the vehicles moving at Top Speed
+SETTING UP THE GAME                                     move and take Action. This exchange goes back       as a reminder.
+                                                        and forth until all Units have moved and acted.
+Each round represents about 30 seconds of               A Unit may only be activated once per combat
+battlefield time. Each centimeter on the map            round. If one side no longer has any Combat
+represents approximately 50 meters. Obviously,          Units left to activate, the opposing side acti-
+this means that the scale of the terrain and            vates its remaining Combat Units one by one
+counters is not "accurate;" if the latter were to       until they all have been activated.
+scale, they would be handled with fine twee-
+zers! Any combat activity (shooting, line-of-
+sight, etc.) is measured and dealt with from the
+centerpoint of the counter, with the exception
+of close combat and cover, as explained later.
+
+
+Multiple Movement Systems: vehicles with mul-          ation modifiers. If the attacker wins the Skill     fire arc. Each different attack is rolled separately.
+tiple movement systems, such as walking and            test, the attack succeeds. If the defender wins     Each individual target may not be attacked more
+ground (rolling), are able to switch modes. A Unit     or if a draw occurs, the attack misses. A table     than once per round by the same weapon.
+may only switch modes while at Combat Speed,           contains a list of the modifiers to both rolls.
+not at Top Speed. During the switching round,                                                              Saturation Fire: a burst fire weapon (ROF equal
+the initial movement mode is used to determine         Attack Rolls: combat is always harder under         or greater than +1) can be used to saturate a
+the available MPs. The Unit expends MPs as its         certain conditions, easier under others. Modifi-    1x1 centimeter mapboard area. The attacker rolls
+original movement mode until the switch is de-         ers resolve this by introducing penalties and       his attack normally, except that half the weapon's
+clared. The remaining MPs are expended at the          bonuses to each and every combat roll. Refer to     ROF (rounded down) is added to the total. Do
+terrain cost of the new movement mode. If the          the Attack Roll table for the complete proce-       not use the ROF to increase the DM of the at-
+Unit has already spent more MPs in movement            dure. Every ranged weapon has a Base Range          tack. The attacker records the total attack roll.
+than it would have in the system it switches to,       (BR); Short Range is equal to Base Range, Me-       Any unit in the hex or that enters the hex later
+then it stops moving after the switch. A Unit          dium is two times Base, Long is two times Me-       in the round must defend against this number or
+with multiple movement systems may only switch         dium, and Extreme is two times Long Range.          be damaged. The total damage is equal to the
+modes once per round. This option must be an-          Point Blank is for close combat with counters       defender's Margin of Failure times the Damage
+nounced during the movement phase.                     in contact.                                         Multiplier of the weapon. There are two limita-
+                                                                                                           tions to this type of fire: the saturation zone
+Turning: a Unit spends zero MP to turn 60 de-          Defense Roll: targets rely on several modifiers     cannot be further than the medium range of the
+grees or less; turning more than 60 degrees and        to help them avoid shots. Refer to the Defense      weapon; and the weapon uses 30 shots (or 8
+up to 360 degrees (full spin) in a single turn         Roll table for the complete procedure. A target's   rockets) per ROF point used. If the weapon does
+costs one MP. Multiple turns can be performed          speed affects how easy it is to hit. If the de-     not have this much ammo left, the result still
+along a Unit's movement, as long as each turn          fender has not moved yet in the round, its last     stands, (although the magazine is emptied). A
+is followed by at least one centimeter of for-         movement is used to determine the modifier.         least 10 rounds of ammunition (or 4 rockets) are
+ward movement before another turn is per-                                                                  required to saturate a 1x1 centimeter zone.
+formed. In this introductory game, Units may           MELEE COMBAT
+not turn more than 120 degrees at a time while                                                             DAMAGE
+moving at Top speed.                                   With humanoid Heavy Gears, old-fashioned close-
+                                                       in attacks have become common and are used          An attack's damage is equal to the weapon's Dam-
+Terrain: the Terrain Costs table lists the MP cost     on the battlefield (and the arena) when ammo        age Multiplier times the Margin of Success of the
+to traverse the different types of terrain shown       runs out. The two Gear counters have to be in       attack roll. The final damage is compared to the
+on the map. Certain types of terrain also reduce       contact for close combat.                           target's Armor rating. Check the Damage versus
+visibility: this is represented by the Obscurement                                                         Armor table; only the most severe of the possible
+score (more on this later). The terrain on which       Punching and Kicking are both standard attacks.     results applies. Thus a Unit that sustains Heavy
+more than half of the counter rest count as the        The Damage Multiplier of a kick is equal to the     damage does not get Light damage as well.
+terrain type the Unit currently resides in. In case    Size of the Gear, while the Damage Multiplier of
+of disagreement, roll one die (1-3 owner's call,       a Gear's punch is listed under its Perks. To use a  Light Damage: Units that receive Light Damage
+4-6 opponent's call).                                  melee weapon, the pilot attacks normally: the       are mildly shaken up by the attack, but not seri-
+                                                       weapon's Damage Multiplier (DM) is listed on        ously damaged. Make a note; if, at any time, a
+LINE OF SIGHT AND DETECTION                            the Gear datacard.                                  Unit accumulates two Light Damage hits, both
+                                                                                                           are immediately removed and replaced with a
+A Unit must have a Line of Sight (LOS) to its          EVASIVE MANEUVERS                                   single Heavy Damage result. Light Damage has
+target to fire. Gears are considered to have a                                                             no adverse effects, and a Light Damage Unit may
+LOS unless one of the following occurs:                An evasive maneuver MUST be declared during         operate at full power; the only danger is that if
+                                                       Step 1 of the combat round. Performing evasive      the Unit gets another Light Damage hit, it will
+1) Any terrain between the two Units is one or         maneuvers adds a +3 bonus to all defense rolls      turn into Heavy Damage.
+more elevation levels higher than both the Units       for that Unit for the combat round, but forbids
+(the central Walls).                                   the Gear from taking any action that round.         Heavy Damage: Units that receive a Heavy Damage
+                                                       Multiple "evasive maneuvers" cannot be declared     result are permanently affected. All values for MP
+2) The Concealment value between the attacker          to accumulate defensive bonuses.                    allowance(s) and weapon damage are halved, round-
+and the target is equal or greater than 4+ the                                                             ing up. A Heavy Damage result may not be removed;
+Sensor rating of the Gear. The Concealment is equal    BURST FIRE                                          if a Unit ever has two Heavy Damage results placed
+to the Obscurement of all terrain directly between                                                         on it, it is Overkilled and immediately eliminated
+the two Units, plus the Obscurement of the terrain     Any weapon with a Rate of Fire (ROF) of 1 or        from the game in a spectacular explosion.
+the defender is in. The Terrain Costs table indicates  greater is capable of burst fire. Each point of
+the Obscurement for each type of terrain.              ROF used adds one (1) to the weapon's Damage        Overkill: an Overkill hit results in the Unit being
+                                                       Multiplier. For every point of ROF used, 10 rounds  removed from play. The Unit may be destroyed,
+Firing Arcs: vehicles may only detect and target       of ammunition are expended. The Player may          or it may just have suffered enough damage to
+opponents that are within their weapons' firing        elect not to use the weapon's entire ROF bonus      make it inoperable. The distinction matters little
+arcs. There are six firing arcs: Forward (F), Right    to save ammo. Rockets and missiles do not ex-       -- the Unit is out of play.
+(Rt), Left (L), Rear (Rr), Fixed Forward (FF) and      pend 10 rounds of ammo per point of ROF used.
+Turreted (T). The first four are 180-degree arcs;      Instead, the number of missiles used doubles
+side arcs include directly forward and backward.       for each point of ROF. Thus, ROF +1 = 2 missiles,
+The fixed forward arc is a 120-degree arc on a         ROF +2 = 4 missiles, ROF +3 = 8 missiles, ROF +4
+Unit's front facing. Turreted arcs span 360 de-        = 16 missiles, and so on.
+grees.
+                                                       Walking Fire: weapons capable of burst fire can
+RANGED COMBAT                                          be used to attack multiple targets in a single
+                                                       action. Walking fire must be declared first, be-
+If a Unit has a Line of Sight to a target within       fore the attack. The Player then chooses his tar-
+its weapon's firing arc and range, it can attack       gets. A number of targets equal to the weapon's
+that target. An Opposed Skill test is required:        ROF plus one may be attacked. For each extra
+the attacker uses his Unit's Gunnery Skill and         target, the weapon's ROF is reduced by one for
+the defender uses the Piloting Skill, both rolls       damage purposes (but not for ammo expendi-
+modified by the appropriate Attributes and situ-       ture). All targets must be within the weapon's
+
+
+contact                                                         Blank, Gears                                                For Point 0
+                                                             must be in
+
+SHORT
+
+                                                             SHORT                                                                       A J�GER       B J�GER              C J�GER        D J�GER     E HUNTER D HUNTER C HUNTER B HUNTER A HUNTER E J�GER
+
+                                                                                                                            1            J�GER         J�GER                J�GER          J�GER       J�GER     HUNTER         HUNTER                   HUNTER      HUNTER  HUNTER
+
+MEDIUM
+
+                                                                                                                            2
+
+LONG                                                         MEDIUM                                                         3
+
+                                                                                                                            4
+
+                                                                                                                            5
+
+EXTREME                                                      LONG                                                           6
+
+                                                                                                                            7
+
+Light Rocket Pod or Snub Cannon Ranges.                                                                                     8
+
+                                                                                                                                         Armor              HUNTER            Walker & Ground Speed    Armor              J�GER             Walker & Ground Speed
+                                                                                                                                                                                4/7 6/12                                                      4/7 6/12
+                                                                                                                            9            15                                                            15
+
+                                                                                                                                         TV: 400 Mod. TV. Crew:             1 FireCon:0 Sens: 0/2      TV: 400 Mod. TV. Crew:             1 FireCon:0 Sens: 0/2
+                                                                                                                                         Size: 6 Actions: 1 Man:            0 Com:0/10                 Size: 6 Actions: 1 Man:            0 Com:0/10
+
+                                                                                                                            10           WEAP0NS:                                          TV MODIF.:  WEAP0NS:                                          TV MODIF.:
+
+                                                                                                                                         Name      Arc Acc  BR Dam.  ROF Ammo.                         Name      Arc Acc  BR Dam.  ROF Ammo.
+                                                                                                                                                            2 x8      2 60/                                               2 x8      2 60/
+                                                                                                                                         LAC       F0       1 x12     3 24/                            LAC       F0       1 x12     3 24/
+                                                                                                                                                            0 x15     0 3/                                                0 x15     0 3/
+                                                                                                                                         LRP/24    F -1     0 x8      0-                               LRP/24    F -1     0 x8      0-
+
+                                                                                                                                         H.GRENADE F -1                                                H.GRENADE F -1
+
+                                                                                                                            11           V.SWORD F 0                                                   V.SWORD F 0
+
+                                                                                                                                         H.GRENADE F -1 0 x15 0 1/                         +10 each    H.GRENADE F -1 0 x15 0 1/                         +10 each
+                                                                                                                                                                                           +150                                                          +150
+                                                                                                                                         Replace Autocannon by Snub Cannon                 +200        Replace Autocannon by Snub Cannon                 +200
+                                                                                                                                                                                           +100                                                          +100
+                                                             EXTREME                                                                     SC        F -1 1 x28 0 3/                         TVx2        SC        F -1 1 x28 0 3/                         TVx2
+
+                                                                                                                            12           Replace L. Rocket Pod with M. Rocket Pod                      Replace L. Rocket Pod with M. Rocket Pod
+
+                                                                                                                                         MRP/18    F -1 2 x18 3 18/                                    MRP/18    F -1 2 x18 3 18/
+
+                                                                                                                                         Replace Autocannon by Light Bazooka                           Replace Autocannon by Light Bazooka
+
+                                                                                                                                         LBZK      F 0 2 x15 0 10/                                     LBZK      F 0 2 x15 0 10/
+
+                                                                                                                                         Improve Pilot (3 dice +1 attack, 3 dice defense)              Improve Pilot (3 dice +1 attack, 3 dice defense)
+
+                                                                                                                            13
+
+                                                                                                                                         Armor              HUNTER            Walker & Ground Speed    Armor              J�GER             Walker & Ground Speed
+                                                                                                                                                                                4/7 6/12                                                      4/7 6/12
+                                                                                                                            14           15                                                            15
+
+                                                                                                                                         TV: 400 Mod. TV. Crew:             1 FireCon:0 Sens: 0/2      TV: 400 Mod. TV. Crew:             1 FireCon:0 Sens: 0/2
+                                                                                                                                         Size: 6 Actions: 1 Man:            0 Com:0/10                 Size: 6 Actions: 1 Man:            0 Com:0/10
+
+                                                                                                                            15           WEAP0NS:                                          TV MODIF.:  WEAP0NS:                                          TV MODIF.:
+
+GRENADES Grenades can only be thrown at a distance of 1 cm.                                                                              Name      Arc Acc  BR Dam.  ROF Ammo.                         Name      Arc Acc  BR Dam.  ROF Ammo.
+                                                                                                                                                            2 x8      2 60/                                               2 x8      2 60/
+                                                                                                                                         LAC       F0       1 x12     3 24/                            LAC       F0       1 x12     3 24/
+                                                                                                                                                            0 x15     0 3/                                                0 x15     0 3/
+                                                                                                                                         LRP/24    F -1     0 x8      0-                               LRP/24    F -1     0 x8      0-
+
+                                                                                                                            16           H.GRENADE F -1                                                H.GRENADE F -1
+
+                                                             Light Auto Cannon, Medium Rocket Pod or Light Bazooka Ranges.               V.SWORD F 0                                                   V.SWORD F 0
+
+                                                                                                                                         H.GRENADE F -1 0 x15 0 1/                         +10 each    H.GRENADE F -1 0 x15 0 1/                         +10 each
+                                                                                                                                                                                           +150                                                          +150
+                                                                                                                                         Replace Autocannon by Snub Cannon                 +200        Replace Autocannon by Snub Cannon                 +200
+                                                                                                                                                                                           +100                                                          +100
+                                                                                                                                         SC        F -1 1 x28 0 3/                         TVx2        SC        F -1 1 x28 0 3/                         TVx2
+
+                                                                                                                            17           Replace L. Rocket Pod with M. Rocket Pod                      Replace L. Rocket Pod with M. Rocket Pod
+
+                                                                                                                                         MRP/18    F -1 2 x18 3 18/                                    MRP/18    F -1 2 x18 3 18/
+
+                                                                                                                                         Replace Autocannon by Light Bazooka                           Replace Autocannon by Light Bazooka
+
+                                                                                                                                         LBZK      F 0 2 x15 0 10/                                     LBZK      F 0 2 x15 0 10/
+
+                                                                                                                            18           Improve Pilot (3 dice +1 attack, 3 dice defense)              Improve Pilot (3 dice +1 attack, 3 dice defense)
+
+                                                                                                                                         Armor              HUNTER            Walker & Ground Speed    Armor              J�GER             Walker & Ground Speed
+                                                                                                                                                                                4/7 6/12                                                      4/7 6/12
+                                                                                                                            19           15                                                            15
+
+                                                                                                                                         TV: 400 Mod. TV. Crew:             1 FireCon:0 Sens: 0/2      TV: 400 Mod. TV. Crew:             1 FireCon:0 Sens: 0/2
+                                                                                                                                         Size: 6 Actions: 1 Man:            0 Com:0/10                 Size: 6 Actions: 1 Man:            0 Com:0/10
+
+                                                                                                                            20           WEAP0NS:                                          TV MODIF.:  WEAP0NS:                                          TV MODIF.:
+
+                                                                                                                                         Name      Arc Acc  BR Dam.  ROF Ammo.                         Name      Arc Acc  BR Dam.  ROF Ammo.
+                                                                                                                                                            2 x8      2 60/                                               2 x8      2 60/
+                                                                                                                                         LAC       F0       1 x12     3 24/                            LAC       F0       1 x12     3 24/
+                                                                                                                                                            0 x15     0 3/                                                0 x15     0 3/
+                                                                                                                                         LRP/24    F -1     0 x8      0-                               LRP/24    F -1     0 x8      0-
+
+                                                                                                                                         H.GRENADE F -1                                                H.GRENADE F -1
+
+                                                                                                                                         V.SWORD F 0                                                   V.SWORD F 0
+
+                                                                                                                                         H.GRENADE F -1 0 x15 0 1/                         +10 each    H.GRENADE F -1 0 x15 0 1/                         +10 each
+                                                                                                                                                                                           +150                                                          +150
+                                                                                                                                         Replace Autocannon by Snub Cannon                 +200        Replace Autocannon by Snub Cannon                 +200
+                                                                                                                                                                                           +100                                                          +100
+                                                                                                                                         SC        F -1 1 x28 0 3/                         TVx2        SC        F -1 1 x28 0 3/                         TVx2
+
+                                                                                                                                         Replace L. Rocket Pod with M. Rocket Pod                      Replace L. Rocket Pod with M. Rocket Pod
+
+                                                                                                                                         MRP/18    F -1 2 x18 3 18/                                    MRP/18    F -1 2 x18 3 18/
+
+                                                                                                                                         Replace Autocannon by Light Bazooka                           Replace Autocannon by Light Bazooka
+
+                                                                                                                                         LBZK      F 0 2 x15 0 10/                                     LBZK      F 0 2 x15 0 10/
+
+                                                                                                                                         Improve Pilot (3 dice +1 attack, 3 dice defense)              Improve Pilot (3 dice +1 attack, 3 dice defense)

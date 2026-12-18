@@ -1,0 +1,602 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Gundam/GUNDAM%20ORIGIN.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_gundam_origin_pdf_20261218.pdf
+TITLE: GUNDAM ORIGIN.pdf
+
+Version 0.20
+By MiltonMan
+
+     1
+
+
+             TABLE OF CONTENTS
+
+         INTRODUCTION
+
+              Basic Mechanics
+              Dice Terminology
+              Target Numbers
+              Success & Failure
+              Situational Modifiers
+              Luck & Ace points
+              NewTypes
+
+         CHARACTER CREATION
+
+              Generate Stats
+              Character Types
+              Skills
+
+         COMBAT
+         Mechanic Files
+
+              Federation
+              Zeon
+
+This pdf is a fan-based TRANSLATION not intended for commercial release. It is
+     merely an attempt TO translate GUNDAM SENKI published by R. Talsorian
+
+ Games. It is currently unfinished, with some features missing and incomplete
+                translation. Please keep this in mind when reading this pdf!
+
+       "Gundam", all associated names, images and trademarks are copyright
+           of Sunrise Inc. and Bandai. No copyright infringement is intended.
+
+    All images IN THIS pdf, unless otherwise noted, are copyrighted by their
+     parent company and/or the artist(s) who originally created them. These
+   images are used under the protection of the Fair Use clause of the United
+
+                                                 States Copyright law.
+
+Most of the art used in this PDF is done by the wonderful Yoshikazu Yasuhiko.
+           This translation/adaptation was ultimately inspired by his works.
+
+                                                                         2
+
+
+    CHAPTER 1:
+
+    Gundam rising!
+
+"The year Universal Century 0079..."
+
+                                                        3
+
+
+ACTIVATION!                                               DICE
+
+Almost four decades ago, Mobile Suit Gundam               Gundam Senki uses a 2d6 system to resolve actions
+aired in Japan and changed the way the world              during the game. That is, rolling two six sided dice.
+looked at giant robots. Gundam established a new          Any reference to dice refer to the six sided dice
+genre of anime, changed the way the West                  rolled as no other dice are used in this game.
+consumed Japanese animation, and became a
+cultural touchstone for the robotics technology of        MODIFIERS
+the future. In this translation/adaptation of R.
+Talsorian's Gundam Senki, you take on the role of a       Modifiers will be referenced throughout the rules.
+character in the Mobile Suit Gundam Universe and          These refer to an amount add to or subtracted
+fight through legend that is the original series or       from your dice roll. These modifiers are entirely
+create a legend of your own.                              situational will be described where appropriate.
+
+This translation will be using the Mobile Suit            USING THIS BOOK
+Gundam manga the Origin as its basis so some
+content will be omitted. The game is based heavily        The best way to read this book depends on
+on Mekton Zeta but differs in several key areas. As       whether or not you're going to be GMing a
+such, only basic rules will be explained with a focus     campaign or one-shot of Gundam Senki or if you're
+on these key differences.                                 going to be a player in a campaign. If you're GMing
+                                                          you're going to want to read the entire book and
+WHAT YOU NEED TO PLAY                                     maybe run a few combats using some of the NPCs
+                                                          just to get a feel for things. Familiarizing yourself
+In order to play Gundam Senki, you'll need:               with Mekton Zeta is also a must. If you're a player,
+                                                          you really only need to read the introduction and
+     This translation, to guide you through the           character creation sections.
+         basics of the game that differ from Mekton
+
+     Mekton Zeta Core Rule Book
+     (Optional but highly recommended)
+
+         Mekton Zeta Plus
+     Pencil and paper
+     Several D6s (two per player)
+
+                                                       4
+
+
+THE BASICS                                                D3s - Roll a D6. Treat 1-2 as 1, 3-4 as 2, and
+                                                             5-6 as 3.
+Gundam Senki is based on the Mekton Zeta RPG
+line. This means that it will allow you to create        As a general rule, if any fractions appear they are
+dramatic stories that unfold during the largest          rounded down.
+conflict in the Gundam Universal Century, the One
+Year War. This game should allow a broad variety         THE TARGET NUMBER
+of stories and playstyles only limited by your
+creativity. No matter how you play, the main goal is     The Target Number represents the difficulty of the
+to have fun.                                             attempted task. In most cases this will be a value
+                                                         determined by the GM using the table below.
+House rule box                                           During combat, however, this value will be
+                                                         determined by opposed rolls. For opposed rolls,
+ These boxes will appear periodically throughout         the defending roll's result is the Target Number. In
+ the book. These will feature changes that I run in      cases of a tie, the defender wins.
+ my games or changes from the official book that
+ I made to better reflect The Origin source                               Basic Difficulty Levels
+ material. Be sure to read these especially if
+ you're a GM. Think of these like optional rules.        Easy               10
+
+THE CORE MECHANIC                                        Average            15
+
+Gundam Senki uses a single mechanic to resolve           Difficult          20
+every roll. Whenever a character attempts to
+perform an action that has a chance of failing, this     Very Difficulty    25
+procedure should be followed:
+                                                         Nearly Impossible  30
+      The player rolls 2D6
+      Adds a relevant Skill (if applicable)
+      Adds the corresponding Stat
+      Add any number of situational modifiers
+      Compare to the Target Number
+      If the sum is greater than the Target
+
+         Number, the roll is a success
+      If the sum is less than the Target Number,
+
+         the roll is a failure
+
+DICE TERMINOLOGY
+
+Any time a D6 is mentioned it refers to a single six
+sided die. This is the only dice used in the game.
+Any references to D2s or D3s will be resolved as
+such:
+
+     D2s - Roll a D6. Count 1-3 as 1, and 4-6 as 2
+
+                                                      5
+
+
+DECISIVE SUCCESS AND                                       These modifiers can stack causing even the easiest
+CATASTROPHIC FAILURE                                       of tasks to become difficult under severe
+                                                           circumstances.
+When the dice are rolled, if a result of 12 is rolled,
+that is both dice land on 6s, the result is a Decisive     LUCK AND ACE POINTS
+Success. The dice are rolled again and added the
+result to the total. Decisive Successes can be             These two values represent the characters raw
+chained for as long as the player can roll perfect         talent and luck on the battlefield. By spending
+12s.                                                       these points, you are able to alter the course of a
+                                                           battle or perform extreme feats that would
+On the opposite end there are Catastrophic                 otherwise be impossible. These two values
+Failures. If the result of a roll is a 2, where both       separate the ace pilots from the grunts in terms of
+dice land on 1s, the result is considered a                power level.
+Catastrophic Failure. The dice are rolled again and
+that amount is subtracted from the total. This             LUCK
+doesn't chain like Catastrophic Successes and can
+only occur once per roll.                                  Luck points are based off of a characters LUCK stat.
+                                                           The amount of Luck Points available to a character
+SITUATIONAL MODIFIERS                                      are equal to the value of their LUCK Stat. In
+                                                           Gundam Senki, only Player Characters and Major
+Situational Modifiers represent the myriad of              NPCs can actually use their LUCK stat. Grunts and
+things that can go wrong or make a task more               mooks can't. In Gundam Senki, LUCK is used in the
+difficult to complete. Situational Modifiers are           following ways:
+subtracted from the result of a roll. They scale from
+-1 to -5, with -1 being a minor inconvenience and -5            When you get hit, change the hit location
+being a major obstacle.                                             by spending 1 Luck Point.
+
+Some Example Situational Modifiers                              When you fail a G-Factor roll, you can spend
+                                                                    any amount of Luck to decrease the dice
+Don't have a relevant skill     -1                                  result by an equal amount.
+
+Unfamiliar tools/weapons/vehicles -4                            Increase any defensive or offensive roll. Any
+                                                                    amount may be spent for Defensive rolls,
+Doesn't have the right tools    -2                                  but only 1 point may be spent on Offensive
+                                                                    rolls. The result increases by the amount of
+Completing task under fire      -3                                  Luck spent.
+
+Acrobatics require while doing task -5                          Outside of combat rolls, you may add any
+                                                                    amount of Luck to a Skill roll. The result
+Adverse environment or climate  -4                                  increases by the amount of Luck spent.
+
+Drunk/Drugged/Fatigued          -4                         Luck points are always applied after the dice are
+                                                           rolled. This means after any Decisive Successes or
+House rule box                                             Catastrophic Failures. If a player declares that they
+                                                           are using Luck before rolling, they must spend at
+You'll notice that there are no positive                   least 1 point on said roll. Luck points recover at the
+situational modifiers. This is true for all rolls          end of every session.
+outside of combat. I like to hand out positive
+situational modifiers on a scale of +1 - +5
+depending on the circumstances or if a player
+role plays particularly well. Don't hand them out
+constantly and make them an earned reward.
+
+                                                        6
+
+
+ACE POINTS                                                 NEWTYPES
+
+Ace Points are similar to Luck points in many ways         In the Universal Century, especially in the One
+but reflect the raw skill of the character rather than     Year War, there are several cases of people with
+their fortune on the battlefield. Similar to LUCK,         extraordinary abilities. They have extremely high
+only Player Characters and Major NPCs can actually         degrees of focus and spatial awareness, almost
+use their Ace Points. Grunts and mooks can't. Ace          akin to a sixth sense. They are sensitive to hostile
+Points can be used in the following ways:                  intentions directed at them by others, allowing
+                                                           them to react even before the offender carries out
+     Ace Points can be used in the same manner             the intended action. They can also detect other
+         as Luck Points, but only for MS Combat            individuals with similar abilities. These individuals
+         related rolls.                                    are called Newtypes.
+
+     Can increase MA by 1 for each Ace Point               Newtype Points or [N-Points] represent the
+         spent.                                            strength of a characters Newtype ability.
+
+ House rule box                                                                   Newtype Level
+                                                                  0 All of ordinary mankind [Oldtype]
+ A replacement for the second use of Ace Points                1-3 Has sharp senses
+ that I have used recently is to double your MA                4-6 Quickly master MS combat
+ for one movement action by spending an Ace                    7-9 Fending off an attack in your blind spot
+ Point. I feel that this better reflects the abilities         10+ Predict future, send messages to hearts
+ of some characters, such as Char. In his Zaku II,
+ Char would be able to move about 3 times                             of others
+ faster than a normal Zaku II using this rule!
+
+Ace Points are determined by the level of their
+relative "Piloting" skill: MS Piloting for Mobile Suit
+pilots, Aircraft/Shuttle for Mobile Armor or
+Space/Jet fighter pilots, Driving for Tankers. The
+amount of Ace Points availibe to a character =
+[Piloting skill] - 5. Thus, the points increase as the
+piloting skill increases.
+
+Ace Points are recovered when the character
+returns to their base or mothership. When they
+launch again they will have regaind their full Ace
+Points. This is the main advantage over Luck Points.
+
+The number of Ace Points available is doubled
+when piloting Ace Custom vehciles. Many vehciles
+are capable of having the Ace Custom tag. Ace
+Customs are customized exlusively for their pilots
+and usally feature one of a kind modifications and
+distinct paintjobs. As such, only Major NPCs or PCs
+pilot Ace Customs barring extreme cases.
+
+                                                        7
+
+
+                                                         House rule box
+
+                                                         Don't let future sight become the replacement
+                                                         for an Awareness check. Newtype visons should
+                                                         be major plot points or give the players insight
+                                                         on situations they would otherwise be clueless
+                                                         about. Keep them strange and special! The last
+                                                         thing you want if for PCs to feel that using their
+                                                         powers constantly is normal.
+
+                                                         Conditional Modifiers of Telepathy
+
+                                                         Both are on the battlefield           +2
+
+                                                         One party is currently fighting       +2
+
+                                                         Are near each other                   +2
+
+                                                         Close friend/relative/lover           +4
+
+                                                         Either are exposed to extreme danger  +4
+
+                                                         Either are using Psycommu             +5
+
+                                                         Both are using Psycommu               +10
+
+Effects of (N-points)                                    As stated earlier, [NP] is treated like a skill with
+                                                         advancement similar to any other. The main
+[NP] is a special skill for Newtypes. During the         difference is that general IP cannot be spent on
+course of a game, [NP] works as follows:                 [NP]. It has a separate pool of IP earned from
+                                                         tasks using [NP] or similar accomplishments.
+     Can be spent as Luck Points.                        For an Oldtype to learn the [NP] skill, the cost is
+     Newtypes can add [NP] to initiative rolls.          100IP. Lost [NP] points are regained in full
+     Newtypes can add � of [NP] to any REF               when the session ends. Advancement of skills is
+                                                         covered at the end of the Character Creation
+         based combat skills.                            section.
+     Newtypes can add [NP] to Awareness,
+                                                         Being a Newtype allows the operation of such
+         Human Perception, and Zero-G rolls.             equipment as Psycommu systems, Bio-sensors,
+     Newtypes with [NP] level 6 or better can            and Psychoframes. Without the [NP] skill,
+                                                         characters will be unable to use such devices.
+         decrease combat penalties (lost parts,
+         flanked, etc.) by a value = [NP]-5.
+     The GM may give Newtype Characters faint
+         visions of the future.
+     Newtypes may telepathically communicate
+         if the sum of both characters [NP] + 2D6
+         equals or exceeds a difficulty 30 test. See
+         table below.
+
+                                                      8
+
+
+ CHAPTER 2:
+
+  Winds of War
+
+"Who's Piloting that thing?!"
+
+                                           9
+
+
+Character Creation                                        for the game. You don't want to bring a Zeon ace
+                                                          into a game about Federation recruits! Make sure
+Creating a character for Gundam Senki follows a           this doesn't happen and talk to the GM.
+simple process using the information presented in
+this chapter. This process will require a character      3. Generate Stats
+sheet and some scratch paper. The process is as
+follows:                                                  Determine your characters basic stats. These are
+                                                          the basis for your characters abilities in game and
+1. Concept for Character                                  there is no way of improving them or changing
+                                                          them. Choose carefully!
+Before any stats are rolled or skills are picked,
+you'll need to consider what type of character you       4. Pick Character Type
+want to create. What is your character good at?
+What is their past like? What is their most notable       Select your character type. Will you be a skilled
+aspect? Are you a hardened Zeon vet, weary of             veteran, a raw recruit, or a budding Newtype? Your
+battle? Or a young Federation recruit eager to            character type will determine the amount of skill
+prove them self? Maybe you just want to play a            points you start with, the rate you gain
+character from the Gundam series. Write down              Improvement Points, and Newtype points.
+these ideas on your scratch paper and use them to
+guide your choices throughout the process.               5. Select Skills
+
+2. Talk with the GM                                       Specialize your character by purchasing skills.
+                                                          These reflect what your character can do and how
+After you've brainstormed this initial concept you        skilled that are at accomplishing said task.
+should run it by your GM to see if it's appropriate
+                                                         6. Final Touches
+House rule box
+                                                          Finalize your character by giving them a name and
+If you're short on ideas don't fear! Character/NPC        figuring out how they fit in the GMs world. Work
+templates and Mekton's Lifepath will be included          with the other players to help establish who knows
+in the Appendix to help you come up with some             who and why the group of PCs are together.
+interesting characters.
+                                                     10
+
+
+Generate Stats                                             Body
+
+Each character has nine attributes that define             Determines how much damage a character can
+them. These attributes are called STATS. Stats are         take before being killed. For more on Hits, Kills, and
+generated by rolling 2D6 nine times and assigning          other types of damage, as well as specific values for
+each value to a STAT. Stats cap at 10, so any roll         your character see the table below.
+higher than a 10 counts as a 10. If no stats are
+above an 8 you may reroll all nine stats. They are as                   Hits by Location
+follows:
+                                                            Body 2      3-4 5-7 8-9 10
+Willpower                                                  Head 4
+                                                           Torso 8      5      6          7   8
+A measure of how well you stand up under                   Limbs 6
+pressure and how charismatic you are. High                              10 12 14 16
+willpower denotes sophistication and great
+leadership potential. Most skills that deal with                        7      9          10 12
+social interaction will use Willpower.
+                                                           Damage Modifier (your melee attacks)
+Movement
+                                                           Body 2          3-4 5-7 8-9 10
+How far in meters you can move in a pinch. This
+stat also determines how fast you can run and how          Modifier -2     -1  �0         +1     +2
+far you can jump.
+                                                           Intelligence
+Luck
+                                                           How smart you are. Most scientific skills will work
+That "something" that occasionally throws the              with your Intelligence.
+balance of events in your favor. This stat
+represents a certain number of points you may              Reflex
+spend each game session.
+                                                           A combination of agility and hand-eye
+Appearance                                                 coordination. If you are a combat oriented
+                                                           character, high Reflex is a must, as just about any
+How good looking you are. This stat will                   physical skill will use them.
+occasionally be used with social interaction skills.
+                                                           House rule box
+Empathy
+                                                           Stats are the basis of a character. Therefore,
+How well you relate to other living things. This is a      they play a key role in determining the power
+measure of likeability and sympathetic emotions.           level of a game. If you want a grittier or more
+You may need Willpower for troops to follow you,           deadly campaign consider lowering the starting
+but you need Empathy for them to like following            cap on stats. On the opposite end, considering
+you.                                                       allowing stats up to 12 for a higher power level
+                                                           campaign. This is a pretty big decision as so
+Technical                                                  many things are based off of these stats.
+
+Your character's ability to create, modify, and
+repair technology. This stat will be used with all
+skills that involve the repair and function of
+machinery. A must for any technicians or
+engineers.
+
+                                                       11
+
+
+Character Type
+
+There are three types of characters in Gundam
+Senki: Veterans, Rookies, and Civilians. Not to be
+confused with a class, character types are very
+broad outlines of characters. Two characters can
+both be veterans but be very different and excel at
+different tasks. Each type also has its advantages
+and disadvantages - Veterans have more skills,
+Civilians have more Newtype points, and Rookies
+are a balance between the two.
+
+Veterans
+
+Rookies
+
+Civilians
+
+                                                                        12
+
+
+Skills
+
+                                                                        13
+
+
+   CHAPTER 3:
+
+Sorrow and Hatred
+
+     "Let's see what it can do..."
+
+                                                     14
+
+
+Combat
+
+                                                                        15
+
+
+  CHAPTER 4:
+
+  A Cosmic Glow
+
+"This is no Zaku, boy! No Zaku!"
+
+                                               16
+
+
+Mechanic Files                                                    Stopping Power - the amount of damage
+                                                                      that can be blocked before it is subtracted
+What would a Gundam game be without mobile                            from kills. Unless it is marked as "L" for
+suits? This section will give detailed profiles about                 Lunarium, any damage done to armor will
+the various mobile weapons, vehicles, and ships                       lower its stopping value by 1. L-armor takes
+seen in the series. This chapter will be split into two               at least 8 damage at once to lower its
+sections, one for the Federation Forces and one for                   stopping power.
+the Principality of Zeon. A mechanic file has the
+following sections:                                               Defense Accuracy [DA] - how much area
+                                                                      the shield can cover/maneuverable the
+Summary                                                               shield is.
+
+This section gives a brief history on the mechanic                Kills - the structural integrity of a servo.
+and any notable information.                                          Think of these like hit points. When they hit
+                                                                      zero the servo is destroyed.
+Basic Stats
+                                                             Weapons
+The basic stats section describes the general
+characteristics of the mechanic. This includes:              This section details the weapons that are available
+                                                             to the mechanic. This includes:
+     Type - the specification the mechanic
+     Skill - the skill used to pilot the mechanic                 Mounted Weapons - these are weapons
+     Reaction Adjustment [MV] - a modifier for                        that are directly attached to the mechanic
+                                                                      and are always available.
+         the pilots reaction while piloting the
+         mechanic                                                 Optional Weapons - these are weapons
+     Basic Evasion - the typical evasion value of                     that are usually wielded by the mechanic
+         a pilot, this is added for speed of play                     and can be swapped out. This weapons are
+     Basic Initiative - the typical initiative value                  not always available.
+         for a pilot
+     Power - a rating of the mechanics raw                        Accuracy [WA] - how accurate the weapon
+         power, this value determines any damage                      is. This modifies attack rolls.
+         modifiers for melee attacks.
+                                                                  Range - how many units you can fire
+The typical pilot has 8 REF and 4 in all relevant                     without effectively. Max range is this
+combat skills. Basic Evasion and Imitative are based                  number squared.
+off of this assumption. If Basic Initiative and
+Evasion aren't present, the mechanic is not mean                  Damage - how much damage is applied on
+to be used by typical pilots and should only be used                  a hit in Kills.
+by PCs or Major NPCs.
+                                                                  Ammo - how many shots until the weapon
+Armor & Shields                                                       needs reloaded or is unusable.
+
+The amount of armor and kills a robot has is                      Location - where the weapon is located on
+detailed here as well as its hit location chart. Any                  the mechanic. Weapons are unusable if this
+shields will also be detailed here. This include                      location is destroyed.
+information on:
+                                                                  Skill Used - the skill used when rolling to
+                                                                      attack with this weapon.
+
+                                                             Special
+
+                                                             This section lists any special abilities or equipment
+                                                             of the mechanic. Such as any environmental
+                                                             penalty protection or being an Ace Custom.
+
+                                                         17
+
+
+Weapon Tags                                                Power Ratings
+
+Most weapons will have a tag that describes their          As stated earlier, Power describes the raw strength
+usage. They are as follows:                                of a mechanic. It directly affects how much damage
+                                                           they do in melee combat. See the Power table for
+     Energy Cap [EC]: The weapon can only be               more details.
+         used by Mobile Suits equipped with an
+         Energy Cap system.                                Power Rank Punch/Claw/Hand Weapon  Kick
+         The number of shots is as written in the
+         individual mechanic file. EC weapons can          20  +6                             +9
+         only be recharged at a mothership or base.
+                                                           19  +6                             +9
+     Magazine [M]: The weapon is reloaded by
+         magazine. Most One-Year War MS cannot             18  +5                             +8
+         reload weapons by hand. The number
+         equals the number of shots in one                 17  +5                             +8
+         magazine.
+                                                           16  +5                             +7
+     Energy Melee Weapon [EM]:
+     Machine Gun [MG]: All MG has BV5.                     15  +4                             +7
+     Cross-Linked [_CL_] : the number before
+                                                           14  +4                             +6
+         the CL being the Damage caused, and the
+         number after being the number of weapons          13  +4                             +6
+         linked together.
+     Blast Radius [BR]:                                    12  +3                             +5
+     Anti-Personnel [AH]: Anti-Personnel
+         weaponry does damage in Hits not Kills.           11  +3                             +5
+     Underwater [UW]
+     Heat Weapons [HW]                                     10  +3                             +4
+     Scatter Shot [SS]:
+                                                           9   +2                             +4
+Overly Fast Mechanics
+                                                           8   +2                             +3
+
+                                                           7   +2                             +3
+
+                                                           6   +1                             +2
+
+                                                           5   +1                             +2
+
+                                                           4   +1                             +1
+
+                                                           3   +0                             +1
+
+                                                           2   +0                             +0
+
+                                                           1   +0                             +0
+
+Mobile Suits with Magnet Coating or other ways of
+maneuvering quickly require such delicate control
+that ordinary pilots cannot handle them. For
+mechanics with MV of -3 or worse, no penalty is
+applied. For those with MV -2 or better, the pilot's
+Reflex + appropriate Piloting Skill + Newtype
+Points must equal a target number, or the pilot
+receives a -4 penalty to all actions within the suit.
+
+MV Value     Reflex + Skill + [N-Points]
+         -2                     15
+         -1                     20
+        +0                      25
+
+                                                       18
+
+
+Federation Mechanics
+
+This section will detail the various mobile suits,
+space craft, and vehicles used by the Earth
+Federation during the One Year War.
+
+                                                                        19
+
+
+Zeon Mechanics
+
+This section will detail the various mobile suits,
+mobile armor, space craft, and vehicles used by the
+Principality of Zeon during the One Year War.
+
+                                                                        20

@@ -1,0 +1,1501 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Dream%20Pod%209/Heavy%20Gear/9310%20-%20Badlands%20Rally/Badlands%20Rally%20Rules.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_9310_badlands_rally_badlands_rally_rules_pdf_20261218.pdf
+TITLE: Badlands Rally Rules.pdf
+
+DP9-9310
+
+      RACING
+BOARD GAME
+
+
+Game Components                                                 Welcome to Badlands Rally, an expandable board
+ 1 Badlands Rally rules booklet with                            game set in the Heavy Gear universe on the planet
+                                                                Terra Nova in the year TN1949. Two to four players
+   quick rules reference tables on the                          experience the fast-paced, full contact experience
+   back cover.                                                  of racing the most agile machines ever seen in the
+ 1 Race Course map board.                                       colonies, the Heavy Gears. Get your Gear on and get
+ 4 Rally Gear models: Viper, Pitbull,                           racing!
+   Jerboa, and Ferret.
+ 6 six-sided dice (D6).                                         Join our growing community of players exploring life
+ 4 Rally Gear datacards in color for the                        on the new frontier world of Terra Nova. Find us at
+   models included, plus MkII variants on                       Dream Pod 9 (WWW.DP9.COM) to keep up to date
+   the backs in black & white.                                  on new releases, articles, and updates relating to
+ 8 additional Rally Gear datacards in b&w (see                  Badlands Rally and all our games set in the Heavy
+   Expanding The Game Section, page 16)                         Gear universe.
+ 2 quick reference cards and assorted
+   cardboard tokens for game effects.
+
+table of Contents
+
+What is a Gear? ........................................ 2
+Rules Terminology .....................................3
+Rolls and Checks ...................................... 3
+Badlands Rally Datacard ........................... 4
+How to Play .............................................. 5
+Terrain Key / Speed .................................. 6
+Movement / It's a Race! ............................ 6
+Special Movement: Burn Rubber / Jump.... 7
+Attacking .................................................. 8
+Attack Check / Defense Check .................. 8
+Lock / Cover ............................................. 8
+Range / Attack Check Modifier .................. 9
+Weapons Summary Table ..........................9
+Weapon Bonuses / Damage / Damage Roll ..10
+Weapon Power Rating vs Armor / Hits ...... 11
+Rattled Tracking / Rattled Effects .............11
+Spin Outs and Skids ................................ 12
+Impacting Terrain or Gears / Impact Damage .. 12
+Special Actions: Recovery / Push / Rally ...13
+Reaction Attack / Timing of Reactions ......13
+Winning the Game! / Scenarios ...................14
+Upgrades / Upgrade Type ........................ 15
+Expanding the Game ............................... 16
+Example One Lap Game .......................... 17
+Credits / Special Thanks ..........................22
+
+                                                     1
+
+
+                                                   What is a Gear?
+                                                   A Heavy Gear is mechanized walker vehicle, or
+                                                   mecha, used as a highly mobile platform for traveling,
+                                                   fighting, or heavy work. Gears are common on Terra
+                                                   Nova due to the very rough terrain. They are cheap,
+                                                   durable and allow one person to do the labor of many.
+                                                   A Gear weighs one to four tons and stands from three
+                                                   to six meters tall. The pilot sits in the chest with their
+                                                   head enclosed in a virtual-reality helmet within the
+                                                   Gears head. A powerful hydraulic/electric engine
+                                                   called a v-engine on the Gears back provides power
+                                                   and a combination of servo motors and hydraulics
+                                                   allows a full range of dynamic motion. Computer cores
+                                                   known as NNets allow a Gear to be trained to roughly
+                                                   canine-level intelligence. Recessed wheels or tracks
+                                                   in the feet allow Gears to reach astounding speeds
+                                                   with excellent agility, precisely the performance
+                                                   required to create a premier racing machine.
+
+                                                   Gear Racing
+                                                   Gear racing was born the instant a Gear walked off
+                                                   the first assembly line. The anthropomorphic shape
+                                                   and daring actions of Gear racers created overnight
+                                                   broadcast celebrities. The natural state of a Gear
+                                                   race is a white-knuckled, high-speed brawl where
+                                                   ex-military pilots, rally racers, and every other type
+                                                   of dubious character fight their way up from the
+                                                   bush leagues. Promoters mitigate the worst violence
+                                                   with low velocity or limited yield rounds, but serious
+                                                   property damage is inevitable. Pilot death is rare,
+                                                   though animosity between pilots can be very real,
+                                                   and their egos need very little to provoke an off-hours
+                                                   impromptu race. These races reflect the wild and
+                                                   nearly lawless life in the Badlands of Terra Nova.
+
+"Not every dispute at the Badlands Roadhouse       The Badlands Rally
+ends with a race, but every race ends a dispute."  The Badlands Rally is not the most prestigious Gear
+                                                   racing course, but it has a special notoriety. The desert
+~Attributed to Salima "Viper" Klyde, new           expanses are dotted with the ubiquitous stoneheads
+proprietor of the Badlands Grill, and noted Pilot  of Terra Nova, while the Badlands Roadhouse Bar
+of "Curly Sue," a Gear so modified that it often   and Grill, dug out of the natural caverns of the area,
+defies description even by the best announcers     serves as both headquarters and pits. Gear racing
+in the business.                                   teams come to The Badlands to show that they are
+                                                   the toughest racers on the planet. Start your engines!
+                                                   Another race is about to begin, and your reputation is
+                                                   only as good as your last race!
+
+                                                   2
+
+
+RULES + TERMINOLOGY
+
+Dice                                                             Making a Check
+
+The Badlands Rally uses standard D6 (six sided) dice. You        A Check is a roll of the dice to decide success or failure
+will roll one or more dice to determine the success or failure   that uses one dice as a Result Dice value (face value) plus
+of actions and movement.                                         a possible bonus generated from comparing the result of all
+                                                                 other dice rolled against the applicable Augment to generate
+Rating                                                           a final result. Players making an Attack Check compare
+                                                                 their final result against the target player's final Defense
+A Rating is any number that describes a limit to how a           Check result. When making a Check, roll 2D6, (adding or
+model functions in Badlands Rally. Example: Armor 5: the         subtracting dice based on any applicable modifiers), select
+number 5 is the rating of the Gears armor.                       one of the rolled D6's as the Result D6. Any non-Result D6
+                                                                 that equals or beats the applicable Augment Rating adds +1
+Active Player                                                    to the Result D6 to give a final result total.
+
+The Active Player is the player who is currently taking their    example check: 3D6
+turn. All non-active players are considered Passive Players.
+
+Active Player Priority                                           Check with Augment 4+     Check with Augment 3+
+                                                                 (final result total = 8)  (final result total = 6)
+If, during a player's activation, there is any choice in what
+order to resolve actions and effects, the Active Player             Result D6                 Result D6
+chooses. Example: The active player declares cruising
+posture, and a passive player declares a reaction melee               6 +1 +1 = 8               5 +1 +0 = 6
+attack since the active Gear is in range and arc of the
+passive Gear. The attack must resolve before the active           644                       532
+Gear leaves the hex, but the active Gear does not have to
+resolve it until it has a chance to turn around to face the      When a Check uses a particular Augment, it will specify
+passive model with its stronger front armor.                     that Augment. Example: A Defense Check uses the Defense
+                                                                 Augment Rating.
+
+tests: Rolls & Checks                                            Check results
+Each time the success of an action or event is in question
+it is resolved by making a Test. The two types of Test are a     The difference between the attacker's final result and the
+Roll or a Check. A Check is used when the result of a Test       defender's final result is the Margin. A positive Margin is
+is opposed by a check made by a passive player. A Roll is        a success (also called the Margin of Success, or MOS). A
+used for an Unopposed Test, any Test that does not involve       negative Margin is a failure (Margin of Failure or MOF). Any
+another player's Gear. Each Gear has three Augment               result with a Margin of zero (MOS0) or greater is a success.
+Rating attributes used to resolve Tests; Attack, Defense,        The greater the MOS of a Check, the more successful the
+and Initiative. Augment Ratings are shown on the datacards.      result of an action will be.
+
+MAKING a Roll                                                    Note that a Roll is not a Check: A Roll tests each die
+                                                                 against the Augment Rating and counts the number of
+A Roll requires rolling a number of dice. Most Rolls start with  successes, while a Check gives a single number result that
+a base of 2 dice (2D6), and add or subtract dice depending       is compared to the results of an opposing player's Check.
+on the modifiers. Each is independently compared to the
+appropriate Augment Rating to determine the success of           0D6 misses
+the Roll. When a Roll uses a particular Augment Rating to
+determine the result of the roll, it will specify that Augment.  If modifiers would cause a Test to be reduced to 0D6 or
+Example: A Defense Roll uses the Defense Augment rating.         less then the result of the Test is considered an automatic
+Each dice that equals or beats the Augment Rating adds one       failure. Example: A Pitbull wishes to fire its Bazooka. It starts
+to the total number of successes.                                with a base 2D6, but it is Rattled (-1D6) and the target is
+                                                                 outside of the optimum range of 1-4 hexes (-1D6). Since
+Example Roll: 3d6                                                the Pitbull has a Check of 0D6 after the modifiers the attack
+                                                                 will automatically miss.
+
+vs Augment 4+  vs Augment 3+
+(3 Successes)  (2 Successes)
++1 +1 +1 = 3   +1 +1 +0 = 2
+
+644 532 3
+
+
+heavy Gear Badlands Rally datacard
+
+Rally VIPER                                                          The name of the model
+
+                       STAT                                RATING    The stat ratings contain all the
+                                                                     relevant information about the
+                       Cruising Speed                          7     Gear chassis' performance and
+                       Top Speed                               15    limits.
+                       Initiative                              5+
+                       Attack                                  4+    This image identifies your Gear
+                       Defense                                 4+
+                       Armor                                   5     This section contains all the
+                       Hits                                    2 /2  relevant information about the
+                       Actions                                 1     Weapons carried by the Gear.
+
+WEAPON       RANGE     POWER   BONUS                                 Under the weapons are listed
+Autocannon   3-9 / 18       6  Burst: 1D6                            the model's special features
+Vibro Blade                    Melee                                 and rules.
+                  1       2D6
+
+SPECIAL      Urban Modification: No cost to turn on hard pack/
+             road.
+
+             Exposed Movement: Defense checks of 1 or 2 cause a
+             Spin Out and Skid.
+
+             Proxy datacard for the Wildcat.                         Datacard can be used to Proxy
+                                                                     the following additional Gears.
+
+gear attributes                                         Armor: The Armor rating reduces the number of
+                                                        damage dice that may be rolled by an attack.
+Speed (Cruising and Top): This is the distance in
+hexes that the model can move each round. This          Hits: The Hits rating indicates the total damage that
+distance may be reduced by turns and rough terrain      can be sustained before the Gear Spins Out and Skids,
+at Top Speed. The speed ratings are also referred to    and at what point the Gear becomes Rattled.
+as Movement Rating, or MR for short.
+                                                        Action: Each Gear has one action each round.
+Augments (Initiative, Attack, Defense): The
+Augments are used as target numbers for each type
+of Test. The lower the Augment Rating the easier it is
+to succeed in actions.
+
+                                                        4
+
+
+hOW TO PLAY                                                         4.2 Activate
+
+1. Choosing your heavy Gear                                       The Active player may spend their action or
+                                                                  movement rating in any order. An action may
+Gear selection is made by rolling a D6. The player                be spent before, during, or after movement has
+with the highest roll gets to select their Gear first.            completed.
+The other players make their selection in descending
+order. When you've chosen your Gear, be sure to take                4.3 End Activation
+its corresponding datacard.
+In a two player game, each player may start with two              At the end of their activation, the Gear returns to
+Gears.                                                            Cruising speed and loses any unused action(s).
+
+2. Upgrade your heavy Gear                                        NOTE: Passive Gears may make a Reaction
+                                                                  Attack targeting the Active Gear in special cases;
+Each player rolls for one upgrade (optional for                   see Special Actions Section, page 13.
+beginners; see Upgrade Section, page 15)
+                                                               5. Round End
+3. Pole position
+                                                               After each Gear has completed their activation, the
+Check for Pole Position for each player by rolling a 2D6       Round is over.
+Initiative Check (use the Initiative Augment on the Gear's
+datacard). The winner of the Check (reroll ties if necessary)  6. New Round
+has the Pole Position and places their Gear first on any
+starting position at the Start Zone (take the Badlands Rally   Check Initiative by rolling a 2D6 Initiative
+Token to indicate they have Pole Position). Player rotation    check for each player, with modifiers. The
+moves to the left to place Gears in Start Zone. The first      player who wins the Initiative Check has
+Round begins with the player who won the Pole Position.        the Initiative and will activate first in the
+                                                               next Round (the player takes the Badlands
+4. activation                                                  Rally token to show that they have Initiative for the Round).
+                                                               If the winning result is a tie, then the player who is ahead of
+Each Round, players activate their Gear(s) in clockwise        the other(s) wins the tie (reroll if it is unclear who is in the
+order completing all movement and action effects               lead). Play continues to the left.
+before passing play to the player to the left. The player
+currently activating a model is the Active player. All         Continue playing Rounds until the game victory conditions
+other players are Passive until their activation.              have been met (see Winning The Game Section, page 14).
+
+     4.1 Speed
+
+   The player starts their activation by declaring
+   speed (Cruising or Top Speed).
+
+                                                               5
+
+
+terrain key                                       speed
+                                                   Before activating, declare what Speed a Gear will use for
+Race course hexes
+                                                     the activation, either Cruising or Top Speed.
+                             Crusing Speed: 1 MR   At Cruising Speed, a Gear may turn at any point during
+                             Top Speed: 1 MR
+                                                     their movement at no extra Movement Rating (MR) cost,
+                             Crusing Speed: 1 MR     and suffers no extra MR cost for Rough terrain hexes.
+                             Top Speed: 1 MR       At Top Speed, a Gear must pay 1 MR per hex facing turned
+                                                     and may turn as many hex facings as it has MR remaining.
+                             Crusing Speed: 1 MR     And must pay 1 extra MR to enter a Rough terrain hex.
+                             Top Speed: 2 MR       Gears always return to Cruising Speed at the end of their
+                                                     activation; Top Speed represents a short burst of speed.
+Non-Race course hexes
+                                                  Movement
+                             Provides 1D6 Cover    To move a Gear, advance one hex space directly forward
+                             Can be Jumped over
+                                                     by spending 1 point of its Movement Rating (MR). The
+                                                     Terrain Key to the left shows the Speed and total MR
+                                                     cost to enter each type of race couse hex.
+                                                   All normal movement (i.e., not Jumping) must be into race
+                                                     course hexes (Hard Pack, Normal, and Rough hexes).
+                                                   A Gear at Top Speed must spend one additional MR to enter
+                                                     a Rough terrain hex, using a total of 2 MR points to enter it.
+                                                   A Gear at Top Speed must pay one point of MR per hex facing
+                                                     turned and may turn as many hex facings as it has MR remaining.
+                                                   Non-course hexes (Level 1, Level 2, and Structures) may
+                                                     not be entered during normal movement, though some
+                                                     may be crossed by using special movement actions (see
+                                                     Special Movement Section, page 7).
+                                                   A Gear may not end its movement on non-race course hexes.
+                                                   A Gear may not move over Level 2 hexes by any means.
+                                                   A Gear may move backwards around the track, but only
+                                                     at Cruising Speed (see It's a Race! Section below).
+
+Provides 2D6 Cover                                It's a Race!
+May Prevent Lock
+May not be Jumped over                            In Badlands Rally, a Gear should not travel around the track
+                                                  opposite to the direction of play. A player may break this rule
+                                                  by moving their Rattled token one step ahead on the Rattled
+                                                  tracker each turn they move in opposition to the direction
+                                                  of play. The Gear does not get a Rattled token or suffer the
+                                                  normal Rattled penalties. At the end of its movement, a Gear
+                                                  may be facing any direction without this penalty; only the
+                                                  actual direction moved around the track counts. Likewise, a
+                                                  Gear at Cruising Speed may move backwards (i.e., with its
+                                                  back facing the direction of play) without penalty.
+
+Provides 2D6 Cover                                game note
+May Prevent Lock
+May not be Jumped over                            In fun games, there may be cases where a player realizes
+                                                  that there is no chance of winning due to bad luck or other
+                                                  circumstances. The player can still affect the outcome of
+                                                  the game, however, by targeting or blocking other players.
+                                                  It's even possible for a losing player to encourage so much
+                                                  combat between the other players that they still manage to
+                                                  sneak past for a last-minute win. It's Not Over Till It's Over!
+
+                                                  6
+
+
+Special movement                                          If a Gear tries to Jump over another Gear or Level 1
+                                                          terrain, and would land on the terrain or the Gear, then
+(Cost: 1 Action)                                          the Jumping Gear stops in the last hex before the
+                                                          other Gear/terrain and Spins Out. Both Gears suffer
+When making a Special Movement Test, If all Test dice     an Impact (See Impacting Terrain or Gear Section,
+are a 1 when making a Special Movement Test the Gear      page 12). A Gear cannot Jump further than Movement
+will Spin Out and Skid 1D6 hexes (see Spin Outs and       Rating would allow it to move.
+Skids Section, page 12). A Gear may not use Special
+Movement types if it is moving backwards.                 example
+
+ BURN RUBBER AND JUMP ROLL (2D6) MODIFIERS                A Ferret at Top Speed attempts a Jump. It rolls 3D6
+                                                          (2D6 Jump + 1D6 Top Speed) and checks them
+ Rattled -1D6                                             against the Gear's Defense Augment rating and
+                                                          scores two successes, so it must spend 3 MR to jump
+ Top Speed +1D6                                           over two hexes and land in the third. If the Ferret had
+                                                          only two MR remaining, then it could only roll 2D6
+ Equipment Modifiers +D6                                  and could Jump only one hex and land in the second.
+
+Burn Rubber                                                         Jump Roll results in 2 successes
+
+Make a Roll against the Gear's Defense Augment               G te aa rtr  Geena dr int
+rating. Add any modifiers that apply. The model adds          s int          po
++1 to its Movement Rating for each success. Example:            po
+A Jerboa (Defense Augment 3+) rolls to Burn Rubber
+at Top Speed. The roll results are 5, 3, and 2. With two               Total 3 MR cost of the Jump
+successes, the 5 and the 3, the Jerboa may add 2          (2 MR for hexes successfully jumped over plus 1 MR for the
+points to its movement rating this activation, giving it  normal hex it landed in. If the hex landed in was a Rough terrain
+a total of 18 for the turn.                               it would cost an extra 1 MR, bring the total Jump cost to 4 MR.)
+
+Jump
+
+A Jump is a special movement that allows Gears to
+make dramatic leaps over Level 1 terrain and other
+Gears.
+
+Procedure
+
+ Gears may attempt to Jump over race course
+   hexes, hexes with Gears, and Level 1 terrain hexes.
+
+ Roll Defense plus modifiers (see Burn Rubber and
+   Jump Modifiers Table above).
+
+ The Gear may roll up to the total allowed dice to
+   jump, but not more dice than remaining MR.
+
+If Successful
+ Move the Gear directly forward and over hexes,
+
+   Level 1 terrain, and other Gears, equal to the
+   number of successes. A Gear with one success
+   will jump over one hex and land in the second hex.
+ Immediately spend MR equal to the number
+   of hexes moved (counting the hexes that were
+   jumped over).
+ Ignore MR penalties for Rough terrain (except the
+   hex the Gear lands in, which still costs the normal
+   amount of MR).
+ A Gear may not turn while Jumping.
+ A Gear must move as far as the roll and MR allows.
+ A Gear may not be Reaction Attacked in hexes it
+   Jumps over (see Special Actions Section, page 13).
+
+                                                          7
+
+
+Attacking                                                  note
+
+cost: 1 action                                             A player may count the range to any targets before
+                                                           declaring an action.
+Weapon Attributes
+                                                           Lock
+Weapons have four attributes that define what they are
+and how they resolve an attack. These attributes are:      Lock, or Line of Sight, is used to to determine if a Gear
+                                                           is allowed to target another with weapons fire. There
+  Name: The common name of the weapon type.                is Lock if there is a direct line that can be drawn from
+  Range: Optimum Range is listed first, followed by the    any point in the attacking Gear's hex to the defending
+                                                           Gear's hex that would not cross Level 2 terrain, a
+     Maximum Range after a slash. (See Range, page 9).     Structure, or another Gear-occupied hex.
+  Power: How hard the weapon hits.
+  Bonus: A special rule, or rules, that affect how the       Lock may only be attempted within the front arc
+                                                                of a Gear (180 degrees to front).
+     weapon hits or does damage. This attribute uses
+     a single name, found on the Weapon Bonus list           If the Gear does not have lock then it must
+     (see Weapon Bonus, page 10).                               choose another target.
+
+Summary                                                      Gears completely obscured by Level 2 hexes or
+                                                                other Gear-occupied hexes may not be attacked.
+To make an Attack Check, the attacking Gear must
+spend its action and declare a target Gear. If the           Gears partially obscured by Level 2 hexes, Level
+Gear has Lock (below). Determine range to the target            1 hexes or other Gears have Cover (see below).
+(below). The attacking player chooses one weapon
+to attack with. The attacking Gear makes an Attack         Cover
+Check and the target Gear makes a Defense Check.
+If the result is a margin of failure (MOF, where the       Partial Cover by Level 2 hex(es) adds 2D6 to a Defense
+target's final result is higher than attacker's), then     Check per instance. An instance is one or more joined hexes
+the attack misses. If the Check results in a margin of     of the same level. If there in a break in Level 2 terrain of one
+success of zero or higher (MOS0+), the attack has hit!     hex or more then a second instance occures and adds an
+Proceed to Roll Damage Section, page 10.                   additional 2D6, etc.
+
+Attack check                                               Partial Cover from Level 1 hex(es) adds 1D6 to a Defense
+                                                           Check per instance of Level 1 Terrain. If there in a break in
+  Target must be in front 180-degree arc of the attacker.  Level 1 terrain of one hex or more then a second instance
+  Check both range and Lock to target.                     occures and adds an additional 1D6, etc.
+  Select one weapon.
+  Verify Attack and Defense Check modifiers.               A Gear may not count a cover terrain bonus if the
+  Make Attack and Defense Checks.                          cover is closer to the attackerHthoawn tthoe tdaergteetr.mine lock and c
+  Compare results to find MOS or MOF.
+  If MOS is 0+ then make a Damage Roll (page 10).          Cover exampleS Example
+
+ ATTACK CHECK (2D6) MODIFIERS                                                    No LockLock +                              +2D
+                                                                                              Cover                         part
+ Flank +1D6 or Rear +2D6                                      Level 2 Terrain                                               hard
+                                                              No Lock Possible                             Lock + No cover  cov
+ Weapon bonus (see weapon)                                                                                                  zon
+
+ Rattled -1D6                                                                                                               Leve
+                                                                                                                            cove
+ Top Speed -1D6                                                                                                             lock
+                                                                                                                            poss
+ Outside of Optimum range -1D6
+
+DEFENSE CHECK (2D6) MODIFIERS                                                  Target Gear
+Rattled -1D6
+Top Speed +1D6                                                                 Attacking Gear
+Cover +1/+2D6
+                                                              +2D6 Cover Zone
+
+                                                           8
+
+
+Range                                                    Attack Check Modifier
+
+Weapons in Badlands Rally have an Optimum Range Flank and rear
+
+(or just Range) in which they are most effective, If a Gear is being targeted from its Flank (from a hex
+
+measured by counting the hexes between models. behind the line of hexes in the front of the Gear),
+
+If the target is within this range, then the weapon add +1D6 to the Attack Check. If the Gear is being
+
+suffers no penalties for range. Any attack closer or targeted from an attack directly in line with the back
+
+further than the weapon's Optimum Range will suffer of the Gear, add +2D6 to the Attack Check.
+
+a -1D6 penalty to the Check. An attack using a weapon                                                ARCS PT
+where the range is greater than the Maximum Range
+automatically misses.
+
+                                                                                                     FRONT   N
+
+Summary                                                                                              FLANK   +
+
+If target is:                                                                                                A
+  Within Optimum Range: no modifier.
+  Closer or further, than Optimum Range: -1D6 modifier.                                              REAR A+
+  Beyond Maximum Range: attack misses.
+
+Example: Range to target         Ta3 rget                   ARCS   Position To    Defender
+     Gear A 1 2                                                    Target         Position
+                                                            FRONT
+    Range to target is 3 hexes.                             FLANK  No Bonus       May be Locked
+                                                             REAR                 and attacked
+                                                                   +1D6 Bonus to
+                                                                   Attack Check   May not be locked
+                                                                                  or attacked
+
+                                                                   +2D6 Bonus to  May not be locked
+                                                                   Attack Check   or attacked
+
+weapon summary table
+
+RALLY WEAPONS                    RANGE (OPT/MAX HEXES)      POWER            BONUS
+Autocannon                                 3-9 / 18            6*            Burst: 1D6
+Rocket Pack                                3-9 / 18            7*            Blast
+Rifle                                     6-12 / 24            6*
+Pack Gun                                    1-3 / 6            5*            Burst: 2D6
+Machine Gun                                 2-4 / 8            3*            Burst: 2D6
+Bazooka                                     2-4 / 8            7*            HEAT
+Vibro Blade                                    1                             Melee
+Combat Weapon**                              1***            1D6*            Melee, Impact
+Grenade Launcher**                         3-6 / 12          1D6*            Blast, AE
+
+                                                               8*
+
+*Power may vary. **Weapon found on additional datacards. ***Range may vary.
+
+                                                         9
+
+
+                                                                 damage damage                    damage damage  damage damage  damage dama
+
+                                                                                   damage damage  damage damage  damage damage  damage dama
+
+Weapon Bonuses                                             damage
+
+                                                                 damage damage                    damage damage  damage damage  damage dama
+
+area Effect                                                Damage Roll (0D6 BASE; REQUIRES 4+)
+
+Area Effect (AE) attacks from this weapon can hit          If a hit is caused (an Attack Check result of
+targets in adjacent hexes to the original target if              damage damage                    damage damage  damage damage  damage dama
+at least one Attack Check dice equals or beats the
+Attack Augment rating. Adjacent Gears suffer half          MOS0+), then the attacking player makes
+the damage rolled, rounding down (excepting blast
+damage).                                                   a Damage Roll for the attack. To make a Damage
+
+Burst: xD6                                                 Roll, add up all the dice from the margin of success
+
+Add the Burst Ratings number of dice to any Attack         (MOS)da amnadge andyama bgoenus1ddaoammraagg peeendaalmtaygedice mdoamdaigfe iersdam fraoge m damage dama
+Check made by this weapon.
+                                                           comparing Power to Armor. The term for this is
+Blast
+                                                           POWvAdaRmag(e POdWameargeVersda umsagAe rmdaomrage Rating,dasma egee bdealmoawge). damage dama
+This weapon may cause damage even if the Attack
+Check misses (MOF1+). If at least one Attack Check         Roll the damage dice. Each die that equals or beats a
+dice equalled or beat the Attack Augment rating and
+the Power of the weapon is greater than the target's       4+ wid llacmaagueseda1mahgiet of ddaama mgeagd eam toage the targdaemta.ge damage damage dama
+armor rating, then roll 1D6 for a Blast Damage Roll.
+                                                           Note: In the case of the Bazooka's HEAT weapon
+hEAT (high explosive anti-tank)
+Damage Roll results of six cause two Hits of damage        bonus every 6 rolled for damage will count as two
+instead of one.                                                  damage damage                    damage damage  damage damage  damage dama
+
+                                                           damage instead of one.
+
+                                                                                   damage damage  damage damage  damage damage  damage dama
+
+                                                           example
+
+                                                           A Ferret (Armor 4, 2/1 Hits) is hit by a Bazooka (Power
+
+                                                                 damage damage                    damage damage  damage damage  damage dama
+                                                           7) with a MOS4. The total number of the damage dice
+
+                                                           is 7 (4 for MOS + 3 for POWvAR = 7). The attacker
+
+                                                           then Rolls seven dice, with each dice that rolls a 4+
+                                                                 damage damage                    damage damage  damage damage  damage dama
+
+                                                           causing a Hit to the target. In the Ferret's case most
+
+                                                           probably all of its three Hits.                                      damage dama
+                                                                 damage damage                    damage damage  damage damage
+
+IMPACT                                                     DAMAGE ROLL (0D6 BASE; REQUIRES 4+)
+
+Any attack by this weapon that causes damage will                         Margin of Success
+cause the target Gear to Spin Out and Skid.                                   +MOS D6
+
+Melee                                                      Power > Armor                          Power < Armor
+
+This weapon does not compare Power to Armor                = +1D6 per point greater than = -1D6 per point less than
+rating. Always add the number of dice indicated by
+the weapon power rating the to the MOS of the attack       Roll damage D6. Each 4+ does 1 Hit damage to target Gear.
+when determining the total dice for the Damage Roll.
+These dice are an automatic addition to the damage         TRACKING DAMAGE EXAMPLE
+roll, do not roll the rating dice to determine the power.
+
+                                                           Hits                                   2/1
+
+                                                           Example A: 1 Damage point, no effect, leaves 1/1
+                                                           remaining Hits
+
+                                                           Example B: 2 Damage points, Rattled (Crusing
+                                                           Speed only, -1D6 to all Checks and Rolls), leaves
+                                                           0/1 remaining Hits
+
+                                                           Example C: 3 Damage points, Rattled (Crusing
+                                                           Speed only, -1D6 to all Checks and Rolls) and
+                                                           causes a Spin Out and a possible Skid (see Spin
+                                                           Outs and Skids, page 12), leaves 0/0 remaining
+                                                           Hits. Must choose Recover action next activation.
+
+                10
+
+
+Weapon Power Rating vs Armor                                                   Rattled Tracking
+
+For each point of rating that the weapon Power is Being Rattled represents bothCOILaEDccumCOILuED lated
+
+greater than Armor, add 1D6 to the Damage Roll. For wear and tear on the Gear and the physical
+
+              viper      viper      j 1 dearmbao ga e jerboa              pitbull pitbull ferret ferret                                                 ENHANCERS ENHANCERS   rattled
+
+each point of rating that Power is less than Armor, condition of the pilot. A Gear C isOILERD attleCOdILEDeach
+
+subtract 1D6 from the Damage Roll. If a negative time it loses all of the Hull portion of its Hits Attribute.
+
+              viper      viper      jerboa jerboa                         pitbull pitbull ferret ferret                                                 ENHANCERS ENHANCERS   rattled
+modifier would make the Damage Roll zero dice or Each time a Gear is Rattled, CiOtILEwD ill rCeOIL cEeD ive a Rattled
+
+less, then the attack does no damage.                                          Token. Until the Gear Recovers (see Recovery, page
+
+                                                                               13) at least one Hull rating,COtILhEDe RaCOtILtElDed token will
+              viper      viper      jerboa jerboa                         pitbull pitbull ferret ferret                                                 ENHANCERS ENHANCERS   rattled
+
+note: A simple calculation: Power Rating - Armor remain. A Gear with a Rattled token suffers a -1D6
+
+Rating will also givevtihpe ermovdipifeierr. jerboa jerboa                     penalty to all Tests it makes and COILED canCnOILoEDt move at Top
+                                                                          pitbull pitbull ferret ferret                                                 ENHANCERS ENHANCERS   rattled
+
+                                                                               Speed. A Gear may only have one Rattled counter at a
+
+example       viper      viper      jerboa jerboa                         pitbu tilmlep.itAbuRlalttlf eedrr Geetaf r ecrarnent ot be Ra ENHANCERS ttElNeHAdNCEaRSgain urnat titllietds
+
+                                                                                                                                                        COILED     COILED
+
+Example: A Street Viper (Armor 5) is attacked by a next activation.
+
+Machine Gun (Powevirpe3r). Tvihpeer Majcehrib noea GjeurnboPaowerpitbull pitbull ferret ferret                                                          ENHANCERS ENHANCERS   rattled
+Rating is two less than the target's Armor Rating, so
+                                                                                                                                                        COILED     COILED
+
+the Damage Roll is rveip deurcedvibpyer2D6j.erboa jerboa                  pitbull pitbull ferret ferret                                                 ENHANCERS ENHANCERS   rattled
+
+                                                                                                                                                                              COILED                                                                                                                                                               C CO OIIL LE ED D                                                                      COILCEODILED
+
+                                                                                                                                                        COILED     COILED
+
+hits                                viper      viper                      vj 1 idp ea ve rmip r bae o gr a e j j 1 d e evv ar rim p ip b baee o o grr a a e jevj r 1ip de bp e ar om irtb aabo gua elj 1l jdeeap p rr miib t t b ao b g b oa e u u al ljl lep ribt fp ob eiat u rb l ru l el tlf fppe eit it r rbb r ruu e ell t tllfpeiEtf N rb He rAuN r el Cr tElReSt E Eff N NH e HeA ArN r NC r CrE EeR R eS S tt EfNe HA ErNr C Hr E AeR NaS C ttEt R
+A Gear's Hit  viper      viper      jerboa jerboa                         pitbull pitbull ferret ferret                                                                       rattled
+                                                                                                                                                        ENHANCERS ENHANCERS
+
+              rating shows how      much damage                           the                                                                                                 COILED                                                                                                                                                               C CO OIIL LE ED D                                                                      COILCEODILED
+
+Gear can take before being Rattlveipderandv/ip oerr being The Rattled Tracker section on the map is used to note vjip eve rip r be or a j je evvr rip ip b bee o orr a a jevj ripe bp er oirtb aboualjl jeep rrib t bo b oa u aljlep ribf tp oe biat r ub r lu e ll tlf fppe eit it r rbb r ruu e ell t tllfpeiEtf N rb He rAuN r eC lr tElReSt E Eff N NH e HeA ArN r NC r CrE EeR R eS S tt EfNe HA ErNr C Hr E AeR NaS C ttEt R
+                                                                                                                                                                                                              speed speed
+
+forced to Spin Out, and Skid. The Hits rating is two how many times a Gear has been Rattled. Counters                                                                                                                                                                                                                                              C CO OIIL LE ED D
+                                                                                                                                                                              COILED                                                                                                                                                                                                                                                      COILCEODILED
+
+numbers divided bytheamovbesactkhesmloavessh. w Ehxaackmerplweh:acHkeir ts 2/1sponsaorres spproonsvoirdseddfeomrotn hisdepmuorpnoset.wAinGseatrwtihnast reacR hA eL sLitYs
+                                    viper      v viip pe er r             vjip eve rip r be or a j je evvr riipp b bee o orr a a jevj ripe bp er oirtb aboualjl jeep rribt bob oau aljler pb if tp oe biat r ub r lu e ll tlf fppe eit ir t rbr b rue u elt l tllfpeiEtf N rb He rAuN r eC lr tElReSt E Eff N NH e HeA ArN r NC r CrE EeR R eS S tt EfNe HA ErNr C Hr E AeR NaS C ttEt R
+                                                                                                                                           speed speed
+is two Hull and one Structure. Reduce the Hits rating fifth Rattled result will suffer the penalties of being
+                                                                                                                                                                              COILED                                                                                                                                                               C CO OIIL LE ED D                                                                      COILCEODILED
+
+by the damage causth eedmovsetsartthienmo gvews ithwhtahcekerHuwlhlaacknedr thensponsRor asttslpeodnso ervsendie f mitoRnedce om vo erns itstwhin its s (steweinRsecoverR,ApLaLgYe
+                                    viper      v viip pe er r             vjip eve rip r be or a j je evvr riipp b bee o orr a a jevj ripe bp er oirtb aboualjl jeep rribt bob oau aljler pb if tp oe biat r ub r lu e ll tlf fppe eit ir t rbr b rue u elt l tllfpeiEtf N rb He rAuN r eC lr tElReSt E Eff N NH e HeA ArN r NC r CrE EeR R eS S tt EfNe HA ErNr C Hr E AeR NaS C ttEt R
+                                                                                                                                           speed speed
+proceeding to the Structure.                                                   13). A Gear that reaches the sixth Rattled result is
+                                                                                                                                                                              COILED                                                                                                                                                               C CO OIIL LE ED D                                                                      COILCEODILED
+
+              the moves  the moves  whacker whacker                       sponsKor nsoscpkon esdorOs utdoefmtohne d raecmeo!nHowtewvinesr, atGweinasr that iR sAKLOL'Yd
+
+                                    viper      v viip pe er r             v jie pvr eib p ro ea r jevvriipp bee orr a jevj ripe bp er oirt b ab ou aljl jeer prb it bob oau aljlep ribf tp oe biat r ub r lu e ll tlf fppe eit it r rbb r ruu e ell t tllfpeiEtf N rb He rAuN r eC lr tElReSt E Eff N NH e HeA ArN r NC r CrE EeR R eS S tt EfNe HA ErNr C Hr E AeR NaS C ttEt R
+If the Hull is reduced to zero, then the Gear is Rattled                       after                      crossing                         the  finish  line  for  either  a  contested COILED
+                                                                                                                                           speed speed
+
+                                                                                                                                                                                                                                                                                                                                                   C CO OIIL LE ED D                                                                      COILCEODILED
+
+and Off Balance (setehe mRovaesttlethde m,ovpes agewh1a1ck,eranwdhaSckper in Outsponsoorrsusnpocnoso nrtsestdeedmo vinctd oe rymomnay tswtiin llswit nwoinrscontesRtA, LaLnYd
+
+                                                                                                                                           jevj ripe bp er oirtb aboualjl jeep rrib t bo b oa u aljlep ribf tp oe biat r ub r lu e ll tlf fppe eit it r rbb r ruu e ell t tllfpeiEtf N rb He rAuN r eC lr tElReSt E Eff N NH e HeA ArN r NC r CrE EeR R eS S tt EfNe HA ErNr C Hr E AeR NaS C ttEt R
+                                                                                                                                                      speed speed
+                                                                          might still win the race...even if it's in pieces! vjip eve rip r be or a
+and Skids, page 12).                viper      v viip pe er r                                             j je evvr riipp b bee o orr a a
+
+                                                                                                                                                                              COILED                                                                                                                                                               C CO OIIL LE ED D                                                                      COILCEODILED
+
+A Gear that has both Hull and Structure ratings                                                                                            demon demon  twins twins           RALLY
+              the moves  the moves  whacker whacker                       sponsors sponsors
+
+reduced to zero will automatically Spin Out and Skid Note: Playersspmeeady s cp he oe od se to use the includCeOIdLEDGeaC CrO OIIL LE ED D COILCEODILED
+                                    viper      v viip pe er r             vjip eve rip r be or a j je evvr riipp b bee o orr a a jevj ripe bp er oirtb aboualjl jeep rrib t bo b oa u aljlep ribf tp oe biat r ub r lu e ll tlf fppe eit it r rbb r ruu e ell t tllfpeiEtf N rb He rAuN r eC lr tElReSt E Eff N NH e HeA ArN r NC r CrE EeR R eS S tt EfNe HA ErNr C Hr E AeR NaS C ttEt R
+
+(see Spin Out and Skid, page 12).                                              Counters to keep track of how may times each Gear
+
+                                                                                                                                           demon demon  twins twins           RALLY
+              the moves  the moves  whacker    whacker                    has been Rattled on the map board's Rattled Tracker. sponsors sponsors
+                                      viper      viper
+                                                                          vjip eve rip r be or a j je evvr rip ip b bee o orr a a jevj ripe bp er oirtb aboualjl jeep p rriib t t bo b b oa u u al ljl lep ribt fp ob eiat u rb l ru l el tlf fppe eit it r rbb r ruu e ell t tllfpeiEtf N rb He rAuN r el Cr tElReSt E Eff N NH e HeA ArN r NC r CrE EeR R eS S tt EfNe HA ErNr C Hr E AeR NaS C ttEt R
+                                                                                                                                 speed speed
+
+The number of hits a Gear has cannot be reduced Players can also use coins or pencil and paper to keep
+
+              the moves  the moves  whacker whacker                       sponsors sponsors                                                demon demon  twins twins           RALLY
+below zero. If an attack would cause more damage count of thespneuemdbs ep r eoefdtimsepseetd hes sirp pe eGe eed darsp hse ape sedebdeessnppeeeedd speed
+
+than hits remaining, the excess hits add to the Rattled. Any mutually agreeable method is allowed,
+
+                                    the moves  tthheemmoovveess           as long as the count is open knowledge to all players. thw eh t mh a oe v cem ksoevres w wth t hhh a aeec cmmk k ooe v eve r r ess wthha ewcmhk o sav e pc er ok snesrorwswhhs a sap c pco k okn e nes r sro or rw s sha sc pd k ose ne pr som onro ssonrsd d sspe e poom m nnso o soon n rrss d spet odm nwe soo im nn ro s s n t d tdw e weim im n noo s snn  d te wtm inwo Rsin As L
+                                    whacker    whacker                                                                                     demon demon  twins twins           RALLY                                                                                                                                                                                                                                                       speed
+distance the Gear will Skid (see Skids, page 12).                         sponsors sponsors
+              the moves  the moves
+
+                                                                                                                                                        speed s sp pe ee ed d spsepeeded ssppeeeedd
+
+                                    the moves  tthhee mmoovveess          thweh tmh a oev ce m ks oevres  w wth t hhh a aeec cmm k k ooe v eve r ress wthhaewcmhk s oav e pcer ok snesrorwswhhs a sap c pco k okn e nes r sro or rw s sha sc pd k ose ne pr som onro ssonrsd d sspe e poom m nnso o soon n rrss d spet odm nwe soo im nn ro s s n  t d tdw e weim im n noo s snn                                                          d te wtm inwo Rsin As L
+                                                                                                                                                                                                                                                                                                                                                   ssppeeeedd                                                                             speed
+                                                                                                          RATTLED EFFECTS                               speed s sp pe ee ed d spsepeeded
+
+                                    the moves  tthhee mmoovveess          Combat Speed only thweh tmh a oev ce m ks oevres w wth t hhh a aeec cmm k k ooe v eve r ress wthhaewcmhk s oav e pcer ok snesrorwswhha sac pck oke ner srorwsha sc pd k ose ne pr som onro ssonrsd d sspe e poom m nnso o soon n rrss d spet odm nwe soion mn rs o s n t d tdw e weim im n noo s snn d te wtm inwo Rsin As L
+
+                                                                                                                                                                                  speed s sp pe ee ed d spsepeeded ssppeeeedd speed
+
+                                    the moves  tthhee mmoovveess          -1D6 to all Checks and Rolls thweh tmh a oev ce m ks oevres w wth t hhh a aeec cmm k k ooe v eve r ress wthhaewcmhk o sav e pcer ok snesrorws whha s sac p pck o oke n ner s sro or rws sha sc pd k ose ne pr som onro ssonrsd d ssp e e poom m nns o o soon n rrss d spet odm nwe soion mn rs o s n t d tdw e weim im n noo s snn d te wtm inwo Rsin As L
+
+                                                                                                                                                                                  speed s sp pe ee ed d spsepeeded ssppeeeedd speed
+
+                                                                                   Must Recover if at 0 Hits.
+
+                                    the moves  tthhee mmoovveess          thwehtma hoe c ve m ks oevres wth thh aeecmm kooe vve ress wthhaewcm hk s oav e pcer ok snesrorwswhha sac pck oke ner srorwsha sc pd k ose ne pr som onro ssonrsd d sspe e poom m nnso o soon n rrss d spet odm nwe soion mn rs o s n t d tdw e weim im n noo s snn d te wtm inwo Rsin As L
+                                                                                                                                                                                  speed s sp pe ee ed d spsepeeded ssppeeeedd speed
+
+                                    the moves  t th he e m mo ov ve es s  thweh tmh a oev cm eko sevres wwtht hha ha ee ccmm kk ooe v eve rress wthhaewcmhko sae vpce rok snesrorws whhs a s ap c p co k o kn e n es r s roorrwssha sc pk d ose nepr som onro ssonrsd d ssp e e poom m nns o o soon n rrss d spet odm nwe soo im nn ro s s n t d tdw e weim im n noo s snn d te wtm inwo Rsin As L
+                                                                                                                                                                                  speed s sp pe ee ed d spsepeeded ssppeeeedd speed
+
+                                    the moves  tthhee mmoovveess          thw eh tmh a oev ce mks oevres w wth t hhh a a eec cmmk k ooe v eve r r ess wthha ewcmhk o sav e pc er os knesrorwswhha sac pck oke ner srorwsha sc pd k ose ne pr som onro ssonrsd d sspe e poom m nnso o soon n rrss d spet odm nwe soiom nn ro s s n t d tdw e weim im n noo s snn d te wtm inwo Rsin As L
+                                                                                                                                                                                  speed s sp pe ee ed d spsepeeded ssppeeeedd speed
+
+                                    the moves the moves thwet hmha oev cm eko sevres w wth t hhh a a eec c mm k o kov e ever ress wthhaewcmhk o sav e pcer ok snesrorws whha s sac p pck o oke n ner s sro or rws sha sc pd k ose ne pr som onro ssonrsd d ssp e e poom m nnso o soon n rrss d spet odm nwe soion mn rs o s n t d tdw e weim in m nos o snn d te wtm inwo Rsin As L
+
+                                                                               11
+
+
+spin outs and skids
+
+Spin Outs                                                    Skid
+
+A Spin Out represents a Gear temporarily losing              If an attack or action causes a model to Skid, move it
+control and traction, causing it to revolve or swerve        directly forward a distance of 1D6 hexes (roll Spin Out
+on the track. Such is the extreme maneuverability of         direction before Skidding). If an attack causes more
+Gears that they can recover from this kind of setback        damage than Hits that remain on a Gear, the excess
+almost instantly. When an active Gear Spins Out, it          damage adds to the Skid distance.
+immediately ends its activation. A Gear that Spins Out
+will immediately make a 1D6 check (do not modify for         Example
+Rattled), resulting in a number of turns to the left or
+right equal to the result (attacker's choice or player to    A Viper with 2 Hits remaining suffers 4 damage
+the left if not resulting from an attack). If a 6 is rolled  reducing it to zero Hits and adds 2 to the 1D6 hexes
+for the Spin Out, the Gear has recovered with style          of Skid distance. The Viper Spins Out first, then Skids
+(full circle); it does not Skid or end its activation, and   in the forward direction. It rolls a 2 for the Skid, for a
+the Gear's player takes a free Rally the Crowd action        total of 4 hexes of Skid distance (roll of 2 plus 2 for the
+Token and places it on their datacard. This may stack        additional damage).
+with other Rally the Crowd tokens, if their action that
+round was to Rally the Crowd (see page 13). Each             Impacting terrain or Gears
+Gear can only Spin Out and Skid once per activation
+in each round.                                               If a Skid, Jump, or Push would force a Gear to move
+                                                             into a Non-Race Course hex or a hex occupied by
+     Summary                                                 another Gear, the Skidding, Jumping, or Pushed
+                                                             Gear will stop in the last Race Course hex before the
+   An Active Gear that Spins Out immediately ends            Terrain, or Gear, and suffer an Impact Damage Roll.
+   its activation, even if it hasn't used its Action yet.
+   Spin Outs can be caused by:                               Impact Damage
+
+      Being reduced to zero Hits.                            When impacting terrain, always add 2D6 to the
+      Rolling all 1's for a Defense Test.                    Damage Roll.
+      Impacting another Gear or Terrain and suffering
+                                                             When impacting another Gear, compare Armor Ratings and
+        Damage.                                              apply the difference as a modifier to the appropriate Gear.
+      Suffering Damage from another Gear's Impact.           Example: a AR4 Gear impacts a AR5 Gear. The AR4 Gear
+                                                             suffers +1D6 to the damage roll and the AR5 Gear suffers
+A Gear that Spins Out due to being reduced to zero Hits      -1D6 to the damage roll.
+may only choose the Recovery action in its next activation
+and until then it counts as Off Balance until it Recovers    Damage is caused by Impacts by:
+(see Recovery, page 13). An Off Balance Gear may still         Push: Roll Damage Dice equal to the MOS of the
+be targeted by attacks which will cause it to Spin Out            Push action.
+and Skid again during another player's activation. If any      Jump: Roll Damage Dice equal to the number of
+additional damage is taken, it may cause the Gear to              dice rolled for the Jump test.
+make more Spin Outs, Skids, and Impacts but will not           Skid: Roll Damage Dice equal to the total Skid
+cause additional Rattled effects or add to the Rattled            distance result.
+Tracker until the Rattled Gear's next activation.
+                                                             If damage is caused from an Impact with another Gear, then
+                                                             any impacted Gear that suffers any damage at all from the
+                                                             Impact (even a single point!) will Spin Out and Skid. This
+                                                             may cause a chain reaction of Spin Outs, Skids, and Impacts
+                                                             to occur; resolve each in the active player's choice of order
+                                                             before the active player moves further.
+
+                                                             note: Remember that each Gear can only Spin Out
+                                                             and Skid once during its activation round and when
+                                                             a Gear Spins Out it immediately ends its activation,
+                                                             unless a 6 is rolled and it recovered with style.
+
+                     12
+
+
+       Special Actions                                                                                                           Reaction attack
+
+       cost: 1 action                                                                                                            cost: 1 action)
+
+                                                                                                                                 A Reaction Attack may be used by a Passive Gear if it has not
+
+       Recovery                                                                                                                  yet activated in a Round. A Reaction Attack may be used if the
+
+       A Gear that uses its action to Recover rolls 1D6 and adds Active Gear begins its movement in close proximity to a Passive
+
+       the resulting value of Hits to its current Hit Rating (up to Gear and moves within range of the Passive Gear's Melee
+
+       its maximum), and must select Cruising Speed for the weapon, or by the Passive Gear if the Active Gear attacks it.
+
+       activation. A Gear reduced to 0 Hits must choose the Making a Reaction Attack uses that Gear's action for the Round,
+
+       Recovery action. If the Recovery result is a 6, then the Gear meaning that when it activates later in the Round, the Gear will
+
+       regains the action used to recover, though it must still travel not be able to use its action.
+
+       at Cruising Speed. If a Gear has already used its Action Melee attacks (weapons with a maximum range of 4" or less)
+
+       before it's activated in a Round and has been reduced may be used as a reaction to an active Gear's movement. When
+
+       to zero hits, and must use a Recovery action, it will still an Active Gear will leave a hex in the front arc of a Passive
+
+       Recover but only one hit will be Recovered. Do not roll 1D6 Gear, and in range of a Melee weapon, it may be the target of
+
+       for the number of hits recovered.                                                                                         a Reaction Attack. A Passive Gear may otherwise only make a
+
+                                                                                                                                 Reaction attack if an active Gear first makes an attack action
+
+       Push                                                                                                                      targeting it and the Passive Gear has Lock to the target.
+
+       A Push is when one Gear attempts to move another Gear to If a Gear is targeted by a Melee Reaction Attack, and has not
+
+       a different position, or ram it into a solid object (causing an used its action, it may react by making a turn or choosing to
+
+       Impact). A Push is an Attack Check that has a range of 1 hex use its action to attack before it leaves the hex. If more than
+
+       and allows the target Gear to be pushed a number of hexes one Gear acts/reacts, then all attacks happen simultaneously,
+
+       up to the MOS of the Check. This move is directly away resolve each attack action in any order. Damage effects don't
+
+       from the attacking Gear and the active Gear must move and apply until after all simultaneous attacks have been made.
+
+       spend MR as normal to follow to maintain the Push.                                                                        NOTE: It is a courtesy to other players to declare what a Gear
+
+                                                                                                                                 is doing if that Gear may be the target of a Reaction Attack. A
+
+                                                          COILED  COILED
+
+       The target Gear will Impact if the pushing Gear can use player may not rush a move to avoid a possible Reaction Attack.
+
+rboa   pitbu Mlolvp eimtbeunltlRaf tienrgre tot Pfuesrhrethte taENrHgANeCtERiSntEoNHTANeCrErRS ain or ara ntottlheedr            Summary
+
+                                                          COILED  COILED                                                         A Gear may make a Reaction Attack if:
+
+       Gear (see Impacting Terrain or Gears, page 12). The active
+
+rboa   pitbu Glelarpidtobeusllnotfe hr arve ettofemrore vet thE eNHtAaNCrEgReS tEGNHeANaCE rRSthe marxaitmtluemd                  The Gear has not yet activated this round.
+
+                                                          COILED  COILED                                                          A target would leave a hex in Melee Range and
+       distance allowed by the MOS. If the Push attack roll results
+
+rboa   pitbu inll a p fuitmbu bllel (Rf ee sr ur ltedtiefe or f r 1e)tthenENH tA hNeCER aSttE aNcHAkNeCErRSSpins Orautttale ndd     Lock of the Passive Gear.
+                                                                                                                                  A target makes a Melee or Ranged Attack targeting
+       Skids 1D6 hexes instead.                           COILED  COILED
+
+rboa   pitbull pitbull ferret ferret                      ENHANCERS ENHANCERS               rattled                              the Passive Gear.
+
+       example                                            COILED  COILED
+
+       A Viper attempts to push a Ferret into a wall 2 hexes away.                                                               Timing of Reactions
+
+rboa   pitbull pitbull ferret ferret                      ENHANCERS ENHANCERS               rattled                              Though a Reaction Attack is triggered by the active Gear it is
+
+       The attack check results in a MOC SO3ILE.DThe C VOiILpEeD r spends three
+
+       movement rating (MR) to push the Ferret to the wall. The the active Gear's choice when the Reaction Attack resolves,
+
+rboa   pitbull pitbull ferret ferret                      ENHANCERS ENHANCERS               rattled
+       last movement causes an impacCOtILEwD ith 3D6 COILED (MOS) plus a as long as it occurs before the movement to another hex is
+
+       2D6 bonus for impacting terrain. If the wall had been resolved (see Active Player Priority, page 3). Example: A Gear
+
+       directly behind the Ferret, the SCtOrILeEeD t VipCOeILrEDwould have to may have a Passive Gear in its rear facing when it activates.
+rboa   pitbull pitbull ferret ferret                      ENHANCERS ENHANCERS               rattled
+
+       spend only 1 MR to push the Ferret into the wall.                                                                         After the Active Gear declares its Speed for the activation, the
+
+rboa   pitbull pitbull ferret ferret                      ENHANCERS ENHANCERS               rattled Passive Gear should declare if it will be making a Reaction
+
+       Rally the Crowd                                                                                                           Attack (reacting to proximity). The Active Gear then has
+
+       No Test is reqsupire ee d.dAs dp deoende die to the following                                                             the option to turn around and either make a simultaneous
+
+       round's Initiative Check (may not use Rally to                                                                            Attack action, or simply turn and reduce the attackers flank
+
+acker  sponsors sponsors     demon demon                  twins twins                       RALLY
+
+       modify a contsep steeeddviscptoereydtest). Events or rules                                                                or rear bonus (assuming it is willing to some of its Movement
+
+       may cause a model to make additional free Rally the Crowd Rating for turning, if it's at Top Speed), before it continues its
+
+acker  sponsors sponsors     demon demon                  twins twins                       RALLY
+       actions (such s aspe aeSdpis npOeuetdrolls of a 6). Each event will add movement. Note that all Reaction Attacks resulting from a
+
+       another die to the Initiative Check and all additional Rally single Active movement resolve simultaneously; surrounding a
+
+                             demon demon                  twins twins                       RALLY
+       dice will stacksfpoerethdesCpheee cd k. In the event of a tied Initiative Gear or bracketing it with more than one other Gear will allow
+acker  sponsors sponsors
+
+       Check, then the player who is ahead of the other(s) wins the an attacker to get the flank or back bonus by forcing the target
+
+acker  sponsors sponsors     id s eumno clneadrewmhoonis  intw thinesleatdw ).in Rse-rolls  aRlsAoLL gY et                       Gear to have its back or flank to at least one opponent.
+
+          tie (reroll if it  speed speed
+
+       all additional Rally dice as part of the Initiative Check.
+
+acker  sponsors sponsors     demon demon                  twins twins                       RALLY13
+                             speed speed
+
+acker  sponsors sponsors     demon demon                  twins twins                       RALLY
+                             speed speed
+
+
+Winning the game!                                          Scenarios:
+
+Uncontested Victory                                        To play a scenario, either choose one scenario at
+                                                           random (roll 1D6) or select a scenario mutually
+A player wins the game if they can achieve an              agreeable to all players.
+Uncontested Victory. An Uncontested Victory is when
+a Gear has completed all laps by moving into or past       1-2: Race Day
+the start/finish zone and is the only Gear to do so in
+that round.                                                Roll 1D6: result of a 1-4, race two laps, on a result of
+                                                           5-6, the race is three laps. Standard victory conditions.
+If more than one Gear has also completed all laps and
+moved into or past the zone in the same round, then        3: Grudge match
+the result is Contested.
+                                                           Two laps. Each time a Gear reduces a target to Rattled
+Contested victory                                          status, it gains one free Rally action. Standard victory
+                                                           conditions.
+When a result is Contested at the end of a round, then
+all contesting Gears must Test with a 2D6 Initiative       4: Race And return
+Check (-1D6 if Rattled) and subtract the total number
+of Rattled results suffered (kept track of on the Rattled  Two laps. The second lap must be run in the reverse
+Tracker) from the total, to a minimum of zero. The         direction ("It's a Race" applies to the direction of each
+highest result is the winner! (The Gear that is in the     lap). Standard victory conditions.
+lead wins a tie.)
+                                                           5: show-off central
+Scenario Win
+                                                           Two laps. Each time a Gear successfully Jumps over
+Some scenarios have an alternate win condition             another Gear, they may make a free Rally action.
+in addition to the normal Victory condition. See the       Standard victory conditions.
+Scenarios Section, to the right.
+                                                           6: derby
+Example
+                                                           Three laps. In addition to counting the number of
+A Ferret and a Pitbull both contest the victory. Neither   times each Gear is Rattled, count the number of Spin
+Gear is Rattled, so both players roll a 2D6 Initiative     Outs caused by your Gear(s) against other Gears
+Check. The Ferret has a Check result of 5 and the          (mark it on paper). The first Gear to cause a total of
+Pitbull has a Check result of 4. The Ferret was rattled    six Spin Outs by the end of any Round during the race
+three times, which reduces its final result to 2. The      wins. Otherwise the winner is by standard victory
+Pitbull was Rattled once which reduces its final result    conditions. If multiple Gears have caused six or more
+to 3. The Pitbull has won! If the results were still tied  Spin Outs by the end that same Round, then the tied
+then the Gear in the lead would be the winner.             Gears must make an Initiative Check for a Contested
+                                                           Victory with the standard modifiers.
+
+game note                                                  Optional rule
+
+A Round is the time it takes to for all actions/           A Gentlepersons sport
+movement to occur. All actions within a Round occur
+within the same fraction of time. When more than one       There are places on Terra Nova where
+model crosses the line in the same round, it requires      it is considered unsporting to attack
+a photo finish, with all kinds of shenanigans possible.    during the first round of a rally
+The Rattled effect represents race events that would       race. Players may choose to use
+slow a Gear down (in addition to possible health           this option if excessive damage
+effects) over the course of a race.                        is being caused on the starting
+                                                           lines, though it usually results in
+                                                           lower broadcast ratings and so
+                                                           is not usually recommended for
+                                                           competitive races.
+
+                   14
+
+
+                                                                    viper              viper             j 1 dearmbao ga e jerboa                pitbull pitbull ferret ferret                                       ENHANCERS ENHAN
+
+                                                                                                                                                                                                                     COILED         COIL
+
+                                                                                                                                                                              viper               viper              jerboa jerb
+
+                                                                    viper              viper             jerboa jerboa                           pitbull pitbull              ferret ferret                          ENHANCERS ENHAN
+
+                                                                                                                                                                                                                     COILED         COIL
+
+Upgrades                                                                               Upgrade type                                                                           viper               viper              jerboa jerb
+
+                                                                    viper              viper             jerboa jerboa                           pitbull pitbull              ferret ferret                          ENHANCERS ENHAN
+
+                                                                                       roll 1D6 or choose                                                                                                            COILED         COIL
+
+Upgrades are a great way to add more variety and                                                                                                                              viper               viper              jerboa jerb
+
+                                                                    viper              viper             jerboa jerboa                           pitbull pitbull              ferret ferret                          ENHANCERS ENHAN
+
+special abilities to your games. You can either give 1: The Moves                                                                                                                                                    COILED         COIL
+
+each player a random upgrade that they get to use for Uncanny luck or skill? This player may COILED COILED
+
+                                                                    viper              viper             jerboa jerboa                           pitbull pitbull ferret ferret                                       ENHANCERS ENHAN
+that game or let each player secretly choose the same choose which direction to Spin Out and Roll
+                                                                                                                                                                                                                     COILED         COIL
+
+                                                                                                                                                                              the moves           the moves          whacker whac
+                                                                                                                                                                                                                               rattled
+number of upgrades. As more upgrades are released                                      a  2D6            Check      for  the                     number     of  turns         on a
+                                    viper      viper                j 1 dearmbao ga e jerboa             pitbull pitbull ferret ferret                                             COILED
+                                                                                                                                                                              ENHANCERS ENHANCERS
+
+                                                                                                                                                                                                  COILED
+
+                                                                    viper              viper             jerboa jerboa                           pitbull pitbull ferret ferret
+on the Dream Pod 9 website (WWW.DP9.COM) you Spin Ov uitpe arnd sveiple erct thj 1edearhmba igo ga e hejsetrrboolal. If eitphitebrurlelspuitltbu isll a                                                              ENHANCERS      ENHAN
+
+                                                                                                                                                                                                                     ferret         ferr
+                                                                                                                                                                                                                            COILED         COIL
+
+                                                                                                                                                                              the moves           the moves          whacker whac
+will be able to upgrade your Geavrispewrithvmipe orre fajnetrabsotaicjer6bo,athe Skpiit dbiusll capnitcbeullleld,faenrdretthefeGreraet r geEtNsHANtCoERcS oEnNHtAiNnCEuRSe                                                     rattled
+
+                                                                                                                                                                              COILED              COILED
+
+equipment and skills.                                                                  its activ viape tiron (vifipietrwasjAer cbtiovae)jaer nbdoa gets apfitrb euelRl aplit lybuthll e
+                                                                    viper              viper             jerboa jerboa                           pitbull pitbull ferret ferret                                       ENHANCERS      ENHAN
+
+                                                                                                                                                                                                                     ferret         ferr
+                                                                                                                                                                                                                            COILED         COIL
+
+                                                                    jerboa jerCbora owd topiktebu nl(lsp eietbSupll in Ofe urtsr,et pafgeerr1e2t). ENHANCERS ENHANCERS                                               whacker whac
+                                                                                                                                                                              the moves           the moves                    rattled
+
+                                    viper      viper
+
+It is recommended to play with one upgrade perviGpeerar, viper                                                                                                                COILED              COILED
+
+                                                                                                         jerboa jerboa                       pitbull pitbull                  ferret ferret                          ENHANCERS ENHAN
+                                                                                                                                     jerboa jerboa                            pitbull pitbull                        ferret ferr
+                                                                                                         viper      viper
+                                                                                                                                                                                                                      whacker whac
+though if all players agree, movrip eer thanvipoenre ujpegrrbaodaejer2 bo:a Spe pite budll Dpitebumllonferret ferret ENHANCERS ENHANCERS the moves the moves                                                                    rattled
+
+can be used. If playing a campaign, do not use the                                                                                                                            COILED              COILED                     pitbull p
+                                                                                       Though all Rally pilots vaipreer knvoipwer n for an j s 1 depare mbaeo gda e j seprebeoda                                     ferret ferr
+                                                                                                         viper      viper            jerboa jerboa                            pitbull pitbull
+                                                                                                                                                                                                                     whacker whac
+upgrades  shown;  equipment   anvdipesrkillsvipmer ust              j inesrtbeoaadjerubo nahealthpyitb autl talcphitmbu elnlt                    tofesrpreeetdf , esrormete           the moves    the moves                    rattled
+                                                                                                                                                                                                  ENHANCERS
+                                                                                                                                                                              take it                                 twins twi
+                                                                                                                                                                                    ENHANCERS
+                                                                                                                                                                                                                             pitbull p
+                                                                    the moves          the moves         whacker whacker                         sponsors sponsors            demon demon                            ferret ferr
+be purchased. If in doubt always roll randomly 1D6 for to the next level. Add onevaipdedritiov niape l r die wj sep hre ebe noda j seprebeoda
+                                                                                                                                                                              COILED              COILED              whacker whac
+                                                                                                                                                                                                                                rattled
+                                                                                                         viper      viper            jerboa jerboa                            pitbull pitbull
+                                                                                                                                                                                                                      twins twi
+upgrades for one-off challenge games. When learning using the Burn Rubber Action.                                                                                             the moves           the moves
+                                                                                                                                                                                                                             pitbull p
+                                    viper      viper                jerboa jerboa                        pitbull pitbull ferret ferret                                        ENHANCERS ENHANCERS                    ferret ferr
+
+the game, players may choose to leave out upgrades                                                       whacker whacker                         sponsors sponsors            demon               demon               whacker whac
+                                                                    the moves          the moves                                                                                                                                rattled
+                                                                                                                                                                                     COILED              COILED
+                                                                                                                                                 viper      viper                                                     twins twi
+                                                                                                                                                                              j seprebeod a       j seprebeoda
+                                                                                                                                                                                                                             pitbull p
+for the first game or two. Place the token with the                                                      viper      viper            jerboa jerboa                            pitbull pitbull                        ferret ferr
+
+                                                                                       3: Coiled hydraulic Enhancthe e morves s the moves                                                                                       rattled
+                                                                                                                                                                                                                      whacker whac
+                                    viper      viper                jerboa jerboa                        pitbull pitbull ferret ferret                                        COILED              COILED
+                                                                                                                                                                              ENHANCERS ENHANCERS                               rattled
+upgrade name next to your Gear or Gear datacard to We `found' these last night in a neighboring                                                                                                                       twins twi
+                                                                    the moves          the moves         whacker whacker                         sponsors sponsors            demon demon
+                                                                                                                                                                                                                             pitbull p
+                                                                                                                                                                              COILED              COILED             ferret ferr
+
+                                                                                                                                                 viper      viper             j seprebeod a j seprebeoda                        rattled
+
+                                                                                                         viper      viper            jerboa jerboa                            pitbull pitbull                         twins twi
+remind yourself you have it.                                                           jerb goaarage..p.itMbualyl apditdbuolnl e f aedrdrietitonfaer l rdeit e                to any ENHANCERS
+                                    viper      viper                j 1 dearmbao ga e                                                                                                 the moves   ENHANCERS                  pitbull p
+                                                                                                                                                                                                    the moves        speed spe
+
+                                                                                                                pitbull pitbull                                                     COILED              COILED               rRaAtt LlLeY d
+                                                                                                         whacker whacker                                                      ENHANCERS           ENHANCERS
+                                                                    Jump Checks. jerboa                                                                                                                               twins twi
+                                                                      the moves                                                                                               demon               demon              demon dem
+                                    viper      viper                                   jerboa                                                    ferret ferret
+                                                                                         the moves                                               sponsors sponsors                                                           pitbull p
+                                                                                                                                                                                                                     speed spe
+                                                                                                                                                 viper      viper             jseprebeod a j seprebeoda
+                                                                                                                                                                              pitbull pitbull                                rRaAtt LlLeY d
+Alternatively,  players  may  turn  v thipeerUpgvrip aedre          Cojuer nbto earsjerboa               viper      viper            jerboa jerboa
+                                                                                                                                                                              ENHANCERS ENHANCERS                     twins twi
+                                                                                                         pitbull pitbull ferret ferret                                                                               demon dem
+
+                                                                                                                                                                              COILED              COILED                     pitbull p
+over and mix them up and then randomly selecttheomonve es. the m4 ove:s Sw phao cke nr swhoacr kershipsp:onP soras isn pontsors demon demon                                                                          speed spe
+                                                                                                                                                 speed speed
+                                                                                                                                                                                                                             rRaAtt LlLeY d
+                                                                                                                                                 viper      viper             j seprebeoda j seprebeoda
+                                                                                       They pay the cash, they get the splash! Add                                                                                    twins twi
+                                    tvheipme ovres tv heipmo evres  jwe ha rcbkoea r jwe ha rcbkoea r    p sp itob ns uolrls s ppitob nsuolrl s f deermroen t f deermroen t   Et NHwANin CEs RS Et NHwANin CEs RS    demon dem
+
+                                                                                       the moovnese awdhdacik tieornawhlacdkieer to asnpo ynsIonrs itisapo tinvso ersChdeecm ko sn                       COILED      speed spe
+                                                                                                                                                 speed speed                  COILED                                         rRaAtt LlLeY d
+                                                                                                                                                                                                  demon
+                                                                      the moves                          the moves  the moves                    whacker whacker              sponsors                                         sponsors sp
+                                                                    jwe ha rcbkoea r                                                                                                              sponsors
+                                                                                                                                                 viper      viper             j seprebeoda                           demon dem
+                                                                      the moves        (including Checks for Pole Position and                                                                    j seprebeoda
+                                    tvheipme ovres tvheipme ovres                      jwe ha rcbkoea r  p sp itob ns uolrls s ppitob nsuolrl s f deermroen t f deermroen t   Et NHwANin CEs RS                      speed spe
+                                                                                                                                                                                                  Et NHwANin CEs RS          rRaAtt LlLeY d
+                                                                                       the mCovoesntew shtaecdker Rewshuaclk tser).              speed speed                        COILED
+                                                                                                                                                                                                         COILED                sponsors sp
+                                                                                                                                                 sponsors sponsors            demon
+                                                                                                                                                                                                  demon              demon dem
+                                                                                                         the moves  the moves                    whacker whacker              sponsors
+                                                                                                                                                                                                  sponsors           speed spe
+                                                                                                                                                 viper      viper             j seprebeod a                                  rRaAtt LlLeY d
+                                                                                                                                                                                                  j seprebeod a
+                                                                                                                                                                                                                               sponsors sp
+                                    tvheipme ovres tvheipme ovres   jwehr acbkoear     jwe ha rcbkoea r  p sp itob ns uolrls p sp itob ns uolrls fdeermroen t f deermroen t   Et NHwANin CEs RS Et NHwANin CEs RS
+                                    tvheipme ovres tvheipme ovres      the moves                                                                                                                                     demon dem
+                                    tvheipme ovres tvheipme ovres                      5: Whacker: 1 haspned ed speed                                                               COILED              COILED
+                                    tvheipme ovres tvheipme ovres   jwe ha rcbkoea r                                                                                                                                 speed spe
+                                                                                       the moves         whacker whacker                         sponsors sponsors            demon               demon                      RALLY
+                                                                    jwe ha rcbkoer a
+                                                                                                                                                 whacker whacker              sponsors            sponsors                     sponsors sp
+                                                                                       I call it Nancy, but you can call it Sir. A spiked
+                                                                                                         the moves  the moves                                                                     Et NHwANin CEs RS  demon dem
+                                                                                                                                                                                                                             RALLY
+                                                                                       jwe ha rcbkoea r  p sp itob ns uolrls p sp itob ns uolrls fdeermroen t f deermroen t   Et NHwANin CEs RS         COILED
+                                                                                       club, the Whacker is a sMpe ee lede sWpe ee ad pon tChOILaEDt                                               whacker           speed spe
+                                                                                                                                                                                                  sponsors                   RALLY
+                                                                                                                                                 the moves  the moves         whacker
+                                                                                                                                                                                                                               sponsors sp
+                                                                                       is POW 7, and has a range of 1-2 hexes for
+                                                                                                         the moves  the moves                    whacker whacker              sponsors                               demon dem
+                                                                                                                                                                                                                             RALLY
+                                                                                                         p sp itob ns uolrls p sp itob ns uolrls fdeermroen t f deermroen t   Et NHwANin CEs RS Et NHwANin CEs RS
+                                                                                       Normal and Reaction Attacks. (The WChOIaLEcD kerCOImLEDay
+                                                                                       jwe ha rcbkoea r
+
+                                                                                                                                                 speed speed
+
+                                                                                                                                                 the moves  the moves         whacker whacker
+                                                                                       attack a target up to 2 hexes away with Lock).
+                                                                                                         the moves  the moves        whacker whacker                          sponsors sponsors
+
+                                                                    jwe ha rcbkoea r jwe ha rcbkoer a    p sp itob ns uolrls p spitob ns uolrls  f deermroen t f deermroen t  Et NHwANin CEs RS Et NHwANin CEs RS
+
+                                                                                                                                                 speed speed
+
+                                                                                                                                                 the moves  the moves          whacker whacker
+                                                                                                                                                                              sponsors sponsors
+                                                                                       6: Tw theimn oves s the moves                             whacker whacker
+
+                                    the moves  the moves            whacker            whacSke precial sjpoon bssorsresp qouns iroers sps dep ece mie o ad n l ts dop eoe mlse o.d nChotowsines    twins
+                                                                    whacker
+                                                                    whacker                                                                      speed speed                                       whacker
+                                                                    whacker            one ofthtehmoevesfot llhoe m woviens g wwheaackper onwshaock neryour Gspeon asro:rs                        sponsors
+                                                                                                                                                 the moves  the moves         whacker
+                                                                    whacker                                                                                                                        twins
+                                    the moves  the moves                               whacker           sponsors sponsors                       demon demon                  twins                twins
+                                    the moves   the moves           whacker            whacVkiebr ro Bls apdon es,orAsustpoon csaonrsnos ndp ,ee m oe o r d nRis dflp eee m.e oTd nhe Gtw eianrs
+
+                                                                                       now ctahe rrmo ievess twtheomoovefs thewsha eckwereawpha ocnke sr, and s bpoon thsor ws esp aopns oonrs s
+                                                                                                                                                 the moves  the moves         whacker whacker
+
+                                    the moves  the moves                               whacker           sponsors sponsors                       demon demon                  twins twins
+                                                                                       are fired as a single wsepaepeodn supseinegd a single action.
+
+                                                                                       Reduce the weapon's Rt ahne mgovees attthreimbovueste tw oha2ck-e4r /wh8acikferit                                             sponsors sp
+
+                                                                                                                                                 demon demon                  twins twins                             RALLY
+                                                                                       is an Autocannon or Rifles.pTeheids Gsp ee ae r'ds Attack Augment
+                                    the moves  the moves                               whacker           sponsors sponsors
+
+                                                                                       Rating improves by 1 (fothre meovxes amthpe m leove4s + wbheacckoer mewhsac3ke+r)                                             sponsors sp
+
+                                                                                       when using this weapon. Otherwise the weapon                                                                                   RALLY
+                                    the moves  the moves                               whacker           sponsors sponsors                       demon demon                  twins twins
+
+                                                                                                                                                 speed speed
+
+                                                                                       retains its normal bonust.he moves the moves whacker whacker                                                                  sponsors sp
+
+                                    the moves  the moves            whacker whacker                      sponsors sponsors                       demon demon                  twins twins                             RALLY
+                                                                                                                                                 speed speed
+
+                                    the moves  the moves            whacker whacker                      sponsors sponsors                       demon demon                  twins twins                            RALLY
+                                                                                                                                                 speed speed
+
+                                    the moves  the moves            whacker whacker                      sponsors sponsors                       demon demon                  twins twins                            RALLY
+                                                                                                                                                 speed speed                                                         RALLY
+
+                                    the moves  the moves            15 whacker whacker                   sponsors sponsors                       demon demon                  twins twins
+
+
+Expanding the Game
+Badlands Rally is an expandable game. Included on the back of the 4 main Rally Gear datacards are MkII
+version datacrds. A player may choose to use the MkII version of the Rally Gear datacard instead of the
+standard version if they wish. The MkII version is not a better Gear; it merely plays differently and allows a
+player to explore more options.
+A Badlands Rally game should be played with no more than four Gears per player and not more than 8 Gears
+total. When playing team games, players should paint their team of Gear figures similarly so that they can be
+easily distinguished from the other team. Additionally, finishing the base and painting the arcs (front, flank, rear)
+is recommended. Decals for sponsors and additional details are also available.
+Also included with the game are eight additional datacards (4 double-sided b&w datacards) that allow players
+to use the expansive range of Heavy Gear miniatures from Dream Pod 9 to expand their Badlands Rally game
+options. Because of the visual nature of the game, it is recommended that players use an appropriate model
+to represent the Gear on the datacard; some suggestions for good visual matches (Proxy) are included on the
+bottom of the datacards. However, players can certainly represent their Gear with any Gear miniature they like.
+Rally Gears are often so customized for racing that the base Gear chassis is not as important as the components
+of the model, so any appropriately sized Gear model may substitute, or proxy, for any of the Gears on the
+datacards. Note, however, that the weapons and stats a Gear has listed on the datacard are to be used
+unchanged in the game, regardless of the weapons or features modeled on the figure. Just assume that any
+visual differences are sponsored decorations!
+Future Badlands Rally releases will include single pack miniatures, more Rally datacards for existing Heavy
+Gear miniatures, and new maps with additional terrain types like towns, roads, etc. Plus campaign rules to play
+linked games with a team of rally racer pilots and a stable of Gears. Play a full season of rally racing leading up
+to the championship. It is a great way for a group of friends to play Badlands Rally together. Until the campaign
+rules are available, players are encouraged to track their scores and wins for their overall personal standings.
+You can also have the full 3D effect for your map by adding some of Dream Pod 9's resin terrain (stoneheads,
+tower, destroyed gears, etc.), shown below all painted up.
+Have fun and get racing!
+
+                                                           16
+
+
+Example one lap game
+Here is a sample game showing the sequence of play. This sample lap covers many common game situations and shows
+a little of how the players use their Gears to race in Badlands Rally. Each instance of a rule will be explained in more detail
+the first time it occurs and then only referred to thereafter. This is to illustrate the details of the rules without cluttering up
+each Round with repetitive detail.
+To start, the two players, Dave and Sam, have rolled 1D6 each for Gear selection and Dave has won so he has chosen the
+Rally Ferret, a very fast and agile Gear with a good mix of weaponry. Sam responds by choosing the Rally Viper, a brutal
+machine that can keep up with the Ferret but also carries heavier weapons. The Viper has the muscle, is tougher and
+corners better allowing it to keep up. The Ferret has the slick moves, a good balance of weapons, and higher agility. It's a
+race between two very different high performance machines and some skilled pilots. Lets see how the race starts.
+The players each make a 2D6 Initiative Check for the Pole Position. Dave rolls a 5 and 3. Dave uses the high value of 5 and
+then compares the second dice to the Ferret's Initiative Augment value of 3+. it equals or beats the augment so he adds 1
+to the high value for a Total Result of 6. Sam rolls a 5 and a 4 for a Total Result of 5 (5+0 with augment 5+). Dave wins the
+Pole Position and places his Ferret Gear on the line in the center of the Start Zone facing down the straightaway. Sam then
+places the Viper Gear on the line next to the Ferret.
+
+Round 1: Since Dave (The Ferret) has the Pole Position he starts.
+Dave- Chooses Top Speed. Sam does not elect to use a Reaction Attack to attack the Ferret as it passes the Viper. The Ferret
+has 16 Movement Rating (MR) at Top Speed and uses 7 MR to move seven hexes forward then must spend 1 MR to turn,
+advances one hex for 1 MR, and spends 2 MR to enter the first Rough Terrain hex. The Ferret now has 5 MR left. He chooses
+to spend 2 MR to move two more hexes forward , 1 MR to turn , 1 MR to advance one more hex and 1 MR to turn. Dave
+could Burn Rubber to move further but staying ahead is his plan so he's going to use the Rally The Crowd action to get a
+Rally token for an bonus Initiative dice for the next round. After his activation the Ferret slips into lower gear and returns to
+Cruising Speed ending Dave's activation. Sam is now the Active Player.
+
+                                                           17
+
+
+Sam- Chooses Top Speed. Sam has to keep up or risk the Ferret getting too far ahead. Sam moves the Viper forward around
+the corner placing him in the Flank of the Ferret at range 0. At this range the Autocannon would be -1D6 to the attack
+check so he decides to attack with his Vibro Blade. He makes an attack check of 2D6 (base) -1D6 (Top Speed) and +1D6
+(Flank) for a total of 2D6. He gets a 5 and 4. Since the 4 beats the Attack Augment of 4+ he gets to add one to the 5 and
+gets a total attack check result of 6. The Ferret gets a Defense check of 2D6 (no modifiers) and gets a Total Check Result
+of 5. The Margin of Success is one (MOS1), it is hit and the MOS adds one dice to the damage roll. A melee weapon does
+not compare power vs armor so it just adds 2D6 to generate a damage roll. The damage rolls gets 1D6 from MOS and 2D6
+from the weapon Power. Sam Rolls the 3D6 and gets 5, 3, 1. Only one dice beat the standard 4+ required to succeed so
+the Ferret takes one hit of damage and is marked with a damage token. Sam then ends the Viper`s activation and returns
+to Cruising Speed.
+
+Round 2: Dave's Ferret wins the Initiative Check (Dave had an extra 1D6 when he rolled due to his Rallying the Crowd).
+Dave- Chooses Top Speed. The Ferret speeds off rounding the corner. This time the Ferret chooses make a Burn Rubber Roll 2D6
+plus 1D6 for going Top Speed, so he Rolls a total of 3D6 and gets 6, 4, 2. Two dice make the Ferrets Defense Roll of 3+ it gets to
+Burn Rubber for 2 extra MR, allowing it to move forward into the rough terrain hex and gain a bit on the Viper.
+
+                                                           18
+
+
+Sam- Chooses Cruising Speed. At Cruising Speed the Viper does not have to spend additional MR to turn or enter Rough Terrain so
+he can maneuver quickly around the corner. The Viper moves up to position #1 on the image below, and is now 3 hexes behind the
+Ferret, and interrupts its movement to fires the Autocannon. This time it is a hit with a MOS of 2 adding 2D6 for MOS to the 2D6 for
+the Autocannon`s power 6 verses armor 4 for POWvAR, for a total of a 4D6 Damage Roll. The Roll causes three hits of damage in
+total, reducing the Ferret to zero hits. As the attacker Sam moves the Ferret's Rattled Track token to the first position, then Rolls for
+Spin Out and Skid. Sam Rolls 1D6 for the Spin Out direction and gets a 1. Since Sam attacked he can choose the make the Ferret
+Spin Out to the left. He rolls 1D6 for the distance and adds 1 for the total damage that exceed the hits the Ferret had remaining. The
+Ferret careens into the nearby wall and stops at position #2 on the image. No extra damage is done since the Ferret was already at
+zero. The Viper finishes up its remaining movement ending in position #2 on the image, to the cheers of the crowd.
+
+Round 3: Sam's Viper wins the Initiative Check.
+Sam-Chooses Top Speed. He takes the top route, moves the Viper over the second set of rough terrain, ends his move just past
+the Stone Head and Rallies the crowd.
+
+                                                           19
+
+
+Dave-Is Rattled and must choose Cruising Speed. The Ferret has to choose Cruising Speed due to being reduced to zero hits and
+must roll 1D6 to recover lost hits and rolls a 4 getting all the Hits back, and removes the 3 Damage Tokens and the Rattled Token.
+He then moves the Ferret around the s-bend and lines up for the corner, ignoring rough terrain and turning penalties because he's
+at cruising speed.
+
+Round 4: Sam's Viper wins the Initiative Check (Sam had an extra 1D6 on the Roll due to his Rallying the Crowd).
+Sam- Chooses Top Speed, maneuvers around the last large stone head and Burns Rubber for two extra hexes with his action.
+
+Dave- Chooses Top Speed, zips past the wrecked Barnaby and Jumps over a Level 1 Terrain hex and into the Rough Terrain in the
+Viper's flank to end his movement three hexes behind the Viper.
+
+                                                          20
+
+
+Round 5: Dave's Ferret wins the Initiative Check.
+Dave- Chooses Top Speed. Time for revenge! At Top Speed the Ferret gets 4D6 to attack the Viper in the flank with the Pack Gun
+and wins the Check with a MOS of 3. The Viper suffers two damage from the Damage Roll and is Rattled. The score on the Rattled
+Tracker is now tied at 1-1. The Ferret moves past the Viper and races for the Finish Zone!
+
+Sam- The Viper is Rattled and must choose Cruising Speed. He elects to move behind the Ferret and fire with the Autocannon from
+a flanking position. If the shot can Rattle the Ferret again then the Viper has a better chance for a win. The shot misses and the Viper
+finishes its activation. All that remains is to Check Initiative to determine who has won the Contested Victory.
+The race is a Contested Victory because both Gears have entered or crossed the Finish Zone in the same Round. Both models must
+Check Initiative (2D6) and subtract their Rattled count from the result. If the result is a tie the Ferret will win because it is in the
+Lead. As the Viper is still Rattled, it has a penalty of 1D6 and only rolls 1 dice, rolling a 4, which is then reduced by the 1 Rattled
+result suffered during in the game, giving a final result of 3. The Ferret rolls a 6 and 3 (equals or beats its Inititive Augment rating
+of 3+) making a 7, which is then reduced by the 1 Rattled result it suffered earlier in the game, giving a final result of 6. The Ferret
+wins the Check, and the race! Till next time Dave!
+
+                                                       Ferret Wins!
+                                                           21
+
+
+              Heavy Gear badlands rally
+                            racing board game
+                                              Rules Version 1.3
+
+cREDITs                                        Published by
+
+Chief Editor              Robert Dubois        
+
+Art Director              Greg Perkins
+
+Badlands Rally Concept    David McLeod
+                          Gerrit Kitts
+                          Jason Dickerson
+
+Game System Designers     David McLeod
+Writer
+Editing                   Gerrit Kitts
+
+Layout                                         Dream Pod 9
+Map Design
+                          David McLeod         5000 Iberville, Suite 329
+Illustrations
+                                               Montr�al, Qu�bec, H2H 2S6
+Map Modelling
+Sculpting                 Gerrit Kitts         CANADA
+Painting
+Photos and Photo Editing  David McLeod
+Playtesters
+                          Greg Perkins         Legal Deposit: October 2013
+
+                          Wunji Lau            BIBLIOTH�QUE NATIONALE DU QU�BEC
+
+                                               NATIONAL LIBRARY OF CANADA
+
+                          Greg Perkins         STOCK NUMBER DP9-9310
+
+                          Robert Dubois        ISBN 978-1-927334-72-0
+
+                                               PRINTED IN CANADA
+
+                          David McLeod
+
+                          Nara Cormier         Art & Designs Copyright 2013 DREAM POD 9, INC.
+
+                          Robert Dubois
+
+                                               DREAM POD 9, HEAVY GEAR BADLANDS RALLY & other
+
+                          Greg Perkins         names, specific game terms, & logos are copyright
+
+                          Javier Charro        2013, DREAM POD 9, INC. All rights reserved. No
+
+                          Avelardo Paredes     part of this book may be reproduced without written
+
+                                               permission from the publisher, except for datacards
+
+                          Greg Perkins         & gaming resource sheets for game play & short
+
+                                               excerpts for review purposes. Any similarities to actual
+
+                          Philippe F. LeClerc  characters, situations, institutions, corporations, etc.
+
+                                               (without satirical intent) are strictly coincidental.
+
+                          Jean-Denis Rondeau
+
+                          Philippe F. LeClerc
+
+                                               Special thanks
+
+                          Robert Dubois
+
+                          Greg Perkins         To Hugh Browne Jr. and Michael Onsrud for creating
+
+                                               and running the Buttwheel 500 at Templecon these
+
+                          Nara Cormier         last few years; it made the Ferret a fan favorite and
+
+                          Jose Oaxaca          created Buttwheel lovers everywhere.
+
+                          Debbie MacKenzie
+
+                          David McLeod         A big shout out to fans and anyone who has ever
+
+                          Alice McLeod         posted a racing mod to the Dream Pod 9 Forum.
+
+                          Ian McLeod
+
+                          Eric McLeod          We feel your need for speed!
+
+                          Robert Wood
+
+                                               22
+
+
+Heavy gear badlands rally reference sheet
+
+Play sequence                                Movement                                   impacts
+
+Check initiative for pole position. Players  Moving one hex costs one Movement          Impact Damage roll is equal to either MOS
+deploy and activate in clockwise rotation    Rating (MR). Gears may not enter non-      of Push, Skid distance result, or number
+starting with the pole position player.      race course hexes. Gears may only move     of dice rolled to Jump. Roll 4+ to damage
+First Round only.                            forward or backward at Cruising Speed.     plus modifiers.
+                                             Gears only move forward at Top Speed.
+Start new Round with Initiative Check.                                                  Impacting terrain, always add 2D6 to the
+Leader wins tied rolls. Winner activates     Turning: Cruising Speed: no cost to turn,  Damage Roll.
+first.                                       no limit on turns.
+                                                                                        Impacting another Gear, compare Armor
+Players activate one model in sequence       Turning: Top Speed only:                   Ratings and apply the difference as a
+to use movement or action(s) in any          +1 additional MR to turn one hex facing.   modifier to the appropriate Gear. Example: a
+combination. After all Gears have                                                       AR4 Gear impacts a AR5 Gear. The AR4 Gear
+activated, begin new Round.                  Moving into Rough terrain:                 suffers +1D6 to the damage roll and the
+                                             Top Speed only: +1 additional MR.          AR5 Gear suffers -1D6 to the damage roll.
+
+Roll: A Roll requires a Gear to roll 2D6 (+modifiers). Compare each    0D6: If dice modifiers for a Check or Roll would result in 0D6 or less,
+dice to the Roll's Augment Rating to determine success. Each result    the Check/Roll automatically fails.
+that equals or beats the Augment Rate is one success.
+                                                                       All Attack Checks require the target to make a Defense Check: 2D6
+Check: A Check requires a Gear to roll 2D6 (+modifiers). Choose one    plus modifiers.
+result die and add 1 to the total for each non-result die that equals
+or beats the Check's Augment Rating.
+
+ATTACK CHECK (2D6) MODIFIERS                                                            DAMAGE ROLL (0D6 BASE; REQUIRES 4+)
+Flank +1D6 or Rear +2D6
+Weapon Bonus (see weapon)                                                               Margin of Success
+Rattled -1D6                                                                                +MOS D6
+Top Speed -1D6
+Outside of Optimum range -1D6                                                           Power > Armor     Power < Armor
+                                                                                        = +1D6 per point  = -1D6 per point
+                                                                                        greater than      less than
+
+                                                                                        Roll damage D6. Each 4+ rolled does
+                                                                                        1 Hit damage to target Gear
+
+DEFENSE CHECK (2D6) MODIFIERS                BURN RUBBER AND JUMP ROLL (2D6) MODIFIERS  RATTLED EFFECTS
+Rattled -1D6                                 Rattled -1D6                               Cruising speed only
+Top Speed +1D6                               Top Speed +1D6                             -1D6 to all Checks and Rolls
+Cover +1/+2D6                                Equipment Modifiers +D6                    Must Recover if at 0 Hits.
+
+Action options                      Effect
+Attack (Attack Check)
+Reaction Attack (Attack Check)      vs target Defense Check. MOS 0+ causes a Damage Roll.
+
+Push (Attack Check)                 May use to respond to one Ranged Attack targeting this Gear with a simultaneous attack, or may Melee
+Jump (Defense Roll)                 Attack a target, while Passive. May not React Attack after activating.
+
+Burn Rubber (Defense Roll)          Move target directly away from this Gear as it moves, up to the MOS of the check. May cause Impacts.
+Rally the Crowd (no Test required)
+Recover (no Test reqired)           Move over (skip) one hex per success, ignoring terrain and Gears. May cause Impacts. No Reaction Attacks
+                                    allowed targeting `jumped over' hexes. Jumped hexes still cost Movement Rating. Landing hex costs normal MR.
+
+                                    Each success adds +1 to total Movement Rating
+
+                                    Add +1D6 to following Round's Initiative Check
+
+                                    May only use Cruising Speed. Roll 1D6 and recover Hits equal to result. A Gear reduced to 0 hits must
+                                    choose to Recover as its action for the Round.

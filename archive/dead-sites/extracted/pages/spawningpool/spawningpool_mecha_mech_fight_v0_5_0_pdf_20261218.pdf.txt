@@ -1,0 +1,2774 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Collections/Anime%20%26%20Cartoon%20RPGs/3%29%20Common%20Tropes%20%26%20Themes/Mecha%20%26%20Kaiju/Mech%20Fight%20%5Bv0.5.0%5D.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_mech_fight_v0_5_0_pdf_20261218.pdf
+TITLE: Mech Fight [v0.5.0].pdf
+
+Credits
+
+Lead Design by Duck Armstrong
+Core Rulebook developed by Duck
+Armstrong
+Writing edited by Cassidy
+Saunders
+Art Direction by Duck Armstrong
+Graphic Designs by Eder Meza
+Cover Art courtesy of Adobe
+Interior Illustrations by Duck
+Armstrong, Ethan Bowen, Madi
+Gostkowski, Frank Martinez
+Additional Contributions by John
+Eader, Kristen Thornton-Wilson,-
+James Wilson,
+Production Services by Duck Arm-
+strong and Ethan Bowen
+Brand and Marketing by Amber Ad-
+ams
+Playtesting Provided by Janett
+Loza, Fidel Pecina, Alejandro
+Mendez, Joseph Martinez and ev-
+eryone reading this!
+
+                                                                 3
+
+
+Mech Fight v0.5.0
+Table of Contents
+Credits....................................................
+Contents...................................................
+Preface....................................................4
+Introduction...............................................5
+Chapter One: Mecha Building................................9
+
+       Statistics............................................11
+       Health................................................13
+       Leveling Up...........................................14
+       Mecha Frames..........................................16
+       Mecha Builds..........................................21
+       Skills................................................36
+       Equipment.............................................45
+       Support Units.........................................50
+Chapter Two: Rules of Engagement..........................53
+       Terrain...............................................55
+       Combat................................................56
+       Initiative............................................57
+       Basics................................................58
+       Actions in Combat.....................................60
+       Injured, Disabled and Destroyed.......................64
+       Combat Modifiers......................................65
+       Moving and Flying Movement............................65
+       Conditions............................................67
+Appendix A: Inspirational Media...........................69
+Appendix B: Terrain Templates.............................71
+Appendix C: Character Sheet...............................73
+
+                                                                 4
+
+
+Preface
+
+Mech Fight has really grown in
+the time I've been working on it.
+First drafts wanted to function
+just like Dungeons & Dragons due
+to my familiarity, but eventual-
+ly that wasn't enough anymore. It
+still has the bones of D&D, d20
+to hit, advantage/disadvantage,
+AC etc. but the meat is from
+a different beast. Mech Fight
+doesn't feel like a module of 5e
+anymore. It feels like it's own
+system. And it's own system can
+handle so much potential; play-
+er customization is immense. You
+just have to find yourself in it.
+Mech Fight is freedom. I hope
+people find Mech Fight just half
+as fun as I've had making it.
+Basically what I'm saying is;
+this is great. It's been a lot of
+work but it's been a lot of fun.
+If you have any comments, ques-
+tions or feedback feel free to
+email me at
+contact.mechfight@gmail.com
+
+                                                                 5
+
+
+What's in the book?                   1d6, d20 etc.
+
+Everything you'll need to play        The above figures are abbrevia-
+Mech Fight! The goal of Mech          tions for die rolls and indicate
+Fight is defeat your opponent's       which dice you roll to determine
+in glorious combat. Victory is        a variable number, such as the
+achieved by destroying the other      amount of damage that a weapon
+mecha by either depleting the HP      deals. The first number tells you
+or destroying their torso, which-     how many dice to roll while the
+ever comes first.                     second number tells you how many
+                                      sides the die must have. If there
+Playing the Game: A Summary           is no first number just roll
+of Play                               one die. For example, "roll 2d8"
+                                      means roll two eight sided die,
+Depending on how many players or      while "roll a d20" means roll a
+how many mecha are in play the        single twenty sided die.
+size of the battlefield chang-
+es. For 1v1 or 2-3 mecha play on      Abbreviations
+a 24"x24" area. Playing a 2v2 or
+4-5 mecha play on 36"x40" area.       AC....................Armor Class
+For 3v3 or 6-7 mecha play on a        AoE................Area of Effect
+48"x60" are. For 4v4 or 8-9 mecha     BOD..........................Body
+play on a 60"x72".                    COOL.........................Cool
+                                      fM................Flying Movement
+Once the size of the battlefield      HP.....................Hit Points
+has been determined both play-        INT..................Intelligence
+ers roll or agree on a terrain        LUCK.........................Luck
+type and add terrain features in      M........................Movement
+a cooperative effort, aiming to       Mod......................Modifier
+be tactically complex as well as      REF........................Reflex
+aesthetically pleasing.               SPD.........................Speed
+                                      STR......................Strength
+All participating players then
+roll 1d20, add their SPD mod and      Advantage and Disadvantage
+the highest results takes their
+turn first, beginning the game.       Advantage means instead of roll-
+After their first turn, players       ing a single d20 you roll 2d20
+in descending order take their        and use the higher number. Dis-
+turn; moving, attacking, or any       advantage means rolling 2d20 and
+of the potential actions you can      using the lower number. It is
+take until only one mecha remains     frequently used to increase your
+standing.                             chances of success without ef-
+                                      fecting the chance element or
+Basic Concepts                        greatly altering the resulting
+                                      sum.
+Before you start building your
+mecha and playing the game, we        Area of Effect
+are going to cover some basic
+concepts for rookies and veterans     The area a weapon or ability ef-
+alike.                                fects the battlefield.
+
+                                   6
+
+
+Attack Roll                             Difficulty Class (DC)
+An attempt to attack. Attack
+rolls are 1d20 + appropriate mod-       Difficulty Class is the target
+ifier (STR for melee, REF for           number a mecha must exceed when
+ranged) vs. target's AC. If the         attempting a check in order to
+attack roll is greater than or          accomplish a certain task.
+equal to the target's AC it is a
+hit and damage is rolled. Some          Hit Points
+skills replace the modifier for
+the attack roll for a more spe-         How much damage your mecha can
+cific stat, but unless an attack        take, how resilient it is. Max HP
+is coming from a skill the pro-         is calculated by adding up the HP
+cess is considered the correct          of all the mecha parts (one torso
+one.                                    and five limbs) and adding your
+                                        mecha's BOD mod. When first tak-
+Check                                   ing damage in battle subtract the
+                                        amount from your Max HP and write
+An attempt to do something spe-         it in the Current HP section. All
+cial (something other than a ba-        damage afterward is subtracted
+sic attack). Roll 1d20 + appro-         from Current HP. If a specific
+priate modifier. For example,           part is targeted add the called
+Trick Shot is a special attack          shot penalty to the attack roll
+that uses a COOL check instead          and if it hits subtract damage
+of a normal attack roll, so roll        from both the part's HP and Cur-
+1d20+COOL mod vs. target's AC. If       rent HP.
+Trick Shot is a successful hit it
+is treated as critical and damage       Level
+roll gains an additional die and
+the weapons critical effect is          How powerful a mecha is. There
+applied to the target.                  are five levels in mech fight,
+                                        and mecha should only battle me-
+Combat                                  cha of their same level.
+
+Typically, combat refers to tac-        Modifier
+tical combat between two or more
+mecha. Combat takes place on a          A modifier is the number that is
+different size battlefield de-          added to a roll such as an attack
+pending on the number of mecha          roll or a check. The modifier for
+in play. Tactical combat and all        the specific stat is dependent
+rules involved can be found in          on the stat's value and a table
+Chapter Two: Rules of Engagement        with all the possible stat val-
+on page 53.                             ues and corresponding modifier
+                                        can be found in the Stat section
+Damage Types                            found on page 11. Once the stats
+                                        have all been determined find the
+Explosive damage gains +4 against       modifier and put it in the blank
+ballistic armor, and -4 damage          beside the stat labeled modifier.
+against blast armor. Kinetic dam-
+age gains +4 damage against lami-       Movement and Flying Movement
+nate armor, and -4 damage to bal-
+listic armor. Beam Damage gains         Movement is how much your me-
++4 damage against blast armor,          cha can move for a single action
+and -4 damage to laminate armor.        point.
+
+                                   7
+
+
+All mecha have a base movement of     Body is how well your mecha is
+10 inches, but this can be al-        built, Strength is how strong
+tered by the armor tier, shield,      your mecha is, Speed is how fast
+and skills. Flying movement re-       your mecha is, Intelligence is
+fers to exclusively vertical          how smart your pilot is, Reflex
+movement. All mecha have a base       is how quick your pilot's reflex-
+flying movement (often abbrevi-       es are, Cool is how cool your pi-
+ated as fM) of 1 giving them the      lot is and Luck is how lucky your
+ability to move up vertically one     pilot is.
+tier. Mecha cannot exceed their
+movement with one action point.
+Players can spend an addition-
+al action point in order to dash,
+allowing them to move up to dou-
+ble their movement.
+
+Round
+
+Combat runs via turns and rounds.
+A turn is one player's move-
+ment and action combination they
+choose to spend their action
+points on. A round is once all
+players have taken their turn and
+the order starts over with the
+player with the highest initia-
+tive. Initiative is determined
+before the game with all partic-
+ipating players rolling 1d20 and
+adding their SPD mod with the
+highest number goes first. Re-
+maining players take their turn
+in descending order based on re-
+sult. Rounds are important be-
+cause certain effects last un-
+til the next round, or are only
+available every other round.
+
+Saving Throw
+
+A saving throw is a 1d20 roll
+representing your mechas attempt
+to reduce incoming harm.
+
+Stats
+
+Stats are numbers that represent
+how good or bad your mecha and
+pilot are at different things.
+
+                                   8
+
+
+9
+
+
+10
+
+
+Chapter One: Building your             Step Three: Choose a Build
+Mecha
+                                       Builds in Mech Fight are sort
+Before any of playing of the           of like classes, but more class
+game happens, you need a mecha         lite. Builds give you a general
+to fight. In this section you'll       foundation to start with but give
+find everything you need in order      you the room to grow into the
+to build you r very own mecha.         play-style you'd like to with as
+The building process can be bro-       little limitations as possible.
+ken down into seven steps.             There are seven builds to choose
+                                       from in Mech Fight: Ace, Brawler,
+Step One: Find a Concept               The Castle, Commander, Gunsling-
+                                       er, Seeker and Support. For more
+Before you start making the de-        information about each build see
+tailed decisions for building          page 21.
+your mecha you need to think
+about what sort of mecha you want      Step Four: Finalize your Stats
+to build and fight with. Do you
+want to be up close and smash          Now that the really important de-
+your enemies with your physical        cisions have been made it is time
+might? Or would you rather shoot       to finalize those stats. Your me-
+them from afar like a cold-blood-      cha's stats determine how good or
+ed sniper? Just maybe you'd rath-      bad your mecha is at seven dif-
+er order around a small army and       ferent attributes. Those seven
+win with your tactical cunning.        are Body, Strength, Speed, Intel-
+In Mech Fight, you've got op-          ligence, Reflex, Cool and Luck.
+tions.                                 To learn how to calculate your
+                                       stats see page 11. That section
+Step Two: Choose a Frame               will also detail how to determine
+                                       your stat modifiers which af-
+Frames aren't unlike races in          fect the calculations of attacks,
+other role playing games. Frames       checks and abilities.
+effect your stats and health so
+go with a frame that enhances          Step Five: Choose your Skills
+what you want your mecha to ex-
+cel at while avoiding frames that      Next figure out what sort of
+aren't as good at the things you       abilities that you want your me-
+want to do. Bingo Eleven mecha         cha to have. It can be wanting to
+excel at air combat but aren't as      be able to hit your enemy back
+physically strong. DrillHELL me-       when they hit you, or release de-
+cha are the coolest around. Fu-        coys disguising your location, or
+eled by their pilot's passion          even distracting enemy mecha with
+DrillHELL mecha are stronger than      how cute your mecha is. These are
+the average bear but aren't as         just some examples of skills to
+good with ranged weapons. Gun-Man      choose from, the full list can
+are sturdy who excel with ranged       be found on page 36 in the sec-
+weapons but aren't as quick on         tion for Skills. What skills and
+their feet. For more information       how advanced they can be is com-
+on frames see page 16.                 pletely determined by your stats,
+                                       so if you want to be versatile as
+                                       far as skills go you need versa-
+                                       tile stats,
+
+                                   11
+
+
+and if you'd like to be a spe-
+cialist specialist stats should
+reflect that.
+
+Step Six: Buy Equipment
+
+Your mecha can only carry so
+much, so your max HP determines
+how much equipment you can buy
+for your mecha. Each item costs a
+certain amount, and subtract cost
+of equipment from Max HP on a
+scratch piece of paper until you
+reach 0. Weapons are often the
+most important, keeping in mind
+the weapon proficiency's granted
+by your choice in build. Weapons
+determine how much and what type
+of damage you deal in combat, and
+equipment like shields or support
+units can be the key to victory.
+For the full list of equipment
+and costs see page 45.
+
+Step Seven: Fill in Details
+
+Armor Class (AC)
+
+Armor class is determined by the
+type of armor you purchase based
+on build and cost. Full list of
+armor can be found on page 45.
+
+Movement and Flying Movement
+
+All mecha have a base Movement
+(M) of 10 which can be changed
+depending on the armor and equip-
+ment chosen.
+
+                                                                12
+
+
+Table 1-1                                                      Your build should
+                                                               add one point for
+              Any BOD  STR SPD INT REF COOL              LUCK  the main stat it
+                                                               uses. Table 1-1 de-
+Bingo Eleven           -2 +2 +2                                tails the stat
+                                                               changes that come
+DrillHELL              +2          -2 +2                       from builds. Ace
+                                                               gets +1 in the stat
+Gun-Man           +2       -2      +2                          of your choice.
+                                                               Step Four: Spend 10
+Ace           +1                                               points customizing
+                                                               scores
+Castle            +1
+
+Brawler                +1
+                              +1
+Seeker                                +1
+                                              +1
+Support                                              +1
+
+Gunslinger
+
+Commander
+
+Statistics                             Now you've got your baseline
+                                       scores, it's time to customize
+Your mecha has seven statistics:       them. You get 10 extra points to
+Body, or how well built your me-       assign to your stats as you see
+cha is.                                fit. These are applied to exist-
+Strength, or how strong your me-       ing stats at a 1-to-1 bases (if
+cha is.                                you have a SPD of 12 and want to
+Speed, or how quick your mecha         make it 13 you spend one point)
+is.                                    You can divide these points as
+Intelligence, or how smart your        you see fit, but no one stat can
+pilot is.                              exceed 18 for first level mecha.
+Reflex, or how quick your pilot's      (see Leveling Up on page 14 for
+reflexes are.                          more details) Be sure to spend
+Cool, or how cool your pilot is.       all of your points because you
+Luck, or how lucky your pilot is.      can't save them for later.
+
+Buying Stats                           Step Five: Record Stats and Modi-
+                                       fiers
+
+Step One: Start with a 10 in each      Once you've spent all your
+ability                                points, you're done. Write your
+                                       final stats in the boxes on your
+On your character sheet or on a        character sheet, the check Ta-
+scratch piece of paper write down      ble 1-2 to find the corresponding
+all seven stats: BOD, STR, SPD,        modifier. Write these down in the
+INT, REF, COOL and LUCK and put a      boxes next to the stats. The sum
+10 next to each of them.               of all your stats should be ex-
+                                       actly 83.
+Step Two: Add and Subtract for
+Frame                                  Optional Buy: Specialist Stats
+
+Your frame should add two to two         If you would like a less gener-
+stats and subtract two from an-          al and more specialized mecha for
+other. Table 1-1 lists the stat          combat you can reduce the base-
+changes associated with each             line to 8 per stat (instead of
+build, being Bingo Eleven, Drill-        10) and spend 22 points custom-
+HELL and Gun-Man.                        izing (instead of 10). Even with
+                                         this method no stat can exceed
+Step Three: Add point for Build          18.
+in the stat of your choice
+                                   13
+
+
+Table 1-2 above shows the cor-         Building second, third, fourth
+responding modifiers for each          and fifth level mecha
+score. The modifier is applied to
+die rolls related to your abili-       If you are building a mecha be-
+ties, such as skill checks, at-        yond first level from the ground
+tacks and even skills. Modifi-         up (instead of starting with
+ers are how you determine how          first level and leveling up)
+many skills or how many levels         your stat buying process will be
+of skills you can take. If your        slightly different. Instead of
+modifier is negative or 0 you          starting with 10 in each stat,
+can take no skills from that as-       second level start with 11 in
+sociated stat. If your modifier        each stat, add and subtract for
+is 2, for example, then you can        frame, add for build and spend 15
+take two skills from that stat or      points customization. Third level
+one skill at second level. Luck        start with 12 in each stat, add
+is a little different though, in       for frame and build, and spend
+that your modifier is the maximum      20 customizing. Fourth level me-
+amount you can add to roll(s) in       cha start with 13 in each stat,
+one match. If you have +2 in Luck      add for frame and build and spend
+you can declare before the roll        25 customizing. Fifth level mecha
+is made that you are using your        start with 14 in each stat, add
+Luck and add as many points as         for frame and build and spend 30
+you'd like from your luck mod to       points customizing.
+that roll. The addition of luck
+must be declared before the roll          Table 1-2
+is made.
+                                       Stat Mod
+Leveling Up Stats
+                                       1  -5
+Each level you get to increase
+and customize your stats further.      2-3 -4
+Each time you level up add +1 to
+each of your stats and spend 5         4-5 -3
+points customizing further. Stats
+cap at 18 for first and sec-           6-7 -2
+ond level mecha, while third and
+fourth level cap at 20 and fifth       8-9 -1
+level mecha cap at 22. If you
+would like to use the specialist       10-11 0
+method of stat purchasing each
+time you level up instead of add-      12-13 +1
+ing 1 to each of your stats just
+spend 12 points customizing.           14-15 +2
+
+                                       16-17 +3
+
+                                       18-19 +4
+
+                                       20-21 +5
+
+                                       22-23 +6
+
+                                   14
+
+
+Health                                 Equipment Hit Points
+
+Mech Fight is a combative game,        Each weapon or piece of equip-
+which means one major pillar of        ment has it's own HP listed on
+play comes down to how much of a       the equipment table on page 45.
+beating you or opponent can take       Equipment can be targeted for
+before being destroyed.                attacks being treated as called
+                                       shots. Just like parts, if a
+Hit Points                             piece of equipment hits 1 HP it
+                                       is disabled and at 0 HP it is de-
+Hit points measure how robust and      stroyed. For more information on
+healthy your mecha is. Whenev-         disabled and destroyed see Condi-
+er you take damage from attacks,       tions on page 67 in Chapter Two.
+skills, or the environment you
+subtract it from your current hit      Restoring Hit Points
+points unless it was a called
+shot. Called Shots are subtracted      During the match if you would
+from that part's hit points and        like to restore HP to your me-
+current hit points.                    cha or just and individual part
+                                       you can do so. Patch Up is a
+Part Hit Points                        swift action available to all me-
+                                       cha where you use a swift action
+Each part of your mecha has it's       (that costs 0 AP) to restore 1d4
+own HP spot on the character           HP. There is also a MISC skill
+sheet, so you can subtract damage      Second Wind that allows you to
+to specific parts. When taking         restore 3d4 throughout a battle,
+part damage subtract from both         and an INT skill Field Repair to
+the hit points for the part and        restore 1d6 whenever you would
+current hit points as well. So         like throughout the match.
+if your right arm takes 5 damage
+your total HP has 5 subtracted         Table 1-3
+from it too. Parts can be dis-
+abled and destroyed just like the      Bingo Eleven 12       8
+whole mecha, but if the torso has
+the condition of disabled or de-       DrillHELL  11         7
+stroyed it is treated as though
+the whole mecha was destroyed.         Gun-Man    15         11
+
+Calculating Hit Points
+
+Once you have decided your frame
+you can calculate your Max HP
+to figure out how much damage
+your mecha can take and how much
+equipment it can carry. Table 1-3
+has the HP for torso and limbs
+for each frame. Once you deter-
+mine frame add the torso HP with
+all the limb's HP (head, arms
+and legs), add your BOD mod and
+you've got your Max HP.
+
+                                   15
+
+
+Leveling Up                                                         Add +6 to each of your part HP
+                                                                    and recalculate your total HP.
+As you play matches and get more
+familiar with what your mecha                                       Fourth Level
+does and how to do it, it might
+be time to level up. It is sug-                                     To level up a mecha to it's
+gested to level up your mecha ev-                                   fourth level add +1 to all your
+ery five matches played. Because                                    stats and spend 5 points custom-
+Mech Fight is a strictly PvP                                        izing. No stat can exceed 20 at
+game, experience isn't something                                    this level. Adjust skills and
+given or received by players, in-                                   skill levels according to new
+stead players can level up when-                                    stats. Attack and damage rolls by
+ever they feel like they should.                                    third level mecha gain +3. Add +8
+If you would like proficiency's                                     to each of your part HP and re-
+in weapons and armor not given by                                   calculate your total HP.
+your choice in build see Table
+1-4 for stat requirements for ad-                                   Fifth Level
+ditional proficiency's.
+                                                                    To level up a mecha to it's fifth
+Table 1-4       Pre-Requisite                                       level add +1 to all your stats
+Proficiency     STR 16                                              and spend 5 points customizing.
+Basic Melee     STR 18                                              No stat can exceed 22 at this
+Special Melee   REF 16                                              level. Adjust skills and skill
+Basic Ranged    REF 18                                              levels according to new stats.
+Special Ranged  BOD 14                                              Attack and damage rolls by third
+Light Armor     BOD 16                                              level mecha gain +4. Add +10 to
+Mediun Armor    BOD 18                                              each of your part HP and recalcu-
+Heavy Armor                                                         late your total HP.
+
+Second Level
+
+To level up a mecha to it's sec-
+ond level, add +1 to each of your
+stats and spend 5 points custom-
+izing stats further. No stat can
+exceed 18 at this level. Adjust
+skills and skill levels according
+to new stats. Attack and Damage
+rolls by second level mecha gain
++1. Add +4 to each of your part
+HP and recalculate your total HP.
+
+Third Level
+
+To level up a mecha to it's third
+level add +1 to all your stats
+and spend 5 points customizing.
+No stat can exceed 20 at this
+level. Adjust skills and skill
+levels according to new stats.
+Attack and damage rolls by third
+level mecha gain +2.
+
+                                                                16
+
+
+Gun-Man
+
+Gun-Man works are generally sto-
+ries about how war is hell, cov-
+ering conflicts between different
+groups of people fighting World
+War Whatever over ideology, re-
+sources, and other familiar real
+world issues -- as opposed to
+fighting an Alien Invasion, Robot
+War, or other external threat.
+This conflict usually takes the
+form of the established Earth
+government fighting against peo-
+ple living in the enormous space
+colonies in Earth orbit in a
+downplayed form of the War of
+Earthly Aggression (though it's a
+toss up whether Earth or the col-
+onies are actually the aggres-
+sors in any given series). It has
+spawned many sequels and spin-
+offs including J Gun-Man, Gun-Man
+Limb, Gun-Man TREE and Gun-Man
+TREE FATE, and most recently Gun-
+Man Rust Blood Children.
+Choosing Gun-Man has a frame
+means your mecha stat changes are
++2 BOD, +2 REF, and -2 SPD. Also
+take one level in the Limit Break
+skill. Your torso HP is 15 while
+your part HP is 11.
+
+                                                                17
+
+
+DrillHELL
+
+Lonely orphan Sony lives in an
+underground village, digging for
+ancient artifacts and eating pig-
+moles. His self-appointed big
+brother, Skye, is a hotheaded bad
+ass who dreams of going to the
+"Surface" as his father did (de-
+spite the village elder constant-
+ly saying the "Surface" doesn't
+exist). One fateful day, Sony
+discovers a strange drillshaped
+key and, soon after, a pint-sized
+mecha which responds to the key.
+While taking an unapproved ex-
+cursion to see it, Sony and Skye
+are interrupted by the village
+elder... then by the roof of the
+village collapsing... then by a
+massive, bestial, robotic head...
+and then by Crystal, a young wom-
+an with a very big gun (and very
+little clothing) firing at said
+beast-mecha--a "Shotguy". Drill-
+HELL is a story of raw charisma,
+power, and fighting the power.
+
+Choosing a DrillHELL frame means
+your mecha stat changes are +2
+STR, +2 COOL, and -2 REF. Also
+take one level in the SPIRAL Pow-
+er skill. Your torso HP is 11
+while your part HP is 7.
+
+                                                                18
+
+
+Bingo Eleven
+
+The story concerns Mark Moore, a
+14-year old boy leading an un-
+eventful life with his grandfa-
+ther after losing his father (who
+was involved in narrowly averting
+a planet-wide catastrophe called
+The Summer of Love) and sister
+(who set out to look for her fa-
+ther, and who Mark regards as a
+mother figure). However, his life
+is changed forever when he meets
+and falls for Bingo, a mysteri-
+ous mecha pilot who serves in
+Iguanaprovince, an anti-military
+group under the guise of a count-
+er-cultural commune. The rest of
+the series focuses on Mark and
+Bingo's growing relationship and
+involves general themes of love,
+acceptance, and the tolls of war.
+It also involves sky surfing me-
+cha, super-intelligent alien
+lifeforms, evil master plans,
+more than a few mind screws, and
+more musical references than one
+can count.
+
+Choosing a Bingo Eleven frame
+means your mecha stat changes are
++2 SPD, +2 INT, and -2 STR. Also
+take one level in the Air Gear
+skill. Your torso HP is 12 while
+your part HP is 8.
+
+                                                                19
+
+
+20
+
+
+21
+
+
+     Builds
+
+      Builds in Mech Fight! are sort
+      of like classes, but more Class
+      Lite. Builds give you further
+      stat changes based on what stat
+      you'd like your mecha to focus
+      on, along with weapons and armor
+      proficiencies. Quick Builds give
+      you skill and equipment selec-
+      tions, ideal for getting to play-
+      ing the game. For more details on
+      equipment and skills the equip-
+      ment list can be found on page
+      45, while the skills section is
+      on page 36.
+
+22
+
+
+Ace mecha are built to be adapt-       Maverick  ++LUCK
+able to any situation in combat.
+Ace mecha gain +1 to the stat of       "Focus on getting lucky"
+your choice. Ace mecha are profi-
+cient with basic melee and basic       UPGRADE, Armor Plating, Do a Bar-
+ranged weapons. They can utilize       rel Roll, Weapon Clash, Mecha Ac-
+Light, Medium and Heavy armor,         robatics.
+that can be either ballistic or
+laminate.
+
+Ace mecha also take 1 level in
+the skill Switch Flip.
+
+At third level Ace builds choose
+a specialization, either Maver-
+ick, Goose, or Iceman.
+
+Quick Ace builds take a kinet-
+ic rifle, two beam short swords,
+a medium laminate shield, main
+thrusters and Medium Base armor.
+Skills Quick Ace builds take are;
+BOD: I-field, Ricochet, Ordinance
+STR: Counter, Pummel
+SPD: Do a Barrel Roll, Decoy,
+Catch
+INT: Eagle Eye, Dismemberment
+REF: Return Fire, Demolition
+COOL: Double Attack
+MISC: Second Wind
+
+                                   23
+
+
+Goose  +STR/+REF                  Iceman  +BOD/+SPD
+
+"Focus on balance."               "Focus on staying alive."
+
+Counter, Return Fire, Back-       Armor Plating, Fortify, Ar-
+swing, In the Chamber, Rough      mor Lock, Catch, Do a Barrel
+Up, Demolition, Double At-        Roll, Evasive Maneuvers.
+tack
+
+                              24
+
+
+Mecha that use The Castle build        The Wall  ++BOD
+are built for large caliber guns,
+both to use and defend from. Cas-      "Focus on you, sponge."
+tle builds are sturdier than most
+mecha. Castle mecha gain +1 to         Armor Plating, Armor Lock,
+BODY. Castle mecha are proficient      I-Field, Ordinance, Rico-
+with explosive weapons. They can       chet, Fortify
+utilize Heavy armor, that is the
+blast type.
+
+Castle mecha also take 1 level in
+the skill Queen's Hyper Beam.
+
+At third level Castle builds
+choose a specialization, either
+The Wall, The Keep, or The Rook.
+
+Quick Castle builds take a mis-
+sile pod, rocket launcher, large
+blast shield, main thrusters, and
+heavyweight. Skills Quick Castle
+take are;
+BOD: Armor Lock, I-Field,
+Ricochet, Ordinance
+STR: Weapon Clash
+SPD: Catch
+INT: Eagle Eye, Dismemberment
+REF:Overkill, Demolition,
+Suppression
+COOL:Colasour's Curse, Kawaii!
+MISC: Second Wind
+
+                                   25
+
+
+The Keep  +BOD/+INT              The Rook  +BOD/+REF
+
+"Focus on the bigger pic-        "Focus on siezing enemy ter-
+ture."                           ritory."
+
+Armor Plating, Armor Lock,       Armor Plating, Fortify, In
+I-Field/Ordinance/Ricochet,      the Chamber, Return Fire,
+Dismemberment/Field Repair/      Overwatch, Suppression.
+Hack.
+
+                             26
+
+
+Brawler mecha are optimized for        Tiger  ++STR
+close quarter combat. Brawl-
+er builds are designed for me-         "Focus on the thrill of the
+cha combat in (relatively) tight       hunt."
+spaces, relying on close combat
+weapons that one mecha can easi-       Mecha Martial Arts, Pummel,
+ly use in close proximity to the       Rough Up, Counter, Back-
+enemy. Brawler mecha gain +1 to        swing, Weapon Clash.
+STR. Brawler mecha are proficient
+with basic and special melee
+weapons. They can utilize Medium
+armor, that can be either ballis-
+tic or laminate.
+
+Brawler mecha take 1 level in the
+skill Shockwave.
+
+At third level Brawler builds
+choose a specialization, either
+Tiger, Bear, or Shark.
+
+Quick Brawler builds take a ki-
+netic great sword, beam mace,
+medium laminate shield, main
+thrusters, and medium base armor.
+Skills Quick Brawlers take are;
+BOD: Shed Skin, Armor Plating
+STR: Counter, Mecha Martial Arts,
+Weapon Clash
+SPD: Grit Your Teeth!, Catch,
+Flex
+INT: Dismemberment, Field Repair
+REF: Overwatch
+COOL: Double Attack, Vengeance
+MISC: Get Down Mr. President
+
+                                   27
+
+
+Bear  +STR/+BOD                   Shark  +STR/+SPD
+
+"Focus on waking the beast."      "Focus on stalking your
+                                  prey."
+
+Shed Skin, I-Field/Ordi-          Flanker, Decoy, Secret Shot,
+nance/Ricochet, Armor Plat-       Counter, Pummel, Rough Up.
+ing, Counter, Backswing,
+Pummel.
+
+                              28
+
+
+Seeker mecha are built to blend        Scout                  ++SPD
+in. They are suited for informa-
+tion gathering and also for pro-       "Focus on the chase."
+viding surprise support to other
+mobile suits. Seeker mecha gain        Decoy, Catch, Do a Barrel
++1 to SPD. Seeker mecha are pro-       Roll, Evasive Maneuvers,
+ficient with basic melee and ba-       Flex, Grit Your Teeth.
+sic ranged weapons. They can uti-
+lize Light armor, that can be
+either ballistic or laminate.
+
+Seeker mecha take 1 level in the
+skill Spin Attack.
+
+At third level Seeker builds
+choose a specialization, either
+Scout, Saboteur, or Sniper.
+
+Quick Seeker builds take a beam
+handgun, kinetic dagger, medium
+laminate shield, 2 small thrust-
+ers, and heavy striker armor.
+Skills Quick Seekers take are:
+BOD: Fortify
+STR: Rough Up, Pummel
+SPD: Decoy, Secret Shot, Do a
+Barrel Roll!
+INT: Eagle Eye, Funnel Fury
+REF: Aim, Return Fire, Suppres-
+sion
+COOL:Trick Shot
+MISC: Acid Splash
+
+                                   29
+
+
+Saboteur  +SPD/+COOL             Sniper  +SPD/+REF
+
+"Focus on keeping your           "Focus on the one shot."
+cool."
+
+Decoy, Flex, Grit Your           Aim, In the Chamber, Decoy,
+Teeth, Double Attack, Trick      Secret Shot.
+Shot, Vengeance.
+
+                             30
+
+
+Support are built to be sup-           Rock                  ++INT
+ports on the battlefield, wheth-
+er they're healing ally mecha or       "Focus on the fist."
+hacking enemy mecha. Support me-
+cha gain +1 to INT. Support mecha      Hack, Shutdown, OVERLOAD.
+are proficient with basic melee
+and basic ranged weapons. They
+can utilize Light and Medium ar-
+mor, that can be either be bal-
+listic or laminate.
+
+Support mecha take 1 level in
+EMP.
+
+At third level Support builds
+choose a specialization, either
+Rock, Paper, or Scissors.
+
+Quick Support builds take a beam
+submachine gun, a kinetic club,
+medium shield, medium thrust-
+er, medium support unit and light
+base armor.
+Skills Quick Support take are;
+BOD: Fortify, I-Field, Ricochet
+STR: Backswing
+SPD: Decoy, Secret Shot
+INT: Overload, Hack, Shutdown,
+Field Repair
+REF: Overwatch, In the Chamber
+COOL: Mecha Acrobatics, Cooler
+than You
+MISC: Stun
+
+                                   31
+
+
+Paper  +INT/+SPD                  Scissors  +INT/+STR
+
+"Focus on the open palm."         "Focus on the peace sign."
+
+Field Repair, Funnel Fury,        Dismemberment, Eagle Eye,
+Grit Your Teeth, Do a Barrel      Counter, Backswing.
+Roll.
+
+                              32
+
+
+Gunslinger mecha are built for         Beacon                 ++REF
+long ranged combat. Gunslinger
+mecha gain +1 to REF. Gunslinger       "Focus on the guiding
+mecha are proficient with special      light."
+ranged weapons. They can utilize
+Medium and Heavy armor that can        Return Fire, In the Chamber,
+be either ballistic or laminate.       Overwatch, Suppression.
+
+Gunslinger mecha take 1 level in
+Low Orbit Ion Cannon.
+
+At third level Ace builds choose
+a specialization, either Beacon,
+Marksman, or Gunner.
+
+Quick Gunslinger builds
+take a kinetic sniper rifle,
+a beam medium cannon, a large
+thrusters and heavyweight armor.
+Skills Quick Gunslinger take are:
+BOD: Fortify, I-Field, Ordinance
+STR: Rough Up
+SPD: Flex, Grit Your Teeth
+INT: Field Repair, Funnel Fury
+REF: Return Fire, Demolition, In
+the Chamber
+COOL: Trick Shot, Vengeance
+MISC: Lockdown
+
+                                   33
+
+
+Marksman  +REF/+INT              Gunner  +REF/+LUCK
+
+"Focus on the target at          "Focus on protecting eacho-
+hand."                           ther."
+
+Aim, Return Fire, In the         Demolition, Return Fire, In
+Chamber, Overwatch, Dismem-      the Chamber.
+berment, Eagle Eye.
+
+                             34
+
+
+Commander Use Mecha, often just        Champion  ++COOL
+called Commanders, are mecha de-
+signed and used by the command-        "Focus on the trill of com-
+ing officer on the battlefield.        bat."
+Commander mecha gain +1 to COOL.
+Commander mecha are proficient         Colasour's Curse, Kawaii,
+with special melee and special         Double Attack.
+ranged weapons. They can utilize
+Light and Heavy armor, that can
+be either ballistic, laminate or
+blast.
+
+Commander Mecha take 1
+level in Hathaway's Flash.
+
+At third level Commander builds
+choose a specialization, either
+Champion, General, or Avatar.
+
+Quick Commander builds take a
+beam polearm, a railgun, heavy
+striker armor and a Titan support
+unit.
+Skills Quick Commanders take are;
+BOD: Ordinance, Shed Skin
+STR: Mecha Martial Arts, Back-
+swing
+SPD: Grit Your Teeth, Do a Barrel
+Roll
+INT: Overload
+REF: Aim, Overkill
+COOL: Colasour's Curse, Double
+Attack, Cooler than You, Kawaii!
+MISC: Flamethrower
+
+                                   35
+
+
+General  +COOL/+REF             Avatar  +COOL/+INT
+
+"Focus on the general af-       "Focus on transcendence."
+fairs."
+
+Trick Shot, Mecha Acrobat-      Vengeance, Trick Shot, Cool-
+ics, Double Attack.             er Than You, Hack/Field Re-
+                                pair/Dismemberment.
+
+                            36
+
+
+Skills                                 STRENGTH SKILLS (RED)
+
+Now that you have selected the         Backswing      Arts
+frame and build of your mecha it       Counter
+is time to finalize your stats,        Flanker
+so that you know how many or how       Mecha Martial
+leveled your skills can be. Each       Pummel
+skill is related to a specific         Rough Up
+stat, so your modifier determines      Shockwave
+how many skills you can have and       Weapon Clash
+how many levels you can put into
+them. MISC skills are not related      SPEED SKILLS (BLUE)
+to any specific stat, and you get
+one from your frame and one more       Catch
+to choose. For example, if your        Decoy
+STR mod is +2 then you can use 2       Do a Barrel Roll
+skills in the strength category,       Evasive Maneuvers
+or 2 levels in one skill. There        Flex
+are skills labeled (PASSIVE),          Grit Your Teeth!
+(ACTIVE), and (REACTIVE). Passive      Secret Shot
+skills being abilities that don't      Spin Attack
+require preparation or an action.
+Active Skills are abilities that       INTELLIGENCE SKILLS (GREEN)
+you must activate during your
+turn or using as an AP. Reactive       Dismemberment
+skills are abilities triggered by      Eagle Eye
+your opponent's choices, activat-      EMP
+ed during their turn if you have       Field Repair
+the available AP. Power skills         Funnel Fury
+can only be used once per match.       Hack
+The level of your mecha deter-         Overload
+mines the level of your Power          Shutdown
+Skill. Depending on the build and
+kit you chose, there are a num-        REFLEX SKILLS (VIOLET)
+ber of skill suggestions to help
+narrow down the long impending         Aim
+list of skills to a few making it      Demolition
+(hopefully) easier to choose.          In the Chamber
+                                       Low Orbit Ion Cannon
+BODY SKILLS (YELLOW)                   Overkill
+                                       Overwatch
+Armor Lock                             Return Fire
+Armor Plating                          Suppression
+Fortify
+I-Field        Beam
+Ordinance
+Queen's Hyper
+Ricochet
+Shed Skin
+
+                                   37
+
+
+COOL SKILLS (ORANGE)
+
+Colasour's Curse
+Cooler than You
+Double Attack
+Hathaway's Flash
+Kawaii!
+Mecha Acrobatics
+Trick Shot
+Vengeance
+
+MISCELLANEOUS SKILLS (WHITE
+CARDS)
+
+Air Gear      President!
+Acid Splash
+Flamethrower
+Get Down Mr.
+Limit Break
+Lockdown
+Phase Shift
+Second Wind
+SPIRAL POWER
+Stun
+Switch Flip
+UPGRADE
+
+                             38
+
+
+Acid Splash [MISC] (ACTIVE)                Backswing [STR] (ACTIVE)
+         Your mecha can fire a burst                Your mecha is ready to at-
+
+of acid at enemy mecha. Make a             tack with the back-end of it's
+special ranged attack against              equipped weapon. After your main
+enemy within 4" of self. If hit            attack with a melee weapon miss-
+enemy takes 1d6 corrosive damage           es you can attack a second time
+with 1 damage per round for next           with the same weapon. This attack
+four rounds to random part.                costs 0 AP. At third level second
+                                           attack gains advantage. At third
+Aim [REF] (ACTIVE)                         level second attack gains +2.
+         Your mecha can take the time
+                                           Catch [SPD] (REACTIVE)
+to aim it's weapon at enemy me-                     Your mecha is prepared to
+cha. Spend 1 AP to add +1 to your
+next attack. Aim can only be used          catch enemy melee attacks. Incom-
+once per round. Mecha cannot move          ing melee attacks can go against
+between Aim and attack if Aim's            SPD check with advantage in-
+bonus is to be applied. At third           stead of AC. This skill can only
+level Aim's bonus is increased to          be used if you have a free hand.
++2 and the range of the equipped           If enemy attack misses weapon is
+weapon goes up 2". At fifth level          held by your mecha until begin-
+Aim's bonus increases to +3 and            ning of your next turn. At third
+range of equipped weapon goes up           level SPD check gains +2. At
+3".                                        fifth level weapon is thrown to
+                                           the ground.
+Air Gear [MISC] (PASSIVE)
+         Your mecha is optimized for       Colasour's Curse [COOL] (PASSIVE)
+                                                    Your mecha has inherited the
+in-air combat. While this mecha
+is airborne all attacks have ad-           curse of the Colasour's. When re-
+vantage.                                   ceiving damage that would destroy
+                                           a part of or the whole mecha it
+Armor Lock [BOD] (REACTIVE)                is left alive with 1d4 HP. You
+         Your mecha is equipped with       can only use this once per bat-
+                                           tle. At third level health re-
+an energy shield to protect it-            stored goes up to 1d6. At fifth
+self when needed. Incoming attack          level health restored goes up to
+with bludgeoning weapon has dis-           2d4.
+advantage. Once armor lock has
+been activated your mecha can-             Cooler than You [COOL] (PASSIVE)
+not make move actions for a full                    Your mecha is cooler than
+round. At third level incoming
+bludgeoning damage has -2. At              other mecha. As a special attack
+fifth level your mecha can make            roll a COOL check with advan-
+move actions after activating Ar-          tage versus target COOL check.
+mor Lock.                                  Can only be used once every other
+                                           round. At third level enemy COOL
+Armor Plating [BOD] (REACTIVE)             check has disadvantage. At fifth
+         Your mecha has special armor      level your COOL check has advan-
+                                           tage.
+plating. Incoming attacks can go
+against BOD check with advantage
+instead of AC. At third level BOD
+check gains +1. At fifth level
+BOD check gains +2.
+
+                                       39
+
+
+Counter [STR] (REACTIVE)                     Dismemberment [INT] (PASSIVE)
+         Your mecha can "clap back"                   Your mecha is especial-
+
+if hit with melee damage. Im-                ly skilled at taking apart ene-
+mediately after receiving me-                my mecha. Called shots by this
+lee damage roll a melee attack               mecha gain advantage and +1 to
+at attacker. Afterward attacker              damage rolls. At third level dam-
+resumes their turn. Can only be              age rolls gain +2. At fifth level
+used once per round, and a suc-              called shots take no penalty.
+cessful enemy counter can't be
+countered. At third level count-             Do a Barrel Roll [SPD] (REACTIVE)
+er attack gains +1. And at fifth                      Your mecha is capable of
+level counter attack gains +2 and
+can be used twice per round.                 dodging spectacularly. Incom-
+                                             ing ranged attack you choose go
+Decoy [SPD] (ACTIVE)                         against a SPD check with advan-
+         Your mecha is capable of re-        tage instead of AC. If roll is 10
+                                             or lower your mecha is knocked
+leasing three decoys to confuse              prone. At third level SPD check
+enemies. Within your movement                gains +2. At fifth level mecha is
+range place four tokens on the               no longer knocked prone.
+battlefield (one being labeled
+underneath as original). On your             Double Attack [COOL] (ACTIVE)
+turn you can move all the tokens                      Your mecha is designed to
+up to your maximum distance for
+1 AP. These tokens cannot attack             attack more than once. After you
+but if you attack while tokens               used 1 AP to attack this turn you
+are active they deactivate with-             can attack a second time for no
+out the skill Secret Shot. Roll              additional AP. At third level you
+a SPD check to determine the DC              gain an additional attack total-
+to discern which token is your               ing 3. At fifth level you gain
+actual mecha. In order to dis-               another attack totaling 4.
+cern which token is your mecha
+enemy must roll INT check and be             Eagle Eye [INT] (ACTIVE)
+greater than or equal to your SPD                     Your mecha is capable of fo-
+check. If the enemy is success-
+ful tokens are removed from bat-             cusing in for increased precision
+tlefield. If not discerned be-               when targeting specific parts of
+forehand tokens last 4 turns. At             enemy mecha. Use 1 AP to charge
+third level the SPD check to de-             Eagle Eye and subsequent called
+termine discern DC has advantage.            shot take no penalty and gains +2
+At fifth level an additional de-             damage. If melee damage is re-
+coy is placed.                               ceived between charging Eagle Eye
+                                             and attacking Eagle Eye is deac-
+Demolition [REF] (ACTIVE)                    tivated. At third level subse-
+         Your mecha is capable of            quent called shot has advantage.
+                                             At fifth level Eagle Eye's charge
+firing at the whole enemy mecha              is only interrupted by receiving
+with one volley. Roll for special            bludgeoning damage.
+ranged attack with disadvantage
+vs. enemy SPD check. If hit deal             EMP [INT] (ACTIVE) POWER
+1d4 explosive damage to each part                     Your mecha is capable of
+of enemy mecha. At third level
+damage to each part increases to             releasing a devastating Electro-
+1d6. At fifth level special at-              Magnetic Pulse. Area of Effect is
+tack loses disadvantage.                     available movement around self.
+                                             Roll INT check with Advantage vs.
+                                             INT saving throw by enemy
+
+                                       40
+
+
+mecha in area of effect. If hit            Flex [SPD] (REACTIVE)
+target mecha are disabled until                     Your mecha is very flexible!
+the start of your next turn. At
+third level INT check gains +4.            IF you are hit with enemy melee
+At fifth level range is extended           attack move up to your remaining
+4".                                        movement from your last turn and
+                                           incoming damage has -1. At third
+Evasive Maneuvers [SPD] (REAC-             level incoming damage has -2. At
+TIVE)                                      fifth level damage has -3.
+
+         Your mecha is capable of          Fortify [BOD] (ACTIVE)
+great maneuvers while airborne.                     Your mecha can hunker down
+Incoming attacks while airborne
+go against SPD check with advan-           where it stands or behind cov-
+tage instead of AC. At third lev-          er. While Fortify is active AC is
+el SPD check gains +1. At fifth            increased by 4, but move actions
+level SPD check gains +2.                  are disabled and melee attacks
+                                           by fortified mecha have -2 but
+Field Repair [INT] (ACTIVE)                ranged attacks by fortified mecha
+         Your mecha is equipped with       have +2. Fortify can not be used
+                                           while airborne. Fortify ends if
+nanomachine repair systems to              fortified mecha moves or receives
+survive longer in the battle-              bludgeoning damage. At thrid lev-
+field. Using 1 AP on your turn             el AC increases by 5, melee at-
+you regain 1d6 HP to current HP.           tacks while fortified have -3 and
+Can be only be used once per               ranged attacks have +3. At fifth
+round. At third level health re-           level AC increases by 6, melee
+stored is increased to 1d8. At             attacks gain -4 and ranged at-
+fifth level 1d10 is restored.              tacks gain +4.
+
+Flamethrower [MISC] (ACTIVE)               Funnel Fury [INT] (PASSIVE)
+         Your mecha can attack with a               Your mecha is equipped with
+
+jet of fire against enemy mecha.           support units and are optimized
+Roll a special ranged attack with          for their use. Support units gain
+advantage against enemy mecha              +1 AP each round. At third level
+within 6" of self. If hit enemy            support units gain another AP to-
+takes 1d8 fire damage and any ex-          taling 2. At fifth level Support
+plosive ammo attached or held by           Units roll for initiative at the
+target explode causing additional          beginning of the match and gain 3
+damage equal to the damage of the          AP at the top of each round just
+missile type.                              like standalone mecha.
+
+Flanker [STR] (PASSIVE)                    Get Down Mr. President! [MISC]
+         Your mecha is optimized for       (REACTIVE)
+
+flanking enemy mecha. Movements                     Your mecha is capable of
+by this mecha do not trigger at-           reacting quickly to take damage
+tacks of opportunity. This skill           for ally mecha. If an ally with-
+takes a full round to recharge             in your remaining movement is hit
+after use. At third level attacks          move between ally and target and
+on enemies who are flanked gain            receive damage instead of ally.
++1. At fifth level Flanker re-             Move ally if necessary.
+charges instantly.
+
+                                       41
+
+
+Grit Your TEETH [SPD] (PASSIVE)             increased to +2. At fifth lev-
+         Your mecha prefers to be           el reflected attack gains +4 and
+                                            damage is increased to +3.
+"up close and personal" with en-
+emy mecha. When an enemy is ad-             In the Chamber [REF] (ACTIVE)
+jacent to you incoming melee                         Your mecha is ready to at-
+attacks against you have disad-
+vantage. If no enemy is adjacent            tack with the round inside of
+to you all ranged attacks against           it's equipped weapon. After your
+you have disadvantage. At third             main ranged attack misses you can
+level melee attacks while adja-             attack a second time with the
+cent have -1 damage while ranged            same weapon for no additional AP.
+attacks while not adjacent have             At third level the second attack
+-1. At fifth level melee attacks            has advantage. At fifth level the
+while adjacent have -2 damage and           second attack has +2.
+ranged attacks when not adjacent
+have -2 damage.                             Kawaii! [COOL] (ACTIVE)
+                                                     Your mecha is especial-
+Hack [INT] (ACTIVE)
+         Your mecha is capable of           ly cute, distracting enemy pi-
+                                            lots. On your turn roll a COOL
+taking control of enemy support             check vs. enemy REF check. If
+units within 2" of self. Roll               hit attacks against your mecha
+INT check vs. enemy INT check if            from target have disadvantage.
+successful take control of ene-             At third level attacks by target
+my unit for remainder of turn.              have -1. At fifth level attacks
+All actions made by controlled              by target have -2.
+unit cost AP as if unit was your
+support unit. At third level INT            Limit Break [MISC] (ACTIVE)
+check has advantage. At fifth                        Your mecha can be pushed to
+level control lasts full round.
+                                            maximum power for a short time.
+Hathaway's Flash [COOL] (ACTIVE)            For 0 AP take 1d4 damage. For x
+POWER                                       number of turns +x to all melee
+                                            attacks, movement and damage. If
+         Your mecha is capable of           damage is not given or received
+producing a blinding light from             during the round Limit Break ends
+it's frame overloading any nearby           early.
+sensors. Enemy mecha in 8" radius
+of your mecha roll a BOD saving             Lockdown [MISC] (ACTIVE)
+throw versus your COOL check with                    Until the beginning of your
+advantage. If they fail target
+is blinded until the beginning              next turn all incoming damage is
+of your next turn. At third lev-            -2. Can only be used once per
+el COOL check gains +4. At fifth            round.
+level range is increased to 12".
+                                            Low Orbit Ion Cannon [REF] (AC-
+I-Field [BOD] (REACTIVE)                    TIVE) POWER
+         Your mecha has a thin force
+                                                     Your mecha is capable of
+field around it, protecting it              coordinating a blast from a sat-
+from beam attacks. If an incom-             ellite in the upper atmosphere.
+ing beam attack misses it is re-            Select target location and 8"
+flected back at attacker with +2            radius around target location is
+to the roll and +1 damage if it             area of effect. At the top of the
+hits. At third level the reflect-           next round (whether or not user
+ed attack gets +3 and damage is             mecha is active or not) an explo-
+                                            sive blast rains down in area of
+
+                                      42
+
+
+effect dealing 1d10 explosive                At third level you can fire three
+damage to everything within area             weapons at once. At fifth level
+of effect. At third level Low Or-            you can fire up to four weapons
+bit Ion Cannon's range is extend-            with one attack roll.
+ed 4". At fifth level damage is
+increased to 2d10.                           OVERLOAD [INT] (ACTIVE)
+                                                      Your mecha is armed to dis-
+Mecha Acrobatics [COOL] (REAC-
+TIVE)                                        able enemy within melee range's
+                                             sensors. Roll INT check vs. enemy
+         Your mecha is capable of            BOD saving throw. If hit enemy's
+moving quickly and fluidly, al-              attacks have disadvantage until
+lowing you to attempt to dodge               the start of your next turn. At
+incoming attacks. Roll COOL check            third level INT check has advan-
+with advantage instead of AC on              tage. At fifth level target is
+attacks you choose. Can only be              disabled for full round if hit.
+used once every other round. At
+third level COOL check gains +1.             Overwatch [REF] (ACTIVE)
+At fifth level COOL check gains                       Your mecha is capable of
++2.
+                                             firing a reaction shot when an
+Mecha Martial Arts [STR] (PAS-               enemy mecha moves within your
+SIVE)                                        line of sight. Attacks made us-
+                                             ing Overwatch have disadvantage.
+         Your mecha is designed to           At third level attacks made using
+fight with fist and feet like                Overwatch no longer have disad-
+warriors of old. If attack with              vantage. At fifth level Overwatch
+foot hits attack again with fist             becomes a Reactive skill, acti-
+for 0 AP. At third level increase            vating whenever an enemy moves
+damage with fists or feet to 1d6.            within your line of sight.
+At fifth level increase damage
+with fists or foot to 1d8.                   Pummel [STR] (PASSIVE)
+                                                      Your mecha is built to
+Ordinance [BOD] (REACTIVE)
+         Your mecha has special re-          fight! All attacks by this mecha
+                                             with fists or feet have advan-
+flective armor. If an incoming               tage. At third level damage with
+explosive attack misses it re-               fists or feet increase by +1. At
+flects back at attacker with +2              fifth level damage with fists or
+to roll and +1 damage on hit.                feet increase by +2.
+At third level reflected attack
+gains +3 and +2 damage. At fifth             Phase Shift [MISC] (ACTIVE)
+level reflected attack has +4 and                     Your mecha is capable of
++3 damage.
+                                             shifting its density to pass
+Overkill [REF] (ACTIVE)                      through objects on the battle-
+         Your mecha can fire multiple        field. Structures and other mecha
+                                             that would impede movement can
+ranged weapons at once toward one            be passed through as long as user
+target. You can fire two weapons             mecha will not exceed movement by
+with one attack roll against tar-            doing so.
+get mecha. This attack cannot be
+a called shot. If hit roll dam-              Queen's Hyper Beam [BOD] (ACTIVE)
+age from both equipped weapons.              POWER
+Until the beginning of your next
+turn your mecha is disabled after                     Your mecha can route power
+Overkill has been activated.                 to unleash a devastating beam at-
+                                             tack. Area of Effect is 2"x8"
+
+                                       43
+
+
+prism in direction user mecha is           You can use 1d4 at a time or roll
+facing. Your current HP+BOD mod            all 3d4 at once but you only have
+vs. AC of all enemies/terrain in           3d4 to use for entire battle.
+Area of Effect. If hit take 1d10           This takes 1 AP.
+beam bludgeoning damage. Your me-
+cha is disabled for full round.            Secret Shot [SPD] (ACTIVE)
+At third level range is extended                    Your mecha can attack with-
+to a 2"x12" prism. At fifth level
+damage is increased to 2d10.               out revealing it's position.
+                                           While Decoy is active ranged at-
+Return Fire [REF] (REACTIVE)               tacks do not end Decoy. At third
+         Your mecha can "clap back"        level add SPD mod to attack rolls
+                                           while Decoy is active. At fifth
+if hit with ranged damage. Imme-           level this skill applies to melee
+diately after receiving ranged             attacks as well.
+damage roll a ranged attack
+against attacker. Afterward at-            Shed Skin [BOD] (ACTIVE)
+tacker resumes their turn. Can                      Your mecha can shed an outer
+only be used once per round, and
+a successful return fire cannot            layer of armor leaving behind a
+be returned fire. At third level           lighter, faster machine. For the
+returned attack roll gains +1. At          duration of the battle your mecha
+fifth level returned attack gains          gains 5 temporary HP and gains
++2 and can be used twice per               +2 to movement at the cost of 5
+round.                                     AC. At third level temporary HP
+                                           goes up to 6 with +3 movement for
+Ricochet [BOD] (REACTIVE)                  -6 AC. At fifth level you gain 7
+         Your mecha's armor has re-        temporary HP and +4 movement for
+                                           -7 AC.
+flective elements. If an incoming
+kinetic attack misses it reflects          Shockwave [STR] (ACTIVE) POWER
+back at attack with +2 on it's                      Your mecha can strike the
+attack roll and +1 to damage. At
+third level the reflected at-              ground unleashing a rippling wave
+tack has +3 and damage has +2. At          of power. AoE is 8" radius of
+fifth level reflected attack has           user mecha on G0 level. Roll a
++4 and +3 damage.                          STR check with advantage vs en-
+                                           emy within area of effect's BOD
+Rough Up [STR] (ACTIVE)                    check. If hit deal 1d10 kinetic
+         Your mecha is capable of          bludgeoning damage with knockback
+                                           2. Area of Effect now difficult
+hitting the enemy mecha all over.          terrain. At third level STR check
+Roll for special melee attack              has +4. At fifth level damage is
+with disadvantage, if hit deal             increased to 2d10.
+1d4 bludgeoning damage to each
+part of enemy mecha. At third              Shutdown [INT] (ACTIVE)
+level damage is increased to 2d4.                   Your mecha is armed to shut
+At fifth level attack loses dis-
+advantage.                                 down enemy support unit with-
+                                           in melee range for a short time.
+Second Wind [MISC] (ACTIVE)                Roll INT check vs. target AC. If
+         Your mecha has access to          hit unit is shutdown until the
+                                           beginning of your next turn. At
+ignore damage done for a short             third level you can target a sec-
+time. You have 3d4 available per           ond support unit. At fifth lev-
+battle to use in combat to repair          el shutdown lasts an additional
+damage to your mecha.                      round.
+
+                                     44
+
+
+Spin Attack [SPD] (ACTIVE) POWER           Trick Shot [COOL] (ACTIVE)
+         Your mecha is equipped with                This mecha is programmed to
+
+the ability to spin around quick-          perform a trick shot. Make a COOL
+ly unleashing a wave power at              check vs. enemy AC if hit treat
+enemy mecha. Area of effect is             it as a critical hit. Trick Shot
+8" around user mecha (including            does not activate UPGRADE. At
+any airborne enemies). Roll a SPD          third level COOL check gains +1.
+check with advantage vs. BOD sav-          At fifth level COOL check gains
+ing throw for any mecha in AoE.            +2.
+If hit deal 1d10 kinetic blud-
+geoning damage and knockback 2.            UPGRADE [MISC] (PASSIVE)
+At third level SPD check gains                      Your mecha can upgrade big
++4. At fifth level Spin Attack's
+damage is increased to 2d10.               hits. Any critical hits this me-
+                                           cha make deal 2dx damage with x
+SPIRAL POWER [MISC] (PASSIVE)              being the next tier of die up.
+         Your mecha is fueled by its       (1d4 becomes 2d6, 1d6 becomes
+                                           2d8, 1d8 becomes 2d10, 1d10 be-
+pilot's passion. All melee at-             comes 3d6, 2d6 becomes 3d4)
+tacks by this mecha use COOL mod
+instead of STR.                            Weapon Clash [STR] (REACTIVE)
+                                                    Your mecha is prepared to
+Stun [MISC] (ACTIVE)
+         Your mecha can attack with        use it's weapon to defend itself.
+                                           Roll a STR check vs. attack roll
+an electrical shock toward enemy           if the attack hits -2 damage.
+mecha. Roll a special melee at-            Only applies if your mecha does
+tack with advantage, if hit deal           not have a shield equipped and if
+1d8 electric damage and random             opponent is attacking from front
+part is disabled until the start           arc. At third level STR check has
+of your next turn.                         advantage. At fifth level damage
+                                           has -3.
+Suppression [REF] (ACTIVE)
+         Your mecha fires around ene-      VENGEANCE [COOL] (PASSIVE)
+                                                    Your mecha is prepared to
+my target, keeping it in place or
+punishing it. Roll special ranged          get back at enemy mecha. If an
+attack vs. enemy AC if hit deal            enemy mecha dealt damage to you
+no damage but target cannot move           last turn next attack against
+until the beginning of your next           them has advantage. Can only be
+turn without taking 1d6 damage             used once per battle. At third
+(type dependent on the weapon).            level attack gains +2. At fifth
+At third level special attack              level Vengeance can be used once
+gains +2. At fifth level damage            every other round.
+is increased to 1d8.
+
+Switch Flip [MISC] (PASSIVE)
+         Your mecha is optimized to
+
+change weapons on the fly as a
+show of it's versatility. Chang-
+ing weapons cost a swift action
+for 0 AP.
+
+                                       45
+
+
+46
+
+
+     Equipment
+
+      Now that you have your Max HP it
+      is time to buy equipment for your
+      mecha! The maximum amount of
+      equipment your mecha can carry is
+      determined by your Max HP.
+      Each piece of equipment falls un-
+      der one of eight categories; Ar-
+      mor, Basic Melee, Special Melee,
+      Basic Ranged, Special Ranged,
+      Explosive, Equipment, and Support
+      Units. If a piece of equipment
+      does not list kinetic or beam you
+      can decide what type it is. All
+      kinetic weapons' critical FX are
+      as written, but any beam weapons
+      gain Beam Burn if attack is crit-
+      ical. * means that a weapon is
+      two handed, and two handed ranged
+      weapons cannot be fired in melee
+      range.
+47
+
+
+                              Table 1-5 Armor
+
+ARMOR TIER COST ARMOR NAME               AC        M                       STR. REQ
+
+Light               8  Superlight        10+SPD Mod +4 M                   STR 15
+Medium                                                                     STR 17
+Heavy               9  Striker           11+SPD Mod +3 M
+
+                    10 Heavy Striker 12+SPD Mod +2 M
+
+                    11 Light Base        13+SPD Mod +1 M
+
+                    12 Medium Base 14
+
+                    13 Heavy Base        15        -1 M
+
+                    14 Heavyweight 16              -2 M
+
+                    15 Titan             17        -3 M
+
+                    16 Superheavy        18        -4 M
+
+                       Table 1-6 Basic Melee Weapons
+
+WEAPON        COST     HP RANGE DAMAGE TYPE            FX                  CRIT FX
+Fist          -
+Foot          -        -2       1d4      Bludgeoning -                     Open Wound
+Claw          6                                                            Open Wound
+Dagger        4        -2       1d4      Bludgeoning -                     Knockback 1
+Short Sword   6
+Club          4        -2       1d6      Slashing      -
+
+                       42       1d4      Slashing      -
+
+                       62       1d6      Slashing      -
+
+                       42       1d4      Bludgeoning -
+
+                       Table 1-7 Special Melee Weapons
+
+WEAPON        COST  HP RANGE DAMAGE TYPE           FX                      CRIT FX
+Long Sword    8                                                            Open Wound
+Great Sword*  12    82        1d8 Slashing -                               Open Wound
+Great Club*   8                                                            Knockback 2
+Mace          6     12 2      2d6 Slashing -                               Knockback 2
+Polearm       6                                                            Staggered
+Lance         8     82        2d4 Bludgeoning -                            Staggered
+
+                    62        1d6 Bludgeoning -
+
+                    64        1d6 Piercing -
+
+                    82        1d8 Piercing +2 if
+                                                                 charging
+
+                                     48
+
+
+                        Table 1-8 Basic Ranged Weapons
+
+WEAPON   COST HP            RANGE DAMAGE TYPE                  FX     CRIT FX
+
+Handgun  4           4      6          1d4     Piercing        -      Open
+                                                                      Wound
+Rifle    8           8      10         1d6     Piercing        -      Open
+                                                                      Wound
+Submachine 4         5      8          1d4     Piercing        -      Open
+                                                                      Wound
+Gun                                                                   Open
+                                                                      Wound
+Machine  6           7      10         1d6     Piercing        -      Knock-
+                                                                      back 1
+Gun
+
+Medium   8           8      12         1d8     Bludgeoning -
+
+Cannon
+
+                        Table 1-9 Special Ranged Weapons
+
+WEAPON            COST HP RANGE DAMAGE TYPE                FX         CRIT FX
+Gatling Gun*                                                          Open Wound
+Large Can-        12 12 12        2d6       Piercing       -          Knockback 2
+non*
+Sniper Ri-        10 10 14        1d10 Bludgeoning -
+fle*
+Rail Gun          12 12 18        2d6       Piercing       -          Open Wound
+
+Gauss*            8     8   12    1d8       Kinetic        1 AP to Open Wound
+                            14
+         WEAPON                             Piercing       charge
+         Rocket            RANGE
+         Pod      12 12    6      2d6       Kinetic        1 AP to Open Wound
+         Rocket                                            charge
+         Launch-                            Piercinbg
+         er
+         Missile                  Table 1-10
+         Pod
+                  COST HP         DAMAGE TYPE          FX          CRIT FX
+
+                  4     4         1d4      Explosive -             -
+
+                  6     69        1d6      Explosive -             -
+
+                  10 10 12        1d10 Explosive -                 -
+
+                                       49
+
+
+                          Table 1-11 Equipment
+
+EQUIPMENT        COST  HP AC+ M/fM  TYPE
+Small Shield     2
+Medium Shield    4     21           Ballistic/Blast/Laminate
+Large Shield     6
+Great Shield     8     42           Ballistic/Blast/Laminate
+Main Thruster    4
+Small Thruster   2     6 3 -1 M     Ballistic/Blast/Laminate
+Medium Thruster  4
+Large Thruster   6     8 4 -2 M     Ballistic/Blast/Laminate
+Board            8
+                       4   +2 fM
+
+                       2   +1 fM
+
+                       4   +2 fM
+
+                       6   +3 fM
+
+                       8   +4 fM
+
+Size        Cost      Table 1-12 Support Units          Foot
+Superlight  8     AC HP M fM WEAPONS
+Medium      10    6 6 6 0 Beam Med. Cannon
+Titan       12    8 8 8 3 Kinetic Machine Gun
+                  10 10 10 2 Rocket Pod, Beam Gatling,
+
+                           50
+
+
+Weapon Mods (if applicable)                Melee
+
+You also have a few different              Reinforcement
+kinds of weapon modifications                       This kinetic melee weapon is
+available that effect how your
+weapons of choice work. Weapon             reinforced, giving damage rolls
+modifications add 2 to the cost            +2.
+of the weapon they are equipped
+to.                                        Particle Compression
+                                                    This beam melee weapon has
+Ranged
+                                           more compressed particles, giving
+Red Dot Sight                              damage rolls +2.
+         The chance to hit your en-
+                                           Guard
+emy goes up the closer you are                      This melee weapon is
+to them. +1 to attack rolls with
+this weapon if target is within            equipped with a guard, giving
+6" of self, +2 if within 4", and           your mecha's AC +2 when target-
++3 if within 2" or less.                   ed from the side this is equipped
+                                           on.
+Scope
+         The chance to hit your enemy      Pommel
+                                                    This melee weapon is armed
+goes up the farther away they are
+from you. +1 to attack rolls with          with a pommel at the end of the
+this weapon if target is 8" or             handle. A second attack can be
+less of self, +2 if 10" or less,           made with this weapon for 0 AP
+and +3 if 12" or more.                     instead of a punch or kick.
+                                           Called shots using the pommel
+Extended Mag                               have no penalty and the pommel
+         This weapon is equipped with      deals a natural 1d6 kinetic blud-
+                                           geoning damage.
+a slightly larger magazine. +2 to
+available ammo.
+
+Double Mag
+         This weapon has a second
+
+magazine taped to the first mag-
+azine. First reload with this
+weapon cost 0 AP.
+
+                                       51
+
+
+Building a Support Unit
+
+If you have the space available
+for a support unit they can be
+very useful aid in combat. Sup-
+port units share initiative or-
+der and AP with their main mecha,
+making them more like familiars.
+Support Units. Support units are
+bought the same way any oth-
+er piece of equipment is, using
+your Max HP as the amount you
+are alloted. If you have enough
+for a support unit, this section
+is for you. If you can't afford
+one or don't want one you can
+move on to Rules of Engagement.
+There are three tiers of support
+units you can choose from, Super-
+light, Medium and Titan. Super-
+light are generally tanks, medium
+are frequently jets, and titan
+support units are usually small
+mecha. Stat changes with Super-
+light are +2 CON, +2 WIS, and -2
+DEX. Changes from Medium are +2
+DEX, +2 INT and -2 STR. Changes
+for Titan are +2 STR, +2 WIS, and
+-2 CHA. Each support unit starts
+with 8 in each stat, factor in
+the changes based on size, and
+then spend 10 to customize as you
+see fit. The weapons each Sup-
+port Unit uses are seen in table
+1-13. For rules on how to play
+with support units, see page 53
+in Rules of Engagement.
+
+                                                                52
+
+
+53
+
+
+     Chapter Two: Rules of
+     Engagement
+
+      The goal of Mech Fight is to
+      destroy other mecha in battle.
+      In 1v1 matches the last mecha
+      standing is victorious. If a me-
+      cha is disabled with no ability
+      to restore HP the disabled mecha
+      loses. In the case of multiple
+      mecha per team the team with me-
+      cha still alive are the winners.
+      If a player feels they cannot win
+      no matter what they do they can
+      withdraw, but luck could always
+      turn around.
+54
+
+
+Setup
+
+Before the battle begins, players
+need to decide what type of bat-
+tle, what level they want their
+mecha to be, and the size of the
+arena they will be playing on.
+General sizes include 24"x24"
+best suited for 1v1 "Showdown"
+(or 2-3 mecha), 30"x40" for 2v2
+"Doubles"(or 4-5 mecha), 48"x48"
+for 3v3 "Skirmish"(or 6-7 mecha)
+and 60"x72" for 4v4 "Squad Bat-
+tle" (or 8+ mecha).
+
+There are generally three tiers
+of elevation and vertical space
+in Mech Fight. G, A1 and A2. G
+is the ground level most of the
+match will take place on. Cer-
+tain terrain grant elevation,
+either A1, which is just above
+the ground, or A2 which is high-
+er than A1. Certain terrain types
+suggest frequent elevation chang-
+es, so it is up to the players
+what parts of the battlefield are
+what tier of elevation. If need-
+ed more tiers of elevation can
+be added if players would like a
+more nuanced vertical space to
+play in. The advantages and dis-
+advantages of elevation can be
+found in the movement section of
+playing the game on page 65. Ele-
+vations should be decided by both
+players and labeled accordingly.
+
+Once size is decided all players
+should agree on or roll 2d6 to
+determine terrain type.
+
+                                                                55
+
+
+                                 Table 2-1
+
+         Roll Terrain Type Layout/Hazards
+
+         2       Space     Empty
+
+         3       Desert    Empty, some structures
+
+         4       Forest    Trees
+
+         5       Mountain  Elevation changes, no structures
+
+         6       City      Structures extremely common
+
+         7       Island    Some trees, surrounded by water
+
+         8       Sky       Empty
+
+         9       Canyon    Elevation changes
+
+         10 Castle         Trees and Structures
+
+         11 Tundra         Elevation changes, no structures
+
+         12 Ruins          Structures and Rubble equally com-
+
+                           mon
+
+Terrain                                Building terrain should be a
+
+                                       non-competitive part of the game,
+
+Once the type of arena has been        attempting to create a battle-
+
+decided it is time for all play-       field that is both aesthetically
+
+ers to participate in setting out      pleasing and tactically challeng-
+
+various terrain features (such         ing.
+
+as cover, obstacles, elevations
+
+etc.) as they see fit. Setting
+
+terrain should not be a competi-
+
+tive part of the game, the goal
+
+should be to put together terrain
+
+that is both visually appealing
+
+and tactically interesting, while
+
+not favoring or impeding any spe-
+
+cific player/s.
+
+There are two types of struc-
+
+tures, Obstacles and Obstruc-
+
+tions. Obstacles, such as walls,
+
+are considered difficult terrain
+
+to traverse and provide half cov-
+
+er. Obstructions, such as build-
+
+ings, provide full cover and can-
+
+not be traversed without flying
+
+above them. Structures can be
+
+targeted themselves for attacks
+
+having an AC of 8 and HP of 1. If
+
+a structure is destroyed it be-
+
+comes rubble and loses its effect
+
+of cover. Water and trees are
+
+also common terrain features, the
+
+former being difficult terrain
+
+to traverse and the latter be-
+
+ing considered half cover. It is
+
+suggested to populate the battle-
+
+field with the terrain features
+
+described in the layout/hazards
+
+section of the terrain type ta-
+
+ble.
+
+                                   56
+
+
+Combat
+
+Combat in Mech Fight is cycli-
+cal. Each mecha in play takes a
+turn in order of their initia-
+tive roll. The initiative roll
+is 1d20+SPD mod with the high-
+est going first with mecha tak-
+ing turns in order of descending
+initiative. Once all mecha have
+had their turn the mecha with the
+highest initiative takes another
+turn starting a new round.
+
+How it Works
+
+Determine Initiative Order
+
+All participating mecha roll ini-
+tiative checks before combat be-
+gins, and mecha will act in order
+of the initiative check results
+from the highest to lowest. This
+is the initiative order.
+
+First Combat round
+
+All mecha receive 3 action points
+(AP) at the beginning of each
+round, then mecha act accord-
+ing to initiative order. Actions
+made by mecha on their turn could
+trigger reactions from enemy me-
+cha as long as the AP are avail-
+able and conditions are correct.
+
+Continuing Combat
+
+Once all mecha in play have tak-
+en their turn, the next round of
+combat begins, with all mecha re-
+ceiving 3 AP, and mecha act once
+again in initiative order. This
+step repeats until combat ends
+with victory conditions met.
+
+                                                                57
+
+
+Initiative                                                          When the rules refer to a "full
+                                                                    round" it is usually referring to
+When a mecha enters combat, they                                    the span of time from particular
+must roll an initiative check to                                    initiative count in one round to
+determine when they can act in                                      the same count in the next round.
+each round relative to the oth-                                     Effects that last a certain
+er mecha. An initiative check is                                    amount of rounds end just before
+1d20+SPD mod of mecha in play.                                      the same initiative count that
+Initiative checks are organized                                     they began.
+in descending order, with the
+highest going first (determining
+when a round begins and ends) and
+the lowest going last (but decid-
+ing which side of the battlefield
+they would like to start on). Any
+support units used by mecha share
+their initiative order and AP un-
+less noted otherwise by a skill
+like Funnel Fury.
+
+In the case of two or more mecha
+tying on their initiative check,
+they mecha with the highest speed
+mod goes first. If there is stil-
+la tie , tied mecha roll 1d20
+with the highest natural roll
+going first. This last method is
+called a "roll off" but players
+could agree on order in case of
+repeated ties, avoiding a roll
+off altogether.
+
+Combat Round
+
+Each combat round represents
+about 6 seconds in the game
+world. Therefore, 10 rounds
+is about 1 minute of combat.
+A round allows each mecha in-
+volved in combat to act. Acting
+in a round's initiative order is
+called their turn.
+
+Each round begins with all mecha
+in play receiving 3 AP and the
+mecha with the highest initiative
+count going first with remaining
+mecha taking turns in initiative
+order. During a mecha's turn is
+the primary time mecha use AP,
+allowing them to move, attack,
+order or any other actions de-
+scribed on page 60.
+
+                                                                58
+
+
+Basics                             Called Shots
+
+Who can I attack?                  Targeting a specific part of a
+                                   mecha is called a Called Shot.
+Each mecha takes up a 3" diame-    The five parts that can be tar-
+ter base to be moveed, faced and   geted are weapons and equipment,
+maneuvered each turn by their      limbs, torso, thrusters, and any
+players. Mecha within 2" of        others. Depending on what is be-
+eachother are considered in me-    ing targeted the attack roll
+lee range. Each ranged weapon has  takes a penalty, seen in table
+an optimal range which they can    2-2 on the left. Damage receives
+hit an intended target better.     no penalty for calling shots.
+See Range and Penalties on page
+65 for more details. When attack-  Target            Penalty
+ing, any mecha can be targeted as  Weapon/Equipment  -1
+a whole, or target an individual   Limbs             -2
+part. See "Called Shots" on page   Torso             -3
+59 for more detail on targeting    Thruster          -4
+individual parts, and "Part Dam-   Other             -5
+age" on Page 13 for calculating
+damage to individual parts.        Critical Hits and Critical Fail
+
+Attack Roll                        If the natural roll (no modifi-
+                                   ers added) on an attack roll is
+Ranged Attacks                     1 it is a critical fail and is
+                                   automatically considered a miss.
+When making a ranged attack you    If the natural roll is a 20 it
+are firing a weapon at an op-      is considered a critical hit and
+ponent at a distance. To make a    automatically considered a hit,
+ranged attack roll 1d20+REF mod.   adding an additional damage die
+If the total is greater than or    and activating that weapon's
+equal to target's AC it is a hit   critical FX.
+and you roll the damage die ap-
+propriate for that weapon +REF     Armor Class (AC)
+mod.
+                                   Armor class represents how hard
+Melee Attacks                      it is for your opponents to land
+                                   a damaging blow on your mecha.
+When making a melee attack you     Your Armor Class (AC) is the min-
+are using a melee weapon to        imum an attack roll result that
+strike an opponent in hand-to-     an opponent needs to hit you and
+hand combat. To make a melee at-   deal damage. Additionally there
+tack roll 1d20+STR mod. If the     are three types of armor; ballis-
+total is greater than or equal to  tic, laminate and blast.
+target's AC it is a hit and you
+roll the damage die appropriate    Ballistic
+for that weapon +STR mod.
+
+                                         Ballistic armor protects against
+                                         kinetic damage, reducing incoming
+                                         kinetic damage by 2. Explosive
+                                         damage destroys ballistic armor
+                                         though, increasing explosive dam-
+                                         age by 2.
+                                   59
+
+
+Blast                                                               Fire
+
+Blast armor protects against ex-                                    -2 HP of 1d6 part. Detonates ex-
+plosive damage, reducing incoming                                   plosive ammo on side attack came
+explosive damage by 2. Beam dam-                                    from dealing � damage.
+age destroys blast armor though,
+increasing beam damage by 2.                                        Ice
+
+Laminate                                                            SPD check with DC 10 to use stan-
+                                                                    dard/move actions for 1d6 turns.
+Laminate armor protects against                                     Use action point for STR check DC
+beam damage, reducing incoming                                      10 to break Ice early
+beam damage by 2. Kinetic damage
+destroys laminate armor though,                                     Sonic
+increasing kinetic damage by 2.
+                                                                    Comms disabled, cannot help ally
+Damage                                                              mecha until start of next turn.
+
+If an attack against a mecha                                        Rounding damage
+lands, it takes takes damage.
+Damage reduces hit points of the                                    In the case of taking � damage
+mecha. Weapons list the kind of                                     round down.
+damage they do, and skills that
+deal damage list the damage and
+type. There are three main types
+of damage in Mech Fight:
+
+Basic:
+
+Beam Damage
+
++2 damage against blast armor, -2
+damage against laminate armor.
+
+Explosive Damage
+
++2 damage against ballistic ar-
+mor, -2 damage against blast ar-
+mor.
+
+Kinetic Damage
+
++2 damage against laminate armor,
+-2 damage against ballistic ar-
+mor.
+
+Special:
+
+Corrosive
+
+-1 HP per turn for 4 turns on 1d6
+part. INT check with a DC of 10
+to patch early.
+
+                                                                60
+
+
+Actions in Combat                      Full Action       -2
+
+                                       AP
+
+Action Types
+
+An action's type basically tells       A full action consumes all your
+you how long the action takes to       effort during your turn using
+perform within the framework of        most of your AP for the round.
+a six second combat round. There       Commonly used for charge, coup de
+are five types of actions that         grace, and full attack.
+are common in combat, each cost-
+ing Action Points (AP) to per-         Reaction          -1 AP
+form. Standard Actions, Move
+Actions, Swift Actions, Full Ac-       A reaction is a special action
+tions and Reactions.                   made usually during another me-
+                                       cha's turn. An attack of oppor-
+Standard Action    -1                  tunity is one of the most com-
+                                       mon reactions, and is one of the
+AP                                     only reactions that can be made
+                                       with no specific skills. Reactive
+Performing a standard action is        skills have their triggers de-
+generally the main component of        scribed in detail. If you choose
+your turn. Most commonly used to       to ready an action to react to
+attack, shove, grapple, covering       something your opponent does you
+or harrying fire, and using ac-        must declare it on your turn.
+tive skills.
+
+Move Action        -1                  Standard Actions  -1
+
+AP                                     AP
+
+Performing a move action allows        Activate Item
+you to take tactical actions that      Active Skills
+are secondary to your standard
+action but still key to your suc-               Some skills are labeled (AC-
+cess. The most common move ac-         TIVE) and can be used on your
+tion is moving up to your maximum      turn as a standard action. Most
+movement, but you can also draw/       ACTIVE skills are attacks with
+sheathe a weapon, or reload with       special properties, but not all
+a move action.                         of them. Active skills (unless
+                                       stated otherwise) cannot be used
+Swift Action       -0 AP               as a swift action, and skills
+                                       provoke attacks of opportunity.
+Performing a swift action con-         Attack
+sumes a very small amount of
+time and is rarely used. Common                 Melee Attack
+swift actions are dropping prone,                        With a melee weapon you
+changing weapon grips, or using
+Patch Up.                              can strike any opponent within 2"
+                                       of your mecha's front arc. You
+                                       add your STR modifier to your me-
+                                       lee attack and damage rolls.
+
+                                   61
+
+
+Ranged Attack                               Critical Hits
+                  With a ranged weapon                        When you roll a natu-
+
+you can shoot or otherwise at-              ral 20 (the d20 comes up 20 with
+tack a target that is within the            no modifiers added) you hit re-
+weapon's maximum range. Add your            gardless of target AC. A critical
+REF modifier to ranged attack and           hit means you add an additional
+damage rolls.                               die for damage and inflict the
+                                            wapon's critical effect (listed
+         Throwing a Weapon                  with the statistics on page 45 of
+                  With a thrown weap-       the Build Guide).
+
+on you can make a special ranged            Combat Maneuvers
+attack against a target within                       Shove
+your mecha's line of sight. You                               To shove an enemy me-
+add your STR modifier to ranged
+attacks with a thrown weapon.               cha, roll a STR check vs. enemy
+Damage for melee weapons is � of            STR or SPD check (their choice).
+it's normal damage while thrown             Upon success you move the target
+ranged weapons deal � 1d6 for one           4" in the direction your mecha is
+handed ranged weapons and � 1d8             facing. No damage is dealt.
+for two handed ranged weapons.
+A missed thrown weapon lands at             Grapple
+the base of the target mecha and                              To grapple an enemy
+can be picked up by any mecha in
+play.                                       mecha roll a STR check vs. enemy
+                                            STR or SPD check (their choice).
+         Range and Penalties                Upon success you hold the target
+                  A weapon's optimal        in place. You must have one hand
+                                            free to perform a grapple. When
+range is listed along with it's             grappled, a mecha's movement be-
+other statistics on page 45 of              comes 0, and receive a penalty of
+the Building Guide. Melee weap-             -2 to AC and attack rolls. The
+ons are 2", while ranged weapons            grapple ends at the beginning of
+vary. If you make an attack with            your next turn, if you move away
+a ranged weapon with the tar-               from the target, or if target
+get outside of it's listed range,           succeeds a SPD or STR check(their
+for every 2" outside of range the           choice) vs. your STR check. The
+target is the attack roll gets              check to excape from grapple is
+-2. For example, if your mecha              considered a combat maneuver.
+wishes to fire a handgun (with a
+range of 6") at a target 10" away           Covering Fire
+the roll receives -4.                                         Use your standard ac-
+
+                                            tion to make a ranged attack that
+                                            provides covering fire for an
+                                            ally. Make a ranged attack roll
+                                            vs. AC 15. On hit deal no damage
+                                            but add +2 to ally AC for next
+                                            incoming attack from mecha in
+                                            line of sight.
+
+                                        62
+
+
+Fight Defensively                         Reload
+                  You can fight defen-             Unless stated otherwise,
+
+sively when attacking, as a part          reloading is a move action that
+of your standard attack. Until            includes grabbing available ammo.
+your next turn your attacks have          Some weapons require differ-
+-2 but your AC gains +2.                  ent actions to reload, listed in
+                                          their weapon description.
+
+         Harrying Fire                    Stand Up
+                  You can use your stan-           This move action allows you
+
+dard action to make a ranged at-          to get up from a prone position.
+tack that distracts a foe in your
+line of sight. Make a ranged at-          Swift Actions  -0 AP
+tack against AC 15. On hit, deal
+no damage but the next ally to            Drop Prone
+attack target gains +2 to attack                   Dropping into a prone po-
+roll until the start of your next
+turn.                                     sition in your space is a swift
+                                          action
+
+Move Actions  -1 AP
+
+Crawl                                     Patch Up
+         You can crawl 2" as a move                Once per match restore 1d4
+
+action. Crawling mecha are con-           HP to entire mecha or individual
+sidered prone.                            part.
+
+                                          Full Actions   -2 AP
+
+Draw/Sheathe weapon                       Charge
+         Drawing a weapon so you can               Charging is a full action
+
+use it in combat or putting away          that allows you to move up to
+a weapon so you have a free hand.         double your maximum movement and
+This action includes activating           make a melee attack at the end of
+a weapon. This also applies to            the movement. Charging requires
+equipment such as shields.                you to move at least 4", your
+                                          movement must be in a straight
+Guarded Step                              line that does not include any
+         You can carefully step 2"        obstacles or obstructions between
+                                          you and the target. The attack at
+as a move action. This does not           the end of the charge has advan-
+trigger attacks of opportunity            tage.
+even if in melee range already.
+
+Move Up to your Movement                  Coup de Grace
+         The simplest move action is               As a full action, you can
+
+moving up to your M or fM. Move-          deliver a special attack called a
+ment does not have to be in a             coup de grace to an adjacent dis-
+straight line, but the distance           abled mecha. You automatically
+moved cannot exceed your mecha's          hit and score a critical hit.
+M or fM. M refers to horizontal
+movement, while fM refers to ver-               Fight Defensively
+tical movement. See page 65 for                          You can fight defensively
+more details on M & fM.
+                                                when attacking, as a part of your
+                                                standard attack. Until your next
+                                                turn your attacks have -2 but
+                                                your AC gains +2.
+
+                                          63
+
+
+Full Attack
+         You can spend a full action
+
+to make two attacks, each with a
+-2 and advantage. These attacks
+can be made with the same or dif-
+ferent weapons.
+
+Dash
+         You can dash as a full ac-
+
+tion. When you dash you can move
+up to double your movement. You
+do not have to dash in a straight
+line, but you cannot traverse
+difficult terrain while dashing.
+
+Reactions        -1 AP
+
+Attacks of Opportunity
+         An attack of opportuni-
+
+ty is a special attack you can
+make against a target within me-
+lee range, even if it is not your
+turn. You can use your reaction
+to make an attack of opportunity
+against an opponent in four cas-
+es:
+1. When an opponent within melee
+range moves out of melee range
+2. When an opponent within me-
+lee range makes a ranged attack,
+you can use your reaction to make
+a melee attack against the oppo-
+nent.
+3. When the opponent within melee
+range uses an an active skill.
+4. When an opponent in your front
+arc moves to your back arc while
+inside melee range.
+Attacks of opportunity are always
+resolved before the action that
+they are reacting to.
+
+Reactive Skills
+
+         Some skills are labeled (RE-
+ACTIVE) and can be used a re-
+actions during your opponent's
+turn. Reactive skills (unless
+stated otherwise) cannot be used
+as a swift action, and skills
+provoke attacks of opportunity.
+
+                                       64
+
+
+Injured, Disabled or                                                equipment held by destroyed parts
+Destroyed                                                           take 1d4 explosive damage as well
+                                                                    as dropping to the ground. If the
+Taking damage                                                       head of the mecha is destroyed
+                                                                    the mecha is considered blinded.
+The most common way that your me-
+cha gets hurt is to take damage                                     Patch Up
+and lose health points.
+                                                                    When a mecha's HP is getting low
+Hit Points                                                          it has the ability to "patch"
+         Hit points measure your me-                                itself up. Once per match, every
+                                                                    mecha can use patch up as a swift
+cha's ability to take damage and                                    action to restore 1d4 HP to the
+keep going.                                                         entire mecha or part of it.
+
+Effects of Hit Point damage
+         Damage doesn't affect you
+
+until a part or your mecha's HP
+reaches 1 or 0. At 1 HP the part
+or mecha is considered disabled
+and cannot take any actions other
+than some form of hit point re-
+covery. At 0 HP the part or mecha
+is destroyed and can no longer
+participate in the match.
+
+Disabled
+
+When a mecha or part of a mecha
+reach 1 HP it is considered dis-
+abled. When a mecha is disabled
+the only action it can take is
+"Patch Up". If a part is dis-
+abled, equipment held or mounted
+on that part cannot be used, and
+any effects caused by equipment
+(such as shields) are no lon-
+ger factored if the pat they are
+equipped on is disabled. If the
+head of the mecha is disabled it
+is blinded, and if the torso is
+disabled the whole mecha is.
+
+Destroyed
+
+When a mecha or part of a me-
+cha reach 0 HP it is considered
+destroyed. When a mecha is de-
+stroyed in a 1v1 match the match
+is over. If a part is destroyed
+it blows up dealing 1d4 explosive
+damage to adjacent parts and me-
+cha. If the torso is destroyed
+the whole mecha is destroyed. Any
+
+                                                                65
+
+
+Combat Modifiers                    Prone
+
+Cover                                     If you are lying on the ground
+                                          you are prone. While prone, me-
+Terrain features throughout the           lee attack rolls get -4, but your
+battlefield can affect how dif-           AC against ranged attacks is +4
+ficult it is for enemies to hit           while your AC for incoming melee
+you. To determine whether some-           attacks is -4.
+thing provides cover, draw a line
+from the front of the attack-             Support Units
+er's front point to the target
+of the attack. If the line passes         Support Units are an important
+through any terrain features la-          part of combat. Support units
+beled FC (full cover) or HC (half         share initiative order and AP
+cover) the target has cover.              with their primary mecha. Certain
+                                          abilities grant support units
+Cover and Attacks of Opportunity          additional AP, but unless stated
+                                          otherwise it costs the main me-
+If you have cover relative to an          cha's AP for a support unit to
+enemy it can't make attacks of            act. Support Units can use skills
+opportunity against you.                  their main mecha has as long as
+                                          there is enough AP to do so.
+Half Cover
+                                         Movement and Flying Movement
+         If the terrain feature is
+labeled HC at the beginning of            It is incredibly important to
+the match it provides Half Cover.         know where all mecha are on the
+Half cover gives mecha +2 to AC           battlefield, as well as your me-
+as long as the cover is between           cha's relationship with them and
+the target and attacker. Obsta-           the terrain features.
+cles should provide half cover.
+                                          Facing
+Full Cover                                         Each mecha stands on a base
+
+         If the terrain feature is        with three raised ticks that
+labled FC at the beginning of             should line up with the shoul-
+the match it provides Full Cov-           ders and the direction the mecha
+er. Full Cover makes the covered          is facing. The 180� the shoulders
+mecha untargetable from attacks,          face is considered the front arc,
+as long as the feature is between         while the 180� opposite is the
+the target and attacker. Obstruc-         back arc. Facing and orientation
+tions should provide full cover.          are important for line of sight,
+                                          origin of attack, cover, flanking
+Flanking                                  and movement.
+
+If a mecha is being attacked from         Movement
+it's back arc it is considered                     Your movement is how far
+flanked. Attacks made on flanked
+mecha have advantage.                     your mecha can move in a sin-
+                                          gle move action. All mecha have
+                                          a base movement of 10", but this
+                                          can be changed by the tier of
+                                          armor equipped, equipment or
+                                          skills. You can also dash up to
+                                          double your movement as a full
+
+                                    66
+
+
+action.                                  Elevation
+
+Moving through Occupied Space            Mecha of higher elevation gain
+                                         advantage on mecha tiers below
+         Without the skill Phasing       them, while ranged attacks on me-
+you cannot move through the space        cha in flight have disadvantage.
+that another mecha occupies, ally        Mecha that are airborne cannot
+or enemy.                                utilize cover, and melee attacks
+                                         on airborne mecha from one tier
+Terrain and Obstacles                    below have advantage. Elevation
+                                         of terrain features is noted on
+There are all kinds of terrain           the features themselves, while
+features available, from castle          any mecha in flight have the ap-
+walls to buildings and even rub-         propriate booster underneath
+ble. All terrain features affect         their base.
+how your mecha moves throughout
+the battlefield.
+
+Difficult Terrain
+
+         Difficult Terrain, such as
+rubble, hampers movement. To tra-
+verse difficult terrain the move-
+ment costs double the distance
+traversed. For example, a mecha
+to traverse 3" of difficult ter-
+rain costs 6" of movement. You
+can't dash or charge through
+difficult terrain. If you occu-
+py space that includes difficult
+and normal terrain your move-
+ment costs as much as the amount
+of difficult terrain you occupy.
+Mecha in flight are not effected
+by difficult terrain as long as
+their elevation is above the dif-
+ficult terrain.
+
+Flying
+
+Your flying movement is how far
+vertically your mecha can move
+during a single move action.
+Without the assistance of addi-
+tional thrusters each mecha has a
+flying movement (fM) of 1, mean-
+ing it can travel one tier of el-
+evation per move action.
+
+any mecha in flight have the ap-
+propriate booster underneath
+their base.
+
+                                     67
+
+
+Conditions                                                          Prone
+
+Beam Burn                                                           While prone, melee attack rolls
+                                                                    get -4 AC but your AC against
++2 to damage roll. Does not apply                                   ranged attacks is +4 while your
+if target has laminate armor.                                       AC for incoming melee attacks is
+                                                                    -4.
+Blinded
+                                                                    Staggered
+Attacks made while blinded have
+disadvantage.                                                       Until the attacker's next turn
+                                                                    target has -1 AP.
+Destroyed
+
+Mecha HP has reached 0. Deal 1d4
+explosive damage to adjacent me-
+cha.
+
+Disabled
+
+Mecha HP has reached 1. Part can-
+not use any equipment held or
+mounted on it. If the torso is
+disabled the entire mecha is dis-
+abled. Disabled mecha cannot make
+any actions other than one that
+restores HP.
+
+Grappled
+
+Mecha that are grappled have a
+movement of 0, and receive a
+penalty of -2 to AC and attack
+rolls. Grappling end at the be-
+ginning of grappler's next turn.
+
+Knockback 1
+
+Pushed back 2" in direction at-
+tacker is facing. Facing is not
+adjusted.
+
+Knockback 2
+
+Pushed back 4" in direction at-
+tacker is facing. Facing not ad-
+justed.
+
+Open Wound
+
+Target with open wound has dis-
+advantage on attacks and checks
+until HP is restored
+
+                                                                68
+
+
+INSPIRATIONAL MEDIA                           Knights of Sidonia
+                                              Armored Trooper Votoms
+Anime-                                        Genesis of Aquarion
+From Gundam:                                  Aquarion Evol
+                                              Voltron
+         Mobile Suit Gundam
+         Zeta Gundam                          Comics/Manga
+         ZZ Gundam
+         Char's Counterattack                 Dresden Codak
+         Gundam UC (Unicorn)                  Gundam Thunderbolt
+         Gundam: The Origin                   Gundam: The Origin
+         MS IGLOO                             Five Star Stories
+         08th MS Team
+         0080: War in the Pocket              Video Games
+         Mobile Suit Gundam 0083: Star-
+dust Memory                                   MechWarrior/Battletech
+         Gundam F91                           Heavy Gear
+         Victory Gundam                       Armored Core
+         Mobile Fighter G-Savior              Zone of the Enders
+         G Gundam                             Steel Battalion
+         Gundam Wing                          Titanfall
+         Gundam Wing: Endless Waltz           Titanfall 2
+         Turn A Gundam
+         Gundam SEED                          Films
+         Gundam SEED Destiny
+         Gundam X                             Pacific Rim
+         Reconguista in G                     Pacific Rim 2
+         Gundam 00                            District 9
+         Gundam AGE                           Robot Jox
+         Gundam Build Fighters                Robot Wars
+         Gundam Build Fighters Try            Starship Troopers
+         Mobile Suit Gundam: Iron Blood-      Godzilla vs Mechagodzilla
+ed Orphans                                    Godzilla vs Mechagodzilla 2
+         Gundam Build Divers                  Godzila X Mechagodzilla
+         Narrative Gundam
+Eureka Seven                                  Books
+Tengen Toppa Gurren Lagann
+ZOIDS                                         United States of Japan
+Super Dimensional Fortress: Macross           Mobile Suit Gundam
+Macross Delta                                 Starship Troopers
+Neon Genesis Evangelion
+Voltron                                       Television
+Big O
+Aldnoah Zero                                  Megas XLR                  Robot
+Gargantia of the Verduous Planet              Sym-Biotic Titan
+Mazinger Z                                    Transformers Franchise
+Full Metal Panic!                             Big Guy and Rusty the Boy
+Code Geass: Lelouch of the Rebellion          Super Sentai franchise
+Darling in the Franxx                         Power Rangers Franchise
+Valvrave the Liberator                        Legend of Korra
+Vision of Escaflowne
+RahXephon
+Patlabor
+Bubblegum Crisis
+Tetsujin 28-Go
+Getter Robo
+Aim for the Top! Gunbuster
+King of the Braves Gaogaigar
+Aim for the Top 2! Diebuster
+
+                                          69
+
+
+70
+
+
+71
+
+
+72
+
+
+73
+
+
+74

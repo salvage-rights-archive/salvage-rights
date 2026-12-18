@@ -1,0 +1,410 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Mekton/Mekton%20Instant%20Vehicle%20Plug-In.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_mekton_instant_vehicle_plug_in_pdf_20261218.pdf
+TITLE: Mekton Instant Vehicle Plug-In.pdf
+
+Instant Mekton Vehicle Plug-In
+
+Introduction                                                           A Fuzion Plug-In
+
+The Mekton Plug-In for Fuzion is widely regarded as                    by Christian Conkle
+hastily presented. I have designed an alternative that,
+although simple, is perfectly aligned with existing Mekton            (conkle@europa.com, http://www.europa.com/~conkle)
+Zeta material. This plug-in will design simple Roadstriker-
+scale Vehicles and is not intended to approach it's parent,       current number in half. In every other respect, I have tried
+Mekton Zeta Plus, in complexity or detail.                        to provide both Mekton Zeta and Fuzion statistics for
+                                                                  comparison.
+There has been much debate over how mecha should be
+purchased due to a misprint in the original plug-in. To           Also note that the vehicle's weight is based on pure
+avoid confusion, I have not used terms such as Power              Mekton Zeta Plus scaling notes. If you feel the result is
+Points or Option Points and have instead decided to stick         too low, simply multiply the weight by 10 but retain all the
+with Mekton Zeta's Construction Points. All mecha costs           game statistics. The actual weight is for role-playing
+listed here are in Construction Points. How much a                purposes only and is not based on any realistic vehicle
+Construction Point is worth in Fuzion depends on your             weight.
+campaign. They could be worth 1 PP, 1 OP, or something
+else entirely.                                                    Disclaimers
+
+This system is consistent and compatible with Mekton              AT Votoms, Bubblegum Crisis:The RPG, Mekton Zeta
+Zeta, Mekton Zeta Plus, AT Votoms and Bubblegum                   and Mekton Zeta Plus are trademarks of R. Talsorian
+Crisis. It is not compatible with the Superpowers Plug-In         Games, Inc. Fuzion is a trademark of Hero Games and
+or even the original Mekton Plug-In from                          R. Talsorian Games, Inc. Fuzion is a copyright 1998 by
+Champions:TNM.                                                    Hero Games and R. Talsorian Games, Inc. All trademarks
+                                                                  and copyrights used without expressed
+Please also note that SDP is given in terms of Fuzion             permission.
+SDP. To determine Mekton Zeta SDP, simply divide the
+                                                                  This document is by no means a challenge to any
+Step One: Choose a Frame                                          copyright, trademark, or authorship.
+
+The first step in designing a Vehicle is to choose what           I have the utmost respect for the creators of the original
+class the vehicle is. A Larger class does not necessarily         Mekton Zeta Plug-in for Fuzion and only wish to improve
+imply larger size, only damage capacity. Many small               upon their outstanding work.
+vehicles are capable of withstanding great punishment
+while large ones can be relatively fragile. The SDP of the        Once a vehicle frame and body have been chosen armor
+wheels are divided among the total number of wheels               can be added. Armor is optional but adds Killing Defense
+desired. The default number is 4, but 6, 8, or even 10            to the vehicle's body. Armor can only be purchased up to
+wheels are possible.                                              the class of the vehicle. Therefore, a Medium Striker
+                                                                  vehicle can only have Medium Striker armor or less.
+                                                                  Armor adds weight to the vehicle but takes no spaces.
+                                                                  Armor protects only the Body SDP, wheels may not be
+                                                                  armored.
+
+Vehicles                                                                   Automobile Armor
+
+Vehicle Class   Body SDP Wheels SDP each CP Weight           Spaces MA MV  Armor Class     KD          Weight CP
+
+Superlignt      20         10          2.5   1   150kg       .4   12  -3   Superlignt      10          50kg                     .3
+
+Lightweight     40         20          5     2   300kg       .8   12  -4   Lightweight     20          100 kg .6
+
+Striker         60 (1.2K)  30          7.5   3   450kg       1.2  11  -6   Striker         30          150 kg .9
+
+Medium Striker  80 (1.6K)  40          10    4   600 kg      1.6  10  -7   Medium Striker  40          200 kg 1.2
+
+Heavy Striker   100 (2 K)  50 (1K)     12.5 5    750 kg      2.0  9   -9   Heavy Striker   50 (1K)     250 kg 1.5
+
+Mediumweight    120 (2.2K) 60 (1.2K)   15    6   900 kg      2.4  9   -10  Mediumweight    60 (1.2K)   300 kg 1.8
+
+Light Heavy     140 (2.8K) 70 (1.4K)   17.5 7    1050 kg 2.8      9   -11  Light Heavy     70 (1.4K)   350 kg 2.1
+
+Medium Heavy    160 (3.2K) 80 (1.6K)   20    8   1200 kg 3.2      9   -11  Medium Heavy    80 (1.6K)   400 kg 2.4
+
+Armored Heavy   180 (3.8K) 90 (1.8K)   22.5 9    1350 kg 3.6      9   -11  Armored Heavy 90 (1.8K)     450 kg 2.7
+
+Superheavy      200 (4 K)  100 (2K)    25    10  1500 kg     4.0  9   -11  Superheavy      100 (2K)    500 kg 3.0
+
+Megaheavy       220 (4.2K) 110 (2.2K)  27.5  11  1650 kg     4.4  9   -11  Megaheavy       110 (2.2K)  550kg                    3.3
+
+
+                                                                           Instant Mekton Vehicle Plug-In
+
+Step Two: Choose Subassemblies                                             in the chart above. If the Subassembly you want doesn't
+                                                                           fit, the number of spaces it requires can be reduced for
+Each Subassembly must be placed within a servo (head,                      0.05 CP per 0.1 Space added to the cost of the
+arms, torso, etc.). Each Subassembly requires a certain                    Subassembly.
+amount of Space from the Body. The Body can only
+mount as many spaces worth of Subassemblies as listed
+
+Subassembly                     Cost                        Weight  Space  Notes
+                                                                           Required for Automobiles
+Driver's Seat                   0.45 CP                     0.0kg   .1
+Passenger                       1.45 CP per person          0.0kg   .1     100kg of storage
+Storage                         0.4 CP per 100kg            0.0kg   .1
+Security system                 0.1 CP                      0.0kg   0      Slick behind vehicle for 10m, other drivers must make control roll
+Sensors (optional)              1.25 CP                     10kg    0.1    Bogg behind vehicle for 10m, other vehicles -4 MA
+Music System                    0.1 CP                      0.0kg   0      Fire retardant foam for 40m
+Headlights                      0.1 CP                      0.0kg   0      -1 to opponent's awareness rolls to detect vehicle
+Slick Spray                     1.1 CP                      0.0kg   .1     In case of driver hit!
+Bogg Spray                      1.1 CP                      0.0kg   .1     Fires two weapons simultaneously.
+Damage Control Package          0.4 CP                      0.0kg   .1
+Silent Running                  0.3 CP per level            0.0kg   0
+Ejection Seat                   0.3 CP                      0.0t    0
+Weapon Linkage                  0.3 CP each                 0.0t    0
+
+Force Fields                                                                                    KD           Weight      CP Spaces
+
+Force Fields will absorb all damage below it's KD before it                Superlignt           50 (1K)      250kg       5         5
+reaches the vehicle's armor. However, if struck by more                    Lightweight          60 (1.2K)    300 kg
+damage than it's KD, the force field will shut down for 2                  Striker              70 (1.4K)    350 kg      6         6
+turns while it recharges. If the Force Field you want                      Medium Striker       80 (1.6K)    400 kg
+doesn't fit, the number of spaces it requires can be                       Heavy Striker        90 (1.8K)    450 kg      7         7
+reduced for 0.05 CP per 0.1 Space added to the cost of                     Mediumweight         100 (2K)     500 kg
+the Subassembly.                                                           Light Heavy          110 (2.2K)   550 kg      8         8
+                                                                           Medium Heavy         120 (2.4K)   600 kg
+                                                                           Armored Heavy        130 (2.6K)   650 kg      9         9
+                                                                           Superheavy           140 (2.8K)   700 kg
+                                                                           Megaheavy            150 (3K)     750kg       10        10
+
+                                                                                                                         11        11
+
+                                                                                                                         12        12
+
+                                                                                                                         13        13
+
+                                                                                                                         14        14
+
+                                                                                                                         15        15
+
+Sample Vehicle Bodies
+
+Minicar, 2-seat                                                            Van/RV, 6-seat
+
+Class          Body Wheels Spaces                   Weight  Cost           Class  Body Wheels                Spaces Weight            Cost
+                                                    300kg   2 CP                                                                      2 CP
+Lightweight 40          5 each           0.8                               Striker 60           7.5 each 1.2             300kg
+
+Subassemblies                                                              Subassemblies
+
+Driver's Seat (0.45 CP, 0kg, 0.1 spaces)                                   Driver's Seat (0.45CP, 0kg, 0.1 spaces)
+
+1 Passenger Seat(1.45 CP, 0kg, 0.1 spaces)                                 5 Passenger Seats (1.45 CP each, 0kg, 0.1 spaces each)
+
+200kg Trunk (1.4 CP, 0.4 spaces)                                           500kg trunk (2.15 CP, .2 spaces)
+
+Headlights (0.1 CP)                                                        Headlights (0.1 CP)
+
+total weight = 300kg (660 lbs)                                             Music System (0.1 CP)
+
+total CP cost = 5.4 CP free spaces = 0.2                                   total weight = 300kg (660lbs)
+
+MV= -4 MA= 12 MOVE= 60                                                     total CP cost = 12.05 CP free spaces = 0.4
+
+                                                                           MV=-4 MA= 12 MOVE= 60
+
+Sedan, 4-seat                                                              Truck, 2-seat
+
+Class  Body Wheels                Spaces Weight             Cost
+                                                            3 CP
+Striker 60           7.5 each 1.2             450kg                        Class           Body Wheels Spaces               Weight     Cost
+                                                                                                                            300kg      2 CP
+Subassemblies                                                              Med.Striker 80         10 each 1.6
+
+Driver's Seat (0.45CP, 0kg, 0.1 spaces)                                    Subassemblies
+
+3 Passenger Seats (1.45 CP each, 0kg, 0.1 spaces each)                     Driver's Seat (0.45CP, 0kg, 0.1 spaces)
+
+200kg trunk (1.4 CP, 0.4 spaces)                                           1 Passenger Seats (1.45 CP, 0kg, 0.1 spaces)
+
+Headlights (0.1 CP)                                                        2000kg bed (6.1 CP, 0.4 spaces)
+
+Music System (0.1 CP)                                                      Headlights (0.1 CP)
+
+total weight = 450kg (990lbs)                                              Music System (0.1 CP)
+
+total CP cost = 9.4 CP free spaces = 0.4                                   total weight = 450kg (990lbs)
+
+MV=-6 MA= 11 MOVE= 55                                                      total CP cost = 11.9 CP free spaces = 1.0
+
+                                                                           MV=-6 MA= 11 MOVE= 55
+
+Sportscar 2-seat
+
+Class  Body Wheels                Spaces      Weight        Cost
+                                              450kg         3 CP
+Striker 60           7.5 each 1.2
+
+Subassemblies
+
+Driver's Seat (0.45 CP, 0kg, 0.1 spaces)
+
+1 Passenger Seat(1.45 CP, 0kg, 0.1 spaces)
+
+100kg Trunk (1.1 CP, 0.1 spaces)
+
+Headlights (0.1 CP)
+
+Music System (0.1 CP)
+
+total weight = 450kg (990 lbs)
+
+total CP cost = 4.1 CP free spaces = 0.9
+
+MV=-6 MA= 11 MOVE= 55
+
+
+                                                                                Instant Mekton Vehicle Plug-In
+
+Step Three: Choose Weapons
+
+Each Weapon must be placed on the Body of the vehicle.                          requires can be reduced for 0.05 CP per 0.1 Space
+Each weapon requires a certain amount of Space from                             added to the cost of the weapon.
+the Body. The Body can only mount as many spaces
+worth of weapons as listed in the chart above. If the                           Weapon damage is expressed in both Mekton Zeta Hits
+weapon you want doesn't fit, the number of spaces it                            and Fuzion DC.
+
+Beam Weapons Range WA Damage DC                                BV Shots Weight Spaces CP Cost
+
+Minilaser        3         +0                15      9DC       -      inf.      200kg       .3            1.3
+
+Light Laser      5         +1                30      17DC -           inf.      300kg       1             2.9
+
+Medium Laser     6         +1                40      23DC -           inf.      400kg       1.5           3.7
+
+Heavy Laser      6         +1                50      29DC -           inf.      500kg       2.1           4.5
+
+Megalaser        8         +2                75      43DC -           *         800kg       2.7           11.1
+
+*This weapons may be fired once every other turn
+
+Projectile Weapons Range WA Damage DC                                 BV Shots         Weight Spaces CP Cost
+
+Slug Gun            4          +0                35        20DC -           10         0.4           1.2        2.0
+
+Heavy Gun           4          +0                45        26DC -           10         0.5           1.8        2.4
+
+Howitzer            5          +1                60        34DC -           10         0.6           3.0        5.1
+
+Machinegun          3          -1                25        14DC 6           10 bursts 0.3            1.5        4.4
+
+Autocannon          4          -1                40        23DC 4           10 bursts 0.4            2.4        4.6
+
+Reloads cost 10% of the weapon's cost for a 10 shot magazine.
+
+Missiles      Range WA Damage                        DC        Shots  Weight    Spaces         CP Cost
+
+Micromissiles 4        -1          20                11DC      15     200kg     1.2            1.7
+                                                     23DC      6      200kg     1              1.3
+Minimissiles  5        +0          40                45DC      1      100kg     0.45           0.6
+
+Armor Missile 7        +1          80
+
+Missiles can be fired singly or as a salvo.
+
+Step Four: Booster Packs                                                        Booster Packs
+
+Booster Packs provide a pool of MA or MOVE points that                          MA Pool Move              Cost       SDP  Weight   B-Mod
+can be spent in times where extreme speeds are required.
+Mad Max using his nitro-booster or the Knight Saber's                           10              50        .3         10   50 kg    0.05
+Highway Star are good examples of Booster Packs.                                                          .6         20   100 kg   0.1
+Booster Packs are added externally to the car and thus do                       20              100       .9         30   150 kg   0.15
+not increase it's weight for purposes of determining MA,                                                  1.2        40   200 kg   0.2
+MOVE, or MV. They do, however, incur a Balance                                  30              150       1.5        50   250 kg   0.25
+Modifier, which is subtracted from the MA, MOVE, and                                                      2.1        70   350 kg   0.35
+MV of the final car. Balance Modifiers are cumulative, so                       40              200       3.0        100  500 kg   0.5
+multiple Boosterpacks will accumulate a total Balance                                                     3.6        120  600 kg   0.6
+Modifier which is applied to the entire vehicle. Booster                        50              250       4.5        150  750 kg   0.75
+packs add weight only for purposes of determining                                                         6.0        200  1000 kg  1.0
+knockback and ramming damage. Booster Packs may be                              70              350
+jettisoned at any time, thereby eliminating the associated
+Balance Modifier.                                                               100             500
+
+Normally, Booster Packs may only add up to 5 MA(25                              200             1000
+MOVE) per turn. This value can be changed, however, by
+modifying the Max Boost by the table below.                                     500             2500
+
+Step Five: Figure Total Weight                                                  1000            5000
+
+Add together all of the weights of your mecha to                                Max Boost
+determine a Total Weight. This weight will be used to
+figure its Ground MOVE and Maneuver Value.                                      MA              Move      B-Mod and Cost
+
+                                                                                +1/5            +5        x0.6
+                                                                                                          x0.7
+                                                                                +2/10           +10       x0.8
+                                                                                                          x0.9
+                                                                                +3/15           +15       x1.0
+                                                                                                          x1.1
+                                                                                +4/20           +20       x1.3
+                                                                                                          x1.6
+                                                                                +5/25           +25       x2.0
+                                                                                                          x2.2
+                                                                                +6/30           +30       x2.5
+
+                                                                                +8/40           +40
+
+                                                                                +10/50          +50
+
+                                                                                +20/100         +100
+
+                                                                                +50/250         +250
+
+                                                                                +100/500 +500
+
+                                                                                If the vehicle is too heavy, it's weight can be reduced at a
+                                                                                cost of 1CP per 166kg or 0.06CP per 10kg. This cost is
+                                                                                added at the end of the construction process, AFTER
+                                                                                multiplier systems are purchased.
+
+
+Instant Mekton Vehicle Plug-In
+
+
+                                                                                        Instant Mekton Vehicle Plug-In
+
+Step Six: Figure Base CP Cost                                                           Do NOT add any CP costs for reducing weight (see Step
+                                                                                        Five), they are added after multiplier systems are
+Add together all of the CP costs of all of its components                               purchased.
+so far: Frame, Subassemblies, Weapons, and Propulsion.
+This is the mecha's Base CP cost or Sub-Total. This cost
+will be used to determine the cost of its Multiplier
+Systems.
+
+Step Seven: Purchase Multiplier Systems (if any)
+
+Multiplier Systems affect the entire mecha and, with the                                Base CP Cost of the mecha. To determine the cost of a
+exception of Maneuver Verniers, do not require spaces in                                Multiplier System, multiply the Base CP cost of the mecha
+a servo to place. As such, Multiplier Systems do not have                               by the system's Multiplier cost.
+a set cost. Instead, their cost varies depending on the
+
+Multiplier System                 Cost Multiplier                    Effect
+
+Manual Control (required)         -x0.05
+
+Synchro Systems                   x0.5                               for +2 to Pilot's REF & DEX, +1 to all WA's .
+
+Automation Systems                x0.1 for each level                of INT, REF, DEX +5 skills at +5 each.
+
+Undercharged                      -x0.15                             -1MV, -1MA, -5 MOVE
+
+Overcharged                       x0.15                              +1MV, +1MA, +5 MOVE
+
+Supercharged                      x0.3                               +2MV, +2MA, +10 MOVE
+
+Arctic Protection                 x0.05
+
+Desert Protection                 x0.05
+
+Underwater Protection             x0.05
+
+Turbo-charger*                    x0.75                              see below
+
+                                  x1.25                              see below
+
+                                  x2.0                               see below
+
+Maneuverability                   x0.1 per +1MV                      up to max of 0. Each +1 requires 5 spaces.
+
+Stealth or Cloaking Field         x0.3                               Heroic task to target. Cannot attack while on.
+
+Style                             x0.01                              for each +1 bonus to Pilot's PRE, to a max of +3 .
+
+Holo-projector                    x0.05 per image
+
+* While the Turbocharger is in effect, the following bonuses apply:
+
+             �     All beam weapons increase they damage and range by 50%
+
+             �     The vehicle gains +1 MV
+
+             �     Force Fields increase their damage capacity by 50%
+
+             �     +1 Action
+
+             �     MA is doubled
+
+In addition, once the Turbocharger has run it's course, the following penalties apply:
+
+             �     All beam weapons decrease their damage and range by 50%
+
+             �     The vehicle suffers -1 MV
+
+             �     Force Fields lose 50% of their damage capacity
+
+             �     -1 Action
+
+             �     MA is halved
+
+Step Eight: Figure Characteristics                                                      Vehicle Statistics
+(Ground Move and Maneuver
+Value)                                                                                  Weight               MA* MOVE MPH     KPH  MV
+                                                                                        100-190kg                             374  -2 to REF
+Add up the weight of all the parts of your vehicle to                                   200-290kg            13      65  233  302  -3 to REF
+determine it's total weight. Then check below to determine                              300-390kg                             302  -4 to REF
+its MOVE and its Maneuver Value (i.e., how                                              400-490kg            12      60  188  236  -5 to REF
+maneuverable it is-MV reduces your REF, and thus your                                   500-590kg                             236  -6 to REF
+piloting/driving skills).                                                               600-690kg            12      60  188  180  -7 to REF
+                                                                                        700-790kg                             180  -8 to REF
+Example: Our 7650kg Mach 9 has a MOVE of 50 and an                                      800-890kg            11      55  147  162  -9 to REF
+MV of -8.                                                                               900-990kg                             162  -10 to REF
+                                                                                        1000kg +             11      55  147  144  -11 to REF
+Step Nine: Figure Total CP Cost
+                                                                                                             10      50  112
+Add together all of the CP costs including Frame cost,
+Subassembly cost, Weapon cost, Multiplier costs, and                                                         10      50  112
+Weight Reduction costs. The final result is the Total CP
+cost of the mecha.                                                                                           9       45  100
+
+                                                                                                             9       45  100
+
+                                                                                                             8       40  89
+
+                                                                                        *Mekton Zeta Movement Allowance

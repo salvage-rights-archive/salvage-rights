@@ -1,0 +1,258 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Dream%20Pod%209/Heavy%20Gear/9310%20-%20Badlands%20Rally/Datacards.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_9310_badlands_rally_datacards_pdf_20261218.pdf
+TITLE: Datacards.pdf
+
+Rally PITBULL                                                     Rally Ferret
+
+                        STAT                RATING                                       STAT                   RATING
+
+                        Cruising Speed          8                                        Cruising Speed             6
+                        Top Speed               15                                       Top Speed                  16
+                        Initiative              4+                                       Initiative                 3+
+                        Attack                  4+                                       Attack                     5+
+                        Defense                 3+                                       Defense                    3+
+                        Armor                   5                                        Armor                      4
+                        Hits                    2 /2                                     Hits                       2 / 1
+                        Actions                 1                                        Actions                    1
+
+WEAPON       RANGE      POWER   BONUS                             WEAPON       RANGE     POWER   BONUS
+
+Bazooka       2-4 / 8        7  Heat                              Pack Gun      1-3 / 6       5  Burst: 2D6
+Machine Gun   2-4 / 8        3  Burst: 2D6                        Rocket Pack  3-9 / 18       7  Blast
+Vibro Blade                1D6  Melee                             Vibro Blade               1D6  Melee
+                  1                                                                 1
+
+SPECIAL      Off Road Specialist: Roll Defense to ignore one      SPECIAL      Low Profile: Add an additional 1D6 to defense tests
+             consecutive rough terrain per success. Can only be                when this Gear has cover.
+             used once per turn.
+                                                                               Exposed Movement: Defense checks of 1 or 2 cause a
+             High Tech: This Gear is permenantly Rattled at 4                  Spin Out and Skid.
+             Rattled results and KO'd at 5 Rattled results.
+
+                                                                               Proxy datacard for the Weasel.
+
+Rally JERBOA                                                      Rally VIPER
+
+                        STAT                RATING                                       STAT                   RATING
+
+                        Cruising Speed          6                                        Cruising Speed             7
+                        Top Speed               16                                       Top Speed                  15
+                        Initiative              5+                                       Initiative                 5+
+                        Attack                  4+                                       Attack                     4+
+                        Defense                 3+                                       Defense                    4+
+                        Armor                   4                                        Armor                      5
+                        Hits                    2 / 1                                    Hits                       2 /2
+                        Actions                 1                                        Actions                    1
+
+WEAPON       RANGE      POWER   BONUS                             WEAPON       RANGE     POWER   BONUS
+
+Rifle        6-12 / 24       6  Blast                             Autocannon   3-9 / 18       6  Burst: 1D6
+Rocket Pack  3-9 / 18        7  Melee                             Vibro Blade       1       2D6  Melee
+Vibro Blade                1D6
+                  1
+
+SPECIAL      Low Profile: Add an additional 1D6 to defense tests  SPECIAL      Urban Modification: No cost to turn on hard pack/
+             when this Gear has cover.                                         road.
+
+             Exposed Movement: Defense checks of 1 or 2 cause a                Exposed Movement: Defense checks of 1 or 2 cause a
+             Spin Out and Skid.                                                Spin Out and Skid.
+
+             Jump Jets: May add 2D6 to any Jump test.
+
+                                                                               Proxy datacard for the Wildcat.
+
+
+Rally Ferret II                                                   Rally PITBULL II
+
+                       STAT                   RATING                                      STAT                RATING
+
+                       Cruising Speed             6                                       Cruising Speed          8
+                       Top Speed                  16                                      Top Speed               15
+                       Initiative                 4+                                      Initiative              5+
+                       Attack                     4+                                      Attack                  4+
+                       Defense                    3+                                      Defense                 4+
+                       Armor                      4                                       Armor                   5
+                       Hits                       2 / 1                                   Hits                    2 /2
+                       Actions                    1                                       Actions                 1
+
+WEAPON       RANGE     POWER   BONUS                              WEAPON       RANGE      POWER   BONUS
+
+Pack Gun      1-3 / 6       5  Burst: 2D6                         Bazooka       2-4 / 8        7  Heat
+Rocket Pack  3-9 / 18       7  Blast                              Machine Gun   2-4 / 8        3  Burst: 2D6
+Vibro Blade               1D6  Melee                              Vibro Blade                1D6  Melee
+                  1                                                                 1
+
+SPECIAL      Low Profile: Add an additional 1D6 to defense tests  SPECIAL      Gentle Hands: At cruising speed this Gear does not
+             when this Gear has cover.                                         suffer the long range penalty to ranged attacks.
+
+             Exposed Movement: Defense checks of 1 or 2 cause a                High Tech: This Gear is permenantly Rattled at 4
+             Spin Out and Skid.                                                Rattled results and KO'd at 5 Rattled results.
+
+             Brawler: Add 2D6 to any test to Push when this Gear
+             is the attacker or defender.
+
+             Proxy datacard for the Weasel.
+
+Rally VIPER II                                                    Rally JERBOA II
+
+                       STAT                   RATING                                      STAT                RATING
+
+                       Cruising Speed             7                                       Cruising Speed          6
+                       Top Speed                  15                                      Top Speed               16
+                       Initiative                 5+                                      Initiative              4+
+                       Attack                     4+                                      Attack                  4+
+                       Defense                    3+                                      Defense                 3+
+                       Armor                      5                                       Armor                   4
+                       Hits                       2 /2                                    Hits                    2 / 1
+                       Actions                    1                                       Actions                 1
+
+WEAPON       RANGE     POWER   BONUS                              WEAPON       RANGE      POWER   BONUS
+
+Autocannon   3-9 / 18       6  Burst: 1D6                         Rifle        6-12 / 24       6  Blast
+Vibro Blade       1       2D6  Melee                              Rocket Pack  3-9 / 18        7  Melee
+                                                                  Vibro Blade                1D6
+                                                                                    1
+
+SPECIAL      Off Road Specialist: Roll Defense to ignore one      SPECIAL      Low Profile: Add an additional 1D6 to defense tests
+             consecutive rough terrain per success. Can only be                when this Gear has cover.
+             used once per turn.
+                                                                               Booster Rockets: when Burning Rubber this Gear
+             Exposed Movement: Defense checks of 1 or 2 cause a                may add 2D6 to the test.
+             Spin Out and Skid.
+                                                                               Gentle Hands: At cruising speed this Gear does not
+             Overdrive: This Gear may add 1D6 to any Burn                      suffer the long range penalty to ranged attacks.
+             Rubber rolls.
+
+             Proxy datacard for the Wildcat.
+
+
+Rally GRIZZLY                                                        Rally COBRA
+
+                         STAT                   RATING                                      STAT                RATING
+
+                         Cruising Speed             5                                       Cruising Speed          6
+                         Top Speed                  11                                      Top Speed               12
+                         Initiative                 6+                                      Initiative              6+
+                         Attack                     4+                                      Attack                  4+
+                         Defense                    5+                                      Defense                 5+
+                         Armor                      8                                       Armor                   7
+                         Hits                       3 /2                                    Hits                    3 /2
+                         Actions                    1                                       Actions                 1
+
+WEAPON         RANGE     POWER   BONUS                               WEAPON       RANGE     POWER   BONUS
+
+Autocannon     3-9 / 18       8  Burst: 1D6                          Autocannon   3-9 / 18       8  Burst: 1D6
+Rocket Pack    3-9 / 18       8  Blast, Twins                        Rocket Pack  3-9 / 18       8  Blast
+Pack Gun        1-3 / 6       7  Burst: 2D6                          Vibro Blade               3D6  Melee
+Vibro Blade                 2D6  Melee                                               1-2
+                    1
+
+SPECIAL      Twins: This Gear has Attack 3+ when firing the          SPECIAL      Pyrotechnics: This Gear may Rally to add a Rally
+             Rocket Pack.                                                         token to any other Gear.
+
+             Pyrotechnics: This Gear may Rally to add a Rally                     Brawler: Add 2D6 to any test to Push when this Gear
+             token to any other Gear.                                             is the attacker or defender.
+
+             Rough Racer: This Gear does not suffer the penalties                 Tall: This Gear may not be Jumped over.
+             for rough terrain.
+
+             Tall: This Gear may not be Jumped over.
+
+Proxy datacard for the Bear, Koala, Dingo, Chevalier & Crusader IV.
+
+RALLY SAPEUR                                                         Rally HUNTER
+
+                         STAT                   RATING                                      STAT                RATING
+
+                         Cruising Speed             7                                       Cruising Speed          6
+                         Top Speed                  13                                      Top Speed               14
+                         Initiative                 6+                                      Initiative              5+
+                         Attack                     5+                                      Attack                  4+
+                         Defense                    5+                                      Defense                 4+
+                         Armor                      6                                       Armor                   6
+                         Hits                       4 /1                                    Hits                    3 /1
+                         Actions                    1                                       Actions                 1
+
+WEAPON         RANGE     POWER   BONUS                               WEAPON       RANGE     POWER   BONUS
+
+Autocannon     3-9 / 18       8  Burst: 1D6                          Autocannon   3-9 / 18       6  Burst: 1D6
+Combat Weapon       1       4D6  Melee, Impact                       Rocket Pack  3-9 / 18       7  Blast
+                                                                     Vibro Blade               2D6  Melee
+                                                                                       1
+
+SPECIAL      Exposed crew: Any attack that Rattles this Gear will    SPECIAL      Reliable: Once per lap this Gear may re-roll one test.
+             cause a Spin Out and Skid.
+                                                                                  Easy to Train: In campaigns this Gear always starts
+             Low Performance: This Gear always suffers the                        skills at level 2.
+             Rattled modifier to special movement action tests.
+                                                                                  Easy to Modify: In campaigns any roll to modify this
+             Tall: This Gear may not be Jumped over.                              Gear will succeed.
+
+Proxy datacard for the Engineering Grizzly & Engineering Cobra.                                 Proxy datacard for the
+                                                                     Jager, Warrior, Stripped Down Hunter/Jager and Hunter XMG.
+
+
+CHASSEUR MKII                                                      RALLY MAMBA
+
+                            STAT                RATING                                    STAT                     RATING
+
+                            Cruising Speed          8                                     Cruising Speed               7
+                            Top Speed               16                                    Top Speed                    14
+                            Initiative              5+                                    Initiative                   4+
+                            Attack                  4+                                    Attack                       3+
+                            Defense                 3+                                    Defense                      3+
+                            Armor                   6                                     Armor                        6
+                            Hits                    2 /2                                  Hits                         2 /2
+                            Actions                 1                                     Actions                      1
+
+WEAPON            RANGE     POWER   BONUS                          WEAPON       RANGE     POWER   BONUS
+
+Grenade Launcher  3-6 / 12       7  Blast, AE                      Autocannon   3-9 / 18       7  Burst: 1D6
+Rocket Pack       3-9 / 18       7  Blast                          Rocket Pack  3-9 / 18       8  Blast
+Vibro Blade                    2D6  Melee                          Vibro Blade               2D6  Melee
+                       1                                                             1
+
+SPECIAL      Jump Jets: This Gear may add 2D6 to anyJump test.     SPECIAL      High Tech: This Gear is permenantly rattled at 4
+             High Tech: This Gear is permenantly Rattled at 4                   Rattled results and KO'd at 5 Rattled results.
+             Rattled results and KO'd at 5 Rattled results.
+             Hover: This Gear treats water as normal terrain.                   Hard to Modify: In Campaigns this Gear requires 2
+                                                                                successes to modify.
+
+                                                                                Shield: Add 1D6 cover modifier to defense tests from
+                                                                                attacks to front.
+
+                                                                                       Proxy datacard for the
+                                                                   Cuirassier, Jaguar, Tiger, Sidewinder and Warrior IV.
+
+DART JAGER                                                         Rally IGUANGA
+
+                            STAT                RATING                                    STAT                     RATING
+
+                            Cruising Speed          7                                     Cruising Speed               7
+                            Top Speed               15                                    Top Speed                    15
+                            Initiative              3+                                    Initiative                   4+
+                            Attack                  5+                                    Attack                       4+
+                            Defense                 4+                                    Defense                      3+
+                            Armor                   5                                     Armor                        5
+                            Hits                    2 /2                                  Hits                         2 /2
+                            Actions                 1                                     Actions                      1
+
+WEAPON            RANGE     POWER   BONUS                          WEAPON       RANGE     POWER   BONUS
+
+Autocannon        3-9 / 18       6  Burst: 1D6                     Pack Gun      1-3 / 6       5  Burst: 2D6
+Rocket Pack       3-9 / 18       7  Blast                          Rocket Pack  3-9 / 18       6  Blast
+Vibro Blade                    2D6  Melee                          Vibro Blade               1D6  Melee
+                       1                                                             1
+
+SPECIAL      Off Road Specialist: Roll Defense to ignore one       SPECIAL      Overdrive: This Gear may add 1D6 to any Burn
+             consecutive rough terrain per success. Can only be                 Rubber rolls.
+             used once per turn.
+                                                                                High Tech: This Gear is permenantly Rattled at 4
+             Exposed Movement: Defense checks of 1 or 2 cause a                 Rattled results and KO'd at 5 Rattled results.
+             Spin Out and Skid.
+
+             Shield: Add 1D6 cover modifier to defense tests from
+             attacks to front.
+
+Proxy datacard for the Salamander and Bobcat.                      Proxy datacard for the Cheetah and Skirmisher.

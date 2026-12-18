@@ -1,0 +1,3006 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Dream%20Pod%209/Heavy%20Gear/Heavy%20Gear/Heavy%20Gear%20-%202nd%20edition%20rules.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_heavy_gear_heavy_gear_2nd_edition_rules_pdf_20261218.pdf
+TITLE: Heavy Gear - 2nd edition rules.pdf
+
+NEW EOUIPMENT
+
+                          This section covers the equipment that might be useful to the players due
+                         ing a roleplaying session. This list Is not all-inclusive, nor is it intended to
+                          be. The Gamemaster can create any item his players may seek by simply
+                          taking an equivalent in the real world today (or other science-fiction games)
+                          and transferring it to Silhouette statistics. The list below is for generic
+                          items. The Gamemaster can customize them to simulate different models
+                          and/or manufacturers. He has the final word on the abilities, cost and avail-
+                          ability of all equipment in his campaign.
+
+The following sections cover personal and heavy equipment. Personal equipment is presented in a generic, no-
+brand manner. Usually, the more popular an item is, the more models there should be. Heavy equipment follows
+a similar rule, although there are about half as many heavy equipment manufacturers as there are personal equip-
+ment manufacturers. Gamemasters should also remember that heavy equipment requires a lot of maintenance in
+order to keep on working properly.
+
+                                             Oxygen Mash
+
+                                                                         This is a lightweight polymer unit that fits over the mouth and nose
+                                                                      and is linked to a small oxygen tank worn on the back, at the belt or
+                                                                         under the hip. Characters who are equipped with an oxygen mask
+                                                                         may ignore all inhaled poison gas (including smoke) and can survive
+                                                                         in a thin atmosphere (down to 50% normal pressure), though the
+                                                                         mask will not protect its user against hard vacuum. Oxygen masks
+                                                                         have no effect on poisons absorbed through the skin.
+                                                                         The standard tank contains enough compressed oxygen for one hour.
+                                                                      To extend this, the mask can be plugged into a largertank (oftenbuilt
+                                                                         into the cockpit), or be connected to the plane's life support system (if
+                                                                         one is present). Some large tanks offer up to six hours of oxygen,
+                                                                         which can be stretched to nine hours with controlled breathing.
+
+                                               Goggles
+
+                                                                         Goggles are usually worn when flying an open cockpit aircraft, often
+                                                                         in conjunction with a face mask or scarf for complete protection. An
+                                                                         absolute must for all Badlands ultralight and floater flyers. Goggles
+                                                                         are easily available in a wide variety of styles and colors. While many
+                                                                         wear them out of necessity, there are also a good number of "civi-
+                                                                         lized" poseurs who wear them for the "cool" look.
+
+                                              Altimeter
+
+                                                                         An altimeter is a small, watch sized instrument that displays the cur-
+                                                                         rent altitude. Several models exist, some more reliable than others
+                                                                         (depending on the methodused to determinealtitude). A few are hel-
+                                                                         met mounted with a Heads-Up Display to keep the hands free. Some
+                                                                         more expensive and useful models also provide air pressure, wind
+                                                                         direction and speed.
+
+
+  6-suit
+
+A G-Suit is a garment fitted with special pressure bags designed to
+force the blood to circulate normally to the brain during high gee
+maneuvers.A pilot without a G-Suit is at -1 for all Fitnesschecks due
+to maneuvering.
+
+Each G-Suit must be individually fitted to the personwearing it to be
+of any use. The strong weave of the suit offers 10 points of Armor
+protection. G-Suits can be combined with other protection suits as
+well as armor for 1.5times the total cost of all protection and armor.
+
+  Flight Helmet
+
+Flight Helmets are sturdy head gear made out of tough polymer or
+compositematerial.The Light Flight Helmetincludesa standardcom-
+municatorand an adjustableanti-glare visor. Many Light Helmetsare
+designed in such a way that wearing night-vision goggles with the
+helmet is possible.
+
+The Flight Helmet is somewhat sturdier than its lighter cousin and
+also has a built-in communication system. A laser-crystal screen is
+addedto protecttheeyes of the pilot from suddenglareandto display
+flight and targeting information from the craft's onboard computers.
+The helmetalso features attachment pointsfor astandardoxygen mask.
+
+   Parachute
+
+The parachute is a cloth hemispherethat increasesatmosphericdrag
+to decelerate a person's fall (see Airdropping, page 22). A standard
+parachutekit containsthe main parachute,one reserveparachuteand
+the necessary harness. The parachute can support up to 250 kg.
+
+If recovered. the parachute can be reused if carefully repacked in its
+bag. Roll Parachutingskill versus a threshold of 2 to correctly repack
+the parachuteand harness. If this test is failed, the parachute is dam-
+aged and the subsequent landing difficulty is increased by one. If the
+roll is fumbled, the parachute does not open next time.
+
+   Paraglider
+
+The paraglideris a specially-shapedparachutethatforms an air-filled
+"wing" of sorts. By pulling on control wires placed on the harness,
+the paratrooper can modify the shape of the wing and thus gain some
+control over his descent (see Airdropping,page 22). A paraglider kit
+containsthe paraglider, one reserveparachuteand the necessaryhar-
+ness. The paraglidercan support up to 250 kg.
+
+If recovered, the paraglider can be reused if carefully repacked in its
+harness. Roll Parachuting skill versus a threshold of 3 to correctly
+repack it. If failed, the paraglider is damaged - increase landing
+difficulty by one. If the roll is fumbled, the paragliderdoes not open.
+
+   HAlORig
+
+HALO stands for High Altitude Low Opening, a technique in which the paratrooper leaves the aircraft at a very high altitude (between 7.5 and
+10 kin) and free-falls below radar cover before opening the parachute.HALO rigs allow paratroopersto be deployed with very little chance of
+detection. As a result, they are widely employed for stealth and infiltration missions.
+
+Because of the conditions associated with high altitude drops - lack of oxygen and freezing temperatures -this kit is required for any
+parachute drops above 7500 meters.
+
+The HALO kit containsan oxygen mask and tank, an integratedhelmet with a HUDdisplay of altitude, position and the deploymentof friendlyand
+enemy forces as relayed by satelliteand/or spy plane (when possible), a backup digital altimeter, an insulatedcoverall augmentedwith light flak
+armor (+I5armor) and a paraglider. A small, chest-mounted,parachute is provided as a back-up.
+
+
+  Shqhooh Rig
+
+The Skyhook Rig is an ingenious modification of the standard Airlift
+Winch that allows aircraftto pick up ground personnelwithout land-
+ing or going to hover flight. The system consists of two parts, one
+aircraft-mounted, the other worn by the person to be picked up.
+
+The ground unit is a sturdy harness attached to a length of flexible
+cable. Thecable is held aloft by asmall helium balloon that is inflated
+moments before pick up. A small locator flare (or radio beacon) is
+usually attached to the balloon to help the pilot calculate his trajec-
+tory. A special V-shaped attachment in the nose of the plane snags
+the cable, allowing the person to be reeled into the aircraft.
+
+The aircraft-mounted skyhook is a V-shaped apparatus, most often
+placed on the nose of the plane. In addition to an Airlift Winch of at
+least Rating 2, the plane must have a proper cargo bay for the recov-
+ery process(at least 10 m3). Installing a skyhook rig on an aircraft is
+achallenging task- roll Mechanicsversusathreshold of 5. Iffailed,
+apply the MoF to any future pick-up attempt.
+
+For pick-up, the person or object must weigh no more than 250 kg
+and the plane must fly no faster than its Stall speed or 150 kph (5
+MPs), whichever is lower. A Piloting roll versus a threshold of 4 is
+requiredto properly snag the cable. A failure means the pilot missed
+the cable and must come round again for another pick-up attempt. A
+fumble meanssomethingwent wrong- the cablesnapped,got caught
+in the aircraft's wing, etc. The shock of pick-up is no moreseverethan
+the opening of a parachute. For safety reasons, there should not be
+any obstructions within 500 meters and the Wind Force should not
+exceed one (1).
+
+   Vehicle Parachute Hti
+
+The Vehicle Parachute Kit consists of several parachutes, a shock-
+absorbing pallet and a set of retrorockets.The exact size of the above
+equipment depends on the weight of the vehicle, and so Vehicle Para-
+chute Kits come in three categories:Light (0to 4 tons), Medium (5 to
+14 tons) and Heavy (15 to 25 tons).
+
+After the parachutes open, a small sensor is deployed underneaththe
+vehicle. When the sensor registersthat thevehicle iswithin three meters
+of the ground, the retrorocketsfire, slowing it down to almost zero
+speedand lesseningthe impact. What is left of the shock is absorbed
+by the pallet placed under the vehicle. Walker vehicles use their legs
+instead of a pallet, reducing the weight of the kit by two-thirds (see
+4.22 Cargo, p. 22).
+
+Characters aboard a vehicle during such a drop must make a Fitness
+roll versus athreshold equal to twicethe Ground MP cost of the land-
+ing site. If missed, use the Margin of Failure to calculate damage,
+taking the Size of the vehicle as the Damage Multiplier. A Parachuting
+skill roll versus the same threshold can be madeto reducethe impact:
+each point of MoS "buys off" one point of the Fitness check's MoF.
+
+   VLRE Hit
+
+VLAE stands for Very Low Altitude Extraction,a technique in which
+the aircraft flies very low and simply drops the cargo from its rear
+ramp (see page 22). The VLAE kit contains a shock-absorbing pallet
+and a set of drogue parachutes. Both can be retrieved and reused
+multipletimes. The light VLAE kit is suitable for vehicles up to Size 7,
+while the standard kit is suitable for all vehicles up to Size 14.
+
+
+IEQUIPMENTWEIGHT AND COST
+
+Equipment               Mass (kg)  Cost (Marksminars)
+                                                       50
+Oxygen Mask             0.5                            10
+                                                       10
+Oxygen Tank             0.5                            30
+                                                     800
+Goooles                 0.2                          900
+                                                     400
+Altimeter               0.2                         600
+
+G-Suit                  10                          1000
+                                                  10,000
+HALO Kit                15
+                                                   4000
+Parachute               10                          8000
+                                                  12,000
+Paraglider              12                          6000
+                                                    8000
+Skyhook Rig (person)    15
+
+Skyhook Rig (aircraft)  300
+
+Light Vehicle Parachute Kit 300
+
+Medium Vehicle ParachuteKit 600
+
+Heaw Vehicle ParachuteKit 900
+
+Light VLAE Kit          1000
+
+Standard VLAE Kit       1500
+
+None of the personalitems noted hereare particularlyhardto
+find, except the G-suit, which is normally available only to
+military pilots (but a few used suits might make their way to
+the black market). The vehicular equipment, on the other hand,
+is somewhat harderto come by. Ingeneral, only militaryforces
+will have accessto these items, though none of them have a
+restricted status.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+7.1 STOCK NOH-PlAYER CHRRACTERS                                         Characterswho fall into theVIP categoryare not necessarilylinked to
+                                                                        the storyline. However, they are still importantto the game world as a
+Because of the underlying storyline inherent to Heavy Gear,             wholeand should not be eliminated unless thecircumstancesand the
+Non-Player Charactershavebeendivided intofive categories:               campaign justify it. They have multiple resources and/or helpers who
+Historical Figures, RestrictedCharacters, Very Important Peo-           will come to their aid, which they can occasionally make availableto
+ple, Social Encountersand Expendables.Thesecategorieswill               the Player Characters. If the players kill such a character,they should
+help the Gamemaster determine which characters he can or                be immediately hunted down and appropriately punished.
+cannot use in his campaignand who among them is expend-
+able. The attentive reader will notice that most Historical Fig-           Social Encounters
+ures, Restricted Characters and Very Important People have
+no stats, while Social Encountersand Expendablesoften do.               Most of the non-combat, Non-Player Characters should fall into this
+This reflects the fact that stats are most useful for combat in-        category. While stats may be provided for these characters, they are
+volving PCs,andthe first three categoriesdo not runthat risk.           not expected to get into combat. Still, because they can encounter
+                                                                        Player Characters, there is always the chance they could die.
+These are dead people. Unless a Gamemaster's campaign occurs at a
+date prior to the current Heavy Gear storyline, these characters may
+not be encountered. Their stats are not provided for this very reason.
+
+  Restricted Characters                                                 These are the typical, faceless characters who populateTerra Nova by
+                                                                        the millions. They also include those characters who are meant to
+These are the characters who are vital to the storyline of Heavy Gear.  challenge the players during scenarios. While mindless slaughter
+While their actions may result in events which will affect the Player   should never be encouraged, these are the most expendable charac-
+Characters' lives, they should remain in the background and are not     ters.
+expected to interact with the players. There will always be numerous
+underlings to intervene between the PCs and them.
+
+1FRI TqpicalAttributes                0 BUI                    0 CRE                 1 FIT       1
+                          2 APP       0 PER                    1 PSY
+                                 KNO  0 STA                   25 UD                  0 WIL       0
+                         0 HEA
+                                                                                     3 AD        3
+      Tqpical Skills
+                                                                                              Level Am.
+      Skill
+
+Business                              Electronics                       Notice
+
+Combat Sense  2                       1 Electronic Warfare 1            1 Theatrics           2  0
+
+Communications 1                      0 Mechanics  1                    0 * (specialization)
+
+  Oescription
+
+As Terra Nova inches towards war, its population seeks more and more exciting diversions and the military gains
+greaterand greater prestige. Both functions come together in the elite team of aerobatic pilots featured in most air
+forces. Touring air shows and media events, these daring pilots tempt death in high-speed fly-bys and tight forma-
+tion aerobatics. The best aerobatic pilots of the Northern and Southern armed forces are treated like precious
+resources and enjoy privileges unknown to most who wear a uniform. Combat pilots often look down on them as
+self-important showoffs who have forgotten the true purpose of military aircraft Civilian stunt pilots also make a
+good living at shows and on trideo, but few can boast the skill and equipment of their military counterparts.
+
+Typical equipment: G-suit, flight helmet w l oxygen mask.
+
+
+6
+
+   1 Tqpical Attributes              0 BUI                   0 CRE    1 FIT
+                                     1 PER                   0 PSY    0 WIL
+                         0 APP                              25 UD     3 AD
+                                     0 I STA
+                   1 KNO                                                             1
+
+   STR             0 HEA                                                             3b
+
+         Tqpical Shills
+
+   Skill                 Level AHr.  Skill               Level Attr.  Skill       level Attr.
+   Aircraft Pilot                    Electronic Warfare               Navigation
+   Business              1      0    ForeignLanguage     1  1         Notice      1  1
+   Combat Sense                      Intimidate                       SmallArms
+   Communications        I      1    Leadership          1  1         Tactics     1  0
+   Dodge
+                         1      0                        1  0                     1  0
+
+                         1      1                        2  1                     2  1
+
+                         1      0
+
+      Description
+
+   The officers who determine the battlefield application of air power must engage in a constant balancing act
+   between military discipline and the attitudes of the pilots. While fighter pilots are extremely professional, the
+   "hot-shot" attitude they are famous for remains a real concern. Similarly, bomber pilots often take the firepower
+   of their craft for granted and must be reigned in to prevent their taking unnecessary risks. Add to this the
+   constant demand from ground commanders for precious air resources, and the profile of the stern over-worked
+   air wing commander becomes clear.
+
+   Typical equipment: personal computer, watch, data disks (lo), personal communicator (25 km)
+
+         Tqpical Attributes
+
+   AG I            -1 APP            -1 BLD                 -1 CRE    2 FIT          0
+
+   INF             0 I KNO           2 1 PER                1 I PSY   0 I WIL        0
+
+   STR             0 HEA             0 I STA                20 UD     2 AD           2
+
+         Tqpical Shills
+
+   Skill                 Level AHr.  Skill               Level Attr.  Skill       Level Attr.
+   Bureaucracy                       Demolitions                      Mechanics
+   Communications        1      2    Electronics         1  2         Tinker      3
+   Computer                          Etiquette
+                         1      2                        3  2                     2  2
+
+                         2      2                        1  0
+
+     Description
+
+   Aircraft engineers are a peculiar breed. While some of them are little more than highly experienced technicians,
+   most have a formal education in their trade and take pride in the fact that, unlike mechanical engineers, they are
+   not afraid to ride in the vehicles they helped design. Often during the testing of a machine, an aircraft engineer
+   will be present in the control tower, or in the craft itself, to monitor the tests and to offer helpful suggestions in
+   case of trouble. Because they often put their lives at risk, their salaries are appropriately high.
+
+   Typical equipment: protective cloth (Armor Rating 5,lOagainst fire), personal computer, watch, data disks (lo),
+   personal communicator (25 km), engineering electronicslmechanical tool kit (qualify; t1 to electronics or me-
+   chanical skill rolls).
+
+
+                                                                                 - -
+
+I e Tqpical Attributes
+I 0 I KNO
+AGI                   0 APP        0 BLD                0 CRE     1 FIT                  1
+
+RF 0 HEA                           1 PER                1 PSY     0 WIL                  0
+
+                                   0 STA                25 UD     3 AD                   3
+
+1 Tqpical Shils
+       Skill
+      Bureaucracy     Level Attr.  Skill             Level Attr.  Skill               Level Attr.
+      Communications               Demolitions                    Mechanics
+                      1        1   Drive             1  1         Notice              2  1
+J Computer                         Electronics                    Tinker
+                      1        1                     1  0                             1  1
+
+                      1        1                     2  1                             1  1
+
+     Description
+
+Aircraft technicians, unlike their Heavy Gear counterparts, often feel responsible for the machines they are
+
+assigned to maintain. Techs Often think of them as their "birds" or their "babies," and tend to dislike reckless
+
+pilots who damage them by taking unnecessary risks. Many hotheaded pilots have discovered-much to their
+dismay -that antagonizing an aircraft tech often leads to their flight being canceled due to "unforeseen techni-
+
+cal difficulties." Smart pilots bring theirtechnicians "bribes" to stay in their good graces. This job may not be the
+most glamorous or the highest paying, but it certainly does have some nice perks.
+
+Typical equipment: protective cloth (Armor Rating 5, 10 against fire), tech gear, electronicstool kit, mechanical
+tool kit.
+
+I Tqpical Attributes
+
+                      1 APP        0 BLD                1 CRE     0 FIT                  1
+
+a 1 KNO                            -1 PER               1 PSY     0 WIL                  0
+
+STR                   1 I HEA      0 I STA              30 I UD   6 AD                   6
+
+     Tqpical Shils
+
+Skill                 Level Attr.  Skill             Level Attr.  Skill               Level AHr.
+Ambush                             Dodge                          Investigation
+Athletics             1        1   Drive             2  1         Law                 1  1
+Bureaucracy                        First Aid                      Melee
+Combat Sense          1        1   Foreign Language  1  1         Notice              1  -1
+Computer                           Hand-to-Hand                   SmallArms
+Demolitions           1        -1  Intimidate        1  -1        Throwing            1  1
+
+                      2        1                     1  -1                            1  1
+
+                      1        -1                    1  1                             2  1
+
+                      1        -1                    1  1                             1  1
+
+  Description
+
+Considering the Prevalence of terrorism and hijacking, all major airports have invested large sums of money in
+training and equipping their own security forces. By law, airport security can make use of limited violence in
+order to ensure the safety of the airport and its clientele.
+
+Typical equipment: heavy flak suit (Armor Rating 40). helmet, 9 mm pistol, personal communicator (25 km),
+truncheon (AD t 5), shoulder-mounted trideo recorder, data disks (2).
+
+
+I AG I       Tqpical Attributes
+      "L STR
+                      1 APP         0 BLD                        0 CRE            1 FIT
+
+      INF             0 KNO         1 PER                        1 PSY            0 WIL
+
+                      0 HEA         0 STA                        25 UD            4 AD        3
+
+             Tqpical Shills
+
+      Skill                  level  Attr. 1 Skill             level AHr. I Skill           level Attr.
+                                     1 I Electronics
+   Aircraft Pilot            1                                1  1 I Navioation            1  1
+                                       1 Gunnery(aircraft)
+      Communications 1                 1 Hand-to-Hand         2  1 Notice                  1  1
+                                       1 Mechanics
+      Computer               1                                1  1 SmallArms               1  1
+
+      Drive                  1                                1  1
+
+         Description
+
+      Crewmembers aboard bombers are usually gunners or bombardiers as well as backup technical assistants to
+      any engineer or technician on board. They have a minimal knowledge of all the equipment on board and, al-
+      though they have no professional training, they know enough to handle basic emergencies. While they are not
+      cleared to land an aircraft, they could make a reasonable attempt, provided that a professional pilot gave them
+      instructions by radio. Many bomber pilots start as crewmembers and work their way up. Officers keep a careful
+      eye on their bomber crewmembers to see who is fit to move up and who is not.
+
+      Typical equipment: flight suit, helmet, bomber overcoat (Armor Rating 10, insulated against heatlcold), 6 m m
+      pistol, goggles, binoculars.
+
+             Tqpical Attributes
+
+      AG I            1 I APP       0 I BLD                      0 I CRE          1 I FIT     0
+                                                                                              0
+      INF             1 KNO         1 PER                         1 PSY           0 WIL
+                                    0 STA                        25 UD            3 AD        3 I
+      STR             0 HEA
+
+             Tqpical Shills
+
+      Skill                                                                                level AHr.
+
+      Aircraft Pilot                                                                              rn
+
+      Bureaucracy                         Electronic Warfare
+                                    1 Gunnery (aircraft)
+      Communications 1              1 Leadership                       Small Arms
+                                                                 1
+      Computer               1
+
+        Description
+
+      Bomber pilots realizethat their aircraft are heavier and less maneuverable than fighters, but that they are better
+      armed and perform tasks that are just as, or even more, crucial. Bomber pilots tend to think of other aircraft
+      units as less important or simply as support for their missions, an attitude that has earned them a "snobby"
+
+      reputation. They also have more traditions than regular aircraft pilots -some say that is because they have too
+
+      much spare time on their hands -and tend to be more level-headed. Bomber pilots often have a crew to think
+      of, which requires initiative and leadership.
+
+I     Typical equipment: flight suit, bomber overcoat (Armor Rating IO, insulated against heatlcold), 9 mm pistol,
+
+      goggles, binoculars, aircraft pilot helmet.
+
+
+        Tqpical Attributes                                                                                               'I
+
+AG I               1 APP             0 BLD                1 CRE     1 FIT          1
+
+INF                1 KNO             0 PER                1 PSY     0 WIL          1
+
+STR                1 HEA             0 I STA              30 I UD   6 I AD         6
+
+        Tqpical Shils
+
+~
+
+Skill                   Level Attr.  Skill             Level Attr.  Skill       Level Attr.
+                                     Dodge                          Melee
+Aircraft Pilot          2   1        Foreign Language  1  1         Navigation  1  1
+                                     Gambling                       Notice
+Athletics               1   1        Hand-to-Hand      1  0         Small Arms  2  0
+                                     Intimidate                     Survival
+   Business             1   0        Mechanics         1  1         Swimming    1  1
+
+Combat Sense            1   1                          1  1                     2  1
+
+Communications 1            0                          1  1                     2  1
+
+I Cookino               1   1                          1  0                     1  1
+
+  Description
+
+Former military pilots who feel that their lives lack excitement, find employment and adventure as bush pilots.
+They often own their own craft and take anyone, anywhere, provided he or she can pay the cash up front. Bush
+
+pilots with their own craft charge (Aircraft Piloting t Business + INF) rnarks/dinars per kilometer per person, but
+
+that is negotiable. The price can drop to 25% of that amount if they are provided with an aircraft.
+
+Typical equipment: light flak vest (Armor Rating 15), knife (AD t 7), survival kit, personal communicator.
+
+        Tqpical Ittributes
+
+   AGI             0 APP             0 BLD                0 CRE     1 FIT          0
+                                     1 PER
+   INF             1 KND             0 STA                1 PSY     0 WIL          0
+
+I STR              0 HEA                                  25 UD     3 AD           3
+
+        Tqpical Shills
+
+   Bureaucracy                                                                                   level AHr.
+
+   Communications                 Electronics                            Teaching
+                                  Leadership                             Tinker
+   Computer             2   1 Mechanics                2
+
+   Demolitions          1
+
+     Description
+
+   Taking care of an aircraft is a complex and demanding task that requires the skills of several people. The chief
+   technician is the person who makes sure that everyone's abilities and time are used properly to ensure that the
+   vehicle will be cared for as fast and as carefully as possible. He is well versed in aircraft maintenance and can
+   often lend a hand whenever one of his crew faces unexpected trouble. On many airfields, the chief technician has
+   the final say on whether or not an aircraft will leave the hangar, regardless of the pilot's wishes or headquarters'
+   orders. The base'saircraft are the chief's babies, and he'll be damned if he'll let some hotshot pilot damage one.
+
+   Typical equipment: datapad, communicator, light tool kit.
+
+
+ " .. . .           AGI             0 APP              0 BLD               -? CRE            1 FIT      P2 L
+...*.. . .., . '                                       1 PER                1 PSY            -1 WIL
+                    INF             1 KNO              0 STA               20 UD             2 AD
+
+.  >*..             STR             0 HEA
+
+                 ,
+
+.. ,, " .......
+
+                          Tqpical Shills
+
+                                                                                                     level Attr.
+
+                    Aircraft Pilot
+
+                    Bureaucracy                        Etiquette
+                                                       Foreign Language 2
+                    Communications 2                                                 Notice
+
+                    Computer              1
+
+.'.                    Oescription
+
+                    Eventhough navigationcomputers greatly reduce the workload of both flight and ground crew, humansupervi-
+                    sion is still requiredto take care of unexpected situations. This is where control tower operatorscome in. Their
+                    job is to oversee the routine computer-directed traffic in their assigned flight zones, ready to take over at a
+                    moment's notice should something go awry. A special 3D imaging device lets them see the actual flight path of
+                    the aircraft from all sides and even allows them to run hypothetical scenarios. Many operators are former or
+                    retired pilots and often boast that they could even coach a grassrunner to land an airplane. Control tower
+                    operators are prone to mental fatigue and breakdownsbecause of the high stress associated with the job.
+
+                    Typical equipment: dataglove, communicator headset, data imaging system.
+
+                    AG I            0 APP              1 BLD               0 CRE             1 FIT      0
+
+                    INF             2 KNO              1 PER               0 PSY             0 WIL      0
+
+                    STR             0 1 HEA            0 I STA             25 I UD           3 AD       3
+
+                          Tqpical Shills
+
+                    Skill                 Level Attr.  Skill            level Attr.  Skill           level Am.
+                    Bureaucracy                        Drive                         Notice
+                    Business              1  1         Etiquette        2  0         Psychology      1  0
+                    Computer                           ForeignLanguage               Theatrics
+                                          2  1                          2  2                         1  1
+
+                                          1  1                          3  1                         2  2
+
+                       Description
+
+                    Aircraft are expensive,and the few companiesthat manufacturethem can reap enormousamounts profits if one
+                    of their designs is chosen by an airline or air force. Competition is fierce, and the corporations are ready t o
+                    spend a lot on customer service to ensure loyalty. A corporate representative must know whose palms to
+                    grease, and when, to ensure the sale and will often accompany the delivery of a new aircraft to act as a liaison
+                    between the factory and the end user. They stay on hand to root out any problems that might develop with the
+                    new aircraftand report on the customer's present and future needs. They also keep an eye on the competition to
+                    find out what's hot and what's not.
+
+                    Typical equipment: personal computer, privacy devices, expensive clothes.
+
+
+I Tqpical Attributes
+I
+   AGI          1 I APP              0 I BLD          0 1 CRE           1 1 FIT
+II INF                                                                              0
+                                     2 I PER
+                0 I KND                               1 I PSY           0 I WIL     1
+                0 I HEA              0 I STA                            3 I AD
+STR                                                   25 UD                         3
+
+        Tqpical Shills
+
+Skill                   level Attr.  Sklll         level Attr.  Skill            Level Attr.
+Combat Sense                         Demolitions                Mechanics
+Communications          1      1     Electronics   2  2         Notice           2  2
+Computer                             First Aid                  Throwing
+                        1      2                   2  2                          2  1
+
+                        2      2                   1  2                          1  1
+
+  Description
+
+If a military plane is forced to come down with live ordinance on board, no rescue may be attempted before the
+weapons are dealt with and neutralized. A few crash teams have been trained especially for this purpose.They
+have an intimate knowledge of explosive devices and aircraft weaponry, and can usually defuse them without
+delay. The demolition team is also in charge of removing any unused ordinance on returning warplanes before
+the aircraft is returnedto its hangar. Similar demolition teams are found in the civilian sector where they operate
+at dangerouscrash sites, clearingthe way for other rescue workers to follow. Whether military or civilian, they
+are renownedfor their unflappable nature and quiet efficiency.
+
+Typical equipment: light flak suit with turtleshell armor, tool kit, wire-guided robot.
+
+        Tqpical Rttributes
+
+AG I            1 APP                0 BLD            1 CRE             0 FIT       1
+
+INF             0 I KNO              0 I PER          1 I PSY           0 I WIL     0
+                                                                        6 1 AD
+STR             1 HEA                0 I STA          30 1 UD                       6
+
+        Tqpical Shills
+
+Skill                   level  Attr. I Skill       level Altr. I Skill           level AHr.
+
+Athletics               2         1 Earthsciences  1  0 Melee                    1  1
+
+Combat Sense            1         1 First Aid      1  0 Notice                   1  1
+
+Demolitions             1         0 Hand-to-Hand   1  1 Phvsical Sciences        1  0
+                                                      1 1 Throwing
+Dodge                   2       1 1 Investigation  1                             1  1
+
+Drive                   2        1 I Law           1  01
+
+  Description
+
+Given the amount of fuel it carries, a burning aircraft can become an unbearable inferno in a very short time. The
+crash crew firemen are trainedto put out the flamesas quickly as possibleto allow other rescue teams to move
+in. Their heavy fire suits contain complete life support equipment and are heavily padded to allow them to
+withstand the scorching heat as they approach a fire. The scorched look of their suits and their apparent fear-
+lessness in the face of fire have earned crash team firemen the nickname "lava men," which they bear with
+considerable pride.
+
+Typical equipment: fire suit with turtleshell armor, fire ax.
+
+
+     Tqpical Rthibutes
+
+AGI             1 APP             0 BLD                   0 CRE            0 FIT         I
+                                  2 PER                   1 PSY            0 WIL     0
+INF             0 KNO             0 STA                                    3 AD      0
+                                                         25 UD
+STR             0 HEA                                                                3b
+
+Athletics
+
+Combat Sense                   Drive                               Notice
+                               First Aid
+Communications           2
+
+Computer             1
+
+   Oescription
+
+Once the demolition and fire teams have cleared the way and made sure the crash site is secure, the medical
+team moves in. They are trained to work in extremely difficult conditions, and most crash team medics are
+extremely limber, ready to crawl between twisted panels to reach a wounded crewman. They have even been
+known to operate on patients while they are still trapped within the wreckage. A compact medical kit, very
+similar to that used by battlemeds,allows them to stabilize injuries while the rest of the crash team frees the
+victims from the twisted wreckage. Many crashmeds (as they call themselves) double as field psychologists
+since they are the ones who must calm down shocked crash victims.
+
+Typical equipment: medical kit, glove-mounted medical scanner, communicator.
+
+                                                      FIGHTER 5~UflDRONLEADER
+
+     Tqpical Attributes
+
+AGI             1 APP              0 BLD                  0 CRE            1 FIT         I
+                                    0 PER                 1 PSY            0 WIL     0
+INF             2 KNO              0 STA                 25 UD             4 AD
+                                                                                     31 1
+STR             0 HEA             Skill
+                                  Drive
+     Tqpical Shills               Electronic Warfare
+                                  Gunnery(aircraft)
+Skill                Level Attr.  Hand-to-Hand        Level Attr.  Skill          Level Attr.
+Aircraft Pilot                    Leadership                       Navigation
+Bureaucracy          3   1        Mechanics           1  1         Notice         1  0
+Combat Sense                                                       Small Arms
+Communications       1   0                            1  1         Tactics        1  1
+Computer                                                           Teaching
+Dodge                1   1                            2  1                        1  1
+
+                     2   0                            1  1                        2  1
+
+                     1   0                            2  2                        1  1
+
+                     1   1                            1  0
+
+  Oescription
+
+Although they may not always be the hottest pilots in the unit, squadron leaders are skilled in a huge number of
+fields. It falls to them to make sure that the various partsthat composethe squadron-flight crew, technicians,
+supply, support -work smoothly together. Squadronleaders may sometimes appear rough, but they have the
+well-being of their unit at heart.
+
+Typical equipment: personal computer, G-suit, flight helmet w/oxygen mask, 9 mm pistol.
+
+
+II Tqpical Attributes           0 I BLD                0 I CRE
+I AGI                           0 I PER                1 I PSY
+                   1 APP                                        0 FIT                       1
+                                0 STA                  25 UD
+I INF              0 I KNO                                      0 I WIL                    0
+
+   STR             0 HEA                                        4 AD                 ~
+
+                                                                                           3
+
+I Tqpical Shills
+
+   Aircraft Pilot
+
+   Communications               Electronic Warfare              Notice
+                                                                Small Arms
+   Dodge
+
+   Drive           1            Hand-to-Hand        1
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             ~~
+
+      Description
+
+   Military aircraft pilots have always been surrounded by an aura of heroism and bravado, and the pilots of the
+   various air forces of Terra Nova are no different. In fact, they are admired even more than usual because there
+   are so few of them and they must often fly and fight i n weather conditions that most pilots would find suicidal.
+   The adrenaline rush associated with this kind of hotshot piloting is precisely what attracts them to the job. Still,
+   most fighter pilots are remarkably calm, and many would deny the above statement. Those that don't, usually do
+   not survive very long.
+
+   Typical equipment: G-suit. flight helmet w/oxygen mask, 9 mm pistol.
+
+II I Tqpical Attributes                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          I
+
+ I AGI 0 APP 1 I BLD 0 I CRE 0 I FIT O I
+ I INF             1 I KNO      1 I PER                1 I PSY  1 I WIL
+                                                                                         OI
+
+   STR             0 HEA        0 STA                  25 UD    3 AD                     31
+
+   TqpicalShlls
+
+   Sklll           level Altr.  Skill               level AHr.  Skill             Level Altr.
+   Bureaucracy                  Drive                           Foreign Language
+   Communications  1        1   Etiquette           1  0        Notice            2      1
+   Computer                     First Aid                       Psychology
+   Cooking         1        1                       3  1                          1      1
+
+                   1        1                       1  1                          1      1
+
+                                                                                     ~~
+
+                   1        0
+
+      Description
+
+   The low population density on Terra Nova means that any trip between city-states is likely to be quite long. This
+   is even more true of the commercial airlines and passenger floaters plying the trading routes of the Badlands
+   since they have to carefully navigate around potential tempests. To ensure the passengers' comfort, airlines
+   assign several flight attendants to each crew. Their main purpose is to make sure that the passengers get
+   everything they need and do not disturb the flight crew, but they generally have enough training to act as a
+   makeshift cook, paramedic or psychologist. Becausethey travel a lot, flight attendants are an excellent source of
+   foreign news.
+
+   Typical equipment: datapad, bartender glove.
+
+
+I
+
+                             Tqpical Rthibutes
+
+AG I            1 APP                           0 BLD                      1 CRE    0 FIT                    1
+
+INF             1 KNO                           1 PER                      0 PSY    0 WIL                    0
+
+STR             1 HEA                           0 STA                      30 UD    5 AD                     . 5
+
+      Tqpical Shills
+
+Aircraft Pilot                                  Communications                      Notice                level Alr.
+                                                Electronics                         Small Arms            1
+Athletics
+                                                                        1
+Bureaucracy           1                                                 2
+
+Business              1
+
+  Description
+
+Blimps, or floaters as they are more commonly called, are a frequent sight in the Badlands. Because they are
+inexpensive and can drift on the wind t o save fuel (thus greatly extending their range), floaters are used as cargo
+carriers and light patrol vehicles by Badlands communities. Floater crewmen (or just floaters, like their vehicles)
+are generally easy-going, used to watching the desert sands drift lazily under the vehicle as they travel from
+place to place. Still, under their placid appearance they are hardy souls, always wary of potential tempests and
+other disturbances that could rip their fragile aircraft apart.
+
+Typical equipment: goggles, communicator, 6 m m pistol.
+
+      Tqpical Rthibutes
+
+                1 I APP                                                                                               I
+
+AGI                                             0 BLD                      0 CRE    0 FIT
+
+INF             0 KNO                           1 PER                      1 PSY    0 WIL                    0O I
+
+STR             0 I HEA                         0 I STA                    25 I UD  3 I AD                   3
+
+      Tqpical Shils
+
+Sklll                 level                     Attr. Skill              Level  Am. Sklll                 Level Alr.
+Aircraft Pilot        2                                                  1
+Bureaucracy           1                          I I ComDuter            1        1 I Gunnerv (aircraft)  1  1
+Combat Sense          1                                                  1
+Communications        2                            1 Dodge               1         1 Navigation           2  1
+
+                                                   1 Drive                         1 SmallArms            1  1
+
+                                                   1 Electronic Warfare            0 Tactics              1  0
+
+   Description
+
+Hopper pilots are either seen as saviors or total nutcases by ground pounders, depending on their point of view.
+Vectored-thrust vehicles have a helicopter's hovering capability and maneuverability, but without the large ex-
+posed main rotor assembly. It gets to the heads of many hopper pilots, who then make a habit of mixing it up
+with the ground vehicles they are chasing. Combined with their tendency for nap-of-the-earth flying and love of
+hard, high-gee maneuvers, it makes for a potentially explosive cocktail. Hopper pilots are often loud, boastful
+and always ready for a new challenge. They are also very dependable when you are in a fix and will not hesitate
+to plunge into danger to assist a unit under fire or pull them out of a hot LZ.
+
+Typical equipment: light flight helmet, 9 mm pistol.
+
+
+.CombatSenseI Tqpical Athibutes
+I I
+            AGI - -       1 APP                 0 BLD               1 CRE     0 FIT             1
+
+                          1 KNO                 1 I PER             1 I PSY   0 I WIL           1
+
+R: :                      1 HEA                 0 STA               30 UD     7 AD              5
+
+I Tqpical Shills
+
+Skill                              Level Attr.  Skill            Level Attr.  Skill          Level Attr.
+                                                Computer                      Hand-to-Hand
+Aircraft Pilot                     1   1        Dodge            1  1         Intimidate     2  1
+                                                Drive                         Investigation
+Ambush                             1   1        Electronics      2  1         Law            1  1
+                                                First Aid                     Notice
+Athletics                          1   1        ForeignLanguage  1  1         Small Arms     1  1
+
+            Bureaucracy            1   1                         1  1                        1  1
+
+                                   2   1                         1  1                        1  1
+
+            Communications 1           1                         2  1                        2  1
+
+              Description
+
+            Planesare excellent targets for terrorists and other bandits, and security officers are now assigned to practically
+            every flight. These guards are often former military police looking for a more "relaxed" job when they retire from
+            the army. The usual practice is to post one guard for every fifty passengers, though this number is not an
+            absolute. Sometimes, they board the plane as civilians, with their equipment concealed under long coats.
+
+            Typical equipment: light flak vest, communicator, 6 mm pistol
+
+                   Tqpical Attributes
+
+            AGI           1 APP                 0 BLD               1 CRE     0 FIT             1
+
+            INF           0 KNO                 0 PER               1 PSY     0 WIL             0
+
+            STR           1 HEA                 0 STA               30 UD     7 AD              5
+
+                   Tqpical Shills
+
+            Skill                  level AHr.   Skill            level Attr.  Skill          Level AHr.
+                                                Drive                         Parachuting
+            Athletics              2   1        First Aid        1  1         SmallArms      2  1
+                                                Hand-to-Hand                  Stealth
+            Camouflage             1   0        Intimidate       1  0         Survival       2  1
+                                                Notice                        Tactics
+            Combat Sense           2   1                         2  1                        1  1
+
+            Communications 1           0                         1  1                        2  0
+
+            Dodge                  2   1                         2  1                        1  0
+
+              Description
+
+            Paratroopers are experienced soldiers who are parachuted into combat situations. Becausethey must be able to
+            rely on themselves and their own skills to perform their missions, they are often well trained in survival and
+            personal combat techniques. They are usually expected to secure an area or perform surgical strikes with little
+            or no support. Because of this, they rely heavily on one another and work closely to ensure the success of their
+            missions. Paratroopers are usually given dangerous assignments, and consequently receive higher salaries.
+
+            Typical equipment: survival kit, memcompass, military communicator, three grenades, 9mm heavy rifle (plus 2
+            reload clips of 20 ammo), light flak suit, HALO rig.
+
+
+       Tqpical Attributes
+
+AG I            0 APP               0 BLD                  0 CRE             1 FIT     0
+
+INF             1 KNO               2 PER                  1 PSY             0 WIL     0
+
+STR             0 HEA               0 STA                  25 UD             4 AD      3.
+
+       Tqpical Shills
+
+Skill                  Level Attr.  Skill               Level Attr.  Skill          Level Attr.
+Aircraft Pilot                      Electronic Warfare               Navigation
+Bureaucracy            3      0     Etiquette           1  1         Notice         2  2
+Communications                      Gunnery (aircraft)               SmallArms
+Dodge                  1      2     Hand-to-Hand        1  1         Tactics        2  1
+Drive                               Leadership                       Teaching
+                       1      2                         2  1                        1  0
+
+                       1      0                         1  0                        2  1
+
+                       1      0                         1  1                        2  1.
+
+   Description
+
+Teaching aircraft piloting requires more than passing skills. While being a test pilot requires raw talent and
+nerves of steel, teaching someone how to pilot an aircraft requires technical knowledge, patience and a good
+
+dose of authority. Many rookies join the air force with the hope of becoming hot shot mavericks -a stereotype
+
+created and encouraged by holofilms such as Top Foxand Steel Eagles. It is the instructor's job to break that
+stereotype and to mold them into efficient, disciplined pilots. Naturally, to become a piloting instructor, an
+aircraft pilot is expected to have had quite a bit practical experience and usually has a correspondingly high rank.
+
+Typical equipment: G-suit, flight helmet w/oxygen mask.
+
+       Tupical Attributes
+
+AGI             0 APP               0 BLD                   0 CRE            1 FIT     0
+                                    1 PER                   1 PSY            0 WIL     0
+INF             1 KNO               0 STA                                    3 AD      3b
+                                                           25 I UD
+STR             0 HEA
+
+       Tqpical Shills
+
+Skill                  Level  Attr. I Skill             Level Attr. I Skill         Level Attr.
+
+Bureaucracy            1       1 I Electronics          1  1 I Gunnery (aircraft)   1  1
+                               1 I Electronic Warfare
+Communications 2                                        2  1 I Navioation           2  1
+                                 1 Etiquette
+Computer               2         0 ForeignLanguage      1  1 Notice                 1  1
+
+Drive                  1                                2  1
+
+  Description
+
+System operators are reputed to be discreet individuals, although this is yet another stereotype fostered by the
+media. System operators are quiet professionals whose skills are indispensable in combat aircraft, but whose
+operations have a less glamorous and visible effect. Their duties include navigation, computer operation, radio
+communication and electronic warfare (ECM and ECCM systems). While it isnot a prerequisite, many of them
+are Droficient in basic electronics and understand a foreian lanauaae -a particularly useful skill when assianed
+to spying missions. System operators may only be s u p p h peko&l for the publicat large, but any smartjilot
+will appreciate the true value of a competent operator.
+
+Typical equipment: G-suit, flight helmet w/oxygen mask, personal computer.
+
+
+  Description
+
+Manytest pilots are unpredictable,follow no rules and are annoyingly arrogant about their status. Because their
+skills are usually prized and because they regularly risk their lives testing new aircraft, they are often allowed a
+bit more leeway, much to the dismay of their less erratic wingmates in the regular military. Not all test pilots are
+this chaotic, however. Some of them are extremely methodical and compensatefor their lesser skills and crea-
+tivity with careful study and thorough preparation. While the end result is much the same, they are often more
+prized for their social skills and professionalism, and usually find more employment outside the military.
+
+Typical equipment: G-suit, flight helmet w/oxygen mask, 9 mm pistol.
+
+WEflPONS TECHNICIAN
+
+       Tqpical Attributes
+
+AG I      0 APP                0 BLD                    0 CRE     1 FIT         0
+
+INF       0 KNO                2 PER                    1 PSY     0 WIL         0
+
+STR       0 HEA                0 STA                    25 UD     3 AD          3
+
+I Tuoical Shills
+
+Skill             level Attr.  Skill                 Level Attr.  Skill      level Attr.
+                               Electronic Warfare                 Notice
+Computer          2        2   Gunnery(aircraft)     1  1         SmallArms  1  1
+                               Mechanics (weapons)'               Tinker
+                           2                         1  1
+
+                           2                         3  2
+
+Weapons technicians often serve aboard larger craft (crew of three and up) or beside regular hangar techni-           ----:-
+cians. Their job ISto either ensurethat weapon systems are running smoothly aboard bombers or armed trans-
+ports, or to maintain and replace weapons and ammo on the ground. They occasionally embark on test flights
+(with the appropriate danger pay) when new and complex weapons are being tested. While they are seldom
+tested under heavy fire, they are expected to perform well under pressure and to be able to repair weapon
+systems rapidly should they fail in combat.
+
+Typical equipment protective cloth (Armor Rating 5, 10against fire), tech gear, electronicstool kit, mechanical
+tool kit and dataglove.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ARI WRR TACTlCAl RUlES
+
+                         With the exception of the change in Movement Point values and the addi-
+                         tion of altitude, aerial combat is played out in the same manner as ground-
+                          level tactical combat. Note that the following rules can also be used for
+                          space combat if the style of the campaign is more cinematic than realistic.
+
+                          There are two scales of aerial combat: Air War scale and Dogfightingscale.
+                         Air War scale is ideal for representing large numbers of aircraft or to simu-
+                          late ground support missions. Dogfighting scale, on the other hand, is more
+                         detailed and fast paced: it is best used for a small number of aircraft, or for
+                          aircraft performing specific fire-support missions. This chapter describes
+                          the rules of Air War combat.
+
+                      Air War scale hexes are 250 meters across, five times the standard tactical hex. Air War scale
+                     combat rounds, however, represent 30 seconds of real time, just like the normal tactical
+                      combat rounds. Because of this, Air War MP scores are not the same as tactical MP scores:
+                     one Air War MP represents a speed of approximately 30 kph.
+                      For hybrid games that combine Air War with ground tactical combat, a good solution is to use
+                      two maps: one for ground forces and one for aircraft (include a miniature version of the
+                      ground map within the air map). In effect, the two maps represent roughly the same battle-
+                     field (though the Air War map will cover a larger area). To account for the difference in scale,
+                      number the hexes individually on the Air War map and correspondingly number the ground
+                      hexes in groups of nineteen, as shown here.
+                      It is possible to combine both aircraft and ground units on the same map, but this requires an
+                      unusually large playing surface, which is bound to be impractical. Multiply an aircraft's Com-
+                      bat and Top speed values, as well as its Turn Radius (see page 9), by a factor of five (x5) to get
+                      the corresponding values in tactical hexes.
+
+2.2 MOVEMENT AND AIR EFFECTS
+
+Movement in the Air War Tactical Rules follows exactly the same procedures and rules as ground movement, with
+a couple of exceptions to represent the peculiarities of atmospheric flight. Unless otherwise mentioned, assume
+that all tactical rules from Chapter 4 of the rulebook are valid when applied to aircraft.
+
+2.21 ALTTIUOE
+
+Pilots must keep track of their altitude level. One altitude level is equal to one level of elevation (250 m) Climbing one altitude
+level costs 3 MP and dropping one altitude level costs 1 MP. Aircraft must stay one altitude level above the ground or crash (see
+2.2.5 Crash landing, page 8).
+One exception to this rule is landing.When an aircraft lands, it must end its movement at Stall speed, on terrain with a Ground MP
+cost of no more than 1 (rougher terrain will result in a crash landing). Aircraft with the Improved Off-road Ability can land on
+Rough ground. On the following round, the aircraft switches to its Ground movement mode (Top speed), if any.
+Always record an aircraft's altitude every round after moving it. Its current altitude level can either be written down on a piece of
+scrap paper, or one or more 10 or 20-sided dice can be placed next to the unit on the map board, the correct number facing up.
+Some aircraft have the Maximum Angle of Attack flaw, which forces them to move a certain number of hexes before climbing one
+hex. Aircraft without this flaw can climb almost straight up if they want, spending up to half their MPs in a single hex.
+
+
+Since most aircraft fly at considerable altitudes, the terrain effects of the hexes below them become irrelevant -all hexes cost
+one M P to move through. Likewise, the terrain obscurementeffectsare ignored when dealing withaircraft, unless the aircraft is
+
+attackinga ground target. If the targetis withina hex with Obscurement, the Obscurement valueof that hex counts.Aircraft with
+
+the NOE ability may hide behind (but not in) hexes with terrain that cause Obscurement -for example, helicopters will often
+
+hide behind woods before executing a pop-up"attack. High ground, such as mountains and tall hills, can also block the line of
+
+sight between two aircraft.
+
+2.2.2 STAlllNG
+
+Most aircraft are given a Stall Speed attribute. This attribute indicates the minimum speed at which an aircraft must fly to avoid
+stalling, Le. losingaltitude due to reducedlift.Ifthe aircraft is movingbelow this safety limit at the end of any movement,the plane
+begins to stall. VTOLs (Stall Speed of zero) can hover at no MP cost and are considered stationary for die modifier purposes.
+
+A stall is like a fall, except that it is possibleto regaincontrol. Ina fall, an aircraft -includinga VTOL - is reducedto zero MP
+
+due to Structure hits (no movement possible) and plummets to the ground. Every round the craft stalls or falls, it loses an
+increasing number of altitude levels, as indicated on the table below.
+
+To pull out of a stall, a pilot must first wait until the number of altitude levels lost per round is equal to or higher than his aircraft's
+Stall Speed, then make a Piloting roll against a threshold of 6. If the pilot's Margin of Success is 2 or higher, he can select his
+craft's heading when he pulls out of the stall; otherwise, determine it randomly with a roll of the die. If the die roll does not
+
+succeed,the pilotcan makeanotherattemptoncehehasagain lost a number of altitudelevelsequalto or higher than his aircraft's
+
+Stall speed. This will continue until the aircraft has lost the maximum number of altitude levels for that turn (see Altitude Loss
+table below). Note that a more detailed version of this table is used for Dogfighting combat (see next chapter).
+
+IRLTlTUOE LOSS TABLE
+
+I of Rounds           Drop
+
+1                     18
+
+2                     32
+
+3                     36
+
+4t                    36
+
+X of Roundsis the number of rounds theaircrafthas remained
+stalled.
+
+Drop is the maximum possible number Of 25Om altitude lev-
+
+els lost during the round. The maximum total altitude loss is
+
+36 levels per round.
+
+1STALL SPEEO EXAMPLE
+
+  Aircraft Alpha is flying at an altitude of 28 (6751-7000 me-
+  ters). It has a StallSpeed of 9, but only moved 8 hexes in the
+  last round. The plane stalls and begins to lose altitude. The
+   pilot attempts to regain control, but the plane first loses 9
+  altitude levels. Using hisPilotingskill, the pilot rolls a4, which
+  is not enoughagainstthe thresholdof 6. The plane sinks even
+  further, another 9 altitude levels. The pilot makes another at-
+  tempt, which fails again. The total altitude loss for the round
+   is 18, which is equal to the maximum possible number of
+   altitude levels lost during the first round, so the plane's stall
+   will continue only in the next round.
+
+   The next round, the planesinksanother 9altitudelevels, for a
+   total altitude loss of 27 hexes. The pilot prays and make an-
+   other attempt, rollinga7. The Marginof Successof one brings
+
+  the plane out of the stall in a random direction, a mere (28 -
+
+   27 = 1 hex =) 250 meters above the ground. The plane can
+   start moving normally in the next round.
+
+
+2.2.3 GLDI NI G
+
+It is possible for a fixed-wing aircraft to keep on flying even if its engines no longer exert any thrust: otherwise known as gliding.
+This can occur when all Movement Pointsare lost due to Movementhits,in which casethe initial gliding speed is the speedfrom
+the last round. Eachround a planeglides, it must loseany combination of 2 points of either speed(in MPs) or altitude. Should the
+aircraft'sspeed fall below its Stall Speed, it will immediately stall and lose altitude levels accordingly. Glidingaircraft can use the
+diving maneuverto gain speed (see 2.2.4Diving, below).
+
+Planesthat can reachsupersonic speeds(Le.with Top speedsof 40 or more) are not very good at gliding. Each round they spend
+gliding they must lose any combination of 3 points of speed or altitude, with a minimum altitude level loss of one. Planeswith the
+Glider perk, on the other hand, only lose one altitude level or MP of speed per combat round.
+
+2.2.4 DVINIG
+
+A good way to rapidly lose altitude, a full dive is nonetheless a dangerous maneuver, as there is always the risk of being unable
+to pull out. Understandably,dives are best handled at high altitudes.
+
+To dive, the aircraft must spend a number of MPs equal to at least its Combat speed. The plane loses altitude levels equal to its
+MPs, plusa number of altitude levels equal to half the MPs spent. At the beginning of the following round, the pilot may attempt
+to pull out of the dive. Pulling out requires a Piloting roll, modified by the aircraft's Maneuver bonus, versus a threshold of 4.
+
+A failed Pilotingtest meansthat the aircraft cannot pull out this round and begins to fall as if it were stalling. The aircraft will first
+lose a number of altitude levels equal to half the MPs it originally spent in beginning the dive, plus those normally lost due to
+stalling, until the pilot can pull out of this uncontrolledfall (Pilotingvs. 6). If the aircraft'saltitude drops below ground level in that
+hex, the plane crashes and is completely destroyed.
+
+A fumble on the pull-out roll requires another roll, this time on the Aircraft Control Loss Table; apply the indicated effects in
+addition to the normal effects of a failed Piloting roll, unless they're redundant or contradictory.
+
+The pilot of an aircraft pulling out of a dive can choose any facing he wants; see 2.2.2Stallingto determine the aircraft's heading
+if it hasstalled during the maneuver.The speed of an aircraft pulling out of a dive is equal to the amount of altitude levels dropped
+in the last round of the dive.
+
+2.2.5 FAlNG
+
+Generally, anything falling out of the sky will be destroyed on impact. If a specific amount of damage is required, use the ground
+tactical combat rules (Heavy Gear rulebook, 6.22falling, p. 106),with the following modifications: any fall from one Air War
+elevation level (2501-11) or less counts as a fall from five (5) ground tactical elevation levels for the purpose of calculating damage.
+
+   Crash Landing
+
+Whenever an aircraft is forcedto land on Rough terrain (or worse), or no longer has landing gear (Ground movementsystem destroyed), it IS said
+to be crash landing. Treat a crash landing as a fall, replacingthe number of elevation levels fallen by half the landing speed of the aircraft (in MPs
+-usually the Stall speed) rounded up.
+
+Some (or all) of the damagecan be avoidedby the pilot. A Piloting roll (with any applicable modifier) must be made againsta threshold equal to
+the cost in Ground MPs of the surface he is landing on. The Margin of Success of that roll is subtracted from the die roll usedto determine crash
+landing damage. If the total is equal to zero or less, the damage is equal to the aircraft's size.
+
+
+2.2.6 TURNING
+
+Aircraft in the Air War scale usethe normal tactical rules for turning, with one exception: only an aircraft with VTOL capabiliity can
+change its facing by more than one hexside per hex moved. Non-VTOL aircraft with negative maneuver bonuses must travel
+straight ahead one more hex per negative maneuver point before turning one hexside. The forward movement (in hexes) required
+before turning is called the "turn radius."
+
+IOlRGRAM 2: TURNING                                                                                                                                     Diagram 2
+
+   Aircraft A has a Maneuver rating of 0: it can change its facing
+   by one (and only one) hexside for every hex moved (a turn
+   radius of 1). Aircraft B has a Maneuver rating of -1: it must
+   travel two hexes before changing its facing by one hexside (a
+   turn radius of 2). Aircraft C has a Maneuver rating of -2: it
+   must travel three hexes before changing its facing by one
+   hexside (a turn radius of 3).
+
+I NOTE
+
+   Aircraft moving at speeds below 6 have their turn radius re-
+   duced by 1 (if the turn radius is equal to 0, treat theaircraftas
+   VTOL for maneuvering purposes). Aircraft moving at speeds
+   greater than 20 have their turn radius increased by 1.
+
+  TightTurns
+
+Aircraft can try to make turns tighter than their Turn Radius will allow, but in doing so they automatically have to roll on the Aircraft Control Loss
+Table (see p.10), adding one for every point the actual Turn Radius is tighter than the aircraft's normal Turn Radius.
+
+Aircraft can also use the sideslip maneuver, in which the plane moves to a hex situated forward and 60"to the right or left, without changing
+
+headings. See diagram 3 for an example.
+
+IOIRGRRM3: SlOESllP                                                                                                                                     Diagram 3
+
+   The aircraft in this diagram executes a sideslip to the right.
+   The plane moves to a hex situated forward and 60" to the
+   right or left of the original hex, without changing heading or
+   overall speed. This simulates the fact that the aircraft is "slid-
+   ing" on the air pressure under its wings (or under the fuse-
+   lage for a helicopter, hover vehicle or floater). The aircraft
+   may lose a bit of altitude, but what are a few meters when
+   compared t o the 250-meter altitude level? Therefore, it is as-
+   sumed that an aircraft sideslipping does not lose any altitude.
+
+2.2.7 STACHING
+
+Since aerial combat hexes are in three dimensions instead of two, they have a lot more room than ground hexes, so stacking
+becomes less of an issue -in Air War scale, up to 150 Size points may be stacked in one hex.
+
+ISTRCHING EXRMPLE
+
+   The picture at left shows two Southern Quetzalfighter-bomb-
+   ersflying in close formation. Since QuetzalsareSize 10vehi-
+   cles, a single 250-meter hex can be occupied by fifteen such
+   aircraft, although it could conceivably hold many more. After
+   all, a Quetzalisnot that big, volume-wise. However, one must
+   keep in mind that some maneuvering room is required to ex-
+   ecute even the simplest turns, if only for safety reasons. Not
+   all pilots, military or civilian, are trained in close formation
+   aerobatic flying.
+
+
+2.3 1055OF CONTROL
+
+Loss of control is a more dangerous situation than one would expect. While it is true that there is not much up
+there to collide with, a pilot who loses control of his aircraft can find himself in a dire situation nonetheless.There
+are many causes of control loss, from bad weather (see Optional Rules, p.20) to bad piloting, and the aircraft
+could suffer structural damage, or even worse, spin out of control in a deadly fall. Whenever a pilot fails during a
+delicate maneuver (as indicated in the maneuver's text), or fumbles any Piloting roll, he must roll one die and
+
+check the result on the following Aircraft Control Loss Table. Specific maneuvers will, and rules may, modify the
+
+roll, otherwise the result is taken straight.
+
+Die roll          AIRCRAFT CONTROL LOSSTABLE I
+1
+2                                                               Effect
+3
+          Nothing more than a good scare. (Pilot loses 1 action.)
+4
+5          Aircraft Sideslips, as per maneuver. Roil randomly for
+                                                      left or right.
+6-7
+8-9         Aircraft Skids (turns one hexside, but keeps going in
+10        the same direction) for a number of hexes equal to the
+11
+12t               roll of one die. Roll randomly for left or right if
+             necessary. If the aircraft runs out of MPs during the
+
+               skid, it must make them up by beginningthe next
+                movement phase with the remainder of the skid.
+
+                        Aircraft suffers Liaht Structural Damaae.
+
+            Aircraft loses a number of altitude levels equal to the
+                                                   roll of one die.
+
+                                                   Aircraft Stalls.
+
+             Aircraft suffers Light Structural Damage and Stalls.
+
+                       Aircraft suffers Heavy Structural Damage.
+
+            Aircraft Suffers Heaw Structural Damaoe and Stalls.
+
+               Aircraft falls into an uncontrollablespin. It suffers
+               Heavy Structural Damage and will plummet to the
+          ground and crash unless the pilot makes a Piloting roll
+
+                                            vs. a threshold of 10.
+
+2.4AERIf1l ATTACH5
+
+Aerial combat is similar to ground combat and uses the same general rules and modifiers. There are, however, a
+few adjustments to be made to take into account the differences in scale and medium (Air War hexes are 250
+meters wide and combat occurs in three dimensions with little cover and fast-reacting vehicles).
+
+In addition to the usual direct fire engagements, air combat makes a new attack form possible: bombing. While
+bombing can be inaccurate, modern ordinance is equipped with guidance systems that make lock-on bombs as
+precise as any other weapon. This section explains the various modifications to the rules for dealing with aerial
+combat and ground attacks.
+
+2.41 MODFIEIRS:RANGE
+
+All modifiers remain the same as in the ground tactical scale (Heavy Gear rulebook, p.93), but the effect of the range modifiers
+changes due to the switch from tactical scale (50-meter hexes) to Air War scale (250-meter hexes).
+
+Aircraft have a clearer field of fire than their ground-poundingcousins -there is nothingto hide behind in the sky. As a result,
+
+although they carry comparableweapons, aircraft can use their full potentialand hit a target much further away. In Air War scale,
+all weapon ranges are multiplied by five when dealing with other flying vehicles. Thus, a Light Autocannon (Base Range 2, listed
+range 800 m, p. 134 rulebook)can hit targets up to 4000 meters away without penalty when used in aerial combat, though its
+range stats remain the same for game purposes, i.e. 2/4/8/16.
+
+
+2.4.2 PHYSICALATTACHS: RAMMNIG
+
+Physical combat betweenaircraft is extremely rare. The only form of physical attack available is Ramming. Substitute the follow-
+ingtable for the normal impact speed modifiertable to compensatefor the change in scale.The impact speed is determined using
+the usual table (see rulebook, p. 95). Notethat ramming another aircraft requires that both aircraft be in the Same hexand at the
+samealtitude /eve/(see 2.2.1 Atitude, p.6); in addition, the defending pilot automatically gets a t1 on his defense roll (it's easier
+to dodge in three dimensions).
+
+IRAI WAR IMPACTSPEED MOOlflERS  Damaae Modifier
+                                               -2
+   lmoact Soeed                                  0
+   0
+    1                                                t1
+   2                                               t2
+   3
+   4-19                                        t3
+
+   miQQ                                            t4
+   200t
+                                               t5
+
+2.4.3 WEAPON FRIE
+
+All Air War offensive maneuversare rangedattacks,since close combat inthe air is somewhat impractical (ramming excepted, but
+it is not a recommendedattack procedure). Air War weapon fire is worked out exactly according to the standard tactical rules,with
+the following modifications.
+
+  Area Effect Weapons
+
+In Air War scale, all area effect diameters are divided by five (rounded
+off, with a minimum of O), i.e. a weapon with a tactical AE of 2 would
+have an Air War scale AE of 0. Weapons with a tactical area effect of 0
+losethat effect when used in Air War combat, since the explosion can
+be easily avoided in the large hex. Area effects are used as normal
+when playing a game using the Dogfighting Scale (see page 14).
+
+  Saturation Fire
+
+Saturation fire affects one Air War scale hex for every five tactical
+scale hexes that would normally be affected. More than one unit can
+contributeto this effect (Le., severalground vehiclescould throw up a
+wall of flak to hit an aircraft). All other saturation fire rules apply nor-
+
+mally. Note that saturation fire effects are applied as normal when
+playing a game using the Dogfighting Scale (see page 14).
+
+2.4.4 BOMBNIG
+
+One of the main strengths of air power is the ability to bomb ground targets. Bombs fall into two broad categories: air-to-ground
+missiles and ordinary bombs. Air-to-ground missiles follow the same rules as normal guided weapons.
+
+Ordinary bombsaresimply droppedfrom anaircraft, andwherethey fall depends on theaircraft's velocity, altitude and the method
+of bombing. There are three such methods: normal bombing, carpet-bombing and dive-bombing. Bomb attacks must be declared
+and calculated during the bombingunit's movementphase, but are resolved during the actionphase. The bomb dropswhen the
+plane moves, and hitsafter it has finished moving.
+
+A Gunnery roll is still required to see if the target was hit. If the roll fails, the bombfalls one hexawayfrom the target for every Mu
+
+points of MoF, either short or long (even MoF = long, odd MoF = short). If a fumble is rolled, the bomb did not explode or it hit
+way off-target (because of high winds, bent fins, collision with a flying critter, etc.)
+
+
+   Normal Bombing
+
+In normal bombing, the target hex is determined by the speed and
+altitude of the aircraft when itdroppedthe bomb, as well as its direc-
+tion. For speed, use the number of hexes moved during the preceding
+round. Bombs follow the same direction vector as the plane that
+dropped them. To find out how far the target hex is from the dropping
+hex, consult the Bombing DistanceTable on the next page.The pilot
+must thus choose the trajectory, speed and release time that will take
+the bomb to the desired target hex.
+
+Note that guided bombs, whether or not they are directed by an allied
+target designator, can modify their target hex by one in any direction.
+Depending on the aircraft's altitude, the bomb may or may not hit in
+the same round it was dropped on; roll for the attack in the action
+phase of the combat round indicated by the Bombing Distance Table.
+A bomb gets to attack even if the airplane was destroyed after releas-
+ing it (though if the target designator was aboard the plane, the bomb
+loses the benefit of guidance, obviously).
+
+   Carpet-Bombing
+
+A tactic used for the mass destruction of urban and rural regions,
+carpet-bombing consists of dropping very large quantities of bombs
+over a given area. To carpet-bomb a target, a plane must have a bomb
+rack with a ROF greater than zero. Determiningthe target hex is done
+the same way as for normal bombing, except that the bombs cannot
+be guided (this rarely matters as accuracy is not the issue in carpet-
+bombing). The bombardier can choose to either saturate hexes (us-
+ing the normal saturation rules) or spread out the attack over the larg-
+est possible area. Bombs are considered as rockets for ammunition
+expenditure purposes, i.e. 8 bombs per point of ROF used, with a
+minimum of 4 bombs to saturate an hex. See SaturationFireon page
+97 of the rulebook.
+
+If spreading the attack over multiple hexes, the different hexes tar-
+geted are determinedin the same way as for individual bombs, using
+the Bombing Distance Table and aircraft direction for every hex the
+aircraft moves and drops bombs at the same time (up to a maximum
+number of bombs equal to the bomb rack's ROF per bombing action
+spent by the crew).
+
+   Dive-Bombing
+
+Dive-bombing uses a different principle than other types of bombing.
+The aircraft actually plunges towards the target to drop the bomb,
+pulling up at the last moment. The target hex can thus be chosen
+moreeasily:the bombing aircraft can pick either the hex in which he's
+diving, or the one right in front of it (front being the direction of pull
+out). The procedure, however, is not without risk.
+
+First, the aircraft must fall into a dive and spend at least one round
+diving. On any subsequent round of diving, the aircraft declares its
+attack and target hex at the beginning of its movement phase. It then
+tries to pull out of the dive, as per the normal Diving rules (see 2 2 4
+Diving, p.8). The attack, as usual, is resolved during the player's ac-
+tion phase. Bombs dropped during a dive gain a t1 accuracy per
+round spent diving as they are easier to place on target. The bombs
+can also be guided by a target designator as usual.
+
+Dive-bombing can also reduce the attack delay for the bomb, as it
+starts with a higher vertical velocity than if it were simply dropped.
+Subtract one altitude level at the time of the release of the bomb for
+each altitude level descended in the diving round(s) prior to the drop,
+then consult the Delay row on the Bombing Distance Table: if the total
+is 0 or less, the bomb impacts immediately.
+
+
+IBOMBING DISTANCETtlBLE
+
+Speed /All.  1       2   3  4   5 6-7 8-10 11-15 16-20 21-30 31t
+
+1            0       0   0  0   1  1                                 1  1  1  1                 1
+
+2            0       1   1  1   1  1                                 2  2  2  3                 3
+
+3            1       1   1  1   2  2                                 2  3  3  4                 4
+
+4            1       1   2  2   2  2                                 3  4  4  5                 6
+
+5            1       2   2  2   3  3                                 4  4  5  6                 7
+
+6-7          2       2   3  3   3  4                                 5  6  7  8                 9
+
+8-10         2       3   4  4   5  5                                 6  8  9  1113
+
+11-15        3       4   5  6   7  8                                 9  11 13 15 18
+
+16-20        4       6   7  8   9  11 13 15 18 21 25
+
+21 -30       6       8   10 12  13 15 18 21 25 29 35
+
+31+               8  12 14 16   18 21 25 30 35 41 49
+
+____         ~       0   0  0   0  0                                 0  0  1                 1  2
+
+Delay            0
+
+Speed is equal to the number of (horizontal)hexes the aircraftmoved in the preceding round.
+Alt. is the aircraft's altitude level (in 250 m hexes).
+Delay is the delay in combat rounds before the attack is actually resolved.
+
+1OIAGRAMS4 85:BOMB RTTACH                                                                          Diagram 5
+
+   In a combined Air War/ground battle scenario, Bomber Alpha
+   plans to bomb Command and Control center Beta (and Heavy
+   Gear Gamma at the same time) this round. The pilot has care-
+   fully placed his aircraft at a good altitude (level 8, somewhere
+   between 1751-2000 meters) with the correct velocity (the air-
+   craft moved 10 hexes in the preceding round). The two sides
+   roll for initiative. C&C center Beta and Heavy Gear Gamma
+   win, and choose to let Bomber Alpha move first.
+
+   After moving two hexes (to point 1). the player controlling
+   Bomber Alpha announces that it is dropping a single Heavy
+   Bomb (DM x20). Looking at the Bombing Distancetable with
+   the speed and altitude of the bomber gives an impact point
+   located 6 hexes in front of the current position of the bomber,
+   a mere one hex away from the target. Since this is a guided
+   bomb, Alpha can move the impact point by one hex and di-
+   rectly target the C&C center's hex (see diagram 4 at right).
+
+  Bomber Alpha then finishes its move, veering towards an-
+
+   other target. The player controlling Heavy Gear Gamma sees
+   the danger coming and moves to get out of the target hex
+   (remember, each Air War hex is equal to five tactical hexes).
+   During the Action phase, Heavy Gear Gamma can attempt to
+   retaliate against the bomber, provided it has the means to do
+   so. The bombardier in Bomber Alpha spends an action drop-
+   ping the bomb in the Movement phase. The bombardier then
+   spends another action and uses the plane's onboard target
+   designator to illuminate the impact point. Since there is no
+   attack delay at an altitude of 8, he immediately rolls his Gun-
+   nery skill to see how close he got t o the main target: he gets
+   a 6, all modifiers included. Note that even if the plane was
+    destroyed by Gamma, the bombardier would still have rolled
+    to hit, since the bomb was released before Gamma's strike.
+
+   Buildings do not dodge attacks and as such get no defense
+   rolls (count as zero). The Margin of Success isthus 6and the
+   total damage is (6x20) =120 points of damage. Its damage
+    point total exceeded, the Command and Control center bursts
+    into a giant, glowing ball of orange flame (see diagram 5).
+
+
+UOGFlGHTlNG RUlES
+
+                         For fast and furious action involving small numbers of aircraft, players may
+                         opt to use the Dogfighting rules instead of the %egular" Air War combat
+
+                      rules. The DogfightingScale uses a compressedtime frame of six seconds
+
+                          per turn (equal to the ground-based Skirmish Scale and the Roleplaying
+                         Scale). To keep aircraft speeds constant, the hexes are reduced to fifty
+                          meters. This section details the rule changes for this more precise scale of
+
+                      combat. Unless otherwise noted, the rules remain the same as in Air War or
+
+                          ground-level Tactical combat.
+
+3 1 CHANGE OF SCA1E
+
+Dogfighting-scale hexes are 50 m across (standard tactical scale hexes); similarly, Dogfighting altitude levels are
+50 m high. Dogfighting-scale combat rounds represent 6 seconds of real time. Dogfighting MP scores are identi-
+cal to Air War scale M P scores, i.e. one Dogfighting MP represents a speed of approximately 30 kph.
+
+3.2 THE COMBAT ROUND
+
+All combat procedures in the Dogfighting scale are the same as those in the ground tactical scale save for the
+Initiative Phase. Aircraft are usually grouped in combat groups of two vehicles (leader and wingman).
+
+3.21 INITIfTl IVE
+
+Initiativeproceedsas usual, except when there are a total of four or less aircraft in the fight. In this case, it is assumed that the
+aircraftare independentas opposed to being part of a coordinatedformation.Therefore, insteadof rolling initiativefor each side,
+players roll initiative for each aircraft separately. Any ties are rerolled. These individual initiative rolls are Piloting skill rolls, not
+Leadershipskill rolls. Both Maneuver rating and speed modifiersfor Combat and Top Speed apply to the Piloting skill roll.
+Multiple initiative is treated in a particular way: during the movementphase,the personwith the highest initiative roll (Player A)
+can decide to move first, or after any other unit has moved. Same goes for attacks or other actions. This is called "Opportunity
+Initiative." The second highest initiative (Player B) can also move or act at any time except before or after Player A if the latter
+decides to go first or last, respectively. Same goes for Player C (the third highest initiative): he can move or act at any time except
+
+before or after Player A or B if they want to move before or after him. In any case, where two players want to go at the same time,
+
+the one with the highest initiativeroll has priority.The player with the lowest initiative doesn't get muchchoice: he moves andacts
+when the others allow him to.
+
+                                            OPPORTUNITY INlTlATlVE EXAMPLE 1
+
+                                                                       Four units (A, B, C, and D, respectively) are rolling for initia-
+                                                                             tive, and win in that order. During the movement phase, player
+                                                                             A has the option to go first if he wants, but elects to wait, and
+                                                                      so does B. C decides to move right away. D, who has no op-
+                                                                          tion but to wait for his turn, asks A or B if they want to move
+                                                                      before him. Neither does, so D has to move now. It is then B's
+                                                                      turn to move, unlessAwants to cut in before him. He doesn't,
+
+                                                              and moves after B.
+
+                                                                      During the action phase, things go a little differently. A, who
+                                                                           is the first to speak, decides to postpone his action. B goes
+                                                                             right ahead and acts, followed immediately by A, who cuts in
+                                                                          before the other players. C decides to delay his action, forc-
+                                                                       ing D to act before him. Finally, C is the last to act.
+
+                                                                                                             I
+
+
+In Dogfighting-scale combat, players still have the same number of actions per round as in tactical combat. They
+
+are permitted one additional action with a -1 modifier on all their rolls. Because of the short time span involved, it
+
+is impossible to get more.
+
+For the same reason, the scope of what an action includes has been reduced. For example, in the Air Warhactical
+scale, maneuvering an aircraft costs zero actions and firing a weapon costs one action. In the Dogfighting scale,
+some aircraft maneuvers require one action, and aiming and firing a weapon require an action each (see further).
+
+As a general rule, most complete acts in the Dogfighting scale require two actions. The first action spent repre-
+sents the preparations made (e.g. acquiring a target, programming active sensors). The second action represents
+the actual completion of the act (e.g. firing the weapon at a target, performing the sensor scan). Usually, the
+second action can be performed many times in a row without requiring the first act to be repeated. For example,
+once an aircraft has acquired a target, it can fire upon it repeatedly until it either loses sight of it or switches to
+another (see TargetAcquisition).
+
+The following are common actions in Dogfighting-scale combat.
+
+   Maneuvering
+
+Aircraft can useawide variety of special maneuversandpiloting tricks
+to either attack or defend. Most if not all of these require a lot more
+attentionfrom the pilot than regular flying. See the section on Move-
+ment, on the next page, for the action costs of specific maneuvers.
+
+   Shifting into Top Speed
+
+Insteadof simply declaringa changefrom CombatSpeedtoTop Speed
+or vice versa after a completedmovement, in Dogfighting-scale com-
+bat this change requiresthe expenditureof an action (the change still
+takes place after the movement).
+
+   Target Acquisition
+
+Before attacking an opponent, an aircraft can use one action to ac-
+quire it as a target (also see Panic Attack below). A unit may only
+acquire a limited number of targets. The maximum number of targets
+that can beacquiredsimultaneously is equal to the unit's total number
+of actions per round.
+
+It is also possibletoacquirea target by "tailing" it over several rounds.
+To tail an opponent, one must end the round in the target's rear defense
+arc. If the attacker is still tailing the defender in the next round, an
+opposed Piloting check is made between the two pilots. If the tailing
+unit succeeds, thetarget is acquired. Foreach subsequent roundwhere
+the target is tailed but not acquired, add t1 to the attacker's roll to
+acquire the target.
+
+   Standard Attach
+
+After performing target acquisition, an aircraft may attack the target
+with one weapon or set of linked weapons, as usual. Damage is ap-
+plied immediatelyas each weapon hits.
+
+   Panic Rttach
+
+A panic attack consists of an attack performed without first acquiring
+the target. Panic attacks suffer a -2 penalty on their attack rolls. If a
+unit performs three panic attacks (successful or not) against a target
+without ever losing line of sight, the target is automatically acquired.
+
+
+  Activating Auxiliarq Sqstem
+
+Before using any auxiliary system, such as ECM or active sensors, an
+aircraft crew must spend one action preparingthe system for use. NO
+rolls are made during this action; it succeeds automatically. A system
+need only be prepared once for all future use, provided it is used in
+consecutiverounds. If the system is not used for a complete round, it
+must be prepared again at the cost of another action.
+
+  Using Auxiliarq Sqstem
+
+Once an auxiliary system has been prepared, an aircraft's crew must
+expend one action to use it. If the system requiresa roll of some sort,
+it is performed when the action is expended.An auxiliary systemmay
+be used multiple combat rounds in a row. If a round goes by without
+the system being used, the crew must expend one action to prepare it
+again the next time.
+
+_____~
+
+   Preparing to Embarhlllisembarh
+
+One action is required for a vehicle crew outside their aircratt to pre-
+pare to embark (if at all possible) or for a vehicle crew inside their
+vehicle to prepare to disembark. This action covers the various in-
+gress preparationssuch as lining up for entry, opening hatches and
+access doors, etc. Crew preparing to leave the vehicle must likewise
+release their security harnesses and move into position by the
+doors. This action is most often used prior to dropping paratroopers.
+
+   EmbarhinglOisembarhing
+
+Once a vehicle's crew has prepared to embark or disembark, up to ten
+crew members or passengers may enter or exit the vehicle per action
+expended, provided the situation allows it. This action covers various
+activities such as entering the crew compartment or cockpit, settling
+down, reaching for straps and belts, etc. The action also covers the
+release of paratroopers and airdropped equipment (one action is re-
+quired per 6 Size points dropped).
+
+   Warm-UplShutdoutn
+
+Since Dogfighting scale turns are so short, the actual act of starting
+up an aircraft's engine, or shutting it down, requires a full action. In
+most combat situations, all aircraft will already be flying with their
+engines started, but in some scenarios, an aircraft's crew could begin
+on the ground, inside or outside their aircraft.
+
+In such cases, treat the crew as an infantry squad one level lower than
+their crew level (e.9. Veteran crew becomes Qualified infantry), often
+with fewer members than usual (break down the crew in units of ten).
+They are armed with pistols (Accuracy 0, ROF 0, Damage 1, Range 1
+hex). Inthe case of a largecrew, one in five crewmen is equipped with
+a rifle or a shotgun (treat as a standard infantry rifle).
+
+   landing and lahe-Off
+
+Landing and take-off are treated the same way as they are in the Air
+War game scale, with one exception: both landing and taking off re-
+quire two actions: one to prepare for the maneuver and another action
+to actually landnakeoff. All other rules remain unchanged, though
+ purists may want to follow the plane through all the phases of switch-
+ ing movement modes and the acceleration and deceleration related to
+taking off and landing.
+
+
+3.4 MOVEMENT AN0 ARI EFFECTS
+
+Aircraft move in the same manner as they do in a normal Air Warhactical game, with one major exception: they
+move individually, not as part of a combat group. Maneuvers are treated differentlyfromthose in the Air War scale,
+as detailed below.
+
+3.4.1STAlllNG
+
+Keep the same rules for stalling in Dogfightingcombat as in the Air War scale, using the alternatetable below for altitude loss.
+
+As in the Air War scale, you can usethe Diving maneuver (see Diving, p.8) to rapidly lose altitude. Use the Air War rules, though
+diving requires an action in Dogfightinggames.
+
+3.4.3FAlllNG
+
+In the Dogfighting scale, treat falls as you normally would in any tactical game [damage received = two dice x aircraft size x
+elevation levels fallen] up to a maximum elevation level of 6. Use the normal Air War rules for crash landing.
+
+3.4.4 TURNING
+
+In Dogfightingscale, non-VTOLaircraft use different rules for maneuvering:the number of hex facing changesthey can make in
+one round isstill restricted bytheir turn radius, buttheturn radius is determinedby dividing an aircraft's Combat or Top speed (for
+combat or Top speed turning radiuses, respectively) by three plus the aircraft's maneuver bonus (minimum divisor of one). This
+value -rounded down -gives the number of hexes an aircraft must move before safelyturning one hexside.
+Aircraft can make tighter turns than their safe turn radius will allow. These tighter Combat and Top Speed Turn Radius are three
+valueswhich represent3/4,2/3 and 1/2 (roundedto the nearestnumber) of the safe turn radius, respectively. Duringplay, reduce
+the Combat speed Turn radiuses by two (2) (with a minimum of one) if the plane is moving at half its Combat Speed or less.
+Makingtighter turns is risky, though: the increasedG-forces canforce Piloting and FITtests on the pilot. Usethe table on the next
+page to determine what a pilot must do to keep control of his plane and if the turning maneuver requires an action or not. If two
+turn radiuses are the same after rounding fractions to the nearest integer, use the higher threshold of the two listed when rolling
+Piloting or FITtests. For example, if boththe 2/3 and the 1/2 come upthe same number,usethe thresholds listedfor the 1/2 turn
+radius for both.
+A failed Piloting test means that the pilot must roll on the Aircraft Control Loss Table (see p.10), adding one per point of Margin
+of Failure. A failed FITtest meansthat the pilot is stunnedfor 1 roundfrom the black-out. Ona fumble, the pilot temporarily loses
+consciousnessand is consideredstunnedfor l d t l rounds(in such cases, the aircraft follows its current trajectory). The FIT test
+is taken only if the Piloting test is passed.
+
+
+                TURN RADIUS CONTROL TABLE I
+
+Turn Radius  Piloting FIT  Requires Action?
+                                           No
+Safe         -  -                         No
+314 of Safe                              Yes
+2/3 of Safe  4  -                        Yes
+112 of Safe
+             5  4
+
+             7  6
+
+Use the Turn Radius row that is equal to or lower than the
+
+tightness of the current turn. Use the corresponding values
+for Combat and Top speed, as explained in the text.
+
+Pilotinggives the thresholdagainst which the pilot must test
+his Aircraft Pilot skill.
+
+FlTgives the thresholdagainst which the pilot must make his
+Fitness roll.
+
+RequiresAclion? dictates if the maneuver requires an action
+from the pilot.
+
+                  DIAGRAM 6: TURN RADIUS I
+
+This shows the different combat turn radiuses for a plane
+with a Combat speed of 20 and a Maneuver bonus of 0. A is
+the normal, safe turn radius: MPI(3tbonus) or 6. B is the
+
+second safest turn radius, with a value of 5 (3/4of 6, rounded
+up). C is more difficult, with a value of 4 (two-thirds the safe
+
+turn radius). Finally, the tightest and most difficult turn radius
+is D, with a value of 3 (half the safe turn radius).
+
+                  TURN RADIUS EXAMPLE I
+
+Wu Jonz, ace aircraft pilot, is testing his new light fighter plane.
+It has a Combat speed of 16 MPs and a Maneuver bonus of -1.
+Flying high above the ground, Wu decides to test the plane's
+turning ability. The normal turn radius for the plane is 16/(3
+plus -1). or 8. It is safe to a make a one-hexsidefacing change
+for every 8 hexes of straight movement. Of course, safe ain't
+Wu, so he tries to turn after only 6 hexes, which is 3/4 of the
+safe turn radius. The table calls for an Aircraft Pilot roll vs. 4.
+Wu passes the test, but still isn't satisfied with the plane's
+maneuverability. He decides to push the aircraft to its limits
+and makes a turn with a radius of 4, the minimum allowed (1/
+2 the safe turn radius). For this maneuver he must spend one
+action. The table calls for a Piloting roll vs. 7 and a FIT roll vs. 6.
+Wu misses the first roll by 3: he turns, but must roll on the
+
+Aircraft Control Loss Table. Since he missed the Piloting roll,
+
+he doesn't need t o make the FIT roll.
+
+  Sideslipping
+
+The DogfightingSideslip is identical to the Air War Sideslip: the craft moves to one of the two hexes on either side of the hex directly in front of
+it, without changing its heading. See Air War section 2.26 Turning (p. 9) for an explanatory diagram. Sideslipping in the Dogfighting scale
+requires an action.
+
+  Roling
+
+An aircraft rollswhen it rotates around its main axis, keeping a more or less straight heading. Rolling does not affect movement per se, as only the
+aircraft's attitude really changes. It does, however, add a +I bonus to evading enemy fire and a -1 penaltyto any attacks made by the rolling craft.
+
+Rolling requires oneactionwith a difficulty threshold of 4 against the Piloting skill. On a failure, roll on the Aircraft Control Loss Table. Onlyfixed-
+wing aircraft can execute a roll.
+
+
+  looping
+
+There are two kinds of loops:a Full Loopand a Half Loop(also knownas an Immelmann).Ina Full Loop, the craft more or less ends the maneuver
+where it started, keepingapproximatelythe same heading. In a Half Loop, the craft keeps on going straight at the top of the loop (or the bottom,
+for an inverse loop), thus executinga reverseturn. All loops require one (Half Loop), or two (Full Loop) actions.
+
+The tightness of a loop depends on how many MPs the player spends. For a Full Loop, the minimum number is the turn radius x 6; the difficulty
+thresholdistheturn radius+l (minimum 3; doublethethresholdfor rotary-wing aircraft; lighter-than-aircraft cannotperformloops). Theaircraft ends
+its movementin the same hex it started from, or any of the surroundinghexes and at a) the same altitude level, b) one above, or c) one below.
+
+A Half Loop has the samedifficulty threshold, though the minimum number of MPs is less (selectedturn radius x 3). As above, the craft ends its
+movement in either the hex it started from or any surrounding hex, but the heading is changed by 180�, and altitude must be increased (or
+decreased, for inverse Loops) by an amount equal to at leastthe selected turn radius x 1.5 and up to twice that, as desired.
+
+A pilot who fails his roll during a Loop must roll on the Aircraft Control Loss Table (see p.10) adding 1for a Half Loop, 2 for a Full Loopand 3 for
+any kind of Inverse Loop.
+
+3.4.5STACHING
+
+In Dogfightinggames, up to 30 size points can safely occupy the same hex at each altitude level
+
+3.5 Amt ATTAGHS
+
+In Dogfightinggames, the rules are treatedthe sameway as in normal (Le. ground-level) tactical combat save for one changeand
+a few additions. Note: weapon ranges remain the same as in the Air War scale.
+
+3.51 PHYSICAL ATTACHS: RAMMING
+
+Ramming is the only physical attack available inthe Dogfightingscale. As in Air War, both aircraft must be in the same hexand at
+the same altitude level, although in this case the ground-level scale is used and the defender does not get a bonus.
+
+3.5.2 POP-UP ATTACKS
+
+VTOLs and vehicleswith jump capacity canexecutea maneuver referredto as a "pop-upattack." These unitscan use landfeatures
+on the battlefield to hide behindand shield themselves from enemy fire, "popping up" briefly to spot or attack. This affects the
+attacker'saccuracy, but since it greatly reducesthe vehicle's exposureto enemy fire its chances of being hit are minimal.
+
+A pop-up attack is declared during the movement phase. The proper amount of MPs to bring the attacking vehicle out of hiding,
+to the chosen attack point and back under cover must be spent. It might be helpful to place a counter in the hex where the attack
+is declared,to serveas a reminder. Inthe actionphase,the attacker rolls as if his vehicle were at the locationwhere it declaredthe
+pop-up attack, regardless of its current position. The attack is at -1 to hit because it is a hurriedshot.
+
+The target can shoot back at any time in the same round as the pop-up attack, at a penalty of -3, even though the attacker has since
+disappeared behindcover. This representsthe snap-shot of the defenderseeing the attacker popping up and reactingto it.
+
+3.5.3 BOMBING
+
+Bombing follows the same rules as in the Air War scale, with one exception: bombing delays due to altitude. Substitute the
+following for the Delay line in the Bombing Distance Table:
+
+IIOMIWG OlSTtlWCE T t l l l E
+
+________~
+
+Altitude 1  2                  3  4  5  6-7                                  8-10  11-15  16-20  21-30 31t
+
+Delay 0     0                  0  1  1  1                                    1     2      2      2  3
+
+Altitude is the aircrafts a/titude level (in 50m increments).
+Delay is the delay in combat rounds before the attack is actually resolved.
+
+
+   OPTlONAl RUlES
+
+                             These are optional rules that can be used with any game, be it an Air War or
+                             Dogfightingcombat scenario or a straight roleplaying session. These rules
+
+               - cover special considerations such as weather effects, airdrops of both
+               - man and cargo and airlifting operations. With these rules, it is now possi-
+
+                             ble to drop troops into a battle during anything from a light drizzle to a
+                             torrential downpour, or from a pleasant breeze to the terrible tempests of
+                             the Badlands.
+                             Because of the extra complexity brought into play, the optional rules may
+                             slow down play a little, but using them can breathe new life into an old
+                             scenario. Some or all of the following rules may be used if, and only if, all
+                             the players agree to use them before the game begins.
+
+   Players who want to add a little extra realismto their game may want to use some or all of the optional rules below.
+   They give the simplified game effects of common weather phenomena, such as wind, clouds and rain.
+
+   A strongwind will affectthe flight of any given aerial object and makeflying harderfor small, lightweightaircraft- increasing the
+   chancesof a mishap or fumble. Wind is described with two parameters:Forceand Direction. Direction is self-explanatory and is
+   representedby a simple vector that is assumedto be consistent throughout the game map. The force of the wind is calculated in
+   30 kph increments -identical, in essence, to aircraft MPs
+   Wind Forceone (5 on the Beaufortscale) is equivalent to a good draft: flight with ultra-light craft (size3 or less) and lighter-than-
+   air craft will be difficult, but not impossible (add 2 to the difficulty of any maneuver).
+   Wind Force two (7 on the Beaufort scale) indicates a strong wind: flight with ultra-light and lighter-than-air craft will be nearly
+   impossible(add 4 to the difficulty of any maneuver).VTOL aircraft pilots subtract 1from their skill.
+   A typical storm hasWind Force3 (10onthe Beaufortscale): subtract 1from the Pilotingskill for fixed-wing aircraft;for VTOL craft
+   the penalty is 2 levels. Higher WF levels indicate hurricane-force winds: for each WF level above 3, increasethe skill penalty by
+   1,and call for rolls on any maneuver other than moving straight ahead.
+
+                                   Wind Force One
+                                   Wind Force Two
+                                  Wind Force Three
+
+                   1p-J I Sidewind
+                                  DIAGRAM 7: RANDOM WNID DIRECTION
+
+                                  In addition to making flight more difficult, wind also affects
+
+                              N3  an aircraft's overall movement. At the end of the movement
+                                  phase of any aircraft, move it downwind an additional number
+
+   Wind            Sidew ind      of hexes equal to the Wind Force. Do the same for any normal
+
+I        Downwind             1 # = d i e roll I of hexes for every round the bomb spends falling. or carpet-bomb trajectory. counting the appropriate number
+
+
+4.1.2 ClOUDS
+
+While clouds have little effect on an aircraft's movement, they
+do provide an important source of visual obscurement. De-
+pending on the level of detail you wish for, you can determine
+that the entire map is covered by a thick layer of clouds, or
+that thereareonly specific "cloud" areas. Inthe lattercase, cut
+the shape of the clouds out of paperor cardboard, placethem
+on the map and give them upperand lower limits in elevation
+levels. Any plane that goes "over" these clouds inside their
+limits is considered obscured.Foraddedrealism, usethewind
+rulesandmovethe cloudsbyacorresponding numberof hexes
+in the direction of the wind at the end of each turn.
+
+Different types of clouds have different Obscurement values,
+from 1 (light clouds) to 3 (heavy storm clouds). This is for
+passive (visual) detection only; clouds have no effect on Ac-
+
+tive Sensor detection, or attacks based on such detection.
+
+41.3 RAIN
+
+Rainhasan effect similar to clouds, and mainly causesvisual
+obscurement.Light rain doesnotaffectvisual detectionwithin
+4 hexes(Air War scale; Dogfighting: 20 hexes). Beyondthat it
+has an Obscurement value of 1. Medium rain has an
+Obscurement value of 1 and heavy rain has an Obscurement
+value of 2. For Active scanning, rain has no effect, except if
+the rain is actually an electrical thunderstorm; in which case,
+heavy rain hasan Obscurementof 1for Active Detection.Heavy
+rain can also affect an aircraft's flight: apply a -1 penalty to all
+Piloting skill rolls, -2 for lighter-than-air craft.
+
+4.1.4 SANDSTORMS
+
+Most common in the Badlands,sandstorms can be verydan-
+gerous for flying aircraft as powerful winds send tons of sand
+twisting into the air. Like windstorms, sandstorms are given a
+Wind Factor, which affects movement by a certain number of
+hexeseach turn. This "wind," however, isvery fickle and con-
+stantly changes direction. Roll 1 die to determine the wind
+
+direction each turn, foreachaircraft.
+
+Sandstorms are more devastatingthan windstorms of equiva-
+lent strength: treat a sandstorm as being one (1)Wind Factor
+higher for determining Piloting roll penalties and effects on
+small craft. Sandstorms have an obscurement value of 3. For-
+tunately, sandstorms usually have relatively low ceilings:
+around 1,500 meters for small storms (elevation levels: 6 for
+Air War, 30for Dogfighting)and upto 2,500 meters(10for Air
+War, 50 for Dogfighting) for big ones. Larger ones are possi-
+ble, but uncommon.
+
+The most devastating sandstorms of all are called tempests.
+Tempestsarewinds of Force4 or 5 that canthrow hundreds of
+tons of sand into the air. Ultra-light and lighter-than-air craft
+are automatically destroyed if caught within such a storm be-
+cause of their flimsy structure. Tempests are otherwise han-
+dled the same way as sandstorms.
+
+
+Airdropping is another common military and civilian use for aircraft. Large aircraft can drop paratroopers, Gears,
+vehicles, food, propaganda, etc., practically anywhere you can see the sky.
+
+4.21 PARATROOPERS
+
+Paratroopersquads are special infantry units trained in the Parachuting skill (see below). Equipped with steerable parachutes
+(paragliders), paratrooperscan drop from any height between250 to 10,000meters (altitudelevels:Air War 2 to 40, Dogfighting
+6 to 200) from aircraft flying at a speed of no greater than 20 MPs.
+
+A paratrooper unit can choose to land anywhere within a landing area whose radius is equal to the aircraft's altitude level. A
+Parachutingskill roll versus a threshold equal to one-half of the altitude level (round up; maximum 9) is required to land in a
+precisehex; otherwise,the Marginof Failure indicateshowfar the trooper($ landedfrom their intendedtarget, in hexes (direction
+is always downwind). Any collision(s) with an obstacle present in the hex is worked out immediately.
+
+The time requiredfor the drop is equalto the sum of the altitudelevelsdropped andthe number of hexes betweenthe drop hexand
+the landinghex, dividedby two, in rounds. Ittakes one roundfor a landed paratrooperto get readyfor battle,and usuallyone more
+to rendezvouswith the rest of his squad.
+
+If wind rules are used, there are a few restrictionson parachuting. Parachutingis not possiblewith a Wind Forcegreater than 2;
+even then, aWind Forceof 2 will doom the paratrooperto death if hefumbles his Parachutingskill roll. A Wind Forceof 1or 2 will
+modify a paratrooper`s possible landing area as follows: a Wind Force of 1 will halve the landing radius upwind and double it
+downwind (effectivelychanging the normally round landingarea intoan ellipse). Landing at an angle to the wind (aligned with an
+hex side), either fore or aft, will reducethe landing radius by 1/3 or leave it unchanged, respectively.With a Wind Forceof 2, the
+radius upwind is reducedto zero, downwind it is tripled. The fore radius is reduced by 2/3, while the aft radius is halved.
+
+Comolexitv:          NEH SHILL: PARACHUTING[RGI] I
+Specializations:
+Often Possessed By:                                     Simole
+                     Hiah Wind. Hiah Altiude. Niaht-time
+
+                           Skydivers, Paratroopers, Pilots
+
+Parachutingallows the character to use and control a para-
+chute or similar device and to correctly absorb the landing
+impact. The Parachuting skill includes the ability to prepare
+and pack parachutes and to make minor repairs. Theskill also
+includes how to estimate wind speed and evaluate weather
+patterns that might affect the drop.
+
+In addition to paratroopers, an aircraft equipped with a rear ramp or other special drop bay can drop a variety of cargo. The
+differenceis, cargo is dropped with unsteerableparachutes(see VehicleParachute Kit, p. 92) that fall straight down (unlessthere
+is a wind, see further). Cargo is assumedto have a "Parachutingskill" of 1for deviation purposes. Maximumspeed and height is
+the same as for troopers, though a minimum height of 750 meters (altitude level: Air War 4, Dogfighting 16) is required for the
+parachutesto open. After landing, vehicles are operational in a numberof Air War or Tacticalroundsequal to twice their Size (half
+the Size for airdroppable walker vehicles).
+
+Using the wind rules will move the landing site of airdropped cargo. For every two levels of altitude dropped, move the landing
+site one hex for each level of Wind Force, in the windward direction.Thus, cargo dropped from 2,000 meters (altitudelevel 8) in
+wind with a force of 1will land 4 hexes downwind from the drop hex, plus any deviation that might take place.
+
+Cargo can also be dropped using a procedureknown as Very Low Altitude Extraction, in which the aircraft flies very close to the
+ground (altitude level 1) and simply drops the cargo on the ground from its rear ramp. The cargo is yanked away by one or more
+"drogue" chutes, which slow it downand lessenthe impact. The rest of the shock is absorbed by aspecial pallet placedunderthe
+vehicle (see V M k i t , p.92). The aircraft`s flying speed must not exceed 8 or the item dropped will suffer damage as a normal
+crash. Characters aboard a vehicle during such a drop must make a Fitness roll versus a threshold equal to twice the aircraft's
+speed. If missed, use the Margin of Failure to calculate damage, taking the Size of the vehicle as the damage multiplier.
+
+
+c
+
+For most aircraft, airlifting requires landing, opening cargo doors and getting people, vehicles and other materiel
+in as fast as possible before taking off again. This can take quite some time (at least one round to land, one Air War
+round for an infantry squadlsingle vehicle to get in, at least one round to take off, etc.). Some VTOL vehicles,
+however, havethe Airlift Winch perk, which enables them to pick up personnel and equipment without ever having
+to land. This is ideal for campaigns on rough terrain where it is difficult, if not impossible, to land and there would
+be no other practical way to retrieve a squad in trouble.
+
+To accomplish the Airlift, the vehicle must remain stationary over the hex where the person/items to be picked up
+are situated; every two Air War rounds the plane can pick up one infantry squad or a single vehicle. Then the
+aircraft simply flies away. As usual, multiply time values by five for the Dogfighting scale.
+
+4.31 VTOL CARGO CAPACITY
+
+VTOLs (flying vehicles with a Stall Speed of 0) are often equipped with internal cargo bays. Many also routinely carry cargo
+suspended under their main body: such external cargo is called a "slung load." For game simplicity, all VTOL vehicles are
+assumedto be capable of liftinga slung load-large piecesare attachedto hardpointsvia strong cables, while smaller items are
+placed in large suspended nets.
+
+Aslung load is considered "towed" by the VTOL for game purposes. Unlike other vehicles, a VTOCs maximum lifting capacity (in
+kilograms) is equal to halfthe vehicle's mass due to the VTOL movementmode's limitations.VTOL vehicles can lift up to half their
+maximum lifting capacity (i.e., a quarter of their total mass) without a reduction in speed. Vehicles lifting between half and three-
+fourths of their total capacity are limitedto Combat Speed, and loads from three-fourthto full lifting capacity reduce the speed to
+half Combat Speed until the load is dropped. Dropping a load costs one action.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+,ti-Gear Missile      AGM  756   3/6/12/24  x  tl  0  15.12  4  Guidei
+
+iti-Aircraft Missile  AAM  2066  8/16/32/64 x  tl  0  8.30   7  Guided, Min. Range 11
+
+rburst Missile        ABM ' 508  3/6/12/24  x  0   0  2.00   6  AE='
+
+
+
+
+
+
+VEHICLE RECORD SHEET
+
+ NAME:                      w ARMOR DAMAGE w SYSTEMS DATA                        w SYSTEMS DAMAGE w
+
+WEAPONS                     10  w                      VEHICLE SPECIFICATIONS    w  w   VEHICLE
+
+            NAME                                       � SIZE:
+
+PERKS                                                  � CREW:                                                           CREW �
+                                                                                                            BONUS ACTIONS �
+              NAME                                     � BONUS ACTIONS:
+                                                                                 w
+FLAWS                                                  CREW SKILLS
+
+              NAME          20  w                      � PILOT (LVL/ATTR):
+
+                                                       � GUNNERY (LVL/ATTR):     w  w    MOVEMENT
+
+                                                       MOVEMENT                         COMBAT SPD �
+
+                                                       � PRIMARY COMBAT SPD:
+
+                            30  w                      � PRIMARY TOP SPD:               TOP SPD �
+
+                                                       � SECONDARY COMBAT SPD:          COMBAT SPD �
+
+                                                       � SECONDARY TOP SPD:             TOP SPD �
+
+                                                       � MANEUVER:                      MANEUVER �
+
+                            40  w ELECTRONICS                                    w  w   ELECTRONICS
+
+                                                       � SENSORS:                            SENSORS �
+
+                                                       � COMMUNICATION:                 COMM �
+
+                                                       � FIRE CONTROL:                  FIRE CONTROL �
+
+                            50  w                      ARMOR                     w  w   ARMOR
+
+                                                       � LIGHT DAMAGE:                  LIGHT DAMAGE �
+
+                                                       � HEAVY DAMAGE:                  HEAVY DAMAGE �
+
+                                                       � OVERKILL:                      OVERKILL �
+
+                    CODE FIREARC S M L EX Acc Dam Qty  Special  w AMMO              ww   WEAPONS
+
+                                                                           FULL  LEFT   WEAPON 01 �
+                                                                                        WEAPON 02 �
+                                                                                        WEAPON 03 �
+                                                                                        WEAPON 04 �
+                                                                                        WEAPON 05 �
+                                                                                        WEAPON 06 �
+                                                                                        WEAPON 07 �
+                                                                                        WEAPON 08 �
+                                                                                        WEAPON 09 �
+                                                                                        WEAPON 10 �
+
+                    RATING      GAME EFFECT                                         ww   PERKS
+                    RATING            GAME EFFECT
+                                                                                 AUX    PERK 01 �
+                                                                                        PERK 02 �
+                                                                                    w   PERK 03 �
+                                                                                        PERK 04 �
+                                                                                        PERK 05 �
+                                                                                        PERK 06 �
+                                                                                        PERK 07 �
+                                                                                        PERK 08 �
+                                                                                        PERK 09 �
+                                                                                        PERK 10 �
+                                                                                        PERK 11 �
+
+DEFECTS             RATING                                                   w
+
+              NAME              GAME EFFECT
+
+                                                                                                                                 221
+
+
+[Sensor Range in hm + 21 cubed
+[neploqment Range in hm +SO] squared
+
+
+     SILCORE CHARACTER SHEET
+
+A
+
+PICTURE                            t SKILLS                                                                     
+
+                                                             NAME     CPLX LVL +/-       NAME        CPLX LVL +/-
+
+PERSONAL INDENTIFICATION                                                                                  
+                                         WEAPONS
+  NAME:                                                               ACC           DAM  RANGE AMMO  ROF
+  PROFESSION:                                                   NAME
+  RANK:
+  NATIONALITY:                     
+  UNIT:
+
+DESCRIPTION
+
+ATTRIBUTES                                                                                                         Copyright �2003 Dream Pod 9. Permission granted to photocopy for personal use.
+
+     AGI     APP    BLD   CRE      FIT
+
+     INF     KNO    PER   PSY      WIL     EQUIPMENT                                                      
+
+SECONDARY TRAITS                   t
+
+     STR     HEA    STA   UD       AD
+
+PHYSICAL STATUS                    t
+
+     INJURY         SCORE ARMOR PENALTY #
+
+     FLESH WOUND               -1
+
+     DEEP WOUND                -2
+
+     INSTANT DEATH        DEAD
+
+                                           SYSTEM SHOCK                                                   
+
+248
+
+
+                                                    OGL CHARACTER SHEET
+
+                                                                                                              A
+
+                                                    SKILLS                 Bonus Total        Name             
+
+                                                               Name                                 Bonus Total
+
+PERSONAL DATA                                    .
+
+Name:
+
+Race:
+
+Occupation:
+
+XP:
+
+Vitality:
+
+Wounds:                                             WEAPON                                                        
+
+Defense:                                                             Name               Bonus Dam   Error Threat
+
+Initiative:
+
+Action Dice:                                        Range Weight Type                   Size        Special Properties
+
+Base Speed:
+
+Inspiration:
+
+Education:                                          WEAPON                                                        
+
+                                                                     Name               Bonus Dam   Error Threat
+
+ABILITY        SCORE                                Range Weight Type                   Size        Special Properties
+
+   ABILITY            MODIFIER
+   STR
+   DEX                                              EQUIPMENT                                                           
+   CON
+   INT
+   WIS
+   CHA
+
+ATTACKS               
+
+Melee:
+
+Ranged:
+
+SAVES                 
+
+Fortune:
+
+Reflex:
+
+Will:
+
+Copyright �2003 Dream Pod 9. Permission granted
+to photocopy for personal use.
+
+                                                                                                                          249

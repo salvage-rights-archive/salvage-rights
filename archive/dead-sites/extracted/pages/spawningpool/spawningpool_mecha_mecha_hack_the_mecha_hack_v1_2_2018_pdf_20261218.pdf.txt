@@ -1,0 +1,2094 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/Collections/Anime%20%26%20Cartoon%20RPGs/3%29%20Common%20Tropes%20%26%20Themes/Mecha%20%26%20Kaiju/Mecha%20Hack/The%20Mecha%20Hack_v1.2%20%5B2018%5D.pdf
+LIVE FETCH: 20261218011923 UTC
+FILE: pages/spawningpool/spawningpool_mecha_mecha_hack_the_mecha_hack_v1_2_2018_pdf_20261218.pdf
+TITLE: The Mecha Hack_v1.2 [2018].pdf
+
+A ROLEPLAYING GAME OF TITANIC WARMACHINES
+BY ABSOLUTE TABLETOP � MADE WITH THE BLACK HACK
+
+
+
+
+Absolute Tabletop
+
+         PRESENTS
+
+   A ROLEPLAYING GAME OF TITANIC WARMACHINES
+BY ABSOLUTE TABLETOP � MADE WITH THE BLACK HACK
+
+              Project Lead:       Matt Click
+    Writing and Editing:
+                                  Matt Click, Michael Barker, James Kearney, and Tim Kearney
+                      Layout:
+Original Game Design:             Matt Click
+
+             Proofreading:        David Black
+                            Art:
+                                  Tealah Hill Click
+Additional Playtesting:
+           Special Thanks:        Brandish Gilhelm (Runehammer)
+
+                                  Lloyd Collins, Darrin Jones, La'Toya Jones, and Chad Knick
+
+                                  To Robotech, Transformers, Gundam, and MechWarrior for
+                                  instilling in me a lifelong love of massive robots beating on
+                                  each other. To Barker, Tim, and James for allowing me to
+                                  devote a bunch of time and resources to my silly robot game.
+                                  And to David Black, for creating the frame upon which I have
+                                  constructed this metal monstrosity.
+
+Copyright � 2018 by Absolute Tabletop, LLC. All rights reserved. Version 1.2 - May 2018.
+
+The Mecha Hack was made with The Black Hack by David Black. The Black Hack and the Black Hack
+logo are trademarks of David Black and Gold Piece Publications. Please support The Black Hack on
+DriveThruRPG and SquareHex!
+
+Absolute Tabletop, the Absolute Tabletop logo, the Absolute Tabletop monogram, and all content
+contained herein are trademarks of Absolute Tabletop, LLC. Any reproduction or unauthorized use of the
+material or artwork contained herein is prohibited without the express written permission of Absolute
+Tabletop, LLC.
+
+This product uses the fifth edition of the world's oldest fantasy roleplaying game, published by Wizards
+of the Coast, Inc. It is licensed under the Open Game License Version 1.0a Copyright � 2000, Wizards
+of the Coast, Inc. It utilizes the System Reference Document 5.0 Copyright � 2016, Wizards of the Coast,
+Inc.; Authors Mike Mearls, Jeremy Crawford, Chris Perkins, Rodney Thompson, Peter Lee, James Wyatt,
+Robert J. Schwalb, Bruce R. Cordell, Chris Sims, and Steve Townshend, based on original material by E.
+Gary Gygax and Dave Arneson. The full text of the Open Gaming License Version 1.0a can be found at
+the back of this book.
+
+
+                 TABLE OF CONTENTS
+
+3 INTRODUCTION                  12  Quipster
+
+3   The Core Mechanic           14  Brawler
+
+                                15  Scout
+
+4 HOW TO PLAY                   16  Striker
+
+4   Testing Attributes          17  Titan
+
+4   Advantage and Disadvantage  19 MODULES
+
+5   Modifying Rolls
+
+5   Actions                     19  Creating Custom Modules
+
+5   Order of Actions            22 EQUIPMENT
+
+5   Time and Turns
+
+6   Movement and Distance       22  Light and Heavy Weapons
+
+6   Mecha and Pilot Scale       22  Proficiencies
+
+6   Initiative                  22  Weapon Qualities
+
+6   Hit Dice                    22  Consumables
+
+6   Attacking and Defending     25 ENEMIES
+
+7   Opportunity Attacks         25  Enemy Actions
+
+7   Heavy Weapons               25  Enemy Statblocks
+
+7   Unarmed Damage              25  Tougher Enemies
+
+7   Critical Damage
+
+7   Cover                       34 GAME MASTER TOOLS
+
+7   Difficult Terrain           34  Mecha Missions
+
+8   Hidden                      37  Rerouting Power
+
+8   Armor Points                37  Environmental Hazards
+
+8   Reactor Die                 37  Boss Fights
+
+8   Overheated Mecha            38  Collateral Damage
+
+8   Disabled Mecha              38  Mecha Crews
+
+9   Resting and Repairing       38  Pilot Missions and Downtime
+
+9   Gaining Levels
+
+10 BUILDING YOUR MECHA          39 LODESTAR ALPHA
+
+                                39  Overview
+
+11  Commander                   39  History
+
+11  Engineer                    40  Factions
+
+12  Maverick                    41  Locations
+
+
+INTRODUCTION
+
+The Mecha Hack is a tabletop roleplaying     In The Mecha Hack, players create their
+game of titanic warmachines and their        own hulking warmachines, loaded out with
+intrepid pilots, made with The Black Hack.   armor and weapons, and serve together
+The Mecha Hack is intended to be fast,       as pilots on a fireteam. You will battle
+fluid, and fun, with a focus on cinematic,   robotic and monstrous enemies against
+narrative gameplay derivative of the         the backdrop of a war-torn sci-fi world,
+action-oriented mecha and super robot        and prevail or falter as a team.
+subgenres. All you need to play are these
+rules, something to write with, some paper   Build your mecha. Form a fireteam. Drop
+or index cards, and a fistful of dice.       into the combat zone. It's time to suit up.
+
+You may also opt to play The Mecha Hack      THE CORE MECHANIC
+using battle maps and miniatures, but they
+are not required.                            The Mecha Hack is a d20-based system
+                                             with roll-under resolution. Anything that
+The Mecha Hack uses the world's oldest       challenges you is resolved by testing the
+fantasy roleplaying game as its foundation,  corresponding attribute with the roll of
+with important outcomes being                a d20. If you roll under the appropriate
+determined by rolling a twenty-sided die     attribute, you succeed. If you roll equal to
+(d20). Other polyhedral dice are used for    or over the corresponding attribute, you
+rolling damage, repairing mecha, resisting   fail.
+overheating, etc.
+
+                                             3
+
+
+   HOW TO PLAY
+
+The Mecha Hack is a complete game, and               opponent's beam sword, or moving
+does not require any other rules in order            stealthily through a ruined building.
+to play. Rather than creating a character
+with a species and class, players build           � System is tested for sensors and
+their own custom mecha with a pilot and              computers. Tests of System include
+chassis. The pilot and the chassis are not           scanning for hostile combatants,
+separate entities, but rather two pieces of          detecting a weak point on a foe, or
+a single character, symbiotically linked.            scrambling enemy communications.
+
+TESTING ATTRIBUTES                                � Presence is tested for a pilot's
+                                                     personal resilience and influence
+In The Mecha Hack, you test attributes               on the battlefield. Tests of Presence
+in order to overcome obstacles, attack               include intimidating enemies,
+enemies, and avoid damage. While many                instilling awe or reverence in allies, or
+mundane actions do not require rolls,                overcoming fear and uncertainty.
+anything that challenges you is resolved by
+testing the corresponding attribute. If you    ADVANTAGE AND
+roll under that attribute, you succeed. If
+you roll equal to or over that attribute, you  DISADVANTAGE
+fail. The attributes are explained in detail
+below:                                         Oftentimes, an attribute test will be
+                                               modified with either advantage or
+   � Power is tested for strength and          disadvantage.
+      attacks. Tests of Power include
+      pushing over a crumbling building,          � If you have advantage on a test, you
+      firing a beam rifle at an enemy, or            roll two d20s and take the more
+      maintaining your footing as an enemy           favorable result.
+      charges into you.
+                                                  � If you have disadvantage on a test,
+   � Mobility is tested for speed and                you roll two d20s and take the less
+      avoiding damage. Tests of Mobility             favorable result.
+      include dodging fire from an enemy
+      mortar emplacement, parrying an          While advantage and disadvantage often
+                                               occur because of pilot or chassis abilities,
+                                               the GM can also choose to reward
+
+4
+
+
+advantage or impose disadvantage for a         This is by no means a concrete list of
+variety of reasons.                            actions, but most tasks in The Mecha Hack
+                                               fall under one of these four categories. It
+While it's technically possible to have        is possible to take the same action twice -
+multiple instances of advantage or             but you must also roll your reactor die.
+disadvantage, you can never roll more
+than two d20s at one time. When applied        Mundane actions, such as communicating
+to the same roll, however, advantage and       with your fireteam or dropping a weapon,
+disadvantage cancel each other out.            can be done as free actions within reason
+                                               and at the GM's discretion.
+MODIFYING ROLLS
+                                               ORDER OF ACTIONS
+Though rolling under an attribute is
+generally all you need to succeed, some        Actions always occur in the order they
+tests require additional effort. While         are written. For instance, this commander
+performing a particularly difficult task or    ability reads: "As a use action, choose
+going toe-to-toe with an exceptionally         one close or near mecha. They can
+powerful foe, the difficulty of the test may   immediately take a single action that does
+increase, and an appropriate modifier may      not count towards their total actions, then
+be added to the roll at the GM's discretion.   your turn resumes." Using that ability
+                                               would entail taking a use action, choosing
+When fighting a powerful enemy, for            a single close or near mecha, allowing
+instance, for every hit die (HD) the enemy     them to take an action, then resuming
+has above your level, you add 1 to every       your turn, in that order.
+roll you make for any test that would
+determine the outcome of the conflict. So      TIME AND TURNS
+a level 3 mecha defending against an HD 5
+enemy's attack would add 2 to their roll.      There are two types of time tracked in The
+                                               Mecha Hack: moments and minutes.
+ACTIONS                                        Moments are used during combat and
+                                               other fast-paced, action-oriented scenes.
+During your turn, you can perform any two      Minutes are used when exploring and
+actions. The available action types are:       traveling. A GM may advance the clock
+                                               as they see fit, and may also substitute
+   � Move to a near location.                  minutes for hours, days, or even months,
+                                               depending on what the mission requires.
+   � Attack an enemy in range.                 Generally, one minute equals 10
+                                               moments.
+   � Test an attribute to complete a task.
+                                                                                            5
+   � Use pilot, chassis, or module abilities.
+
+
+            TACTICAL DISTANCES
+
+   Range    Actions                            Meters  Squares
+    Close        -                                10        1
+    Near         1                                30        6
+                 2                                60       12
+     Far        3+                               90+
+   Distant                                                18+
+
+MOVEMENT AND DISTANCE                          turn before enemies; if they fail, they take
+                                               their turn after enemies. Both initiative
+There are four abstract ranges for             groups - before enemies and after
+measuring distance: close, near, far, and      enemies - decide their individual turn
+distant. Close locations can be reached        order amongst themselves.
+without using a move action. You can
+move to a near location with a single move     HIT DICE
+action. You can use two move actions to
+move somewhere far. Anything beyond far        Hit dice (HD) represent a mecha's power
+is considered distant, and requires three      level and are determined by their chassis.
+or more move actions to reach.                 Enemy hit dice represent an enemy's
+                                               power level, and determine how much
+If you are playing a more tactical game or     damage they do, and how many hit points
+prefer concrete distances, you can use the     they have.
+Tactical Distances table for reference.
+                                               ATTACKING AND DEFENDING
+MECHA AND PILOT SCALE
+                                               When you attack an enemy, you generally
+The Mecha Hack uses two separate               test Power to determine if you hit. When
+scales for mecha and pilots. If your pilot is  you are attacked, you generally test
+outside of their mecha chassis, you must       Mobility to avoid taking damage. Some
+use pilot scale to determine distance and      module abilities or enemy actions (or the
+size.                                          GM's discretion) may create exceptions to
+                                               these rules.
+In pilot scale, assume all distances and
+sizes are only one-tenth of mecha scale.       The damage you deal is determined by
+Pilots outside of their mecha do not have      your chassis, while enemy damage is
+access to chassis or module abilities. Pilots  based on their HD.
+cannot damage mecha, and conversely,
+mecha weapons immediately kill pilots on       To make a melee attack, your target
+a hit.                                         enemy must be at close range. Ranged
+                                               attacks against close and distant enemies
+INITIATIVE                                     have disadvantage.
+
+When battle breaks out, every mecha
+involved must roll initiative. Each mecha
+tests their Mobility or System (whichever
+is higher) - if they succeed, they take their
+
+6
+
+
+OPPORTUNITY ATTACKS                        CRITICAL DAMAGE
+
+If your mecha is within close range of an  Remember - the lower your d20 roll, the
+enemy and you use a move action to move    better. If you roll a 1 on an attack roll, it's
+away from that enemy, the enemy can        a critical success, and you can double
+immediately make an opportunity attack     the damage rolled. Likewise, if you roll a
+against you. Your turn then resumes. The   20 when avoiding an attack, it's a critical
+same rule applies to enemies moving out    failure, and you take double damage and
+of close range of player mecha. Hidden     must roll your reactor die.
+mecha and enemies do not provoke
+opportunity attacks.                       COVER
+
+HEAVY WEAPONS                              While in cover, you have advantage on
+                                           Mobility tests made to avoid ranged
+Larger, more powerful weapons like beam    attacks. If an enemy is in cover, you have
+rifles, chain guns, and rocket launchers   disadvantage on ranged attacks against
+are considered heavy weapons, and          them. Cover can be a crumbling wall,
+require two hands to wield. You add 2 to   dense wilderness, an asteroid, etc. It is up
+both attack and damage rolls with heavy    to the Game Master to determine if you or
+weapons - they're more difficult to aim,   an enemy has cover.
+but deal more damage.
+                                           DIFFICULT TERRAIN
+UNARMED DAMAGE
+                                           Battles often occur among ruined cities,
+When you attack without a weapon, or       thick wilderness, or space debris. Areas
+attempt to use improvised weapons or       of difficult terrain require twice as many
+maneuvers, you deal one damage die         move actions to move through (so, moving
+lower than your standard damage die. For   to a near location through difficult terrain
+instance, a mecha with a damage die of d6  requires two move actions). This penalty
+would deal d4 damage on unarmed and        only applies to the movement spent inside
+improvised attacks.                        the difficult terrain.
+
+                                           7
+
+
+HIDDEN                                           DISABLED MECHA
+
+You can test Mobility to become hidden, at       When you are reduced to 0 HP, your
+the discretion of the GM. Typically, you will    mecha becomes disabled. A disabled
+need sufficient cover in order to become         mecha cannot take actions until
+hidden. You cannot be targeted by attacks        repaired, and automatically fails all tests.
+while hidden, but become immediately             Additionally, when you become disabled,
+visible if you make an attack or can no          you must roll on the Disabled Mecha table
+longer reasonably be hidden.                     to see what occurs - the effects last until
+                                                 you complete a long rest.
+ARMOR POINTS
+
+Your mecha's armor provides protection
+by reducing incoming damage with armor
+points. Each type of armor, light or heavy,
+provides armor points. When you're dealt
+damage, you can choose to spend a
+number of your remaining armor points to
+reduce the damage by an equal amount.
+Once the points are used to reduce
+damage, you must complete a rest to
+regain them. If you have no armor points
+left, you take damage as normal.
+
+REACTOR DIE
+
+The reactor is the heart of your mecha,
+and many abilities rely on its energy.
+Your mecha chassis has a reactor die
+type associated with it. When you take
+the same action twice in one turn, use
+certain chassis or module abilities, or take
+damage from a critical hit, you must roll
+your reactor die. If the roll is a 1 or 2, your
+reactor die is downgraded to the next
+lowest die in the following chain: d20 >
+d12 > d10 > d8 > d6 > d4.
+
+When you roll 1 or 2 on a d4 reactor
+die, your mecha becomes overheated.
+Your reactor die remains a d4 until you
+complete a rest.
+
+OVERHEATED MECHA
+
+An overheated mecha cannot take actions,
+and has disadvantage on all tests. You skip
+your next turn to expel heat and cool off,
+and lose the overheated condition at the
+start of the following turn.
+
+8
+
+
+DISABLED MECHA
+
+d8 Effect
+ 1 Your sensors are fried. You have disadvantage on System tests.
+ 2 You lose the use of an arm. You cannot use heavy weapons or both hands.
+ 3 You are hobbled. You have disadvantage on Mobility tests.
+ 4 Your targeting systems are malfunctioning. You have disadvantage on attacks.
+ 5 Your comm systems are down. You cannot communicate.
+ 6 You are severely damaged. You have disadvantage on all tests.
+ 7 You take permanent damage. Remove one module. It is destroyed.
+ 8 Your mecha is destroyed and your pilot is ejected.
+
+RESTING AND REPAIRING                         your mecha and sleeping for a few hours.
+                                              You can only gain the benefits from a long
+You cannot gain more hit points than your     rest once per day.
+maximum, and can never be reduced
+below 0 hit points. If you regain hit         GAINING LEVELS
+points while disabled, you are no longer
+considered disabled.                          You can improve your mecha by defeating
+                                              enemies and overcoming obstacles. For
+A short rest, considered an hour or           every significant milestone reached, you
+more, allows you to regain armor points       gain one level. This is mostly left to the
+up to your maximum, roll one hit die to       GM's discretion.
+regain hit points up to your maximum,
+and upgrade your reactor die by one step      When you level up, your maximum hit
+up to your maximum. This represents           points increase by rolling your mecha's hit
+refueling, making minor repairs, venting      die. You also roll a d20 for each attribute
+excess heat, etc.                             - if the result is higher than the attribute's
+                                              current value, that attribute increases by 1.
+A long rest, considered eight or more
+hours, allows you to regain hit points up to  At levels 3, 6, and 9, you also get to choose
+your maximum and restore your reactor         a new module for your mecha.
+die up to its maximum. This represents
+making major repairs or modifications to      The maximum level for mecha is 10.
+
+                                                                                 9
+
+
+    BUILDING YOUR MECHA
+
+To create your pilot and mecha, follow       choose your callsign.
+these steps:
+                                             CHOOSE A MODULE
+   1. Roll your attributes.
+                                             Every mecha begins with a module that
+   2. Choose a pilot and roll (or choose) a  grants a unique boost or ability. Choose
+      record.                                from the list of possibilities to customize
+                                             your mecha.
+   3. Choose a chassis and roll (or choose)
+      a callsign.                            BUY EQUIPMENT
+
+   4. Choose a starting module.              If you didn't use your chassis' starting gear,
+                                             you get 120 credits. You can use these
+   5. Buy equipment (if you didn't opt for   credits to buy weapons and armor for
+      starting equipment).                   your mecha.
+
+ROLL ATTRIBUTES
+
+Attributes in The Mecha Hack are
+generated by rolling 3d6 down-the-line
+in the following order: Power, Mobility,
+System, and Presence.
+
+If you roll a 15 or higher on any one
+attribute, you must roll the next attribute
+with 2d6 + 3, instead of 3d6. Once all
+attributes are generated, you may swap
+two attributes of your choice.
+
+CHOOSE A PILOT
+
+There are four unique pilot archetypes in
+The Mecha Hack: commander, engineer,
+maverick, and quipster. Your pilot grants
+bonuses to a handful of attributes, and
+also includes a single unique ability. Once
+you've chosen your pilot type, roll for or
+choose a record.
+
+CHOOSE A CHASSIS
+
+There are four unique mecha chassis in
+The Mecha Hack: brawler, scout, striker,
+and titan. Your chassis determines your
+damage die, hit die, reactor die, and
+weapon and armor proficiencies. It also
+grants two unique abilities. Once you've
+chosen your mecha chassis, roll for or
+
+10
+
+
+COMMANDER
+
+   Commanders are natural-born leaders
+   and skilled tacticians. They represent the
+   heart and soul of a fireteam, and lead
+   their allies to victory against all odds.
+
+  CAPABLE LEADER
+
+   Commanders add 2 to Power and 1 to
+   Presence.
+
+  BATTLE TACTICS
+
+   As a use action, choose one close or
+   near mecha. They can immediately take a
+   single move or attack action that does not
+   count towards their total actions, then
+   your turn resumes.
+
+             ENGINEER
+
+                                                                Engineers are top-notch mechanics and
+                                                                mecha medics. They keep their fireteam
+                                                                up and fighting at peak efficiency.
+
+                                          GEARHEAD
+
+                                                                Engineers add 2 to System and 1 to
+                                                                Mobility.
+
+                                          QUICK FIX
+
+                                                                As a use action, reduce your AP by 1 to
+                                                                restore 2 HP to a close mecha.
+
+                                                                                                  11
+
+
+MAVERICK
+
+    Mavericks are ace pilots with unmatched
+    skill and hard-to-shake troublemaking
+    streaks. They excel in combat, where their
+    reckless nature can be a boon to their
+    fireteam.
+
+  ACE PILOT
+
+    Mavericks add 2 to Mobility and 1 to
+    Power.
+
+  RECKLESS ATTACK
+
+    When you make a successful attack, you
+    can choose to reduce your AP by 2 to roll
+    one additional damage die.
+
+             QUIPSTER
+
+                                                                 At first glance, the quipster's nonchalant
+                                                                 demeanor might mark them as the weak
+                                                                 link of a fireteam - but their jovial nature
+                                                                 belies a deep, heartfelt magnitude that
+                                                                 can boost the morale of their fireteam
+                                                                 and ensure victory.
+
+                                           LOVABLE OAF
+
+                                                                 Quipsters add 2 to Presence and 1 to
+                                                                 System.
+
+                                           INSPIRING SPEECH
+
+                                                                 As a use action, choose a close or
+                                                                 near mecha. They can choose to gain
+                                                                 advantage on a single test made before
+                                                                 the start of your next turn.
+
+12
+
+
+                                                      RECORD
+d10 Record
+
+ 1 I'm the sole survivor of a horrific battle.
+ 2 I used to serve in an enemy faction, but defected.
+ 3 Though I've seen countless battles, I have yet to make a confirmed kill.
+ 4 I'm an amnesiac. Much of my past is missing - but I remember how to fight.
+ 5 My family was collateral damage in a battle.
+ 6 I've been forced to fight since I was a child.
+ 7 A loved one of mine is fighting on the other side of this war.
+ 8 I have yet to see combat outside of a training simulator.
+ 9 I once took pity on an enemy and let them live.
+ 10 I'm infamous for my ruthlessness in combat.
+
+                                                                                                 13
+
+
+BRAWLER  The brawler chassis excels    d8
+         at closing the distance on
+         the battlefield and dishing    HIT DIE
+         out damage up close.
+         It is designed to outlast     d8
+         opponents in close-quarters
+         combat.                      DAMAGE DIE
+
+         STARTING HIT POINTS
+
+         1d8 + 4
+
+         WEAPONS AND ARMOR
+
+         All armor, all weapons,       d6
+         shields
+                                      REACTOR DIE
+         LEVELLING UP
+
+         Roll your hit die to gain
+         new hit points. Roll to see if
+         attributes increase, rolling twice for
+         Power and Mobility. At levels 3, 6, and 9,
+         gain a new module.
+
+         STARTING EQUIPMENT
+
+         Comlink, laser axe (light melee weapon),
+         submachine gun (light ranged weapon),
+         shield (+2 AP), light armor (+3 AP)
+
+         CRIPPLING DAMAGE
+
+         You score a critical success and deal
+         critical damage on attack rolls of 1 or 2.
+
+         CHARGING STRIKE
+
+         As a move action, immediately move to
+         a near enemy and make a melee attack
+         against them. Roll your reactor die.
+
+14
+
+
+The scout is a light, quick   d6             SCOUT
+mecha chassis, excelling at
+concealment and hit-and-       HIT DIE
+run tactics. The scout can
+use its cloak generator to    d6
+become hidden even without
+the use of cover.            DAMAGE DIE
+
+STARTING HIT POINTS
+
+1d6 + 4
+
+WEAPONS AND ARMOR
+
+Light armor, light            d6
+weapons, shields
+                             REACTOR DIE
+LEVELLING UP
+
+Roll your hit die to gain
+new hit points. Roll to see if
+attributes increase, rolling twice for
+Mobility and System. At levels 3, 6, and 9,
+gain a new module.
+
+STARTING EQUIPMENT
+
+Comlink, dagger (light melee weapon),
+revolver (light ranged weapon), light
+armor (+3 AP)
+
+AMBUSH
+
+You have advantage on attacks made
+while hidden, and deal 1d6 additional
+damage.
+
+CLOAKING FIELD
+
+As a use action, activate your cloaking
+field and become hidden. Roll your
+reactor die.
+
+                                             15
+
+
+STRIKER  The striker is a well-          d8
+         rounded, balanced mecha
+         chassis that excels in both      HIT DIE
+         combat and utility. Its
+         reactor has the greatest        d8
+         capacity of all four chassis,
+         and it has the unique ability  DAMAGE DIE
+         of restoring the reactor
+         energy of its allies.           d8
+
+         STARTING HIT POINTS            REACTOR DIE
+
+         1d8 + 4
+
+         WEAPONS AND ARMOR
+
+         Light armor, all weapons,
+         shields
+
+         LEVELLING UP
+
+         Roll your hit die to gain new hit points.
+         Roll to see if attributes increase, rolling
+         twice for System and Presence. At levels
+         3, 6, and 9, gain a new module.
+
+         STARTING EQUIPMENT
+
+         Comlink, sword (light melee weapon),
+         submachine gun (light ranged weapon),
+         shield (+2 AP), light armor (+3 AP)
+
+         ADAPTABLE ROBOTICS
+
+         When you roll a 20 on a test, you can
+         choose to reroll the die. You must use the
+         new roll.
+
+         REACTOR CHARGE
+
+         As a use action, choose a close mecha.
+         Their reactor die improves by one step,
+         up to its maximum. Roll your reactor die.
+
+16
+
+
+The titan is a heavily       d10            TITAN
+armored mecha chassis,
+relying on thick steel and    HIT DIE
+brute force to outlast
+the enemy. They excel        d6
+at absorbing damage and
+protecting their allies.    DAMAGE DIE
+
+STARTING HIT POINTS
+
+1d10 + 4
+
+WEAPONS AND ARMOR
+
+All armor, all weapons,      d6
+shields
+                            REACTOR DIE
+LEVELLING UP
+
+Roll your hit die to gain
+new hit points. Roll to see if
+attributes increase, rolling twice for
+Presence and Power. At levels 3, 6, and 9,
+gain a new module.
+
+STARTING EQUIPMENT
+
+Comlink, chaingun (heavy ranged weapon
+[+2 attack and damage]), heavy armor
+(+5 AP)
+
+KINETIC ABSORBERS
+
+If a close mecha would take damage, you
+can choose to take that damage instead.
+
+ENERGY SHIELD
+
+As a use action, choose yourself or
+another close or near mecha. Roll your
+reactor die. Once at any point before the
+start of their next turn, the mecha may
+roll 1d4 and reduce incoming damage by
+the result.
+
+                                            17
+
+
+                    CALLSIGN
+
+    d20  Forename             Surname
+                                 Alpha
+    1    Breaker                 Zero
+                                Heavy
+    2    Wing                   Epoch
+                                 Ethos
+    3    Dagger
+                              Mammoth
+    4    Gladiator             Midnight
+                               Paragon
+    5    Crimson
+                                Raven
+    6    Hunter               Crusader
+
+    7    Phobia                 Lucifer
+                                Danger
+    8    Viking                 Zenith
+                              Harmony
+    9    Saber                  Jigsaw
+
+    10   Vortex                   Eon
+                               Fathom
+    11   Tanker                Horizon
+                                Romeo
+    12   Nomad
+                                 Echo
+    13   Vulcan
+
+    14   Colossus
+
+    15   Oracle
+
+    16   Jester
+
+    17   Viper
+
+    18   Prophet
+
+    19   Voodoo
+
+    20   Paladin
+
+18
+
+
+                  MODULES
+
+Modules represent powerful add-ons or            � Is it offensive, defensive, or utility?
+upgrades for your mecha. You choose one
+module when you create your mecha, and           � Is it active or passive? If active, what
+gain new ones at levels 3, 6, and 9. Some           kind of action does it require?
+of the modules grant passive bonuses,
+while others need to be activated by using       � If it deals damage, is that damage
+actions and/or rolling your reactor die. You        in-line with existing modules and
+cannot have more than one of the same               weapons?
+module unless otherwise specified.
+                                                 � Does it require rolling your reactor
+CREATING CUSTOM MODULES                             die to use?
+
+To create modules beyond the ones             Answering these questions should enable
+presented in this section, consider the       you to create countless awesome modules
+following:                                    for your mecha. Draw inspiration from
+                                              your favorite mecha properties, use
+   � What purpose does the module             existing modules as a foundation, and
+      serve?                                  work with your Game Master to develop
+                                              the module you envision in your head.
+
+       Name              OFFENSIVE MODULES
+   Chest Beam
+                  Effect
+     Grappler
+ Missile Barrage  As an attack action, test Power. If you succeed, one close
+Quake Generator   enemy takes 1d8 damage and is pushed to near range. Roll
+                  your reactor die.
+   Siege Mode
+   Static Cloud   As a use action, test Power. If you succeed, deal 1d4 damage
+ Targeting Array  to a near enemy, and pull them into close range. Roll your
+                  reactor die.
+
+                  As an attack action, test Power. If you succeed, deal 4d4
+                  damage, divided as you choose between enemies at near or
+                  far range. Roll your reactor die.
+
+                  As an attack action, test Presence. If you succeed, deal 1d6
+                  damage to 2 close enemies and push them to near range. Roll
+                  your reactor die.
+
+                  As a use action, enter siege mode. Roll your reactor die. You
+                  add 2 damage to all ranged attacks, but have disadvantage on
+                  Mobility tests and cannot move until you take a use action to
+                  exit siege mode.
+
+                  As a use action, test Mobility. If you succeed, deal 1d4 damage
+                  to 2 close enemies and become hidden. Roll your reactor die.
+
+                  As a use action, test System. If you succeed, gain advantage on
+                  your next attack against an enemy. Roll your reactor die.
+
+                                                                                   19
+
+
+            Name                 DEFENSIVE MODULES
+      Barricade Mode
+                          Effect
+    Exothermic Plating
+       Nano Shroud        As a use action, enter barricade mode. Roll your reactor die.
+      Particle Barrier    You reduce incoming damage by half and provide cover to
+                          yourself and close mecha, but have disadvantage on Mobility
+    Reflective Shielding  tests and cannot move until you take a use action to exit
+    Retractable Shield    barricade mode.
+
+                          When you are dealt damage by a melee attack, you can
+                          choose to deal 1d6 damage to that enemy. Roll your reactor
+                          die.
+
+                          As a use action, regain 1d4 armor points. Roll your reactor die.
+
+                          As a use action, create an area of cover big enough for
+                          2 mecha. The barrier lasts until you dismiss it or use this
+                          module to create a new one. Roll your reactor die.
+
+                          When you are dealt damage by a ranged attack, you can
+                          choose to deal 1d6 damage to that enemy. Roll your reactor
+                          die.
+
+                          You can wield a shield that doesn't require hands to use.
+
+20
+
+
+        Name                 UTILITY MODULES
+   Booster Sprint
+                    Effect
+      Frag Mines
+       Jump Jets    Move twice with a single move action. Roll your reactor die.
+     Rocket Fists
+                    As a use action, plant a mine. Roll your reactor die. On your
+    Sentry Turret   turn, as a use action, deal 1d6 damage to all enemies within
+                    close range of the mine. The mine is then destroyed.
+Shoulder Hardpoint
+   Super Reactor    As a move action, move instantly to a far location without
+    Vehicle Mode    provoking opportunity attacks and ignoring difficult terrain.
+                    Roll your reactor die.
+
+                    You roll your standard damage die for unarmed and
+                    improvised attacks.
+
+                    As a use action, drop an immobile sentry turret. Roll your
+                    reactor die. On your turn, as a use action, test Power to deal
+                    1d6 damage to an enemy within close or near range of the
+                    sentry turret. If you roll a 1 or 2 on the damage die, the sentry
+                    turret runs out of ammo after it deals that damage.
+
+                    You can mount a ranged weapon on your shoulder that
+                    doesn't require hands to use.
+
+                    Increase your reactor die by one die type.
+
+                    As a use action, enter vehicle mode. Roll your reactor die. You
+                    ignore difficult terrain, have advantage on Mobility tests, and
+                    reduce all movement by 1 action. You cannot attack until you
+                    use a use action to exit vehicle mode.
+
+                                                                                       21
+
+
+                         EQUIPMENT
+
+Weapons and armor in The Mecha Hack           PROFICIENCIES
+are handled abstractly and narratively. A
+light ranged weapon, for instance, could      While wielding a weapon you are not
+be any number of things - from a revolver     proficient with, you have disadvantage on
+to a submachine gun - but mechanically        all attack rolls with that weapon. If your
+they all work the same. Similarly, armor      mecha is outfitted with armor you are not
+could represent thick steel plates, a         proficient with, you have disadvantage
+reflective coating of alien metal, or energy  on all tests made to avoid damage while
+shields.                                      wearing that armor.
+
+LIGHT AND HEAVY WEAPONS                       WEAPON QUALITIES
+
+Light weapons include things like beam        Some weapons have additional benefits
+swords, laser axes, revolvers, and            and effects. These are represented by
+submachine guns. Light weapons can be         weapon qualities. It's rare to start out
+wielded with one hand. Heavy weapons          with a weapon upgraded by a quality, but
+include things like plasma polearms, beam     they can often be scavenged from fallen
+rifles, and rocket launchers. They add 2 to   enemies or created with enough time and
+their attack and damage rolls, and require    resources.
+two hands to wield.
+                                              CONSUMABLES
+
+                                              Consumable items can be used a single
+                                              time before they are lost. These items can
+                                              often be scavenged from fallen enemies.
+
+                         BASIC EQUIPMENT
+
+                Item     Cost  Notes
+              Comlink     10
+     Light Melee Weapon   20   Communicate with fireteam and other allies
+    Heavy Melee Weapon    50   One-handed
+    Light Ranged Weapon   40   Two-handed; +2 attack and damage
+    Heavy Ranged Weapon  100   One-handed
+           Light Armor    40   Two-handed; +2 attack and damage
+                               +3 Armor Points
+          Heavy Armor     70   +5 Armor Points; disadvantage on Mobility tests to
+                               become hidden
+               Shield     25   One-handed; +2 Armor Points
+
+22
+
+
+  Name                  WEAPON QUALITIES
+     Arc
+            Notes
+Chainblade
+            When you damage an enemy with this weapon, you can choose
+ Corrosive  to roll your reactor die. If you do, the enemy loses its next turn.
+   Deadly
+  Plasma    Melee only. When you damage an enemy with this weapon, you
+   Quick    can choose to roll your reactor die. If you do, roll and deal your
+   Sniper   damage a second time.
+  Thrown
+            When you damage an enemy with this weapon, that enemy takes
+            1d4 additional damage at the start of its next turn.
+
+            You can choose to reroll your damage die with this weapon, and
+            must take the second result.
+
+            This weapon's damage cannot be reduced by armor or shields.
+
+            Light only. You deal unarmed damage with this weapon, but can
+            make two attacks with it using a single attack action.
+
+            Ranged only. If you do not use a move action, you have
+            advantage on a single attack on the same turn.
+
+            Light melee only. You can attack near enemies with this weapon,
+            which returns to your hand immediately after the attack.
+
+                                                                                 23
+
+
+                            CONSUMABLES
+
+            Item      Cost  Notes
+         Boost Kit    100
+    Explosive Rounds   60   As a use action, activate the boost kit. You regain 1d4
+       Grenade, Arc    50   armor points and upgrade your reactor die by one step
+      Grenade, Frag    40   (up to its maximum).
+    One-Shot Module   125
+      Repair Nanites   50   As a use action, load explosive rounds. Your ranged
+     Scouting Drone    80   attacks deal an additional 1d6 damage until your reactor
+     Sensor Jammer     50   die is downgraded.
+
+                            As an attack action, test Power to deal 1d4 damage to 1
+                            near enemy and 1 other enemy close to it. Enemies dealt
+                            damage by this attack lose their next turn.
+
+                            As an attack action, test Power to deal 2d6 damage to 1
+                            near enemy and 1 other enemy close to it.
+
+                            You recreate the effects of any one module of your
+                            choice that requires an action. You or the GM must
+                            choose the module when you acquire this item.
+
+                            As a use action, restore 1d4 + 1 HP to yourself or
+                            another close mecha.
+
+                            As a use action, deploy a scouting drone. It lasts for 1
+                            minute and is automatically destroyed if attacked. You
+                            can perceive through it for the duration, and use move
+                            actions to move it on your turn.
+
+                            As a use action, you and 1 other close or near mecha
+                            become hidden.
+
+24
+
+
+ENEMIES
+
+Presented in this chapter are some             ENEMY DAMAGE AND HP
+example enemies for your players to
+contend with. The fireteam might battle        Enemy HD  Damage  Max HP
+enemy mecha, armored tanks, or even                   1     1d4       8
+monstrous alien entities. It's easy to reskin         2     1d6      16
+these foes, or mix and match their abilities          3     1d8      24
+to create entirely new enemies.                       4    1d10      32
+                                                      5    1d12      40
+ENEMY ACTIONS                                         6     2d6      48
+                                                      7     2d8      56
+On their turn, enemies can move and                   8     3d6      64
+make one attack, as listed on their                   9    2d10      72
+statblock.                                           10    2d12      80
+
+ENEMY STATBLOCKS
+
+Enemy statblocks all contain similar
+information, designed to be easily
+referenced in the heat of battle.
+
+Name and HD: At the top of the statblock,
+you'll find the enemy's name, followed
+by its HD (which also dictates its average
+damage and how much HP it has).
+
+Flavor Text: A brief description of the
+enemy and its armament.
+
+Traits: Enemies have traits that grant
+passive bonuses like increased armor.
+
+Attacks: Each attack has a name; followed
+by which attribute it is tested against; how
+many mecha it can target, and at what
+range; and finally, damage and effects.
+
+Recharge: Some attacks indicate a
+"Recharge," which means you must roll
+a d6 on the start of that enemy's turn to
+determine if the attack is available.
+
+TOUGHER ENEMIES
+
+To present a real challenge, increase an
+enemy's HD, which will up both its HP and
+average damage output (see the Enemy
+Damage and HP table), as well as the
+difficulty of tests made against it. You can
+also include actions or passive traits from
+other statblocks to make a solo enemy
+more challenging.
+
+                                                                                                  25
+
+
+    JUMP-POD                                                                      HD 1
+
+    Bipedal mecha with guided missiles and powerful limbs for hopping.
+
+    Leap Reach far locations in one move
+
+    Beam Spitters Attack: Mobility, 1 close or near target, 1d4 damage
+
+    Guided Rocket Pods Attack (Recharge 5-6): System, 2 near targets, 1d6 damage
+
+    KAIJU SPAWNLING                                                               HD 1
+
+    Fledgling alien monstrosity, newly hatched and ravenously hungry.
+
+    Acidic Blood Deal 1 damage to close enemies after taking damage
+
+    Rending Claws Attack: Mobility, 1 close target, 1d6 damage
+
+    Dorsal Spines Attack: Mobility, 1 near target, 1d4 damage
+
+                                        LABOR BOT                                 HD 1
+         Heavy construction mecha with fading paint and rusting joints.
+      Thick Plating Reduce incoming damage by 1
+
+                   Fists Attack: Mobility, 1 close target, 1d4 damage
+    Welding Beam Attack: Mobility, 1 near target, 1d4 damage
+
+                                         MECHA RECRUIT                            HD 1
+      Standard-issue, off-the-assembly-line infantry mecha with a basic loadout.
+
+          Thick Plating Reduce incoming damage by 1
+            Shield Bash Attack: Mobility, 1 close target, 1d4 damage
+
+    Submachine Gun Attack: Mobility, 1 near target, 1d6 damage
+
+    MECHA SNIPER                                                                  HD 1
+
+    Military mecha outfitted with active camo, hefting a long-range beam rifle.
+
+    Active Camo Disadvantage on System tests to spot this enemy
+
+    Sharpshooter Deal 1d4 additional damage to far enemies
+
+    Bayonet Attack: Mobility, 1 close target, 1d4 damage
+
+    Long-Range Beam Rifle Attack: Mobility, 1 near or far target, 1d6 damage
+
+26
+
+
+ANTI-MECHA HOVERTANK                                                          HD 2
+
+Heavily armed and armored hover tank designed to combat mecha.
+
+Thick Plating Reduce incoming damage by 1
+
+Hover Ignore difficult terrain
+
+Armor-Piercing Cannon Attack: Mobility, 1 near or far target, 1d8 damage
+
+Chain Gun Attack: Mobility, 2 close or near targets, 1d4 damage
+
+                          FRONTIER PATROL MECHA                               HD 2
+Lightly armored military mecha, fully outfitted for ranging on the frontier.
+
+  Thick Plating Reduce incoming damage by 1
+        Laser Axe Attack: Mobility, 1 close target, 1d6 damage
+
+  Machine Gun Attack: Mobility, 1 near target, 1d6 damage
+
+KAIJU DRONE                                                                   HD 2
+
+Building-sized alien monstrosity of alien origin; it emits a beam of energy from its maw.
+
+Acidic Blood Deal 1 damage to close enemies after taking damage
+
+Rending Claws Attack: Mobility, 1 close target, 1d6 damage
+
+Maw Beam Attack: Mobility, 1 near or far target, 1d8 damage
+
+Thundering Roar Attack (Recharge 5-6): Presence, 1 close or near target,
+                             roll reactor die
+
+MECHWALKER                                                                    HD 2
+
+Spider-like mechanical menace, which braces itself to fire its immense thunder cannon.
+
+Thick Plating Reduce incoming damage by 1
+
+Beam Spitters Attack: Mobility, 2 close or near targets, 1d6 damage
+
+Thunder Cannon Attack (Recharge 5-6): Mobility, 1 near or far target,
+                             1d10 damage
+
+                              SALVAGER BERSERKER                              HD 2
+Junker mecha, haphazardly welded together; wields vicious melee weapons.
+
+           Frenzied Deal 1d4 additional damage to close enemies
+      Plasma Axe Attack: Mobility, 1 close target, 1d6 damage
+ Throwing Axes Attack: Mobility, 1 near target, 1d6 damage
+
+                                                                                           27
+
+
+                            HEAVY CONSTRUCTION BOT                      HD 3
+      Massive labor mech with heavy armor and incredible power output.
+      Thick Plating Reduce incoming damage by 2
+
+                   Fists Attack: Mobility, 1 close target, 1d10 damage
+    Welding Beam Attack: Power, 1 near target, 1d6 damage
+
+    ION EMPLACEMENT                                                     HD 3
+
+    Large ion cannon, insanely accurate even at great range.
+
+    Immobile Cannot move
+
+    Barricaded Provides cover to close allies
+
+    Point-Defense Turret Attack: Mobility, 1 close or near target, 1d8 damage
+
+    Ion Barrage Attack (Recharge 5-6): System, 2 far or distant targets,
+                         roll reactor die
+
+    KAIJU BARON                                                         HD 3
+
+    Hulking alien monstrosity with a maw big enough to crush mecha.
+
+    Acidic Blood Deal 2 damage to close enemies after taking damage
+
+    Crushing Bite Attack: Power, 1 close target, 1d10 damage
+
+    Maw Beam Attack: Mobility, 1 near or far target, 1d8 damage
+
+    Thundering Roar Attack (Recharge 5-6): Presence, 2 close or near
+                                 targets, roll reactor die
+
+    MECHA ACE                                                           HD 3
+
+    Fully outfitted, battle-worn mecha piloted by an ace.
+
+    Ace Can move and make two attacks
+
+    Beam Sword Attack: Mobility, 1 close target, 1d8 damage
+
+    Beam Rifle Attack: Mobility, 1 near or far target, 1d8 damage
+
+    Flashbang Attack (Recharge 5-6): System, 2 close or near targets,
+                       gain disadvantage on next test
+
+    MECHWALKER DISABLER                                                 HD 3
+
+    Specialized spider-mech designed to knock out enemy mecha.
+
+    Thick Plating Reduce incoming damage by 2
+
+    Beam Spitters Attack: Mobility, 2 close or near targets, 1d8 damage
+
+    EMP Blast Attack: System, all close or near targets, roll reactor die
+
+28
+
+
+                                   AEON MECHA                                     HD 4
+        Alien-enhanced, bleeding-edge mecha with energy weapons.
+Energy Shields Reduce incoming damage by 1d4
+   Beam Sword Attack: Mobility, 1 close target, 1d10 damage
+Beam Spitters Attack: Mobility, 2 near targets, 1d8 damage
+
+ANTI-MECHA STRIKE TEAM                                                            HD 4
+
+Squad of foot soldiers outfitted with power armor, armed with mecha-killing weapons.
+
+Active Camo Disadvantage on System tests to spot this enemy
+
+Vulcan Cannons Attack: Mobility, 1 close or near target, 1d8 damage
+
+Plasma Grenades Attack (Recharge 5-6): Mobility, 2 close or near targets,
+                              1d10 damage and roll reactor die
+
+FAST-ATTACK HOVERCRAFT                                                            HD 4
+
+Fast, armored hovercraft designed to outmaneuver mecha.
+
+Thick Plating Reduce incoming damage by 2
+
+Hover Ignore difficult terrain
+
+Chain Gun Attack: Mobility, 2 close or near targets, 1d8 damage
+
+Tow Cables Attack: Power, 1 close target, lose next turn
+
+JUMP-POD HEAVY                                                                    HD 4
+
+Bipedal mecha with heavy armor, outfitted with clusters of rockets and grenades.
+
+Leap Reach far locations in one move
+
+Thick Plating Reduce incoming damage by 2
+
+Grenade Cluster Attack: Mobility, 2 close or near targets, 1d8 damage
+
+Guided Rocket Pods Attack (Recharge 5-6): System, 2 near targets, 1d10
+                                  damage
+
+SALVAGER VANDAL                                                                   HD 4
+
+Junker mecha cobbled together from spare parts, with antennae broadcasting a hack signal.
+
+Thick Plating Reduce incoming damage by 2
+
+Submachine Gun Attack: Mobility, 1 close or near target, 1d10 damage
+
+Hack Attack (Recharge 5-6): System, all close or near targets, roll
+           reactor die
+
+                                                                                           29
+
+
+    FRONTIER PATROL SERGEANT                                                  HD 5
+
+    Heavily armored military mecha that directs its allies on the frontline.
+
+    Thick Plating Reduce incoming damage by 3
+
+    Commander Close and near allies add 1d4 damage
+
+    Laser Axe Attack: Mobility, 1 close target, 1d12 damage
+
+    Machine Gun Attack: Mobility, 2 near targets, 1d10 damage
+
+    Flashbang Attack (Recharge 5-6): System, 2 close or near targets,
+                       gain disadvantage on next test
+
+    ION DISRUPTOR INSTALLATION                                                HD 5
+
+    Large cannon with bleeding-edge arc generators, designed to disable mecha from a distance.
+
+    Immobile Cannot move
+
+    Barricaded Provides cover to close allies
+
+    Point-Defense Turret Attack: Mobility, 1 close or near target, 2d6 damage
+
+    Ion Barrage Attack (Recharge 5-6): System, 3 far or distant targets,
+                         roll reactor die
+
+    JUMP-POD FIELD COMMANDER                                                  HD 5
+
+    Bipedal mecha splashed with war paint, armed with missile pods.
+
+    Leap Reach far locations in one move
+
+    Commander Close and near allies add 1d4 damage
+
+    Beam Spitters Attack: Mobility, 1 near or far target, 1d8 damage
+
+    Guided Rocket Pods Attack (Recharge 5-6): System, 2 near targets, 1d10
+                                      damage
+
+    KAIJU TYRANT                                                              HD 5
+
+    Massive alien monstrosity with bat-like wings and razor talons.
+
+    Acidic Blood Deal 2 damage to close enemies after taking damage
+
+    Flying Ignore difficult terrain; reach far locations in one move
+
+    Ripping Talons Attack: Mobility, 2 close target, 1d12 damage
+
+    Maw Beam Attack: Mobility, 1 near or far target, 1d12 damage
+
+    Piercing Screech Attack (Recharge 5-6): Presence, 2 close or near targets,
+                                 1d6 damage and roll reactor die
+
+30
+
+
+ANTI-MECHA DESTRUCTION SQUAD                                              HD 6
+
+Squad of foot soldiers outfitted with power armor, trained to destroy mecha on foot.
+
+Active Camo Disadvantage on System tests to spot this enemy
+
+Jump Packs Ignore difficult terrain
+
+Vulcan Cannons Attack: Mobility, 1 close or near target, 1d8 damage
+
+Plasma Grenades Attack (Recharge 5-6): Mobility, 2 close or near targets,
+                              1d10 damage and roll reactor die
+
+SALVAGER THUNDERER                                                        HD 6
+
+Patchwork mecha with sparking, tentacle-like appendages.
+
+Shock Armor Deal 1d4 damage to close enemies after taking damage
+
+Galvanic Tendrils Attack: Mobility, 3 close or near targets, 1d10 damage
+
+Constrict Attack: Power, 1 close target, 1d8 damage and lose next
+                 turn
+
+Core Surge Attack (Recharge 5-6): System, 3 close or near targets, roll
+                    reactor die
+
+SALVAGER GUNSHIP                                                          HD 7
+
+Well-armored, patchwork gunship gliding on salvaged ion harrier engines.
+
+Troop Carrier Can lift and carry 2 allies
+
+Flying Ignore difficult terrain; reach far locations in one move
+
+Vulcan Cannons Attack: Mobility, 2 near or far targets, 2d6 damage
+
+Ion Harpoons Attack (Recharge 5-6): Power, 2 close or near targets, 1d8
+                        ongoing damage for 1d4 moments
+
+SIEGE MECHA                                                               HD 7
+
+Heavily armored mecha outfitted with massive siege cannons.
+
+Thick Plating Reduce incoming damage by 4
+
+Slam Attack: Mobility, 1 close target, 2d6 damage
+
+Bombardment Attack: Mobility, 3 near or far targets, 2d8 damage
+
+Charging Shot Attack (Recharge 5-6): Mobility, 1 near target, 2d10
+                         damage
+
+                                                                                      31
+
+
+    ABOMINATION                                                      HD 8
+
+    A teleportation experiment gone awry - part mecha, part kaiju, it eats reactors to survive.
+
+    Energy Shields Reduce incoming damage by 1d6
+
+    Bone Axe Attack: Mobility, 1 close target, 2d8 damage
+
+    Rocket Elbow Attack: Mobility, 1 near target, 2d6 damage
+
+    Consume Core Attack (Recharge 5-6): Power, 1 close target, roll reactor
+                              die twice
+
+    KAIJU STALKER                                                    HD 8
+
+    A lithe, gangly kaiju with a fanged maw and barbed tail.
+
+    Acidic Blood Deal 3 damage to close enemies after taking damage
+
+    Active Camo Disadvantage on System tests to spot this enemy
+
+    Barbed Tail Attack: Mobility, 1 close target, 2d8 damage
+
+    Caustic Spit Attack: Mobility, 1 near or far target, 2d8 damage
+
+    Grapple Attack (Recharge 5-6): Mobility, 1 near target, 1d12
+                   damage and pulled close
+
+32
+
+
+ROGUE COMMANDER                                                               HD 9
+
+Decorated war hero turned vigilante, with dark armor and firm convictions.
+
+Commander Close and near allies add 1d4 damage
+
+Greatsword Attack: Mobility, 1 close target, 2d10 damage
+
+Darkmatter Rifle Attack: Mobility, 1 near or far target, 1d12 damage and
+                              roll reactor die
+
+Compelling Speech Attack (Recharge 5-6): Presence, all close or near targets,
+                                 lose next turn
+
+SALVAGER HYDRA                                                                HD 9
+
+Titanic, cobbled-together mecha with multiple limbs and heads.
+
+Regenerating Regains 1d8 HP every turn
+
+Hydra Slam Attack: Mobility, 2 close targets, 2d10 damage
+
+Plasma Breath Attack: Mobility, 2 near or far targets, 2d8 damage
+
+Gravitic Shift Attack (Recharge 5-6): Power, all close or near targets,
+                        1d12 damage and roll reactor die
+
+                             EXPERIMENTAL MECHA ZERO                          HD 10
+                  Cutting-edge mecha with alien tech and an ace pilot.
+
+                      Ace Can move and make two attacks
+     Energy Shields Reduce incoming damage by 1d8
+Dual Chainswords Attack: Mobility, 2 close targets, 2d10 damage
+
+Chest Beam Cannon Attack: Mobility, 1 near or far target, 2d12 damage
+
+Expel Energy Attack (Recharge 5-6): System, all close or near targets,
+                       2d10 damage and roll reactor die
+
+KAIJU OBLITERATOR                                                             HD 10
+
+Unreckonable monstrosity from beyond our world, sent to consume and destroy.
+
+Acidic Blood Deal 4 damage to close enemies after taking damage
+
+Rending Claws Attack: Mobility, 2 close targets, 2d12 damage
+
+Maw Beam Attack: Mobility, 2 near or far targets, 2d12 damage
+
+Consume Attack (Recharge 5-6): Power, 1 close target, drop to 0 HP
+
+                                                                                     33
+
+
+           GAME MASTER TOOLS
+
+Game Masters running The Mecha Hack           MECHA MISSIONS
+will find tools in this section to help prep
+missions and objectives for their fireteam.   Mecha are warmachines, first and
+In addition to the enemies presented in       foremost - designed specifically to
+the previous chapter, you should find         endure and excel in combat. But their
+plenty of ideas and inspiration for a         missions are diverse and varied - from
+multitude of different missions.              escorting fuel transports, to recovering
+                                              alien artifacts, to defending cities from
+Also included are a variety of optional and   monstrous kaiju. Use the following tables
+add-on rules and mechanics, which add         to randomly roll a mission for your mecha
+more depth and dynamism to your Mecha         to undertake, or simply draw inspiration
+Hack sessions.                                for your own unique operations.
+
+                                MISSION GENERATOR
+
+d10        Enemies                            Objectives          Locations
+
+1          Guerilla insurgents                Eradicate hostiles  Ruined city
+
+2          Rebelling laborers                 Defend objective    Dense wilderness
+
+3          Militant faction                   Escort transport    Old battlefield
+
+4          Mecha mercenaries                  Reconnaissance      Blasted desert
+
+5          Military deserters   Recovery and rescue               Abandoned docks
+
+6          Mechanized bandits   Destroy vital resources           Mecha graveyard
+
+7          Weaponized drones    Halt invading forces              Lunar colony
+
+8          Alien kaiju                        Cause a diversion   Derelict battlecruiser
+
+9          Well-outfitted imperials Provide reinforcements        Coral reef
+
+10         Unknown alien mecha Capture enemy leader               Asteroid field
+
+       d6                                 MISSION OPENERS
+        1
+        2  Opener
+        3  Dropping directly into action from high orbit.
+        4  Approaching stealthily under cover of night.
+        5  Warping in with experimental teleportation technology.
+        6  Rising to action from below using abandoned tunnels.
+           Wading through dark water to avoid detection.
+34         Scrambling to battle - your base of operations is under attack.
+
+
+                  MISSION HAZARDS
+
+d10 Hazard
+
+1  Disgruntled laborers - test Presence to calm their ire
+
+2  Laser trip mines - test Mobility to avoid them or take 1d6 damage
+
+3  Falling debris - test Power to deflect it or take 2d6 damage
+
+4  Deserting mecha recruits - test Presence to gain their loyalty
+
+5  Enemy bombardment - test Mobility to seek cover or take 2d8 damage
+
+6  Magnetic activity - test System to recalibrate your sensors
+
+7  Incorrect intel - the mission begins with an enemy surprise attack
+
+8  Explosive shockwave - test Power or take 2d6 damage
+
+9  Neutral faction - test Presence or stand down to avoid conflict
+
+10 EMP wave - test System or roll your reactor die
+
+                  MISSION COMPLICATIONS
+
+d10 Complication
+
+1  You are betrayed by a former ally.
+
+2  The enemy has the codes needed to hack your mecha.
+
+3  Innocent bystanders are caught in the crossfire.
+
+4  A third, unknown faction enters the fray.
+
+5  An experimental weapon is activated.
+
+6  A competing faction vies for needed resources.
+
+7  Enemy bombardment deals damage from afar.
+
+8  You receive a distress call from an ally outside of your mission area.
+
+9  Fog or smoke fills the area, making it impossible to see without sensors.
+
+10 Flammable resources makes crossfire explosive and deadly.
+
+                                                                              35
+
+
+                    MISSION ENVIRONMENTS
+
+    d8 Environment
+
+    1      Desert - soaring dunes, cracked earth, sprawling plains
+
+    2      Space - derelict battlecruisers, asteroid fields, drifting moons
+
+    3      Underwater - coral reefs, shipwrecks, low visibility
+
+    4      Urban - ruined buildings, clogged streets, soaring towers
+
+    5      Volcanic - flowing lava, crumbling rock, impending eruptions
+
+    6      Wilderness - dense foliage, rushing rivers, rolling hills
+
+    7      Polar - deep crevasses, avalanches, frozen lakes
+
+    8      Lunar - enormous craters, low gravity, no atmosphere
+
+                           ENEMY TACTICS
+
+    d10 Tactics
+
+    1      Stick to cover, favoring ranged weapons. They retreat when approached.
+
+    2      Favor speed and ferocious melee attacks, charging into close range.
+
+    3      Turtle up, fortifying a defensive position and utilizing difficult terrain and cover.
+
+    4      Utilize flanking and pincer maneuvers.
+
+    5      Move frequently, spreading out to avoid clumping together.
+
+    6      Flank incessantly, repeatedly seeking weaknesses.
+
+    7      Fight ferociously without regard for their own well-being.
+
+    8      Hit-and-run attacks, continuously striking and retreating.
+
+    9      Utilize deadly economy of movement, every action measured and lethal.
+
+    10 Lay traps and waylays, drawing enemies into ambushes.
+
+    d8/d6         1-2      LOOT                                                     5-6
+      1-2  Frag Grenade                                                           Shield
+      3-4   Arc Grenade             3-4                                    Scanning Drone
+      5-6  Repair Nanites   Heavy Weapon                                     Heavy Armor
+      7-8                   Sensor Jammer                             Light Weapon w/ Quality
+              Boost Kit    Explosive Rounds
+                           One-Shot Module
+
+36
+
+
+REROUTING POWER                               BOSS FIGHTS
+
+In many mecha properties, the "last ditch     Boss fights are a staple of the mecha
+effort" action sometimes means the            genre. In The Mecha Hack, running a
+difference between victory and defeat.        single enemy against a full fireteam can
+Optionally, you can allow your players to     often lead to the fireteam rolling right over
+reroute power while disabled. To attempt      them, due to the sheer number of actions
+to reroute power, a player may roll their     they can take. For a truly challenging boss
+reactor die while disabled. On the result     fight, consider using the following optional
+of the highest number on the die, they        rules:
+can take a single action. After this action,
+they immediately become disabled again           � Bosses get two turns per moment -
+and cannot reroute power again until                they act once after the first initiative
+completing a long rest.                             group, and again after the second.
+
+ENVIRONMENTAL HAZARDS                            � Bosses get armor points equal to
+                                                    twice the number of mecha in the
+The environment itself can often be a               fireteam.
+deadly enemy. Flames, acid, and other
+environmental hazards may result in              � Bosses get tougher the longer you
+damage, which can be used strategically             fight them - after being reduced
+by mecha and their enemies. When using              to half their total hit points, their
+environmental hazards, the following                damage die increases by one step.
+optional rules may apply:
+
+   � Specify the area of the environmental
+      hazard. Mecha and enemies entering
+      the area immediately take 2d6
+      damage.
+
+   � While in the area, on each of their
+      turns, each mecha or enemy within
+      the area takes 2d6 damage.
+
+SKILL CHALLENGES
+
+Skill challenges require multiple tests
+to complete - typically three to five
+successful tests before an equal number
+of failed tests are accrued. Critical
+successes (natural 1s) count as two
+successes. Likewise, critical failures
+(natural 20s) count as two failures.
+
+Sometimes, a skill challenge will
+require multiple different tests. For
+example, mecha escaping a plummeting
+battlecruiser might face a skill challenge
+requiring Power to break through
+bulkheads, Mobility to dodge flaming
+debris, System to divert power to the
+engines, and Presence to convince the
+stubborn crew to evacuate.
+
+                                              37
+
+
+COLLATERAL DAMAGE                               PILOT MISSIONS AND
+
+Game Masters may wish to consider the           DOWNTIME
+extent of collateral damage in mecha
+battles, especially in heavily populated        The Mecha Hack focuses on the giant
+urban areas. When battling in areas with        robots - but that doesn't mean the
+civilians and occupied dwellings, the           struggles of the pilots inside are any less
+following optional rules may apply:             important. Many mecha properties place
+                                                great importance on the characters inside
+   � Specify a limit to the number of           the mecha, and for GMs and players
+      buildings that can be destroyed           wishing to capture that feel, consider the
+      before the mission fails.                 following:
+
+   � Each building has 10 HP and 10 AP.            � While bearing in mind the rules of
+      Enemy attacks targeting buildings               pilot and mecha scales, pilots and
+      automatically hit.                              mecha share attributes. Power can
+                                                      be used to attack and overcome,
+   � When making attacks, if a mecha rolls            Mobility to sneak and dodge, System
+      a natural 20, they instead deal their           to perceive and hack, Presence to
+      damage to a nearby building.                    persuade and deceive, etc. Pilots
+                                                      can undertake missions of their own,
+MECHA CREWS                                           sans mecha chassis, and face all new
+                                                      challenges unaided by their titanic
+Rather than a single pilot per mecha, you             warmachines. Weapons use the same
+can opt to run a super robot team with                damage dice, albeit at pilot scale.
+two or more pilots to a chassis. When
+running a game with multiple pilots                � During downtime between missions,
+commanding the mecha, the following                   pilots can make modifications to their
+optional rules may apply:                             mecha - how involved or complex
+                                                      is up to the Game Master. GMs can
+   � A mecha with multiple pilots gets the            allow pilots to swap out modules with
+      attribute bonuses of each pilot, and            a week of downtime and with the
+      access to the abilities of each pilot.          necessary resources to do so. Pilots
+                                                      can also attempt to scavenge or craft
+   � A mecha can take one action, plus as             new weapons, using the Weapon
+      many actions per moment as it has               Qualities table in the Equipment
+      pilots, keeping in mind that it must            section as inspiration.
+      roll its reactor die when taking the
+      same action twice (so a mecha with
+      two pilots would take three actions).
+
+   � If there are multiple players
+      commanding the mecha, they must
+      strategize together to plan their
+      actions. When a pilot's actions lead to
+      tests or reactor die rolls, that pilot's
+      player should make the roll. If it's
+      nebulous, the commander should
+      make the roll.
+
+38
+
+
+LODESTAR ALPHA
+
+While The Mecha Hack is completely              and portals. The fate of Lodestar Alpha
+setting-agnostic, and can be utilized to        seems grim - but intrepid pilots and their
+tell stories of all kinds against a variety of  powerful mecha stand strong against the
+backdrops, you can opt to use the pre-          tides of war.
+built science-fiction setting of Lodestar
+Alpha to easily drop into a one-shot game       HISTORY
+or campaign. Pair this lore with the roll
+tables found in the Game Master Tools           Ages ago, the humans of a dwindling Earth
+to easily create a multitude of sessions        sent three massive colony ships through
+without the need to build your own              a space-time fissure on the outer edges
+setting.                                        of the Solar System. Two of those ships
+                                                survived the trip and arrived in a far-flung
+OVERVIEW                                        star system with habitable worlds and
+                                                unknown constellations.
+Lodestar Alpha is a war-torn science-
+fiction setting, where armies of mecha          Those early Terran colonists uncovered
+battle for control of a distant, alien star     ancient alien technology that allowed
+system. The advanced mecha of the               them to develop the mighty reactors that
+Aeonic Primacy square off against the           would power the backbone of their culture
+bulky and worn exosuits of the Terran           - the mecha. These massive, mechanized
+Collective and the mechanized knights           exosuits built the cities and settlements of
+of the Neo Dominion. Meanwhile, an              a new home spread throughout the livable
+ancient alien threat, the Voidmaw, strike       planets and moons surrounding the
+out from an unknown network of tunnels          newfound yellow giant star, which would
+                                                come to be known as Lodestar Alpha.
+
+                                                                                             39
+
+
+The colonists lived in relative peace for     FACTIONS
+centuries, united under the rule of a
+noble clan called the Neo Dominion. Then,     The Aeonic Primacy: Referred to as
+without warning, the third colony ship        Aeons, this empire of lost human colonists
+arrived through the space-time rift, several  has recently invaded the Lodestar Alpha
+centuries late. Commanding unfathomable       system and wages war against the Terran
+alien technology, these newcomers called      Collective and Neo Dominion for power
+themselves the Aeonic Primacy, and            and resources. They are commanded by a
+immediately set to work conquering and        mysterious entity known only as the One-
+subjugating the people of Lodestar Alpha.     Mind. Lost for centuries in unknown space,
+Though human, the Aeons were alien            the Aeons wield advanced alien tech
+in their methods and motives, and they        like beam weaponry and energy shields.
+quickly overpowered the militarized forces    Their sleek and mobile mecha, which
+of the Neo Dominion through the use of        resemble insects and arachnids, are more
+an ancient portal system called the Verilian  numerous and advanced than either the
+Tunnels.                                      Collective or Dominion can muster. Using
+                                              the extra-dimensional Verilian Tunnels to
+But the common people of Lodestar,            quickly overwhelm any opposition, victory
+banding together under the moniker of         seems assured for the Aeons - were it not
+the Terran Collective, retrofitted their      for the ancient enemy they inadvertently
+labor mecha for warfare - and resisted.       released...
+Now, the loyal remnants of the Neo
+Dominion, the ragtag rebels of the Terran     The Terran Collective: Known simply as
+Collective, and the alien invaders of the     Terrans, these ragtag freedom fighters
+Aeonic Primacy clash for control - and        are made up of the laborers and common
+from beneath them, something ancient          people of Lodestar who wish to drive out
+and sinister awakens. The war for Lodestar    the Aeonic invaders and reclaim their
+Alpha has begun - and only one faction        home. They were united by Thea Node, a
+can claim victory!                            tough-as-nails military tactician and former
+                                              laborer who helped build and maintain
+                                              mecha. Terran mecha are derived from
+                                              old construction and harvesting tech,
+                                              appearing bulky and thrown-together -
+                                              but in reality, they are scrappy, reliable,
+
+40
+
+
+and adaptable. Where the Aeons wield          that provide breathable air, livable gravity,
+beam weapons and energy shields, the          and active agricultural tracts to every
+Terrans prefer good ol' ballistic weapons     Terran soldier and citizen. Built on a
+and heavy armor.                              moon shattered and cracked, Slipstar is
+                                              protected by a handful of CK-90 anti-
+The Neo Dominion: The Neos, loyal             cruiser cannons - experimental weapons
+remnants of the former rulers of Lodestar     colloquially referred to as "cruiser killers"
+Alpha, are scattered and dwindling, but       for their ability to knock ships from orbit
+still refuse to surrender. Ruled by the       with plasma-wreathed explosive shells. Life
+exiled Prince Ilyn Acharis, the rightful      on Slipstar is tough, but the people live
+heir to the throne of Lodestar, the Neos      free - and the broken moon is thankfully
+and their remnant knights are convinced       devoid of Verilian Tunnels.
+of their right to rule, and fight tirelessly
+against their new oppressors as well          Fortress Husqvarna: The floating space
+as the rebellious Terran Collective. Neo      fortress of the Neo Dominion, the seat
+mecha are ornate and intricately designed,    of the exiled Prince Ilyn Acharis, and the
+often adorned with sigils and decorated       last stand for the knights that still serve
+armor. Neo mecha march proudly to             the old rule. This massive installation
+war flying the banners of their monarch,      houses a legion of Neo mecha, ready to be
+bearing the emblem of House Acharis on        deployed with highly-trained knight pilots
+their gleaming shields.                       at a moment's notice. Fortress Husqvarna
+                                              boasts an advanced, glimmering energy
+The Voidmaw: Disturbingly little is           shield, adapted from stolen Aeon tech,
+known about the Voidmaw, except that          that safeguards the rightful heir of
+these primal creatures have one aim: to       Lodestar Alpha and his followers.
+devour. The ancient scourge of Lodestar
+Alpha, the Voidmaw have begun spilling        Verilian Tunnels: This ancient, endless
+from the rekindled portals of the Verilian    network of subterranean tunnels allows
+Tunnels, following their reactivation at      for almost instantaneous travel between
+the hands of the Aeonic Primacy. The          the worlds of Lodestar Alpha through the
+Voidmaw vary vastly in size and shape -       use of extra-dimensional portals. It is also
+some standing as tall as a man, others        the hive of the Voidmaw, sealed away eons
+dwarfing skyscrapers. But they all share      ago to spare Lodestar of their scourge.
+the common traits of being formidable,        The Aeonic Primacy reopened these
+plentiful, and nearly unstoppable in a        tunnels to ensure their control of Lodestar
+fight. With tentacles, jaws, and claws, the   Alpha - while also inadvertently unleashing
+Voidmaw present a growing threat to the       the ancient beasts.
+Aeons, the Terrans, and the Neos in equal
+measure.                                                                                   41
+
+LOCATIONS
+
+Aeon Prime: Once the great seat of the
+Neo Dominion, this temperate world
+was transformed almost overnight when
+the dropships of the Aeonic Primacy
+scorched it from orbit, then invaded with
+legions of advanced mecha through the
+Verilian Tunnels beneath the surface. Now,
+the alien technology of the Aeons runs
+throughout the planet like glimmering
+veins, and their cities grow like tumors.
+
+Slipstar: The moon-base of the Terran
+Collective, dotted with habitation-domes
+
+
+          OGL                                       spells, enchantments, personalities,
+                                                    teams, personas, likenesses and
+ The following text is the property of              special abilities; places, locations,
+ Wizards of the Coast, Inc. and is Copyright        environments, creatures, equipment,
+ 2000 Wizards of the Coast, Inc ("Wizards").        magical or supernatural abilities or
+ All Rights Reserved.                               effects, logos, symbols, or graphic
+                                                    designs; and any other trademark
+     � Definitions: (a) "Contributors" means        or registered trademark clearly
+        the copyright and/or trademark              identified as Product identity by
+        owners who have contributed                 the owner of the Product Identity,
+        Open Game Content; (b) "Derivative          and which specifically excludes the
+        Material" means copyrighted material        Open Game Content; (f) "Trademark"
+        including derivative works and              means the logos, names, mark,
+        translations (including into other          sign, motto, designs that are used
+        computer languages), potation,              by a Contributor to identify itself
+        modification, correction, addition,         or its products or the associated
+        extension, upgrade, improvement,            products contributed to the Open
+        compilation, abridgment or other            Game License by the Contributor
+        form in which an existing work              (g) "Use", "Used" or "Using" means to
+        may be recast, transformed or               use, Distribute, copy, edit, format,
+        adapted; (c) "Distribute" means to          modify, translate and otherwise
+        reproduce, license, rent, lease, sell,      create Derivative Material of Open
+        broadcast, publicly display, transmit       Game Content. (h) "You" or "Your"
+        or otherwise distribute; (d) "Open          means the licensee in terms of this
+        Game Content" means the game                agreement
+        mechanic and includes the methods,
+        procedures, processes and routines       � The License: This License applies
+        to the extent such content does not         to any Open Game Content that
+        embody the Product Identity and is          contains a notice indicating that
+        an enhancement over the prior art           the Open Game Content may only
+        and any additional content clearly          be Used under and in terms of this
+        identified as Open Game Content             License. You must affix such a notice
+        by the Contributor, and means               to any Open Game Content that you
+        any work covered by this License,           Use. No terms may be added to or
+        including translations and derivative       subtracted from this License except
+        works under copyright law, but              as described by the License itself. No
+        specifically excludes Product Identity.     other terms or conditions may be
+        (e) "Product Identity" means product        applied to any Open Game Content
+        and product line names, logos and           distributed using this License.
+        identifying marks including trade
+        dress; artifacts; creatures characters;  � Offer and Acceptance: By Using the
+        stories, storylines, plots, thematic        Open Game Content You indicate
+        elements, dialogue, incidents,              Your acceptance of the terms of this
+        language, artwork, symbols, designs,        License.
+        depictions, likenesses, formats,
+        poses, concepts, themes and graphic,     � Grant and Consideration: In
+        photographic and other visual               consideration for agreeing to use this
+        or audio representations; names             License, the Contributors grant You
+        and descriptions of characters,             a perpetual, worldwide, royalty-free,
+                                                    non exclusive license with the exact
+42                                                  terms of this License to Use, the
+                                                    Open Game Content.
+
+                                                 � Representation of Authority to
+
+
+   Contribute: If You are contributing           of this License to copy, modify and
+   original material as Open Game                distribute any Open Game Content
+   Content, You represent that Your              originally distributed under any
+   Contributions are Your original               version of this License.
+   creation and/or You have sufficient
+   rights to grant the rights conveyed by     � Copy of this License: You MUST
+   this License.                                 include a copy of this License with
+                                                 every copy of the Open Game
+� Notice of License Copyright: You               Content You Distribute.
+   must update the COPYRIGHT NOTICE
+   portion of this License to include the     � Use of Contributor Credits: You may
+   exact text of the COPYRIGHT NOTICE            not market or advertise the Open
+   of any Open Game Content You are              Game Content using the name of any
+   copying, modifying or distributing,           Contributor unless You have written
+   and You must add the title, the               permission from the Contributor to
+   copyright date, and the copyright             do so.
+   holder's name to the COPYRIGHT
+   NOTICE of any original Open Game           � Inability to Comply: If it is impossible
+   Content you Distribute.                       for You to comply with any of the
+                                                 terms of this License with respect
+� Use of Product Identity: You agree             to some or all of the Open Game
+   not to Use any Product Identity,              Content due to statute, judicial order,
+   including as an indication as to              or governmental regulation then
+   compatibility, except as expressly            You may not Use any Open Game
+   licensed in another, independent              Material so affected.
+   Agreement with the owner of each
+   element of that Product Identity. You      � Termination: This License will
+   agree not to indicate compatibility or        terminate automatically if You fail to
+   co-adaptability with any Trademark or         comply with all terms herein and fail
+   Registered Trademark in conjunction           to cure such breach within 30 days
+   with a work containing Open Game              of becoming aware of the breach.
+   Content except as expressly licensed          All sublicenses shall survive the
+   in another, independent Agreement             termination of this License.
+   with the owner of such Trademark
+   or Registered Trademark. The use           � Reformation: If any provision of this
+   of any Product Identity in Open               License is held to be unenforceable,
+   Game Content does not constitute              such provision shall be reformed only
+   a challenge to the ownership of that          to the extent necessary to make it
+   Product Identity. The owner of any            enforceable.
+   Product Identity used in Open Game
+   Content shall retain all rights, title     � COPYRIGHT NOTICE Open Game
+   and interest in and to that Product           License v 1.0a Copyright 2000,
+   Identity.                                     Wizards of the Coast, Inc.
+
+� Identification: If you distribute Open   System Reference Document 5.0
+   Game Content You must clearly           Copyright 2016, Wizards of the Coast, Inc.;
+   indicate which portions of the work     Authors Mike Mearls, Jeremy Crawford,
+   that you are distributing are Open      Chris Perkins, Rodney Thompson, Peter
+   Game Content.                           Lee, James Wyatt, Robert J. Schwalb,
+                                           Bruce R. Cordell, Chris Sims, and Steve
+� Updating the License: Wizards or         Townshend, based on original material by
+   its designated Agents may publish       E. Gary Gygax and Dave Arneson.
+   updated versions of this License.
+   You may use any authorized version
+
+                                           43
+
+
+
+
+CALLSIGN           PILOT                  /             /
+CHASSIS            LEVEL
+                                         ARMOR POINTS  HIT POINTS
+
+ POWER    HIT DIE         DAMAGE DIE                   REACTOR DIE
+MOBILITY                  PILOT ABILITY
+
+                          CHASSIS ABILITIES
+
+SYSTEM
+
+                          EQUIPMENT
+
+PRESENCE
+
+          MODULES
+
+The Mecha Hack � 2018 Absolute Tabletop, LLC. Permission is granted to photocopy this document for personal use.
+
+
+    PLAYER AID                               DISTANT
+
+              MAKING A TEST                     FAR
+                                                NEAR
+Roll a d20:                                    CLOSE
+   � Success: rolling under the
+      corresponding attribute.
+   � Failure: rolling equal to or over the
+      corresponding attribute.
+   � Critical Success: 1; Critical Failure:
+       20
+
+               ON YOUR TURN                                   DISTANCE
+
+Take any two actions:                            � Close locations don't require a
+   � Move to a near location.                        move action to reach.
+   � Attack an enemy in range.
+   � Test an attribute to complete a             � Near locations require 1 move
+      task.                                          action.
+   � Use pilot, chassis, or module
+      abilities.                                 � Far locations require 2 move
+                                                     actions.
+If you take the same action twice, you
+must roll your reactor die.                      � Distant locations require 3 or
+You can do any number of mundane                     more move actions.
+actions.
+                                                            OVERHEATED
+               REACTOR DIE
+                                                 � You cannot take actions.
+You must roll your reactor die when:             � You have disadvantage on all tests.
+   � You take critical damage.                   � You skip your next turn.
+   � You take the same action twice.
+   � An ability directs you to.                               DISABLED
+   � The GM directs you to.
+                                                 � You cannot take actions until
+If you roll a 1 or 2, downgrade your                 repaired.
+reactor die to the next lowest die.
+If you roll a 1 or 2 on a d4 reactor die,        � You automatically fail all tests until
+you are overheated.                                  repaired.
+
+              ARMOR POINTS                       � You must roll on the Disabled
+                                                     Mecha table.
+When you take damage, you can choose
+to spend a number of APs to reduce that                    GAMEPLAY TIPS
+damage by an equal amount. APs regain
+after a rest.                                Seek cover from ranged attacks. Utilize
+                                             both actions every turn. Try to avoid
+                                             rolling your reactor die more than once
+                                             per turn. Don't forget to use support and
+                                             utility abilities. Strategize together!
+
+The Mecha Hack � 2018 Absolute Tabletop, LLC. Permission is granted to photocopy this document for personal use.
