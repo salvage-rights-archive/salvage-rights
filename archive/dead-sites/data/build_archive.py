@@ -113,7 +113,7 @@ SITES = [
     ('classicbattletech_fr', 'Classic BattleTech France', 'http://www.classicbattletech.fr/', 'dead (no response)', 'archived 2007-10-12, 2007-12-12 and 2014 (Wayback copies)', 'Old French Classic BattleTech site; dead; Wayback copies of the home, news and licence pages plus forum rule discussions, articles, galleries and link pages saved.'),
     ('borantec', 'BorAnTec Enterprises', 'http://www.borantec.ch/portal/', 'dead (no response)', 'archived 2005-07-27 (Wayback copy)', 'Old Swiss official Classic BattleTech site; dead; Wayback copy saved.'),
     ('battletech_nl', 'Nederlandse Classic Battletech website', 'http://www.battletech.nl/', 'parked domain', 'archived 2007-10-17 and 2007-12-21 (Wayback copy)', 'Old Dutch official Classic BattleTech site; domain parked; Wayback copies saved.'),
-    ('classicbattletech_es', 'Classicbattletech.es', 'http://www.classicbattletech.es/', 'dead (HTTP 503)', 'archived 2009-12-18 and 2009-12-19 (Wayback copy)', 'Old Spanish BattleTech resource site; dead; Wayback copies saved.'),
+    ('classicbattletech_es', 'Classicbattletech.es', 'http://www.classicbattletech.es/', 'dead (HTTP 503)', 'archived 2009-12-18, 2009-12-19 and 2026-12-18 (Wayback copies)', 'Old Spanish BattleTech resource site and blog; dead; 2009 home and about pages saved, plus 111 Wayback blog posts (2009-2014) and the Spanish fan Quick-Start Rules PDF (hosted on classicbattletech.com); 2 of 113 blog post URLs had no usable Wayback fetch.'),
     ('battletech_info', 'BattleTech Deutschland', 'http://www.battletech.info/', 'dead (no response)', 'archived 2008-04-24 and 2008-08-28 (Wayback copy)', 'Old German BattleTech Deutschland site; dead; Wayback copies saved, plus the fan-made DBTM 2005 German championship rules PDF.'),
     ('battletech_ru', 'Official Russian BattleTech Site', 'http://www.battletech.ru/main.php', 'dead (no response)', 'archived 2007-07-17 and 2007-12-23 (Wayback copy)', 'Old official Russian BattleTech site; dead; Wayback copies saved.'),
     ('fnoor_bos', 'BattleTech Online Sourcebook', 'http://members.aol.com/fnoor/bos.html', 'dead (old AOL page gone; HTTP 200 generic page)', 'archived 2007-12-18; 78 fan stat files from 1998-2000 (Wayback copies)', 'Old BattleTech Online Sourcebook; dead; archived pages plus 78 fan-made custom design/template text files and the Av1-O Mechstat zip saved from Wayback.'),
@@ -212,7 +212,7 @@ SITES = [
     ('scottsgameroom', "Scott's Game Room - BattleTech custom units", 'https://scottsgameroom.com/battletech/', 'live, blog', 'archived 2026-12-18 (live copies)', "Custom BattleTech unit posts by Scott Boehmer: Trebuchet TBT-7Mr and TBT-7Mr2, 3059 Medium Class Invitational designs and Blackjack BJ-1 Ol' Jackie; 4 pages and 4 record sheet PDFs saved."),
     ('builtforwar', 'Built for War fan TRO', 'http://builtforwar.blogspot.com/', 'live, inactive (last post 2020)', 'archived 2026-12-18 (live copies)', 'Built for War collaborative fan BattleTech Technical Readout blog; 74 blog and archive pages plus the TRO Preview 2.1 PDF (63.7 MB, from MediaFire) saved.'),
     ('aanhet', "Denebola's Warriors and Open-TRO", 'http://games.aanhet.net/bt/', 'live, static legacy site', 'archived 2026-12-18 (live copies)', "BattleTech, Denebola's Warriors and Open-TRO fan site with custom BattleMech designs, Open Technical Readout status, Kowloon images and Fallguy's Distance Plotter; 35 pages and 2 tool files saved."),
-    ('puntonadir', 'Puntonadir Spanish BattleTech forum', 'https://puntonadir.foroactivo.com/', 'live, active forum', 'archived 2026-12-18 (live copies)', 'Spanish BattleTech forum; Recopilatorio de FanMechs Hispanos index thread and the Hellespont Mechs Works and Skobel MechWorks boards saved (3 pages).'),
+    ('puntonadir', 'Puntonadir Spanish BattleTech forum', 'https://puntonadir.foroactivo.com/', 'live, active forum', 'archived 2026-12-18 (live copies)', 'Spanish BattleTech forum; project board archive: all 77 topics on El Espiritu de la Perditecnia (projects) board including the project catalog, Perditecnia magazine and Solaris CPP release threads, plus 2 catalog PDFs (Dossier PN 3.7 Jinjiro and Perditecnia #4) and the earlier FanMechs Hispanos index thread and two fan Mech boards (3 pages). 31 other catalog PDFs matched files already in JBTIICRework and were dropped.'),
     ('battletech_atwiki_jp', 'BattleTech Japanese Rules Wiki (バトルテック日本語ルール@ ウィキ)', 'https://w.atwiki.jp/battletech/', 'live, unofficial fan wiki', 'archived 2026-12-18 (live copies)', 'Japanese unofficial BattleTech rules and fan wiki; 69 pages saved: rules summaries, custom Mechs and variants, faction and campaign pages, Q&A and scenarios.'),
     ('clanwolf_net', 'ClanWolf Netzwerk (Clan Wolf Germany)', 'https://www.clanwolf.net/', 'live, active fan club', 'archived 2026-12-18 (live copies)', 'German Clan Wolf fan club site; home page, 18 unique viewpages, 5 news pages, document indexes and 3 fan PDFs (RPG Tukayyid 2016, RPG Invasion 2017 Warchest, Con of Blood 2025) saved.'),
     ('hpgstation_de', 'HPG Station - BattleTech Nachrichten', 'https://hpgstation.de/', 'live, active fan news site', 'archived 2026-12-18 (live copies)', 'German BattleTech news and fan site; 24 guide, FAQ, convention report and category pages saved.'),
@@ -222,7 +222,8 @@ SITES = [
     ('fevrierdorian', 'fevrierdorian - BattleTech Quick-Start Rules (French)', 'https://fevrierdorian.com/carnet/pages/battletech-quick-start-rules-traduction.html', 'live, fan translation page', 'archived 2026-12-18 (live copy)', 'French fan translation of the BattleTech Quick-Start Rules for French players; page saved and translated back to English.'),
     ('papertech', 'PaperTech - papercraft BattleTech', 'http://papertech.unblog.fr/', 'dead (live site times out)', 'archived 2009-2021 (Wayback copies)', 'French papercraft BattleTech blog; 12 paper model posts (Goliath, Naga, Raptor, Gargoyle, Executioner, Ice Ferret, Naginata, Rampage, Targe, Axeman, Woodsman) and gallery page saved from Wayback captures.'),
     ('cargad_com', 'Cargad - BattleTech reglamento traducido al castellano', 'https://cargad.com/index.php/2022/06/09/battletech-reglamento-traducido-al-castellano/', 'live, Spanish wargaming site', 'archived 2026-12-18 (live copy)', 'Spanish announcement page for the fan translation of the BattleTech rules into Castilian; page saved.'),
-    ('bt_rising_hispania', 'Battletech Rising Hispania (Spanish fan translation group)', 'https://elojodelterror.mforos.com/2152576-battletech-rising-hispania/', 'live forum and public Google Drive folder', 'archived 2026-12-18 (live copies)', 'Spanish fan translation group; forum thread, public Google Drive folder listing and the 33.9 MB fan-translated BattleMech Manual en castellano PDF saved.'),
+    ('bt_rising_hispania', 'Battletech Rising Hispania (Spanish fan translation group)', 'https://elojodelterror.mforos.com/2152576-battletech-rising-hispania/', 'live forum and public Google Drive folder', 'archived 2026-12-18 (live copies)', 'Spanish fan translation group; 12 forum threads including the Alpha Strike introductory rules in Castilian, public Google Drive folder listing and the 33.9 MB fan-translated BattleMech Manual en castellano PDF saved.'),
+    ('battletechesp', 'Battletech ESP blog', 'https://battletechesp.blogspot.com/', 'live, inactive (last post February 2018)', 'archived 2026-12-18 (live copies)', 'Spanish BattleTech blog with custom Mech articles, scenarios and a MegaMek tutorial; all 11 posts saved and translated to English.'),
     ('samlib_ru', 'Samizdat (samlib.ru) Russian BattleTech fan fiction', 'https://samlib.ru/s/sejtimbetow_samat_ajdosowich/mohnatyetopori.shtml', 'live, author-hosted fan fiction', 'archived 2026-12-18 (live copy)', 'Russian BattleTech fan novella Mokhnatye Topory (Furry Axes) on Samizdat; page saved.'),
 ]
 
@@ -1374,7 +1375,7 @@ CHECKS = [
     ('classicbattletech.fr', 'http://www.classicbattletech.fr/', '000', 'no response', 'Wayback copies saved.'),
     ('borantec.ch/portal/', 'http://www.borantec.ch/portal/', '000', 'no response', 'Wayback copy saved.'),
     ('battletech.nl', 'http://www.battletech.nl/', '200', 'parked domain', 'Wayback copies saved.'),
-    ('classicbattletech.es', 'http://www.classicbattletech.es/', '503', 'dead', 'Wayback copies saved.'),
+    ('classicbattletech.es', 'http://www.classicbattletech.es/', '503', 'dead', 'Wayback copies saved; 111 blog posts and the Spanish Quick-Start Rules PDF archived 2026-12-18.'),
     ('battletech.info', 'http://www.battletech.info/', '000', 'no response', 'Wayback copies saved.'),
     ('battletech.ru/main.php', 'http://www.battletech.ru/main.php', '000', 'no response', 'Wayback copies saved.'),
     ('members.aol.com/fnoor/bos.html', 'http://members.aol.com/fnoor/bos.html', '200', 'old page gone (generic AOL page)', 'Wayback copy saved.'),
@@ -1483,7 +1484,8 @@ CHECKS = [
     ('scottsgameroom.com', 'https://scottsgameroom.com/battletech/', '200', 'live, blog', "Custom Trebuchet, 3059 Medium Class Invitational and Blackjack Ol' Jackie designs; 4 pages and 4 record sheet PDFs archived 2026-12-18."),
     ('builtforwar.blogspot.com', 'http://builtforwar.blogspot.com/', '200', 'live, inactive', 'Built for War fan TRO blog; 74 pages and TRO Preview 2.1 PDF archived 2026-12-18.'),
     ('games.aanhet.net/bt', 'http://games.aanhet.net/bt/', '200', 'live, static legacy site', "Denebola's Warriors custom Mechs and Open-TRO; 35 pages and distance plotter files archived 2026-12-18."),
-    ('puntonadir.foroactivo.com', 'https://puntonadir.foroactivo.com/', '200', 'live, active forum', 'Spanish BattleTech forum; fanmechs index thread and two fan Mech boards archived 2026-12-18.'),
+    ('puntonadir.foroactivo.com', 'https://puntonadir.foroactivo.com/', '200', 'live, active forum', 'Spanish BattleTech forum; fanmechs index thread, two fan Mech boards and all 77 project-board topics plus catalog PDFs archived 2026-12-18.'),
+    ('battletechesp.blogspot.com', 'https://battletechesp.blogspot.com/', '200', 'live, inactive', 'All 11 Spanish blog posts archived 2026-12-18.'),
     ('mordel.net custom designs', 'https://mordel.net/tro.php?a=v&fltr=ff.000.Source~Equals~Custom%20Mordel.Net%20Units', '200', 'live, database; login/API key needed', 'Custom Mordel.Net Units database found; unit list and downloads need a free account/API key, so not archived in this pass.'),
     ('jasonschmetzer.com custom support vehicles', 'https://jasonschmetzer.com/battletech-custom-combat-support-vehicles/', 'connection reset', 'blocked / connection reset', 'Custom combat support vehicles article and support_units_a.zip found; server closes the connection and no Wayback capture exists, so not archived.'),
     ('vultureswargamingblog.blogspot.com custom record sheets', 'http://vultureswargamingblog.blogspot.com/2023/05/battletech-modified-layout-mech-record.html', '200', 'live, blog; Google Drive folder', 'Blog post on Kieran Vincent Rowley custom record sheet layouts; linked Google Drive folder not archived in this pass.'),
@@ -1529,7 +1531,7 @@ def read_html(path):
     try:
         return data.decode('utf-8')
     except UnicodeDecodeError:
-        fallbacks = ('cp1251', 'cp1252') if os.path.basename(os.path.dirname(path)) in ('btkurgan', 'battletech_karelia', 'jadefalcon_by') else ('cp1252', 'cp1251')
+        fallbacks = ('cp1251', 'cp1252') if os.path.basename(os.path.dirname(path)) in ('btkurgan', 'battletech_karelia', 'jadefalcon_by', 'samlib_ru') else ('cp1252', 'cp1251')
         for candidate in fallbacks:
             try:
                 return data.decode(candidate)
@@ -1667,7 +1669,22 @@ def extract_pdf_text(path):
         err = proc.stderr.decode('utf-8', 'replace')
         first = next((line.strip() for line in err.splitlines() if line.strip()), 'unknown error')
         return f'PDF text extraction failed (pdftotext exit {proc.returncode}): {first}\nThe archived PDF is damaged or has an invalid cross-reference table.'
-    return proc.stdout.decode('utf-8', 'replace').replace('\f', '\n\n').strip()
+    text = proc.stdout.decode('utf-8', 'replace').replace('\f', '\n\n').strip()
+    letters = sum(1 for c in text if c.isalpha())
+    if len(text) < 50 or letters / max(1, len(text)) < 0.35:
+        # Fonts without a text map can make pdftotext emit punctuation only.
+        # Try PyMuPDF and keep its text when it has more real letters.
+        try:
+            import pymupdf
+            doc = pymupdf.open(path)
+            alt = '\n\n'.join(page.get_text() for page in doc).strip()
+            doc.close()
+        except Exception:
+            alt = ''
+        alt_letters = sum(1 for c in alt if c.isalpha())
+        if alt_letters > letters * 1.2:
+            return alt
+    return text
 
 
 def extract_plain_text(path):
