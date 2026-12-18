@@ -1342,6 +1342,22 @@ export default function MapBoardPage() {
                       </button>{" "}
                     </>
                   )}
+                  {held.extTurret === undefined ? null : (
+                    <>
+                      <button
+                        type="button"
+                        className="bt-button bt-button--secondary"
+                        aria-label={`${held.turretRaised === true ? "Lower turret" : "Raise turret"}: ${held.name}`}
+                        onClick={() => {
+                          orderFor(held, { kind: "raise", at: { column: held.column, row: held.row }, up: held.turretRaised !== true }, (lines) => {
+                            setBoardNotice(lines.join(" "));
+                          });
+                        }}
+                      >
+                        {held.turretRaised === true ? "Lower turret" : "Raise turret"}
+                      </button>{" "}
+                    </>
+                  )}
                   {held.turret === undefined ? null : (
                     <>
                       <button

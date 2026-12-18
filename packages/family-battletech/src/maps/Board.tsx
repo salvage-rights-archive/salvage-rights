@@ -254,6 +254,13 @@ function UnitToken({ unit, number, sideName, size }: { unit: BoardUnit; number: 
               <polygon points={tokenHex(x, y, radius + size * 0.1)} fill="none" stroke={INK} strokeWidth={size * 0.06} />
             )}
             <BodyMark unit={unit} x={x} y={y} size={size} />
+            {unit.extTurret !== undefined && unit.turretRaised === true && (
+              // A raised extendable turret: a mast with a pod on top, above the token.
+              <g data-turret="raised" stroke={INK} strokeWidth={size * 0.07} fill={UNIT_INK}>
+                <path d={`M ${String(x)} ${String(y - radius)} l 0 ${String(-size * 0.3)}`} />
+                <rect x={x - size * 0.14} y={y - radius - size * 0.44} width={size * 0.28} height={size * 0.16} />
+              </g>
+            )}
           </g>
         );
     }

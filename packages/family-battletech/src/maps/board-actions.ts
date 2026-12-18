@@ -3,6 +3,7 @@
  * runs it for a shared table, so the two cannot differ. Pure: the dice come from the seed given, and the board given is
  * never changed.
  */
+import { TURRET_CITE, turretDown, turretProblem, withTurret } from "./extendable-turret";
 import { scenarioById } from "../scenarios/library";
 import type { ClassicBoard } from "../table/games/classic";
 import { weaponTable } from "../table/weapon-table";
@@ -38,13 +39,14 @@ export type BoardOrder =
   | { kind: "twist"; at: Hex; value: -1 | 0 | 1 }
   | { kind: "turret"; at: Hex; value: -1 | 1 }
   | { kind: "flip"; at: Hex }
+  | { kind: "raise"; at: Hex; up: boolean }
   | { kind: "stand"; at: Hex }
   | { kind: "mode"; at: Hex; to: string }
   | { kind: "fire"; from: Hex; to: Hex };
 
 export type BoardResult = { board: ClassicBoard; lines: string[] } | { error: string };
 
-type PlayOrder = Extract<BoardOrder, { kind: "initiative" | "endTurn" | "move" | "turn" | "twist" | "turret" | "flip" | "stand" | "mode" | "fire" }>;
+type PlayOrder = Extract<BoardOrder, { kind: "initiative" | "endTurn" | "move" | "turn" | "twist" | "turret" | "flip" | "raise" | "stand" | "mode" | "fire" }>;
 type SetupOrder = Exclude<BoardOrder, PlayOrder>;
 
 /** What a play order reads and changes. */
@@ -72,7 +74,8 @@ function move({ map, units, turn, rules }: Play, walker: BoardUnit, to: Hex, jum
   const jumping = (jump || walker.jumped === true) && walker.role === "mech";
   const step = stepCost(map, units, walker, to, jumping, rules);
   if (!step.ok) return { error: step.problem };
-  let next = moveUnit(units, walker, to, step, jumping).map((one) => (one.column === to.column && one.row === to.row ? movePending(walker, one) : one));
+  // Moving lowers an extendable turret unless it is jammed (data/extendable-turret.ts, rule C).
+  let next = moveUnit(units, walker, to, step, jumping).map((one) => (one.column === to.column && one.row === to.row ? turretDown(movePending(walker, one)) : one));
   const event = jumping ? null : groundEvent(terrainAt(map, to.column, to.row)?.label);
   const moved = unitAt(next, to.column, to.row);
   if (moved === undefined || moved.role !== "mech" || event === null) return { units: next };
@@ -144,6 +147,11 @@ function unitOrder(play: Play, order: Exclude<PlayOrder, { kind: "initiative" | 
     case "turret":
       if (held.turret === undefined) return { error: `${held.name} has no turret.` };
       return { units: rotateTurret(units, column, row, order.value) };
+    case "raise": {
+      const problem = turretProblem(held, order.up);
+      if (problem !== null) return { error: problem };
+      return { units: replaced(units, held, withTurret(held, order.up)), lines: [`${held.name} ${order.up ? "raises" : "lowers"} its turret (${TURRET_CITE}, rule C).`] };
+    }
     case "flip": {
       const flip = held.armsFlipped !== true;
       const problem = flip ? flipProblem(held) : null;

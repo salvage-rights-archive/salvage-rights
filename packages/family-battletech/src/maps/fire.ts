@@ -38,6 +38,7 @@ import { armourLeft, groupings, isOut, strike } from "./damage";
 import { hitPlatoon } from "./infantry";
 import { levelOf, moveMode } from "./move";
 import { pilotGunnery } from "./pilot";
+import { TURRET_CITE, inTurret, turretSights, type TurretSight } from "./extendable-turret";
 import { stabilizerHit, strikeVehicle, vehicleFireModifier, vehicleFireProblem, vehicleWeaponWorks } from "./vehicles";
 
 export { armourLeft, isOut } from "./damage";
@@ -78,7 +79,7 @@ const isWoods = (label: string): boolean => /woods/i.test(label);
  * woods (p. 100). Both ends are left out. The rules in force may change the ground. Our reading: the board's flat line
  * ignores the levels of the ground.
  */
-export function lineOfSight(map: MapFile, from: HexCoord, to: HexCoord, rules: PlayRules = NO_RULES): LineOfSight {
+export function lineOfSight(map: MapFile, from: HexCoord, to: HexCoord, rules: PlayRules = NO_RULES, over?: number): LineOfSight {
   const a = centreOf(from.column, from.row, 1);
   const b = centreOf(to.column, to.row, 1);
   const steps = Math.max(8, Math.round(Math.hypot(b.x - a.x, b.y - a.y) * 6));
@@ -93,6 +94,8 @@ export function lineOfSight(map: MapFile, from: HexCoord, to: HexCoord, rules: P
     seen.add(key);
     const held = groundAt(map, place.column, place.row, rules);
     if (held === null) return { clear: false, blocker: place, why: "The line of sight runs off the map." };
+    // A raised extendable turret sees over a hex whose ground is no higher than `over` (maps/extendable-turret.ts).
+    if (over !== undefined && (hexAt(map, place.column, place.row)?.elevation ?? 0) <= over) continue;
     const ground = held.rule;
     if (ground.cover >= 2) {
       return { clear: false, blocker: place, why: `${ground.label} at column ${String(place.column)}, row ${String(place.row)} blocks the line of sight.` };
@@ -106,6 +109,21 @@ export function lineOfSight(map: MapFile, from: HexCoord, to: HexCoord, rules: P
   }
   return { clear: true, woods };
 }
+
+/** How a shot sees its target: the plain line of sight, or, when that is blocked, the first way over a raised extendable turret that is clear. */
+export function sightFor(map: MapFile, shooter: BoardUnit, target: BoardUnit, rules: PlayRules = NO_RULES): { seen: LineOfSight; turret: TurretSight | null } {
+  const plain = lineOfSight(map, shooter, target, rules);
+  if (plain.clear) return { seen: plain, turret: null };
+  for (const way of turretSights(map, shooter, target, levelOf)) {
+    const seen = lineOfSight(map, shooter, target, rules, way.over);
+    if (seen.clear) return { seen, turret: way };
+  }
+  return { seen: plain, turret: null };
+}
+
+/** Only the shooter's turret weapons, when the shot sees its target over that turret alone (rule D). */
+const turretFilter = (shooter: BoardUnit, sight: TurretSight | null): ((weapon: BoardWeapon) => boolean) | undefined =>
+  sight?.turretWeaponsOnly === true ? (weapon) => inTurret(shooter, weapon) : undefined;
 
 /** A prone hexapod in a higher level than its attacker counts as in partial cover (data/hexapod.ts, rule M): +1, and a leg hit strikes the terrain. */
 export function hexapodProneCover(map: MapFile | undefined, shooter: Pick<BoardUnit, "column" | "row">, target: Pick<BoardUnit, "column" | "row" | "prone" | "body">): number {
@@ -135,8 +153,8 @@ export function weaponWorks(unit: BoardUnit, weapon: BoardWeapon): boolean {
 }
 
 /** The weapon a shooter would use at this distance against this target, or null when none reaches and covers it. The rules in force may lengthen a reach or bar a weapon. */
-export function weaponAt(unit: BoardUnit, distance: number, target?: HexCoord, rules: PlayRules = NO_RULES): BoardWeapon | null {
-  return bestWeapon(unit.weapons ?? [], distance, (weapon) => weaponWorks(unit, weapon) && (target === undefined || weaponCovers(unit, weapon, target)), rules, unit);
+export function weaponAt(unit: BoardUnit, distance: number, target?: HexCoord, rules: PlayRules = NO_RULES, only?: (weapon: BoardWeapon) => boolean): BoardWeapon | null {
+  return bestWeapon(unit.weapons ?? [], distance, (weapon) => weaponWorks(unit, weapon) && (only === undefined || only(weapon)) && (target === undefined || weaponCovers(unit, weapon, target)), rules, unit);
 }
 
 /** Why the unit cannot fire at all now, or null (pp. 41, 128, 160, 194-195). */
@@ -165,9 +183,10 @@ export function shotProblem(map: MapFile, _units: readonly BoardUnit[], shooter:
     const reach = Math.max(...weapons.map((weapon) => reachOf(weapon, rules, shooter)));
     return `${target.name} is ${String(range)} hexes away. The longest weapon on ${shooter.name} reaches ${String(reach)} hexes.`;
   }
-  const seen = lineOfSight(map, shooter, target, rules);
-  if (!seen.clear) return seen.why;
-  if (weaponAt(shooter, range, target, rules) === null) {
+  const sight = sightFor(map, shooter, target, rules);
+  if (!sight.seen.clear) return sight.seen.why;
+  if (weaponAt(shooter, range, target, rules, turretFilter(shooter, sight.turret)) === null) {
+    if (sight.turret?.turretWeaponsOnly === true) return `Only the raised turret of ${shooter.name} sees ${target.name}, and no turret weapon reaches it in its arc (${TURRET_CITE}, rule D).`;
     return `${target.name} lies outside the firing arc of every weapon on ${shooter.name} that reaches it (pp. 105-106).`;
   }
   return null;
@@ -215,6 +234,7 @@ export function toHitTerms(
   woodsBetween: number,
   map?: MapFile,
   rules: PlayRules = NO_RULES,
+  turretOnly = false,
 ): { gunnery: number; terms: Term[] } {
   const terms: Term[] = [];
   // A: the attacker's movement mode, not its MP or hexes (p. 106); none for infantry. Prone +2, not for a quad (p. 117).
@@ -235,6 +255,8 @@ export function toHitTerms(
   if (ground !== null && isWoods(ground.label)) terms.push({ label: "woods", value: TW_TERRAIN_MODIFIER.lightWoods, page: 117 });
   const cover = partialCoverOf(ground, target) || hexapodProneCover(map, shooter, target);
   if (cover !== 0) terms.push({ label: target.body === "hexapod" && target.prone === true ? "partial cover, prone above the attacker (6 Legged mechs, rule M)" : "partial cover", value: cover, page: 117 });
+  // Only the target's raised turret is seen: partial cover (data/extendable-turret.ts, rule E).
+  else if (turretOnly) terms.push({ label: "partial cover, only the raised turret seen", value: TW_TERRAIN_MODIFIER.partialCover, page: 0, cite: `${TURRET_CITE}, rule E` });
   if (target.prone === true) terms.push({ label: range <= 1 ? "prone target, adjacent" : "prone target", value: range <= 1 ? -2 : 1, page: 117 });
   if (isImmobile(target)) terms.push({ label: "immobile target", value: TW_TARGET_STATE.immobile, page: 117 });
   const heat = heatModifier(shooter.heat ?? 0);
@@ -271,12 +293,14 @@ export interface Shot {
  */
 export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: BoardUnit, seed: number, map?: MapFile, rules: PlayRules = NO_RULES): Shot {
   const range = hexDistance(shooter, target);
-  const weapon = weaponAt(shooter, range, target, rules);
+  const sight = map === undefined ? { seen: { clear: true as const, woods: 0 }, turret: null } : sightFor(map, shooter, target, rules);
+  const weapon = weaponAt(shooter, range, target, rules, turretFilter(shooter, sight.turret));
   if (weapon === null) return { units: [...units], seed, line: `${shooter.name} has no weapon that reaches ${target.name} in its arc.` };
   const bracket = bracketOf(weapon, range, rules, shooter);
   // A hexapod takes the vehicle diagram (data/hexapod.ts, rule D).
   const direction = target.body === "hexapod" || (target.vehicle !== undefined && (!onMechSheet(target) || flyingMode(target))) ? vehicleAttackDirection(target, shooter) : attackDirection(target, shooter);
-  const where = `${bracket.label} range, ${String(range)} hexes, ${arcLabel(direction)}`;
+  const over = sight.turret === null ? "" : sight.turret.turretWeaponsOnly && sight.turret.targetTurretOnly ? ", turret to turret" : sight.turret.turretWeaponsOnly ? ", over its raised turret" : ", only its raised turret seen";
+  const where = `${bracket.label} range, ${String(range)} hexes, ${arcLabel(direction)}${over}`;
   // A rack the table prints no column for stops the shot with a sentence, rather than a guess at the missiles that land.
   if (weapon.missiles !== undefined && weapon.streak !== true && clusterHits(7, weapon.missiles) === null) {
     return {
@@ -286,8 +310,9 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
     };
   }
 
-  const seen = map === undefined ? { clear: true as const, woods: 0 } : lineOfSight(map, shooter, target, rules);
-  const { gunnery, terms } = toHitTerms(shooter, target, weapon, range, seen.clear ? seen.woods : 0, map, rules);
+  const seen = sight.seen;
+  const turretOnly = sight.turret?.targetTurretOnly === true;
+  const { gunnery, terms } = toHitTerms(shooter, target, weapon, range, seen.clear ? seen.woods : 0, map, rules, turretOnly);
   const number = gunnery + terms.reduce((sum, term) => sum + term.value, 0);
   const attack = `Gunnery ${String(gunnery)}${terms.map((term) => ` ${term.value < 0 ? "-" : "+"} ${term.label} ${String(Math.abs(term.value))} (${termCite(term)})`).join("")} = ${String(number)}`;
   // Over 12 the shot misses without a roll, and the player may hold it (p. 106). The board holds it.
@@ -350,7 +375,7 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
   const groups = changed.points <= 0 ? [] : weapon.missiles !== undefined ? groupings(changed.points, weapon.group ?? weapon.damage) : [changed.points];
   const cover = partialCoverOf(facts.targetGround, target) > 0 || (map !== undefined && hexapodProneCover(map, shooter, target) > 0);
   const struck =
-    target.vehicle !== undefined && onMechSheet(target) ? strikeOnSheet(target, groups, direction, next, cover) : target.vehicle !== undefined ? strikeVehicle(target, groups, direction, next, { kind: map === undefined ? null : (hexAt(map, target.column, target.row)?.terrain ?? null), rules }) : strike(target, groups, direction, next, cover);
+    target.vehicle !== undefined && onMechSheet(target) ? strikeOnSheet(target, groups, direction, next, cover) : target.vehicle !== undefined ? strikeVehicle(target, groups, direction, next, { kind: map === undefined ? null : (hexAt(map, target.column, target.row)?.terrain ?? null), rules }) : strike(target, groups, direction, next, cover, turretOnly ? target.extTurret?.location : undefined);
   next = struck.seed;
   const after = units.map((unit) => (unit.column === target.column && unit.row === target.row ? struck.unit : unit));
   const total = groups.reduce((sum, group) => sum + group, 0);

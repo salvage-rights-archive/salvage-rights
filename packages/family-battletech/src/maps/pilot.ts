@@ -20,6 +20,7 @@ import { moveMode } from "./move";
 import { NO_RULES, pilotingParts, type Part, type PlayRules } from "./play-options";
 import { facingLabel, turn, type BoardUnit, type PendingRoll } from "./units";
 import { hurtWarrior } from "./warrior";
+import { turretDown } from "./extendable-turret";
 
 /** The page the falling rule is read from. */
 export const TW_FALLING_PAGE = 68;
@@ -162,7 +163,8 @@ export function fall(unit: BoardUnit, seed: number, levels: number, underwater =
   // A hexapod takes half, rounded up, from a fall on a failed roll, which is every fall the board makes (data/hexapod.ts, rule K).
   const full = fallingDamage(unit.tons, levels, underwater);
   const points = unit.body === "hexapod" && levels === 0 ? Math.ceil(full / 2) : full;
-  const fallen: BoardUnit = { ...unit, facing: turn(unit.facing, row.turn), prone: true, twist: 0, armsFlipped: false };
+  // A fall lowers an extendable turret unless it is jammed (data/extendable-turret.ts, rule C).
+  const fallen: BoardUnit = turretDown({ ...unit, facing: turn(unit.facing, row.turn), prone: true, twist: 0, armsFlipped: false });
   const hit = strike(fallen, groupings(points, 5), row.column, die.seed, false);
   const pool = unit.locations === undefined;
   const lines = [

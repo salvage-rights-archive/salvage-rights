@@ -44,5 +44,12 @@ ours. The app reads them from `packages/family-battletech/src/data/extendable-tu
 
 - The 'Mech editor offers it at the Fan-made level. Add it, then open each weapon's Actions and choose
   the turret under "is in". The checks, the weight, the cost and the record sheet follow.
-- The Classic map board does not raise the turret yet: its weapons fire as ordinary weapons.
+- The Classic map board plays rules C to F. Pick the 'Mech in its turn and press **Raise turret** or
+  **Lower turret**; a raised turret shows as a mast on the token. Moving or falling lowers it unless it is
+  jammed, and a placed unit starts with it lowered.
+- **Ours, the board's reading of "one level higher":** the board's line of sight is flat (a building, cliff,
+  cave or third woods hex blocks it whatever the levels). A raised turret sees over any hex whose ground is
+  no higher than the ground its 'Mech stands on; with raised turrets at both ends, the higher ground counts.
+  A shot that needs the shooter's turret fires a turret weapon only. A shot that sees only the target's
+  turret takes +1 for partial cover, and any hit on another location misses.
 - MegaMek has no extendable turret, so the app will not download a 'Mech that mounts one for MegaMekLab.

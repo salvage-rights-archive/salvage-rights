@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-17",
     kind: "added",
+    title: "Raise the turret on the map board",
+    text: "Thunder's extendable turret now works on the Classic map board. Pick the 'Mech in its turn and press Raise turret: a mast rises on its token, and its turret guns can fire over a building or a woods line no higher than the ground it stands on. Enemies can shoot back at the raised turret alone, at +1 for partial cover, and only that location can be hit. Moving or falling brings it down, and a critical hit on it jams it where it is. The board's line of sight is flat, so how high one level reaches is our reading.",
+  },
+  {
+    date: "2026-12-17",
+    kind: "added",
     title: "Green checks in the Archaeology-TRO",
     text: "Every Archaeology-TRO entry we have built into the game now carries a green check. A site or an author's bay whose entries are all built turns its emblem green, so you can see at a glance what is playable and what is still only archived.",
   },

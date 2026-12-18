@@ -356,7 +356,7 @@ export function extraCritical(unit: BoardUnit, code: string, seed: number): Appl
  * `direction`. `cover` when the target has partial cover, so a leg hit strikes the cover (p. 107). A unit without armor
  * by location takes it all on its pool.
  */
-export function strike(target: BoardUnit, groups: readonly number[], direction: ShotArc, seed: number, cover: boolean): Strike {
+export function strike(target: BoardUnit, groups: readonly number[], direction: ShotArc, seed: number, cover: boolean, onlyAt?: string): Strike {
   let unit = target;
   let next = seed;
   const places: string[] = [];
@@ -380,6 +380,11 @@ export function strike(target: BoardUnit, groups: readonly number[], direction: 
     }
     if (cover && LEGS.has(code)) {
       places.push(`${String(group)} on the ${LOCATION_WORDS[code] ?? code}, which strikes the cover (p. 107)`);
+      continue;
+    }
+    // Only the raised turret is seen, so only its location can be hit (data/extendable-turret.ts, rule E).
+    if (onlyAt !== undefined && code !== onlyAt) {
+      places.push(`${String(group)} on the ${LOCATION_WORDS[code] ?? code}, which is out of sight behind the cover: only the raised turret can be hit (Extendable turret, rule E)`);
       continue;
     }
     const hit = applyDamage(unit, code, group, direction === "rear", next, {});

@@ -139,6 +139,14 @@ function parts(unit: BoardUnit): string | null {
     if (!mech || unit.body !== undefined && unit.body !== "biped" || hands) return "its arms cannot flip.";
   }
   if (unit.turret !== undefined && (mech || unit.role === "infantry" || unit.troopers !== undefined)) return "it has no turret.";
+  // An extendable turret (data/extendable-turret.ts): 2 slots of its own mount in its location, holding only weapons that fire from there; it starts lowered.
+  const ext = unit.extTurret;
+  if (ext !== undefined) {
+    const own = (unit.slots?.[ext.location] ?? []).filter((slot) => slot.mount === ext.mount).length;
+    const there = new Set((unit.weapons ?? []).filter((weapon) => weapon.location === ext.location).flatMap((weapon) => weapon.mounts ?? []));
+    if (!mech || own !== 2 || !ext.weapons.every((id) => there.has(id))) return "its extendable turret is not one its record could have.";
+    if (unit.turretRaised === true) return "its extendable turret starts the game lowered.";
+  }
   return null;
 }
 
