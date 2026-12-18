@@ -18,3 +18,14 @@ pages/prideanthology/*.pdf
 pages/outreach_fanzine/*.pdf
 pages/mechstrategen/*.pdf
 pages/battletechfuture/*.docx
+# Fan PDFs added on 2026-12-18 from OurBattleTech, The Battletech Reader,
+# PIRATE POINT, the BattleTech Fanon Wiki and other independent fan sources.
+pages/ourbattletech/*_20261218.pdf
+pages/operation_lancaster/*.pdf
+pages/battletechfanon/*.pdf
+pages/outworlds_wastes/*.pdf
+pages/spawningpool/*.pdf
+pages/jaredblando/*.pdf
+pages/comstar_home_blog/*.pdf
+pages/lostastronaut/*.pdf
+pages/smallrealities/*.pdf

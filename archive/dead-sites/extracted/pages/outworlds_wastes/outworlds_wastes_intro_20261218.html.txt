@@ -1,0 +1,76 @@
+SOURCE: https://outworlds-wastes.jeremylt.org/introduction.html
+LIVE FETCH: 20261218000738 UTC
+FILE: pages/outworlds_wastes/outworlds_wastes_intro_20261218.html
+TITLE: BattleTech: Outworlds Wastes - Introduction
+
+1 Introduction
+2 Background
+3 Force Construction
+4 Force Management
+5 Scenarios
+6 Scenario
+Conversion
+7 Instant Action
+8 League Play
+9 Event Play
+10 Renorsal Reversal
+11 Outworlds
+Wastes Maps
+12 Sample Tracking
+13 Sample Event Tracking
+14 Sample Forces
+15 Force
+BV Adjustments
+16 Combat Vehicle Primer
+17 References
+18 Downloads
+[ Home ][ Next Section ]
+1 Introduction
+BattleTech: Outworlds Wastes provides a framework for a narrative BattleTech league with simplified logistics. Players
+take the role of a commander leading a combined arms force searching the Outworlds Wastes for LosTech and glory.
+Completing objectives in scenarios earns C-bills that commanders use to maintain and upgrade their force. Commanders play
+scenarios in multiple formats, such as BattleTech and Alpha Strike . This framework can be modified to meet the goals of the
+organizers and players.
+Goals
+Foster a friendly and welcoming environment
+Create personalized lore for your BattleTech forces
+Explore BattleTech lore, equipment, and rules
+Contents
+This website covers background information, player rules, league organizer information, event rules, and reference
+material.
+To start with smaller scale event play, where each commander controls a mixed combined arms lance, read the Event Play
+rules. Sample scenarios are available as downloads and the Event Play rules include instructions on creating additional
+scenarios.
+For League Play where each commander controls a combined arms company, see the Force Construction and Force
+Maintenance and Improvements rules. Optional advanced force construction and force management rules are also included.
+Sample scenarios are available as downloads and the scenarios rules include instructions on creating additional
+scenarios.
+The reference materials include a region map , sample event and league force tracking sheets, and a list of
+references .
+Disclaimer
+BattleTech: Outworlds Wastes is fan-made and based upon the official BattleTech rules from Catalyst Game Labs. See the
+References for a list of official Catalyst Game Labs products that BattleTech: Outworlds Wastes specifically
+references. BattleTech is a registered trademark of The Topps Company, Inc. in the United States and other
+countries.
+Questions and Downloads
+BattleTech: Outworlds Wastes is online at https://outworlds-wastes.jeremylt.org . The BattleTech: Outworlds Wastes GitHub
+repository is at https://github.com/Eudicods/outworlds-wastes . You can post feedback or ask questions as GitHub Issues or
+email outworlds-wastes@jeremylt.org .
+Acknowledgments
+BattleTech: Outworlds Wastes would not have been possible without hours of discussion and editing on the Colorado
+BattleTech Discord server or the months of gameplay and testing.
+Editor : Jeremy L Thompson
+Contributors : Listed in PDF
+Art : Tera Arguello • bleptarts , Jared Blando , Matt Plog
+Fiction : Listed in PDF
+Version
+This website is current as of November 10, 2026.
+" BattleTech is so engaging because it has a place for all of us. In the
+world building and fiction, absolutely, but also in the playing
+community and on the production side. It is now and always has
+been a product of a lot of people’s dreams that somewhere and some
+when out there, humanity will find a place to make its dreams and
+aspirations come true. We all have the chance to realize ourselves in
+BattleTech ."
+Michael A. Stackpole
+[ Home ][ Next Section ]

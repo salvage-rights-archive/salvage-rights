@@ -1,0 +1,1200 @@
+SOURCE: https://www.dropbox.com/sh/6jsskcpf0hagi82/AAD2AnFM86zaBKGLkMeoVFf3a?dl=0
+LIVE FETCH: 20261218000607 UTC
+FILE: pages/battletechreader/battletechreader_making_a_fan_tro_lessons_learned_20261218.pdf
+TITLE: Making a Fan TRO - Lessons Learned
+
+Writing a Fan TRO
+
+                                        Lessons Learned Along The Way
+
+            As I begin writing this, I am waiting for a couple of pieces of black and white art to be finished - it's the
+Capellan Xuan-Wu and the Lyran Panzer X, if anyone is interested. We decided at the last moment to replace the
+original Xuan Wu because even with the addition of surrounding art to set it off, it looks like study-hall fodder. Pencil
+doesn't look very professional, and neither does skipping details on the underside of a tank simply because you don't
+feel like drawing them. The Lyran Panzer X looked like a kid's toy and there were problems with scale even after a fix
+was put in a year ago.
+
+            A few months back I got questions from other BattleTech fans, asking mostly about tips on how to do their
+own fan works. I can't really tell you how to do anything but a Technical Readout, but it did seem like a good idea to
+put down all the things we learned the hard way while assembling our own effort, the TRO:3063. Call what follows a
+tutorial if you will - it's as good a name as any for what is essentially my guide to making these things.
+
+            My name is Steve Satak and I am a former sailor, with over twenty years in the Navy. Another sailor
+introduced me to BattleTech as a game (I'd painted the miniatures for other people in the past) and I had a lot of fun.
+Trying to write a scenario for my own game, I found myself telling a story and before you know it, I was into writing
+fan fiction. I wound up winning a few contests on various BT forums. This did not mean I was a good writer (I lost a
+few of those contests), but I was writing and producing on a regular basis. My success whetted my appetite for more
+writing.
+
+            Vadim Antonov approached me in mid-2007 and asked if I could write some TRO entries for a project he
+was working on, the TRO:3062. This was, essentially, turning out about forty short stories in a couple of months and it
+piqued my interest. I took over and cranked out a bunch of writeups in about three months. It shows, believe me. I did
+not know squat about the history of that era, and even less about BattleMech design, but did a lot of homework and
+eventually finished the project.
+
+            Right after that, I created a tabletop display for Catalyst Game Labs' GenCon 2007 appearance. The Union
+Class dropship went over well. But my first love was writing BattleTech fiction and so when Vadim approached me
+again with another 80+ designs, I was up for it.
+
+            This project was mostly vehicles with a smattering of BattleMechs. He wanted to create a TRO: 3063 to
+follow on the first one and I agreed to do it. But writing forty pieces off the cuff for a fan TRO is one thing. Writing
+ninety entries to company standards is a big difference, and this time I wanted to get the look and feel just right. About
+three months into the project, I realized I was over my head in terms of research and writing. I was never going to get
+all the facts straight, even if I could get all the materials together. So I asked Geoffrey Butler to share the load of
+writing; he turned out to have a really solid grasp of the era we were working. We were off and running!
+
+Part One - What is in your TRO?
+
+                        a) Decide the focus - Vees, Mechs, Aeros, Infantry, Other
+
+            We were handed about eighty illustrations over a four-month period. Vadim, who supplied the initial art and
+designs, decided this part for us. But it applies to any project - on what part of the BT universe do you want to focus?
+We experienced a bit of `feature creep' with new machines appearing, but the focus remained the same - two-thirds
+vehicles and one-third BattleMechs.
+
+                        b) Decide the era.
+
+            Again, this was determined by Vadim, who wanted a follow-on to the earlier effort (TRO:3062) as he felt
+there were a lot of vehicles missing from the seven-year gap between 3060 and 3067.
+
+
+                        c) Decide the length. Leave room for last minute additions.
+
+            This began at about 80-90 pieces, but after an initial drop (we saw several machines as duplications of
+existing designs), the number began to rise with the addition of many new units which filled niche missions or used
+technology that had not appeared in earlier vehicles. We stopped at 112 entries, not counting the variants.
+
+                        d) Design the actual machines in a modern piece of software that conforms to the most
+                              recent rules.
+
+            Make no mistake, you work with the tools you have. I had the Heavy Metal 5.0 suite and was given HM
+Aero by Rick Raistley himself when there was nothing else available. We did not know it at the time, but there were
+differences between the rules used in HMPro and the new Total Warfare construction rules.
+
+            One important difference concerned the amount of points provided by a ton of ferro-fibrous armor - HMPro
+rounded up, whereas the new construction rules rounded down. Furthermore, you could mix internal combustion
+engines and standard BattleMech components - a definite maybe under the new construction rules. We eventually
+gravitated towards MegaMek Lab to correct the errors and print out correct record sheets. Fixing this took a LOT of
+time and effort, so be sure to get off on the right foot when creating and vetting your designs.
+
+                        e) Decide how long you want to work on the project.
+
+            We originally based our estimates on what the previous TRO had taken; I figured with help, I could get it
+done in about six months. If the art had been up to snuff, that might have held, but we were making mistakes left and
+right on other things as well. We did not know we needed an editor, or so much replacement art, or that we would have
+so much trouble getting a layout man to put the whole thing together. I also did not factor in how much time it would
+take to pay for the new art. We spent five years on this project!
+
+                        f) Decide the balance of functional and non-functional entries.
+
+            This is kind of a play-it-by ear thing - how many units do you want to be useful in the game, and how many
+are there to illustrate the `current state of the art' with little or no regard for playability? Two or three `interesting but
+somewhat useless' units are okay, but the rest should have a real role somewhere in the game.
+
+                        g) Actual contents
+
+                              1) Technical data for playable machines.
+
+            This is the guts of the machine, the numbers and stats that translate into a tabletop unit. These will come
+from the software you are using.
+
+                              2) Technical data for `fluff' or non-functional entries.
+
+            Same as above, but while it has to agree with the writeup, you won't have to fine-tune these so much for best
+use as make them interesting to read.
+
+                              3) Writeups (`fluff') for all entries
+
+            This is where it gets a little complicated. You have to be able to add believable technical bits, come up with a
+mission profile or two, illustrate the proper use of the machine in combat (or whatever its mission is) and mention units
+and actions already established in canon to add validity to the overall work. Mechwarriors and Crews must have done
+something notable. You must also supply the manufacturers and model names and origins from your own resources.
+More on this later.
+
+            Finally, all of this must conform to the established writing standards provided by the company to all
+prospective BT writers. There are usage customs and many other things, including overall tone and a lack of slang
+terms, which are potential minefields to a TRO writer.
+
+                              4) Introduction for overall work, individual sections.
+
+            These must be short, sweet and to the point. They are most often written in an in-universe voice.
+
+
+                              5) Front and back covers.
+
+            These are what most folks will see first. Decide how much you want to spend on them and then save for it.
+Meanwhile, you can do basic layouts for what you want to see. This preliminary work will come in handy later when
+you commission the work to an artist.
+
+                        h) Creating a database to track the work as it progresses.
+
+            I listed the machine types first - Vehicle and BattleMech. Then I created sub-categories for each faction.
+After listing the machines, I added notes which indicated whether the writeup was done, the art was done, etc. This
+was all on a Word document. I listed the Introductions along with their notes, and finally made a list of all the artists,
+writers, playtesters and editors.
+
+                        i) Go on the Internet and create a blog for your project. Keep it updated at least once a
+                              week.
+
+            This turned out to be a key decision in the success of our project. I'd already started a blog for publishing my
+BT fan fiction - it was a simple matter to get in there and spruce things up, pull down the stories and begin issuing
+information.
+
+            This was not hubris on my part. The members working on this project were all over the planet, connected by
+the Internet. It got tiresome very quickly to issue email updates to several people at once. So I began to put the updates
+into the blog. Any time the artists, writers or editors needed to know the status of the project, they checked the blog for
+updates. We updated sometimes as much as three times a week!
+
+            A side bonus was that other people gradually became aware of the blog through Googled art and began
+asking how they could be a part of it. I stuck a PayPal button on the site, along with a music player, and continued the
+updates. It wasn't Kickstarter, but it sure helped get us our art. And it was important as a communications tool - we
+got nearly 95,000 hits on the blog before we finally went live!
+
+                                            Intermission
+
+            We started with a list of machines and began doing the writeups. As time passed, I found I had to go out on
+the Web and dig up resources, bookmark them and in some cases, download as much of them as I could and transfer
+the information to a Word document I could call up at any time. This was absolutely vital for filling in manufacturer
+names, etc. It also allowed me to determine what and what was not permitted in a design circa 3063 - a lot of weapons
+and equipment we took for granted in 3067 was faction-specific in 3063, and some of it was experimental. I relied
+heavily on Geoffrey to keep the military units correct, numbers and all. If the entry was involved in a canon action, we
+had to determine just what had actually happened and `fill in the gaps' left by the original writers with our own designs.
+
+            Tracking the entries week by week using our database, we were able to balance the factions and commission
+art for units that needed it - in the end, this turned out to be nearly all of them! I also used the database to track
+payments made (and money owed) to the various artists who came into play over the years.
+
+Part Two - Writing Rough Draft Entries
+
+                        a) Deciding what factions get which designs.
+
+            This is pretty easy - according to the era you are in, some factions get to use specific weapons. So far so
+good. But then you have to look through an updated HMP to see what is already out there. You want to avoid giving a
+new name to what is essentially a minor variation of an existing design. There are a LOT of machines running around
+in BattleTech, but depending on the era, you might not be treading on any toes by making, say, an infantry carrier that
+conforms better to the new infantry rules.
+
+                        b) Creating workable designs that are interesting to read and/or use.
+
+            This means you will have to do some homework to determine the faction's fighting style. Do they use
+infantry a lot? Are they into big and shooty? Small and nimble? Every faction has its own flavor, and you should try
+to maintain that, but equally every faction is going to use all the weapons available to carry the day. So while your
+faction might be into assault `Mechs, that does not mean there is no place for battle armor, or tanks, or VTOL spotters
+
+
+guiding artillery into its target. `Combined arms' might seem like a new thing in BattleTech, but it has actually been
+around for millennia.
+
+            For example: you are working on an infantry fighting vehicle (IFV) and want it to go to the Capellans. They
+have been using the generic stuff up until your era, and you want to give them something that is a little more tuned to
+the needs of the battlefield. Some of the generic machines don't have the room inside to accommodate battle armor in
+quantity because they were designed before the advent of Total Warfare rules. Or maybe a new piece of equipment -
+XL engines or FASCAM LRM rounds - has appeared in the years just previous to your chosen era and you want a
+machine that makes the best use of the new gear.
+
+            Do the Capellans of your chosen era use battle armor? Determine what type it is. If it is jump-capable, be
+sure to include exit doors in the roof of your vehicle. This may be no more than directing the artist to include them in
+the image but you will have to include it in the writeup, of course.
+
+            If the infantry are meant to be slow moving but equipped with powerful weapons - foot infantry with
+portable SRM launchers, for example - you can include SRM launchers on your IFV to shoot smoke rounds. Targeting
+hexes, you can create cover for your infantry over normally open ground. This means you will have to allocate at least
+two tons of ammo for those launchers. You want to maintain flexibility in choosing between smoke, standard, inferno
+or any of the other rounds available in your era.
+
+                        c) Do a rough storyline sketch to fit each machine into the BT universe.
+
+            Your new entry is designed and looks pretty good. You've already got a mission profile for it - maybe
+several - and you know roughly what function it performs. Write these down. Note the reasons the military decided
+they needed this machine, maybe include a short testing phase, but whatever you do, make sure it fits with the overall
+goals of that faction.
+
+                        d) Gather resources for fleshing out entry and ensuring it integrates smoothly into the BT
+                              canon with minimal disruption. Include BT writing style manual.
+
+            We've already mentioned this, but you need to sit down and figure out just what source you are going to use
+to fill in manufacturer's names and equipment names. There are several out there by now, some of them truly
+impressive. MadCapellan's Objective Raids: 3067 is probably the best
+
+                        http://rapidlibrary.com/files/battletech-fan-made-objective-raids-3067-rev-1-1-
+                        pdf_ulqfrceenifmon.html
+
+outside of Sarna.net's BattleTech Wiki
+
+                        http://www.sarna.net/wiki/Main_Page
+
+            You want the correct names for your gear and you want the source as well, including location. It is of vital
+importance when making sure your equipment and designs are sourced from a legitimate date.
+
+                        e) Determine whether you are creating a radical AU or trying to `fit between the cracks'
+                              with your entries.
+
+            Some folks don't mind picking an event in the BT universe and then creating stories around `what if?' that
+take the game in a slightly different direction. Others want to stick as close to the main storyline as they can. The truth
+is, you are never going to avoid creating an alternate timeline no matter what tack you take. If you want to work with a
+`what if?' of epic proportions - say, Amaris wasn't dislodged from Terra for fifty years because Kerensky died in a
+freak jump accident - go for it. But the further you go back in time from the established canon of the `current era', the
+harder it is to come up with believable events and units involved. You have to know the actual canon history forwards
+and backwards before you can tinker with it on that scale.
+
+            If, like us, you just want to drop your machines into an era and don't involve any major characters or plots,
+that will work too. It has the advantage that you can use established events and units. You won't change the outcome
+of the battle, as you are just adding your machines and crew to it. The results are the same as they were in canon.
+Almost.
+
+            Make no mistake, you don't have to invent the past. Or not much of it. The problem is that, with the
+addition of all those new non-canon machines, you're altering the future of BattleTech - which has already been
+
+
+chronicled by the company. None of our machines in TRO:3063 can or will be mentioned in the canon TROs that
+come after - 3067, 3072, 3085 and the various smaller XTROs. How could they be? Our entries are fan creations and
+the later TROs are company products that have already been print for years. We have tried to make the smallest splash
+possible, but we are still changing what happened in 3064 and after from the mere presence of our new machines. It
+can't be helped.
+
+                        f) Find another writer equal to you in skill and knowledge, but specializing in different
+                              aspects of the BT universe, to help with the writing.
+
+            This is key. I know of only two people who could write a BattleTech TRO by themselves and get away with
+it - and neither is interested in the game anymore. You might know someone who is very knowledgeable in the era
+you've chosen - even if they don't have good writing skills, they can provide a lot of the meat for your entries. Then
+there are others who know a little bit, play the game and are good at spinning stories. As long as you provide a strong
+direction for the entry in question, there should be no problems with turning out decent rough drafts.
+
+            After that, you start revising each other's work, with the understanding that you have the final say.
+
+                                            Intermission
+
+            Geoff entered a `Mech over at a BattleTech website around the time I was beginning to bog down in my own
+writing. I spotted his piece and contacted him. He pitched in right away and we began a synergy that did not let up
+until the final entry was done. We were in constant contact and revised each other's work over and over. It was pretty
+clear from the start that we were going to try to insert the new machines `in-between' the details given in other BT
+books. However, I did not admit until a couple years later that we were actually creating an Alternate Universe because
+nothing turns a player off faster than being asked to use someone's pet designs.
+
+            We did not have access to Objective Raids: 3067 when the TRO started. We used materials downloaded
+from John Ivars' BattleTech site, which disappeared from the Internet sometime in mid-2008. This source is
+surprisingly thorough, right down to the notes he added concerning likely sources for some machines and
+contradictions found in the original source books. We also found the Inner Sphere 3063 PDF map to be an invaluable
+resource.
+
+Part Three - Polishing the Rough draft
+
+                        a) Dial the writing in with details of actual units and events, avoiding famous persons.
+
+            As mentioned, this was the route we chose. We did not want to be the guys who involved the major Names
+in the BT universe in our stories - few people do it well, and we'd both had a belly full of screaming egos anyway. We
+chose real units involved in actual canon events in and around 3063, and believe me, Geoff did a lot of research using
+his books and online resources. Just the same, we kept it all low-profile. In the Lyran Vehicles Introduction, Nondi
+Steiner was said to be the one who directed new Lyran machines to be made, but you better believe that was all the
+press we gave her. Our crews fought in battles whose outcome had been set in stone over a decade ago in the real
+world, but they fought valiantly nonetheless.
+
+            There were exceptions, but they were mostly small scale and very few in numbers. Probably the largest was
+our taking the Draconis Combine planet of Macksburg and putting a ginormous production plant on it. We made sure
+to pick a world that was on the map but that, for some reason, had never been fleshed out (to our knowledge). It was
+never mentioned in any of the books or stories, nor could it be found online. We gave it a pronounced weather system
+to account for the delay in getting machines into the armed forces.
+
+            We also created small-scale events that would be lost in the mists of time - little raids, rescue missions,
+nothing that was established anywhere and that could be completely denied. It would not change the face of the Inner
+Sphere. But it would give our machines a chance to strut their stuff (even if it meant losing a few battles).
+
+            Please keep this foremost in your mind: BattleTech is a story-driven game. The rest of the hobby
+proceeds from the story, no matter how it may appear to you (as a player, painter or artist). Remember that if
+the story you are telling in each entry is boring, it won't matter how technically correct the writing is, or how
+good your design may be. If you cannot write good stories, find someone who can.
+
+
+            One more thing: try to resist slipping too many Easter Eggs into your writing. You know, like putting the
+name of your favorite comic book artist or guitar player into the Notable Crew section. Someone out there is going to
+see it and it is embarrassing to read.
+
+                        b) Provide enough in the writing that the potential player can get a feel for the proper use
+                              of this new machine.
+
+            One of the things we tried to work into our stories was a fair idea of what the machine could do, and how best
+to use it on the tabletop. Naturally, this meant we had to test the machine out in an actual game or two, to get the feel
+for the best tactics - strategic application had to wait for the official playtesters. And of course, the results had to be
+translated into terms suitable for a TRO - you can't use game slang - and often the writing ran too long as a result. But
+we kept at it, because it was helpful to include tips on how best to use the machine in an actual game - and it was more
+authentic writing.
+
+                        c) Keep an eye on word count, avoid large blocks of text, stay on topic for a given section.
+
+            This seemed pretty easy at first - just avoid large paragraphs, obey the 750 overall word limit and try to keep
+discussion of Capabilities and so forth in the appropriate section. The trouble came later on, when our editors were
+forced to move large chunks of text from one part of the writeup to another because we (the writers) had lost sight of
+what we were addressing in that section.
+
+            It is very easy to ramble when you are telling a story, and even easier to look it over a few times and think
+`yeah, that should do it'. What is in your head fills in the blanks on the paper, and because the whole thing says what
+you want, alarm bells warning you of `topic bleed' never go off.
+
+                        d) Notable Section should always include: what they did, how they did it and what impact it
+                              had on people around it.
+
+            We ran afoul of this pretty early on, mostly because we treated the Notables as a red-headed stepchild - a
+cross between a `filler' that would bring the word count up and somewhere to plug in oddball facts and personalities so
+the entry would have a little extra zing.
+
+            Lost in all of that was the idea that the Notables should actually be... well, notable, and the reader shouldn't
+have to guess why. It should have to do with the machine's mission and read a lot like an award in the real military -
+what they did, how they did it and what the results were. Our editors corrected that in a hurry; Geoff and I spent weeks
+re-doing a lot of crappy Notable entries.
+
+                                            Intermission
+
+            I have over a hundred emails from Geoff concerning the writeups in one form or another. He is a good
+communicator and I never sent an email that did not get a response inside 24 hours. Communication is absolutely
+essential to the process. We had the BattleTech Writer's Guide to help us keep from making the worst mistakes, but
+we still included a lot of gaming slang and other colloquial terms you simply would not find in an official publication.
+Geoff and I corrected each other's work constantly, but even what we considered `ready for publication' was a far cry
+from what you see in the actual work.
+
+            Our editors, especially Paul Skowronek and John Baker, are in some ways better writers than we are and their
+work massaging the text was invaluable. What we had was just polished enough that Paul only had to do about twelve
+major rewrites (!). And this brings me to the last (but not least) point worth mentioning: the business of writing a fan
+TRO is one where you check your ego at the door and leave it there until you are done and the work is published. That
+may be a while.
+
+            Lots of writers get something on the screen or paper and sooner or later, think it's pretty good. You put a lot
+of yourself in your work and it's tough when someone else points out the errors, but you have to remember and follow
+one rule: "I will not confuse criticism of my writing with criticism of myself".
+
+            You will have plenty of time to pat yourself on the back later - the business of writing starts with facing
+yourself in the mirror daily and saying out loud "I am a lousy writer". Most likely, you are. The way to get better is
+with practice and study - keep writing and take all the advice you can get, from sources you trust. Don't wait for
+someone to look it over and find the issues - search out others with a good eye that are willing to be ruthless and
+suggest alternatives. When the corrections come in (and if you are lucky, they will), you then won't have a problem
+recognizing your mistakes and fixing them immediately.
+
+
+            Finally, don't let that daily encounter with the mirror discourage you. True, Paul and John are better writers
+than I am - but I am the one who first wrote 112 entries, got the ball rolling and kept it moving for four years. I had
+something to bring to the table after all, and thought it a good idea to stick to what I did best and let others fill in where
+I came up short.
+
+Part Four - Getting the Art Started
+
+                        a) Decide on what kind of art you need - covers, between-faction art, entry art. Digital or
+                              hand-drawn? What sorts of themes and what mood do you want to evoke?
+
+            This is tough. What sort of effort can you afford? Maybe you know lots of skilled artists who are ready to
+provide illustrations for free. Maybe not. Maybe you are one yourself! Then again... maybe not. There are several
+fan TROs out there with no art at all. Some have rough work while others used images cropped from a Google search.
+One or two have pretty good art, but they are not very big. Art is expensive, whether you pay for it, beg for it or do it
+yourself. Figure out what you need at a minimum - usually that means the covers and one piece for each entry.
+
+            Digital art has come a long way, but most of what we've seen lacks something. It's too shaded, too `fuzzy'.
+Or else it is too photo-realistic, too obviously a machine artifact. Neither is quite right. We used a lot of digital art, but
+they were deliberately done in a style that evoked the black and white line art of past company products. The artists
+who did them are noted for their success as regards BattleTech, and with good reason.
+
+            Covers should be in color, of professional quality and should be your best piece. If they aren't, you are
+making a huge mistake, because that is often the first (and last) thing a reader sees when they open the file.
+
+            The overall visual mood should be that of a professional publication, something along the lines of a `Jane's
+All The World's BattleMechs'. You should concentrate on consistency between entries. Inked line art in one piece,
+followed by a good pencil sketch in the next, followed by a computer generated 3D image, is not the best way to go,
+though often you will have no other choice. Even if every entry is a pencil sketch, get the best sketches you can and try
+to keep the style consistent.
+
+            Even though the mood is professional, do keep in mind you are not writing it for real students of the art of
+war. You are writing and illustrating to entertain BattleTech gamers. You will have to ensure your images are lively
+but not too lighthearted. They must show the machine, ideally in its prospective environment, but not in such a static
+pose that it is boring to look at. The reader has to want to pilot that machine on the tabletop. Too much action is also
+unwise - this is a Technical Readout, not a coloring book.
+
+                        b) Paying is the best way to go. Determine how much you can afford to pay.
+
+            All right, you have decided to pay for your art. This means unless you are a man or woman of means, it is
+going to take more time to pay for it all. But it is a good choice for two reasons. The first is that you control what the
+artist makes, and do not have to settle for pieces based on their desires. Second, you can set the deadline and get the
+piece in a reasonable amount of time.
+
+            Of course, this means you will have to decide what you can afford. Most competent artists in this genre will
+do good work for about $30-$50 per piece. Some will do it for less, but not a lot less. Others will want a lot more. We
+capped our average work at about $40 each, on average. Some ran more, others ran less. If your artist is famous as a
+BattleTech illustrator, or does similar art for a living, you can expect to pay more - up to $150 a piece.
+
+            There are a lot of things you get with that high price, however. You get exactly what you want (so you'd
+better know what that is before offering the commission!). You get timely communications (absolutely essential). You
+get a patient professional who is dedicated to doing his best for you. And you get a chop at every stage leading up to
+the final inking. These are all easily worth the cost. $35 is probably as low as you can go and get these `extras' that
+make or break the commission.
+
+                        c) Writing descriptions of the art scene (rough) for prospective artists.
+
+            It helps when you know what you want. That's sarcasm; you can't really get it done any other way. You are
+going to become an Art Director for a little while. Firm but fair, sometimes your job will be as simple as sending the
+stats and writeup to the artist and then sitting back and waiting for the first draft. Other times your needs will be more
+than just stats. Maybe you will have to describe the setting around a particular machine. Sometimes you are going to
+
+
+have to supply sketches of the basic layout, scanning them and sending them as an email attachment. Both of these are
+an aid to the process; you can nail down the details on your own and it won't cost you time or money. Or the artist's
+patience.
+
+                        d) Looking for artists - various sources.
+
+            You can go on the Internet and contact artists who have done work for the various companies that have had
+the BattleTech license over the years. Most of them are quite reasonably priced and may be interested in your project.
+They are all talented. Otherwise, we recommend Deviant Art. That is pretty much the only reliable gathering place
+where you will meet `non-famous' artists on the way up. Their art is on display and searching for a given type has been
+made easy.
+
+            Or you can Google art if you like, then track the artist down from the page where the art is posted. But it
+takes more time and you really have no idea if the art piece is a one-off, or something the artist spent months doing.
+Facebook is a possible source, but kind of iffy. It's not really designed for that sort of thing.
+
+                        e) Approaching the prospective artist - what to say, what to avoid.
+
+            When you have located an artist who seems to be the type you want, contact them with a simple question:
+"do you do commission work?' Not `free work' and not `trade for X'. Commission work, where they draw a picture to
+your specifications and you pay for it with money. If the answer is `yes', proceed to the next question - `how much do
+you charge?' An example or description of the type of art you need should accompany this.
+
+If the price is agreeable and the artist's schedule permits, present the following:
+
+                        - how many pieces you need
+                        - when you need them
+                        - a statement that you want a chop at each stage of the art
+                        - how many corrections are acceptable
+                        - the conditions required for acceptance (usually just prior to final inking)
+                        - when you will pay them, how you will pay them and how much
+
+When they agree to the above and you both lay out the parameters, initiate the commission.
+
+            Companies do business on a larger scale, in terms of money, pieces and paperwork. They usually require
+Non-Disclosure Agreements (NDAs) and a contract stipulating most of the above. They pay artists quite well, but
+rarely pay the artist up front. Instead, the artist must wait until the work is published and has made some money before
+he or she gets paid for their work. This can be up to six months in some cases. Many artists are willing to put up with
+this because it is an industry standard and because their name will be in the Credits section of the published work - one
+more feather in their portfolio cap.
+
+            You do not have those luxuries. You will have to pay up front. Your Credits section will not offer much
+incentive, as it is not directly associated with the Industry. Your work may consist of a high-resolution (600 dpi
+minimum) emailed image - the artist keeping the original for him or herself - although this differs from artist to artist.
+However, it's not all bad news.
+
+            The practice of sending out digital copies usually lowers the price, as you aren't getting the original.
+Furthermore, prices can come down even more when you offer cash on the barrelhead. You will eventually get a good
+reputation with other artists, who still need to make ends meet while they are waiting for that Company check to come
+in. You don't need an NDA - no one really cares what you are going to publish next. But paying in cash means you
+have nearly as much control over the process as if you'd signed a contract. No acceptable picture, no pay. But this has
+its limits.
+
+            While you have to be firm, you also have to be fair. If you authorize an inking and it turns out not to be what
+you wanted, you may have to pay for the fix. This is mitigated somewhat for digital artists, who don't have a huge
+problem fixing such things, but a hand-drawn tank will have to be done all over again. In the end, it is you, wearing the
+Art Director's hat, who is accountable for the final product.
+
+            Avoid artists who take their time responding. If they take too long to respond to your offers, or mysteriously
+go silent during the process, get rid of them as soon as you can. They are a waste of time in the most literal sense of the
+phrase. In this part of creating a TRO, communications will make or break your schedule. An artist who is the best in
+the business is no better than a bum with a box of crayons if he or she does not respond promptly to your questions and
+contacts.
+
+
+                                            Intermission
+
+            We started the project with about eighty pieces of art already done. Unfortunately, as we progressed on the
+writing, it slowly came to our attention that, on some pieces, our artist had been cutting and pasting from digital images
+of company art. I immediately sent thumbnails out to a few artists in the genre who were willing to comb the Internet
+for lookalikes. Several matches came up from a number of different places and it was apparent that a good portion of
+our `original' art was essentially copied from company works or from other artists.
+
+            When I started commissions to replace the errant pieces, my goal was simply to avoid plagiarism. And
+lawsuits, of course. But as our stable of artists improved, we began to see that the remaining original art was not very
+good by comparison with the replacement pieces we were getting. I think it was when David White and Eric Ou's
+work began to roll in that I decided to improve ALL of the art, one piece at a time.
+
+            This was expensive - the TRO art cost us over $5000 in four years. I have to admit that some of that cost
+was due to mistakes on my part. Those early pieces we accepted and paid for looked much better than Vadim's
+material - at first. But as time passed and the overall quality of the art began to climb ever higher, we found ourselves
+replacing pieces we'd commissioned ourselves! I had not set a particular value to the art quality - never thought of it
+until early 2010, in fact. And we paid for it in hard-earned dollars, from our pockets and from the pockets of the folks
+who donated via the PayPal button.
+
+Part Five - Proceeding with the Art
+
+                        a) Getting the artist started - the rough draft.
+
+            If you are working with an artist who is familiar with the game, this is pretty easy. Just send the basic
+requirements (black and white line art, action scene, some background, a few people if you want them) and the stats
+and writeup for the entry. The artist can usually take it from there.
+
+                        b) Second and third drafts - getting the details right.
+
+            Second draft and on, you are going to have to be familiar with the subject. Take a look at what has been done
+in the past with the subject if it is a `Mech. Be sure to look for balance, perspective and proportions. We were
+working with artists who had varied backgrounds, and rather than stick with the canon designs (which would just be
+expensive plagiarism), we identified the styling cues that made that `Mech what it was and contributed to its visual
+appeal. Those are the elements you must insist on, and if you do, regardless of what the artist envisions, you can carry
+the `look' of that particular `Mech over to the new art without blatant copying.
+
+                        c) Some tips on communications...
+
+            Respond as soon as is humanly possible when a rough draft or a question comes in. Time is money! The
+artist can sense your interest and to a degree, how serious you are about the final product. Snappy answers and prompt
+feedback on your part are essential to maintaining the commission's `flow'. If you are excited about completing a
+successful piece, the artist will be, too.
+
+            On the other hand, don't bombard the artist with niggling details over multiple emails. It's irritating as hell.
+Bundle all the suggestions up in one message and discuss possible solutions. If there are shortcomings, discuss them.
+That brings me to the next part....
+
+                        d) Do your research into actual military craft past, present and future - how not to be
+                              afraid to get what you want from the artist.
+
+            You are going to do vehicles? Get some bargain-shelf books from Barnes and Noble or Half-Price Books
+and start reading. Start with the very first tanks and work your way to the present day. You need to be familiar with
+the look of a tank's suspension, the way hovercraft work, the construction of wheeled tanks and so on. They don't all
+look - or work - alike. Some are springed, some are not, some have big roadwheels, some have lots of smaller ones.
+
+            Since the first armored fighting vehicle first appeared, there have been a lot of tracked suspension types and
+not all of them were successful. But they all had things in common - springs, roadwheels, idler bogies, tracks and
+drive sprockets. The good ones all had tracks that extended beyond the hull front and back - else how could they
+
+
+mount an obstacle without grounding? Early tanks suffered from such things, but your 31st century APC will just look
+weird if it has tracked suspension more suited to a construction crane.
+
+            Don't hesitate to shake up the variety of your AFVs by choosing suspensions from past real-world tanks.
+Obviously, you want to avoid slavish copying, and of course you don't want the suspension from a clunker, but a
+variation on something from a tank like the Valentine or the Churchill or even the Sherman would be a nice change of
+pace from the usual Christie chassis. Don't know what that is? Look it up! You can't offer corrections on a
+suspension whose bogies aren't connected to the rest of the tank if you don't know what they are supposed to look like
+in the first place!
+
+            The same goes for VTOLs and aircraft. We used several real-world examples of successful (and some not-so
+successful) prototypes and experimentals to vary the look of our entries. The British Vampire was a successful design
+- no reason you cannot massage it into a nice aerospace fighter.
+
+                        e) Finalizing the art. What to settle for in terms of final work (digital? Who gets the
+                              original work?)
+
+            As mentioned earlier, you are going to have to form a pretty good idea of what you want to see in the final
+art. Maybe you have an artist friend who will look it over. An art editor is a good idea. They can spot things - art-type
+things - and name them specifically when all you can do is look at the pictures and wonder why Picasso's "Girl With
+Red Beret" keeps popping into your head.
+
+            Anyway, you've gone back and forth and are finally happy with the work. Authorize the inking (or in the
+case of digital work, the addition of gribble for detail). Your piece should be hi-rez, so you can drop it in without loss
+of resolution no matter what size it finally takes. That's at least 600 dpi.
+
+            You want the original? If you are doing things on the cheap, forget it. One of the prices you pay for low-
+cost, high-quality art is that the artist keeps the original (even if it is just data on a hard drive) and you get a copy. Of
+course, the artist cannot permit anyone else to use that art - you paid for it and the right to use it belongs to you. But
+they can sell the original at a later date if they need the money.
+
+                        f) Pay the bill. Prompt is best!
+
+            Yes, indeed. You can pay for the art over a period of time (I dragged one payment for a total of $240 out
+over a year!) but only by arrangement with the artist ahead of time. If you are commissioning a bunch of pieces, they
+will usually let you do this - especially if you impress upon them that you are not a millionaire playboy, but a poor
+working schlub. Otherwise, most artists will withhold the final hi-rez version until paid in full. I actually insisted on
+this as part of the commission - it impressed on them how serious I was about the commission and laid to rest any
+thoughts that I might just take the finished art and run.
+
+                                            Intermission
+
+            Between drafts for writeups, I had a lot of time to just sit and read my tank books. I read them smoking a
+cigar, I read them at work, even took them to the bathroom! I became familiar with a lot of different designs - some
+new, some old, some best forgotten. It helped enormously with one artist, who just threw wheels on the side and put
+tracks on them and let `er rip. I have seen similar work in the company products and often wondered why their Art
+Director wasn't insisting on at least somewhat functional tracks.
+
+            I also bought and read a lot of books on aircraft - from planes in World War II to the most spectacular
+failures ever gathered under one cover. I actually read them, noting where certain types failed due to inherent
+instability or the lack of full pilot vision or even their own complexity. In the grim darkness of the far future, we have
+multiple redundant computers, inertial guidance and Heads Up Displays. Actually, we have those right now - the
+designs mentioned were eventually bypassed due to being left behind by world events. You don't need a rapid
+response interceptor capable of vertical launch and landing when there are no more bomber fleets waiting to attack your
+country.
+
+[The ICBM pretty much spoiled it all for us funky-aircraft enthusiasts. The B-36 was the swan song of the old-school
+intercontinental atomic bomber.]
+
+            But everything old is new again, as someone once remarked. In the 31st century, we are for some reason
+returned to the age of the tactical and strategic bomber (ICBMs appear to have been eclipsed by beam weapons. Star
+Wars works after all!) Jump jets with VTOL capability are now useful. Mass damage is brought not by missiles
+
+
+launched half a world away with MIRV warheads, but by incoming fleets of aircraft - or dropships - or rarely,
+WarShips in orbit. Hey, it's a wargame where you get to be the hero. Go with it. Moreover, this game of ours is
+forced by its own level of detail to permit images of weapon platforms that, in the real world, would be lumbering shell
+traps. So drag out the old designs and dust them off!
+
+            We had pretty smooth sailing with most of the artists. There were a few bumps, of course. One artist got
+upset when we rejected their rough draft as too derivative of existing aircraft and just vanished. Another did a few
+pieces, vanished, then reappeared several months later to resume work - then vanished again on the cusp of an
+important piece for about three months. He reappeared, submitted a rough draft that looked good - and we never heard
+from him again. I felt bad about it despite the fact that all the trouble had come from his end. He was very good and
+needed the money, and we wanted more of his talented work. But the show must go on.
+
+            We have illustrations done by Anthony Scroggins, David White, Alex Iglesias, Stephen Huda, Matthew Plog
+and Eric Ou. Every one of these artists is an outstanding example of the breed. There are lesser-known artists in our
+`stable', but solid work comes in many forms. Lee Madison, Mike Sullivan, Karl Olson and Jim Lafferty are names
+that come to mind. There are many others whose color work or 3D modeling was also essential for the look and feel of
+the final product.
+
+Part Six - The Layout
+
+                        a) Do a TOC and Index.
+
+            You are going to have time on your hands even with writing and research. Use it wisely. Since you have
+read this far, you probably have your tracking database set up. It doesn't matter what program you use - we used a
+couple of pages in Word for ours. The important thing is, aside from occasionally renaming your machines (it will
+happen), you can safely begin to assemble some of the other tools you will need to put your book together.
+
+            The first of these will be the Table of Contents (TOC). This is just to get a feel for what will be inside, and in
+what order. We did ours by listing the major Houses in a counter-clockwise pattern, and the individual entries by
+tonnage, from least to most. Yours might be different, but that seems to be the way the company products are
+organized. We eventually added page numbers to our TOC (I know, redundant with the Index, but it seemed
+convenient). You don't have to - and the official products don't.
+
+            You will also create an Index. It should list entries and would appear to duplicate the TOC, but the entries
+are in alphabetical order - the first half of the Index is for BattleMechs, the second half for vehicles. The page numbers
+will go in last. In fact, the entire Index should not be attempted until you have figured out in what order machines will
+appear and what page they will occupy. That can be figured out with a Page Count Guide.
+
+                        b) Create a Page Count guide.
+
+            The Page Count Guide is a literal listing, from first entry to last, of everything in the TRO. From cover to
+cover, including the section headers, section art (if any) and individual entries. You will assign a page number to each
+of them. This will force you to organize the entire book on paper, before you are even done with the writing or the art.
+We did ours on Word (see addendum `B' at the end of this paper).
+
+            This Guide will give you an idea of the size of the final product. Not exactly - for example, ours indicated
+254 pages at the end, when we had an actual count of 263 pages. Keeping this updated when you make new additions
+is a chore, but necessary. Remember that this is not an end in itself, but a tool intended to force you to organize, to deal
+with requirements you will have to face later. Facing those things on the fly is a sure way to waste a lot of time and
+effort - organization is the key to getting your book together and keeping everyone involved productive.
+
+                        c) Determine the basic layout elements of a TRO.
+
+            Take a look at the company products. They have changed a lot over the years, but they still maintain a look
+and feel. The art changes but it is still predominantly monochrome. What comes first? How are the factions
+organized? How many `in-universe' commentaries do you see?
+
+
+                        d) Organizing the information in the TRO - where will it go? What font and how big?
+                              How to avoid looking too busy. How to avoid wasting space.
+
+            There are basic layout styling cues all TROs share. Furthermore, the more words they have had over the
+years, the smaller the font (although 8.5 point seems to be the limit). Text has nearly always been sans serif - meaning
+that Times New Roman is out. The company products use Myriad Pro at 8.5 point, we used the same but increased it to
+9 point for easier reading on a computer. There is blank space between the three columns on the left-hand page, and
+between the text and the borders (to a certain degree). Make a note of these elements and others, and decide what you
+want.
+
+                        e) Decide on the overall look for each page and determine the elements that will be
+                              required.
+
+            Too much blank space is just as bad as too little - we filled our big holes with reduced images of the machine
+for that entry. Try for borders that are subdued, abstract or even industrial. You don't want them too busy, either -
+they distract the eye. Choose carefully, as they will go a long way towards establishing the mood.
+
+            Section headers should have a different look, something with more white space where the eye is attracted to
+the text. The text itself should be centered. If there is art, it should be muted and in the background so that the text is
+not too hard to read.
+
+            If you feature art in between sections, be sure to commission work that fits the page! Nothing screams
+`amateur effort' like a piece done in portrait format and shoehorned into your landscape layout. We wasted quite a bit
+of cash on art before this became obvious. Those pieces were essentially wasted.
+
+            Your art for the individual machines should be commissioned with the same parameters - make sure it is in
+landscape if that is the way you want to lay out your TRO (you will). You want to have the largest possible view for
+that machine as you can - half the fun of a new TRO is the illustrations!
+
+            Faction symbols should be in the background (with certain exceptions), with a transparency of about 15%.
+You should have them in every entry and in the section headers. No matter what page the reader turns to, they should
+never be confused as to where they are.
+
+                        f) Find a layout man (or woman) who knows how to use PDF-creating software and
+                              Photoshop.
+
+            This is hard. Or it was for us. I went through a lot of time and trouble before I re-discovered a simple
+maxim: for certain tasks, if you want the thing done right, you have to do it yourself. Artwork and Photoshop skills are
+fairly ubiquitous - there are a lot of folks out there who know how to draw and/or how to design good pages in
+Photoshop. Find a guy who does web pages well and you are set on that account. The actual layout is another matter.
+Learn to do it yourself or find someone who is geographically close to you... and prepare to spend a lot of time over at
+their house when working the layout. You are driving the project, and it is at this point where your `vision' of the final
+product is going to have its greatest effect.
+
+                        g) Get the visual elements into place. Create the number of empty framework pages
+                              needed to accommodate your TRO.
+
+            You will have to use a PDF creator that will let you import text, images of all kinds and permit you to do text
+entry on the fly. I picked up a copy of InDesign CS3 and it works well on Windows 7. I also got a Dummies book for
+figuring out the various tools. There are a lot of them.
+
+            Generate a master layout. This will include the border art, page numbers (they automatically update), text
+boxes and headers/footers. Don't forget to create a text box on the right-hand page for your stats. You might even type
+in the barebones stat table, filling it in later for each entry. Create a few more pages than your Page Count Guide
+indicates, and copy the master layout into them when you are satisfied with it. Refer to Addendums D and E.
+
+            You will have to import the faction symbol, enter the headers and footers (using the appropriate font), cut and
+past the text and import your machine's image. You will have to enter the stats by hand, adjusting the text box and art
+as necessary.
+
+
+            This is painstaking work, and it has to be done right the first time. You are going to have problems with
+typos (InDesign does not have a spellchecker) and data entry errors of all kinds anyway - don't let the layout be part of
+the problem.
+
+                                            Intermission
+
+            We created a TOC almost immediately, just so we could organize the large number of designs we already
+had. It helped a lot, although the TRO Status Report was our `bible' for a long time. The Index didn't come along
+until late in the game, after we finally drew the line and stopped adding new machines! I created it during a lull
+between commissions and paying for them - it has to be done, after all, and new pieces don't really mess things up
+until you get cocky and start assigning page numbers.
+
+            I have to stress that this sort of organization is not anal retentive, but an actual prologue to a successful
+project. The alternative is to keep it all in your own head, and mine is getting older, I fear. Not as much recall as I
+used to have. And it saves loads of time. The whole thing took four years due to mistakes, certainly, and having to pay
+for the art ourselves, but mostly because we were doing it in our spare time. A lot of my hobbies took an extended
+vacation during that time, and my family suffered for it. It could have taken longer, though.
+
+            We went through four layout men before I finally knuckled down and learned layout for myself. Bill was the
+last layout man - but even though he lives forty minutes away and came over many times during the summer, email
+communication was not enough. I had to get my hands on it, to do the heavy lifting of repetitive data entry, cleaning up
+details, fixing errors and adjusting borders, re-doing text so it matched company products more closely... stuff like that.
+Only I was willing to take the time to clear all the art and tweak them in PhotoStudio until they looked good. And then
+re-install them in InDesign.
+
+            Before you get the idea I was suddenly all `take charge', you should know that Bill was the one who nudged
+me time and again to do this. I was afraid: worried that I could not get the software, worried that I lacked the skills to
+do a good job, worried it would take too long, worried that I would botch it. But it had to be me. Bill helped me over
+that reluctance to do my own work, and I think the final result was better for it. My frustration levels certainly went
+down
+
+            The Page Count Guide originally came from a need to figure out how much our project would cost to print in
+dead-tree format. We needed to know how many pages were in color, total count and like that. The idea fell by the
+wayside when we realized that the printer would be profiting from this, and that no one could be permitted to profit
+from a work done without the permission of Topps and Catalyst Game Labs. I updated the Page Count Guide twice,
+but when we got into the actual layout work ourselves (locally) and decided on a PDF-only release, we no longer
+needed it.
+
+            Bill was invaluable in creating the faction symbols and designing the overall look of the book. I could not
+have done it - I knew what I liked, but Bill had the tools to do glorious web pages and the experience to know what
+worked and what didn't. I took over only when it got down to data entry and fixing mistakes in the writeups. There
+were plenty. We thought it was pretty good and ready for prime-time when we were using Times New Roman and text
+arrangements pulled right out of Heavy Metal Pro. Boy, were we wrong.
+
+Part Seven - Rough Editing
+
+                        a) The first edits are the hardest. What to expect and how to approach it for the best
+                              results and the least amount of heartbreak.
+
+            As said before, check your ego at the door. Open your mind and get yourself into a place where you are
+actually looking forward to corrections. There will be a lot of things you did not see, things even your fellow writers
+did not see, and they must be fixed. You will not see these things no matter how hard you try - you wrote the stuff and
+your mind automatically smooths over the errors. So get someone who can approach the writing from an objective
+standpoint.
+
+                        b) Finding an editor and what to look for in an editor.
+
+            Finding one is as simple as looking for someone who has done their own TRO, or has a blog that addresses
+the game and involves a lot of writing. Finally, someone who writes decent fan fiction in the genre is also a good
+candidate. You can find those on just about any BattleTech internet forum.
+
+
+            You need a fellow who knows his stuff, is ruthless and can keep to a schedule. Beg them to be a hardass, as a
+lot of folks will decline to edit if they think they are going to bang up against your ego every time they send in a
+correction. It helps if the editor is a good communicator, as well - that seems to be a universal requirement for anyone
+working on a project of this type.
+
+                        c) Paying an editor - good idea or a waste of money?
+
+            This is a matter of priorities. Do you have a lot of entries? They take time to properly edit, and if you have a
+lot (more than twenty) and your editor has done stellar work on the first ten, you may want to strongly consider
+retaining his or her services for the duration. Paying about $4 per edit will put them on a commission basis, with all
+that commissions imply, including a more professional relationship.
+
+                        d) Editing the editor - never let your editor have the final say - that is yours.
+
+            When your editor turns in a piece, many times they will justify changes and you will agree. But there are
+times when they will change something and you will want to change it back because it is vital to the story you are
+telling. Trust your editor in things that concern sentence structure, choice of words, proper location of significant
+events and people, as well as the location of a particular bit of writing in the overall writeup. Don't be surprised if they
+cut out a lot of your story as unnecessary to the entry.
+
+            But if they delete a planet because you invented it and it doesn't happen to be on the map, change it back.
+And don't just chuck the edited entry in the `done' pile, either. Read it carefully. Editors have blind spots and make
+mistakes of their own. It's your TRO, after all.
+
+                                            Intermission
+
+            We ask Paul Skowronek to edit our entries after he pointed out a few errors in a piece we floated on the
+Internet forums. When it became apparent that he was doing excellent work, up to and including re-writes with oodles
+of notes explaining the reasons for his changes - we asked if he could do them all. His time was limited and at the
+time, I did not know anyone else who was willing to shoulder the load. So I offered to pay him for each edit, starting at
+$3 each and eventually reaching $5 per entry. Furthermore, I told him he did not have to include all the notes - I
+trusted his judgement. I got a hell of a bargain even though it cost me $400. We did it in batches of five entries, and I
+paid him $25 a week.
+
+            Later on, John Baker came along and told us that, while he wasn't able to donate money, he would be willing
+to do edit work. I thought all the editing was done, but John quickly showed me I was wrong. He found even more to
+work on, and was crucial in helping me in putting the entries into official format. He worked his way through all 112
+entries, demonstrating that, like writers, editors are best used in pairs.
+
+Part Eight - Second Edits
+
+                        a) Second Edits should be on four things - the design's technical numbers, the writeup
+                              itself, the art and agreement between the first three.
+
+            There is more to editing than just the writeup. Or I should say, more than just sentence construction, writing
+voice, paragraphs layout and the correct information under the right header.
+
+                        b) The Technical numbers - are they correct? Typos happen. So do data entry glitches.
+                              Make sure the math is correct before finalizing the design.
+
+            For a start, you want someone to vet each design in terms of numbers. I don't mean test them out - I mean
+get a calculator or a good design program and check to see if the numbers on the page match what the rules require.
+Heavy Metal Pro v5 rounds ferro-fibrous armor points up per ton. The Total Warfare rules round them down. Or there
+might be a ton unaccounted for, when you meant to list three tons of ammo and only typed in `2'. There are also
+designs done with fractional accounting. You need to note these and make sure they are listed correctly. Omni designs
+are a royal pain, even with software, so make sure you comb those over carefully.
+
+
+                        c) The Writeup - can you read it? Is it historically and technically accurate as regards BT?
+                              Do you have run on sentences and passive statements? Too wordy?
+
+            The writeup has to be entertaining, accurate to canon as much as possible and avoid chunks of text that bore
+the hell out of most readers. You must avoid slang, especially gamer slang, that slips in during the telling of your tale.
+It is easy to miss this when you play the game a lot, but it affects the overall tone of the entry. Most of all, you should
+avoid using the same phrase or word in a paragraph if possible.
+
+            For example, `Mech, BattleMech, machine and unit can all describe the same thing. Finally, there are times
+in the telling of a 750-word story, it is possible to wax too eloquent. It may read well, but you have to keep in mind
+that average readers are going to be using it. Not all of them want or need to see two paragraphs describing the
+relationship between a MechWarrior and his father. Is it essential to a Technical Readout entry? A good portion of
+what passed for entertaining writing was simply thrown out as `unessential' by our editors. When a 755-word entry
+drops to 530 words, you know you have done something wrong.
+
+                        d) The Art - does what you see match what is in the design numbers?
+
+            Another big problem that cropped up in our writeups was that, despite our commissioning most of the art,
+some design numbers and locations conflicted with the final art. Part of this was due to the evolving nature of some
+machines. We would shoot off a vehicle to the artist, then later realize there was a mistake of some kind in the design
+and change it. It now did not match the art. You have to look for that sort of thing deliberately, because as I noted
+before, your mind tends to fill in the gaps and errors.
+
+                        e) The Agreement - do the numbers in the writeup match the design numbers?
+
+            Last but not least, the changing nature of many of the designs may mean that the writeup you put to bed a few
+months back may no longer match what the numbers say. This is an easy fix, but you have to look specifically for such
+errors.
+
+                                            Intermission
+
+            Playtesting inevitably results in re-designs. Discovering that an almost exact copy of your machine already
+exists in canon does the same. It's like throwing a pebble into a pool of water - the more places you have established
+the design, the more places have to be changed. Our editors found writeups that did not match the numbers, numbers
+that did not match the art and numbers themselves that were in error due to outdated software, data entry glitches and
+outright ignorance.
+
+            At one point I was updating every HMP entry with the text from the writeups - after the second edit got
+underway, I gave it up. Rippling is time-consuming and is best dealt with by minimizing the number of places you
+have that data, and by using one source as the control, the `bible' or standard to which all other sources are held. You
+may not have this `bible' at first, but concentrate on one source - the numbers - updating and correcting them until they
+are done, before you start porting that data over to another location.
+
+Part Nine - Assembly
+
+                        a) Drop text into layout pages.
+
+            This is relatively easy. You will have to insert or delete spaces to get everything to fit.
+
+                        b) Go through text and correct for formatting, font, type size, italics or boldface.
+
+            The BattleTech Writer's Guide is invaluable for this. Also consult existing company products to see what
+their usage might be. It has changed over time.
+
+                        c) Trim and tweak text until it is correct.
+
+            You want to avoid widows and orphans, but full justification is a trap. It will break works into unnatural
+pieces that are awk ward to read. Or it will insert huge spaces in the text as it tries to space the words evenly. Or it will
+pack the words in so tightly you will have to insert carriage returns to get a sentence that is not impossible to read.
+
+
+                        d) Insert data. Speed is not as essential as accuracy.
+
+            Take your time with this. The result will be your `bible' and it will have to be correct. This is the first thing
+you should edit after the writeups.
+
+                        e) Once text and data have been entered, trim to make room for image.
+
+            InDesign permits the changing or moving of a text box. Use it wisely. You want to make as much room for
+the image as possible, but you don't want the text merging into the border area, where it will be hard to read.
+
+                        f) Insert art.
+
+            Make your image as large as you can, but be sure to leave a little white space between the image and the
+borders themselves. Otherwise it can be visually confusing and too `busy'.
+
+                                            Intermission
+
+            This was a time-consuming, rigorous job. It helped that most of the writing and about half the editing was
+already done when we started. Organizing it, we got some entries out of order (we had not checked the overall order of
+the entries against the TOC) but that was fixed pretty quickly.
+
+Part Ten - Proofreading
+
+                        a) Submit finished pages to an average reader for review. This is where you catch data
+                              entry errors and compare what is written with what the image shows.
+
+            This part is different from the editing phase. You have gone beyond the writeups and the early prototypes.
+You are not asking the reader to go in with an experienced eye - you just want a set of average eyeballs to look things
+over. Give them the most recent prototype. They are not to look for anything in particular. You want them to just read
+it as though it were a regular TRO. This approach often catches errors that elude several editors. Naturally, the more
+people you get to read your work, the more likely it is you will catch something.
+
+            Sending the prototype off to several volunteers is a good way to do this. Put it on a hosting site and post the
+link on your blog - that worked well for us. Of course, the best proofreader is a gamer, someone who might actually
+use a TRO. They know enough and are interested - but not that fatal `too much' that is the equivalent of putting on
+blinders.
+
+                        b) Enter the corrections in your Master Layout - this will be the `Bible' for all subsequent
+                              work.
+
+            This works much like the numbers you have been using, but now everything is updated on the master file, the
+one you will use to actually produce the book. Remember, no changes should be made on any other until you have
+nailed every detail down. Everything should be fixed before you start `porting' the information over to something else
+- like HMP or SSW or MML files, or even (!) record sheets.
+
+                                            Intermission
+
+            We accumulated thirty pages of corrections. That's 30. Nine point font. They were not found until after the
+TRO was assembled in InDesign and the prototypes started going out. Editing on prototypes appears to be very
+important - we had four proofreaders looking the prototypes over, but in sequence, as we did not want duplication of
+effort. One at a time, each picked out errors the others missed due to lack of time or resources. One even found extra
+errors on a second pass!
+
+            Because we started the record sheets long before the proofing process was in place (and thus my repeated
+advice above), we had to enter the corrections in the software to get correct Battle Value and then put the new data into
+the layout by hand. It helped that we moved over to the new look of the record sheets (as opposed to the older look
+produced by HMP). But it was a case of my having at least three windows open when turning out new record sheets,
+and sometimes more.
+
+
+Part Eleven - Complete any side projects
+
+                        a) Record Sheets. Base them on the original designs already in the design program and use
+                              a modern piece of software to print out modern RS. Add art.
+
+            This is only necessary if you come by the new design software long after you've hammered everything out. I
+still recommend you use HM Aero to design aerospace fighters, and then make the new sheets by hand using the data
+from the HM printouts. By the time you read this, the MegaMek Lab folks may have already incorporated aerospace
+and other space ships into their design software. In any case, MML comes with blank sheets so you can cut and paste
+dots and text onto a modern sheet.
+
+            MML also permits you to include art. You can just drop it in, but we took the extra step of formatting the art
+into a `folder' shaped box that fits in with the layout of the new sheets.
+
+                        b) Art Section. Only if you have left over art (sketches and the like from your drafting
+                              process) and want to illustrate how the book was developed.
+
+            We created a special `Art of the TRO' as a bonus for folks who were not part of the team, but who had
+contributed to its success. You can use failed art, you can use preliminary sketches or whatever else is left over from
+the process of getting the art together. Even if it is short, it is a glimpse inside the process of making a fan TRO and a
+lot of folks enjoy it.
+
+                        c) Master Unit List. Recommend this only after the prototypes have had the bugs run out
+                              of them. One less thing to ripple when changes are made.
+
+            We created a MUL at the end of the TRO because it seems like a popular tool for a lot of gamers, and there
+was no reason not to include it with the TRO. After all, we had all the data already at hand.
+
+                                         Final Comments
+
+            We made a lot of mistakes in doing this project. There were a few guides, and of course there was always the
+company product to model on, but extracting a workable routine from these sources took time and sometimes we
+burned months re-doing work that had been done before. Art was a big headache - the quality crept up and up as the
+years passed. We found ourselves re-commissioning pieces that had been `in the can' sometimes for years. I spend
+countless hours entering data into SSW and HMP files, only to discover we were not going to issue them, or that the
+writeup or data had changed. In the end I just dropped the idea.
+
+            The Master Unit List was another kettle of fish - it was a feature I was determined to retain, and thus it
+required constant updating. And of course, the record sheets had to match what was in the TRO, both in terms of on-
+sheet accuracy and as an accurate representation of the variants mentioned in the writeups.
+
+            But the greatest pain in the ass has been the issue of anachronisms - that is, technology in our machines,
+which appears before it is actually available according to canon. A year is not really a problem, but five to eight years
+is just silly and a complete waste of handwavium. I thought `experimental' and `prototype' would cover it - I thought
+that way for four years, and was convinced I was dead wrong exactly two weeks before we were supposed to publish.
+This is a fatal flaw if you want your TRO (or whatever) taken seriously by the fans (and subsequently used).
+
+            Don't wait like we did. I am even now frantically getting data together, redesigning machines that have been
+`in the can' forever and finding myself constrained by the images we have already paid for. We could do better
+redesigns, but it would require new art and that would not only cost us money, it would set the project back another
+month.
+
+[Fast Forward three months to post-release]
+
+This will be the final entry. I am coming back and adding this because there were obstacles we did not anticipate. Or
+more correctly, there were issues we could have resolved if (a) we had not been staring at Record Sheets for a year and
+(b) I had actually sat down and done a thorough walk through on the record sheets themselves.
+
+The Record Sheets were originally PDF files that we turned into PNG files, modified and then turned back into PDF
+files again and dropped them into InDesign CS3. The result was a file that was 550 megabytes in size. No one was
+ever going to download that. Eric Smith took on the project of creating a record sheet generator that worked with
+
+
+existing files and formats, added a lot more data and reduced the file size to something like 2% of its original size.
+Feature creep was one reason we took so long to get the Record Sheets done - BattleForce stats, new layout gimmicks,
+new disclaimers. But probably the biggest issue was that we were generating it from scratch, porting everything over
+from old HMP files as well as the MML files I was using. There were issues with HMP files because I had stopped
+updating them in 2010, and sometimes the image had hands and the machine on file did not!
+
+Needless to say, this was not accomplished without trial and error. To give you an idea of how many revisions the
+record sheets went through, the final version is referred to as `Mk33'. Unfortunately, because I stopped actually seeing
+the record sheets after a while, we released the TRO and associated books with the following errors:
+
+                        - the art was blurry in the Print Versions of everything. This was because InDesign altered the
+                              file each time it printed to PDF. I was asked to save the changes after a print was done, and I
+                              did. Unfortunately, I did not understanding that the images degraded each time, losing
+                              resolution with each print-out. We had to re-insert the original art, and stop saving the
+                              changes. It was obvious with the cover, which I handled - but I cannot say why I did not
+                              realize that the art inside the TRO would be affected as well.
+
+The record sheets had a bunch of flaws - post-release, we stamped out:
+
+                        - No internal structure dots for Vees (the circles were the same color as the internal shading).
+
+                        - No armor dots for the `Mech heads (see above)
+
+                        - Internal crit slot locations for the Center Torso were different from the company standard.
+                              The odds were the same, but it looked bad and players didn't like it at all.
+
+                        - BattleMech weapons, regardless of type, had no Minimum range value.
+
+This was POST-RELEASE. You have no idea how hard it is to update a horse after it has left a burning barn. Not to
+mention testy webmasters who are updating their files for the fifth or sixth time.
+
+And then there are the download issues.
+
+The first site to offer the TRO and associated files was Lords of the Battlefield. They were immediately swamped. No
+one else was ready for at least two days.
+
+I posted the files on OpenDrive. Within a week I had someone spamming my account with phony requests that used up
+25GB of bandwidth in about two hours. Three days after that, all my files went null. I finally learned: don't put up
+direct download links and script-kiddies won't strip your system. We also offered a back-up location on MediaFire,
+which I recommend strongly. It has good customer support.
+
+I hope you find this useful.
+
+Steve Satak
+15 September 2012
+
+
+Addendum `A' - sample Page Count Guide
+
+NOTE: page back is to your left, page facing is to your right
+
+Cover - Standard Cover Art
+Cover back - blank
+
+Introduction Splash Page - TRO 3063 - page i facing
+
+Table of Contents - page ii back
+Dedication, Credits and Copyright - page iii facing
+
+Introduction to TRO - Pages 1-2
+
+[Interior plate]- page 3 back
+Introduction to Draconis Combine Vehicles - Page 4 facing
+
+DC Vehicles - pages 5-6, 7-8, 9-10, 11-12, 13-14, 15-16, 17-18, 19-20, 21-22, 23-24
+
+[Interior plate] page 25 back
+Introduction to Draconis Combine BattleMechs - page 26 facing
+
+DC BattleMechs - pages 27-28, 29-30, 31-32, 33-34, 35-36, 37-38, 39-40
+
+[Interior plate] - page 41 back
+Introduction to Lyran Alliance Vehicles - page 42 facing
+
+LA Vehicles - pages 43-44, 45-46, 47-48, 49-50, 51-52, 53-54, 55-56, 57-58
+
+[Interior plate] - page 59 back
+Introduction to Lyran Alliance BattleMechs - page 60 facing
+
+LA BattleMechs - pages 61-62, 63-64, 65-66, 67-68, 69-70, 71-72, 73-74
+
+[Interior plate] - page 75 back
+Introduction to Free Worlds League Vehicles - page 76 facing
+
+FWL Vehicles - pages 77-78, 79-80, 81-82, 83-84, 85-86, 87-88, 89-90, 91-92, 93-94, 95-96
+
+[Interior plate] - page 97 back
+Introduction to Free Worlds League `Mechs - page 98 facing
+
+FWL BattleMechs - pages 99-100, 101-102, 102-104, 105-106, 107-108, 109-110
+
+[Interior plate] - page 111 back
+Introduction to Capellan Confederation Vehicles - page 112 facing
+
+CC Vehicles - pages 113-114, 115-116, 117-118, 119-120, 121-122, 123-124, 125-126, 127-128, 129-130, 131-132
+
+[Interior plate] - page 133 back
+Introduction to Capellan Confederation BattleMechs - page 134 facing
+
+CC BattleMechs - pages 135-136, 137-138, 139-140, 141-142, 143-144, 145-146
+
+[Interior plate] - page 147 back
+Introduction to Federated Commonwealth Vehicles - page 148 facing
+
+FC Vehicles - pages 149-150, 151-152, 153-154, 155-156, 157-158, 159-160, 161-162, 163-164, 165-166, 167-168, 169-170, 171-
+172, 173-174
+
+[Interior plate] - page 175 back
+Introduction to Federated Commonwealth BattleMechs - page 176 facing
+
+FC BattleMechs - pages 177-178, 179-180, 181-182, 183-184, 185-186
+
+[Interior plate] - page 187 back
+Introduction to Periphery States Vehicles - page 188 facing
+
+PS Vehicles - pages 189-190, 191-192, 193-194, 195-196, 197-198, 199-200, 201-202, 203-204, 205-206, 207-208, 209-210, 211-212
+
+
+[Interior plate] - page 213 back
+Introduction to Periphery States BattleMechs - page 214 facing
+
+PS BattleMechs - pages 215-216, 217-218, 219-220, 221-222
+
+[Interior plate] - page 223 back
+Introduction to Comstar BattleMechs - page 224 facing
+
+CS BattleMechs - pages 225-226
+
+[Interior plate] - page 227 back
+Introduction to Word of Blake BattleMechs - page 228 facing
+
+WoB BattleMechs - pages 229-230
+
+[Interior plate] - page 231 back
+Introduction to Mercenary BattleMechs - page 232 facing
+
+ME BattleMechs - pages 233-234, 235-236, 237-238, 239-240
+
+Index - pages 241-242
+
+Master Unit List -pages 243-244, 245-246, 247-248, 249-250
+
+[Interior Plate] - page 251 back
+
+Inside back cover - blank
+Back cover - faded Crinos Red with offset text.
+
+Total pages - 254
+
+Front and back cover - 2 very heavy paper
+Actual sheets used - 127 @ 40 lb quality
+Print format - 8.5 x 11 inches landscape
+Binding - Perfect, with hardback/dustcover as an option

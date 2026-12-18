@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en-US"> 
+  <head> 
+    <title>Lost Astronaut's Creative Commons Battletech Maps Gallery</title> 
+	 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=VT323">
+	<style type="css">
+.intro {   text-align: center;   font-family: Arial;}
+
+h2 {   font-size: 36px;}
+
+p {   font-size: 14pt;}
+
+#image-gallery {   width: 600px;   margin: 0 auto;}
+
+#current-image {   width: 100%;} 
+
+#image-thumbs {   display: flex;   justify-content: center;   margin-top: 20px;}
+
+.thumb { 
+  width: 180px; 
+  height: 220px; 
+  object-fit: contain; 
+  margin-right: 10px; 
+  cursor: pointer;
+}	
+
+.map {
+  border: none;
+  padding: 10px;
+}
+	</style>
+  </head> 
+  <body> 
+    <div class="intro"> 
+      <h2>Lost Astronaut's Hex Maps</h2> 
+	  <p>Maps for use with BattleTech&reg; games.  Download the PNG or the PDF that is split into 4 pages, print-cut-and-play.</p>
+      <p>See <a target="_blank" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">this link for the NC-BY-SA license text<a> and <a target="_blank" href="https://bg.battletech.com/legal/">this link for BattleTech&reg; legal information</a></p> 
+	  <div id="image-gallery">
+		<div id="image-thumbs"></div>
+      </div>
+    </div> 
+	<script type="Text/javascript">
+var imageThumbs = document.getElementById("image-thumbs");
+var imgs=[
+ {
+  file: "DeepSpaceBattlePlatform-Lostastronaut.com-V1.0.png", 
+   alt: "Deep Space Battle Platform Map v1.0",
+   pdf: "DeepSpaceBattlePlatform-Lostastronaut.com-V1.0-4pg.pdf"
+ },
+ 
+ {
+  file: "ProctorCraterDunes-Left-Lostastronaut.com-V1.0.png", 
+   alt: "Mars: Proctor Crater Dunes Map v1.0",
+   pdf: "ProctorCraterDunes-Left-LostAstronaut.com-V1.0-4pg.pdf"
+ },
+ 
+ {
+  file: "Danielson-Crater-Left-Lostastronaut.com-V1.0.png", 
+   alt: "Mars: Danielson Crater Map v1.0",
+   pdf: "Danielson-Crater-Left-LostAstronaut.com-V1.0-4pg.pdf"
+ }
+];
+
+for (var i = 0; i <= imgs.length; i++) {
+ var outer=document.createElement("a");
+	outer.href="maps/"+imgs[i].file;
+	outer.target="_blank";
+ var thumb =document.createElement("img");
+  thumb.src = "maps/"+imgs[i].file;
+  thumb.alt = "Map: " +imgs[i].alt;
+  thumb.title = "Map: " +imgs[i].alt;
+  thumb.width = 180;
+  thumb.height = 220;
+  thumb.classList.add("thumb");
+	outer.appendChild(thumb);
+	var dlink1=document.createElement("a");
+	dlink1.innerHTML="PNG";
+	dlink1.href="maps/"+imgs[i].file;
+	dlink1.target="_blank";
+	var dlink2=document.createElement("a");
+	dlink2.innerHTML="PDF";
+	dlink2.href="maps/"+imgs[i].pdf;
+	dlink2.target="_blank";
+var container=document.createElement("div");
+	container.appendChild(outer);
+	container.append(document.createElement("BR"));
+	container.appendChild(dlink1);
+	container.append("|");
+	container.appendChild(dlink2);
+	container.append(document.createElement("BR"));
+var container2=document.createElement("span");
+container2.classList.add('map');
+container2.appendChild(container);
+	imageThumbs.appendChild(container2);
+}
+	</script>
+	
+	<a href="https://lostastronaut.com">&larr; Back to LostAstronaut.com</a>
+  </body>
+</html>

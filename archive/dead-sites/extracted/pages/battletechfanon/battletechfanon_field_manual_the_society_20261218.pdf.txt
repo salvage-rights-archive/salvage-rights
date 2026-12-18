@@ -1,0 +1,1758 @@
+SOURCE: https://www.dropbox.com/s/0uhrbxdfzbk2h2y/Society%20FM.pdf?dl=0
+LIVE FETCH: 20261218000607 UTC
+FILE: pages/battletechfanon/battletechfanon_field_manual_the_society_20261218.pdf
+TITLE: Field Manual: The Society
+
+TABLE OF CONTENTS
+
+CREDITS............................................................................. 4             SOCIETY GOVERNMENT.................................................13
+INTRODUCTION................................................................ 5                            Before and After .............................................................13
+HISTORICAL OVERVIEW...................................................6                                   Coreuns.............................................................................13
+                                                                                                          The Council......................................................................13
+       The Seeds............................................................................6             The Court of Peers..........................................................13
+       Hidden Hope Yards...........................................................6                      The Board.........................................................................13
+       Genetics Focus...................................................................6                 Branches...........................................................................13
+       Vaults...................................................................................7         Projects & Boondongles ..............................................13
+       Warden or Crusader?.......................................................7
+       Dragoon Compromise.....................................................7                    WORLDS OF THE SOCIETY.............................................14
+       Tanis Agreement...............................................................7                Spitsbergen............................................................................14
+       Spitsbergen........................................................................8           New Tanis...............................................................................15
+       Failures of the Invasion ..................................................8
+       Preparations for Rebellion..............................................8                   SOCIETY MILITARY.........................................................16
+       Madness Of The Reavings...............................................9                        New Purpose.........................................................................16
+       Flawed Tactics....................................................................9                Force Organization.........................................................16
+       Gained and Lost................................................................9                   Dual-Ranks.......................................................................17
+       Wreck Recovery..............................................................10                     Unit Organization ..........................................................17
+       Project Rome...................................................................10              State of Readiness................................................................18
+       Evacuation........................................................................10               Industry and Economy..................................................18
+       Reformation.....................................................................11             Alpha Coreun: New Tanis...................................................19
+       Interventions...................................................................11             Beta Coreun: Spitsbergen..................................................20
+       Growth During The Republic.......................................12                            Gamma Coreun: Blacksmiths............................................21
+       Chaos of the Dark Age..................................................12                      Delta Coreun: Librarians.....................................................22
+       The Mongols....................................................................12              Epsilon Coreun: Explorers..................................................23
+       Next Technological Jump.............................................12
+                                                                                                   RULES ANNEX.................................................................24
+                                                                                                      Roleplaying: Society Life Stages.......................................24
+                                                                                                      New Equipment: Capital Modules...................................25
+
+
+                            CREDITS
+
+         Writing            Cover & Inner Cover                               Special Thanks
+        Maingunnery            'Mechs: by Anthony Scroggins           I would also like to give special thanks to
+                                                                   Marauder648 for motivating me to make a real
+   Proofreading              Biotank: from Interstellar Players 2
+Steven Cross "Marauder648"   Weapon test: The Wars of Reaving                     start on this project.
+Mike Middleton "DragonCat"
+                                 Society Daggerstar: by Doy        Special thanks also for Justin Balk for giving me
+  Henry Meyer "Red Pins"         Layout Artist - Mark Charke               permission to use the Kharon art.
+
+PDF Creation &                      Illustrations                  I have also received valuable tips from Dragon
+      Formating                            Matt Plog                  Cat for developing the AU, these tips have
+         Maingunnery                                                         greatly increased the quality.
+                                          ColourBrand
+                                        HandofManos
+
+Disclaimers
+          This is a fan-made book and has no association or approval, implied or otherwise, from Topps, Catalyst Games Labs, InMediaRes,
+
+Piranha Games Inc., or Harebrained Schemes LLC. No part of this work may be altered or sold for profit, nor otherwise circulated in any form
+other than that in which it is published.
+
+How to Use this Book
+          This book describes an alternate universe version of the Battletech faction called the Society, it is non-canon and should be presented
+
+as such to other players. This Society Field Manual expands upon the Society Fan XTRO by adding more background information and
+instructions for using this faction in your own games.
+
+                            Prototype Pulsar alternate-B during evaluation trails
+
+
+                 INTRODUCTION
+
+Dear Council,
+
+          We currently live in very exciting times, which is both a curse and a blessing for us. With agents in almost every state and every
+institute feeding us data though couriers, we are gathering more information than ever before. As all this data is analyzed we are learning
+more and more about everything, even beginning to see hints of us being on the verge of a technological leap. However at the same time our
+forces are running in the shadows keeping the entire situation from falling apart like a house of card. In the last twelve years our forces had to
+carry out more interventions than in the previous thirty-six years. These conflicts has forced us to increase our production targets causing us to
+vastly exceeded our old military might from before the reformation. With the earlier Technical Readout already detailing the current technical
+status of the Society, the other developments have also necessitated the compilation of the latest reports into this Field Manual which
+describes our current state of affairs.
+
+          The secondary reason for compiling this field manual was for usage as a reference document for aiding recruits inducted into our
+organization. For the Society as a whole there are short primers detailing the history, government, and military structure, including a brief
+accounting of the general development. Any readers that are slated for officer training are expected to being able discern the proper
+deployment of our forces as to meet both their mission objectives and long-term goals.
+
+          Even as our military is stronger than ever before, it does not change the fact that maintaining secrecy has remained of the utmost
+importance to the Society. For security reasons many names of both people and locations have been redacted from this report as they aren't
+directly required for the purpose of this document. Also electronics copies will self-erase if the used data carrier is accessed by unauthorized
+individuals or if an attempt is made to access the data using alternative hardware. If the reader is using a physical copy, then please be sure to
+return any physical copies for storage in the special document vaults, these vaults will insure that their contents are destroyed if they are
+captured by enemy forces. Failure to meet these regulations will trigger a security review, which can result in the offender's security
+credentials being revoked.
+
+Sincerely,
+--Scientist-Commodore Albert
+
+20 December 3145
+
+
+                                                              6
+
+HISTORICAL OVERVIEW
+
+The Seeds                                                                Genetics Focus
+
+          The Society as a sovereign organization is actually a very               From the beginning the Clans were harsh but did have
+recent thing, before the Scientist Rebellion it was more of a            their own ideals such as limiting war and bringing back
+collection of coordinating cells, which itself has risen out of various  civilization. The initial aim was not just to put an end to the
+isolated groups during the Political Century. However the seeds          Pentagon Civil War, but to also advance themselves to even
+from which it all grew were already present during the earliest          beyond the greatest achievements of the Star League, but the
+days of the Clans. However it can never be forgotten that these          Clans quickly fell short of these early ambitions. We have
+seeds would never have developed into the Society if it was not          concluded in hindsight that the wrong selective pressures had
+for the Warrior Caste creating the need because of their                 been chosen for the eugenics programs and Clan culture as a
+incompetence in long-term planning and their reactive nature.            whole. Especially the warrior-centered aspect of the system had in
+                                                                         hindsight been a horrible mistake that would inevitably create an
+Hidden Hope Yards                                                        unbalanced and fragile system.
+
+          Most history books do not detail the secretive side of                   The system even had a strong influence on the Society
+General Aaron DeChavilier. While most people know him as the             which had been working from the shadows to keep the Clans as a
+friend of General Kerensky, front-line tactician, organizer and          whole functional. One of the biggest effects was the overvaluing
+motivator of the SLDF, in reality he was also the man that started       of genetics, leading to geneticists being regarded to be the most
+many black projects that were hidden from General Kerensky.              important scientists of the Clans. This became a deeply held
+These black projects were staffed with people that only answered         cultural value in the Clans and in the old Society. This was clearly
+to him. Many of these projects were motivated from his more              seen in the leadership before the rebellion, in where we were
+pragmatic mindset to preserve knowledge or research sensitive            mostly led by geneticists, which gave them the motivation and
+issues that could prove essential for future conflicts, no matter        influence to force an early rebellion against the Warrior Caste,
+how repulsive the source or subject.                                     further escalating the situation beyond control.
+
+          Each pentagon system was home to one or more of such                     The importance given to genetics would also set the
+black sites, one of the Babylon sites were the Hidden Hope Yards,        stage for later atrocities committed by both the Warrior caste and
+which took their name from the Hidden Hope Doctrine as told by           the old Society, as it was this aspect of Clan culture that lead to the
+General Aleksandr Kerensky, and were established under personal          lack of development in weapons technology and doctrine, the
+orders from General Aaron DeChavilier to act as hidden                   mass murder of people with specific genetics, all of these
+infrastructure for other sites, the General's death in 2801 would        contributing to the failure of Operation REVIVAL, which in turn
+cut these yards off from the command structure leading them to           increased the internal tensions beyond the breaking point.
+remain in hiding during the second exodus. These yards consisted
+out of five Newgrange YardShips that had been hidden in the Oort                                        Genecaste Rumors
+belt of the Babylon system. To ensure that nobody went looking
+for them, records were falsified beforehand to indicate that these                  Some inner members of the Society have unusual appearances
+YardShips had been scrapped. Their last official orders were to          caused by being born with or being descendants from experimental
+remain hidden while processing few condemned ships for raw               genetics test-subjects. In recent years it has caused some new recruits to
+materials, they managed to do this until 2815 when they had to           mistake these individuals as part of the long speculated genecaste, this is
+restock on food. They deployed a number of long-range shuttles in        not true, when encountering such rumors please correct them
+an effort to find trading partners that didn't ask too many              immediately. These Genecaste rumors are causing unnecessary friction
+questions and they found one with the city of Versailles, of which       among ourselves.
+Richard Tchernovkov was the representative.
+                                                                                    On a similar note please also inform others that the term Elstar
+          The Hidden Hope Yards had managed to prevent being             is considered to be an insult, as that term came from Clan Jade Falcon.
+detected by the Clans during Operation Klondike, allowing them
+to wait out the situation until they had gathered enough
+information for a safe decision. After a few years they were
+relieved to be contacted again by Richard Tchernovkov and
+continued with their black-market trading. In time these YardShips
+would be moved farther into deep space and would become the
+core of our Naval Branch.
+
+
+                                                              7
+
+HISTORICAL OVERVIEW
+
+Vaults                                                                  Dragoon Compromise
+
+          After the Golden Century it because increasingly                        Ever since the Dragoon Compromise small groups of
+apparent that large long-term investments were bad ideas for            explorers from the Society have been checking on unfinished SLDF
+smaller Clans as stronger Clans could easily trial for the returns and  bases and mothball facilities. The nature of these facilities meant
+take the benefits at far lower investment. The solution that many       that they often weren't on official SLDF listings, making it easy for
+Clans independently came to is what we refer to now as                  us to withhold this information from the Wolf Dragoons.
+Development Vaults, these were usually small hidden facilities that     Using Signals Intelligence JumpShips, these explorers first used
+could support an isolated Research and Development workforce,           their sensors to see if a location could be approached before
+while supplies were handled by a limited number of trusted              sending in experts to determine the condition and usefulness of
+officers. This policy backfired whenever there was a high turnover      each facility. Unfortunately most sites had been discovered
+rate in the Warrior caste leadership causing these Development          because of defecting SLDF personnel and lucky explorers,
+Vaults to lose funding and oversight. In most cases they would halt     resulting in most sites being destroyed, stripped or even occupied.
+work and report any findings to their Clan, in other cases we were      But enough remained for us to build a network of hidden facilities
+able to adopt these sites, with one on the world of Tamaron             throughout the Inner Sphere and Periphery.
+becoming a central node for us.
+                                                                        Tanis Agreement
+          These adopted facilities would later become a part of the
+Armaments Branch. Some of the work done in these vaults would                     In 2965 the Tanis system was discovered and conquered
+later be used to jump-start the weapons development programs            by Clan Cloud Cobra, some historians believe that the Tanis system
+of the Clans during the Clan Invasion era.                              was likely the original destination of Kerensky's Exodus but only
+                                                                        for them to end up at the Pentagon Worlds. By the time of their
+Warden or Crusader?                                                     conquest the Tanis system has been a well developed colony
+                                                                        system with their own identity and the inhabitants had no
+          During the Political Century our organisation never           intention of assimilating into the Clan way of life.
+adopted an official stance on either Warden or Crusader doctrine
+but instead actively kept itself neutral while preparing for possible             Having no way to resist by force the people from Tanis
+consequences of the Great Debate. This neutrality would often be        used passive resistance such as deliberately reducing productivity.
+tested as political machineries of the Warrior Caste would force us     The following decades were filled with continuous unrest until the
+to do some behind the scenes damage control. One such case was          situation boiled over when a rebel group took over the spaceport
+the Blood Scandal in 2976 where the Crusaders in Clan Coyote            in 2995 and declared their liberation. The Warrior Caste response
+conspired with the Star Adder's saKhan Graves against their own         was predictable and war broke out again with the possibility of
+Warden faction. This scheme was quickly discovered and the              the complete genocide of the Tanite population.
+Coyote Khans declared a Trail of Annihilation on the involved
+Coyote Crusaders, ending them and their entire Bloodlines. Graves                 Seeing this conflict as a waste of lives the Society used its
+was stripped of his rank and given over with his legacy to the Clan     agents in the Merchant and Labor castes to broker an agreement
+Coyote for execution. The fallout from the scheme was something         between Clan Cloud Cobra and the people of Tanis. The agreement
+that the we would have wanted to prevent as such Reavings               was finalized in 2997 which allowed the Tanis worlds to govern
+reduce the already small gene-pool that the Scientist Caste could       themselves, but they would have to acknowledge the Clan Cloud
+officially work with, making the work of the Genetics Branch much       Cobra ownership of the system and actually produce for them.
+more difficult. Thankfully there were members of the Society            However the industrial output of the Tanis worlds kept being
+present to smuggle out copies before these bloodlines were              beneath Cloud Cobras expectations and within a decade the Cloud
+reaved, limiting the damage done to the eugenics program, but it        Cobras implemented selective sterilization protocols on the
+would not be the first nor the last time in where the Warriors          populace to keep the population growth under check.
+would make a mess for us to clean up.
+                                                                                  The Society immediately saw that a more direct
+                                                                        intervention would be required to keep the population from
+                                                                        rioting, but also saw this as an opportunity to strengthen us. This
+                                                                        was connected to the fact that the Society had a very limited
+                                                                        workforce and required more people to help prepare themselves
+                                                                        for the possible Crusader win in the Great Debate. When the
+                                                                        Society contacted the Tanis leadership they offered to help them
+                                                                        circumvent the sterilization protocols, by falsifying records, and by
+                                                                        smuggling the excessive population growth to a new colony
+                                                                        world. Over the generations hundreds of thousands would be
+                                                                        moved, this colony provided both an active cover for activity in the
+                                                                        anti-spinward Deep Periphery and a willing workforce to support
+                                                                        our growing industrial base.
+
+
+                                                              8
+
+HISTORICAL OVERVIEW
+
+Spitsbergen                                                                    Preparations for Rebellion
+
+          Even after creating a new colony we kept looking for                           At the time the Society saw itself as highly dedicated to
+worlds with hidden infrastructure, such as naval repair slips,                 the advancement of Clans, working hard in the background to
+historically these weren't extremely rare back during the days of              keep everything working, but the Truce of Tukayyid in 3052 was
+the first Star League as a large numbers of them had been built by             the final failure of the Warrior Caste which set the Society to make
+the SLDF. The Society had an extensive list made from surviving                preparations for their rebellion.
+SLDF records, however had very little luck finding an intact slip,
+eventually one was found at what is currently named the                                  Another noticeable trend during this time was on the
+Spitsbergen system, but this discovery came at a significant price.            Inner Sphere side where the martial might of the Clans forced the
+                                                                               Inner Sphere Houses to rapidly and wildly innovate. It was quickly
+          The surviving SLDF records indicated that the repair                 realized that it was both a risk and an opportunity for the Clans so
+facility was assigned to the Bennett Observatory, with                         we began to recruit and insert their own agents in various Inner
+navigational data indicating this observatory being on a terrestrial           Sphere organizations. Originally these efforts were meant for
+moon orbiting a Rogue Ice Giant. However the Newgrange-class                   sabotaging or reverse-engineering various innovations to the
+Fibonacci suffered critical damage to the KF-Drive when it jumped              benefit of the Clans, but increasing dissatisfaction with the Warrior
+nearby, as the gravitational field was much higher than expected,              caste changed these goals to benefiting us first and then maybe
+the cause was quickly found when it turned out that the system                 sharing the work with the Warrior Caste.
+was not a rogue planet with some moons but a cold Y spectral
+class Dwarf. This cold system contained three planets with the                           The preparations that were undertaken during the Clan
+most inner one being an ice planet followed by an iron planet and              Invasion era also caused the Society to grow way too fast and
+an ice giant. The naval repair facility was found orbiting the first           becoming far too fragmented, with multiple cells that hardly knew
+planet, with the observatory and a SLDF bunker complex hidden                  anything about another and were barely capable of coordinating
+on the surface, with all three being in a very good state. The                 their efforts properly. In hindsight it was not surprising that
+Fibonacci's drive was sadly beyond repair therefore it was                     someone like Scientist Etienne and his close allies managed to
+cannibalized for repair and expansion of the repair facility.                  jump the gun and trigger our rebellion way before we were ready.
+
+Failures of the Invasion
+
+          The Clan Invasion of the Inner Sphere also lead to the
+expansion of the Clan Watch, which gave us an ideal opportunity
+for increasing our influence. As a result the Society became heavily
+embedded in or even in control of many of the Clans intelligence
+organizations, mostly among the opportunistic Clans. However
+because of the intense secrecy most of the Society membership
+had no idea of the true extend of our infiltration among the
+various Clans.
+
+                         Logistical Assistance
+Wolf Agent [Redacted]:
+
+           One of the higher ranked warriors demanded that all spare
+parts for Operation REVIVAL were to be shipped as sorted components
+instead as prepared kits. This would not have been a problem if were not
+for the fact that a stray shot just destroyed an essential container with all
+our spare vehicular fusion initiators. If this becomes known it could trigger
+a cascade of infighting and unacceptable delays. For now we have
+managed to recondition some spare parts and falsify records to hide this
+problem, but we need to smuggle in replacements as soon as possible.
+
+           As none of the Clans have the spare production capacity to
+replace these quickly, I hope that you can covertly supply us with
+replacements to keep Operation REVIVAL on track. I have attached a list of
+the required models and the needed quantities.
+
+              - Excerpt from historical archive, dated 30490404
+
+
+                                                              9
+
+HISTORICAL OVERVIEW
+
+Madness Of The Reavings                                                          The rebellion had a lot of early successes but as the
+                                                                       Warrior-caste eventually adapted and overwhelmed us, it was
+          The Society remained mostly uninvolved with the              clear to our survivors that we could not directly win against them.
+escalating conflict and savagery between the Clans following the       Considering the likelihood that some of our factories have been
+Great Refusal and the collapse of the second Star League. The          captured along with a lot of salvage, so we must conclude that
+biggest exception was our high level of involvement with Clan          most of our unique technologies including the new OmniMechs
+Coyotes which even went as far as us providing intelligence and        and iATM weapon system has likely been reverse engineered by
+new weapons for field testing.                                         the Homeworld Clans, nullifying our technological lead, and thus
+                                                                       resources must be put aside to create even better tools of war.
+          As fighting further escalated in the 3070's many became
+increasingly concerned, but most still saw the battles in 3071 as                               Opinion on the Warrior-caste
+opportunities for appropriating resources for our future rebellion.               Because of our caste's dedicated work, every new Warrior
+The classical example would be mislabeling damage after trails, as     generation was stronger than the one that came before it. So in order to
+whenever there was a trial over something there would always be        achieve victory we had to defeat our own work. Thus in part it was our
+some battle damage, allowing agents to mislabel repairable items       own competence that doomed our efforts.
+as being severely damaged or scrap. This would remove the item                    I am not saddened with the loss of most of our bio-weapon
+from oversight for smuggling to a Society facility or ship.            research, we shouldn't have gone that far, and thankfully the involved
+                                                                       cells had enough self-control to not use their general bio-weapons.
+          The opinions in the Society rapidly changed as the           If anything the Reavings have proven that the caste system was a ticking
+Warrior castes started committing atrocities against scientists and    time-bomb for the Clans. Too often we have see Warriors with the skills for
+other civilians. The final line was crossed when Brett Andrews, also   combat but not the common sense to properly apply those skills.
+known to us as the Mad IlKhan, declared that Bloodnames that           I recommend that the Society council to abolished the Warrior caste and
+had contact with the Inner Sphere and their descendants to be          write the homeworlds off as a lost cause.
+tainted. And that the taint could only be removed through Trials of
+Reavings, which were meant to be little more than executions. This                                - Donated Journal Entry
+declaration of Reaving quickly escalated the situation. The rule of
+law and the essence of the Clan way broke down completely,             Gained and Lost
+causing ramped murder, orbital bombardment of civilians, mass
+executions and destruction of critical infrastructure.                           During the Reavings we made a lot of effort to secure
+                                                                       additional resources, an example of which would be our actions
+          In light of these events the more radical elements in the    on Ironhold. The Viper assault on Ironhold in 3069 damaged
+Society took charge and forced a start of the Scientist Rebellion.     Complex VI, Ironhold Alpha Complex and the Ironhold Gamma
+                                                                       Complex manufacturing facilities. The local cells took immediate
+Flawed Tactics                                                         action and removed valuable equipment from these damaged
+                                                                       complexes. Because the equipment couldn't be used right away, it
+          For many years we had been preparing for a rebellion to      was all shipped to a deep space depot for future use. Intact
+address the many shortcomings of the Warrior Caste, such as the        manufacturing facilities were left alone, as these were prepared to
+failure of Operation Revival and centuries of forced stagnation.       be immediately put to our use after the Vipers were removed from
+The Society did its best to meet the Warriors in conventional          Ironhold. Smaller operations took place on other planets, with
+manner, but at the time of the Reavings we weren't ready to put        exception to facilities that were owned by allies. During our
+down the rabid warriors without having to resort in extreme            rebellion our existing factories and those captured active ones
+measures such as human wave tactics and targeted viruses.              produced as much as possible, but we gradually began losing the
+                                                                       war and at the end all our ground based facilities were either
+          That we were able to jumpstart the rebellion was mostly      captured or totally destroyed by the Homeworld Clans.
+due to having all the locations of every Brian Cache and Naval
+Cache, along with their security codes. These were emptied as fast               A typical example would be the case of the Brome
+as possible for any useful equipment and ships. But we also            Research Factory on Strana Mechty, which had been working on
+performed convoy raiding, and even rapidly brought flawed              the next series of Society OmniMechs. As the warriors approached,
+prototypes into production.                                            the personnel abandoned all non-portable equipment and armed
+                                                                       the self-destruct. They managed to evacuate but the equipment
+          But as the Society didn't have the personnel to utilize all  and samples for the Allele, Axon, Oncogene and Telomere were all
+these gains, and so most of the equipment and ships were given         destroyed when the facility self-destructed, taking most of the
+over to our allies; Clan Coyote, Clan Burrock and the Dark Caste.      Warrior force with it.
+
+
+                                                             10
+
+HISTORICAL OVERVIEW
+
+Wreck Recovery                                                          There have been multiple theories of what the technology might
+                                                                        have been. One partial report suggests a system that uses reactor
+          The homeworlds had experienced more naval combat              power to increase the performance of existing armor, hardening it
+during the War of Reavings than it ever had before, this created a      as it were. Another theory suggest that they invented an capital
+very high demand for combat ships and opportunities for salvage.        scale interception system that disrupts capital weapons fire just
+The Space Branch had centuries of low level experience in               above the armor, which would match eye witness descriptions of
+recovering and repairing wrecks, so they took upon themselves to        seeing hits flow over the hull. Sadly we do not have the data to
+seek out wrecks for recovery.                                           either prove or disprove any existing theory.
+
+          One case was when one of our JumpShips escaped the            Evacuation
+Viper-Adder trap at Ghent and then reported this event back us.
+Naval salvaging crews with Model 98 Tugs were sent to Ghent with                  The implosion of the Ancestral Home in December of
+the orders to do whatever they could. The ludicrous number of           3075 signaled that our defeat was imminent and with this
+wrecks in Ghent from the trap and earlier battles exceeded the          realization the Society split apart. The moderate members shifted
+salvage and repair capabilities of the Naval Tugs. Placing a            their priorities from winning the war to evacuation, while the
+YardShip in the Ghent Oort belt helped local efforts but it still took  more fanatical members weren't willing to accept defeat. The
+years to recover all the useful salvage.                                moderates focused on evacuating personnel and loyal civilians,
+                                                                        stripping unattended assets, and scavenging through battlefields
+          Although we had managed to get several WarShips back          to salvage as much as possible. These efforts were often slowed
+into service, the great excess in wrecks and associated hazards of      down by the need to avoid detection, but whenever our agents
+detection by the Warrior caste did lead to an adjusted policy.          were captured they quickly committed suicide as they knew what
+Priority was given to ships that could be made jump-capable             was at stake, and that the Warrior Caste had to be given the false
+again even if they were little more than an hulk. Wrecks that could     impression that the entirety of the Society would be destroyed
+not be moved for whatever reason had their surviving cargo and          along with the fanatics.
+computer data taken, afterwards they were booby-trapped in
+various ways to cripple any future recovery efforts by the Warrior                The evacuation effort also at times benefited from the
+caste. For any outbound wrecks that the Society didn't have             behavior of the Warrior Caste, such as with the Trial of Annihilation
+time for, Naval Tugs were used to adjust their outbound                 against the Coyote Scientist caste which wasn't performed very
+trajectories, making it nearly impossible for others to find them       effectively they often bombarded scientific enclaves from orbit,
+again. The salvage crews then stripped these wrecks for any useful      surely preventing any evacuation but erasing a lot of possible
+materials that could be taken along, the remainder of the               clues, or they slowly killed everyone with infantry weapons
+wreckage being left to drift.                                           unknowingly giving us extra time to evacuate elsewhere.
+
+          But the recovery efforts weren't just limited to WarShips               The evacuation occurred in two waves, the first wave
+wrecks, during the War of Reaving such large numbers of                 transporting cargo and people in highly functional ships, and the
+DropShips and JumpShips were destroyed that there were star             second wave consisted out of YardShips escorting a large number
+systems with actual detectable debris rings or fields. Our salvage      of jump-capable hulks. The first wave left the homeworlds in early
+crews quickly filtered such debris whenever possible which gained       3076 and arrived in Spitsbergen in late 3077 and their transports
+them a lot of useful raw materials and surprisingly a few grateful      were so overflowing with passengers that most of their launch
+survivors.                                                              bays couldn't be used, any excess space having been used for
+                                                                        cargo and living space.
+Project Rome
+                                                                                  As the Viper Annihilation reached its logical end, the last
+          For all that was gained and learned there was also a lot of   wave of survivors left the Clan homeworlds. These last survivors
+things were also simply lost to us during this conflict. For example    from the Homeworlds formed the so called Hulk Fleet. This fleet
+the true nature of the Project Rome is completely unknown to all,       consisted mostly out damaged WarShips (aka hulks) that had only
+the Society cell tasked with this project was extremely secretive       been made jump-capable with just enough functioning life
+about their work, the only thing that is know about it is that it       support for the escort crews. These hulks originated from many
+concerned improving WarShip defenses and that the prototype             different conflicts, ranging from Operation Klondike to the end of
+was installed in the Texas-class Ancestral Home. The entire cell was    the War of Reavings. They had taken a slow and careful route to
+aboard the Ancestral Home when it performed a suicidal misjump          the Inner Sphere arriving at Spitsbergen in late 3079, finding its
+to destroy the Clan Steel Viper flagship. This misjump destroyed        yards having been prepared to receive them. Upon arrival work
+the ship to such a degree that no samples or even scrap could be        immediately began with recycling the hulks for their refined
+recovered, thus for the Society it has achieved the status of           materials. These materials would later be used for new
+Lostech.                                                                construction.
+
+
+                                                             11
+
+HISTORICAL OVERVIEW
+
+                               Evacuation Orders                                        Although the Society rejects many parts of the Clans and
+           Currently only a couple of the remaining Genetics cells have       became it own state during the reformation it was still widely
+made it to their evacuation points. From the available data we have to        connected to the Clans through their shared history, and their
+conclude that many of them were unable or unwilling to follow the             continued interactions with the Clans through various agents and
+evacuation instructions from the heads of Space and Armaments.                facilities. These deep connections prevented the Society from
+           As result the genetics branch is projected to suffer losses of     immediately disconnecting from the Clans, and in time it was
+over eighty percent, a near complete loss. I have called off further efforts  decided to keep most of these connections in order to retain easy
+for contacting those cells, local agents have now been tasked with            access to intelligence and for the limited ability to steer them.
+recovering data caches from hidden off-site backups, if this is successful
+then in time we should be able to reproduce most of the work done by                    Currently the relationship between us and the Council of
+these cells.                                                                  Six can be classified as secretly symbiotic. We take some resources
+                                                                              from each state that we have infiltrated, but also covertly
+      - Merchant-Pilot Timothy, Evacuation Status Report, 06063075            coordinate research and raise productivity to cover what it has
+                                                                              siphoned. Although our the current purpose and policies have
+Reformation                                                                   created symbiotic side-effects between the Society and the Inner
+                                                                              Sphere Clans, our rejection of the caste system has created a
+          The Society in the Inner Sphere was wider and more                  permanent separation.
+fragmented than in the homeworlds, which made it impossible for
+the local radicals such as Scientist Etienne to initiate a true large         Interventions
+scale rebellion among the local Clans.
+                                                                                        Early on there was a lot of division between the Society
+          However this lack of control combined with already high             from the Clan Homeworlds and the local Society from the Inner
+workload from trying to minimizing the damage done to the Clans               Sphere. Many in the local Society had been furious about the
+by the Jihad, prevented the moderates from stopping the radicals,             actions taken in the Homeworlds, but the survivors had managed
+limiting them to mere damage control. These efforts were further              to appease them and gradually lowered tensions by showing that
+impeded by the "whiteout" effect caused by the Word of Blake and              the people that ordered or performed the atrocities had either
+the extended distances between the various cells. This eventually             been left behind to die or had refused to leave.
+evolved into using the radicals as sacrificial pawns to make the
+Clans think that the Society had been destroyed.                                        But something more was needed to remove the lingering
+                                                                              division and improve unity within. The decision was made to
+          As the homeworlds survivors made it to the Inner Sphere,            create a team of test pilots to perform joint exercises, evaluate
+the local Society ended up being quite displeased as they were                new technologies and to perform special intervention missions.
+told of what had happened in the homeworlds, but they agreed to               This team was named MASC, which is an abbreviation of Mobile
+help the survivors. Following this, the leadership from both sides            Armored Stealth Commandos. In the early days they mostly use
+came together to thoroughly talk all the issues out, these talks              customized vehicles, either equipped with some sort of stealth
+took up three months before they came to a final decision.                    technology or were able to conceal these as civilian models.
+
+          In the end the survivors were required to perform some                        Their first mission took place in 3080 and was a joint
+appeasement while also agreeing with a number of reforms.                     training exercise on [Retracted]. During this they encountered a
+The appeasement was mostly done through helping local cells                   small Word of Blake (WoB) firebase that was preparing to be part
+with various projects, resulting in a flood of prototypes and new             of what would later be known as the Bloody Tricentennial attacks,
+production for the Inner Sphere Clans. To facilitate this they set up         the WoB force was unprepared for the surprise attack and MASC
+their own HPG lines, stretching all the way from Clan Hell's Horses           was able to defeat them without suffering fatal causalities or even
+territory to the Raven Alliance. Also the survivors volunteered for           having the locals detect the battle. The decision to attack WoB
+combat missions whenever such help was required.                              came with a very large reward as the WoB firebase held a number
+                                                                              of Gestalt BattleMechs. These were recovered and then used for
+          The reformations turned the Society from an alliance of             reverse engineering the Interface Cockpit technology. The data
+cells into a somewhat functional state that is more integrated with           was then forwarded to agents in Clan Hell Horses for further
+the New Tanite colonists. But they were also centered on both the             development. Leading to the development of the Parash 3,
+rejection of the warrior caste and the return to ideals, such as              feedback from which was then used to further refine the
+limited warfare and preserving previously made advancements.                  technology for the our own use, resulting in the Skinwalker and
+The reformations ended the caste system, phenotypes, as well as               our other new OmniMechs.
+ranking members according to their discipline, including stopping
+attempts of creating a scientist phenotype. Instead the remaining                       Another notable series of MASC missions involved
+geneticists began work on perfecting Mutagenetic treatments for               countering Republic of the Sphere (RotS) sponsored terrorist
+the benefit of all of our members. The remaining years of the 31st            organization named TOXIN. The positive humanitarian impact of
+century would be know as the reformation years.                               such missions were a great moral booster for the Society that not
+                                                                              just helped resolve many existing internal conflicts, but also gave
+                                                                              us a more concrete and positive sense of purpose.
+
+
+                                                             12
+
+HISTORICAL OVERVIEW
+
+Growth During The Republic                                             The Mongols
+
+          The RotS initiatives to reduce military production in favor            Our involvement with the remaining Inner Sphere Clans
+of civilian production created many disgruntled people, such as        has allowed us to both contribute and benefit from the
+factory workers and engineers with highly specific skill sets who      innovations of the 3080s and 3090s. With agents in all Inner
+found themselves unemployed. This gave us many opportunities           Sphere Clans, with exception to Clan Jade Falcon, as the actions of
+for recruitment, with most of them aiding further infiltration and a   Etienne has left the Jade Falcons too watchful for any new agents.
+rare few being willing to fake their deaths to directly work with the  Although in a couple of cases the Society managed to steer events
+Society on the understanding that they could never contact their       to have obstacles in other Clans to be taken by the Falcons, which
+families and friends again. These new recruits were vetted deeply      slightly increased our influence in those Clans.
+as the Society had to prevent infiltration from Inner Sphere
+intelligence assets. It has occurred that during such vetting several            Thus for generations we stayed away from the Falcons
+enemy agents were uncovered and quietly disappeared.                   just leaving them to their fate whatever it may be. In hindsight this
+                                                                       proved to have been a mistake, as it left us unable to prevent the
+          The opinions from these recruits spread within the           Mongol Doctrine from taking hold in Clan Jade Falcon.
+previously mostly neutral Society, further cementing the               Our first action was to increase our support to Clan Wolf with
+opportunistic relationship between us and the Republic of the          forwarded vital intelligence data and various prototypes. The
+Sphere, so that no special effort would be undertaken to ensure        second option of directly sabotaging Falcon's efforts carried the
+any benefit for the Republic.                                          risk of them retaliating against their civilians. Currently we are
+                                                                       making progress in undermining Clan Hell's Horse support for the
+          Most of our agents just copied classified technical data,    Falcons, in time this will help our efforts to wipe out the Mongol
+perform covert counter-operations and in rare cases actual             Doctrine.
+industrial sabotage. The most hostile action taken against the
+Republic so far was a case of industrial sabotage. Wanting to keep     Next Technological Jump
+the Republic from becoming a true aerospace threat to us, we had
+agents arrange an 'industrial accident' to discredit the concept of              Every great technological jump has occurred after
+yardships. The result was that the Faslane-class yardship Lustitia     consolidation of knowledge from a period of extensive
+being lost in an industrial accident in 3117. As expected they         experimentation. Clan technology was the result of the last
+mothballed their remaining yardships in the late 3120s, during         technological jump, in which the scattered knowledge of the Star
+which other agents were able to insert back-doors and booby            League was brought together allowing for early Clan scientists to
+traps for future use.                                                  quickly make that massive jump.
+
+          One of the most notable enemies of the Society during                  The last century has seen a huge amount of
+this period was the Technology Division of the Department of           experimentation as various factions tried everything to keep or
+Military Intelligence. They are tasked with tracking technological     create an edge. Since our retreat to the Inner Sphere we have been
+advancements and preventing further development of prohibited          busy with preparing for the next technological jump by gathering,
+technologies.                                                          linking and disseminating data. Partly as a result of our actions
+                                                                       there have been a growing number of hints that humanity is on
+Chaos of the Dark Age                                                  the precipice of the next jump. The final steps will require a
+                                                                       catalyst and there are clues that point towards the rise of an IlClan
+          The Blackout hit us quite hard, as this event forced         being that catalyst. Thus for now the Society will need to help an
+further consolidation and the rapid expansion of our courier           IlClan until it has performed this task, then we can then secure
+assets. Our scientists suspect that such misuse of Hyper Pulse         those gains and allow the IlClan to naturally fall. As a side benefit
+Generator (HPG) technology could lead to unknown side-effects.         for us, it is quite certain that the resulting collapse will prevent any
+                                                                       new IlClans from rising up in the future while also making the
+          The Fortress Walls that went on-line in October 3135         remaining warrior castes susceptible to further plans.
+isolated a part of the Society in the core of the Republic. However
+the warnings issued by the Republic allowed us to issue long-term                The possible rise of the IlClan under Clan Wolf is the
+orders to the agents that decided to stay in Prefecture X, while       excellent tool with which we can trigger the technological jump.
+combat units specialized in covert actions were also shipped in,       But an IlClan under the Mongrel Jade Falcons will trigger a reign of
+along with additional supplies.                                        destruction not seen since the worst days of the Succession Wars.
+                                                                       Therefore we will have no choice but to either retreat from the
+          For a long time we couldn't contact our agents within the    Inner Sphere or finish off the Falcons ourselves. The latter option
+Fortress Walls, but recently a workaround was found and contact        being a means of last resort as a open attack did not go well for us
+was re-established. The received reports indicated that while the      the last time it was tried.
+Republic dealt with its known internal enemies, we focused on
+carefully placing peons to take advantage of expected future
+opportunities. Many of them gaining influence as factories were
+retooled for manufacturing war material inside Fortress Republic.
+In the following years these agents secretly redirected many
+resources to Society stockpiles, exacerbating the already growing
+shortages of critical resources within the Fortress walls.
+
+
+                                                              13
+
+SOCIETY GOVERNMENT
+
+Before and After                                                                                       The Blackout
+                                                                                The HPG blackout caused the Coreuns to lose contact with each
+          Before and during the Scientist Rebellion the higher       other, this forced us to temporary implement the Last Survivor protocols,
+leadership of the Society was heavily biased towards genetics, but   which were originally written for the possible scenario in where most of
+with the death of most of the previous leadership and the trauma     the Society has been destroyed. As a result each Coreun send out couriers
+from the failed rebellion it became possible to reform the Society,  while each prepared for a possible evacuation.
+with one of the first steps of this reform was having the various               Eventually contact was restored, but it had taken several years
+scientific branches given equal standing.                            to set up dependable courier networks, forcing us to use personnel from
+                                                                     intervention teams and watch agencies. Both the reduced amount of
+          Another big factor was the loss of the Clans as a primary  communication and the extra manpower needed to enable this
+host organization combined with the move away from the caste         communication has impacted the functionality of the Society, this can be
+system in turn forced us to integrate with the New Tanite colonists  seen by the reduced mobility of our forces just to maintain the secure
+and become more of a self-sustaining entity. While we still recruit  lines of communication, also the number of offensive deployments have
+new members from other states, these are often kept at a distance    been reduced as planning such operations has become difficult.
+from the inner parts of the Society for obvious security reasons,
+and it would take thorough screening and having them fake their      The Board
+deaths to allow them to actually join a Coreun.
+                                                                               The Board is the legislative part of the Society but is only
+Coreuns                                                              allowed to make laws for their local Coreun. When a law is
+                                                                     introduced it will be communicated to all Coreuns as soon as
+          Currently the Society is divided into five Coreuns, each   possible. How many people get appointed to a local board is left
+being either a small group of compact-core ships or a major          to the locals but there are strict term limits to prevent corruption.
+colony. Each Coreun also supports a flotilla, a number of semi-
+independent forces, agents, and nearby hidden outposts.              Branches
+
+          With these Coreuns being widely spread across the Inner              One of the lessons learn during our rebellion was that
+Sphere and Periphery it is impossible to have a normal unified       while each scientific discipline has its own merits but none of
+government. Each Coreun has their own local governmental             them should have much political power, so while the various
+departments, and each has three representatives for the General      specialized science branches of the Society still exist, although in
+Meetings. During these meetings representatives determine            different forms, they now fall under the authority of their local
+general policies, procedures, laws, future plans, fundamental        Councils to function as ministries for various specialized local
+decisions, etc. However the HPG Blackout has severely reduced the    matters and facilities.
+number of meetings, requiring matters to be discussed through
+couriers.                                                                 � Applied Sciences (former Armaments)
+                                                                          � Biological Sciences (including Genetics)
+The Council                                                               � Physical Sciences
+                                                                          � Formal Sciences
+          The executive leadership of the Society rests with the          � Humanities
+Council, the council representatives for the General Council are          � Space Sciences
+usually senior members of the local council. The number of people
+in the local Council varies depending upon local needs for carrying  Projects & Boondongles
+out their executive duties.
+                                                                               The Society has seen great successes with a number of
+The Court of Peers                                                   technological breakthroughs, be they original or inspired by
+                                                                     others, however several projects have been either turned out to be
+          The judicial tasks are preformed by the Court of Peers,    boondoggles or been stuck in development hell for an extended
+which is staffed by appointed peers. Each of these peers are         period of time. The most notable of these stalled projects are the
+exceptional individuals with a lot of life experience and coming     Modular Stealth System, ProtoMech Endo-Steel, Vehicular Endo-
+from a wide range of professions. These peers are relatively old     Steel, and the Battle Armor HarJel Repair System.
+which is mostly due to the need for long and notable life
+experience, something for which the Society has grown to be                    For now these systems are very experimental and most of
+more respectful for, unlike the Clans. However there is a            their further development resources have been redirected into
+requirement to successfully finish judicial training and having      triggering a technological leap to go beyond Clan technology, an
+served in combat in order to be considered for membership.           event that many in the Society believe to be quite close to
+                                                                     happening. For generations we have been gathering and
+                                                                     combining data from all available sources and has recently been
+                                                                     seeing hints that the next leap is possible and within reach. The
+                                                                     possible conquest of Terra by an infiltrated Clan might be the very
+                                                                     catalyst to unlock this.
+
+
+                                                                    14
+
+WORLDS OF THE SOCIETY
+
+Spitsbergen                                                              Rediscovered by us during our preparations for the Clan
+                                                               Invasion, Spitsbergen is one of the coldest habitable worlds
+Star Type (Recharge Time): Y-class (Must charge from reactor)  humanity has ever known, being an ice world closely orbiting an
+Position in System: 1st                                        extremely cold Y-class Dwarf. The circumstances that make this
+Time to Jump Point: [REDACTED]                                 world habitable all center around tidal heat generated in the core
+Number of Satellites: 1 (Newton)                               of the planet. The heat is used by microbes to produce excess
+Atm. Pressure: Standard (Breathable)                           oxygen through thermosynthesis. The resulting hot mixture of
+Equatorial Temperature: 1�C                                    oxygen and water vapor is spewed out to the surface though
+Surface Water: 3% liquid, 85 % ice                             constantly active geysers that keep the atmosphere viable.
+Recharging Station: Yes (hidden as a fake asteroid)
+Highest Native Life: Microbes                                            The interaction between Spitsbergen and its dwarf star
+                                                               has also created an unique magnetosphere that has made it an
+                                                               ideal place for the Star League to place an observatory outpost.
+                                                               Over the years this outpost and its satellites were expanded with
+                                                               mines, refineries, and other infrastructure to make it mostly self-
+                                                               sufficient.
+
+                                                                         The senior council representative is Scientist-Admiral
+                                                               Tessa Kearny, her scientific accomplishments are quite numerous,
+                                                               but the most noteworthy one being the reverse-engineering of
+                                                               Super-HPG technology during her early twenties.
+
+
+                                                                    15
+
+WORLDS OF THE SOCIETY
+
+New Tanis                                                  A highly habitable world orbiting a typical G2 star in the
+                                                 Deep Periphery, it was never colonized as it was first discovered by
+Star Type (Recharge Time): G2-class (183 hours)  the SLDF during preparations for their Exodus. The world itself is
+Position in System: 2nd                          quite similar to Terra but with more powerful water currents for
+Number of Satellites: 1 (Radulov)                distributing heat and also a marginally habitable moon.
+Time to Jump Point: 9.12 days
+Atm. Pressure: Standard (Breathable)                       Although our local military forces are carefully hidden
+Equatorial Temperature: 20�C                     from possible visitors it does not mean that New Tanis looks
+Surface Water: 60%                               undefended. Out of both political and practical considerations it
+Recharging Station: No                           was decided early on that New Tanis colonists would have a well-
+Highest Native Life: Mammals                     equipped and visible militia. The New Tanis militia is equipped
+                                                 with current general Periphery equipment, with members of the
+                                                 militia being mostly retired Society members and colonists with
+                                                 some military training. This militia is enough to encourage most
+                                                 visitors to be on their best behavior, and for those that turn hostile
+                                                 the militia only needs to buy enough time for our regular forces to
+                                                 silently encircle the hostiles and prevent possible escapes.
+
+                                                           The local senior council representative is is James Tracker,
+                                                 who was previously head of MASC. He considers the crowning
+                                                 achievement of his MASC career to be the destruction of TOXIN,
+                                                 which was a Republic of The Sphere sponsored terrorist
+                                                 organization.
+
+
+                                                16
+
+SOCIETY MILITARY
+
+New Purpose                                                              Agents
+                                                                                   Agents are people that have been recruited in the Society
+          The current day Society is quite different from the old
+Society that prepared and initiated the Scientist Rebellion, gone is     but are in a position that they can not leave or have yet to earn
+the collection of poorly coordinating cells, as the lessons learned      enough trust to be transferred to the middle layer. Agents usually
+from defeat lead to the Society becoming a mostly independent            perform their missions without combat, but sometimes they will
+state that is following an adjusted purpose. During the                  need an armed assets that can't be connected back to the Society.
+reformation the goals have shifted towards safeguarding                  This severely limits the amount of support that we can provide,
+knowledge, stimulating scientific progress, and providing a safety       forcing agents to rely on small shipments of general equipment,
+net against total collapse. There is a general agreement that these      forces of the organization that they are embedded with, or even to
+higher goals are a lot better than just making a better and more         use mercenaries. In the latter case they will often hire down on
+prepared Warriors.                                                       their luck mercenaries to serve as distractions or to undertake
+                                                                         extremely dangerous missions. These are usually compensated for
+          All organizations are structured according to their needs,     undertaking such risks with Clan upgrades for their 'Mechs.
+the same is also true for the military arm of the Society, as this
+change in purpose was followed with large structural changes.            MASC units
+The most immediate change was the abolition of the warrior-caste                   Most Mobile Armored Stealth Commando units divide
+and the rest of the caste system as the warriors have been deemed
+to have been a greatest failure of the Clan system. Even now more        themselves into three sections, one section for low scale covert
+than half a century since our failed rebellion our historians are still  actions, a second backup section dedicated to heavy combat, and
+kept busy with analyzing and cataloging the past and current             a third section that is responsible for command and transport. In
+failures of the warrior-caste. Continuing to provide our people          their missions it is the general intend of solving the mission with
+with proof that they are unsuited for preserving or safeguarding         the minimal use of force, in order to prevent attention from
+anything, however any direct confrontation with them would just          foreign intelligence agencies. Therefore they often rely on vehicles
+make any situation worse, thus current policy revolves around            such as the Visor Strike Vehicle, Rotunda C, and Warrior S-9, but
+limiting the damage the Inner Sphere Clans can do through covert         they also use a large number of re-purposed civilian vehicles with
+actions. This policy has later also been extended to the other           hidden weaponry. Other equipment that they often use are
+interstellar states, such as the Republic of the Sphere, whose           stealth capable designs, such as Nighthawk PA(L) suits,
+actions have proven to be a lot less clean than their words.             Exterminator EXT-4C, and Spector SPR-4F BattleMechs.
+
+          However even to just guide the warriors would mean to          Front-line units
+sometimes fight them and they have been the result of centuries                    Front-line units are tasked with defensive and offensive
+of our predecessors work, thus measures had to be taken to
+compensate. The final measures were a general equipment                  missions that can not be solved by a typical MASC unit. Such
+upgrade for all forces and an improved utilization of our                missions often require the focused military power that a
+population. The latter was achieved though universal testing,            detachment of a front-line unit can produce. They utilize the latest
+universal service, dual-ranks, and perfected mutagentic therapy.         Clan-grade equipment from us and other available sources. These
+Also Iron Wombs have continued to be used for both population            units are trained on executing an overwhelming offense and then
+growth and to introduce new experimental genes.                          quickly cleaning up any evidence that may have been left behind.
+
+Force Organization                                                       Coreun Elite units
+                                                                                   We have their own true Elite units, these elite units
+          The extensive cell structure of the old Society prevented
+it from being fully exposed, which was at the time perfect for the       provide advanced training to combat personnel and perform
+organization, however it also allowed some cells to go out of            ceremonial duties. These units are also the only units that deploy
+control. The solution for this was to limit the available resources      widely known Society designs, and variants that have been openly
+according the level of control we can exert.                             used during during our failed rebellion. Unlike other types of units
+                                                                         these never leave their Coreuns, so their deployment would be a
+          We are now organized along multiple layers, each with          last means of defense.
+their own available forces. The outer layer are the various agents in
+other powers and organizations, they either use the forces of
+where they are embedded with or hire mercenaries.
+The middle layer concern all the research outposts and MASC fire-
+bases. These intervention forces mostly use advanced designs
+from various sources and designs that have been extensively
+disguised. The inner core of the Society are the Coreuns. These are
+home of fanatical defensive units, front-line units that have been
+trained to attack with overwhelming power, and elite Coreun units
+that are equal in skill to their Clan counterparts.
+
+
+                                                                      17
+
+                      SOCIETY MILITARY
+
+Dual-Ranks                                                               The Militia Exception
+                                                                                   New Tanis is visited sometimes and during such
+          Members of the Society have two ranks, the first being a
+civilian rank based upon their civilian profession, and a second         occurrences it is required that the public militia is using regular
+rank based upon their military rank. If the individual isn't an officer  Periphery equipment and force organization. As such each of the
+they may also use their military task as rank description, such as       New Tanis militia is exempt from our standards. Although this may
+pilot or gunner. From a young age or from recruitment, all               look like a problem with their secondary function as training
+members are tested for their potential and provided with                 centers, experience has shown that familiarity with more common
+appropriate training.                                                    organizational system is a good experience for cadets that later
+                                                                         join the Society.
+          In further rejection of the Clan system the military ranks
+are based upon the original SLDF ranks, thus they are soldiers and       Transports
+not warriors. However the usage of dual-ranks does require                         With our new unit organization there are many ways to
+additional training.
+                                                                         efficiently utilizing existing common transports, most of the time
+Unit Organization                                                        it relies on having one main group and reinforcing them with a
+                                                                         smaller semi-independent group. For example an Inner Sphere
+          During the scientist rebellion our military forces used the    'Mech Company can be imitated by transporting a Deft and a Trey,
+Prime organization system. This system was inspired by prime             the Trey would often be tasked to perform a specific task in the
+numbers, however this system caused problems during use.                 total formation or would split off to perform another mission.
+Extensive review of the battleROMs in our possession has shown
+that our forces only function well when we have the element of                     Another transport related innovation is the creation of
+surprise and manage to reduce the battle to a series of small            the Dun unit, which is consist our of two identical Uns, which fits
+engagements. In true Cluster-sized and larger engagements we             better in many common transports, this is especially true with
+were unable to fight with any cohesion, and unable to properly           Battle Armor and Aerospace Fighters. As such Aerospace pilots and
+coordinate with our allies. This is partly to blame to lack of proper    Battle Armor troops are extensively trained to operate in Un and
+training and sufficient numbers but also to flaws in our prime           Dun formations. Also because Battle Armor are still relatively rare
+number inspired organization system.                                     in the Society, most BA Duns are deployed in Mechanized Treys,
+                                                                         these consists out of six Battle Armor and an Omni-capable Un.
+          Then there was also the problem of our unit organization       Members of such a Trey often train together to optimize their
+being too unique, we can't use the old system openly anymore for         coordination.
+the risk of being recognized by the Inner Sphere Clans. This need
+for secrecy has also increased our reliance on common Inner                        Of all the different types of designs used by us, Ultra-
+Sphere transports, forcing our non-militia military to switch to a       Heavy ProtoMechs are one of the most difficult ones to transport.
+hybrid system that is partly generalist Inner Sphere and partly an       They are too large for normal ProtoMech transport bays but waste
+expanded prime system with exponentiations of three, with the            a lot of room in normal 'Mech bays, therefore they are usually used
+largest formations using a sevenfold multiplier as an upper limit.       as ready assets at hidden outposts. However in rare cases they will
+The latter addition having been developed for coordinating large         be transported in DropShips that are know to have cargo variants,
+engagements.                                                             such as the Union and Leopard, as it is possible to create fake
+                                                                         cargo stacks around Ultra-Heavy ProtoMechs. Such a smuggling
+      UPDATED SOCIETY UNIT DEFINITION CHART                              set-up still allows for enough cargo to be carried in the stacks to
+                                                                         maintain cover, while also retaining the ability to perform combat
+Unit 'Mech Other* Military Rank (Naval) Insignia                         deployments with the ProtoMechs.
+
+Un    1               3 Sergeant           1 Pip                         Late Change
+                                                                                   As the quality of the Society's training and equipment
+Dun   2               6 Lieutenant         1 Bar
+                                                                         reach an equal level along all the different unit types, it became
+Trey  3               9 Lieutenant, SG     1 Bar w. pip                  clear that the existing organization model could produce
+                                                                         extremely different combat results and logistical requirements.
+Sept  7               21 Captain           2 Bars                        This lead to a decision in 3101 to change the number of vehicles
+                                                                         that were needed to form an Un, from seven units to three units,
+Deft  9               27 Captain, SG (Commander) 2 Bars w. pip           elevating vehicles to the same level as other conventional units
+                                                                         such as Battle Armor and ProtoMechs. As a side-effect it also
+Trit  27              81 Major             1 Stars                       simplified the general force organization.
+
+Eureka 81-189 243-567 Colonel (Commodore)  2 Stars
+
+Coreun Var. Var. General (Admiral)         3 Stars
+
+       All Var.       Var. Senior General  4 Stars
+
+* BA, PM, CV, AF, SC
+
+
+                                                18
+
+SOCIETY MILITARY
+
+State of Readiness                                                                In extreme cases the we have even aided them in faking
+                                                                        their deaths, so that they can work in their desired field with our
+          Currently the Society has far more forces available to it     people. These efforts have not been restricted to scientists but to
+than it ever had, but is far less likely to use them on a large scale.  all that could contribute to the cause we share. However, it is true
+The results of the rebellion has taught us that resources are           that in the 32nd century we have managed to recruit many native
+limited, so there will always be a need for us to spend forces wisely   scientists, from both from the Houses and the Periphery
+and prevent unnecessary escalation. As such, even while we train
+for both large and small operations, it is more common for small        Industry and Economy
+MASC teams, or mercenaries to make surgical strikes. The internal
+bias for surgical strikes has even been institutionalized to such an              In the past there was an excessive dependence upon
+extent that even nuclear iATM-ER ammunition has been                    Clan infrastructure, and naturally the destruction of so much
+developed for use in possible Naval battles.                            industry and infrastructure during the Rebellion and Jihad had a
+                                                                        severe negative effect on our own military rebuild.
+          Recruitment efforts are constant but cautious, even in
+the Inner Sphere it is not very hard to find people that require                  After the reformation we have rebuild and expanded our
+additional support to do their work properly or that wish to            own industrial base. Our Coreuns have proven to be surprisingly
+change their occupation. This has made it easy for us to offer data     economically robust as each can exist independently while also
+or materials for later favors.                                          trading specific excesses with other Coreuns.
+
+
+                                                                 19
+
+                    Alpha Coreun: New Tanis
+
+          The flag of the local Coreun contains three agricultural
+symbols which serve as a reference to the three original Tanis colonies.
+It is also that this colony does produces a true abundance of food,
+allowing visiting the vessels to restock here for finer foods. The export
+of luxury foods has become an excellent way for their agents to gain
+and maintain contacts to other periphery worlds.
+
+          The most notable aspect of Alpha Coreun is that it has a very
+large workforce available to it. While the local Society assets are well
+hidden, they are essentially able to freely able to recruit from the local
+New Tanis population, with many filling the highest ranks.
+
+          The Alpha Coreun unit on New Tanis was originally created by the allied Mechwarriors that we were able to evacuate from the
+Homeworlds. The current members of this unit do not have a Clan specific identity as the original Mechwarriors came from a wide range
+of various Clans, however this formation still has some traits such being highly 'Mech-centric.
+
+Scientific Projects                                                      Support
+          The industrial activities of this Coreun set the focus of its            The Alpha Coreun has taken advantage of its available
+
+local scientific projects, which are mostly centered about               workforce to become an industrial powerhouse. Extensive
+improving industrial technology along with the development of            subterranean and thermal-vent mining has allowed the local
+more unit designs and associated technologies. One example of            production facilities to remain hidden while maintaining high
+the latter is the New Alaska Complex where work is being done on         production rates. The locals produce such excess in food and
+Battle Armor and advanced combat vehicle designs.                        material that many Society JumpShips often come by to pick up
+This specialization also makes this Coreun the lead for the              orders.
+
+FORCE STATUS
+Commander: Farmer-General Justin Tipton
+
+Force               "Skybolts"           Type        Exp/Loy             CO                               Size
+Radulov Garrison    "Baby Sharks"        Front-line  V/R                 Pilot-Colonel Ace Riker          Eureka
+Tanis Garrison      "Sidekicks"          Front-line  V/F                 Artist-Colonel Agura Same        Eureka
+MASC Cadre          "Remembrance"        MASC        R/Q                 Instructor-Colonel Gloria Baker  Eureka
+Alpha Coreun Elite                       Coreun      E/F                 Historian-Major Jorge Tseng      Trit
+
+
+                                                                      20
+
+                       Beta Coreun: Spitsbergen
+
+          Spitsbergen is the coldest star system with a Society
+presence, a rouge solar system with a Y-class Dwarf star. These aren't
+rare but the local one is likely one of coldest with a surface
+temperature of only 240 K, which was caused by a freak excess of iron
+in the nebula that formed this star. The star also has a stable
+magnetosphere but produces very little in other types of EM signals,
+which made it an ideal place for the Star League to place an listening
+outpost. Over the years the listening outpost was expanded with
+mines, refineries, and other underground infrastructure to make it
+mostly self-sufficient which lowered the chances of it being
+discovered by spies. However in 2701 the outpost was mothballed and quickly forgotten.
+
+          Beta Coreun has been chosen to host the Office of the Senior-General, as this Coreun is located within the borders of the former
+Terran Hegemony, given it a relative central location. The Dark Age communication problems combined with the need for maintaining
+secrecy has made the work of the current Senior-General quite difficult, forcing the various Society cells to operate more independently.
+
+          Currently the 1st Society Commandos have been assigned to cover the Republic of the Sphere. The majority of them have spend
+over a decade within the Fortress Walls. The 2nd Society Commandos are spread across the various Clan occupied zones.
+
+Scientific Projects                                                Support
+          The Star League originally used this site as an                    When Spitsbergen was rediscovered, we found a well-
+
+observatory, the relevant equipment had even been kept running     preserved outpost and our people have since further expanded
+which created a proverbial mountain of data that is still being    the various subterranean facilities with additional habitats and
+analyzed for both scientific and military information.             farms, turning them into self-sufficient arcologies.
+
+          Currently most industry in Spitsbergen is busy with the            The local naval repair facility has also since been widely
+development and production of Capital Modules, while the           expanded by incorporating the Society's former Newgrange
+Alexandria-class CoreShip Nalanda is kept in system to test this   YardShips, as these were starting to show severe Drive integrity
+new technology. It is projected that in a few years' time there    issues from their tumultuous service lives.
+should be enough capital modules for a single full load-out.
+
+FORCE STATUS
+Senior-General: Matthew Tracker
+Commander: Scientist-Admiral Dennis Stiles
+
+Force                  "Ice Spikes"         Type                   Exp/Loy  CO                              Size
+Spitsbergen Garrison   "Spectrum Blast"     Front-line             V/R      Pilot-Colonel Albert McKenna    Eureka
+1st Society Commandos  "Charging Rhinos"    MASC                   E/F      Engineer-Colonel Scott Tracker  Eureka
+2nd Society Commandos  "Void Walkers"       MASC                   V/R      Engineer-Colonel Bruce Sato     Eureka
+Beta CoreunElite                            Coreun                 E/F      Analyst-Major Ewan Magnus       Trit
+
+
+                                                                           21
+
+                       Gamma Coreun: Blacksmiths
+
+          Gamma Coreun was designed to be the model for all future
+Coreuns; consisting out of a CoreShip, a Destroyer and a Corvette. This
+group of WarShips is served by a flotilla of JumpShips and DropShips
+that have been selected to fit for its assigned task. As the name of this
+Coreun suggest this task is industrial support, which was highly
+needed during the last decades of the 31st century.
+
+          This focus on industrial support continued on for many years,
+resulting many hidden facilities across the Inner Sphere owning their
+existence to the Gamma Coreun. With their various sections being
+constructed aboard the Pergamum and then smuggled to the target
+world by various JumpShips and DropShips.
+
+          Such construction does come with some risk of being detected, however the various units of this Coreun are highly capable of
+neutralizing unfortunate witnesses, often by preventing them from fleeing and forcing them to take memory altering drugs.
+
+          Currently this work of outpost construction is being continued around the Raven Alliance and the Filtvelt Coalition.
+
+Scientific Projects                                                 Support
+          One long lasting project concerns the development of                Originally the class leader of the Alexandria-class was
+
+new advanced Neural-Helmets, not just performance                   slated to be assigned to this Coreun, however the Pergamum
+improvements but also for adding more features such as              reached completion just before the Alexandria. The assigned
+integrating other equipment into the helmets and disguising the     escorts are the York-class Archimedes and the Fredasa-class
+helmets as civilian helmets. These features have been very popular  Wilhelm Rontgen.
+with various MASC units.
+                                                                              The flotilla of this Coreun tends to consist out of older
+          Another project of Gamma Coreun is Project Twin Noise,    Inner Sphere variants. Two notable exceptions are the higher
+which is starting to show results for low-rate HPG communication    percentage of Model 98 Tugs that are used for mining along with a
+through influencing background signal noise.                        number of Pueblo surveillance DropShips which have been
+                                                                    recovered from various places in the Inner Sphere.
+
+FORCE STATUS
+Commander: Scientist-General Chris Rhyde
+
+Force                  "Heavy Hammers"    Type        Exp/Loy       CO                               Size
+Pergamum Garrison      "Firecrackers"     Front-line  V/F           Hunter-Colonel Lian Steele       Eureka
+3rd Society Commandos  "Snake Smashers"   MASC        V/R           Teacher-Colonel Hondo McLean     Eureka
+Gamma Coreun Elite                        Coreun      E/F           Explorer-Major Robin Clearwater  Trit
+
+
+                                                                   22
+
+                       Delta Coreun: Librarians
+
+          Delta Coreun is mostly known in the wider Society for its
+specialization in data-analysis and code-breaking. This has proven to
+be quite helpful for infiltrating the various Interstellar corporations of
+the Inner Sphere.
+
+          This is especially true for our agents in Clan Sea Fox, where
+our intelligence has given our agents the edge they need for
+strengthening our influence. One example of this is the
+comprehensive infiltration of secular ComStar. Local agents obtained
+a wide range of data, which was cleansed of false data through
+analysis, and the results were forwarded to agents in Clan Sea Fox to
+allow for their efficient takeover of ComStar's assets.
+
+          Notably for the Society this Coreun fields a larger amount of Battle Armor, which have reached more training in surprise attacks
+and boarding of hostile spacecraft. On rare occasions they have even aided various cells with corporate espionage raids.
+
+Scientific Projects                                                      Support
+          The most notable projects of this Coreun concern the                     The CoreShip of Delta Coreun is the class leader
+
+further exploration of Omni-technology. Research into true               Alexandria. The assigned escorts are the York-class Johannes
+modularity of structural base components such as modular                 Gutenberg and the Fredasa-class Samuel Morse.
+engines and cockpits has shown very little progress. Most of their
+current hope is in the concept of DropShip Modularity; specifically                This Coreun also utilizes many Scout-class JumpShips
+they are experimenting for the optimal way to make OmniPods for          which act as couriers for smuggling scientific data. Its flotilla also
+typical 200 ton transport bays. They will also see if it is possible to  deploys many passenger liner DropShips, which has surprisingly
+use such Omnipods for turning civilian DropShips into Q-ships.           become an unexpected source of major profit.
+
+FORCE STATUS
+Commander: Scientist-Admiral Black Crow
+
+Force                  "Bookworms"       Type                            Exp/Loy  CO                               Size
+Alexandria Garrison    "Total Eclipse"   Front-line                      V/F      Laborer-Colonel Ben Jackson      Eureka
+4th Society Commandos  "Silver Strike"   MASC                            V/R      Musician-Colonel Brandon Turner  Eureka
+Delta Coreun Elite                       Coreun                          E/F      Technician-Major Conan LeClair   Trit
+
+
+                                                                              23
+
+                 Epsilon Coreun: Explorers
+
+          The intended setup for a mobile Coreun consists out of three
+WarShips, one Alexandria-class CoreShip along with two escorts;
+these being a York-class Carrier and a Fredasa-class Corvette.
+Epsilon Coreun does not conform to this setup as the construction of
+the escorts for the last three Coreuns was postponed by the blackout,
+as we were forced to redirect resources to other activities.
+Thus until the current crisis has been sufficiently stabilized this Coreun
+will consist out of three Alexandria-class CoreShips, although many
+are already looking forward to splitting off into their own Coreuns
+upon receiving their own escorts.
+
+Scientific Projects                                               Support
+          Originally the Coreuns that would have been formed                The three Alexandria-class CoreShips of this Coreun are
+
+from their vessels would have been tasked with exploring the      named Celsus, Ecol, and Nalanda. Currently these vessels have
+Periphery and seeking out interesting shipwrecks and hidden       been spread across a larger then normal area as they have been
+sites. However both their current assignment and the temporary    assigned to assist activities involving Clan Wolf, while the
+composition of this Coreun has discouraged its scientists from    Alexandria-class CoreShip Nalanda is at Spitsbergen.
+starting any real innovating projects, but they have made due by
+analyzing the data that they can collect to its logical extreme.            The JumpShip flotilla assigned to this Coreun contains
+One result was that they have learned to use the sensors and      most of the SIGINT variant Hunter-class JumpShips currently in
+communication systems of Epsilon's Capital Ships to create a      existence, as these are highly useful for cautious exploration. The
+multi-LY wide Interferometry Arrays.                              other JumpShips are common Inner Sphere ones that are useful
+                                                                  for moving MASC units.
+
+FORCE STATUS
+Commander: Scientist-Admiral Seth Nga
+
+Force                  "Mockva Avenger"   Type                    Exp/Loy  CO                                Size
+Celsus Garrison        "Punjabi Nemesis"  Front-line              E/F      Engineer-Colonel Adam Vandenberg  Eureka
+Ecol Garrison          "Yule Vigilante"   Front-line              V/F      Scientist-Colonel Frank Cooper    Eureka
+Nalanda Garrison       "Rolling Boulder"  Front-line              V/F      Doctor-Colonel Ivan Tchernovkov   Eureka
+5th Society Commandos  "Jackrabbits"      MASC                    V/R      Technician-Colonel Bud Hawks      Eureka
+6th Society Commandos  "Trailblazers"     MASC                    V/R      Doctor-Colonel Lex Sectora        Eureka
+7th Society Commandos                     MASC                    V/R      Architect-Colonel Carl Burns      Eureka
+
+
+                                     24
+
+RULES ANNEX
+
+Roleplaying: Society Life Stages
+
+          These ATOW Life Modules are meant for creating        Affiliation: The Society
+Society characters after the year 3085. RPG characters that
+are aligned with the Society can be divided into two main       Module Cost         100 XP
+groups, those that are born in the Society and those that
+have been recruited, also each of those main groups also        Primary Language    English
+has two relevant sub-groups.                                    Secondary Language  Any
+
+          With colonies and the Mobile Coreuns it should        Fixed XPs           [Attributes] INT (+25 XP); [Traits] Enemy/Clan Warrior Caste (-
+come as no surprise that by the middle of the 32nd century                          50 XP), Equipped (+25 XP); [Skills] Small Arms (+10 XP),
+most people in the Society are those that have grown up in      Society Colony:     Interest/Any (+20 XP), Acting (+10 XP), Protocol/Society (+10
+the Society, learning very early on why and how they            Mobile Coreun:      XP)
+should keep a secret, but also being taught the skills for
+defending themselves. Most of them do not take an active        Flexible XPs                   Sub-Affiliations
+part but just live their lives supporting their communities     Notes               [Attributes] CHA (+10 XP), WIL (+20 XP); [Traits]
+while also being somewhat prepared to defend it. Of those                           Compulsion/Xenophobic (-10 XP); [Skills] Survival/Any (+10
+that do take an active part are range from those individuals                        XP), Martial Arts (+10 XP), Negotiation (+10 XP)
+that live a balanced life between civilian and military                             [Attributes] BOD (-10 XP), DEX (+10 XP), RFL (+10 XP); [Traits]
+activities and those that want to be the absolute best in                           G-Tolerance (+10 XP); [Skills] Technician/Any (+10 XP), Sensor
+their chosen field or profession and are even willing to go                         Operations (+10 XP), Zero-G Operations (+10 XP)
+so far as using mutagenic therapy and cybernetics on
+themselves.                                                                         None
+                                                                                    Characters with this affiliation get a time discount of 25% off
+                                                                                    for combining civilian and military schools/training.
+
+          Individuals that are recruited from outside the       Joining the Society
+Society population are throughly screened for their
+usefulness and their ability to keep a secret. The latter       Module Cost         550 XP
+criteria commonly being met by giving them a crash
+course. They can be divided into agents and recruits.           Stages              Viable option for stages 3 and 4.
+
+          Agents tend to be deeply embedded in other            Prerequisites       Character must not have the Combat Paralysis Trait.
+factions or organizations, and often do not even know the       Time                2 Years
+identify of their benefactors, they just know that it is a      Fixed XPs           [Attributes] INT (+25 XP), EDG (+50 XP); [Traits] Equipped (+25
+mutually beneficial relationship in where the more they are                         XP), Sixth Sense (+20 XP); [Skills] Cryptography (+50 XP),
+willing to work with us the more support they get in return.                        Small Arms (+50 XP), Perception (+50 XP), Acting (+30 XP)
+
+          Recruits are those that go full into the Society and  Agents Only:        [Attributes] CHA (+25 XP); [Traits] Connections (+25 XP), Dark
+are often those that have been held back in life by             Recruits Only:      Secret (-25 XP), Choose one: Equipped, Vehicle or Wealth
+circumstances out of their control, such as feudal politics.                        (+150 XP); [Skills] Security Systems (+25 XP), Negotiation (+50
+They either tend to become fanatics that absolutely believe                         XP)
+in the mission, or they fake their deaths and immigrate to a                        [Attributes] DEX (+50 XP), RFL (+50 XP), WIL (+50 XP); [Traits]
+Society community.                                                                  Fast Learner (+50), In For Life (-100 XP); [Skills] Tactics/Any
+                                                                                    (+50 XP), Technician/Any (+50 XP), Protocol/Society (+50 XP)
+
+                                                                Flexible XPs        None
+                                                                Notes
+
+
+                                     25
+
+RULES ANNEX
+
+New Equipment: Capital Modules
+
+R&D Start Date: 3082                                                     Capital CASE
+Prototype Design and Production: 3145                                              Capital Modules come with integrated Capital CASE,
+Rules Level: Experimental
+Available to: JS, SS, WS                                                 which provides protection from hostile KF fields and internal
+                                                                         explosions. The technology redirect hostile KF-fields away from
+          The development of Capital Modules was motivated by            the hosting WarShip and to the closest Capital Module, this will
+the ambition to further explore Omni-technology as well by the           result in the complete destruction of the chosen module. It also
+need to have a counter to possible future encounters with                prevents internal explosion damage from spreading from a
+Leviathan-Prime Dreadnoughts. This possibility is based upon the         Capital Module to a connected capital vessel, this includes
+fact that the surviving Homeworld Clans have likely recovered            explosions from nuclear weapons.
+enough of the original Leviathan-Prime and its infrastructure to
+reverse engineer it. Although the Society started to develop the         Construction Rules
+technology alongside the Alexandria-class, which was intended as                   Capital Modules are constructed simularly to WarShips
+a specialized host vessel, however the highly revolutionary nature
+of this technology extended the development time of Capital              but with the K-F Drive being replaced with a Module Adapter, of
+Modules beyond even the entire first production run of the               equal weight and cost, which includes the needed technologies
+Alexandria-class.                                                        to make Capital Modules function.
+
+Game Rules                                                                         The biggest difference is that they have a single primary
+          Capital units can use no more than five Docking Collars        armor facing and five secondary armor facings. The primary
+                                                                         facing corresponds with the same facing on which it designed to
+for mounting Capital Modules on each of their six armor facings.         be attached. This facing has the most amount of armor and is the
+The number of docking collars that are required for a specific           only facing that can mount weapons and equipment. This also
+Capital Module will depending upon the tonnage of that module.           means that broadside modules are impossible.
+Therefore a WarShip or Space Station will require 30 available
+docking collars to reach the maximum potential of Capital Module                   Capital Modules have a tonnage range from 100kt up to
+technology. Connecting Capital Modules follow the same rules as          the maximum of 500kt, with increments of 10kt. For every 100kt
+docking of Large Craft (see p.66, SO).                                   (or increment thereof) it needs a dedicated docking collar.
+
+          When a Capital Module is disconnected it exposes its                     Only few types of equipment are prohibited for Capital
+secondary armor faces to possible attack, these secondary facings        Modules; they lack the inherent mass to mount Mass Drivers and
+have less armor protection and are unable to mount any weapons,          their construction is too compact to include any repair facilities or
+making them highly vulnerable to enemy attack. Disconnected              Drop Shuttle bays.
+capital modules can use their auxiliary drives in order to maneuver
+like a WarShip. In rare cases it might even be advantageous to use                 Although a Capital Module can shift its sections to wrap
+them as transportable Space Stations. Escape pods in a Capital           itself around complex shapes or for protecting bay doors, it is a
+Module can choose to either eject into space or to evacuate into         fact that current technology requires each module to be designed
+the WarShip, the latter option is only possible when it is still         for a specific hull-class and armor facing.
+attached to the WarShip.
+
+Damage Resolution
+          Before the start of a game write down which docking
+
+collars are used on each of the Capital Module record sheets, this is
+important for determining which modules are hit. Whenever an
+armor facing with attached Capital Modules is hit roll a 1D6, if the
+result of the roll matches an used docking collar then it will hit that
+Capital Module on its primary facing.
+
+          Any damage left after a Capital Module is destroyed is
+applied to the underlaying armor facing. When an armor facing of
+the capital unit is destroyed, all remaining capital modules
+attached to that facing are forcably disconnected. If the capital unit
+is destroyed, roll 1D6 for each connected module. On result of 1-2,
+the Capital Module survives and can function as an unit in the next
+turn; on a result of 3-6, the Capital Module is destroyed.
+
+
+                                                                                                                                                                  ARMOR DIAGRAM
+
+                                                                                                                                                                          Capital Scale
+
+                                                                                                                          Nose Damage Threshold
+                                                                                                                                (Total Armor)
+                                                                                                                                   30 ( 297 )
+
+                                      CAPITAL MODULE RECORD SHEET
+
+WARSHIP DATA                                                                               Fore-Left Damage                                                         Fore-Right Damage
+                                                                                       Threshold (Total Armor)                                                   Threshold (Total Armor)
+Type: Alexandria NOS Module Prime
+                                                                                                   1 ( 9 )                                                                   1 ( 9 )
+
+Name:                                 Tonnage: 100,000
+
+Thrust:                               Tech Base: Clan
+
+SafeThrust:             2             Rules Level: Custom
+
+Maximum Thrust: 3
+
+Weapons & Equipment Inventory
+
+Capital Scale                             (1-12) (13-24) (25-40) (41-50)
+                                          SRV MRV LRV ERV
+Bay                            Loc Ht
+                                           60 60 60 --
+2 NAC/30 (120 rounds)          NOS 200     60 60 60 --
+                                           60 60 60 --
+2 NAC/30 (120 rounds)          NOS 200     60 60 60 --                                                                        Structural
+                                           11 11 11 11                                                                        Integrity:
+2 NAC/30 (120 rounds)          NOS 200
+                                                                                                                                  90
+2 NAC/30 (120 rounds)          NOS 200
+                                                                                                                          Docking Collars:
+2 NL55                         NOS 170                                                                                             -1
+
+Standard Scale                 Loc               (1-6) (7-12) (13-20) (21-25)                                             Collar No (1-5):
+Qty Type                       NOS        Ht SRV MRV LRV ERV
+5 HAG/40 (300 rounds)          NOS        40 16 (160) 12 (120) 12 (120) --
+5 Laser AMS                               25 2 (15) -- -- --
+
+Cargo:
+Bay 1: ARTS Small Craft (1) (1 Door)
+Bay 2: Cargo (256) (1 Door)
+
+Features: Capital CASE                                                                      Aft-Left Damage                                                          Aft-Right Damage
+                                                                                       Threshold (Total Armor)                                                   Threshold (Total Armor)
+Fuel Points: 10,000
+                                                                                                   1 ( 9 )                                                                   1 ( 9 )
+ BV: 84,790
+                                                                                                  A                       Aft Damage Threshold
+                                                                                                                               (Total Armor)
+                                                                               Advanced F            B                               1 ( 9 )
+
+                                                                               Movement
+
+                                                                               Compass E             C
+
+                                                                                                  D
+
+                                                                                   PILOT DATA                             CRITICAL DAMAGE
+
+                                                                               Gunnery Skill:        Piloting Skill:                            +1 +2 +5 Life Support +2
+
+                                                                                   Hits Taken 1 2 3 4 5 6                 Avionics              24D
+                                                                                                                          CIC                   +1 +2 +5
+                                                                                       Modifier +1 +2 +3 +4 +5 Incp.      Sensors
+                                                                                                                          Thrusters
+                                                                               Crew:           81 Marines:            0
+
+                                                                               Passengers: 0 Elementals: 0
+
+                                                                               Other:          0
+
+                                                                                       Life Boats/Escape Pods: 0/14
+
+VELOCITY RECORD                                                                                                           Left                  +1 +2 +3 D
+
+Turn #                     1          2   3            4   5                   6       7          8     9             10       Right            +1 +2 +3 D
+Thrust                                                                                                                    Engine                -1 -2 -3 -4 -5 D
+Velocity
+Effective Velocity                                                                                                        HEAT DATA
+Altitude
+                           11         12  13           14  15                  16      17      18       19            20  Heat Sinks:           Heat Generation Per Arc:
+Turn #
+Thrust                                                                                                                       520                Nose:                     1035
+Velocity                                                                                                                    (1040)
+Effective Velocity                                                                                                                              Left/Right Fore:          0/0
+Altitude
+                                                                                                                                                Left/Right Broadsides:    0/0
+
+                                                                                                                                                Left/Right Aft:           0/0
+
+                                                                                                                                                Aft:                      0
+
+� 2022 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                                                                      ARMOR DIAGRAM
+
+                                                                                                                                                                              Capital Scale
+
+                                                                                                                              Nose Damage Threshold
+                                                                                                                                    (Total Armor)
+                                                                                                                                          1 ( 9 )
+
+                                       CAPITAL MODULE RECORD SHEET
+
+WARSHIP DATA                                                                                   Fore-Left Damage                                                         Fore-Right Damage
+                                                                                           Threshold (Total Armor)                                                   Threshold (Total Armor)
+Type: Alexandria FLS Module Prime
+                                                                                                     30 ( 297 )                                                                  1 ( 9 )
+
+Name:                                  Tonnage: 100,000
+
+Thrust:                                Tech Base: Clan
+
+SafeThrust:               2            Rules Level: Custom
+
+Maximum Thrust: 3
+
+Weapons & Equipment Inventory
+
+Capital Scale                              (1-12) (13-24) (25-40) (41-50)
+
+Bay                              Loc Ht SRV MRV LRV ERV
+
+4 Heavy NPPC,                    FLS 1035 69 69 69 69
+
+ 1 Medium NPPC                   FLS 100 * * * *                                                                                  Structural
+5 AR10 (12,000 ton cap.)                                                                                                          Integrity:
+
+AR10 Munitions                   Tons Loc Ht SRV MRV LRV                                                                              90
+Killer Whale                      50 20 4 4 4 4
+White Shark                       40 15 3 3 3 3                                                                               Docking Collars:
+Barracuda                         30 10 2 2 2 2                                                                                        -1
+
+Standard Scale                                       (1-6) (7-12) (13-20) (21-25)                                             Collar No (1-5):
+Qty Type                         Loc Ht SRV MRV LRV ERV
+5 HAG/40 (300 rounds)            FLS 40 16 (160) 12 (120) 12 (120) --
+5 Laser AMS                      FLS 25 2 (15) -- -- --
+
+Cargo:
+Bay 1: ARTS Small Craft (7) (7 Doors)
+Bay 2: Battle Armor (7) (1 Door)
+Bay 3: Cargo (2,140) (1 Door)
+
+Features: Capital CASE                                                                          Aft-Left Damage                                                          Aft-Right Damage
+                                                                                           Threshold (Total Armor)                                                   Threshold (Total Armor)
+Fuel Points: 10,000
+                                                                                                       1 ( 9 )                                                                   1 ( 9 )
+ BV: 33,368
+                                                                                                      A                       Aft Damage Threshold
+                                                                                                                                   (Total Armor)
+                                                                                   Advanced F            B                               1 ( 9 )
+
+                                                                                   Movement
+
+                                                                                   Compass E             C
+
+                                                                                                      D
+
+                                                                                       PILOT DATA                             CRITICAL DAMAGE
+
+                                                                                   Gunnery Skill:        Piloting Skill:                            +1 +2 +5 Life Support +2
+
+                                                                                       Hits Taken 1 2 3 4 5 6                 Avionics              24D
+                                                                                                                              CIC                   +1 +2 +5
+                                                                                           Modifier +1 +2 +3 +4 +5 Incp.      Sensors
+                                                                                                                              Thrusters
+                                                                                   Crew:           153 Marines:           0
+
+                                                                                   Passengers: 0 Elementals: 0
+
+                                                                                   Other:          0
+
+                                                                                           Life Boats/Escape Pods: 0/14
+
+VELOCITY RECORD                                                                                                               Left                  +1 +2 +3 D
+
+Turn #                       1         2   3            4   5                      6       7          8     9             10       Right            +1 +2 +3 D
+Thrust                                                                                                                        Engine                -1 -2 -3 -4 -5 D
+Velocity
+Effective Velocity                                                                                                            HEAT DATA
+Altitude
+                             11        12  13           14  15                     16      17      18       19            20  Heat Sinks:           Heat Generation Per Arc:
+Turn #
+Thrust                                                                                                                           600                Nose:                     0
+Velocity                                                                                                                        (1200)
+Effective Velocity                                                                                                                                  Left/Right Fore:          1200/0
+Altitude
+                                                                                                                                                    Left/Right Broadsides:    0/0
+
+                                                                                                                                                    Left/Right Aft:           0/0
+
+                                                                                                                                                    Aft:                      0
+
+� 2022 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                                                                      ARMOR DIAGRAM
+
+                                                                                                                                                                              Capital Scale
+
+                                                                                                                              Nose Damage Threshold
+                                                                                                                                    (Total Armor)
+                                                                                                                                          1 ( 9 )
+
+                                       CAPITAL MODULE RECORD SHEET
+
+WARSHIP DATA                                                                                   Fore-Left Damage                                                         Fore-Right Damage
+                                                                                           Threshold (Total Armor)                                                   Threshold (Total Armor)
+Type: Alexandria FRS Module Prime
+                                                                                                       1 ( 9 )                                                                 30 ( 297 )
+
+Name:                                  Tonnage: 100,000
+
+Thrust:                                Tech Base: Clan
+
+SafeThrust:               2            Rules Level: Custom
+
+Maximum Thrust: 3
+
+Weapons & Equipment Inventory
+
+Capital Scale                              (1-12) (13-24) (25-40) (41-50)
+
+Bay                              Loc Ht SRV MRV LRV ERV
+
+4 Heavy NPPC,                    FRS 1035 69 69 69 69
+
+1 Medium NPPC                                                                                                                     Structural
+                                                                                                                                  Integrity:
+5 AR10 (12,000 ton cap.)         FRS 100 * * * *
+                                                                                                                                      90
+AR10 Munitions                   Tons Loc Ht SRV MRV LRV
+Killer Whale                      50 20 4 4 4 4                                                                               Docking Collars:
+White Shark                       40 15 3 3 3 3                                                                                        -1
+Barracuda                         30 10 2 2 2 2
+                                                                                                                              Collar No (1-5):
+Standard Scale                                       (1-6) (7-12) (13-20) (21-25)
+Qty Type                         Loc Ht SRV MRV LRV ERV
+5 HAG/40 (300 rounds)            FRS 40 16 (160) 12 (120) 12 (120) --
+5 Laser AMS                      FRS 25 2 (15) -- -- --
+
+Cargo:
+Bay 1: ARTS Small Craft (7) (7 Doors)
+Bay 4: Battle Armor (7) (1 Door)
+Bay 5: Cargo (2,140) (1 Door)
+
+Features: Capital CASE                                                                          Aft-Left Damage                                                          Aft-Right Damage
+                                                                                           Threshold (Total Armor)                                                   Threshold (Total Armor)
+Fuel Points: 10,000
+                                                                                                       1 ( 9 )                                                                   1 ( 9 )
+ BV: 33,368
+                                                                                                      A                       Aft Damage Threshold
+                                                                                                                                   (Total Armor)
+                                                                                   Advanced F            B                               1 ( 9 )
+
+                                                                                   Movement
+
+                                                                                   Compass E             C
+
+                                                                                                      D
+
+                                                                                       PILOT DATA                             CRITICAL DAMAGE
+
+                                                                                   Gunnery Skill:        Piloting Skill:                            +1 +2 +5 Life Support +2
+
+                                                                                       Hits Taken 1 2 3 4 5 6                 Avionics              24D
+                                                                                                                              CIC                   +1 +2 +5
+                                                                                           Modifier +1 +2 +3 +4 +5 Incp.      Sensors
+                                                                                                                              Thrusters
+                                                                                   Crew:           153 Marines:           0
+
+                                                                                   Passengers: 0 Elementals: 0
+
+                                                                                   Other:          0
+
+                                                                                           Life Boats/Escape Pods: 0/14
+
+VELOCITY RECORD                                                                                                               Left                  +1 +2 +3 D
+
+Turn #                       1         2   3            4   5                      6       7          8     9             10       Right            +1 +2 +3 D
+Thrust                                                                                                                        Engine                -1 -2 -3 -4 -5 D
+Velocity
+Effective Velocity                                                                                                            HEAT DATA
+Altitude
+                             11        12  13           14  15                     16      17      18       19            20  Heat Sinks:           Heat Generation Per Arc:
+Turn #
+Thrust                                                                                                                           600                Nose:                     0
+Velocity                                                                                                                        (1200)
+Effective Velocity                                                                                                                                  Left/Right Fore:          0/1200
+Altitude
+                                                                                                                                                    Left/Right Broadsides:    0/0
+
+                                                                                                                                                    Left/Right Aft:           0/0
+
+                                                                                                                                                    Aft:                      0
+
+� 2022 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                                                                    ARMOR DIAGRAM
+
+                                                                                                                                                                            Capital Scale
+
+                                                                                                                            Nose Damage Threshold
+                                                                                                                                  (Total Armor)
+                                                                                                                                        1 ( 9 )
+
+                                       CAPITAL MODULE RECORD SHEET
+
+WARSHIP DATA                                                                                 Fore-Left Damage                                                         Fore-Right Damage
+                                                                                         Threshold (Total Armor)                                                   Threshold (Total Armor)
+Type: Alexandria ALS Module Prime
+                                                                                                     1 ( 9 )                                                                   1 ( 9 )
+
+Name:                                  Tonnage: 100,000
+
+Thrust:                                Tech Base: Clan
+
+SafeThrust:             2              Rules Level: Custom
+
+Maximum Thrust: 3
+
+Weapons & Equipment Inventory
+
+Capital Scale                              (1-12) (13-24) (25-40) (41-50)
+
+Bay                            Loc Ht SRV MRV LRV ERV
+
+4 Heavy NPPC,                  ALS 1035 69 69 69 69
+
+1 Medium NPPC                                                                                                                   Structural
+                                                                                                                                Integrity:
+4 Heavy NPPC,                  ALS 1035 69 69 69 69
+                                                                                                                                    90
+1 Medium NPPC
+                                                                                                                            Docking Collars:
+Standard Scale                                     (1-6) (7-12) (13-20) (21-25)                                                      -1
+Qty Type                       Loc Ht SRV MRV LRV ERV
+5 HAG/40 (300 rounds)          ALS 40 16 (160) 12 (120) 12 (120) --                                                         Collar No (1-5):
+5 Laser AMS                    ALS 25 2 (15) -- -- --
+
+Cargo:
+Bay 1: ARTS Small Craft (7) (7 Doors)
+Bay 2: Cargo (1,190) (1 Door)
+
+Features: Capital CASE                                                                        Aft-Left Damage                                                          Aft-Right Damage
+                                                                                         Threshold (Total Armor)                                                   Threshold (Total Armor)
+Fuel Points: 10,000
+                                                                                                   30 ( 297 )                                                                  1 ( 9 )
+ BV: 39,357
+                                                                                                    A                       Aft Damage Threshold
+                                                                                                                                 (Total Armor)
+                                                                                 Advanced F            B                               1 ( 9 )
+
+                                                                                 Movement
+
+                                                                                 Compass E             C
+
+                                                                                                    D
+
+                                                                                     PILOT DATA                             CRITICAL DAMAGE
+
+                                                                                 Gunnery Skill:        Piloting Skill:                            +1 +2 +5 Life Support +2
+
+                                                                                     Hits Taken 1 2 3 4 5 6                 Avionics              24D
+                                                                                                                            CIC                   +1 +2 +5
+                                                                                         Modifier +1 +2 +3 +4 +5 Incp.      Sensors
+                                                                                                                            Thrusters
+                                                                                 Crew:           111 Marines:           0
+
+                                                                                 Passengers: 0 Elementals: 0
+
+                                                                                 Other:          0
+
+                                                                                         Life Boats/Escape Pods: 0/14
+
+VELOCITY RECORD                                                                                                             Left                  +1 +2 +3 D
+
+Turn #                     1           2   3            4   5                    6       7          8     9             10       Right            +1 +2 +3 D
+Thrust                                                                                                                      Engine                -1 -2 -3 -4 -5 D
+Velocity
+Effective Velocity                                                                                                          HEAT DATA
+Altitude
+                           11          12  13           14  15                   16      17      18       19            20  Heat Sinks:           Heat Generation Per Arc:
+Turn #
+Thrust                                                                                                                         1070               Nose:                     0
+Velocity                                                                                                                      (2140)
+Effective Velocity                                                                                                                                Left/Right Fore:          0/0
+Altitude
+                                                                                                                                                  Left/Right Broadsides:    0/0
+
+                                                                                                                                                  Left/Right Aft:           2135/0
+
+                                                                                                                                                  Aft:                      0
+
+� 2022 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                                                                   ARMOR DIAGRAM
+
+                                                                                                                                                                           Capital Scale
+
+                                                                                                                           Nose Damage Threshold
+                                                                                                                                 (Total Armor)
+                                                                                                                                       1 ( 9 )
+
+                                       CAPITAL MODULE RECORD SHEET
+
+WARSHIP DATA                                                                                Fore-Left Damage                                                         Fore-Right Damage
+                                                                                        Threshold (Total Armor)                                                   Threshold (Total Armor)
+Type: Alexandria ARS Module Prime
+                                                                                                    1 ( 9 )                                                                   1 ( 9 )
+
+Name:                                  Tonnage: 100,000
+
+Thrust:                                Tech Base: Clan
+
+SafeThrust:             2              Rules Level: Custom
+
+Maximum Thrust: 3
+
+Weapons & Equipment Inventory
+
+Capital Scale                              (1-12) (13-24) (25-40) (41-50)
+
+Bay                            Loc Ht SRV MRV LRV ERV
+
+4 Heavy NPPC,                  ARS 1035 69 69 69 69
+
+1 Medium NPPC                                                                                                                  Structural
+                                                                                                                               Integrity:
+4 Heavy NPPC,                  ARS 1035 69 69 69 69
+                                                                                                                                   90
+1 Medium NPPC
+                                                                                                                           Docking Collars:
+Standard Scale                 Loc                (1-6) (7-12) (13-20) (21-25)                                                      -1
+Qty Type                       ARS         Ht SRV MRV LRV ERV
+5 HAG/40 (300 rounds)          ARS         40 16 (160) 12 (120) 12 (120) --                                                Collar No (1-5):
+5 Laser AMS                                25 2 (15) -- -- --
+
+Cargo:
+Bay 1: ARTS Small Craft (7) (7 Doors)
+Bay 2: Cargo (1,190) (1 Door)
+
+Features: Capital CASE                                                                       Aft-Left Damage                                                          Aft-Right Damage
+                                                                                        Threshold (Total Armor)                                                   Threshold (Total Armor)
+Fuel Points: 10,000
+                                                                                                    1 ( 9 )                                                                 30 ( 297 )
+ BV: 39,357
+                                                                                                   A                       Aft Damage Threshold
+                                                                                                                                (Total Armor)
+                                                                                Advanced F            B                               1 ( 9 )
+
+                                                                                Movement
+
+                                                                                Compass E             C
+
+                                                                                                   D
+
+                                                                                    PILOT DATA                             CRITICAL DAMAGE
+
+                                                                                Gunnery Skill:        Piloting Skill:                            +1 +2 +5 Life Support +2
+
+                                                                                    Hits Taken 1 2 3 4 5 6                 Avionics              24D
+                                                                                                                           CIC                   +1 +2 +5
+                                                                                        Modifier +1 +2 +3 +4 +5 Incp.      Sensors
+                                                                                                                           Thrusters
+                                                                                Crew:           111 Marines:           0
+
+                                                                                Passengers: 0 Elementals: 0
+
+                                                                                Other:          0
+
+                                                                                        Life Boats/Escape Pods: 0/14
+
+VELOCITY RECORD                                                                                                            Left                  +1 +2 +3 D
+
+Turn #                     1           2   3            4   5                   6       7          8     9             10       Right            +1 +2 +3 D
+Thrust                                                                                                                     Engine                -1 -2 -3 -4 -5 D
+Velocity
+Effective Velocity                                                                                                         HEAT DATA
+Altitude
+                           11          12  13           14  15                  16      17      18       19            20  Heat Sinks:           Heat Generation Per Arc:
+Turn #
+Thrust                                                                                                                        1070               Nose:                     0
+Velocity                                                                                                                     (2140)
+Effective Velocity                                                                                                                               Left/Right Fore:          0/0
+Altitude
+                                                                                                                                                 Left/Right Broadsides:    0/0
+
+                                                                                                                                                 Left/Right Aft:           0/2135
+
+                                                                                                                                                 Aft:                      0
+
+� 2022 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                                                                      ARMOR DIAGRAM
+
+                                                                                                                                                                              Capital Scale
+
+                                                                                                                              Nose Damage Threshold
+                                                                                                                                    (Total Armor)
+                                                                                                                                          1 ( 9 )
+
+                                      CAPITAL MODULE RECORD SHEET
+
+WARSHIP DATA                                                                                   Fore-Left Damage                                                         Fore-Right Damage
+                                                                                           Threshold (Total Armor)                                                   Threshold (Total Armor)
+Type: Alexandria AFT Module Prime
+                                                                                                       1 ( 9 )                                                                   1 ( 9 )
+
+Name:                                 Tonnage: 100,000
+
+Thrust:                               Tech Base: Clan
+
+SafeThrust:               2           Rules Level: Custom
+
+Maximum Thrust: 3
+
+Weapons & Equipment Inventory
+
+Capital Scale                             (1-12) (13-24) (25-40) (41-50)
+                                          SRV MRV LRV ERV
+Bay                              Loc Ht
+                                           27 27 27 27
+5 NL55                           AFT 425    ****
+
+5 AR10 (12,000 ton cap.)         AFT 100                                                                                          Structural
+                                                                                                                                  Integrity:
+AR10 Munitions                   Tons Loc Ht SRV MRV LRV
+Killer Whale                      50 20 4 4 4 4                                                                                       90
+White Shark                       40 15 3 3 3 3
+Barracuda                         30 10 2 2 2 2                                                                               Docking Collars:
+                                                                                                                                       -1
+Standard Scale                                       (1-6) (7-12) (13-20) (21-25)
+Qty Type                         Loc Ht SRV MRV LRV ERV                                                                       Collar No (1-5):
+5 HAG/40 (300 rounds)            AFT 40 16 (160) 12 (120) 12 (120) --
+5 Laser AMS                      AFT 25 2 (15) -- -- --
+
+Cargo:
+Bay 1: ARTS Small Craft (3) (1 Door)
+Bay 2: ARTS Fighter (27) (7 Doors)
+Bay 3: Cargo (6,747.5) (1 Door)
+
+Features: Capital CASE                                                                          Aft-Left Damage                                                          Aft-Right Damage
+                                                                                           Threshold (Total Armor)                                                   Threshold (Total Armor)
+Fuel Points: 10,000
+                                                                                                       1 ( 9 )                                                                   1 ( 9 )
+ BV: 25,315
+                                                                                                      A                       Aft Damage Threshold
+                                                                                                                                   (Total Armor)
+                                                                                   Advanced F            B                            30 ( 297 )
+
+                                                                                   Movement
+
+                                                                                   Compass E             C
+
+                                                                                                      D
+
+                                                                                       PILOT DATA                             CRITICAL DAMAGE
+
+                                                                                   Gunnery Skill:        Piloting Skill:                            +1 +2 +5 Life Support +2
+
+                                                                                       Hits Taken 1 2 3 4 5 6                 Avionics              24D
+                                                                                                                              CIC                   +1 +2 +5
+                                                                                           Modifier +1 +2 +3 +4 +5 Incp.      Sensors
+                                                                                                                              Thrusters
+                                                                                   Crew:           91 Marines:            0
+
+                                                                                   Passengers: 0 Elementals: 0
+
+                                                                                   Other:          0
+
+                                                                                           Life Boats/Escape Pods: 0/14
+
+VELOCITY RECORD                                                                                                               Left                  +1 +2 +3 D
+
+Turn #                       1        2   3            4   5                       6       7          8     9             10       Right            +1 +2 +3 D
+Thrust                                                                                                                        Engine                -1 -2 -3 -4 -5 D
+Velocity
+Effective Velocity                                                                                                            HEAT DATA
+Altitude
+                             11       12  13           14  15                      16      17      18       19            20  Heat Sinks:           Heat Generation Per Arc:
+Turn #
+Thrust                                                                                                                           300                Nose:                     0
+Velocity                                                                                                                        (600)
+Effective Velocity                                                                                                                                  Left/Right Fore:          0/0
+Altitude
+                                                                                                                                                    Left/Right Broadsides:    0/0
+
+                                                                                                                                                    Left/Right Aft:           0/0
+
+                                                                                                                                                    Aft:                      590
+
+� 2022 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.

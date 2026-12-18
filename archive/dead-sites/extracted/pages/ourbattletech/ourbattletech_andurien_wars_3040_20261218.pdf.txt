@@ -1,0 +1,7 @@
+SOURCE: https://www.ourbattletech.com/wp-content/uploads/2023/04/Andurien_Wars_3040.pdf
+LIVE FETCH: 20261218000701 UTC
+FILE: pages/ourbattletech/ourbattletech_andurien_wars_3040_20261218.pdf
+TITLE: Andurien Wars 3040
+
+PDF text extraction failed (pdftotext exit 1): Syntax Error: Couldn't read xref table
+The archived PDF is damaged or has an invalid cross-reference table.

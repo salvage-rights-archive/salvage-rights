@@ -1,0 +1,398 @@
+SOURCE: https://drive.google.com/file/d/13tB24BTetQcV7XDGzcVLdnqJh8pGTXDK/view
+LIVE FETCH: 20261218000607 UTC
+FILE: pages/battletechfanon/battletechfanon_tro_3062_orion_aerospace_book1_20261218.pdf
+TITLE: Technical Readout: 3062 Orion Aerospace LTD (Book 1)
+
+Orion Aerospace LTD
+
+Technical Readout 3062
+
+                    By Major Johannes Mohr
+                      Publication Year 3062
+
+                         Avalon Press Inc.
+
+
+                                                                      Forward
+
+       When I founded this company in May 3047, it was my intention to not merely re-hash and refit
+old designs, but to create new ones. Using a combination of recovered Star League technology and
+revived 21st century Terran technology, our designs incorporate features not found in the products
+of any other company.
+
+       This innovative concept has resulted in vessels with unprecedented capabilities, at costs
+comparable to the re-hashed designs of other companies. It was my intention to give the Federated
+Commonwealth and it's allies a technological edge over their foes, real and potential. I like to think
+that I, and the thousands of others that work here, have accomplished that goal.
+
+       Within these pages you will find the history and policies of Orion Aerospace LTD, and a
+technical readout of each of our products. This file can serve as a catalogue from which to order our
+aerospace fighters, dropships and jumpships. Our rapid growth over the last fifteen years is thanks
+to a group of investors that has the vision and foresight to fund such an endeavor.
+
+                                                                                                             Major Johannes Mohr
+                                                                                                             ( AFFC Reserve )
+
+
+                     Company Profile : Orion Aerospace LTD                 Second Badger Aerospace Fighter Line
+                                                                           Second Falcon Aerospace Fighter Line
+Company name: Orion Aerospace Limited                                      Second Valkyrie Dropship Line
+Subsidiary? Yes                                                            Large Scale Carbonax � Armor Plant
+                                                                  Phase Four Construction ( 3062-3067 ) [ Planned ]
+                  Parent company: Mohr Machine Works, New Avalon           Second Orbital Shipyard Facility (150,000 T )
+Interstellar Corporation? No                                               Second Thor Dropship Line
+Publicly Traded? Yes ( OAL )                                      Patents Held
+Founded: 3047 Founder: Major Johannes Mohr ( AFFC Reserve )                Carbonax � Structural Material
+CEO: Major Johannes Mohr Majority Owner ( 55 % )                           Carbonax � Armor
+Credentials: Six Year Veteran AFFC ( 3047-3053 )                           Lite-Core � K-F Drives
+                                                                           DuoTrak � Fire Control Systems
+                    Doctorate Degree, Aerospace Engineering
+                           NAIS Class of 3047
+
+Plant Location: New Avalon
+Products ( 3062 ) Thor, Valkyrie Aerodyne Dropships
+
+                            Badger, Falcon Aerospace Fighters
+                            Mercury, Neptune Jumpships
+History
+Phase One Construction ( 3047-3052 )
+         240 XL Fusion Engine Line
+         ER Large/Medium Laser Line
+         ER PPC Line
+         Carbonax � Structural Material Plant
+         Badger Aerospace Fighter Line
+Phase Two Construction ( 3052-3057 )
+         300 XL Fusion Engine Line
+         Carbonax � Armor Plant
+         Falcon Aerospace Fighter Line
+         Thor Dropship Line
+         Valkyrie Dropship Line
+         Orbital Shipyard Facility ( 150,000 Ton Capacity
+         Orbital Germanium Mill / Extruder
+Phase Three Construction ( 3057-3062 )
+         Mercury-M Jumpship Prototype ( 3057 )
+         Mercury-C Jumpship Prototype ( 3058 )
+         Neptune-C Jumpship Prototype ( 3060 )
+
+
+Company Policies
+
+         Two percent of the profits are channeled into employee profit sharing. Paid vacations and major medical are
+also the norm. Higher education funding for employees is also available.
+
+         No schematics, blueprints or design data is stored on-site. All that is stored in a remote facility known only to
+two people- the CEO and the parent company CEO. Only the CNC machine code for the machines and robots is on-
+site. With the turn of a key, it can all be erased in a matter of minutes, rendering the entire facility inert.
+
+         Given the deteriorating relations with the Lyran alliance, all sales of military hardware to that nation have been
+terminated as of July 3057. A large, carefully screened security force patrols the facility 24/7. All employees are
+screened and vetted through AFFC MI-6. After July 3057, no personnel from the Lyran Alliance are being hired. Those
+from the Lyran Commonwealth must undergo a deeper screening.
+
+         Only nations with no aggressive tendencies toward the Federated Commonwealth may purchase military
+hardware from Orion Aerospace. None of the clans may purchase any hardware whatsoever.
+
+         A large research and development division works on designs for new hardware. Any developments are
+thoroughly tested before entering production. All research data is stored off-site, as noted above.
+
+         Raw materials are only purchased from legitimate sources. This includes germanium ore ( K-F drive coils ),
+coal ( Carbonax � ), metals and electronics components. There are no dealings with such nations as the Marion
+Hegemony and Tortuga Dominion. Periphery nations such as the Outworlds Alliance, Taurian Concordat, and
+Magistracy of Canopus are legitimate sources and customers.
+
+         It is the policy of Orion Aerospace to provide equal employment opportunity to both men and women of any
+race or faith. For security reasons, only people from the Federated Commonwealth, Outworlds Alliance, Taurian
+Concordat, Magistracy of Canopus and Free Rasalhage Republic are considered after July 3057. People with
+disabilities are welcome, provided they can perform the duties of the position applied for.
+
+
+AF-14 Badger                                                      TYPE: Aerospace Fighter
+                                                                  CLASS: Medium
+         The first aerospace fighter from Orion Aerospace, the    MASS: 60 Tons
+Badger was designed to directly replace the F-90 Stingray.        TECH: Inner Sphere Advanced
+With a XL engine, double heat sinks and ER Large Lasers,          INTRO: 3052
+the Badger adds a two ton ordinance bay that can carry 16         USE: Multi-role
+250 lb bombs, even through reentry, with no loss of speed.        ENGINE: Orion 240 XL
+                                                                  SAFE THRUST: 6
+         Clad with 10 tons of ferro-aluminum armor, the           MAX THRUST: 9
+Badger is well protected. Armed with four ER Large Lasers,        SI: 6
+it actually packs a little more firepower than the Stingray.      FUEL: 5 Tons ( 400 )
+It also has two decoy launchers that dispense flares              HEAT SINKS: 23 (46)
+mimicking it's heat signature or aluminum foil chaff packs        ARMOR: Ferro-Aluminum ( 202 AP )
+that confound radar.
+                                                                           75/45/45/37
+         With thrust vectoring and forward canards, the           WEAPONS
+Badger is more maneuverable in atmosphere or space. The
+16 250 lb bombs make the Badger well suited for close air                  2 X Er Large Lasers (NOS) 16/16/16
+support roles. Four under-wing hardpoints can carry laser                  1 X ER Large Laser (LW) 8/8/8
+TAG pods or ECM pods, as well as extra fuel tanks.                         1 X ER Large Laser (RW) 8/8/8
+                                                                           2 X Decoy Launchers (AFT)
+         Folding wings allow for transport in the cargo bay of a  HARDPOINTS: 4 (2 ea LW/RW)
+dropship. The prototype Badger first flew in August 3052 at       ORDINANCE BAY: 2 Tons
+th NAIS proving grounds. The Federated Commonwealth                        16 250 lb Bombs
+and Outworlds Alliance have both placed large orders. The                  8 500 lb Bombs
+Taurian Concordat and Magistracy of Canopus have                           8 Arrow IV Missiles
+expressed interest as well.                                       CREW: 1
+                                                                           Terrain Following Radar
+                                                                           TargeTrak II FCS
+
+                                                                  COST: 8,500,000
+
+
+
+
+AF-16 Falcon                                                       TYPE: Aerospace Fighter
+                                                                   CLASS: Medium
+         Designed to improve on the F-90 Stingray, the Falcon      MASS: 60 Tons
+is faster and more maneuverable. It also has a two ton             TECH: Inner Sphere Advanced
+internal ordinance bay that can carry 16 250 lb bombs, even        INTRO: 3054
+through reentry, with no loss of speed.                            USE: Multi-Role
+                                                                   ENGINE: Orion 300 XL
+         Two decoy launchers dispense flares mimicking the         SAFE THRUST: 7
+Falcon's heat signature or aluminum foil chaff packs that          MAX THRUST: 11
+confound radar. The large canopy gives the pilot                   SI: 7
+unparalleled visibility and situational awareness.                 FUEL: 5 Tons (400)
+                                                                   HEAT SINKS: 22 (44)
+         The weapon loadout is virtually the same as the Sting-    ARMOR: Carbonax � (277 AP)
+ray, but adds an ER Medium Laser aft. The first vessel from
+Orion Aerospace to utilize the new Carbonax � armor, the                    90/65/65/57
+Falcon is better protected and nearly invisible to radar.          WEAPONS
+
+         The prototype first flew in March 3054. The pilot put on           1 X ER PPC (NOS) 10/10/10
+an impressive display of aerobatics, laughing as he did so.                 1 X ER Large Laser (LW) 8/8/8
+Four under-wing hardpoints can carry a Laser TAG pod, an                    1 X ER Large Laser (RW) 8/8/8
+ECM pod, or extra fuel tanks.                                               1 X ER Medium Laser (AFT) 5/5
+                                                                            2 X Decoy Launchers (AFT)
+                                                                   HARDPOINTS: 4 (2 ea LW/RW)
+                                                                   ORDINANCE BAY: 2 Tons
+                                                                            16 250 lb bombs
+                                                                            8 500 lb bombs
+                                                                            8 Arrow IV Missiles
+                                                                   Terrain Following Radar
+                                                                   TargeTrak II FCS
+                                                                   CREW: 1
+
+                                                                   COST: 10,000,000
+
+
+
+
+Thor                                               TYPE: Military Aerodyne          CARGO: 118 Tons
+                                                                                    BAY DATA
+         The first dropship design from Orion      USE: Raider
+Aerospace, the Thor was designed to improve                                                  Bay 1: Fighters (2) 2 Doors
+upon and replace the venerable Leopard. At         TECH: Inner Sphere Advanced               BAY 2: Mechs (4) 4 Doors
+2,500 tons, it is 700 tons heavier, but makes                                                Bay 3: Bombs (80) Cargo
+good use of the added mass. Equipped with          INTRO: 3053                      WEAPONS / AMMUNITION
+VTOL, the Thor needs no airstrip to operate                                                  5 Gauss Rifles
+from. Carrying the same basic payload, it          MASS: 2,500 Tons                          5 ER PPCs
+adds a 20 ton internal bomb bay and 118 tons                                                 8 AMS
+of cargo space.                                    DIMENSIONS: Length 75 m                   40 T Gauss Ammo (320)
+                                                                                             20 T AMS Ammo
+         The mech and fighter bays are                          Wingspan 55 m                20 T Bombs (80 500 lb)
+oversized, equipped with a pair of gantries                                         ESCAPE PODS: 3
+and an overhead tracked crane. A large                          Height 25 m         CREW: 19
+central passageway that extends from the aft                                        COST: 85,000,000
+cargo bay to the forward fighter bays, also        FUEL: 150 Tons (81.5 BD @ 1 Gee
+with an overhead tracked crane, can move                                            NOTES
+even large components, enabling even major         T/BD: 1.84                                Crew complement includes 2
+repairs.
+                                                   SAFE THRUST: 4                   fighter pilots, 4 Mechwarriors, 6
+         With a Carbonax � structure, a SI of                                       extra technicians.
+13, the Thor mounts 59 tons of ferro-              MAX THRUST: 6
+aluminum armor-far better protection than
+the Leopard. With superior aerodynamics and        HEAT SINKS: 44 (88)
+forward canards, it's also more maneuverable.
+                                                   SI: 13
+         Though the cabins are on the small side,
+they are single occupancy. With a vastly           ARMOR: Ferro-Aluminum (117 AP)
+improved life support system, and the VTOL
+acting as a transit drive, the Thor has a more     Fore 35
+comfortable ride by far.
+                                                   Sides 30
+
+                                                   Aft 22
+
+                                                   WEAPONS
+
+                                                   ARC TYPE HT S M L
+
+                                                   Nos Gauss 1 2 2 2
+
+                                                   Nos PPC 15 1 1 1
+
+                                                   Nos AMS 2 1          -    -
+
+                                                   Tur Gauss 1 2 2 2
+
+                                                   Tur PPC 15 1 1 1
+
+                                                   LW Gauss 1 2 2 2
+
+                                                   LW PPC 15 1 1 1
+
+                                                   LW AMS 2 1           -    -
+
+                                                   RW Gauss 1 2 2 2
+
+                                                   RW PPC 15 1 1 1
+
+                                                   RW AMS 2 1           -    -
+
+                                                   AFT Gauss 1 2 2 2
+
+                                                   AFT PPC 15 1 1 1
+
+                                                   AFT AMS 2 1          -    -
+
+
+
+
+Valkyrie                                      TYPE: Military Aerodyne            CARGO: 78 Tons
+                                              USE: Assault Ship                           Bay 1: Cargo
+                                                                                          Bay 2: N/A
+                                              TECH: Inner Sphere Advanced                 Bay 3: Bombs (80 500 lb)
+
+       The second dropship design from Orion INTRO: 3054                         WEAPONS/AMMO
+                                                                                          5 Gauss Rifles
+Aerospace, the Valkyrie was designed to       MASS: 1,900 Tons                            5 ER PPCs
+                                                                                          8 AMS
+improve upon the Avenger assault ship. At DIMENSIONS: Length 55 m                         40 T Gauss Ammo (320)
+                                                                                          20 T AMS Ammo (240)
+1,900 tons, it is 500 tons heavier, but puts               Wingspan 45 m                  20 T Bombs (80 500 lb)
+
+the extra mass to work. Equipped with VTOL,                Height 20 m           ESCAPE PODS: 2
+                                                                                 CREW: 9
+it needs no airstrip to operate from. It also FUEL: 150 T (81.5 BD @ 1 Gee)
+                                                                                 COST: 130,000,000
+adds a 20 ton internal bomb bay and a         T/BD: 1.84
+                                                                                 NOTES
+tug/tow adapter. Utilizing the Carbonax �     SAFE THRUST: 7                              Equipped with a tug/tow
+
+structural material, the Valkyrie has a SI 15. MAX THRUST: 11                    adaptor, the Valkyrie can
+                                                                                 perform salvage and recovery
+                                              SI: 15                             operations. With it's 80 500 lb
+                                                                                 bombs, it can wreak havoc on
+       While the cabins are on the small side, HEAT SINKS: 85 (170)              the battlefield.
+
+they are single occupancy. With the VTOL      ARMOR: Ferro-Aluminum (137 AP)
+
+acting as a transit drive, "down" is always   Fore 45
+
+toward the deck, making for a comfortable     Sides 30
+
+ride.                                         Aft 32
+
+                                              WEAPONS
+
+       The Valkyrie mounts 68 tons of ferro- ARC TYPE          HT S M L
+
+aluminum armor, giving it superior protection. Nos Gauss       1 2 2 2
+
+By utilizing the forward VTOL lifters, the    Nos PPC          15 1 1 1
+
+Valkyrie can turn inside the Avenger, making Nos AMS           2     1  -     -
+
+it almost impossible to shake. The weapon     Tur Gauss        1 2 2 2
+
+loadout is almost as heavy as the Avenger, Tur PPC             15 1 1 1
+
+but with superior protection and              LW Gauss         1 2 2 2
+
+maneuverability it has enough.                LW PPC           15 1 1 1
+
+                                              LW AMS           2     1  -     -
+
+       The prototype Valkyrie first flew in June RW Gauss      1 2 2 2
+
+3054. The AFFC has already ordered ten. The RW PPC             15 1 1 1
+
+Taurian Concordat and Magistracy of Canopus RW AMS             2     1  -     -
+
+have both expressed interest. The prototype Aft Gauss          1 2 2 2
+
+Mercury jumpship is carrying two to act as    Aft PPC          15 1 1 1
+
+demonstrators.                                Aft AMS          2     1  -     -
+
+
+
+
+Mercury                                                     A simplified four lobe jumpsail    WEAPONS M (ea of 6 arcs)
+                                                   array with retractable booms reduces                 2 X Gauss Rifle 3/3/3
+         The first Jumpship design from Orion      the chances for damage to the sail                    2 X ER PPC 2/2/2
+Aerospace, the Mercury was designed to             during deployment or furling.                         2 X AMS 1/0/0
+replace the Merchant. At 120,000 tons, the
+same mass as the Merchant, it succeeds quite       TECH: Inner Sphere Advanced                 CREW (M) 16 ( C ) 13
+well. A Carbonax � structure and a SI of 2 let     INTRO: 3057                                 PASSENGERS (Both) 20
+the ship carry 133 tons of armor-far more than     MASS: 120,000 Tons                          LIFEBOATS (Both) 6
+any other jumpship. A Lite-Core � K-F drive        LENGTH: 320 m                               BAY DATA (M)
+leaves room for 11,857 tons of cargo (10,632       SAIL DIAMETER: 940 m
+tons M variant).                                   FUEL: 300 Tons                                       Bay 1: 6 FTR 2 SC
+                                                                                                        Bay 2: PASS (20)
+         An 80 meter diameter, four lobed grav              152 BD/20 Jumps/600 LY                      Bay 3: Cargo 10,632 T
+deck has luxurious accommodations for the          T/BD: 1.975 (SK)                            BAY DATA ( C )
+crew and 20 first class passengers. Carrying       THRUST: 0.1 G/0.2 TP                                 Bay 1: 2 SC
+300 tons of fuel, the Mercury can travel an        SAIL INTEGRITY: 3                                    Bay 2: PASS (20)
+average of 600 light-years before refueling. The   K-F DRIVE INTEGRITY: 3                               Bay 3: Cargo 11,857 T
+C variant mounts crystal-steel armor, the M        SI: 2                                       COST (M) 410,000,000
+variant ferro-aluminum armor. The C variant        HEAT SINKS: 98 ( C )                        COST ( C ) 400,000,000
+carries two small craft, the M variant six
+fighters and two small craft.                                           98 (196 M)
+                                                   GRAV DECK: 1 (80 m)
+         The C variant is armed with six ER Large  DOCKING COLLARS: 2
+Lasers. The M variant mounts 12 Gauss Rifles       ARMOR: C Crystal-Steel (106 AP)
+and 12 ER PPCs. Both have 12 Anti-Missile
+Systems.                                                             Fore 20
+                                                                     Fore Sides 17
+         The prototype Mercury-M slipped                             Aft Sides 17
+moorings in October 3056 and completed space                         Aft 18
+trials in March 3057. The prototype C variant      ARMOR: M Ferro-Aluminum (128 AP)
+slipped moorings in September 3057,                                  Fore 30
+completing space trials in March 3058. The                           Fore Sides 20
+prototype M is on tour in the Inner Sphere and                       Aft Sides 20
+Periphery, demonstrating Orion Aerospace's                           Aft 18
+products. The C was purchased by the AFFC          WEAPONS: C (Each of 6 arcs)
+Logistical Command.                                                  1 X ER Large Laser 8/8/8
+                                                                     2 X AMS 1/0/0
+
+
+
+
+Neptune                                                The prototype Neptune-C slipped    BAY DATA
+                                              moorings in March 3060, and completed                Bay 1: Sm Craft (2)
+         The second jumpship design from      space trials by August 3060. It was                  Bay 2: Passengers (20)
+Orion Aerospace, the Neptune was              purchased by a medium sized merchant                 Bay 3: Cargo 14,562 Tons
+designed to replace both the Invader and      cartel. A second orbital shipyard is under
+Tramp. At 150,000 tons, it succeeds           construction, and should be operational     COST: 500,000,000
+remarkably well. Carrying three dropships     by 3063. It will be devoted to Neptune
+and incredible cargo capacity, the Neptune    class ships, while the original yard will   NOTES
+is destined to be a very popular ship.        build Mercury class ships.                           Once the second shipyard
+
+         A Carbonax � structure, a SI of 2,   TECH: Inner Sphere Advanced                 becomes operational, there are
+lets the ship carry an unprecedented 167      INTRO: 3060                                 plans to build a military version
+tons of armor. A Lite-Core � K-F drive        MASS: 150,000 Tons                          as well.
+leaves room for an amazing cargo capacity     LENGTH: 500 m
+of 14,562 tons. Like the Mercury, the         SAIL DIAMETER: 1,010 m               Years
+Neptune carries enough fuel to travel an      FUEL: 300 Tons
+average of 600 light years before refueling.
+                                                       152 BD/20 Jumps/ 600 Light
+         The standard 80 meter grav deck has  T/BD: 1.975 (SK)
+spacious quarters for the crew and 20 first-  SK THRUST: 0.1 G/0.2 TP
+class passengers, as well as an array of      SAIL INTEGRITY: 4
+recreational features. The three docking      K_F DRIVE INTEGRITY: 4
+collars are arranged in a triangular array    SI: 2
+amidships.                                    HEAT SINKS: 105
+                                              ARMOR: Crystal-Steel (134 AP)
+         The same simplified four lobe sail
+array reduces the chance for damage to                 Fore 25
+the sail during deployment and furling. A              Fore Sides 22
+large hydroponics deck provides fresh food             Aft Sides 22
+and oxygen for the crew and passengers. A              Aft 21
+recycling deck reclaims waste water as well   WEAPONS (Ea of 6 arcs)
+as solid waste. Like the Mercury, the                  1 X ER PPC 1/1/1
+Neptune is designed for prolonged                      2 X AMS 1/0/0
+voyages.                                      GRAV DECK: 1 (80 m)
+                                              DOCKING COLLARS: 3
+                                              LIFEBOATS: 6
+                                              CREW: 18
