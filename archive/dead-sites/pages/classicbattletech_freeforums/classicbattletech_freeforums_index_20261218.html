@@ -1,0 +1,777 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="en-gb" xml:lang="en-gb">
+<head>
+
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<meta http-equiv="content-language" content="en-gb" />
+<meta http-equiv="content-style-type" content="text/css" />
+<meta http-equiv="imagetoolbar" content="no" />
+<meta name="resource-type" content="document" />
+<meta name="distribution" content="global" />
+<meta name="copyright" content="2002-2006 phpBB Group" />
+<meta name="keywords" content="Battletech, Classicbattletech" />
+<meta name="description" content="Foro provisional de ClassicBattletech.es" />
+<meta name="author" content="Darkawa" />
+
+<link rel="stylesheet" type="text/css" href="/styles/prosilver/theme/karma.css" />
+
+
+
+<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+<title>ClassicBattletech.es &bull; Index page</title>
+<!-- // MOD : MSSTI RSS Feeds (V1.0.4) - Start--><!-- // MOD : MSSTI RSS Feeds (V1.0.4) - End -->
+<LINK REL="icon" HREF="/styles/skymiles_red/theme/images/icon.png" TYPE="image/ico">
+<link rel="stylesheet" href="/styles/skymiles_red/theme/stylesheet.css" type="text/css" />
+
+<script type="text/javascript">
+// <![CDATA[
+
+function popup(url, width, height, name)
+{
+	if (!name)
+	{
+		name = '_popup';
+	}
+
+	window.open(url.replace(/&amp;/g, '&'), name, 'height=' + height + ',resizable=yes,scrollbars=yes,width=' + width);
+	return false;
+}
+
+// www.phpBB-SEO.com SEO TOOLKIT BEGIN
+
+function jumpto() {
+
+
+                var page = prompt('Enter the page number you wish to go to:', '');
+
+                var perpage = '';
+
+                var base_url = '';
+
+                var seo_delim_start = '-';
+
+                var seo_static_pagination = 'page';
+
+                var seo_ext_pagination = '.html';
+
+                if (page !== null && !isNaN(page) && page > 0) {
+
+                                var seo_page = (page - 1) * perpage;
+
+                                if ( base_url.indexOf('?') >= 0 ) {
+
+                                                document.location.href = base_url.replace(/&amp;/g, '&') + '&start=' + seo_page;
+
+                                } else if ( seo_page > 0 ) {
+
+                                                var seo_type1 = base_url.match(/\.[a-z0-9]+$/i);
+
+                                                if (seo_type1 !== null) {
+
+                                                                document.location.href = base_url.replace(/\.[a-z0-9]+$/i, '') + seo_delim_start + seo_page + seo_type1;
+
+                                                }
+
+                                                var seo_type2 = base_url.match(/\/$/);
+
+                                                if (seo_type2 !== null) {
+
+                                                                document.location.href = base_url + seo_static_pagination + seo_page + seo_ext_pagination;
+
+                                                }
+
+                                } else {
+
+                                                document.location.href = base_url;
+
+                                }
+
+                }
+
+
+}
+
+// www.phpBB-SEO.com SEO TOOLKIT END
+
+/**
+* Find a member
+*/
+function find_username(url)
+{
+	popup(url, 760, 570, '_usersearch');
+	return false;
+}
+
+/**
+* Mark/unmark checklist
+* id = ID of parent container, name = name prefix, state = state [true/false]
+*/
+function marklist(id, name, state)
+{
+	var parent = document.getElementById(id);
+	if (!parent)
+	{
+		eval('parent = document.' + id);
+	}
+
+	if (!parent)
+	{
+		return;
+	}
+
+	var rb = parent.getElementsByTagName('input');
+	
+	for (var r = 0; r < rb.length; r++)
+	{
+		if (rb[r].name.substr(0, name.length) == name)
+		{
+			rb[r].checked = state;
+		}
+	}
+}
+
+
+// ]]>
+</script>
+	<link href="/styles/skymiles_red/theme/arcade.css" rel="stylesheet" type="text/css" media="screen, projection" />
+<script type="text/javascript">
+// <![CDATA[
+	/**
+	* Resize too large images
+	*/
+	var reimg_maxWidth = 640, reimg_maxHeight = 480, reimg_relWidth = 0;
+			var reimg_swapPortrait = true;
+		var reimg_loadingImg = "/images/icon_reimg_loading.gif";
+	var reimg_loadingStyle = "width: 16px;height: 16px; background: url(/images/icon_reimg_loading.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var reimg_loadingAlt = "Loading...";
+				var reimg_autoLink = true;
+					var reimg_zoomImg = reimg_loadingImg;
+			var reimg_zoomStyle = "width: 20px; height: 20px; background: url(/images/icon_reimg_zoom_in.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+			var reimg_zoomHover = "background-position: 0 100%; cursor: pointer; filter: Alpha(Opacity=100); opacity: 1.00;";
+				var reimg_zoomAlt = "Zoom in (real dimensions: %1$d x %2$d)";
+		var reimg_zoomTarget = "_litebox";
+			
+	function reimg(img, width, height)
+	{
+		if (window.reimg_version)
+		{
+			reimg_resize(img, width, height);
+		}
+	}
+// ]]>
+</script>
+
+	<script type="text/javascript" src="/reimg/reimg.js"></script>
+
+			<style type="text/css" media="screen, projection">
+		<!--
+			.tablebg .tablebg .postbody .reimg-zoom { display: none; }
+		-->
+		</style>
+	
+	<script type="text/javascript">
+	// <![CDATA[
+		/**
+		* Light box for resized images
+		*/
+			var litebox_alt = "Zoom out";
+					var reimg_zoomLevel = 100;
+					var litebox_style = "cursor: pointer;"
+					var litebox_closeImg = reimg_loadingImg;
+			var litebox_closeStyle = "width: 20px; height: 20px; background: url(/images/icon_reimg_zoom_out.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+			var litebox_closeHover = reimg_zoomHover;
+			var litebox_closeAlt = litebox_alt;
+				var litebox_rtl = false;
+		// ]]>
+	</script>
+
+			<script type="text/javascript" src="/reimg/litebox.js"></script>
+	</head>
+<body class="ltr">
+
+<a name="top"></a>
+
+ 
+	<div id="logodesc">
+		<table width="100%" cellspacing="0">
+		<tr>
+			 <td><a href="/index.php"><img src="/download/file.php?logo=___site_logo2.gif" alt="" /></a></td> </tr>
+		<tr><td><br /><div id="menubar" >
+	 
+	 
+			<div id="menumade" align="left">
+			<ul>
+<li><a href="/portal.php"><span>Portal</span></a></li>			
+	           </ul></div>
+  
+   
+		
+ 
+ <div id="menumade" align="right">
+			<ul >
+<li><a href="/arcade.php"><span>Arcade</span></a></li><li><a href="/calendar.php" title="Calendar"><span>Calendar</span></a></li>
+<li><a href="/new_chat.php" title="Chat"><span>Chat</span></a></li>
+
+			<li><a href="/faq.php"><span>FAQ</span></a></li>	
+								
+			
+			</ul>		
+		</div>	
+		 
+		
+	 
+	 
+	</div>
+</td>	 
+		</tr>
+		
+		</table>
+	</div>
+ 
+	
+	<div id="wrap">
+
+ 	
+	<div id="main">
+	
+
+
+	<div id="datebar">
+		<table width="100%" cellspacing="0">
+		<tr>
+			<td class="gensmall">Last visit was: Sun Dec 20, 2009 2:48 am</td>
+			<td class="gensmall" align="right">It is currently Sun Dec 20, 2009 2:48 am<br /></td>
+		</tr>
+		</table>
+	</div>
+	 
+<div id="wrapcentre">
+
+
+
+ <br clear="right" />
+
+        <tr>
+
+                <td class="genmed" colspan="2">
+
+              <div class="forabg" style="background-color: #">
+
+                 <div class="inner"><span class="corners-top"><span></span></span>
+
+       
+
+                 <div id="red-bar">
+
+                   <div style="text-align:center;">
+
+                    <a href="http://mechispania.wordpress.com"  title="Blog de mechispania">Blog de mechispania</a> &nbsp; <strong>&#8249;</strong> &nbsp; <a href="http://www.classicbattletech.es"  title="classicbattletech.es">classicbattletech.es</a>&nbsp;
+                   </div>  
+
+                 </div>
+
+       
+
+                 <span class="corners-bottom"><span></span></span></div>
+
+              </div>     
+
+            </td>
+
+        </tr>
+
+   <table class="tablebg" width="100%" cellspacing="1" cellpadding="0" style="margin-top: 5px;">
+	<tr>
+		<td class="row1">
+			<p class="breadcrumbs"><a href="/index.php">Board index</a></p>
+			<p class="datetime"><a style="font-weight:bold;" href="/contact.php">Contact Us</a> | All times are UTC </p>
+		</td>
+	</tr>
+	</table><br /><br />
+ 
+
+
+                    <center>
+<script type="text/javascript">
+<!--
+google_ad_client="pub-4984434435586733";
+google_alternate_ad_url = "http://www.freeforums.org/728.html";
+google_ad_width=728;
+google_ad_height=90;
+google_ad_format="728x90_as";
+google_ad_type="text_image";
+google_ad_channel="6741148787";
+google_color_border="FFFFFF";
+google_color_bg="FFFFFF";
+google_color_link="33335A";
+google_color_url="D6D8D8";
+google_color_text="D6D8D8";
+//-->
+</script>
+<script type="text/javascript" src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+</center>
+        <table  width="100%" height="28" border="0"  cellspacing="0">
+<tr>
+<td class="uperimg"><img src="/styles/skymiles_red/theme/images/cellpic4_l.png" width="17" height="28" alt="" /></td>
+			<td   background="/styles/skymiles_red/theme/images/cellpic4_m.png" class="cat" colspan="3" width="100%" height="28"><h4>ClassicBattletech</h4></td>
+		 
+			<td  class="uperimg"><img src="/styles/skymiles_red/theme/images/cellpic4_r.png" width="16" height="28" alt="" /></td>
+		</tr>
+			 </table>
+<table class="tablebg" cellspacing="1" width="100%">
+
+        	<tr>
+			<th colspan="2" align="left">&nbsp;Forum&nbsp;</th>
+			<th width="50">&nbsp;Topics&nbsp;</th>
+			<th width="50">&nbsp;Posts&nbsp;</th>
+			<th>&nbsp;Last post&nbsp;</th>
+		</tr>
+
+			<tr>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="50" align="center"><img src="/styles/skymiles_red/imageset/forum_read_subforum.gif" width="46" height="25" alt="No new posts" title="No new posts" /></td>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="100%">
+									<div style="float: left; margin-right: 5px;"><img src="/download/file.php?forumicon=mechjr3fo4.png" alt="No new posts" /></div><div style="float: left;">
+
+								<a class="forumlink" href="http://classicbattletech.freeforums.org/discusion-general-f1.html">Discusión general</a>
+				<p class="forumdesc">Apartado para hablar de temas de todo tipo centrados sobre el juego ClassicBattletech</p>
+				</div>			</td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">114</p></td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">826</p></td>
+
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center" nowrap="nowrap">
+									<p class="topicdetails">Sat Dec 19, 2009 3:37 pm</p>
+					<p class="topicdetails">Mekorig						
+					</p>
+							</td>
+		</tr>
+			<tr>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="50" align="center"><img src="/styles/skymiles_red/imageset/forum_read.gif" width="46" height="25" alt="No new posts" title="No new posts" /></td>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="100%">
+									<div style="float: left; margin-right: 5px;"><img src="/download/file.php?forumicon=presentacion.gif" alt="No new posts" /></div><div style="float: left;">
+
+								<a class="forumlink" href="http://classicbattletech.freeforums.org/presentaciones-f2.html">Presentaciones</a>
+				<p class="forumdesc">Apartado para presentaciones y saludos en general</p>
+				</div>			</td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">21</p></td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">135</p></td>
+
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center" nowrap="nowrap">
+									<p class="topicdetails">Fri Nov 27, 2009 10:12 pm</p>
+					<p class="topicdetails">vader_79						
+					</p>
+							</td>
+		</tr>
+			<tr>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="50" align="center"><img src="/styles/skymiles_red/imageset/forum_read.gif" width="46" height="25" alt="No new posts" title="No new posts" /></td>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="100%">
+									<div style="float: left; margin-right: 5px;"><img src="/download/file.php?forumicon=mazingerz.gif" alt="No new posts" /></div><div style="float: left;">
+
+								<a class="forumlink" href="http://classicbattletech.freeforums.org/mundo-battletech-f3.html">Mundo Battletech</a>
+				<p class="forumdesc">Aquí podeis comentar cualquier cosa, que sin ser Battletech este relaccionado con el juego (Gundam, Robotech, etc.)</p>
+				</div>			</td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">19</p></td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">58</p></td>
+
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center" nowrap="nowrap">
+									<p class="topicdetails">Sun Nov 08, 2009 7:38 pm</p>
+					<p class="topicdetails">God and Davion						
+					</p>
+							</td>
+		</tr>
+			<tr>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="50" align="center"><img src="/styles/skymiles_red/imageset/forum_read_subforum.gif" width="46" height="25" alt="No new posts" title="No new posts" /></td>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="100%">
+									<div style="float: left; margin-right: 5px;"><img src="/download/file.php?forumicon=51R7ZKS8HSL._SL75_SS50_.jpg" alt="No new posts" /></div><div style="float: left;">
+
+								<a class="forumlink" href="http://classicbattletech.freeforums.org/reglamento-f15.html">Reglamento</a>
+				<p class="forumdesc">Sección dedicada a hacer comentarios y resolver dudas sobre el reglamento del juego.</p>
+				</div>			</td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">28</p></td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">277</p></td>
+
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center" nowrap="nowrap">
+									<p class="topicdetails">Sun Dec 13, 2009 3:01 am</p>
+					<p class="topicdetails">Tyler						
+					</p>
+							</td>
+		</tr>
+			<tr>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="50" align="center"><img src="/styles/skymiles_red/imageset/forum_read.gif" width="46" height="25" alt="No new posts" title="No new posts" /></td>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="100%">
+									<div style="float: left; margin-right: 5px;"><img src="/download/file.php?forumicon=MWLL_generic_80X80.jpg" alt="No new posts" /></div><div style="float: left;">
+
+								<a class="forumlink" href="http://classicbattletech.freeforums.org/salon-de-oficiales-f22.html">Salón de oficiales</a>
+				<p class="forumdesc">Sección dedicada a contar batallitas y a comentar estrategias y unidades favoritas, lo que se hace en todo salón de oficiales</p>
+				</div>			</td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">25</p></td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">221</p></td>
+
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center" nowrap="nowrap">
+									<p class="topicdetails">Sat Dec 19, 2009 2:56 pm</p>
+					<p class="topicdetails">Col. Cranston Snord						
+					</p>
+							</td>
+		</tr>
+			<tr>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="50" align="center"><img src="/styles/skymiles_red/imageset/forum_read.gif" width="46" height="25" alt="No new posts" title="No new posts" /></td>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="100%">
+									<div style="float: left; margin-right: 5px;"><img src="/download/file.php?forumicon=mente_01.png" alt="No new posts" /></div><div style="float: left;">
+
+								<a class="forumlink" href="http://classicbattletech.freeforums.org/consultorio-f23.html">Consultorio</a>
+				<p class="forumdesc">Aquí podeis preguntar cualquier duda sobre battletech, y lo que le rodea que no tenga que ver con las reglas, que para eso está la sección reglamento</p>
+				</div>			</td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">6</p></td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">69</p></td>
+
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center" nowrap="nowrap">
+									<p class="topicdetails">Fri Dec 18, 2009 2:06 am</p>
+					<p class="topicdetails">Mekorig						
+					</p>
+							</td>
+		</tr>
+	</table>
+<br />
+<br />
+
+<table  width="100%" height="28" border="0"  cellspacing="0">
+<tr>
+<td class="uperimg"><img src="/styles/skymiles_red/theme/images/cellpic4_l.png" width="17" height="28" alt="" /></td>
+			<td   background="/styles/skymiles_red/theme/images/cellpic4_m.png" class="cat" colspan="3" width="100%" height="28"><h4>Workshop</h4></td>
+		 
+			<td  class="uperimg"><img src="/styles/skymiles_red/theme/images/cellpic4_r.png" width="16" height="28" alt="" /></td>
+		</tr>
+			 </table>
+<table class="tablebg" cellspacing="1" width="100%">
+      	<tr>
+			<th colspan="2" align="left">&nbsp;Forum&nbsp;</th>
+			<th width="50">&nbsp;Topics&nbsp;</th>
+			<th width="50">&nbsp;Posts&nbsp;</th>
+			<th>&nbsp;Last post&nbsp;</th>
+		</tr>
+
+			<tr>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="50" align="center"><img src="/styles/skymiles_red/imageset/forum_read.gif" width="46" height="25" alt="No new posts" title="No new posts" /></td>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="100%">
+									<div style="float: left; margin-right: 5px;"><img src="/download/file.php?forumicon=TSGIWM20231-0.jpg" alt="No new posts" /></div><div style="float: left;">
+
+								<a class="forumlink" href="http://classicbattletech.freeforums.org/miniaturas-f16.html">Miniaturas</a>
+				<p class="forumdesc">O el rincon de God and Davion y Divad Sanchez. Va por ustedes, maestros</p>
+				</div>			</td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">48</p></td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">234</p></td>
+
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center" nowrap="nowrap">
+									<p class="topicdetails">Fri Dec 11, 2009 3:07 pm</p>
+					<p class="topicdetails">Col. Cranston Snord						
+					</p>
+							</td>
+		</tr>
+			<tr>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="50" align="center"><img src="/styles/skymiles_red/imageset/forum_read.gif" width="46" height="25" alt="No new posts" title="No new posts" /></td>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="100%">
+									<div style="float: left; margin-right: 5px;"><img src="/download/file.php?forumicon=btech1mini_.jpg" alt="No new posts" /></div><div style="float: left;">
+
+								<a class="forumlink" href="http://classicbattletech.freeforums.org/arsenal-f26.html">Arsenal</a>
+				<p class="forumdesc">Aquí podeis presentar propuestas de mechs o comentar peculiaridades de armas</p>
+				</div>			</td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">5</p></td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">52</p></td>
+
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center" nowrap="nowrap">
+									<p class="topicdetails">Wed Dec 16, 2009 10:10 pm</p>
+					<p class="topicdetails"><span style="color: #AA0000;" class="username-coloured">Darkawa</span>						
+					</p>
+							</td>
+		</tr>
+			<tr>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="50" align="center"><img src="/styles/skymiles_red/imageset/forum_read.gif" width="46" height="25" alt="No new posts" title="No new posts" /></td>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="100%">
+									<div style="float: left; margin-right: 5px;"><img src="/download/file.php?forumicon=511BFZ04DFL._SL75_SS50_.jpg" alt="No new posts" /></div><div style="float: left;">
+
+								<a class="forumlink" href="http://classicbattletech.freeforums.org/programas-f27.html">Programas</a>
+				<p class="forumdesc">Puede que nadie los conozca todos pero si no hay nadie que lo conozca es que puede que no valga la pena.</p>
+				</div>			</td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">5</p></td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">40</p></td>
+
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center" nowrap="nowrap">
+									<p class="topicdetails">Tue Dec 01, 2009 8:14 pm</p>
+					<p class="topicdetails"><span style="color: #AA0000;" class="username-coloured">Darkawa</span>						
+					</p>
+							</td>
+		</tr>
+	</table>
+<br />
+<br />
+
+<table  width="100%" height="28" border="0"  cellspacing="0">
+<tr>
+<td class="uperimg"><img src="/styles/skymiles_red/theme/images/cellpic4_l.png" width="17" height="28" alt="" /></td>
+			<td   background="/styles/skymiles_red/theme/images/cellpic4_m.png" class="cat" colspan="3" width="100%" height="28"><h4>Off Topics</h4></td>
+		 
+			<td  class="uperimg"><img src="/styles/skymiles_red/theme/images/cellpic4_r.png" width="16" height="28" alt="" /></td>
+		</tr>
+			 </table>
+<table class="tablebg" cellspacing="1" width="100%">
+      	<tr>
+			<th colspan="2" align="left">&nbsp;Forum&nbsp;</th>
+			<th width="50">&nbsp;Topics&nbsp;</th>
+			<th width="50">&nbsp;Posts&nbsp;</th>
+			<th>&nbsp;Last post&nbsp;</th>
+		</tr>
+
+			<tr>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="50" align="center"><img src="/styles/skymiles_red/imageset/forum_read.gif" width="46" height="25" alt="No new posts" title="No new posts" /></td>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="100%">
+									<div style="float: left; margin-right: 5px;"><img src="/download/file.php?forumicon=d20a.jpg" alt="No new posts" /></div><div style="float: left;">
+
+								<a class="forumlink" href="http://classicbattletech.freeforums.org/juegos-f4.html">Juegos</a>
+				<p class="forumdesc">Aqui podeis hablar de cualquier juego que os interese aunque no tenga nada que ver con Battletech</p>
+				</div>			</td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">17</p></td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">92</p></td>
+
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center" nowrap="nowrap">
+									<p class="topicdetails">Fri Dec 04, 2009 1:46 pm</p>
+					<p class="topicdetails">Dobleseis						
+					</p>
+							</td>
+		</tr>
+			<tr>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="50" align="center"><img src="/styles/skymiles_red/imageset/forum_read.gif" width="46" height="25" alt="No new posts" title="No new posts" /></td>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="100%">
+									<div style="float: left; margin-right: 5px;"><img src="/download/file.php?forumicon=duffico_.jpg" alt="No new posts" /></div><div style="float: left;">
+
+								<a class="forumlink" href="http://classicbattletech.freeforums.org/moe-s-bar-f18.html">Moe's bar</a>
+				<p class="forumdesc">Pasate a hechar un trago y a charlar sobre lo primero que se te ocurra.</p>
+				</div>			</td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">26</p></td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">143</p></td>
+
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center" nowrap="nowrap">
+									<p class="topicdetails">Sat Nov 28, 2009 9:06 pm</p>
+					<p class="topicdetails">Dobleseis						
+					</p>
+							</td>
+		</tr>
+			<tr>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="50" align="center"><img src="/styles/skymiles_red/imageset/forum_read.gif" width="46" height="25" alt="No new posts" title="No new posts" /></td>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="100%">
+									<div style="float: left; margin-right: 5px;"><img src="/download/file.php?forumicon=video2.gif" alt="No new posts" /></div><div style="float: left;">
+
+								<a class="forumlink" href="http://classicbattletech.freeforums.org/videos-f8.html">Videos</a>
+				<p class="forumdesc">Aquí podeis postear videos que os hayan llamado la atención</p>
+				</div>			</td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">18</p></td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">46</p></td>
+
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center" nowrap="nowrap">
+									<p class="topicdetails">Wed Dec 09, 2009 6:55 pm</p>
+					<p class="topicdetails">God and Davion						
+					</p>
+							</td>
+		</tr>
+			<tr>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="50" align="center"><img src="/styles/skymiles_red/imageset/forum_read.gif" width="46" height="25" alt="No new posts" title="No new posts" /></td>
+			<td class="row1, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" width="100%">
+									<div style="float: left; margin-right: 5px;"><img src="/download/file.php?forumicon=dinero.gif" alt="No new posts" /></div><div style="float: left;">
+
+								<a class="forumlink" href="http://classicbattletech.freeforums.org/el-zoco-persa-f19.html">El zoco persa</a>
+				<p class="forumdesc">Sitio dedicado a los de trapicheos mercantiles. El administrador no se responsabiliza de los resultados de las transacciones.</p>
+				</div>			</td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">10</p></td>
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center"><p class="topicdetails">48</p></td>
+
+			<td class="row2, transON" onmouseover="this.className='transOFF'" onmouseout="this.className='transON'" align="center" nowrap="nowrap">
+									<p class="topicdetails">Fri Dec 04, 2009 10:40 pm</p>
+					<p class="topicdetails">Dobleseis						
+					</p>
+							</td>
+		</tr>
+	
+</table>
+<br/>
+
+<table class="tablebg" width="100%" cellspacing="1" cellpadding="0" style="margin-top: 5px;">
+	<tr>
+		<td class="row1">
+			<p class="breadcrumbs"><a href="/index.php">Board index</a></p>
+			<p class="datetime"><a style="font-weight:bold;" href="/contact.php">Contact Us</a> | All times are UTC </p>
+		</td>
+	</tr>
+	</table>	<br /><br /><br /><br />
+	<table  width="100%" height="28" border="0"  cellspacing="0">
+<tr>
+<td class="uperimg"><img src="/styles/skymiles_red/theme/images/cellpic4_l.png" width="17" height="28" alt="" /></td>
+			<td   background="/styles/skymiles_red/theme/images/cellpic4_m.png" class="cat" colspan="3" width="100%" height="28"> 			 <h4>Who is online</h4>
+			 </td>
+		 
+			<td  class="uperimg"><img src="/styles/skymiles_red/theme/images/cellpic4_r.png" width="16" height="28" alt="" /></td>
+		</tr>
+			 </table>
+			 
+ 
+	<table class="tablebg" width="100%" cellspacing="1">
+ 
+	<tr>
+			<td class="row1" rowspan="2" align="center" valign="middle"><img src="/styles/skymiles_red/theme/images/whosonline.gif" alt="Who is online" /></td>
+			<td class="row1" width="100%"><span class="genmed">In total there is <strong>1</strong> user online :: 1 registered, 0 hidden and 0 guests (based on users active over the past 5 minutes)<br />Most users ever online was <strong>13</strong> on Tue Jul 28, 2009 12:26 pm<br /><br />Registered users: <span style="color: #9E8DA7;" class="username-coloured">Alexa [Bot]</span></span></td>
+	</tr>
+			<tr>
+			<td class="row1"><b class="gensmall">Legend :: <span style="color:#AA0000">Administrators</span>, <span style="color:#00AA00">Global moderators</span></b></td>
+		</tr>
+		</table>
+<!-- [+] Karma MOD --><!-- [-] Karma MOD -->
+<br   />
+<table  width="100%" height="28" border="0"  cellspacing="0">
+<tr>
+<td class="uperimg"><img src="/styles/skymiles_red/theme/images/cellpic4_l.png" width="17" height="28" alt="" /></td>
+			<td   background="/styles/skymiles_red/theme/images/cellpic4_m.png" class="cat" colspan="3" width="100%" height="28"><h4>Statistics</h4></td>
+		 
+			<td  class="uperimg"><img src="/styles/skymiles_red/theme/images/cellpic4_r.png" width="16" height="28" alt="" /></td>
+		</tr>
+			 </table>
+<table class="tablebg" width="100%" cellspacing="1">
+ 
+<tr>
+	<td class="row1"><img src="/styles/skymiles_red/theme/images/stat.gif" alt="Statistics" /></td>
+	<td class="row1" width="100%" valign="middle"><p class="genmed">Total posts <strong>2395</strong> | Total topics <strong>359</strong> | Total members <strong>34</strong> | Our newest member <strong>justinxiang</strong></p></td>
+</tr>
+</table>
+	<br clear="all" />
+
+	<table class="tablebg" width="100%" cellspacing="1">
+    <tr>
+    	<td class="cat" colspan="2"><h4>Arcade</h4></td>
+    </tr>
+        <tr>
+    	<td class="row1" style="white-space: nowrap;">Newest games</td>
+        <td class="row1" width="100%" valign="middle"><p class="genmed">
+   	        		</p></td>
+    </tr>
+        <tr>
+    	<td class="row1" style="white-space: nowrap;">Arcade leaders</td>
+        <td class="row1" width="100%" valign="middle"><p class="genmed">
+                            <span style="white-space:nowrap;"><strong>1st</strong> - ERTYWERT&nbsp;(5)</span> &bull;
+                            <span style="white-space:nowrap;"><strong>2nd</strong> - xanton&nbsp;(3)</span> &bull;
+                            <span style="white-space:nowrap;"><strong>3rd</strong> - Leonard Longshoot&nbsp;(2)</span> &bull;
+                    </p></td>
+    </tr>
+        </table>
+
+<br   />
+
+<table class="legend">
+<tr>
+	<td width="20" align="center"><img src="/styles/skymiles_red/imageset/forum_unread.gif" width="46" height="25" alt="New posts" title="New posts" /></td>
+	<td><span class="gensmall">New posts</span></td>
+	<td>&nbsp;&nbsp;</td>
+	<td width="20" align="center"><img src="/styles/skymiles_red/imageset/forum_read.gif" width="46" height="25" alt="No new posts" title="No new posts" /></td>
+	<td><span class="gensmall">No new posts</span></td>
+	<td>&nbsp;&nbsp;</td>
+	<td width="20" align="center"><img src="/styles/skymiles_red/imageset/forum_read_locked.gif" width="46" height="25" alt="No new posts [ Locked ]" title="No new posts [ Locked ]" /></td>
+	<td><span class="gensmall">Forum locked</span></td>
+</tr>
+</table>
+
+
+        <tr>
+
+                <td class="genmed" colspan="2">
+
+              <div class="forabg" style="background-color: #">
+
+                 <div class="inner"><span class="corners-top"><span></span></span>
+
+       
+
+                 <div id="red-bar">
+
+                   <div style="text-align:center;">
+
+                    <a href="http://mechispania.wordpress.com"  title="Blog de mechispania">Blog de mechispania</a> &nbsp; <strong>&#8249;</strong> &nbsp; <a href="http://www.classicbattletech.es"  title="classicbattletech.es">classicbattletech.es</a>&nbsp;
+                   </div>  
+
+                 </div>
+
+       
+
+                 <span class="corners-bottom"><span></span></span></div>
+
+              </div>     
+
+            </td>
+
+        </tr>
+
+   </div>
+<center>
+<script type="text/javascript">
+<!--
+google_ad_client="pub-4984434435586733";
+//google_alternate_ad_url="http://www.freeforums.org/728.html";
+google_ad_width=728;
+google_ad_height=90;
+google_ad_format="728x90_as";
+google_ad_type="text_image";
+google_ad_channel="3436615592";
+google_color_border="FFFFFF";
+google_color_bg="FFFFFF";
+google_color_link="33335A";
+google_color_url="D6D8D8";
+google_color_text="D6D8D8";
+google_ad_output = "html";
+//-->
+</script>
+<script type="text/javascript" src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+</center>
+<!--
+	We request you retain the full copyright notice below including the link to www.phpbb.com.
+	This not only gives respect to the large amount of time given freely by the developers
+	but also helps build interest, traffic and use of phpBB3. If you (honestly) cannot retain
+	the full copyright we ask you at least leave in place the "Powered by phpBB" line, with
+	"phpBB" linked to www.phpbb.com. If you refuse to include even this then support on our
+	forums may be affected.
+
+	The phpBB Group : 2006
+//-->
+
+      <center><div class="copyright">      Powered by <a href="http://www.phpbb.com/">phpBB</a> &copy; 2000, 2002, 2005, 2007 phpBB Group
+        <br />Hosted by FreeForums.org | Create a <a href="http://www.freeforums.org" target="_blank">free forum</a></span>
+                  </div></center>
+</div>
+</div>
+
+<!-- Start of StatCounter Code -->
+<script type="text/javascript" language="javascript"> var sc_project=2226909; var sc_invisible=1; var sc_partition=20; var sc_security="ca7992a9"; var sc_remove_link=1; </script>
+
+<script type="text/javascript" language="javascript" src="http://www.statcounter.com/counter/counter.js"></script><noscript><img [^] src="http://c21.statcounter.com/counter.php?sc_project=2226909&java=0&security=ca7992a9&invisible=1" [^] alt="web stats" border="0"> </noscript>
+<!-- End of StatCounter Code -->
+
+<!-- Start of Forum StatCounter Code -->
+<script type="text/javascript">
+var sc_project=5000638;
+var sc_invisible=0;
+var sc_partition=49;
+var sc_security="8f3b1cb6";
+</script>
+<script type="text/javascript" src="http://www.statcounter.com/counter/counter_xhtml.js"></script>
+<noscript><div class="statcounter">
+<a class="statcounter" href="http://www.statcounter.com/"><img class="statcounter" src="http://c.statcounter.com/5000638/0/8f3b1cb6/0/" alt="web analytics" /></a>
+</div></noscript>
+<!-- End of Forum StatCounter Code -->
+
+<script type="text/javascript" 
+src="http://freeforumsorg.skimlinks.com/api/skimlinks.js"></script>
+<script type="text/javascript">
+var skimlinks_pub_id = '593X1004';
+var skimlinks_target = '_blank';
+skimlinks();
+</script>
+<script src="http://www.google-analytics.com/urchin.js" type="text/javascript"> </script> <script type="text/javascript"> _uacct = "UA-2387225-1"; urchinTracker(); </script>
+</body>
+ 
+</html>

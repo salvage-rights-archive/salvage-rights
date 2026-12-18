@@ -51,6 +51,7 @@ LANGUAGES = {
     'rasalhague_libre': 'es',
     'battletechesp': 'es',
     'classicbattletech_es': 'es',
+    'classicbattletech_freeforums': 'es',
 }
 LANGUAGE_NAMES = {'ja': 'Japanese', 'de': 'German', 'ru': 'Russian', 'pt': 'Portuguese', 'fr': 'French', 'es': 'Spanish'}
 

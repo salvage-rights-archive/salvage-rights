@@ -1,0 +1,946 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="en-gb" xml:lang="en-gb">
+<head>
+
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<meta http-equiv="content-language" content="en-gb" />
+<meta http-equiv="content-style-type" content="text/css" />
+<meta http-equiv="imagetoolbar" content="no" />
+<meta name="resource-type" content="document" />
+<meta name="distribution" content="global" />
+<meta name="copyright" content="2002-2006 phpBB Group" />
+<meta name="keywords" content="los, mechs, asalto, sutileza, una, virtud, pero, est, algo, sobrevalorada, piloto, lirano, zeus, nimo, hola, " />
+<meta name="description" content="los mechs de asalto y t la sutileza es una virtud pero est algo sobrevalorada piloto lirano de zeus an nimo hola a todos este art culo trata sobre los mechs de asalto sus tipos y como hay que manejarlos no es un art culo definitivo siempre se puede encontrar " />
+<meta name="author" content="Darkawa" />
+
+<link rel="stylesheet" type="text/css" href="/styles/prosilver/theme/karma.css" />
+
+
+
+<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+<title>ClassicBattletech.es &bull; View topic - Los mechs de asalto y tú.</title>
+<!-- // MOD : MSSTI RSS Feeds (V1.0.4) - Start--><!-- // MOD : MSSTI RSS Feeds (V1.0.4) - End -->
+<LINK REL="icon" HREF="/styles/skymiles_red/theme/images/icon.png" TYPE="image/ico">
+<link rel="stylesheet" href="/styles/skymiles_red/theme/stylesheet.css" type="text/css" />
+
+<script type="text/javascript">
+// <![CDATA[
+
+function popup(url, width, height, name)
+{
+	if (!name)
+	{
+		name = '_popup';
+	}
+
+	window.open(url.replace(/&amp;/g, '&'), name, 'height=' + height + ',resizable=yes,scrollbars=yes,width=' + width);
+	return false;
+}
+
+// www.phpBB-SEO.com SEO TOOLKIT BEGIN
+
+function jumpto() {
+
+
+                var page = prompt('Enter the page number you wish to go to:', '1');
+
+                var perpage = '';
+
+                var base_url = '';
+
+                var seo_delim_start = '-';
+
+                var seo_static_pagination = 'page';
+
+                var seo_ext_pagination = '.html';
+
+                if (page !== null && !isNaN(page) && page > 0) {
+
+                                var seo_page = (page - 1) * perpage;
+
+                                if ( base_url.indexOf('?') >= 0 ) {
+
+                                                document.location.href = base_url.replace(/&amp;/g, '&') + '&start=' + seo_page;
+
+                                } else if ( seo_page > 0 ) {
+
+                                                var seo_type1 = base_url.match(/\.[a-z0-9]+$/i);
+
+                                                if (seo_type1 !== null) {
+
+                                                                document.location.href = base_url.replace(/\.[a-z0-9]+$/i, '') + seo_delim_start + seo_page + seo_type1;
+
+                                                }
+
+                                                var seo_type2 = base_url.match(/\/$/);
+
+                                                if (seo_type2 !== null) {
+
+                                                                document.location.href = base_url + seo_static_pagination + seo_page + seo_ext_pagination;
+
+                                                }
+
+                                } else {
+
+                                                document.location.href = base_url;
+
+                                }
+
+                }
+
+
+}
+
+// www.phpBB-SEO.com SEO TOOLKIT END
+
+/**
+* Find a member
+*/
+function find_username(url)
+{
+	popup(url, 760, 570, '_usersearch');
+	return false;
+}
+
+/**
+* Mark/unmark checklist
+* id = ID of parent container, name = name prefix, state = state [true/false]
+*/
+function marklist(id, name, state)
+{
+	var parent = document.getElementById(id);
+	if (!parent)
+	{
+		eval('parent = document.' + id);
+	}
+
+	if (!parent)
+	{
+		return;
+	}
+
+	var rb = parent.getElementsByTagName('input');
+	
+	for (var r = 0; r < rb.length; r++)
+	{
+		if (rb[r].name.substr(0, name.length) == name)
+		{
+			rb[r].checked = state;
+		}
+	}
+}
+
+
+// ]]>
+</script>
+<script type="text/javascript">
+// <![CDATA[
+	/**
+	* Resize too large images
+	*/
+	var reimg_maxWidth = 640, reimg_maxHeight = 480, reimg_relWidth = 0;
+			var reimg_swapPortrait = true;
+		var reimg_loadingImg = "/images/icon_reimg_loading.gif";
+	var reimg_loadingStyle = "width: 16px;height: 16px; background: url(/images/icon_reimg_loading.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+	var reimg_loadingAlt = "Loading...";
+				var reimg_autoLink = true;
+					var reimg_zoomImg = reimg_loadingImg;
+			var reimg_zoomStyle = "width: 20px; height: 20px; background: url(/images/icon_reimg_zoom_in.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+			var reimg_zoomHover = "background-position: 0 100%; cursor: pointer; filter: Alpha(Opacity=100); opacity: 1.00;";
+				var reimg_zoomAlt = "Zoom in (real dimensions: %1$d x %2$d)";
+		var reimg_zoomTarget = "_litebox";
+			
+	function reimg(img, width, height)
+	{
+		if (window.reimg_version)
+		{
+			reimg_resize(img, width, height);
+		}
+	}
+// ]]>
+</script>
+
+	<script type="text/javascript" src="/reimg/reimg.js"></script>
+
+			<style type="text/css" media="screen, projection">
+		<!--
+			.tablebg .tablebg .postbody .reimg-zoom { display: none; }
+		-->
+		</style>
+	
+	<script type="text/javascript">
+	// <![CDATA[
+		/**
+		* Light box for resized images
+		*/
+			var litebox_alt = "Zoom out";
+					var reimg_zoomLevel = 100;
+					var litebox_style = "cursor: pointer;"
+					var litebox_closeImg = reimg_loadingImg;
+			var litebox_closeStyle = "width: 20px; height: 20px; background: url(/images/icon_reimg_zoom_out.gif) top left no-repeat; filter: Alpha(Opacity=50); opacity: .50;";
+			var litebox_closeHover = reimg_zoomHover;
+			var litebox_closeAlt = litebox_alt;
+				var litebox_rtl = false;
+		// ]]>
+	</script>
+
+			<script type="text/javascript" src="/reimg/litebox.js"></script>
+	</head>
+<body class="ltr">
+
+<a name="top"></a>
+
+ 
+	<div id="logodesc">
+		<table width="100%" cellspacing="0">
+		<tr>
+			 <td><a href="/index.php"><img src="/download/file.php?logo=___site_logo2.gif" alt="" /></a></td> </tr>
+		<tr><td><br /><div id="menubar" >
+	 
+	 
+			<div id="menumade" align="left">
+			<ul>
+<li><a href="/portal.php"><span>Portal</span></a></li>			
+	           </ul></div>
+  
+   
+		
+ 
+ <div id="menumade" align="right">
+			<ul >
+<li><a href="/arcade.php"><span>Arcade</span></a></li><li><a href="/calendar.php" title="Calendar"><span>Calendar</span></a></li>
+<li><a href="/new_chat.php" title="Chat"><span>Chat</span></a></li>
+
+			<li><a href="/faq.php"><span>FAQ</span></a></li>	
+								
+			
+			</ul>		
+		</div>	
+		 
+		
+	 
+	 
+	</div>
+</td>	 
+		</tr>
+		
+		</table>
+	</div>
+ 
+	
+	<div id="wrap">
+
+ 	
+	<div id="main">
+	
+
+
+	<div id="datebar">
+		<table width="100%" cellspacing="0">
+		<tr>
+			<td class="gensmall">Last visit was: Sun Dec 20, 2009 8:42 pm</td>
+			<td class="gensmall" align="right">It is currently Sun Dec 20, 2009 8:42 pm<br /></td>
+		</tr>
+		</table>
+	</div>
+	 
+<div id="wrapcentre">
+
+
+
+ <br clear="right" />
+
+        <tr>
+
+                <td class="genmed" colspan="2">
+
+              <div class="forabg" style="background-color: #">
+
+                 <div class="inner"><span class="corners-top"><span></span></span>
+
+       
+
+                 <div id="red-bar">
+
+                   <div style="text-align:center;">
+
+                    <a href="http://mechispania.wordpress.com"  title="Blog de mechispania">Blog de mechispania</a> &nbsp; <strong>&#8249;</strong> &nbsp; <a href="http://www.classicbattletech.es"  title="classicbattletech.es">classicbattletech.es</a>&nbsp;
+                   </div>  
+
+                 </div>
+
+       
+
+                 <span class="corners-bottom"><span></span></span></div>
+
+              </div>     
+
+            </td>
+
+        </tr>
+
+   <table class="tablebg" width="100%" cellspacing="1" cellpadding="0" style="margin-top: 5px;">
+	<tr>
+		<td class="row1">
+			<p class="breadcrumbs"><a href="/index.php">Board index</a> &#187; <a href="http://classicbattletech.freeforums.org/classicbattletech-f5.html">ClassicBattletech</a> &#187; <a href="http://classicbattletech.freeforums.org/salon-de-oficiales-f22.html">Salón de oficiales</a></p>
+			<p class="datetime"><a style="font-weight:bold;" href="/contact.php">Contact Us</a> | All times are UTC </p>
+		</td>
+	</tr>
+	</table><br /><br />
+ 
+
+
+                    <center>
+<script type="text/javascript">
+<!--
+google_ad_client="pub-4984434435586733";
+google_alternate_ad_url = "http://www.freeforums.org/728.html";
+google_ad_width=728;
+google_ad_height=90;
+google_ad_format="728x90_as";
+google_ad_type="text_image";
+google_ad_channel="6741148787";
+google_color_border="FFFFFF";
+google_color_bg="FFFFFF";
+google_color_link="33335A";
+google_color_url="D6D8D8";
+google_color_text="D6D8D8";
+//-->
+</script>
+<script type="text/javascript" src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+</center>
+        
+<div id="pageheader">
+	<h2><a class="titles" href="http://classicbattletech.freeforums.org/los-mechs-de-asalto-y-tu-t371.html">Los mechs de asalto y tú.</a></h2>
+
+</div>
+
+<br clear="all" /><br />
+
+<div id="pagecontent">
+
+	<table width="100%" cellspacing="1">
+	<tr>
+		<td align="left" valign="middle" nowrap="nowrap">
+				</td>
+					<td class="nav" valign="middle" nowrap="nowrap">&nbsp;Page <strong>1</strong> of <strong>1</strong><br /></td>
+			<td class="gensmall" nowrap="nowrap">&nbsp;[ 6 posts ]&nbsp;</td>
+			<td class="gensmall" width="100%" align="right" nowrap="nowrap"></td>
+			</tr>
+	</table>
+
+	<table class="tablebg" width="100%" cellspacing="1">
+	<tr>
+		<td class="cat">
+			<table width="100%" cellspacing="0">
+			<tr>
+				<td class="nav" nowrap="nowrap">&nbsp;
+								</td>
+				<td class="nav" align="right" nowrap="nowrap"><a href="http://classicbattletech.freeforums.org/viewtopic.php?f=22&amp;t=371&amp;view=previous">Previous topic</a> | <a href="http://classicbattletech.freeforums.org/viewtopic.php?f=22&amp;t=371&amp;view=next">Next topic</a>&nbsp;</td>
+			</tr>
+			</table>
+		</td>
+	</tr>
+	</table>
+
+	<table class="tablebg" width="100%" cellspacing="1">
+			<tr>
+			<th>Author</th>
+			<th>Message</th>
+		</tr>
+	<tr class="row1">
+			<td align="center" valign="middle">
+				<a name="p2368"></a>
+				<b class="postauthor">God and Davion</b>
+			</td>
+			<td width="100%" height="25">
+				<table width="100%" cellspacing="0">
+				<tr>
+									<td class="gensmall" width="100%"><div style="float: left;">&nbsp;<b>Post subject:</b> Los mechs de asalto y tú.</div><div style="float: right;"><img src="/styles/skymiles_red/imageset/icon_post_target.gif" width="12" height="9" alt="Post" title="Post" /><b>Posted:</b> Mon Dec 14, 2009 9:09 pm&nbsp;</div></td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+		
+		<tr class="row1">
+			<td valign="top" class="profile">
+				<table cellspacing="4" align="center" width="150">
+							<tr>
+					<td><img src="/styles/skymiles_red/imageset/en/icon_user_offline.gif" alt="Offline" title="Offline" /></td>
+				</tr>
+							<tr>
+					<td class="postdetails">MIIO</td>
+				</tr>
+							<tr>
+					<td><img src="/download/file.php?avatar=6_1258795457.gif" width="93" height="99" alt="User avatar" /></td>
+				</tr>
+							</table>
+
+				<span class="postdetails">
+					<br /><b>Joined:</b> Thu Nov 15, 2007 8:19 pm<br /><b>Posts:</b> 644<!-- [+] Karma MOD -->
+                                                                                                                <br /><b>Reputation:</b> 5<br />
+
+                                                                                                
+                                                                                <br clear="all" />
+
+                                                                                <!-- [-] Karma MOD -->				</span>
+
+			</td>
+			<td valign="top">
+				<table width="100%" cellspacing="5">
+				<tr>
+					<td>
+					
+						<div class="postbody">Los mechs de asalto y tú.<br /><br />La sutileza es una virtud…<br />Pero está algo sobrevalorada.<br /><br />Piloto Lirano de Zeus anónimo.<br /><br />Hola a todos! Este artículo trata sobre los mechs de asalto, sus tipos y, como hay que manejarlos. No es un artículo definitivo, siempre se puede encontrar formas más óptimas o tácticas más eficaces, pero espero que esto sea de ayuda a los jugadores con menos experiencia.<br /><br />  ¿Qué es un mech de asalto? Es un mech entre 80 y 100 toneladas, que suele tener más armas que los demás mechs y más blindaje. La misión básica de un mech de asalto es meterse en el corazón de la batalla y acribillar mechs hasta que caigan.<br /><br /><br />  Clasificaciones de mechs de asalto en 3025.<br /><br />  Más que el peso en sí mismo, lo que determina el perfil de cada mech de asalto es su movilidad. En 3025 esto pasa porque los motores más potentes pesan lo suficiente como para afectar la capacidad de ataque. <br /><br />  Mechs 5/8. El Charger. Sí, hay un mech 5/8 de 80 toneladas. El motor pesa más de 50 toneladas. Y hay un Locust con más potencia de fuego. No son muy útiles para asaltos frontales ni para entrar en combate a corta distancia. Pero tienen una cosa que los otros mechs no tienen. Peso. Un Charger puede hacer una patada de 16 puntos de daño como si tal cosa.<br />  <br />Una patada dada desde una posición lateral siempre da en la misma pierna. Mechs como el Warhammer o el Marauder no resisten un láser medio y una patada de un Charger en la misma pierna sin entrar en críticos. Yo he visto hacer carnicerías con un Charger, por lo que le tengo un sano respeto, aunque a más de 3 casillas sea un inútil.<br /><br />  Mechs 4/6. Los mechs de asalto 4/6, en mi opinión, deben ser tratados como los demás mechs 4/6, son como mechs pesados pero con alguna ventaja adicional, como los ataques físicos y la estructura interna. No se llevan de forma diferente a los mechs pesados.<br /><br />  Esta categoría es extraña porque el peso sí juega un factor importante. Los mechs 4/6 de 80 y 85 toneladas, como el Victor, Thug, Battlemaster, Charger (sí, hay versiones 4/6) y Zeus son superiores a mechs pesados del mismo movimiento, tienen más blindaje, más estructura interna, tienen ataques físicos más poderosos y están igual o mejor armados. <br /><br />  Si metes un mech de asalto 4/6 en un combate con mechs pesados 4/6 es obvio que tendrás ventaja. Esto se nota especialmente en ciertos mechs orientados al combate a corta distancia, como el BattleMaster. Un duelo Warhammer/BattleMaster suele estar desequilibrado al poco tiempo. <br /><br />  Los mechs 4/6 de más de 85 toneladas dejan de ser tan eficaces por el peso del motor. El Cyclops no es ninguna maravilla aunque es similar al Hunchback del 3025. Es un poco mejor, pero no es ningún consuelo a poco que te disparen en serio. El Banshee tiene más blindaje y menos armas. Su poderoso ataque físico se ve mermado por los mínimos de sus armas principales. No es un perdedor absoluto, pero requiere delicadeza para llevarlo bien y disparar a un mech y patear a otro.<br /><br />  Mechs 3/5. Caballería pesada. Sí, aunque suene extraño los mechs 3/5 son considerados caballería pesada. Pero no tiene nada que ver con la movilidad. La caballería pesada era un tipo de unidad que hacía temblar la tierra a su paso, era el equivalente antiguo del tanque, la unidad lenta que es indestructible y te puede hacer mucho daño.<br /><br /> Esto no cambia mucho con el peso. El Awesome de 80 toneladas es tan peligroso (para algunos incluso más) que el Atlas. El Stalker también es un ejemplo claro de esto. Armas. Blindaje. Radiadores. Peligro. Estos son los mechs más peligrosos de todos. El truco está en que son los que mueven menos. <br /><br />Tácticas para mechs de asalto.<br /><br />  En 3025 estos mechs tienen mucha potencia de fuego, especialmente de cerca. Es muy interesante observar que en un combate a corta distancia un mech de asalto recibirá menos daño del que causará. Eso, combinado con la mayor armadura, pone a los demás en desventaja. La táctica básica consiste en avanzar todo lo posible hasta llegar a la zona donde se esté librando el combate más intenso. <br /><br />  De nuevo, esto es un poco básico, pero he visto perder muchos combates por gente que se ha quedado rezagada o por gente que se ha quedado atrás haciendo labores de apoyo cuando pueden hacer mucho más daño de cerca. <br /><br />  Es básico mantener una cohesión en las unidades. Si los mechs 4/6 o 5/8 se tiran en plancha y dejan rezagado a los 3/5 irá mal. Otra cosa es que los mechs 3/5 tienden a ser predecibles (los movimientos eficientes son 3 o 5 para adelante) o poco eficientes. Eso es el mayor problema, pero siempre hay soluciones como los bosques. Y recordar que muchas veces los mechs que irán a por el mech de asalto tienen menos potencia de fuego.<br /><br />Hasta aquí la parte de cómo llevarlos. Pero hay otra parte. Cómo destruirlos. <br />  <br />  La movilidad. Los mechs de asalto, especialmente en el 3025, especialmente los más peligrosos, no destacan por su movilidad. <br /><br />  Así que el primer problema que tienen es llegar al enfrentamiento directo. El otro problema es el de sus bajos modificadores defensivos por movimiento. Un mech de asalto suele ser un blanco más fácil que otros por su poco movimiento y eso es malo. <br /><br />  Eso implica que todo el ejército se puede ralentizar para ir a su ritmo. Eso implica que el rival puede buscar una posición ventajosa o que puede aislar más fácilmente a esas unidades. Las unidades muy móviles pueden hacer mucho daño.   Cuando empecé a jugar tenía una marcada preferencia por los mechs muy móviles y los mechs de asalto eran unidades relativamente fáciles de abatir gracias a eso. Lamentablemente, con pilotos 4/5 se llevaban su cuota de sangre antes de caer. Pero con pilotos 3/5 se convierten rápidamente en unidades letales para unidades móviles y más ligeras. <br /><br />  De esto se puede concluir que los mechs de asalto tienen una ventaja menor de lo que se podría esperar con pilotos 4/5, donde la movilidad está más favorecida. Con pilotos 3/5 y tácticas estáticas la movilidad deja de ser tan útil y los mechs de asalto se vuelven temibles. Con habilidades de disparo inferiores los mechs de asalto son auténticas pesadillas.<br /><br />  Pero hay otro factor que añadir. El alcance. He comentado que cosas como acercarse a 3 casillas de un Stalker es malo. Pero hay mechs que pueden hacer mucho daño a gran distancia, casi ideales para tumbar mechs de asalto. <br /><br />  El Archer, por ejemplo, puede hacer mucho daño a distancia contra unidades lentas. Gracias a su pesado blindaje puede sobrevivir a los disparos de respuesta de algunas de ellas. Los mechs de apoyo y las tácticas de desgaste son una de las mejores opciones. <br /><br />  Por supuesto, aislar el mech de asalto es otra gran idea. Muchas veces una unidad tiene la importancia que se le da y no más. Si te concentras en machacar a un Stalker puede que sus mechs pesados de escolta te maten antes. Si atacas sólo con tu Stalker los mechs pesados del enemigo te matarán entre varios. Los mechs 3/5 y el terreno quebrado no se llevan bien. Esa es otra táctica válida.<br /><br />  Para combatir a los mechs 4/6 no hay tácticas especiales, suelen ser mechs pesados más potentes, con la misma movilidad que la media, por lo que deben llevarse o ser atacados como se haría con un mech pesado, con especial precaución con los ataques físicos. <br /><br />Bueno, espero que este tocho le sea de utilidad a alguien. Pronto volveré a la carga con la tecnología del 3050 en adelante. Vuestros comentarios y tácticas especiales son bienvenidos.</div>
+
+											<span class="postbody"><br />_________________<br /><img src="http://i37.photobucket.com/albums/e62/GrungeVibe/fedsuns.gif" alt="Image" class="reimg" onload="reimg(this);" onerror="reimg(this);" /><br />Agente de Battletech 346.</span>
+					<br clear="all" /><br />
+						<table width="100%" cellspacing="0">
+						<tr valign="middle">
+							<td class="gensmall" align="right">
+														</td>
+						</tr>
+						</table>
+					</td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row1">
+			<td class="profile"><strong><a href="http://classicbattletech.freeforums.org/los-mechs-de-asalto-y-tu-t371.html#wrapheader">Top</a></strong></td>
+			<td><div class="gensmall" style="float: left;">&nbsp;<a href="http://classicbattletech.freeforums.org/member/God%20and%20Davion/"><img src="/styles/skymiles_red/imageset/en/icon_user_profile.gif" alt="Profile" title="Profile" /></a> &nbsp;</div> <div class="gensmall" style="float: right;">&nbsp;</div></td>
+			</tr>
+
+	<tr>
+		<td class="spacer" colspan="2" height="1"><img src="images/spacer.gif" alt="" width="1" height="1" /></td>
+	</tr>
+	</table>
+	<table class="tablebg" width="100%" cellspacing="1">
+	<tr class="row2">
+			<td align="center" valign="middle">
+				<a name="p2369"></a>
+				<b class="postauthor">Mekorig</b>
+			</td>
+			<td width="100%" height="25">
+				<table width="100%" cellspacing="0">
+				<tr>
+									<td class="gensmall" width="100%"><div style="float: left;">&nbsp;<b>Post subject:</b> Re: Los mechs de asalto y tú.</div><div style="float: right;"><img src="/styles/skymiles_red/imageset/icon_post_target.gif" width="12" height="9" alt="Post" title="Post" /><b>Posted:</b> Mon Dec 14, 2009 9:18 pm&nbsp;</div></td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+		
+		<tr class="row2">
+			<td valign="top" class="profile">
+				<table cellspacing="4" align="center" width="150">
+							<tr>
+					<td><img src="/styles/skymiles_red/imageset/en/icon_user_offline.gif" alt="Offline" title="Offline" /></td>
+				</tr>
+							<tr>
+					<td class="postdetails">Regular</td>
+				</tr>
+							<tr>
+					<td><img src="/download/file.php?avatar=124_1258327926.gif" width="100" height="100" alt="User avatar" /></td>
+				</tr>
+							</table>
+
+				<span class="postdetails">
+					<br /><b>Joined:</b> Sun Nov 15, 2009 11:02 pm<br /><b>Posts:</b> 58<!-- [+] Karma MOD -->
+                                                                                                                <br /><b>Reputation:</b> 0<br />
+
+                                                                                                
+                                                                                <br clear="all" />
+
+                                                                                <!-- [-] Karma MOD --><br /><b>Location:</b> La Periferia...osea, Argentina, Buenos Aires				</span>
+
+			</td>
+			<td valign="top">
+				<table width="100%" cellspacing="5">
+				<tr>
+					<td>
+					
+						<div class="postbody">Puedo atestiguar la potencia de un Charger standard en 3025, como asi la del Banshee-3E. En general, como dijo G&amp;D, los mechs de asalto 4/6 no son mas que Heavyes &quot;fuertecitos&quot;.</div>
+
+											<span class="postbody"><br />_________________<br /><img src="http://www.successionwars.com/mendrugo/sigbar-alexandrarossner.jpg" alt="Image" class="reimg" onload="reimg(this);" onerror="reimg(this);" /><br /><br /><a href="http://cbtenargentina.blogspot.com/" class="postlink" rel="nofollow" onclick="this.target='_blank';"><span style="color: #0040FF">CBT en Argentina - El Blog Battletechero de Argentina</span></a></span>
+					<br clear="all" /><br />
+						<table width="100%" cellspacing="0">
+						<tr valign="middle">
+							<td class="gensmall" align="right">
+														</td>
+						</tr>
+						</table>
+					</td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row2">
+			<td class="profile"><strong><a href="http://classicbattletech.freeforums.org/los-mechs-de-asalto-y-tu-t371.html#wrapheader">Top</a></strong></td>
+			<td><div class="gensmall" style="float: left;">&nbsp;<a href="http://classicbattletech.freeforums.org/member/Mekorig/"><img src="/styles/skymiles_red/imageset/en/icon_user_profile.gif" alt="Profile" title="Profile" /></a> &nbsp;</div> <div class="gensmall" style="float: right;">&nbsp;</div></td>
+			</tr>
+
+	<tr>
+		<td class="spacer" colspan="2" height="1"><img src="images/spacer.gif" alt="" width="1" height="1" /></td>
+	</tr>
+	</table>
+	<table class="tablebg" width="100%" cellspacing="1">
+	<tr class="row1">
+			<td align="center" valign="middle">
+				<a name="p2372"></a>
+				<b class="postauthor">ERTYWERT</b>
+			</td>
+			<td width="100%" height="25">
+				<table width="100%" cellspacing="0">
+				<tr>
+									<td class="gensmall" width="100%"><div style="float: left;">&nbsp;<b>Post subject:</b> Re: Los mechs de asalto y tú.</div><div style="float: right;"><img src="/styles/skymiles_red/imageset/icon_post_target.gif" width="12" height="9" alt="Post" title="Post" /><b>Posted:</b> Tue Dec 15, 2009 7:50 am&nbsp;</div></td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+		
+		<tr class="row1">
+			<td valign="top" class="profile">
+				<table cellspacing="4" align="center" width="150">
+							<tr>
+					<td><img src="/styles/skymiles_red/imageset/en/icon_user_offline.gif" alt="Offline" title="Offline" /></td>
+				</tr>
+							<tr>
+					<td class="postdetails">Regular</td>
+				</tr>
+							<tr>
+					<td><img src="/download/file.php?avatar=118_1259651050.jpg" width="150" height="178" alt="User avatar" /></td>
+				</tr>
+							</table>
+
+				<span class="postdetails">
+					<br /><b>Joined:</b> Mon Aug 31, 2009 3:21 pm<br /><b>Posts:</b> 39<!-- [+] Karma MOD -->
+                                                                                                                <br /><b>Reputation:</b> 0<br />
+
+                                                                                                
+                                                                                <br clear="all" />
+
+                                                                                <!-- [-] Karma MOD --><br /><b>Highscores:</b> <a href="/arcade.php?mode=stats&amp;u=118">5</a>				</span>
+
+			</td>
+			<td valign="top">
+				<table width="100%" cellspacing="5">
+				<tr>
+					<td>
+					
+						<div class="postbody">Ya hablamos de que cada mech tiene su utilidad. (En el post del mech ese que metiamos en una cacerola para hacer sopita o baños de vapor).<br /><br />JOER QUE RABIA ME DA NO TENER MIS LIBROS A MANO, PERO BUENO OS IDICO Y YA ENTENDEIS.<br /><br /><br />Has estado hablando por movilidad y peso.<br /><br />Frente a ese tema, el primero que se me ocurre es el que tiene mov 4 y salta. (¿Charger? bueno como se llame) Se le da una capacidad mediocre en tus comentarios (en comparación con los demás). Bueno, comentar que en campo abierto y zonas poco escarpadas puede ser victima fácil de armas de alcance y no hay que decir que su potencia de fuego es comparable a mechs de 50 tm. Tambien decir que aunque tenga más movilidad que la mayoría de su peso, no es suficiente para evitar flanqueos organizados por dos o más mech ligeros o medios.<br /><br />No siempre hay que poner verde a todo el mundo totalmente, así que veamos sus utilidades: Su capacidad de salto da una posibilidad de poder ser una un monstruo muy blidado, que pueda hacerle frente (o al menos asustar al otro jugador) a algo más pequeño y evitar flanqueo a hermanos más poderoso. Sus capacidades de movimiento y salto son el complemento ideal para el trabajo en zonas urbanas, sobre todo en ciudades de grandes edificios.<br /><br />A mi parecer, es un bicho grande con funciones de: apoyo y el sucio combate urbano. No se si me dejo algo en el tintero, pero puede ser que lo que tengamos que hacer es abrir post por cada mech y en él tratar sus posibilidades y versiones.<br /><br /><br />Otra máquina que ahora me viene a la mente es el marauder y su hermano mayor (El 2)<br /><br />Con 75 tm lo considero, por potencia y eficacia dentro de los de asalto. (Será que me ha dado buenos resultados, no se) pero es inegable que &quot;el nene grande&quot; está dentro de la catagoría que comentamos.<br /><br />La potencia de fuego es ligeramente superada por otros, pero aun siendo 3/5, da unos saltos que le aumentan su versatilidad y misiones. (que en muchas ocasiones se desean en el hermano pequeño) Su blindaje es una dura coraza dificil de penetrar y el alcance que sus armas permite, es una cortina peligrosas que penetrar. No es inutil de cerca, pero puede hacer sombra como torre a incluso mech artilleros.</div>
+
+											<span class="postbody"><br />_________________<br /><img src="http://sarna.net/wiki/images/6/67/Lyrcom.jpg" alt="Image" class="reimg" onload="reimg(this);" onerror="reimg(this);" /><br /><span style="color: #BF0000">__________________________________________________</span></span>
+					<br clear="all" /><br />
+						<table width="100%" cellspacing="0">
+						<tr valign="middle">
+							<td class="gensmall" align="right">
+														</td>
+						</tr>
+						</table>
+					</td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row1">
+			<td class="profile"><strong><a href="http://classicbattletech.freeforums.org/los-mechs-de-asalto-y-tu-t371.html#wrapheader">Top</a></strong></td>
+			<td><div class="gensmall" style="float: left;">&nbsp;<a href="http://classicbattletech.freeforums.org/member/ERTYWERT/"><img src="/styles/skymiles_red/imageset/en/icon_user_profile.gif" alt="Profile" title="Profile" /></a> &nbsp;</div> <div class="gensmall" style="float: right;">&nbsp;</div></td>
+			</tr>
+
+	<tr>
+		<td class="spacer" colspan="2" height="1"><img src="images/spacer.gif" alt="" width="1" height="1" /></td>
+	</tr>
+	</table>
+	<table class="tablebg" width="100%" cellspacing="1">
+	<tr class="row2">
+			<td align="center" valign="middle">
+				<a name="p2373"></a>
+				<b class="postauthor">xanton</b>
+			</td>
+			<td width="100%" height="25">
+				<table width="100%" cellspacing="0">
+				<tr>
+									<td class="gensmall" width="100%"><div style="float: left;">&nbsp;<b>Post subject:</b> Re: Los mechs de asalto y tú.</div><div style="float: right;"><img src="/styles/skymiles_red/imageset/icon_post_target.gif" width="12" height="9" alt="Post" title="Post" /><b>Posted:</b> Tue Dec 15, 2009 10:57 am&nbsp;</div></td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+		
+		<tr class="row2">
+			<td valign="top" class="profile">
+				<table cellspacing="4" align="center" width="150">
+							<tr>
+					<td><img src="/styles/skymiles_red/imageset/en/icon_user_offline.gif" alt="Offline" title="Offline" /></td>
+				</tr>
+							<tr>
+					<td class="postdetails">Loki</td>
+				</tr>
+							<tr>
+					<td><img src="/download/file.php?avatar=5_1238406606.jpg" width="174" height="177" alt="User avatar" /></td>
+				</tr>
+							</table>
+
+				<span class="postdetails">
+					<br /><b>Joined:</b> Wed Oct 24, 2007 7:45 am<br /><b>Posts:</b> 287<!-- [+] Karma MOD -->
+                                                                                                                <br /><b>Reputation:</b> 0<br />
+
+                                                                                                
+                                                                                <br clear="all" />
+
+                                                                                <!-- [-] Karma MOD --><br /><b>Location:</b> Tharkard<br /><b>Highscores:</b> <a href="/arcade.php?mode=stats&amp;u=5">3</a>				</span>
+
+			</td>
+			<td valign="top">
+				<table width="100%" cellspacing="5">
+				<tr>
+					<td>
+					
+						<div class="postbody">En la tecnología del 3025, donde no existen XL, Endo-acero, radiadores dobles... que reducen y mucho el peso vacío del mech, un mech de asalto diseñado para ejercer como tal con un movimiento de 4/6 es una ventaja relativa.<br /><br />Hay una diferéncia mínima entre 3/5 y 4/6, un 4/6 bien llevado debería tener siempre un diferencial entre movimiento usado y bono defensivo por movimiento de 1. Pero por muy bien que muevas un 3/5 siempre habrán turnos en los que ratio entre Movimiento/penalizador será inferior a 1.<br /><br />Siempre puedes poner salto, pero para gustos colores....<br /><br />Yo entiendo que el rol de un mech de asalto es ser el centro de la batalla ha de colocarse a una distáncia adecuada para sus armas. Y una de ellas son los ataques físicos.<br /><br />El peso óptimo para un movimiento 4/6 depende del % de espacio libre y como podemos ver en estas tablas:<br /><br />Cuadro 1. Peso con motor Fusión<br /><div class="codetitle"><b>Code:</b></div><div class="codecontent">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&#91;&nbsp; &nbsp; &nbsp;4/6&nbsp; &nbsp; &nbsp; &#93; &#91;&nbsp; &nbsp; &nbsp;3/5&nbsp; &nbsp; &nbsp;&#93;<br />Toneladas&nbsp; T.Libre&nbsp; &nbsp;%Libre T.Libre&nbsp; %Libre<br />&nbsp; &nbsp; &nbsp; 70&nbsp; &nbsp; &nbsp; 41&nbsp; &nbsp; &nbsp; 58,57&nbsp; &nbsp; 48&nbsp; &nbsp; &nbsp;68,57<br />&nbsp; &nbsp; &nbsp; 75&nbsp; &nbsp; &nbsp; 42,5&nbsp; &nbsp; 56,67&nbsp; &nbsp; 51,5&nbsp; &nbsp;68,67<br />&nbsp; &nbsp; &nbsp; 80&nbsp; &nbsp; &nbsp; 42,5&nbsp; &nbsp; 53,13&nbsp; &nbsp; 54,5&nbsp; &nbsp;68,13<br />&nbsp; &nbsp; &nbsp; 85&nbsp; &nbsp; &nbsp; 42,5&nbsp; &nbsp; 50,00&nbsp; &nbsp; 57,5&nbsp; &nbsp;67,65<br />&nbsp; &nbsp; &nbsp; 90&nbsp; &nbsp; &nbsp; 41&nbsp; &nbsp; &nbsp; 45,56&nbsp; &nbsp; 60,5&nbsp; &nbsp;67,22<br />&nbsp; &nbsp; &nbsp; 95&nbsp; &nbsp; &nbsp; 37,5&nbsp; &nbsp; 39,47&nbsp; &nbsp; 63&nbsp; &nbsp; &nbsp;66,32<br />&nbsp; &nbsp; &nbsp;100&nbsp; &nbsp; &nbsp; 30,5&nbsp; &nbsp; 30,50&nbsp; &nbsp; 65&nbsp; &nbsp; &nbsp;65,00</div><br /><br />Cuadro 2. Peso con motor XL<br /><div class="codetitle"><b>Code:</b></div><div class="codecontent">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&#91;&nbsp; &nbsp; &nbsp;4/6&nbsp; &nbsp; &nbsp; &#93; &#91;&nbsp; &nbsp; &nbsp;3/5&nbsp; &nbsp; &nbsp;&#93;<br />Toneladas&nbsp; T.Libre&nbsp; %Libre&nbsp; T.Libre&nbsp; %Libre<br />&nbsp; &nbsp; &nbsp; 70&nbsp; &nbsp; &nbsp; 49&nbsp; &nbsp; &nbsp;70,00&nbsp; &nbsp; &nbsp;52,5&nbsp; &nbsp;75,00<br />&nbsp; &nbsp; &nbsp; 75&nbsp; &nbsp; &nbsp; 52&nbsp; &nbsp; &nbsp;69,33&nbsp; &nbsp; &nbsp;56,5&nbsp; &nbsp;75,33<br />&nbsp; &nbsp; &nbsp; 80&nbsp; &nbsp; &nbsp; 53,5&nbsp; &nbsp;66,88&nbsp; &nbsp; &nbsp;60&nbsp; &nbsp; &nbsp;75,00<br />&nbsp; &nbsp; &nbsp; 85&nbsp; &nbsp; &nbsp; 56&nbsp; &nbsp; &nbsp;65,88&nbsp; &nbsp; &nbsp;64&nbsp; &nbsp; &nbsp;75,29<br />&nbsp; &nbsp; &nbsp; 90&nbsp; &nbsp; &nbsp; 57,5&nbsp; &nbsp;63,89&nbsp; &nbsp; &nbsp;67,5&nbsp; &nbsp;75,00<br />&nbsp; &nbsp; &nbsp; 95&nbsp; &nbsp; &nbsp; 58&nbsp; &nbsp; &nbsp;61,05&nbsp; &nbsp; &nbsp;71&nbsp; &nbsp; &nbsp;74,74<br />&nbsp; &nbsp; &nbsp;100&nbsp; &nbsp; &nbsp; 56,5&nbsp; &nbsp;56,50&nbsp; &nbsp; &nbsp;74,5&nbsp; &nbsp;74,50</div><br /><br />En el caso que nos ocupa en este post, los mechs de asalto, vemos para un movimiento de 4/6, que a partir de 85t (fusión) o 90t para (XL) el peso libre decae, por tanto en con ese peso y factor de movimiento comieza a ser menos eficiente.<br />Y la única ventaja es la posibilidad de llevar más armadura y más estructura interna.<br /><br />De aquí solo podemos ver espacio libre un buen uso del mismo tambien es muy necesário.<br /><br />Perdonen el royo <img src="./images/smilies/icon_biggrin.gif" alt=":D" title="Very Happy" /></div>
+
+					<br clear="all" /><br />
+						<table width="100%" cellspacing="0">
+						<tr valign="middle">
+							<td class="gensmall" align="right">
+														</td>
+						</tr>
+						</table>
+					</td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row2">
+			<td class="profile"><strong><a href="http://classicbattletech.freeforums.org/los-mechs-de-asalto-y-tu-t371.html#wrapheader">Top</a></strong></td>
+			<td><div class="gensmall" style="float: left;">&nbsp;<a href="http://classicbattletech.freeforums.org/member/xanton/"><img src="/styles/skymiles_red/imageset/en/icon_user_profile.gif" alt="Profile" title="Profile" /></a> &nbsp;</div> <div class="gensmall" style="float: right;">&nbsp;</div></td>
+			</tr>
+
+	<tr>
+		<td class="spacer" colspan="2" height="1"><img src="images/spacer.gif" alt="" width="1" height="1" /></td>
+	</tr>
+	</table>
+	<table class="tablebg" width="100%" cellspacing="1">
+	<tr class="row1">
+			<td align="center" valign="middle">
+				<a name="p2378"></a>
+				<b class="postauthor">God and Davion</b>
+			</td>
+			<td width="100%" height="25">
+				<table width="100%" cellspacing="0">
+				<tr>
+									<td class="gensmall" width="100%"><div style="float: left;">&nbsp;<b>Post subject:</b> Re: Los mechs de asalto y tú.</div><div style="float: right;"><img src="/styles/skymiles_red/imageset/icon_post_target.gif" width="12" height="9" alt="Post" title="Post" /><b>Posted:</b> Tue Dec 15, 2009 5:38 pm&nbsp;</div></td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+		
+		<tr class="row1">
+			<td valign="top" class="profile">
+				<table cellspacing="4" align="center" width="150">
+							<tr>
+					<td><img src="/styles/skymiles_red/imageset/en/icon_user_offline.gif" alt="Offline" title="Offline" /></td>
+				</tr>
+							<tr>
+					<td class="postdetails">MIIO</td>
+				</tr>
+							<tr>
+					<td><img src="/download/file.php?avatar=6_1258795457.gif" width="93" height="99" alt="User avatar" /></td>
+				</tr>
+							</table>
+
+				<span class="postdetails">
+					<br /><b>Joined:</b> Thu Nov 15, 2007 8:19 pm<br /><b>Posts:</b> 644<!-- [+] Karma MOD -->
+                                                                                                                <br /><b>Reputation:</b> 5<br />
+
+                                                                                                
+                                                                                <br clear="all" />
+
+                                                                                <!-- [-] Karma MOD -->				</span>
+
+			</td>
+			<td valign="top">
+				<table width="100%" cellspacing="5">
+				<tr>
+					<td>
+					
+						<div class="postbody">Muchas gracias por la tabla Xanton. <br /><br />  Ertywert, el mech del que hablas, el de asalto 4/6/4, es el Victor. No lo he comentado en el informe. No es mediocre. El Victor es el mech con un AC20 más móvil de todo el 3025. Pero tiene que pagar un precio muy alto, el blindaje. Tiene un arma potente y no hace daño a más de 10 casillas y tiene 160 puntos de blindaje (hay otras versiones con menos, pero esas mejor dejárselas a los suicidas). <br /><br />  Normalmente suelen terminar como el Hunchback (Creo que ambos tienen el mismo blindaje), llega a los tiros y revienta por el poco blindaje y el mucho daño (y miedo) que causa.  No es que sea malo, podría ser mejor, pero está bien si se usa en condiciones (evitar recibir disparos a distancia, buscar espaldas, pelear en una ciudad). Eso sí, para hacer daño debe acercarse y cerca es donde le pueden hacer más daño más mechs. Muchos mechs no soportarán un AC20 varias veces, pero el Victor tampoco soportará sus armas varias veces. <br /><br />  El Marauder II y el Marauder 3D tienen las mismas armas. El Marauder de 75 toneladas falla por su falta de blindaje, sus problemas con el calor y su maravillosa tonelada de munición huerfanita en el torso izquierdo para que lo mates con un sólo crítico. La versión 3D está un poco mejor al no tener munición. La 3M está bien por ser un poco más eficaz con el calor. Aun así hay unidades, que comentaré más adelante, que son conocidas como los mechs de asalto de bolsillo. El Hammerhands es el claro ejemplo.</div>
+
+											<span class="postbody"><br />_________________<br /><img src="http://i37.photobucket.com/albums/e62/GrungeVibe/fedsuns.gif" alt="Image" class="reimg" onload="reimg(this);" onerror="reimg(this);" /><br />Agente de Battletech 346.</span>
+					<br clear="all" /><br />
+						<table width="100%" cellspacing="0">
+						<tr valign="middle">
+							<td class="gensmall" align="right">
+														</td>
+						</tr>
+						</table>
+					</td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row1">
+			<td class="profile"><strong><a href="http://classicbattletech.freeforums.org/los-mechs-de-asalto-y-tu-t371.html#wrapheader">Top</a></strong></td>
+			<td><div class="gensmall" style="float: left;">&nbsp;<a href="http://classicbattletech.freeforums.org/member/God%20and%20Davion/"><img src="/styles/skymiles_red/imageset/en/icon_user_profile.gif" alt="Profile" title="Profile" /></a> &nbsp;</div> <div class="gensmall" style="float: right;">&nbsp;</div></td>
+			</tr>
+
+	<tr>
+		<td class="spacer" colspan="2" height="1"><img src="images/spacer.gif" alt="" width="1" height="1" /></td>
+	</tr>
+	</table>
+	<table class="tablebg" width="100%" cellspacing="1">
+	<tr class="row2">
+			<td align="center" valign="middle">
+				<a name="p2382"></a>
+				<b class="postauthor">ERTYWERT</b>
+			</td>
+			<td width="100%" height="25">
+				<table width="100%" cellspacing="0">
+				<tr>
+									<td class="gensmall" width="100%"><div style="float: left;">&nbsp;<b>Post subject:</b> Re: Los mechs de asalto y tú.</div><div style="float: right;"><img src="/styles/skymiles_red/imageset/icon_post_target.gif" width="12" height="9" alt="Post" title="Post" /><b>Posted:</b> Tue Dec 15, 2009 6:39 pm&nbsp;</div></td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+		
+		<tr class="row2">
+			<td valign="top" class="profile">
+				<table cellspacing="4" align="center" width="150">
+							<tr>
+					<td><img src="/styles/skymiles_red/imageset/en/icon_user_offline.gif" alt="Offline" title="Offline" /></td>
+				</tr>
+							<tr>
+					<td class="postdetails">Regular</td>
+				</tr>
+							<tr>
+					<td><img src="/download/file.php?avatar=118_1259651050.jpg" width="150" height="178" alt="User avatar" /></td>
+				</tr>
+							</table>
+
+				<span class="postdetails">
+					<br /><b>Joined:</b> Mon Aug 31, 2009 3:21 pm<br /><b>Posts:</b> 39<!-- [+] Karma MOD -->
+                                                                                                                <br /><b>Reputation:</b> 0<br />
+
+                                                                                                
+                                                                                <br clear="all" />
+
+                                                                                <!-- [-] Karma MOD --><br /><b>Highscores:</b> <a href="/arcade.php?mode=stats&amp;u=118">5</a>				</span>
+
+			</td>
+			<td valign="top">
+				<table width="100%" cellspacing="5">
+				<tr>
+					<td>
+					
+						<div class="postbody">Ese era un detalle que olvidé comentar, la munición despistada esa.</div>
+
+											<span class="postbody"><br />_________________<br /><img src="http://sarna.net/wiki/images/6/67/Lyrcom.jpg" alt="Image" class="reimg" onload="reimg(this);" onerror="reimg(this);" /><br /><span style="color: #BF0000">__________________________________________________</span></span>
+					<br clear="all" /><br />
+						<table width="100%" cellspacing="0">
+						<tr valign="middle">
+							<td class="gensmall" align="right">
+														</td>
+						</tr>
+						</table>
+					</td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr class="row2">
+			<td class="profile"><strong><a href="http://classicbattletech.freeforums.org/los-mechs-de-asalto-y-tu-t371.html#wrapheader">Top</a></strong></td>
+			<td><div class="gensmall" style="float: left;">&nbsp;<a href="http://classicbattletech.freeforums.org/member/ERTYWERT/"><img src="/styles/skymiles_red/imageset/en/icon_user_profile.gif" alt="Profile" title="Profile" /></a> &nbsp;</div> <div class="gensmall" style="float: right;">&nbsp;</div></td>
+			</tr>
+
+	<tr>
+		<td class="spacer" colspan="2" height="1"><img src="images/spacer.gif" alt="" width="1" height="1" /></td>
+	</tr>
+	</table>
+<div style="margin: 12px;"><script type="text/javascript" src="http://w.sharethis.com/widget/?tabs=web%2Cpost%2Cemail&amp;charset=utf-8&amp;style=rotate&amp;publisher=a8e92e69-614d-45dc-b340-f037d1ba58a4"></script></div>	<table width="100%" cellspacing="1">
+	<tr>
+		<td align="left" valign="middle" nowrap="nowrap">
+				</td>
+					<td class="nav" valign="middle" nowrap="nowrap">&nbsp;Page <strong>1</strong> of <strong>1</strong><br /></td>
+			<td class="gensmall" nowrap="nowrap">&nbsp;[ 6 posts ]&nbsp;</td>
+			<td class="gensmall" width="100%" align="right" nowrap="nowrap"></td>
+			</tr>
+	</table>
+
+</div>
+
+<div id="pagefooter"></div>
+
+<br clear="all" />
+
+<table class="tablebg" width="100%" cellspacing="1" cellpadding="0" style="margin-top: 5px;">
+	<tr>
+		<td class="row1">
+			<p class="breadcrumbs"><a href="/index.php">Board index</a> &#187; <a href="http://classicbattletech.freeforums.org/classicbattletech-f5.html">ClassicBattletech</a> &#187; <a href="http://classicbattletech.freeforums.org/salon-de-oficiales-f22.html">Salón de oficiales</a></p>
+			<p class="datetime"><a style="font-weight:bold;" href="/contact.php">Contact Us</a> | All times are UTC </p>
+		</td>
+	</tr>
+	</table>	<br clear="all" />
+
+	<table class="tablebg" width="100%" cellspacing="1">
+	<tr>
+		<td class="cat"><h4>Who is online</h4></td>
+	</tr>
+	<tr>
+		<td class="row1"><p class="gensmall">Users browsing this forum: <span style="color: #9E8DA7;" class="username-coloured">Alexa [Bot]</span> and 0 guests</p></td>
+	</tr>
+	</table>
+
+<br clear="all" />
+
+<table width="100%" cellspacing="1">
+<tr>
+	<td width="40%" valign="top" nowrap="nowrap" align="left"></td>
+	<td align="right" valign="top" nowrap="nowrap"><span class="gensmall">You <strong>cannot</strong> post new topics in this forum<br />You <strong>cannot</strong> reply to topics in this forum<br />You <strong>cannot</strong> edit your posts in this forum<br />You <strong>cannot</strong> delete your posts in this forum<br />You <strong>cannot</strong> post attachments in this forum<br /></span></td>
+</tr>
+</table>
+
+<br clear="all" />
+
+<table width="100%" cellspacing="0">
+<tr>
+	<td></td>
+	<td align="right">	<form method="post" name="jumpbox" action="http://classicbattletech.freeforums.org/viewforum.php" onsubmit="if(document.jumpbox.f.value == -1){return false;}">
+
+	<table cellspacing="0" cellpadding="0" border="0">
+	<tr>
+		<td nowrap="nowrap"><span class="gensmall">Jump to:</span>&nbsp;<select name="f" onchange="if(this.options[this.selectedIndex].value != -1){ document.forms['jumpbox'].submit() }">
+
+					<option value="-1">Select a forum</option>
+		<option value="-1">------------------</option>			<option value="5">ClassicBattletech</option>
+					<option value="1">&nbsp; &nbsp;Discusión general</option>
+					<option value="24">&nbsp; &nbsp;&nbsp; &nbsp;Noticias</option>
+					<option value="2">&nbsp; &nbsp;Presentaciones</option>
+					<option value="3">&nbsp; &nbsp;Mundo Battletech</option>
+					<option value="15">&nbsp; &nbsp;Reglamento</option>
+					<option value="21">&nbsp; &nbsp;&nbsp; &nbsp;Traducciones</option>
+					<option value="22" selected="selected">&nbsp; &nbsp;Salón de oficiales</option>
+					<option value="23">&nbsp; &nbsp;Consultorio</option>
+					<option value="25">Workshop</option>
+					<option value="16">&nbsp; &nbsp;Miniaturas</option>
+					<option value="26">&nbsp; &nbsp;Arsenal</option>
+					<option value="27">&nbsp; &nbsp;Programas</option>
+					<option value="6">Off Topics</option>
+					<option value="4">&nbsp; &nbsp;Juegos</option>
+					<option value="18">&nbsp; &nbsp;Moe's bar</option>
+					<option value="8">&nbsp; &nbsp;Videos</option>
+					<option value="19">&nbsp; &nbsp;El zoco persa</option>
+		
+		</select>&nbsp;<input class="btnlite" type="submit" value="Go" /></td>
+	</tr>
+	</table>
+
+	</form>
+</td>
+</tr>
+</table>
+
+
+        <tr>
+
+                <td class="genmed" colspan="2">
+
+              <div class="forabg" style="background-color: #">
+
+                 <div class="inner"><span class="corners-top"><span></span></span>
+
+       
+
+                 <div id="red-bar">
+
+                   <div style="text-align:center;">
+
+                    <a href="http://mechispania.wordpress.com"  title="Blog de mechispania">Blog de mechispania</a> &nbsp; <strong>&#8249;</strong> &nbsp; <a href="http://www.classicbattletech.es"  title="classicbattletech.es">classicbattletech.es</a>&nbsp;
+                   </div>  
+
+                 </div>
+
+       
+
+                 <span class="corners-bottom"><span></span></span></div>
+
+              </div>     
+
+            </td>
+
+        </tr>
+
+   </div>
+<center>
+<script type="text/javascript">
+<!--
+google_ad_client="pub-4984434435586733";
+//google_alternate_ad_url="http://www.freeforums.org/728.html";
+google_ad_width=728;
+google_ad_height=90;
+google_ad_format="728x90_as";
+google_ad_type="text_image";
+google_ad_channel="3436615592";
+google_color_border="FFFFFF";
+google_color_bg="FFFFFF";
+google_color_link="33335A";
+google_color_url="D6D8D8";
+google_color_text="D6D8D8";
+google_ad_output = "html";
+//-->
+</script>
+<script type="text/javascript" src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+</center>
+<!--
+	We request you retain the full copyright notice below including the link to www.phpbb.com.
+	This not only gives respect to the large amount of time given freely by the developers
+	but also helps build interest, traffic and use of phpBB3. If you (honestly) cannot retain
+	the full copyright we ask you at least leave in place the "Powered by phpBB" line, with
+	"phpBB" linked to www.phpbb.com. If you refuse to include even this then support on our
+	forums may be affected.
+
+	The phpBB Group : 2006
+//-->
+
+      <center><div class="copyright">      Powered by <a href="http://www.phpbb.com/">phpBB</a> &copy; 2000, 2002, 2005, 2007 phpBB Group
+        <br />Hosted by FreeForums.org | Create a <a href="http://www.freeforums.org" target="_blank">free forum</a></span>
+                  </div></center>
+</div>
+</div>
+
+<!-- Start of StatCounter Code -->
+<script type="text/javascript" language="javascript"> var sc_project=2226909; var sc_invisible=1; var sc_partition=20; var sc_security="ca7992a9"; var sc_remove_link=1; </script>
+
+<script type="text/javascript" language="javascript" src="http://www.statcounter.com/counter/counter.js"></script><noscript><img [^] src="http://c21.statcounter.com/counter.php?sc_project=2226909&java=0&security=ca7992a9&invisible=1" [^] alt="web stats" border="0"> </noscript>
+<!-- End of StatCounter Code -->
+
+<!-- Start of Forum StatCounter Code -->
+<script type="text/javascript">
+var sc_project=5000638;
+var sc_invisible=0;
+var sc_partition=49;
+var sc_security="8f3b1cb6";
+</script>
+<script type="text/javascript" src="http://www.statcounter.com/counter/counter_xhtml.js"></script>
+<noscript><div class="statcounter">
+<a class="statcounter" href="http://www.statcounter.com/"><img class="statcounter" src="http://c.statcounter.com/5000638/0/8f3b1cb6/0/" alt="web analytics" /></a>
+</div></noscript>
+<!-- End of Forum StatCounter Code -->
+
+<script type="text/javascript" 
+src="http://freeforumsorg.skimlinks.com/api/skimlinks.js"></script>
+<script type="text/javascript">
+var skimlinks_pub_id = '593X1004';
+var skimlinks_target = '_blank';
+skimlinks();
+</script>
+<script src="http://www.google-analytics.com/urchin.js" type="text/javascript"> </script> <script type="text/javascript"> _uacct = "UA-2387225-1"; urchinTracker(); </script>
+</body>
+ 
+</html>

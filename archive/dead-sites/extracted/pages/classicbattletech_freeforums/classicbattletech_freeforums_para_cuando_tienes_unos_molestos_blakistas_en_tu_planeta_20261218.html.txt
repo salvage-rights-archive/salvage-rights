@@ -1,0 +1,327 @@
+SOURCE: http://classicbattletech.freeforums.org:80/viewtopic.php?f=26&t=367
+WAYBACK CAPTURE: 20091220201439
+FILE: pages/classicbattletech_freeforums/classicbattletech_freeforums_para_cuando_tienes_unos_molestos_blakistas_en_tu_planeta_20261218.html
+TITLE: ClassicBattletech.es » View topic - Para cuando tienes unos molestos Blakistas en tu planeta...
+
+|
+Portal
+Arcade
+Calendar
+Chat
+FAQ
+|
+Last visit was: Sun Dec 20, 2009 8:14 pm |
+It is currently Sun Dec 20, 2009 8:14 pm
+|
+Blog de mechispania   ‹   classicbattletech.es
+|
+Board index » Workshop » Arsenal
+Contact Us | All times are UTC
+|
+Para cuando tienes unos molestos Blakistas en tu planeta...
+|
+Page 1 of 1
+|
+[ 8 posts ]  |
+|
+|
+Previous topic | Next topic   |
+|
+Author |
+Message |
+Mekorig
+|
+Post subject: Para cuando tienes unos molestos Blakistas en tu planeta...
+Posted: Fri Dec 11, 2009 12:58 am
+|
+|
+|
+Regular |
+|
+Joined: Sun Nov 15, 2009 11:02 pm
+Posts: 58
+Reputation: 0
+Location: La Periferia...osea, Argentina, Buenos Aires
+|
+Unmech que tiene las tres "B" , Bueno, Barato y Bonito. Una simple reconversion del Banshee para 3075. Tan basica que se puede hacer hasta en una dropship.
+Quote:
+Banshee BNC-3R
+Rules Level: Tournament Legal
+Tech Base: Inner Sphere
+Era: Clan Invasion
+Tech Rating/Era Availability: E/X-X-F
+Chassis Config: Biped
+Production Year: 3075
+Mass: 95 tons
+Cost: 13.683.377 C-Bills
+Battle Value: 2.030
+Chassis: Unknown
+Power Plant: Unknown 380 Fusion Engine
+Walking Speed: 43.0 km/h (53.75 km/h)
+Maximum Speed: 64.5 km/h (86.0 km/h)
+Jump Jets: None
+Armor: Unknown Standard
+Armament:
+2 Snub-Nose PPCs
+1 Small Laser
+1 Guardian ECM Suite
+1 C3 Computer (Slave)
+1 TAG
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+================================================================================
+Equipment Type Rating Mass
+--------------------------------------------------------------------------------
+Internal Structure: 145 points 9,50
+Engine: Fusion Engine 380 41,00
+Walking MP: 4 (5)
+Running MP: 6 (8)
+Jumping MP: 0
+Heat Sinks: Single 13 3,00
+Gyro: Standard Gyro 4,00
+Cockpit: Standard 3,00
+Actuators: L: SH+UA+LA+H R: SH+UA+LA+H
+TSM Locations: 2 RT, 2 LL, 2 RL
+Armor: Standard AV - 293 18,50
+Internal Armor
+Structure Factor
+Head 3 9
+Center Torso 30 45
+Center Torso (rear) 15
+L/R Torso 20 30
+L/R Torso (rear) 10
+L/R Arm 16 32
+L/R Leg 20 40
+================================================================================
+Equipment Location Heat Critical Mass
+--------------------------------------------------------------------------------
+Snub-Nose PPC RT 10 2 6,00
+TAG RT 0 1 1,00
+Snub-Nose PPC LT 10 2 6,00
+C3 Computer (Slave) LT 0 1 1,00
+Guardian ECM Suite CT 0 2 1,50
+Small Laser HD 1 1 0,50
+_________________
+CBT en Argentina - El Blog Battletechero de Argentina
+|
+|
+|
+Top |
+|
+|
+Leonard Longshoot
+|
+Post subject: Re: Para cuando tienes unos molestos Blakistas en tu planeta...
+Posted: Fri Dec 11, 2009 8:54 am
+|
+|
+|
+Veterano |
+|
+Joined: Mon Oct 26, 2009 7:25 pm
+Posts: 115
+Reputation: 5
+Location: Sta Coloma Gramanet
+Highscores: 2
+|
+la verdad es que mejora el diseño original, pero claro con tecnologia del 3075, me viene a la cabeza algo asi como si tuvieras un viejo ordenador y le compras componentes nuevos para mejorarlo.
+_________________
+|
+|
+|
+Top |
+|
+|
+Mekorig
+|
+Post subject: Re: Para cuando tienes unos molestos Blakistas en tu planeta...
+Posted: Fri Dec 11, 2009 3:06 pm
+|
+|
+|
+Regular |
+|
+Joined: Sun Nov 15, 2009 11:02 pm
+Posts: 58
+Reputation: 0
+Location: La Periferia...osea, Argentina, Buenos Aires
+|
+Y...si te pones a pensar, en canon creo que la tipica cuando tenias un Banshee-3E era cambiarlo a -3S cuando pudieras, claro esta, despues de que los liranos desarrollaron la variante -3S. Pero los TRO dicen que los Banshee se hicieron en masa por la Hegemonia Terrestre por no recuerdo cuantos cientos de años, asi que deben quedar varios, y esta conversion les de una nueva vida como unidades de Asaslto contra blakistas.
+_________________
+CBT en Argentina - El Blog Battletechero de Argentina
+|
+|
+|
+Top |
+|
+|
+Dobleseis
+|
+Post subject: Re: Para cuando tienes unos molestos Blakistas en tu planeta...
+Posted: Fri Dec 11, 2009 6:29 pm
+|
+|
+|
+Regular |
+|
+Joined: Wed Nov 18, 2009 4:59 pm
+Posts: 56
+Reputation: 0
+Location: En mi casa
+|
+Creo que voy a meter la pata. Pero bueno... El C3 no queda inhabilitado con el ECM suite?.
+_________________
+Dave Ortega Mechwarrior #5446
+|
+|
+|
+Top |
+|
+|
+Darkawa
+|
+Post subject: Re: Para cuando tienes unos molestos Blakistas en tu planeta...
+Posted: Fri Dec 11, 2009 6:59 pm
+|
+|
+|
+Site Admin |
+|
+Joined: Fri Aug 31, 2007 9:37 pm
+Posts: 617
+Reputation: 0
+Location: Sant Boi de Llobregat
+Highscores: 1
+|
+Dobleseis wrote:
+Creo que voy a meter la pata. Pero bueno... El C3 no queda inhabilitado con el ECM suite?.
+El ECM solo inhabilita los dispositivos electrónicos de las unidades enemigas. Este mech está pensado para hacer de spoter mientras reparte estopa a base de patadas y puñetazos, los CPP cortos sirven para repartir estopa mientras llega la hora de las tortas o mientras espera la llegada de los Arrows.
+En resumen esta unidad está diseñada para acercarse al enemigo y servir de observador mediante su EAB y su red C3 a la vez que inhabilita la red C3i de la unidad de Blake.
+_________________
+Por, ella, origen y solución de todos los problemas del hombre. ¿Quien no ha querido tomarse una Duff en el bar de Moe?
+|
+|
+|
+Top |
+|
+|
+God and Davion
+|
+Post subject: Re: Para cuando tienes unos molestos Blakistas en tu planeta...
+Posted: Fri Dec 11, 2009 7:52 pm
+|
+|
+|
+MIIO |
+|
+Joined: Thu Nov 15, 2007 8:19 pm
+Posts: 644
+Reputation: 5
+|
+Por lo que decían en el TRO 3025 quedaban unos 800. No todos estaban en manos Steiner, hay unos cuantos que son versiones diferentes al original como uno de Marik con un AC20 y otro (creo que Kurita) con 2 PPC. Por lo que pueden quedar unos 600-700 en manos Steiner en 3025. De ahí a convertirlos todos a 3S es difícil. Otra cosa es que se volvieron a fabricar de nuevo (pero no muchas cantidades (10 al año) el 3S, luego el 5S en el 3050 y luego el 6S, 7S y 8S en el 3060 y 3075. Pueden quedar muchos de esos mechs 3E todavía por ahí.
+La conversión es buena. Le falta algo, convertir los radiadores a dobles. Creo que se puede hacer sin tener que quitar ninguno del interior, sólo es del motor. De todas maneras, es un mech con mucha chapa, un movimiento normal, armas de corto alcance y ataques físicos peligrosos. Está bien. Y lo mejor es que se puede hacer con cierta facilidad.
+_________________
+Agente de Battletech 346.
+|
+|
+|
+Top |
+|
+|
+Mekorig
+|
+Post subject: Re: Para cuando tienes unos molestos Blakistas en tu planeta...
+Posted: Sat Dec 12, 2009 10:52 pm
+|
+|
+|
+Regular |
+|
+Joined: Sun Nov 15, 2009 11:02 pm
+Posts: 58
+Reputation: 0
+Location: La Periferia...osea, Argentina, Buenos Aires
+|
+God and Davion wrote:
+Por lo que decían en el TRO 3025 quedaban unos 800. No todos estaban en manos Steiner, hay unos cuantos que son versiones diferentes al original como uno de Marik con un AC20 y otro (creo que Kurita) con 2 PPC. Por lo que pueden quedar unos 600-700 en manos Steiner en 3025. De ahí a convertirlos todos a 3S es difícil. Otra cosa es que se volvieron a fabricar de nuevo (pero no muchas cantidades (10 al año) el 3S, luego el 5S en el 3050 y luego el 6S, 7S y 8S en el 3060 y 3075. Pueden quedar muchos de esos mechs 3E todavía por ahí.
+La conversión es buena. Le falta algo, convertir los radiadores a dobles. Creo que se puede hacer sin tener que quitar ninguno del interior, sólo es del motor. De todas maneras, es un mech con mucha chapa, un movimiento normal, armas de corto alcance y ataques físicos peligrosos. Está bien. Y lo mejor es que se puede hacer con cierta facilidad.
+Los radiadores los deje simples para poder activar el Miomero de Triple Fuerza (TSM). 2 SNPPC (20) + Correr (2) - 13: 9 NUMERO MAGICO. Si caminas siempre podes disparar el Laser Pequeño al aire para generar calor. Estamos hablando de puñetazos de 18 puntos de daño, o patadas de 36.
+_________________
+CBT en Argentina - El Blog Battletechero de Argentina
+|
+|
+|
+Top |
+|
+|
+God and Davion
+|
+Post subject: Re: Para cuando tienes unos molestos Blakistas en tu planeta...
+Posted: Sat Dec 12, 2009 11:41 pm
+|
+|
+|
+MIIO |
+|
+Joined: Thu Nov 15, 2007 8:19 pm
+Posts: 644
+Reputation: 5
+|
+Cielos, no me había fijado en el TSM. Entonces la cosa cambia y mucho... para peor. El que se enfrente a esto no va a ganar para disgustos.
+Hay un Banshee con TSM y es una bestia parda. Este va por el mismo camino y es mucho más barato. Un mech 5/8 con una patada de 38 puntos de daño.
+_________________
+Agente de Battletech 346.
+|
+|
+|
+Top |
+|
+|
+|
+Page 1 of 1
+|
+[ 8 posts ]  |
+|
+Board index » Workshop » Arsenal
+Contact Us | All times are UTC
+|
+Who is online
+|
+Users browsing this forum: Alexa [Bot] and 0 guests
+|
+|
+You cannot post new topics in this forum
+You cannot reply to topics in this forum
+You cannot edit your posts in this forum
+You cannot delete your posts in this forum
+You cannot post attachments in this forum
+|
+|
+Jump to:
+Select a forum
+------------------ ClassicBattletech
+Discusión general
+Noticias
+Presentaciones
+Mundo Battletech
+Reglamento
+Traducciones
+Salón de oficiales
+Consultorio
+Workshop
+Miniaturas
+Arsenal
+Programas
+Off Topics
+Juegos
+Moe's bar
+Videos
+El zoco persa
+|
+|
+Blog de mechispania   ‹   classicbattletech.es
+|
+Powered by phpBB © 2000, 2002, 2005, 2007 phpBB Group
+Hosted by FreeForums.org | Create a free forum

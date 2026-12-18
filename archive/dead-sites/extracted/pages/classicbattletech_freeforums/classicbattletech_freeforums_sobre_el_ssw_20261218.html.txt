@@ -1,0 +1,344 @@
+SOURCE: http://classicbattletech.freeforums.org/post7319.html
+WAYBACK CAPTURE: 20111211093401
+FILE: pages/classicbattletech_freeforums/classicbattletech_freeforums_sobre_el_ssw_20261218.html
+TITLE: ClassicBattletech.es » Ver Tema - Sobre el SSW.
+
+|
+Portal
+Identificarse
+Register
+Arcade
+Calendar
+Chat
+FAQ
+Search
+|
+|
+It is currently Dom Dic 11, 2011 10:34 am
+|
+View unanswered posts | View active topics
+Board index » Workshop » Programas
+Contact Us | All times are UTC + 1 hour
+|
+Welcome |
+Bienvenido a ClassicBattletech.es
+Estás accediendo como invitado con un acceso limitado a muchas funciones del foro. Registrandote en nuestra comunidad, podrás escribir en el foro y enviar mensajes privados con otros miembros, responder encuestas, subir contenidos y otras características especiales.
+|
+Sobre el SSW.
+|
+Página 1 de 1
+|
+[ 10 mensajes ]  |
+|
+Imprimir vista
+|
+Tema previo | Siguiente tema   |
+|
+Author |
+Message |
+Dobleseis
+|
+Post subject: Sobre el SSW.
+Posted: Mar Ene 04, 2011 5:10 pm
+|
+|
+|
+Elite |
+|
+Joined: Mié Nov 18, 2009 5:59 pm
+Posts: 202
+Location: En mi casa
+Has thanked: 0 time
+Have thanks: 0 time
+|
+Buenas y Feliz Año nuevo a todos:
+La duda en cuestión es, si sabe alguién si SSW actualiza su base de datos regularmente y como bajarme la susodicha en el caso de que la hayan actualizado.
+Eso es todo. Lo pregunto porque perdí el enlace de donde me baje la base de datos y no encuentro la manera de verificarlo por mis medios. Gracias anticipadas.
+_________________
+Dave Ortega Mechwarrior #5446 -"Nunca discutas con un idiota, pues te rebajará a su nivel, te llevará a su terreno y te acabará ganando con su mayor experiencia"- Anónimo.
+|
+|
+|
+Top |
+|
+|
+God and Davion
+|
+Post subject: Re: Sobre el SSW.
+Posted: Mar Ene 04, 2011 9:14 pm
+|
+|
+|
+MIIO |
+|
+Joined: Jue Nov 15, 2007 9:19 pm
+Posts: 1900
+Has thanked: 0 time
+Have thanks: 7 time
+|
+http://www.solarisskunkwerks.com/downloads
+Te vas a la sección Record Sheets. Eso te descarga el "Master", un archivo con todas las fichas organizadas. Bueno, no todas, se han comprometido a no sacar fichas nuevas hasta que pasen un par de meses desde la publicación. ASí que le faltan unas pocas unidades, empezando por las del RS3085.
+Una vez tengas el archivo te vas a SSW, le das a open file y en la pantalla de Select Mech(s) le das al segundo icono empezando por la izquierda en la esquina superior izquierda. Ahí seleccionarás el archivo que será tu base de datos. Elige el archivo "master" y solucionado.
+_________________
+Imperialista Davion sin complejos.
+|
+|
+|
+Top |
+|
+|
+Dobleseis
+|
+Post subject: Re: Sobre el SSW.
+Posted: Mié Ene 05, 2011 1:11 pm
+|
+|
+|
+Elite |
+|
+Joined: Mié Nov 18, 2009 5:59 pm
+Posts: 202
+Location: En mi casa
+Has thanked: 0 time
+Have thanks: 0 time
+|
+Gracias G&D; recibido. El procedimiento para trabajar con el lo sabía la curiosidad era para con los nuevos mech´s. Le hecharé un vistazo.
+Gracias de nuevo.
+_________________
+Dave Ortega Mechwarrior #5446 -"Nunca discutas con un idiota, pues te rebajará a su nivel, te llevará a su terreno y te acabará ganando con su mayor experiencia"- Anónimo.
+|
+|
+|
+Top |
+|
+|
+Dobleseis
+|
+Post subject: Re: Sobre el SSW.
+Posted: Mié Ene 05, 2011 1:14 pm
+|
+|
+|
+Elite |
+|
+Joined: Mié Nov 18, 2009 5:59 pm
+Posts: 202
+Location: En mi casa
+Has thanked: 0 time
+Have thanks: 0 time
+|
+Siguiendo con el tema: Aviso a navegantes; tienen la base de datos actualizada hasta "XTRO-DAVION" y "MISERY". Por si alguién está interesado y le picaba la curiosidad como yo.
+_________________
+Dave Ortega Mechwarrior #5446 -"Nunca discutas con un idiota, pues te rebajará a su nivel, te llevará a su terreno y te acabará ganando con su mayor experiencia"- Anónimo.
+|
+|
+|
+Top |
+|
+|
+almagrorihuela
+|
+Post subject: Re: Sobre el SSW.
+Posted: Sab Abr 09, 2011 10:35 pm
+|
+|
+|
+Regular |
+Joined: Sab Mar 05, 2011 3:30 pm
+Posts: 28
+Has thanked: 0 time
+Have thanks: 0 time
+|
+Perdonad la cuestion pero, ¿¿Como se instala esto para que cargue Mechs?? xD
+|
+|
+|
+Top |
+|
+|
+Darkawa
+|
+Post subject: Re: Sobre el SSW.
+Posted: Dom Abr 10, 2011 7:12 am
+|
+|
+|
+Site Admin |
+|
+Joined: Vie Ago 31, 2007 10:37 pm
+Posts: 1922
+Location: Sant Boi de Llobregat
+Has thanked: 7 time
+Have thanks: 2 time
+Highscores: 1
+|
+el SSW es un programa en Java tienes que tener el Java virtual machine de Sun y descomprimir el zip, esto te creará una carpeta donde le hayas indicado donde encontrarás un ejecutable de Java. Lo ejecutas y tirar millas, no necesitas más instalación.
+_________________
+No se vive celebrando victorias, sino superando derrotas.
+Ernesto "Che" Guevara
+Hoy me he levantado revolucionario
+|
+|
+|
+Top |
+|
+|
+almagrorihuela
+|
+Post subject: Re: Sobre el SSW.
+Posted: Dom Abr 10, 2011 10:11 am
+|
+|
+|
+Regular |
+Joined: Sab Mar 05, 2011 3:30 pm
+Posts: 28
+Has thanked: 0 time
+Have thanks: 0 time
+|
+¿¿En el SSW estan tambien tanques,aviones y demas???
+|
+|
+|
+Top |
+|
+|
+God and Davion
+|
+Post subject: Re: Sobre el SSW.
+Posted: Dom Abr 10, 2011 10:39 am
+|
+|
+|
+MIIO |
+|
+Joined: Jue Nov 15, 2007 9:19 pm
+Posts: 1900
+Has thanked: 0 time
+Have thanks: 7 time
+|
+No, están preparando la versión para tanques... de momento para tanques, helicópteros y demás descárgate el megameklab
+_________________
+Imperialista Davion sin complejos.
+|
+|
+|
+Top |
+|
+|
+almagrorihuela
+|
+Post subject: Re: Sobre el SSW.
+Posted: Dom Abr 10, 2011 11:16 am
+|
+|
+|
+Regular |
+Joined: Sab Mar 05, 2011 3:30 pm
+Posts: 28
+Has thanked: 0 time
+Have thanks: 0 time
+|
+Y que me decis del Heavy Metal, el de pago... ¿con cual os quedariais?
+|
+|
+|
+Top |
+|
+|
+xanton
+|
+Post subject: Re: Sobre el SSW.
+Posted: Dom Abr 10, 2011 4:10 pm
+|
+|
+|
+Loki |
+|
+Joined: Mié Oct 24, 2007 8:45 am
+Posts: 544
+Location: Tharkard
+Has thanked: 1 time
+Have thanks: 1 time
+Highscores: 1
+|
+El HMP es un programa bueno pero esta desfasado, no sólo en fichas, sino tambien en equipamiento y tiene problemas con el cálculo del BV2.0.
+Pero no obstánte es muy útil porque tiene la posibilidad de crear fichas de tanques, barcos y Vtols.
+El SSW es gratis y esta actualizado, por tanto para mechs no ha duda SSW, para el resto HMP.
+|
+|
+|
+Top |
+|
+|
+Display posts from previous: Todos los mensajes 1 día 7 días 2 semanas 1 mes 3 meses 6 meses 1 año   Sort by Autor Fecha publicación Asunto Ascendente Descendente   |
+|
+Página 1 de 1
+|
+[ 10 mensajes ]  |
+|
+Board index » Workshop » Programas
+Contact Us | All times are UTC + 1 hour
+|
+Who is online
+|
+Usuarios navegando por este Foro: No hay usuarios registrados visitando el Foro y 0 invitados
+|
+|
+No puede abrir nuevos temas en este Foro
+No puede responder a temas en este Foro
+No puede editar sus mensajes en este Foro
+No puede borrar sus mensajes en este Foro
+No puede enviar adjuntos en este Foro
+|
+Search for: |
+Jump to:
+Select a forum
+------------------
+ClassicBattletech
+Noticias
+Discusión general
+Presentaciones
+Mundo Battletech
+Reglamento
+Salón de oficiales
+Consultorio
+Roleos y partidas
+Donde jugar
+Propuestas
+Tambores de Guerra
+Liga NBT
+TRO 2011
+Vehiculos Esfera Interior
+Mechs Esfera Interior
+Vehículos de los clanes
+Mechs de los clanes
+Otras unidades
+Workshop
+Taller de pintura
+Arsenal
+Programas
+Off Topics
+Juegos
+Moe's bar
+Videos
+El zoco persa
+|
+|
+Donate Now
+Hosted by FreeForums.org | Create a free forum | Powered by phpBB
+A Member of the Crowdgather Forum Community
+About FreeForums
+|
+Legal / TOS
+|
+Privacy
+|
+Terms of Use
+|
+Advertise Here
+|
+Investors
+| Contact FreeForums.org
+Report Violation
+suspicion-preferred

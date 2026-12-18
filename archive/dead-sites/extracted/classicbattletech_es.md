@@ -20151,3 +20151,388 @@ FRONTAL                                           ROMMEL   ROMMEL
             ARMADURA DE                                    ARMADURA DE
          COMBATE                                              COMBATE
 
+## Classicbattletech.es » XTRO Gladiators ya a la venta.
+
+- Local file: `pages/classicbattletech_es/classicbattletech_es_20100410_xtro_gladiators_ya_a_la_venta_20261218.html`
+- Source: http://www.classicbattletech.es:80/2010/04/10/xtro-gladiators-ya-a-la-venta/
+- Wayback capture: 20101213045332
+
+Inicio
+Quienes somos
+Glosario
+Inicio
+> Noticias > XTRO Gladiators ya a la venta.
+XTRO Gladiators ya a la venta.
+Sábado, 10 de abril de 2010
+Darkawa Dejar un comentario
+Ir a comentarios
+El 6 de abril salió a la venta el XTRO Gladiators. Todos los modelos del libro son variantes de modelos ya existentes a excepción de  el Exoesqueleto para gladiadores “La araña”. Todas las unidades incluyen algún tipo de equipo experimental del Tactical Operations, y que sitio más apropiado para probar equipo experimental que las arenas de gladiadores.
+La descarga del archivo cuesta 4.95$ e incluye las hojas de control de todas las unidades.
+Para adquirir el PDF podeis seguir el siguiente enlace http://www.classicbattletech.com/index.php?action=products&mode=full&id=292
+La lista de unidades que hay en el libro son las siguientes:
+Mechs
+VAL-NT-JX VALIANT “HOT KNIFE”
+TR2-X WRAITH “ALEXANDER”
+SP2-X SPATHA “WARLORD”
+JG-R9TX1 JUGGERNAUT “LEAPIN’ LIL”
+WHM-X7 WARHAMMER “THE LICH” Este modelo dispondrá de miniatura en Iron Wind Metals
+Mech industrial
+ED-XX CROSSCUT “ICABOD”
+Vehículos
+BANDIT “WARTHOG”
+MINION “SILVER BULLET”
+MANTICORE “THE BALLISTA”
+Exoesqueleto y Armaduras de combate
+GLADIATOR EXOSKELETON “THE SPIDER”
+GRAY DEATH SCOUT “THE WILLOW WISPS”
+INNER SPHERE STANDARD “HIVE”
+KANAZUCHI “CYCLOPS”
+Categories: Noticias Tags:
+Comentarios (0)
+Referencias (1)
+Dejar un comentario
+Referencia
+Sin comentarios aún.
+Domingo, 11 de abril de 2010 a las 02:53 | #1
+Tweets that mention Classicbattletech.es » XTRO Gladiators ya a la venta. — Topsy.com
+Nombre (requerido)
+e-Mail (no será publicado) (requerido)
+Sitio web
+Suscribirse a los comentarios
+Movimientos en Mektek. Mechwarrior 4 Gratis
+Nuevo XTRO a punto de salir
+RSS
+Google
+Youdao
+Xian Guo
+Zhua Xia
+My Yahoo!
+newsgator
+Bloglines
+iNezha
+Red de Rol
+Classicbattletech.es también ES
+Battlebunker
+Battletech News
+Classic Battletech en Argentina
+Federación Española de Mechwarrior
+Foro "provisional" de classicbattletech.es
+Irregulares de Cranston Snord
+Classicbattletech.es ES gracias a
+www.battletech.es
+Anterior página oficial, por diferentes motivos no se a actualizado la página desde 2008, el foro todavía registra cierta actividad y su base de datos y documentos no es despreciable.
+Descargas
+Mechcommander
+Reglas de inicio rápido
+Enlaces oficiales
+Battlecorps
+Battletech.com
+Camo Specs onlin
+Catalysts Game Labs
+Classicbattletech.com
+Heavy Metal Software Home Page
+Ironwind Metals
+classicbattletech.es
+Promociona también tu página
+Entradas recientes
+A Time of War ya tiene fecha de salida.
+Novedades en la edición impresa de A Time of War
+Volvemos a la carga
+Nueva caja básica. Próximamente.
+Novedades GenCon 3/3
+Conectate con Facebook
+User:
+Pass:
+Forgot?
+Registrarse
+Estación HPG
+Registrarse
+Acceder
+RSS de las entradas
+RSS de los comentarios
+WordPress.org
+Categories
+Eventos
+Informe
+MekTek
+Noticias
+Noticias Catalyst
+Preview
+torneos
+Uncategorized
+Blogroll
+Battlebunker
+Battlecorps
+Battletech News
+Battletech.com
+Camo Specs onlin
+Catalysts Game Labs
+Classic Battletech en Argentina
+Classicbattletech.com
+Federación Española de Mechwarrior
+Foro "provisional" de classicbattletech.es
+Heavy Metal Software Home Page
+Ironwind Metals
+Irregulares de Cranston Snord
+Mechcommander
+Reglas de inicio rápido
+www.battletech.es
+Etiquetas
+A Time of War
+Battletch
+Battletech
+Caja básica
+Catalyst Games Labs
+Edición limitada
+Internet
+Lanzamiento impreso
+Lanzamientos
+Megamek
+Novedades
+reglamentos
+rol
+Torneo
+torneos
+Arriba
+WordPress
+Copyright © 2009-2010 Classicbattletech.es
+Tema por NeoEase . Valido XHTML 1.1 y CSS 3 .
+Analytics Plugin created by Cheap Web Hosting - ﻿Powered by Tommy Hilfiger Sandals and Human Services Degree .
+
+## Classicbattletech.es » 2012 » septiembre
+
+- Local file: `pages/classicbattletech_es/classicbattletech_es_201209_month_archive_20261218.html`
+- Source: http://www.classicbattletech.es/2012/09/
+- Wayback capture: 20160330081012
+
+Inicio
+Quienes somos
+Comunidad Hispana de Mumble
+Fe de Erratas
+Podcast
+Archivo
+Archivo para septiembre, 2012
+Ya ha salido el segundo Battlecast
+Domingo, 30 de septiembre de 2012
+Darkawa 2 comentarios
+Podéis escucharlos desde aquí o descargarlo de la página en Ivox
+Categories: Uncategorized Tags:
+Mechwarrior Online será portada de PCGAMER en el número de Octubre
+Lunes, 24 de septiembre de 2012
+Darkawa Sin comentarios
+Fuente Battletech-Mechwarrior.org
+Portada de la versión en papel
+Portada de la versión digital
+Nuestra página amiga ha hecho saltar la liebre en el mundillo en castellano:
+Desde la página de Mechwarrior Online se anuncia que en el próximo número de la revista PCGAMER (versión USA) aparecerá en la portada principal de manera destacada el juego. En este número de esta famosa revista se dedicará un largo artículo a presentar el juego incluyendo fotos del juego así como entrevistas a Bryan Ekman (Director creativo) y Russ Bullock (presidente) de Piranha Games.
+Si quieres más información pulsa el siguiente enlace. Mechwarrior Online
+Además de presentar el juego se indica que con la revista se consiguirá un código que te permitirá:
+Acceso directo a la Beta.
+Un skin para tu mech con los colores de PCGAMER
+Un muñequito para la carlinga del mech (Coconut Monkey)
+Noticia en PC Gamer
+El número de la revista al que hacemos mención saldrá a la venta el 9 de Octubre tanto en formato de papel como digital en USA. Desde la comunidad hemos investigado que posibilidades hay desde España de pillar la revista y estas son las posibilidades que hemos encontrado:
+Subscripción anual de papel (envío internacional) —> 39,95$
+Subcripción anual digital Zinio –> 19,99 $
+Subscripción mensual digital Itunes en Apple Store–> 1,99 $ (desconocemos si al ser una producto USA se precise una cuenta Apple Store de dicho país).
+Creo que también cabe la posibilidad de pedir un ejemplar a quioscos especializados en prensa internacional.
+Esta noticia puede indicar también el final de la beta cerrada para estas fechas, o un poquito más tarde, ya que hacer un anuncio de este calibre en una revista con la tirada de PC Gamer sin que haya posibilidad de acceso puede generar mucha frustración. A su vez la idea de regalar un acceso a la beta con la revista es una forma bastante inteligente de ir aumentando el número de jugadores de una forma paulatina.
+La revista tendrá obsequios en forma de códigos de juego
+Categories: Mechwarrior Online , Noticias , Videojuegos Tags: Mechwarrior Online , PcGamer , videojuegos
+Donde está el IO (Interstellar Operations)
+Sábado, 22 de septiembre de 2012
+Darkawa Sin comentarios
+Interstellar Operations promete ser el sucesor de Succesion Wars y mucho más (imagen extraida de boardgamegeek.com)
+Conclusiones sacadas después de leer el articulo  So Where’s IO?  en la página oficial de Battletech.
+En estos momentos, si hay un libro que estén esperando como agua de mayo los jugadores veteranos, este, es Interstellar Operations. En este libro, Catalyst, nos promente entregarnos el reglamento necesario para realizar campañas a nivel interestelar como la información necesaria para hacerlo en cualquier época de la Esfera Interior.
+El caso es que la publicación de este libro parece que se va retrasando y si bien todo el mundo se esperaba que el libro estuviese para las Gen Con parece que se tendrá que esperar, como mínimo, a la campaña de navidad o, mucho me temo, que nos tengamos que esperar al 2013 (como los mayas tengan razón con lo del fin del mundo, la hemos fastidiado). El caso es que la complejidad del proyecto, al tratarse de un juego nuevo que, a parte se debe integrar con todo lo anteriormente publicado, desde A Time of War a Strategic Operations, y el hecho de que Catalyst tiene externalizada toda la producción a terceras empresas, tanto de Asia como de Estados Unidos, hace que este tipo de demoras sean prácticamente inevitables.
+Leer más…
+Categories: Uncategorized Tags:
+Ya tenemos Podcast
+Lunes, 17 de septiembre de 2012
+Darkawa 3 comentarios
+En una colaboración sin precedentes entre classicbattletech.es, Punto Nadir y Battletech-Mechwarrior.org nos complace presentaros el primer podcast en español de Battletech de cuya realización se ha encargado Mcan de Battletech-Mechwarrior.org y en la que colaboramos Uriel de Punto Nadir y este humilde servidor que os escribe.
+Categories: Uncategorized Tags:
+El Videojuego de Iphone e Ipad Mechwarrior: Tactical Command tiene fecha de salida
+Sábado, 15 de septiembre de 2012
+Darkawa Sin comentarios
+Hace tiempo que no sabíamos nada del Mechwarrior Tactical Command, un nuevo juego de Mechwarrior para Iphone e Ipad.
+Este juego, es teoricamente minoritario, no todo el mundo tiene un Iphone o Ipad, aunque si hay mucha gente que los posee. Además hacía mucho que no salía información ni en la página oficial ni en su Twitter.
+Sin embargo la noticia saltaba esta mañana en Twitter…
+MW:Tactical Command es un juego de estrategia en tiempo real, que recuerda mucho al MechCommander.
+Más de 30 mech y con reglas del Battletech, permitirá combatir en 21 misiones en planetas tan conocidos como Tukayyid.
+Sin duda un juego que merecerá la pena echar un vistazo cuando salga si tienes una de las tabletas de la compañia de la manzana.
+El Mechwarrior Tactical Command, saldrá el 27 de Septiembre y costará 9,99$
+Artículo de Mcann extraido de  www.battletech-mechwarrior.org   imágenes extraidas de Pixel Perfect Gaming
+Categories: Preview , Videojuegos Tags: Ipad , Mechwarrior Tactical Command
+Mechwarrior Tactics no será una copia fiel de Battletech.
+Lunes, 10 de septiembre de 2012
+Darkawa Sin comentarios
+Fuente del video Totalbiscuit
+Muchos teníamos dudas sobre si Mechwarrior Tactics eclipsaría un proyecto tan veterano como Megamek . Definitivamente, no. Si bien el juego tiene una similitud muy grande con el juego de tablero, hay unas diferencias bastante importantes respecto al juego de mesa, juego que recrea fielmente Megamek. Si bien es cierto que la apariencia gráfica de MWT supera con creces la del clásico programa escrito en Java. Tambien lo es que puntos como las partidas en doble ciego en las que cada jugador mueve sus unidades de forma simultanea, desconociendo los movimientos del contrincante, hacen que la estrategia del juego sea totalmente diferente, haciendo que fases como la de ataques físicos sean meramente anecdóticas, en el caso de que existan.
+Leer más…
+Categories: Preview , Videojuegos Tags: Battletech , Mechwareior Tactics , Megamech
+Nueva página en español. www.battletech-mechwarrior.org
+Viernes, 7 de septiembre de 2012
+Darkawa Sin comentarios
+A raíz de la aparición de los nuevos juegos para ordenador Mechwarior Online y Mechwarrior Tactics. A surgido una nueva página que pretende satisfacer las más que previsibles necesidades de los nuevos jugadores que se acercarán a estos juegos con la intención de introducirlos a los mismos dentro del universo de la Esfera Interior en la que están basados dichos juegos. Desde aquí le deseamos la mejor de las suertes (aunque creo que no la van a necesitar) y la promesa de toda nuestra colaboración en todo lo que necesiten.
+La página de la que hablo es  http://www.battletech-mechwarrior.org  y llega con fuerza con un diseño muy actual y apareciendo con fuerza en las principales redes sociales, Facebook, Google+ y Twitter. También han prometido crear un Podcast que aparecerá en breve y en la que en classicbattletech.es testaremos orgullosos de participar todas las veces que sea necesario.
+Categories: novedades , Review Tags: Mechwarrior Online , Mechwarrior Tactics , web
+RSS
+Google
+Youdao
+Xian Guo
+Zhua Xia
+My Yahoo!
+newsgator
+Bloglines
+iNezha
+Random Posts
+Novedades en PDF: Experimental Technical Readout: Pirates y TW Style Records Sheets: 3060 Unabridged
+TRO:Shadows of War TRO en español
+Nuevas versiones de MechCommander OmniTech
+dark age turning points Liao -REVIEW-
+La caja básica de Battletech y está en Alemán
+Tag Cloud
+April's fool
+A Time of War
+Battletch
+Battletech
+Caja básica
+Catalyst Games Labs
+Cities and Roads
+Edición limitada
+Era report 30262
+Fan art
+FWL
+Internet
+Ipad
+Lanzamiento impreso
+Lanzamientos
+Liga de Mundos Libres
+Mechassault
+Mechwareior Tactics
+Mechwarrior Online
+Mechwarrior Tactical Command
+Mechwarrior Tactics
+Megamech
+Megamek
+Necros
+Novedades
+PcGamer
+Poland
+Polonia
+Proyecto Fénix
+reglamentos
+rol
+Shadows of war
+Torneo
+torneos
+TRO 3058 Upgrade
+TRO 3145
+Unseen
+videojuegos
+web
+Categories
+Battletech
+Eventos
+fotos
+Informe
+Mechwarrior Online
+Mechwarrior Tactics
+MekTek
+Noticias
+Noticias Catalyst
+novedades
+Podcast
+Preview
+Review
+torneos
+Uncategorized
+Videojuegos
+Blogroll
+Battlebunker
+Battlecorps
+Battlenet
+Battletech News
+Battletech.com
+Camo Specs onlin
+Campaña de Magistratura de Canopus
+Campaña Lobos 3054
+Catalysts Game Labs
+Classic Battletech en Argentina
+Classicbattletech.com
+Federación Española de Mechwarrior
+Foro classicbattletech.es
+Heavy Metal Software Home Page
+Ironwind Metals
+Irregulares de Cranston Snord
+Kearny Fuchida
+Killer Bees
+Lunamech
+Mechcommander
+Mechispania
+Punto Nadir
+Rasalhague Libre
+Reglas de inicio rápido
+Archives
+junio 2015
+octubre 2014
+agosto 2014
+junio 2014
+mayo 2014
+abril 2014
+marzo 2014
+noviembre 2013
+octubre 2013
+agosto 2013
+junio 2013
+mayo 2013
+abril 2013
+marzo 2013
+febrero 2013
+enero 2013
+diciembre 2012
+noviembre 2012
+octubre 2012
+septiembre 2012
+julio 2012
+marzo 2012
+febrero 2012
+enero 2012
+diciembre 2011
+noviembre 2011
+octubre 2011
+septiembre 2011
+agosto 2011
+junio 2011
+mayo 2011
+abril 2011
+marzo 2011
+febrero 2011
+enero 2011
+diciembre 2010
+noviembre 2010
+octubre 2010
+septiembre 2010
+agosto 2010
+julio 2010
+junio 2010
+mayo 2010
+abril 2010
+marzo 2010
+febrero 2010
+diciembre 2009
+noviembre 2009
+octubre 2009
+septiembre 2009
+agosto 2009
+Meta
+Registrarse
+Acceder
+Arriba
+WordPress
+Copyright © 2009-2016 Classicbattletech.es
+Tema por NeoEase . Valido XHTML 1.1 y CSS 3 .
+Analytics Plugin created by Cheap Web Hosting - ﻿Powered by Tommy Hilfiger Sandals and Human Services Degree .
+
