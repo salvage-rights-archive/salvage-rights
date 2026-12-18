@@ -1,0 +1,343 @@
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Warship
+</UnitType>
+
+<Name>
+Mogami Heavy Cruiser
+</Name>
+
+<Model>
+(Block II)
+</Model>
+
+<year>
+2578
+</year>
+
+<originalBuildYear>
+2578
+</originalBuildYear>
+
+<type>
+IS Level 3
+</type>
+
+<motion_type>
+Aerodyne
+</motion_type>
+
+<transporters>
+asfbay:24.0:8:1
+smallcraftbay:8.0:2:2
+1stclassquarters:480.0:0
+crewquarters:1988.0:0
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+steeragequarters:250.0:0
+cargobay:131540.0:4:10
+</transporters>
+
+<SafeThrust>
+3
+</SafeThrust>
+
+<heatsinks>
+5609
+</heatsinks>
+
+<sink_type>
+0
+</sink_type>
+
+<fuel>
+7500
+</fuel>
+
+<engine_type>
+1
+</engine_type>
+
+<armor_type>
+13
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+140
+140
+140
+140
+140
+140
+</armor>
+
+<Nose Equipment>
+(B) Naval PPC (Heavy)
+Naval PPC (Heavy)
+(B) Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:100
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Nose Equipment>
+
+<Left Front Side Equipment>
+(B) Naval PPC (Medium)
+Naval PPC (Medium)
+Naval PPC (Medium)
+(B) Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:100
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Left Front Side Equipment>
+
+<Right Front Side Equipment>
+(B) Naval PPC (Medium)
+Naval PPC (Medium)
+Naval PPC (Medium)
+(B) Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:100
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Right Front Side Equipment>
+
+<Aft Equipment>
+(B) Naval Autocannon (NAC/30)
+Naval Autocannon (NAC/30)
+Ammo NAC/30:100
+(B) Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:100
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Equipment>
+
+<Aft Left Side Equipment>
+(B) Naval PPC (Medium)
+Naval PPC (Medium)
+Naval PPC (Medium)
+(B) Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:100
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Left Side Equipment>
+
+<Aft Right Side Equipment>
+(B) Naval PPC (Medium)
+Naval PPC (Medium)
+Naval PPC (Medium)
+(B) Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:100
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Right Side Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<Left Broadsides Equipment>
+(B) Naval Autocannon (NAC/30)
+Naval Autocannon (NAC/30)
+Ammo NAC/30:100
+(B) Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:100
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Left Broadsides Equipment>
+
+<Right Broadsides Equipment>
+(B) Naval Autocannon (NAC/30)
+Naval Autocannon (NAC/30)
+Ammo NAC/30:100
+(B) Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:100
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Right Broadsides Equipment>
+
+<structural_integrity>
+80
+</structural_integrity>
+
+<tonnage>
+825000.0
+</tonnage>
+
+<kf_core>
+1
+</kf_core>
+
+<sail>
+1
+</sail>
+
+<grav_decks>
+85
+85
+</grav_decks>
+
+<crew>
+372
+</crew>
+
+<officers>
+48
+</officers>
+
+<gunners>
+74
+</gunners>
+
+<passengers>
+0
+</passengers>
+
+<marines>
+50
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<life_boat>
+15
+</life_boat>
+
+<escape_pod>
+15
+</escape_pod>
+

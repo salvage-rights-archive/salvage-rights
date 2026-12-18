@@ -1,0 +1,349 @@
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Warship
+</UnitType>
+
+<Name>
+Borei Scoutship
+</Name>
+
+<Model>
+(Block I)
+</Model>
+
+<year>
+2370
+</year>
+
+<originalBuildYear>
+2370
+</originalBuildYear>
+
+<type>
+IS Level 3
+</type>
+
+<motion_type>
+Aerodyne
+</motion_type>
+
+<transporters>
+asfbay:4.0:2:1
+smallcraftbay:2.0:2:2
+steeragequarters:820.0:0
+cargobay:9745.0:2:4
+</transporters>
+
+<SafeThrust>
+5
+</SafeThrust>
+
+<heatsinks>
+1221
+</heatsinks>
+
+<sink_type>
+0
+</sink_type>
+
+<fuel>
+17500
+</fuel>
+
+<engine_type>
+1
+</engine_type>
+
+<armor_type>
+41
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+23
+21
+21
+15
+15
+15
+</armor>
+
+<Nose Equipment>
+(B) Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Ammo Killer Whale:50
+(B) LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:200
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:400
+</Nose Equipment>
+
+<Left Front Side Equipment>
+(B) Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+(B) LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:104
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) Large Laser
+Large Laser
+Large Laser
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:400
+</Left Front Side Equipment>
+
+<Right Front Side Equipment>
+(B) Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+(B) LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:104
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) Large Laser
+Large Laser
+Large Laser
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:400
+</Right Front Side Equipment>
+
+<Aft Equipment>
+(B) LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:104
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:200
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:400
+</Aft Equipment>
+
+<Aft Left Side Equipment>
+(B) LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:104
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:200
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:400
+</Aft Left Side Equipment>
+
+<Aft Right Side Equipment>
+(B) LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:104
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:200
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:400
+</Aft Right Side Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<Left Broadsides Equipment>
+(B) LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:104
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:200
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:400
+</Left Broadsides Equipment>
+
+<Right Broadsides Equipment>
+(B) LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:104
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:200
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:400
+</Right Broadsides Equipment>
+
+<structural_integrity>
+40
+</structural_integrity>
+
+<tonnage>
+135000.0
+</tonnage>
+
+<kf_core>
+1
+</kf_core>
+
+<sail>
+1
+</sail>
+
+<grav_decks>
+55
+</grav_decks>
+
+<crew>
+128
+</crew>
+
+<officers>
+19
+</officers>
+
+<gunners>
+38
+</gunners>
+
+<passengers>
+10
+</passengers>
+
+<marines>
+25
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<life_boat>
+5
+</life_boat>
+
+<escape_pod>
+5
+</escape_pod>
+

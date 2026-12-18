@@ -1,0 +1,358 @@
+SOURCE: https://drive.google.com/file/d/1BQYrttMN68Ikdt-6afu8D5jtw3QkAeEf/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/zhukov_au/zhukov_au_rom_sldf_starhauler_super_heavy_transport_upgrade_20261218.blk
+TITLE: Starhauler Super-Heavy Transport (Upgrade).blk - The Zhukov AU
+
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Warship
+</UnitType>
+
+<Name>
+Starhauler Super-Heavy Transport
+</Name>
+
+<Model>
+(Upgrade)
+</Model>
+
+<year>
+2750
+</year>
+
+<originalBuildYear>
+2750
+</originalBuildYear>
+
+<type>
+IS Level 3
+</type>
+
+<motion_type>
+Aerodyne
+</motion_type>
+
+<transporters>
+smallcraftbay:24.0:6:1
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+2ndclassquarters:14000.0:0
+1stclassquarters:2880.0:0
+crewquarters:3675.0:0
+steeragequarters:25600.0:0
+cargobay:841400.0:20:12
+</transporters>
+
+<SafeThrust>
+2
+</SafeThrust>
+
+<heatsinks>
+789
+</heatsinks>
+
+<sink_type>
+1
+</sink_type>
+
+<fuel>
+25000
+</fuel>
+
+<engine_type>
+1
+</engine_type>
+
+<armor_type>
+12
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+194
+195
+195
+194
+195
+195
+</armor>
+
+<Nose Equipment>
+(B) ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+IS LB 10-X Cluster Ammo:200
+(B) ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+(B) ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Nose Equipment>
+
+<Left Front Side Equipment>
+(B) ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+IS LB 10-X Cluster Ammo:200
+(B) ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+(B) ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Left Front Side Equipment>
+
+<Right Front Side Equipment>
+(B) ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+IS LB 10-X Cluster Ammo:200
+(B) ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+(B) ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Right Front Side Equipment>
+
+<Aft Equipment>
+(B) ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+IS LB 10-X Cluster Ammo:200
+(B) ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+(B) ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Aft Equipment>
+
+<Aft Left Side Equipment>
+(B) ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+IS LB 10-X Cluster Ammo:200
+(B) ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+(B) ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Aft Left Side Equipment>
+
+<Aft Right Side Equipment>
+(B) ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+IS LB 10-X Cluster Ammo:200
+(B) ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+(B) ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Aft Right Side Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<Left Broadsides Equipment>
+(B) ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+IS LB 10-X Cluster Ammo:200
+(B) ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+(B) ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Left Broadsides Equipment>
+
+<Right Broadsides Equipment>
+(B) ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+IS LB 10-X Cluster Ammo:200
+(B) ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+(B) ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Right Broadsides Equipment>
+
+<structural_integrity>
+25
+</structural_integrity>
+
+<tonnage>
+2300000.0
+</tonnage>
+
+<kf_core>
+1
+</kf_core>
+
+<sail>
+1
+</sail>
+
+<grav_decks>
+250
+250
+250
+250
+</grav_decks>
+
+<crew>
+645
+</crew>
+
+<officers>
+88
+</officers>
+
+<gunners>
+20
+</gunners>
+
+<passengers>
+7200
+</passengers>
+
+<marines>
+120
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<life_boat>
+600
+</life_boat>
+
+<escape_pod>
+600
+</escape_pod>
+
+

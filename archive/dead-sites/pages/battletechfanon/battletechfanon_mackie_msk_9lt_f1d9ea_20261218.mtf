@@ -1,0 +1,154 @@
+Version:1.0
+Mackie
+MSK-9LT
+
+Config:Biped
+techbase:Inner Sphere
+era:3080
+source:Star League
+rules level:4
+
+mass:100
+engine:300 Fusion Engine(IS)
+structure:IS Standard
+myomer:Standard
+
+heat sinks:15 IS Double
+walk mp:3
+jump mp:0
+
+armor:Standard(Inner Sphere)
+LA armor:31
+RA armor:31
+LT armor:30
+RT armor:30
+CT armor:45
+HD armor:9
+LL armor:39
+RL armor:39
+RTL armor:10
+RTR armor:10
+RTC armor:14
+
+Weapons:7
+Large Laser, Left Arm
+Large Laser, Right Arm
+Medium Laser, Center Torso
+Medium Laser, Center Torso
+SRM 6, Right Torso
+Anti-Missile System, Head
+Long Tom Cannon, Left Torso
+
+Left Arm:
+Shoulder
+Upper Arm Actuator
+Lower Arm Actuator
+Large Laser
+Large Laser
+ISDoubleHeatSink
+ISDoubleHeatSink
+ISDoubleHeatSink
+ISLongTomCannon
+ISLongTomCannon
+ISLongTomCannon
+-Empty-
+
+Right Arm:
+Shoulder
+Upper Arm Actuator
+Lower Arm Actuator
+Large Laser
+Large Laser
+ISDoubleHeatSink
+ISDoubleHeatSink
+ISDoubleHeatSink
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Left Torso:
+ISLongTomCannon
+ISLongTomCannon
+ISLongTomCannon
+ISLongTomCannon
+ISLongTomCannon
+ISLongTomCannon
+ISLongTomCannon
+ISLongTomCannon
+ISLongTomCannon
+ISLongTomCannon
+ISLongTomCannon
+ISLongTomCannon
+
+Right Torso:
+SRM 6
+SRM 6
+ISLongTomCannonAmmo
+ISLongTomCannonAmmo
+ISLongTomCannonAmmo
+ISCASE
+IS Ammo SRM-6
+ISAMS Ammo
+ISDoubleHeatSink
+ISDoubleHeatSink
+ISDoubleHeatSink
+ISLongTomCannonAmmo
+
+Center Torso:
+Fusion Engine
+Fusion Engine
+Fusion Engine
+Gyro
+Gyro
+Gyro
+Gyro
+Fusion Engine
+Fusion Engine
+Fusion Engine
+Medium Laser
+Medium Laser
+
+Head:
+Life Support
+Sensors
+Cockpit
+ISAntiMissileSystem
+Sensors
+Life Support
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Left Leg:
+Hip
+Upper Leg Actuator
+Lower Leg Actuator
+Foot Actuator
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Right Leg:
+Hip
+Upper Leg Actuator
+Lower Leg Actuator
+Foot Actuator
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+

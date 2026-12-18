@@ -1,0 +1,360 @@
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Warship
+</UnitType>
+
+<Name>
+Zechetinu Corvette
+</Name>
+
+<Model>
+(Rhodes Block I)
+</Model>
+
+<year>
+2380
+</year>
+
+<originalBuildYear>
+2380
+</originalBuildYear>
+
+<type>
+IS Level 3
+</type>
+
+<motion_type>
+Aerodyne
+</motion_type>
+
+<transporters>
+asfbay:4.0:2:1
+smallcraftbay:2.0:1:2
+1stclassquarters:220.0:0
+crewquarters:917.0:0
+2ndclassquarters:70.0:0
+steeragequarters:125.0:0
+cargobay:15520.0:1:7
+</transporters>
+
+<SafeThrust>
+5
+</SafeThrust>
+
+<heatsinks>
+1000
+</heatsinks>
+
+<sink_type>
+0
+</sink_type>
+
+<fuel>
+10000
+</fuel>
+
+<engine_type>
+1
+</engine_type>
+
+<armor_type>
+41
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+13
+12
+12
+12
+12
+12
+</armor>
+
+<Nose Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Capital Missile Launcher (Barracuda)
+Ammo Barracuda:20
+(B) Naval Laser 35
+Naval Laser 35
+(B) LRM 10
+LRM 10
+LRM 10
+IS Ammo LRM-10:120
+(B) Autocannon/2
+Autocannon/2
+Autocannon/2
+Autocannon/2
+IS Ammo AC/2:225
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:800
+</Nose Equipment>
+
+<Left Front Side Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:10
+(B) Naval Laser 35
+Naval Laser 35
+(B) LRM 10
+LRM 10
+LRM 10
+IS Ammo LRM-10:120
+(B) Autocannon/2
+Autocannon/2
+Autocannon/2
+Autocannon/2
+IS Ammo AC/2:225
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:800
+</Left Front Side Equipment>
+
+<Right Front Side Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:10
+(B) Naval Laser 35
+Naval Laser 35
+(B) LRM 10
+LRM 10
+LRM 10
+IS Ammo LRM-10:120
+(B) Autocannon/2
+Autocannon/2
+Autocannon/2
+Autocannon/2
+IS Ammo AC/2:225
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:800
+</Right Front Side Equipment>
+
+<Aft Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Capital Missile Launcher (Barracuda)
+Ammo Barracuda:20
+(B) Naval Laser 35
+Naval Laser 35
+(B) LRM 10
+LRM 10
+LRM 10
+IS Ammo LRM-10:120
+(B) Autocannon/2
+Autocannon/2
+Autocannon/2
+Autocannon/2
+IS Ammo AC/2:225
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:800
+</Aft Equipment>
+
+<Aft Left Side Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:10
+(B) Naval Laser 35
+Naval Laser 35
+(B) LRM 10
+LRM 10
+LRM 10
+IS Ammo LRM-10:120
+(B) Autocannon/2
+Autocannon/2
+Autocannon/2
+Autocannon/2
+IS Ammo AC/2:225
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:800
+</Aft Left Side Equipment>
+
+<Aft Right Side Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:10
+(B) Naval Laser 35
+Naval Laser 35
+(B) LRM 10
+LRM 10
+LRM 10
+IS Ammo LRM-10:120
+(B) Autocannon/2
+Autocannon/2
+Autocannon/2
+Autocannon/2
+IS Ammo AC/2:225
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:800
+</Aft Right Side Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<Left Broadsides Equipment>
+(B) Naval Autocannon (NAC/20)
+Ammo NAC/20:50
+(B) Naval Laser 35
+Naval Laser 35
+(B) LRM 10
+LRM 10
+LRM 10
+IS Ammo LRM-10:120
+(B) Autocannon/2
+Autocannon/2
+Autocannon/2
+Autocannon/2
+IS Ammo AC/2:225
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:800
+</Left Broadsides Equipment>
+
+<Right Broadsides Equipment>
+(B) Naval Autocannon (NAC/20)
+Ammo NAC/20:50
+(B) Naval Laser 35
+Naval Laser 35
+(B) LRM 10
+LRM 10
+LRM 10
+IS Ammo LRM-10:120
+(B) Autocannon/2
+Autocannon/2
+Autocannon/2
+Autocannon/2
+IS Ammo AC/2:225
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:800
+</Right Broadsides Equipment>
+
+<structural_integrity>
+25
+</structural_integrity>
+
+<tonnage>
+185000.0
+</tonnage>
+
+<kf_core>
+1
+</kf_core>
+
+<sail>
+1
+</sail>
+
+<grav_decks>
+90
+</grav_decks>
+
+<crew>
+149
+</crew>
+
+<officers>
+22
+</officers>
+
+<gunners>
+49
+</gunners>
+
+<passengers>
+10
+</passengers>
+
+<marines>
+25
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<life_boat>
+10
+</life_boat>
+
+<escape_pod>
+10
+</escape_pod>
+

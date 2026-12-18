@@ -1,0 +1,363 @@
+SOURCE: https://drive.google.com/file/d/1zdR59B1-kOJA1IfAi5pssTt5h2G9nkDU/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/zhukov_au/zhukov_au_rom_sldf_nile_frigate_upgrade_3_20261218.blk
+TITLE: Nile Frigate (Upgrade 3).blk - The Zhukov AU
+
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Warship
+</UnitType>
+
+<Name>
+Nile Frigate
+</Name>
+
+<Model>
+(Upgrade 3)
+</Model>
+
+<year>
+2575
+</year>
+
+<originalBuildYear>
+2575
+</originalBuildYear>
+
+<type>
+IS Level 3
+</type>
+
+<motion_type>
+Aerodyne
+</motion_type>
+
+<transporters>
+asfbay:12.0:6:1
+smallcraftbay:4.0:2:2
+dockingcollar
+dockingcollar
+crewquarters:1757.0:0
+1stclassquarters:670.0:0
+2ndclassquarters:175.0:0
+dockingcollar
+dockingcollar
+steeragequarters:600.0:0
+cargobay:120460.0:3:11
+</transporters>
+
+<SafeThrust>
+3
+</SafeThrust>
+
+<heatsinks>
+3103
+</heatsinks>
+
+<sink_type>
+0
+</sink_type>
+
+<fuel>
+20000
+</fuel>
+
+<engine_type>
+1
+</engine_type>
+
+<armor_type>
+11
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+154
+154
+154
+154
+154
+154
+</armor>
+
+<Nose Equipment>
+(B) Naval Autocannon (NAC/25)
+Naval Autocannon (NAC/25)
+Ammo NAC/25:100
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:20
+(B) Naval Laser 45
+Naval Laser 45
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:200
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Nose Equipment>
+
+<Left Front Side Equipment>
+(B) Naval Autocannon (NAC/25)
+Naval Autocannon (NAC/25)
+Ammo NAC/25:100
+(B) Naval Autocannon (NAC/25)
+Naval Autocannon (NAC/25)
+Ammo NAC/25:100
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:20
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:200
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Left Front Side Equipment>
+
+<Right Front Side Equipment>
+(B) Naval Autocannon (NAC/25)
+Naval Autocannon (NAC/25)
+Ammo NAC/25:100
+(B) Naval Autocannon (NAC/25)
+Naval Autocannon (NAC/25)
+Ammo NAC/25:100
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:20
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:200
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Right Front Side Equipment>
+
+<Aft Equipment>
+(B) Naval Autocannon (NAC/25)
+Naval Autocannon (NAC/25)
+Ammo NAC/25:100
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:20
+(B) Naval Laser 45
+Naval Laser 45
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:200
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Equipment>
+
+<Aft Left Side Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:20
+(B) Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:200
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Left Side Equipment>
+
+<Aft Right Side Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:20
+(B) Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:200
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Right Side Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<Left Broadsides Equipment>
+(B) Naval Autocannon (NAC/25)
+Naval Autocannon (NAC/25)
+Ammo NAC/25:100
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:20
+(B) Naval Laser 45
+Naval Laser 45
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:200
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Left Broadsides Equipment>
+
+<Right Broadsides Equipment>
+(B) Naval Autocannon (NAC/25)
+Naval Autocannon (NAC/25)
+Ammo NAC/25:100
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:20
+(B) Naval Laser 45
+Naval Laser 45
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:200
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Right Broadsides Equipment>
+
+<structural_integrity>
+75
+</structural_integrity>
+
+<tonnage>
+730000.0
+</tonnage>
+
+<kf_core>
+1
+</kf_core>
+
+<sail>
+1
+</sail>
+
+<grav_decks>
+50
+75
+</grav_decks>
+
+<crew>
+295
+</crew>
+
+<officers>
+42
+</officers>
+
+<gunners>
+60
+</gunners>
+
+<passengers>
+50
+</passengers>
+
+<marines>
+120
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<life_boat>
+15
+</life_boat>
+
+<escape_pod>
+15
+</escape_pod>
+
+

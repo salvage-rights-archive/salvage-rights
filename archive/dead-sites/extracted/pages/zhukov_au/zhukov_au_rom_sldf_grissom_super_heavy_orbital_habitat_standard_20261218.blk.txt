@@ -1,0 +1,305 @@
+SOURCE: https://drive.google.com/file/d/1XM_XLeubc7hEnlselhHP0hFIpnaVKx7g/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/zhukov_au/zhukov_au_rom_sldf_grissom_super_heavy_orbital_habitat_standard_20261218.blk
+TITLE: Grissom Super Heavy Orbital Habitat (Standard).blk - The Zhukov AU
+
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+SpaceStation
+</UnitType>
+
+<Name>
+Grissom Super Heavy Orbital Habitat
+</Name>
+
+<Model>
+(Standard)
+</Model>
+
+<year>
+2600
+</year>
+
+<originalBuildYear>
+2600
+</originalBuildYear>
+
+<type>
+IS Level 3
+</type>
+
+<motion_type>
+Aerodyne
+</motion_type>
+
+<transporters>
+asfbay:12.0:4:1
+smallcraftbay:36.0:12:2
+navalrepairunpressurized:900000.0:1:3:f0
+navalrepairunpressurized:750000.0:1:4:f3
+navalrepairunpressurized:750000.0:1:5:f1
+navalrepairunpressurized:100000.0:1:6:f2
+navalrepairpressurized:100000.0:1:7:f4
+navalrepairpressurized:100000.0:1:8:f5
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+crewquarters:3955.0:0
+1stclassquarters:250950.0:0
+2ndclassquarters:525000.0:0
+steeragequarters:2500.0:0
+cargobay:1524670.0:8:25
+</transporters>
+
+<SafeThrust>
+0
+</SafeThrust>
+
+<heatsinks>
+559
+</heatsinks>
+
+<sink_type>
+0
+</sink_type>
+
+<fuel>
+50000
+</fuel>
+
+<engine_type>
+1
+</engine_type>
+
+<armor_type>
+41
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+555
+555
+555
+555
+555
+555
+</armor>
+
+<Nose Equipment>
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Nose Equipment>
+
+<Left Front Side Equipment>
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Left Front Side Equipment>
+
+<Right Front Side Equipment>
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Right Front Side Equipment>
+
+<Aft Equipment>
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Equipment>
+
+<Aft Left Side Equipment>
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Left Side Equipment>
+
+<Aft Right Side Equipment>
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Right Side Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<structural_integrity>
+1
+</structural_integrity>
+
+<tonnage>
+2500000.0
+</tonnage>
+
+<sail>
+0
+</sail>
+
+<grav_decks>
+1500
+1500
+1500
+1500
+</grav_decks>
+
+<crew>
+769
+</crew>
+
+<officers>
+95
+</officers>
+
+<gunners>
+20
+</gunners>
+
+<passengers>
+100000
+</passengers>
+
+<marines>
+500
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<life_boat>
+400
+</life_boat>
+
+<escape_pod>
+400
+</escape_pod>
+
+

@@ -1,0 +1,357 @@
+SOURCE: https://drive.google.com/file/d/1tEUqnfmJvuDROPRXvPvCddq2-ZYBltmj/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/zhukov_au/zhukov_au_rom_sldf_skyguard_system_defence_vessel_block_ii_20261218.blk
+TITLE: Skyguard System Defence Vessel (Block II).blk - The Zhukov AU
+
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Warship
+</UnitType>
+
+<Name>
+Skyguard System Defence Vessel
+</Name>
+
+<Model>
+(Block II)
+</Model>
+
+<year>
+2510
+</year>
+
+<originalBuildYear>
+2510
+</originalBuildYear>
+
+<type>
+IS Level 3
+</type>
+
+<motion_type>
+Aerodyne
+</motion_type>
+
+<transporters>
+1stclassquarters:200.0:0
+asfbay:4.0:2:2
+smallcraftbay:2.0:1:3
+crewquarters:812.0:0
+steeragequarters:250.0:0
+cargobay:11215.0:2:6
+</transporters>
+
+<SafeThrust>
+3
+</SafeThrust>
+
+<heatsinks>
+1401
+</heatsinks>
+
+<sink_type>
+0
+</sink_type>
+
+<fuel>
+15000
+</fuel>
+
+<engine_type>
+1
+</engine_type>
+
+<armor_type>
+13
+</armor_type>
+
+<armor_tech>
+7
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+25
+25
+25
+25
+25
+25
+</armor>
+
+<Nose Equipment>
+(B) Naval Autocannon (NAC/20)
+Ammo NAC/20:100
+(B) Naval Laser 35
+Naval Laser 35
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:200
+(B) LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:200
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Nose Equipment>
+
+<Left Front Side Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:10
+(B) Naval Laser 35
+Naval Laser 35
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:200
+(B) LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:200
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Left Front Side Equipment>
+
+<Right Front Side Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:10
+(B) Naval Laser 35
+Naval Laser 35
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:200
+(B) LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:200
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Right Front Side Equipment>
+
+<Aft Equipment>
+(B) Naval Autocannon (NAC/20)
+Ammo NAC/20:100
+(B) Naval Laser 35
+Naval Laser 35
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:200
+(B) LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:200
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Equipment>
+
+<Aft Left Side Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:10
+(B) Naval Laser 35
+Naval Laser 35
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:200
+(B) LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:200
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Left Side Equipment>
+
+<Aft Right Side Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:10
+(B) Naval Laser 35
+Naval Laser 35
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:200
+(B) LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:200
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Right Side Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<Left Broadsides Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:10
+(B) Naval Laser 35
+Naval Laser 35
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:200
+(B) LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:200
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Left Broadsides Equipment>
+
+<Right Broadsides Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:10
+(B) Naval Laser 35
+Naval Laser 35
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:200
+(B) LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:200
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Right Broadsides Equipment>
+
+<structural_integrity>
+50
+</structural_integrity>
+
+<tonnage>
+120000.0
+</tonnage>
+
+<kf_core>
+1
+</kf_core>
+
+<sail>
+1
+</sail>
+
+<grav_decks>
+50
+</grav_decks>
+
+<crew>
+134
+</crew>
+
+<officers>
+20
+</officers>
+
+<gunners>
+47
+</gunners>
+
+<passengers>
+0
+</passengers>
+
+<marines>
+50
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<life_boat>
+10
+</life_boat>
+
+<escape_pod>
+10
+</escape_pod>
+
+

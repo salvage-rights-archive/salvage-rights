@@ -1,0 +1,3118 @@
+SOURCE: https://drive.google.com/file/d/1B9lSgofL4YjDXsC6EU7h9TUp7TzWVcMg/view?usp=drive_link
+LIVE FETCH: 20261218 UTC
+FILE: pages/battletechfanon/battletechfanon_tro_helm_20261218.pdf
+TITLE: TRO Helm.pdf - Technical Readout: Helm (BattleTech Fanon Wiki)
+
+Based on the wildly popular fanfic, this Book outlines the discoveries found within the
+                       massive star league nagayan mountain castle Brian facility.
+
+
+credits, legal matters, contriButor's notes
+
+>credits                                                                          Primus,
+                                                                                   These are, indeed, troubling times. Within a decade, Katrina
+   >Chris O'Farrell - Author of the fanfic, `This Was Easier On                   Steiner's peace proposal has overturned the established order,
+    The Tabletop'                                                                 and Hanse Davion's eager acquiescence and the participation of
+   >Worktroll - AI Art Contributor, proofreader                                   the New Avalon Institute of Science has simply worsened the
+   Mikecj - Proofreader                                                           situation.
+   >Red Pins - Art, Writing, and Layout
+                                                                                   However..
+>legal matters
+                                                                                   The discovery of intelligence - presumably from a source within
+   >This is an unofficial, not for profit, fan-made online project. The maker     Our Blessed Order - has the former Precentor Rom and the First
+has no claims and makes no challenges on the intellectual property within         Circuit eyeing each other with suspicion, complicating the
+and makes no claim of ownership of any trademarked material or                    situation. This current state must be resolved quickly for the
+trademarks belonging to either The Topps Company, Inc. or InMediaRes              good of the Order, but the precarious balance of power within
+Productions, LLC. Artwork is the property of the artist and the group or          the Inner Sphere has forced the cooperation of these members
+groups responsible for publication. No malicious intent is intended. No           to manage the chaos.
+part of this work may be altered or sold for profit, nor otherwise circulated
+in any form other than that in which it is published.                              As Precentor ROM, I have ordered the identification and
+                                                                                  confirmation of the stolen equipment now available to armies of
+   >Classic BattleTech, BattleTech, BattleMech, and 'Mech are registered          Warriors and technicians serving the nascent Federated
+trademarks of The Topps Company, Inc. in the United States and/or other           Commonwealth. With the growing demands for overt action,
+countries. Catalyst Game Labs and the Catalyst Game Labs logo are                 this document will hopefully assist in the better understanding of
+trademarks of InMediaRes Productions, LLC.                                        the threat to be faced by the ComGuard, now beginning
+                                                                                  preparations to intervene directly.
+>contriButor's notes
+                                                                                   Hopefully, this information will help to unify the First Circuit
+   >"I do this for fun. If you have a project, and no-one else will help, if you  once again behind our great mission to re-establish the Star
+can find me, you could just ask." Red Pins                                        League, according to the Word of Blake.
+
+   >"Before the 'Mechs take to the field, the unknown logisticians have                                                                  -Tojo Jarlath
+moved mountains." mikecj                                                                                                                   Precentor Rom
+
+ Thanks to Mikecj on the OF for reading and offering his records about the
+Helm cache, Worktroll for AI art and reading, and Wrangler for hosting this
+TRO at the Battletech Fanon Wiki!
+
+
+3: credits, legal matters, contriButor's    43: Battlemechs
+      notes, introduction                   44: locust lct-1v (36)
+                                            46: firefly ffl-4B (12)
+4: taBle of contents                        48: falcon flc-4p (5)
+5: support vehicles                         50: vulcan vl-2t (12)
+6: moBile long tom (150)                    52: phoenix hawk pxh-1 (12)
+8: sldf moBile hQ (6)                       54: craB crB-27 (8)
+10: mash trucks(2)                          56: dervish dv-6md (6)
+12: moBile water purification and pumping   58: stalker stk-3fd (48)
+                                            60: shogun shg-2f (3)
+         vehicle (1)                        62: awesome aws-8Q (84)
+14: conventional vehicles (assorted)        64: longBow lgB-7Q (36)
+                                            66: cyclops cp-10-Z (20)
+         (~1,000)                           68: atlas as7-d (52)
+16: armored vehicles                        70: mackie msk-9h (52)
+17: chaparral missile tanks (36)            72: thunder hawk tdk-7x (30)
+19: kanga Jumping hovertanks (4)
+21: thor comBat vehicle (100)                     royal Battlemechs
+23: Bulldog medium tank (120)               74: royal mongoose mon-66B (12)
+25: demon comBat vehicle (155)              76: royal Black knight Bl-6B-knt (4)
+27: srm/lrm carrier (385)                   78: royal marauder mad-2r (8)
+29: Burke comBat tanks (50)                 80: royal rifleman ii rfl-3n-2 (2)
+31: von luckner assault tanks (401)         82: royal thug thg-11eB (12)
+33: alacorn mk vi (576)                     84: royal Battlemaster Blr-1gB (6)
+                                            86: royal highlander hgn-732B (4)
+      royal armored units                   88: devastator dvs-2 (prototype) (1)
+35: royal Zephyr scout tank (36)            90: record sheets
+37: royal Burke comBat tanks (24)
+39: royal von luckner assault tanks (51)
+41: royal pat-005B puma assault tanks (12)
+
+
+>Unchanged for centuries, these
+reliable vehicles performed
+essential roles across human-
+occupied space.
+>Running the gambit from the
+humble personal transport to
+cutting-edge SDLDF Mobile
+Headquarter vans for SLDF
+Officers, only the most
+problematic are presented here
+for review.
+
+         -Tojo Jarlath
+           Precentor Rom
+
+
+ >Artillery, known to be held in reserve by SLDF officers, was traditionally limited in deployment in part due to the successful LT-
+MOB-25 Mobile Long Tom Artillery unit. These massive Artillery systems consisted of a single motorized tow vehicle with towed
+gun, a pair of crew support carriages, and three 5-ton ammunition trailers. The Long Tom offered superior range and damage to
+Medium Artillery systems, but severe logistical and operational difficulties such as the need to remain on reinforced roads and
+surfaces were a severe handicap. Many SLDF officers preferred the lighter Medium Artillery or Arrow IV systems, preserving their
+mobility while taking advantage of a variety of ammunition types depending on the circumstances.
+ >The remaining Long Tom Artillery units in the Inner Sphere represent a variety of makeshift support vehicles of different types,
+with no significant production taking place in the Inner Sphere during the Succession Wars. Similarly, the SLDF Divisions providing
+the basis for Terra's military stockpiles contained practically no significant Artillery assets. Should these vehicles have existed in
+the cache, they will almost certainly have been salvaged. This represents a major strategic advantage for the two Great Houses,
+and ROM is urgently attempting to learn more about these systems.
+
+
+
+
+ >First developed for the SLDF, these rare vehicles assist in coordinating attacking or defending forces anywhere they are
+deployed. Due to this, the first deployment of these vehicles is expected to be to secretive NAIS facilities in an attempt to mimic
+their capabilities with the current state-of-the-art available only on New Avalon. Normally armed with a single, turret mounted
+weapon for minimal self-defense capabilities, SLDF Mobile HQs contain sophisticated battle computers and communications gear
+capable of predicting future battlefield trends and developments and displaying the information in 3D with a built-in holographic
+map table. Electronic jamming is of limited utility against such vehicles, countered by collapsable, roof-mounted antennas
+capable of reaching orbital platforms or distant Jumpships.
+ >Depending on several factors, such vehicles may contain the ultimate in HPG technology; a 12-ton Mobile HPG. These variants
+must be considered the highest priority targets on the battlefield should they be encountered by ComGuard forces.
+
+
+
+
+ >Despite their existence on battlefields since before space flight, technological innovation has continued to improve on the basic
+design and capabilities of this critical support vehicle. Capable of providing multiple non-intrusive imaging technologies and
+diagnostic tools, the existence of one of these vehicles on the battlefield can improve the chances of survival for wounded soldiers
+by up to 80%. Generally considered off-limits by military units due to treating allied and opposing troops equally, the capture of
+these vehicles will deny vital support to the Federated Commonwealth.
+
+
+
+
+moBile water purification
+
+                   >Late-model water purification technology was one of the technologies underpinning the authority of Terra since before the Age
+                  of War. The existence of these vehicles removes one the basic constraints limiting human expansion, something the avaricious
+                  House Lords would consider worth almost any price. Under observation by ROM, NAIS researchers are close to completing water
+                  purification research that would allow them to exploit the population and resources of the Outback. Denying them the principles
+                  and techniques behind these technologies would only serve the Will of Blake.
+
+
+
+
+conventional vehicles
+
+                   >Many of the vehicles found in the cache were left but accompanying documentation may have been taken, leaving multiple
+                 strategic and economic niche vehicles to quietly benefit the two Houses. Kept isolated - not secret - through proprietary design,
+                 export licenses, and legal contracts restricting maintenance and repair hubs, any documentation of these nameless vehicles are
+                 expected to contribute to an economic boom through distribution to domestic manufacturers.
+                   >Logistics networks, depending on a dwindling number of these unnoticed vehicles are forecasted to slow and perhaps reverse
+                 their decline within ten years. House Steiner, industrial powerhouse of the Inner Sphere, is expected to benefit the most from this
+                 arrangement as the changes spread to the Federated Suns. For this reason, ROM agents within Steiner industrial concerns have
+                 been instructed to flag unexpected rises in efficiency.
+                 Note; this report does not go into the suspected Infantry gear, spare parts (of which roughly half might be considered LosTech),
+                 and any specialized ammunition (TAG, NARC, Streak, FASCAM). Physical samples might lead to unexpected technological
+                 advances created by researchers, making continued monitoring of research facilities essential.
+
+
+
+
+ >Reliable, easy to maintain and
+still deadly after ten centuries of
+scientific advancement, the
+Armored Vehicles stolen from the
+cache are likely to be among the
+deadliest in the Inner Sphere if
+encountered among those fielded
+by a nascent Federated Common-
+wealth.
+ >The most concerning issue, the
+replication and production of these
+machines may require the First
+Circuit to deploy the ComGuard to
+ensure out Great Mission prevails.
+
+         Tojo Jarlath
+            Precentor Rom
+
+
+Mass: 50 tons                                                       Equipment                       Mass
+Movement Type: Tracked                                                                                5.0
+Power Plant: 200 Fusion                                             Internal Structure              13.0
+Cruising Speed: 43.2 kph
+Maximum Speed: 64.8 kph                                             Engine              200 Fusion   2.5
+Armor: Standard                                                                                      5.5
+Armament:                                                                        Cruising MP: 4
+
+   2 Medium Laser                                                                Flank MP: 6
+   1 Arrow IV
+   1 SRM 6                                                          Heat Sinks:         10
+Manufacturer: Grumman Industries
+   Primary Factory: Terra                                           Control Equipment:
+Communication System: TransComm 12
+Targeting & Tracking System: TransComm WDS40A                       Armor Factor        88
+
+ >Extinct in the Inner Sphere due to losses from attrition, the     Front         Internal Armor
+ComGuards familiarity with the vehicle and its Arrow IV system      R/L Side      Structure Value
+reveals its only weakness; the short range of the artillery         Rear
+system. Despite its armor and speed, the vehicle was most                              5 16
+often destroyed by fast scouts or raiding parties when left                          5/5 18/18
+unaccompanied. Unlike tube artillery, the flexibility of the                          5 36
+Arrow rockets lends itself well to multiple ammunition types
+with the Chaparral's ammunition bay of three tons sure to           W&A                 Location    Mass
+include samples of the laser-guided seeker head that makes          SRM 6                 Rear       3.0
+the system widely feared.                                           Medium Laser          Left       1.0
+ >While a dangerous supporting vehicle, it is the proliferation     Arrow IV              Front     15.0
+of the Arrow IV system among Armor units of the Inner Sphere        Medium Laser          Right      1.0
+that would be the greatest risk to the viability of Blake's Vision  Ammo (AIV) (5)        Body       1.0
+of the Inner Sphere.                                                Ammo (AIV) (10)       Body       2.0
+                                                                    Ammo (SRM) (15)       Body       1.0
+
+
+
+
+Mass: 50 tons                                                        as possible to preserve the edge in maneuverability the
+Movement Type: Hover                                                 ComGuards possess with such vehicles.
+Power Plant: 165 ICE
+Cruising Speed: 86.4 kph                                             Equipment                           Mass
+Maximum Speed: 129.6 kph                                                                                   5.0
+Jump Jets: Vehicular Jump Jets                                       Internal Structure
+                                                                                                         12.0
+   Jump Capacity: 180 meters                                         Engine                 165 ICE
+Armor: Standard                                                                                            2.5
+Armament:                                                                         Cruising MP: 8           5.0
+                                                                                                           3.5
+   1 Machine Gun                                                                  Flank MP: 12
+   1 AC/5
+   1 SRM 4                                                                        Jumping MP: 6
+   1 LRM 10
+Manufacturer: Mitchell Vehicles                                      Heat Sinks:            0
+   Primary Factory: Graham IV
+Communication System: Stony AIX                                      Control Equipment:
+Targeting & Tracking System: AL2200
+                                                                     Lift Equipment:
+ >Famous for seeking to remove the greatest obstacle to
+Armored Vehicles on the battlefield, the Kanga was rightly           Armor Factor           56
+famous for being the first hovertank capable of Jumps of 180
+meters across confining terrain or elevations that kept other                      Internal Armor
+hovertanks from effectively using their speed and weapons to
+flank enemy formation and force engagements.                                       Structure Value
+ >Despite the AutoCannon and missiles, like the other vehicles
+discussed so far, it is the successful fusion of Jump capability to  Front               5        20
+an otherwise unremarkable vehicle that is the greatest danger        R/L Side
+to the ComGuards and Our Blessed Order. Operatives within            Rear             5/5 12/12
+the research facilities of both Houses have been warned of the
+need to curtail research into duplicating this capability as long                        5        12
+
+                                                                     W&A                       Location  Mass
+                                                                     Machine Gun                Front      0.5
+                                                                     SRM 4                      Front      2.0
+                                                                     AC/5                       Front      8.0
+                                                                     LRM 10                     Front      5.0
+                                                                     Ammo (LRM) (12)            Body       1.0
+                                                                     6 Jump Jet                 Body       3.0
+                                                                     Ammo (AC/5) (20)           Body       1.0
+                                                                     Ammo (SRM) (25)            Body       1.0
+                                                                     Ammo (MG) (100)            Body       0.5
+
+
+Mass: 55 tons
+
+
+Movement Type: Wheeled                                              Equipment                           Mass
+Power Plant: 255 Fusion                                                                                  5.5
+Cruising Speed: 54 kph                                              Internal Structure                  19.5
+Maximum Speed: 86.4 kph
+Armor: Ferro-Fibrous                                                Engine              255 Fusion       3.0
+Armament:                                                                                                0.5
+                                                                                 Cruising MP: 5          7.0
+   2 Medium Laser
+   1 Thumper                                                                     Flank MP: 8
+Manufacturer: Ulston Armor
+   Primary Factory: Terra                                           Heat Sinks:         10
+Communication System: Redstar III
+Targeting & Tracking System: TBR LaserTrac                          Control Equipment:
+
+ >Advanced for its time with a fusion engine, CASE and Ferro-       Turret:
+Fibrous armor, the wheeled chassis of the Thor was considered
+extinct by the time of the Third Succession War. The contin-        Armor Factor (F-F) 125
+gent possessed by Our Blessed Order was considered the sole
+inheritors of the Thor's decorated combat history - until the       Front        Internal Armor
+Helm raid.                                                          R/L Side     Structure Value
+ >Although concerning the discovery of such a force multiplier      Rear
+among the stolen vehicles is less significant than the infusion     Turret            6 29
+of such a force to the House militaries. The Thumper, Brooks                        6/6 23/23
+Incorporated's inferior copy of the Thor, had long since fulfilled                   6 22
+the same role providing Artillery support to militaries across
+the Inner Sphere with a small increase in mass.                                       6 28
+
+                                                                    W&E                       Location  Mass
+                                                                    Thumper                    Front    15.0
+                                                                    2 Medium Laser             Turret
+                                                                    Ammo (Th) (40)              Body      2.0
+                                                                    CASE                        Body      2.0
+                                                                                                         0.5
+
+
+
+
+Mass: 60 tons                                                   Equipment                           Mass
+Movement Type: Tracked                                                                               6.0
+Power Plant: 240 ICE                                            Internal Structure                  23.0
+Cruising Speed: 43.2 kph
+Maximum Speed: 64.8 kph                                         Engine              240 ICE          8.0
+Armor: Standard                                                                                      3.0
+Armament:                                                                    Cruising MP: 4          0.5
+                                                                                                     1.0
+   1 Machine Gun                                                             Flank MP: 6             6.5
+   2 SRM 4
+   1 Large Laser                                                Heat Sinks:         8
+Manufacturer: Quikscell
+   Primary Factory: Ares                                        Control Equipment:
+Communication System: Xilex-2000
+Targeting & Tracking System: TargiTrack 717                     Power Amplifier:
+
+ >A known component of the Armored forces of the Inner          Turret:
+Sphere, the Bulldog has become known for cost, durability and
+value. Where it might be lacking compared to the remainder      Armor Factor        104
+of the stolen vehicles is technology, as the ICE engine, armor
+and weapons remained in continuous production through the       Front         Internal Armor
+Succession Wars despite the unusual use of a Large Laser as     R/L Side      Structure Value
+the tank's main gun.                                            Rear
+ >That production samples were probably collected for           Turret             6 24
+analysis is a given, but the low-level threat to Our Blessed                     6/6 20/20
+Order by the Bulldog makes it one of the least damaging                           6 20
+aspects.                                                                          6 20
+
+                                                                W&E                       Location  Mass
+                                                                Machine Gun                Front    0.5
+                                                                Large Laser                 Turret   5.0
+                                                                2 SRM 4                    Turret   4.0
+                                                                Ammo (SRM) (50)             Body     2.0
+                                                                Ammo (MG) (100)             Body    0.5
+
+
+
+
+Mass: 60 tons                                                    Equipment                           Mass
+Movement Type: Wheeled                                                                                6.0
+Power Plant: 220 Fusion                                          Internal Structure                  15.0
+Cruising Speed: 43.2 kph
+Maximum Speed: 64.8 kph                                          Engine              220 Fusion       3.0
+Armor: Standard                                                                                       1.5
+Armament:                                                                     Cruising MP: 4         10.0
+
+   2 Medium Laser                                                             Flank MP: 6
+   1 Gauss Rifle
+   1 SRM 6                                                       Heat Sinks:         10
+Manufacturer: Leopard Armor
+   Primary Factory: Terra                                        Control Equipment:
+Communication System: Teldon 19
+Targeting & Tracking System: Baltax K590                         Turret:
+
+ >The Star League's standard fighting vehicle, the Demon, was    Armor Factor        160
+apparently present in significant numbers. The slower pace of
+the standard vehicle (64 kph) is hardly noticeable with the                    Internal Armor
+long-range Gauss weapon no longer available in the rest of the
+Inner Sphere, making it more valuable at range rather than                     Structure Value
+closing to attack. The reliability, fusion engine, and standard
+armor make the Demon unlikely to be deployed by either           Front               6 50
+House, given the likelihood of the fusion engine and advanced
+Gauss Rifle being stripped out to be refitted on other designs   R/L Side      6/6 30/30
+still in production in the Inner Sphere. If the Demon is
+salvaged or repurposed, it seems likely to be heavily modified.  Rear                6 20
+
+                                                                 Turret              6 30
+
+                                                                 W&E                       Location  Mass
+                                                                                                      1.0
+                                                                 Medium Laser                 Left    3.0
+                                                                                                      1.0
+                                                                 SRM 6                        Front  15.0
+                                                                                                      0.5
+                                                                 Medium Laser                 Right   2.0
+                                                                                                      2.0
+                                                                 Gauss Rifle               Turret
+
+                                                                 CASE                         Body
+
+                                                                 Ammo (SRM) (30)              Body
+
+                                                                 Gauss Rifle Ammo (16) Body
+
+
+
+
+Mass: 60 tons                               IndirecTrack
+Movement Type: Tracked
+Power Plant: 180 ICE
+Cruising Speed: 32.4 kph
+Maximum Speed: 54 kph
+Armor: Standard
+Armament:
+
+   10 SRM 6/3 LRM-20
+Manufacturer: Quikscell Company
+
+   Primary Factory: Ares
+Communication System: Communicator
+Targeting & Tracking System: FireScan with
+
+ >Existing since the early 20th Century, the early artillery rocket  Equipment                         Mass
+carrier was an economical form of rocket artillery across Terra.                                        6.0
+The Age of War saw the eventual conversion to the SRM/LRM            Internal Structure                14.0
+Carrier that has eventually become standardized across the
+Inner Sphere.                                                        Engine              180 ICE        3.0
+ >Suspected to have stored significant numbers of these                                                 3.0
+humble missile carriers, the design has remained in production                  Cruising MP: 3
+during the Succession Wars and the value of their discovery is
+considered negligible                                                           Flank MP: 5
+
+                                                                     Control Equipment:
+
+                                                                     Armor Factor        48
+
+                                                                     Front         Internal Armor
+                                                                     R/L Side      Structure Value
+                                                                     Rear
+                                                                                        6 12
+                                                                                      6/6 12/12
+                                                                                       6 12
+
+                                                                     W&E                     Location  Mass
+                                                                     10 SRM 6                 Front    30.0
+                                                                     Ammo (SRM) (60)          Body
+                                                                                                        4.0
+
+                                                                     3 LRM 20                Front 30.0
+                                                                     Ammo (LRM) (24)         Body 4.0
+
+
+
+
+Mass: 75 tons                                                    Equipment                           Mass
+Movement Type: Tracked                                                                                7.5
+Power Plant: 150 Fusion                                          Internal Structure                   8.5
+Cruising Speed: 21.6 kph
+Maximum Speed: 32.4 kph                                          Engine              150 Fusion      20.0
+Armor: Ferro-Fibrous                                                                                  4.0
+Armament:                                                                     Cruising MP: 2          2.5
+                                                                                                      5.5
+   3 PPC                                                                      Flank MP: 3
+   1 LRM 10
+Manufacturer: Foretechno                                         Heat Sinks:         30
+   Primary Factory: Terra
+Communication System: 1 Division 300                             Control Equipment:
+Targeting & Tracking System: System Scope 30 RNDST
+                                                                 Turret:
+ >Unpopular due to the rarity of parts and its lack of close-in
+self-defense capability, the standard Burke nonetheless          Armor Factor (F-F) 98
+benefitted from SLDF technology with its Fusion engine and
+Ferro-Fibrous armor. The rest of the vehicle presents few
+concerns for Our Blessed Order, except for the possibility of
+salvaging the Particle Cannons for other vehicles and `Mechs
+as the use of standard Heat Sinks makes it less attractive.
+
+                                                                 Front        Internal Armor
+                                                                 R/L Side     Structure Value
+                                                                 Rear
+                                                                 Turret            8 27
+                                                                                   8/8 18/18
+                                                                                  8 15
+                                                                                   8 20
+
+                                                                 W&E                       Location  Mass
+                                                                 LRM 10                      Front    5.0
+                                                                 3 PPC                       Turret  21.0
+                                                                 Ammo (LRM)(12)              Body     1.0
+
+
+
+
+Mass: 75 tons                                                  Equipment                           Mass
+Movement Type: Tracked                                                                              7.5
+Power Plant: 225 Fusion                                        Internal Structure                  15.0
+Cruising Speed: 32.4 kph
+Maximum Speed: 54 kph                                          Engine              225 Fusion      4.0
+Armor: Ferro-Fibrous                                                                                2.0
+Armament:                                                                   Cruising MP: 3         11.0
+
+   1 Small Laser                                                            Flank MP: 5
+   1 Small Pulse Laser
+   4 Streak SRM 2                                              Heat Sinks:         10
+   1 AC/20
+   1 LRM 15                                                    Control Equipment:
+Manufacturer: Hartford CO
+   Primary Factory: Bryant                                     Turret:
+Communication System: O/P 300
+Targeting & Tracking System: O/P GRNDSTAT 50A                  Armor Factor (F-F) 197
+
+ The Von Luckner is a lethal Tank, regardless of the advanced  Front        Internal Armor
+SLDF technology used on the vehicles suspected of being in     R/L Side     Structure Value
+the cache due to its main gun, the AC/20. The use of a Fusion  Rear
+engine, Ferro-Fibrous armor, Streak technology and an Artemis  Turret            8 41
+IV FCS make it exceedingly likely several samples were                         8/8 40/40
+removed from the cache, worsening the risk of its technology                    8 31
+being examined and duplicated by scientists and engineers.                      8 45
+ >ComGuard forces facing such a vehicle should naturally be
+exceedingly cautious, with examples of this technology surely  W&E                       Location  Mass
+being transferred to the existing downgraded examples in       Small Laser                 Rear      0.5
+service to the LCAF and AFFS making the monitoring of such     Artemis IV FCS             Front      1.0
+attempts a priority.                                           LRM 15                      Front    7.0
+                                                               Small Pulse Laser           Front     1.0
+                                                               AC/20                       Turret
+                                                               4 Streak SRM 2             Turret   14.0
+                                                               Ammo (AC) (15)              Body     6.0
+                                                               Ammo (LRM-AIV) (16)         Body     3.0
+                                                               Ammo (ST) (50)              Body      2.0
+                                                                                                    1.0
+
+
+
+
+Mass: 95 tons                                                    Equipment                           Mass
+Movement Type: Tracked                                                                                9.5
+Power Plant: 285 XL                                              Internal Structure                  13.0
+Cruising Speed: 32.4 kph
+Maximum Speed: 54 kph                                            Engine              285 XL           5.0
+Armor: Standard                                                                                       4.5
+Armament:                                                                     Cruising MP: 3         13.0
+
+   3 Gauss Rifle                                                              Flank MP: 5
+Manufacturer: New Earth Trading Company
+                                                                 Heat Sinks:         10
+   Primary Factory: New Earth
+Communication System: CeresCom Recon Model 21-RS                 Control Equipment:
+Targeting & Tracking System: TharHes Digital Scanlok 347
+                                                                 Turret:
+ >The Alacorn Mark VI was one of the most popular tanks
+among Armor crews in the SLDF, and Kerensky took several         Armor Factor        208
+hundred with him during the Exodus, leaving the rest to slowly
+succumb to age and battle damage during the Second               Front         Internal Armor
+Succession War except for those within Our Blessed Order's       R/L Side      Structure Value
+military stockpiles.                                             Rear
+ >Due to its fearsome turret-mounted Gauss Rifles, massed        Turret             10 50
+formations of Alacorns destroyed Companies of Elite Mech-                         10/10 40/40
+Warriors piloting Assault machines during the Star League Civil
+War - what the tank would be capable of in the service of the                      10 28
+nascent Federated Commonwealth is devastating to Our                               10 50
+Order's great task of reunifying mankind, according to the
+Word of Blake.
+
+                                                                 W&E                       Location  Mass
+                                                                 3 Gauss Rifle              Turret   45.0
+                                                                 Ammo (GR) (40)             Body
+                                                                                                      5.0
+
+
+
+
+Mass: 40 tons                                                     Equipment                       Mass
+Movement Type: Hover                                                                                4.0
+Power Plant: 185 Fusion                                           Internal Structure              11.5
+Cruising Speed: 97.2 kph
+Maximum Speed: 151.2 kph                                          Engine              185 Fusion    2.0
+Armor: Ferro-Fibrous                                                                                4.0
+Armament:                                                                      Cruising MP: 9       0.5
+                                                                                                    7.0
+   1 Narc                                                                      Flank MP: 14
+   1 Small Laser
+   3 Medium Laser                                                 Heat Sinks:         10
+   1 TAG
+Manufacturer: Grumman Industries                                  Control Equipment:
+   Primary Factory: Terra
+Communication System: Systems X                                   Lift Equipment:
+Targeting & Tracking System: Bundesweyth TAG
+                                                                  Turret:
+ >Less a fighting unit and more of an Artillery spotter normally
+paired with the Chaparral tank's Arrow IV system, the             Armor Factor (F-F) 125
+upgraded design takes advantage of Star League technology to
+provide Royal Artillery units with both the TAG system for        Front        Internal Armor
+Arrow IV missiles and the Narc Missile Beacon for added           R/L Side     Structure Value
+accuracy of LRM units equipped with the proper warheads.          Rear
+ >Royal units of any type would have been considered a top        Turret            4 29
+priority, and first-hand confirmation of their existence within                   4/4 24/24
+the cache was promptly reported by ROM agents. These units                         4 19
+are both a priority and a long-term threat to fulfilling Blake's                   4 29
+will - the TAG system, Narc Missile Beacon and Guardian ECM
+Suite will surely have been priorities for study and              W&E                 Location    Mass
+manufacture.                                                      Small Laser           Rear        0.5
+                                                                  Narc                  Front      3.0
+                                                                  3 Medium Laser       Turret      3.0
+                                                                  TAG                   Turret     1.0
+                                                                  Ammo (Narc) (12)      Body       2.0
+                                                                  Guardian ECM Suite     Body      1.5
+
+
+
+
+Mass: 75 tons                                                    Equipment                           Mass
+Movement Type: Tracked                                                                                7.5
+Power Plant: 225 XL                                              Internal Structure                   7.5
+Cruising Speed: 32.4 kph
+Maximum Speed: 54 kph                                            Engine              225 XL          20.0
+Armor: Ferro-Fibrous                                                                                  4.0
+Armament:                                                                     Cruising MP: 3          2.5
+                                                                                                      8.5
+   3 PPC                                                                      Flank MP: 5
+   2 Streak SRM 2
+Manufacturer: Fortechno                                          Heat Sinks:         30
+   Primary Factory: Terra
+Communication System: 2 Division 300                             Control Equipment:
+Targeting & Tracking System: Scope 30 RNDST
+                                                                 Turret:
+ >Addressing the concerns raised of short-ranged defense by
+vehicle crews, the variant issued to Royal regiments sacrifices  Armor Factor (F-F) 152
+the LRM launcher and converts the fusion engine to an Extra-
+Light variant to save mass, nearly doubling the tanks expense    Front        Internal Armor
+and ensuring the hovertank was among those salvaged from         R/L Side     Structure Value
+the cache given the loss of XL fusion engine technology in the   Rear
+Inner Sphere.                                                    Turret            8 42
+ >Although expensive and difficult to manufacture, the                           8/8 30/30
+possibility of XL engine technology outside Our Blessed                           8 20
+Order's military stockpiles make this another threat to the                       8 30
+execution of the Word of Blake that must be prevented.
+                                                                 W&E                       Location  Mass
+                                                                 2 Streak SRM 2             Front     3.0
+                                                                 3 PPC                      Turret
+                                                                 Ammo (ST) (50)              Body    21.0
+                                                                                                       1.0
+
+
+
+
+Mass: 75 tons                                                  Equipment                           Mass
+Movement Type: Tracked                                                                              7.5
+Power Plant: 225 XL                                            Internal Structure                   7.5
+Cruising Speed: 32.4 kph
+Maximum Speed: 54 kph                                          Engine              225 XL           4.0
+Armor: Ferro-Fibrous                                                                                3.0
+Armament:                                                                   Cruising MP: 3         11.0
+
+   1 Small Pulse Laser                                                      Flank MP: 5
+   4 Streak SRM 2
+   2 LB 10-X AC                                                Heat Sinks:         10
+   1 LRM 10
+Manufacturer: Hartford Co Industries                           Control Equipment:
+   Primary Factory: Bryant
+Communication System: O/P 300                                  Turret:
+Targeting & Tracking System: O/P GRNDSTAT 50A
+                                                               Armor Factor (F-F) 197
+ >A more effective variant against other Armored vehicles the
+Royal Von Luckner exploits the mass advantage of fusion XL     Front        Internal Armor
+engine technology, removing the AC/20 for a pair of LB-10X     R/L Side     Structure Value
+Autocannons, among other improvements. These                   Rear
+Autocannons both save weight compared to standard types        Turret            8 41
+and allow the use of Cluster munitions, making the Royal Von                   8/8 40/40
+Luckner a significant find for the two Great Houses among the                   8 31
+equipment looted from the cache.                                                8 45
+ >With House Davion's affinity for Autocannons, preventing
+the study of these technologies at the NAIS could help to      W&E                       Location  Mass
+prevent the Steiner-Davion alliance from refitting several     Artemis IV FCS (LRM)       Front      1.0
+designs with the more efficient LB-technology. ROM should      LRM 10                     Front     5.0
+also take care to prevent the spread of associated technology  2 LB 10-X AC               Turret
+outside Our Blessed Order, as CASE technology could prevent    Small Pulse Laser          Turret   22.0
+ammunition explosions from causing critical damage.            4 Streak SRM 2             Turret    1.0
+                                                               Ammo (LB-C) (20)            Body     6.0
+                                                               Ammo (LRM-AIV) (12)         Body     2.0
+                                                               Ammo (ST) (50)              Body     1.0
+                                                               Ammo (LB-S) (20)            Body     1.0
+                                                                                                    2.0
+
+
+
+
+Mass: 95 tons                                                     >Despite its drawbacks, it contains equipment and weapons
+Movement Type: Tracked                                           systems restricted to Royal commands, making it a desirable
+Power Plant: 285 XL                                              unit for salvage from the cache and strengthening the two
+Cruising Speed: 32.4 kph                                         Great Houses unless Our Blessed Order is able to prevent the
+Maximum Speed: 54 kph                                            study and proliferation of the vehicle's technological secrets.
+Armor: Standard
+Armament:                                                        Equipment                           Mass
+                                                                                                      9.5
+   2 LRM 20                                                      Internal Structure                  13.0
+   1 ER PPC
+   1 Small Pulse Laser                                           Engine              285 XL          13.0
+   2 Streak SRM 2                                                                                     5.0
+   2 Medium Laser                                                             Cruising MP: 3          1.0
+   1 Flamer (Vehicle)                                                                                11.5
+Manufacturer: Odin Manufacturing                                              Flank MP: 5
+   Primary Factory: Orestes
+Communication System: COMTEC 400E                                Heat Sinks:         23
+Targeting & Tracking System: GroundTracker EE-4
+                                                                 Control Equipment:
+ >Originally designed as a response to the rumors of the
+development of the BattleMech and the fear of obsolescence       Turret:
+among Armored officers, the difficulty operating, supplying
+and repairing the Puma and other tanks like it eventually        Armor Factor        184
+allowed the BattleMech to supplant it.
+ >Taking advantage of a XL fusion engine to save mass despite    Front         Internal Armor
+the expense, the Puma is a case study in effective tank design.  R/L Side      Structure Value
+Despite carrying a pair of devastating LRM-20 launchers, the     Rear
+fixed side arcs prevent the design from achieving the over-      Turret           10 48
+whelming firepower advantage expected of an Assault unit, as                    10/10 32/32
+well as the excessive crew demands required by the number of
+weapon systems.                                                                   10 24
+                                                                                  10 48
+
+                                                                 W&E                       Location  Mass
+                                                                 Flamer                      Rear     0.5
+                                                                 Small Pulse Laser           Rear     1.0
+                                                                 Artemis IV FCS             Left      1.0
+                                                                 LRM 20                      Left
+                                                                 2 Medium Laser             Front    10.0
+                                                                 2 Streak SRM 2             Front     2.0
+                                                                 Artemis IV FCS             Right     3.0
+                                                                 LRM 20                     Right      1.0
+                                                                 ER PPC                    Turret    10.0
+                                                                 Ammo (Fl) (20)             Body       7.0
+                                                                 CASE                       Body      1.0
+                                                                 Ammo (LRM-A) (24)          Body      0.5
+                                                                 Ammo (St) (50)             Body      4.0
+                                                                                                       1.0
+
+
+
+
+ >Versatile avatars of war, the
+BattleMech has become essential
+to humanity's baser urges to
+conquer and destroy all opposition.
+That the very tools used by the
+Cameron dynasty to unify mankind
+will now lead a new conflict leaves
+Our Blessed Order as the sole hope
+for the reunification of humanity.
+
+                  -Tojo Jarlath
+                    Precentor Rom
+
+
+Mass: 20 tons
+Chassis: Bergan VII
+Power Plant: LTV 160
+Cruising Speed: 86.4 kph
+Maximum Speed: 129.6 kph
+Jump Jets: None
+
+   Jump Capacity: 0 meters
+Armor: StarSlab /1
+Armament:
+
+   1 Medium Laser
+   2 Machine Gun
+Manufacturer: Bergan Industries
+   Primary Factory: Alshain
+Communication System: Garrett T10-B
+Targeting & Tracking System: O/P 911
+
+ >One of the most common `Mechs in the Inner Sphere, the
+simple Locust will not provoke a life-and-death struggle with
+its neighbors by itself. Reports leaking from military and
+political informants reveal other, more concerning news,
+however, with large numbers of formerly Dispossessed
+MechWarriors and crippled formations being brought back to
+operational status with the humble locust.
+ >Rumors abound with speculation about Davion's NAIS
+becoming involved in refitting these Light `Mechs with more
+advanced Star League technology, stolen from the cache, but
+Katrina Steiner's goal of reconstituting the 4th Royals as a new
+Regimental Combat Team seems to account for the Lyran
+share of the cache leading to cautious optimism that little will
+change for the Commonwealth as a result of these Light
+`Mechs.
+
+
+Equipment                                 Mass
+                                           2.0
+Internal Structure                         6.0
+
+Engine              160 Fusion             2.0
+                                           3.0
+           Walking MP: 8                   4.0
+
+           Running MP: 12
+
+           Jumping MP: 0
+
+Heat Sink           10
+
+Gyro
+
+Cockpit
+
+Armor Factor        6 4
+
+               Internal Armor
+
+               Structure Value
+
+Head                3      8
+
+Center Torso 6 10
+
+Center Torso (R)           2
+
+R/L Torso           5      8
+
+R/L Torso (R)              2
+
+R/L Arm             3      4
+
+R/L Leg             4      8
+
+Right Arm Actuators: Shoulder, Upper Arm
+Left Arm Actuators: Shoulder, Upper Arm
+
+W&E                 Loc Crit Heat Mass
+
+2 Heat Sink         LL 2                  2.0
+
+Ammo (MG)(200) CT 1                       1.0
+
+Medium Laser CT 1 3 1.0
+
+Machine Gun LA 1 0 0.5
+
+2 Heat Sink         RL 2                  2.0
+
+Machine Gun RA 1 0 0.5
+
+
+Mass: 30 tons
+Chassis: Standard Biped
+Power Plant: 150 Fusion
+Cruising Speed: 54 kph
+Maximum Speed: 86.4 kph
+Jump Jets: Standard
+
+   Jump Capacity: 120 meters
+Armor: Standard
+Armament:
+
+   3 Medium Laser
+   1 LRM 5
+   1 Anti-Missile System
+Manufacturer: Coventry/Earthgwerks Combine
+   Primary Factory: Terra
+Communication System: Datcom 18
+Targeting & Tracking System: Radcom TXX
+
+ >A superb support unit, the Firefly is suspected of being
+present in the cache, having become a popular subject among
+Lyran MechWarriors recently. Remarkably, the Firefly has few
+noticeable advantages or flaws while still being a favored Light
+`Mech of the both the SLDF and Wolf's Dragoons, the most
+highly watched and observed groups in the Inner Sphere since
+3005.
+ >The CASE and Anti-Missile System of the -4B are thus
+extremely concerning, suggesting other Light units could offer
+significantly improved performance if the technology can be
+studied and duplicated at NAIS, let alone the possibility of
+these technologies spreading across the rest of the Inner
+Sphere to complicate the conclusion of the Great Plan.
+
+
+Equipment                                 Mass
+                                            3.0
+Internal Structure                          5.5
+
+Engine              150 Fusion              2.0
+                                           3.0
+            Walking MP: 5                  6.5
+
+            Running MP: 8
+
+            Jumping MP: 4
+
+Heat Sink           10
+
+Gyro
+
+Cockpit
+
+Armor Factor        104
+
+               Internal Armor
+
+               Structure Value
+
+Head                3      8
+
+Center Torso 10            15
+
+Center Torso (R)           5
+
+R/L Torso           7      11
+
+R/L Torso (R)              3
+
+R/L Arm             5      10
+
+R/L Leg             7      14
+
+Right Arm Actuators: Shoulder, Upper Arm
+Left Arm Actuators: Shoulder, Upper Arm
+
+W&E                 Loc Crit Heat Mass
+
+2 Jump Jet          LL 2                  1.0
+
+Medium Laser CT 1 3 1.0
+
+2 Heat Sink         RT 2 - 2.0
+
+Medium Laser RT 1 3 1.0
+
+LRM 5               RT 1 2 2.0
+
+AMS                 LA 1 1 0.5
+
+2 Heat Sink         LT 2                  2.0
+
+Ammo (LRM) (24) LT 1                      1.0
+
+Medium Laser LT 1 3 1.0
+
+CASE                LT 1                  0.5
+
+Ammo (AMS) (12) LT 1                      1.0
+
+2 Jump Jet          RL 2                  1.0
+
+
+Mass: 30 tons
+Chassis: Standard Biped
+Power Plant: 180 Fusion
+Cruising Speed: 64.8 kph
+Maximum Speed: 97.2 kph
+Jump Jets: Standard
+
+   Jump Capacity: 150 meters
+Armor: Standard
+Armament:
+
+   2 Small Laser
+   1 Anti-Missile System
+   1 Medium Pulse Laser
+Manufacturer: Stormvanger Assemblies, Light Division
+   Primary Factory: Hesperus II
+Communication System: Garret T20C
+Targeting & Tracking System: Dynatec 150A
+
+ >Created for a niche role neglected over time by the
+militaries of the Inner Sphere, the Falcon was designed to hunt
+smaller `Mechs and Infantry units on the battlefield. Provided
+only standard construction materials the design was forced to
+rely on a strong defense with an AMS and additional armor to
+protect its arm-mounted Medium Pulse laser. With its
+production line eventually destroyed, the Falcon began to
+succumb to damage or was salvaged for more important units,
+its advanced technology not enough to prevent its extinction.
+ >With similar technological systems to other units known to
+have been looted from the cache, the existence of the Falcon
+among the Steiner and Davion forces is expected to provide
+negligible benefits beyond the additional `Mechs to fill empty
+positions in Scout Lances among the House militaries.
+
+
+                                                    falcon flc-4p
+
+Equipment                                    Mass
+                                               3.0
+Internal Structure                             7.0
+
+Engine              180 Fusion                2.0
+                                               2.0
+            Walking MP: 6                     3.0
+                                              6.0
+            Running MP: 9
+
+            Jumping MP: 5
+
+Heat Sink           12
+
+Gyro
+
+Cockpit
+
+Armor Factor        96
+
+               Internal Armor
+
+               Structure Value
+
+Head                3      9
+
+Center Torso 10 14
+
+Center Torso (R)           3
+
+R/L Torso           7 12
+
+R/L Torso (R)              2
+
+R/L Arm             5      8
+
+R/L Leg             7      13
+
+Right Arm Actuators: Shoulder, Upper Arm,
+                            Lower Arm, Hand
+
+Left Arm Actuators: Shoulder, Upper Arm,
+                          Lower Arm, Hand
+
+W&E            Loc Crit Heat Mass
+
+2 Heat Sink         LL 2                     2.0
+
+Jump Jet            CT 1                     0.5
+
+2 Jump Jet          RT 2                     1.0
+
+Ammo (AMS) (12) RT 1                         1.0
+
+Small Laser         LA 1 1 0.5
+
+2 Jump Jet          LT 2                     1.0
+
+AMS                 LT 1 1 0.5
+
+2 Heat Sink         RL 2                     2.0
+
+Heat Sink           HD 1                     1.0
+
+Med Pulse Laser RA 1 4 2.0
+
+Small Laser         RA 1 1 0.5
+
+
+Mass: 40 tons
+Chassis: Mather Tech 500
+Power Plant: Pitban 240
+Cruising Speed: 64.8 kph
+Maximum Speed: 97.2 kph
+Jump Jets: Standard
+
+   Jump Capacity: 180 meters
+Armor: StarGuard I
+Armament:
+
+   1 Medium Laser
+   1 Machine Gun
+   1 AC/2
+   1 Flamer
+Manufacturer: Coventry Metal Works
+   Primary Factory: Coventry
+Communication System: Hartford 200S
+Targeting & Tracking System: Hartford TA10
+
+ >Put into production to reduce BattleMech losses to Infantry
+during urban combat suffered by the SLDF in the war against
+the Usurper the Vulcan is practically defenseless against other
+`Mechs. Maintaining its focus on its role during the Succession
+Wars, the design was built sporadically by several Houses but
+never appeared in great numbers due to its unsuitability for
+fighting larger targets.
+ >Using standard parts and equipment, the Vulcan is no threat
+to the Great Plan of Our Blessed Order. Of greater concern is
+the small, but noticeable boost to the House military forces
+and the potential for a new variant to address these concerns
+with the Star League technology looted from the cache.
+
+
+Equipment                                  Mass
+                                            4.0
+Internal Structure                         11.5
+
+Engine              240 Fusion               3.0
+                                            3.0
+            Walking MP: 6                   5.0
+
+            Running MP: 9
+
+            Jumping MP: 6
+
+Heat Sink               10
+
+Gyro
+
+Cockpit
+
+Armor Factor            80
+
+               Internal Armor
+
+               Structure Value
+
+Head                    3   8
+
+Center Torso 12 10
+
+Center Torso )(R)           6
+
+R/L Torso           10      8
+
+R/L Torso (R)               4
+
+R/L Arm                 6   6
+
+R/L Leg             10 10
+
+Right Arm Actuators: Shoulder, Upper Arm.
+                            Lower Arm
+
+Left Arm Actuators: Shoulder, Upper Arm,
+                            Lower Arm
+
+W&E                 Loc    Crit Heat       Mass
+                             2              1.0
+2 Jump Jet          CT       1              1.0
+                             2              1.0
+Heat Sink           RT       1              1.0
+                             1 1            6.0
+2 Jump Jet          RT       1              0.5
+                             1              1.0
+Ammo (AC) (45) RT            1 3            1.0
+                             2              1.0
+AC/2                RT       1 3            1.0
+
+Machine Gun LA
+
+Ammo (MG) (200) LT
+
+Medium Laser LT
+
+2 Jump Jet          LT
+
+Flamer              RA
+
+
+Mass: 45 tons
+Chassis: Standard Biped
+Power Plant: 270 Fusion
+Cruising Speed: 64.8 kph
+Maximum Speed: 97.2 kph
+Jump Jets: Standard
+
+   Jump Capacity: 180 meters
+Armor: Standard
+Armament:
+
+   2 Medium Laser
+   2 Machine Gun
+   1 Large Laser
+Manufacturer: Achernar BattleMechs
+   Primary Factory: New Avalon
+Communication System: Neil 6000
+Targeting & Tracking System: Octagon Tartrac System C
+
+ >Once a reconnaissance unit, then a command `Mech for
+Recon Lances, the `Hawk has been the standard for recon units
+since it entered service with the SLDF. Agents of Our Blessed
+Order have reported of the existence of a small but pristine
+supply of this Medium `mech in factory condition, ready for
+upgrading to SLDF standards.
+ >Like many of the other BattleMechs from the cache the
+advanced technology of concern to ComStar is absent, but the
+future envisioned by the Steiner-Davion Alliance seems
+determined to push the boundaries of technology in the
+reconstituted Lyran 4th Royal Guards Regimental Combat
+Team.
+
+
+Equipment                                    Mass
+                                              4.5
+Internal Structure                           14.5
+
+Engine              270 Fusion                 3.0
+                                              3.0
+            Walking MP: 6                     8.0
+
+            Running MP: 9
+
+            Jumping MP: 6
+
+Heat Sink           10
+
+Gyro
+
+Cockpit
+
+Armor Factor        128
+
+               Internal Armor
+
+               Structure Value
+
+Head                3      6
+
+Center Torso 14 23
+
+Center Torso (R)           5
+
+R/L Torso           11 18
+
+R/L Torso (R)              4
+
+R/L Arm             7 10
+
+R/L Leg             11 15
+
+Right Arm Actuators: Shoulder, Upper Arm,
+                            Lower Arm, Hand
+
+Left Arm Actuators: Shoulder, Upper Arm,
+                            Lower Arm, Hand
+
+W&E            Loc Crit Heat Mass
+
+Ammo (MG) (200) CT 1                         1.0
+
+3 Jump Jet          RT 3                     1.5
+
+Medium Laser LA 1 3 1.0
+
+Machine Gun LA 1 0 0.5
+
+3 Jump Jet          LT 3                     1.5
+
+Medium Laser RA 1 3 1.0
+
+Machine Gun RA 1 0 0.5
+
+Large Laser         RA 2 8 5.0
+
+
+Mass: 50 tons
+Chassis: Standard Biped
+Power Plant: 250 Fusion
+Cruising Speed: 54 kph
+Maximum Speed: 86.4 kph
+Jump Jets: None
+
+   Jump Capacity: 0 meters
+Armor: Ferro-Fibrous
+Armament:
+
+   1 Small Laser
+   1 Medium Laser
+   2 Large Laser
+Manufacturer: Cosara Weaponries
+   Primary Factory: Northwind
+Communication System: Dalban Series K/Garret T11-b
+Targeting & Tracking System: 650 RND/Garret D2j
+
+ >Once a raider and guerrilla fighter, the Crab was earmarked
+as a candidate for greater production volumes and consid-
+eration to become the standard Medium `Mech of the SLDF.
+Denied this opportunity by the Amaris Civil War and
+dissolution of the SLDF, Our Blessed order was thought to be
+the only beneficiary of the Star League's Dalban Series K
+Communication system stripped from the few remaining Crabs
+available to the Successor States.
+ >The Crab's ease of maintenance is a concern to ComGuard
+officers more concerned with military realities rather than the
+principles laid down by the Blessed Blake - reverse
+engineering by Davion's NAIS and produced in the Lyran
+Commonwealth the Crab could see its use become widespread
+to fulfill its destiny serving the Federated-Commonwealth.
+
+
+Equipment                                    Mass
+                                              5.0
+Internal Structure                           12.5
+
+Engine              250 Fusion                6.0
+                                               3.0
+           Walking MP: 5                      3.0
+                                               9.0
+           Running MP: 8
+
+           Jumping MP: 0
+
+Heat Sink           16
+
+Gyro
+
+Cockpit
+
+Armor Factor (F-F) 161
+
+               Internal Armor
+
+               Structure Value
+
+Head                3     9
+
+Center Torso 16 20
+
+Center Torso (R)          8
+
+R/L Torso           12 16
+
+R/L Torso (R)             6
+
+R/L Arm             8 16
+
+R/L Leg             12 24
+
+Right Arm Actuators: Shoulder, Upper Arm,
+                            Lower Arm, Hand
+
+Left Arm Actuators: Shoulder, Upper Arm,
+                         Lower Arm, Hand
+
+W&E            Loc Crit Heat Mass
+2 Heat Sink
+Medium Laser        LL 2                     2.0
+Heat Sink
+Large Laser         CT 1 3 1.0
+Heat Sink
+2 Heat Sink         RT 1                     1.0
+Small Laser
+Large Laser         LA 2 8 5.0
+
+                    LT 1                     1.0
+
+                    RL 2                     2.0
+
+                    HD 1 1 0.5
+
+                    RA 2 8 5.0
+
+
+                                                      d
+
+Mass: 55 tons
+Chassis: Standard Biped
+Power Plant: 275 XL
+Cruising Speed: 54 kph
+Maximum Speed: 86.4 kph
+Jump Jets: Standard
+
+   Jump Capacity: 150 meters
+Armor: Standard
+Armament:
+
+   2 Medium Laser
+   2 SRM 2
+   2 LRM 15
+Manufacturer: Archernar BattleMechs
+   Primary Factory: New Avalon
+Communication System: Archernar Electronics HID-21
+Targeting & Tracking System: Federated Hunter Mk. II
+
+ >Commissioned by the Lyran Commonwealth, pressed into
+SLDF service during the Reunification War and a mainstay of
+the Federated Suns in the Succession Wars the only surviving
+production facility for the design was left in the Federated
+Suns. While a significant upgrade, the 275 XL fusion engine
+also l eaves a significant disadvantage with the mass saved
+going to enlarging the LRM racks rather than thickening its
+weak armor.
+ >Should the Federated Commonwealth look to exploit the
+Dervish's shared history, the -6Mb and salvage from the cache
+could significantly reduce the time required to produce an
+improved variant. Upgrades to the Achernar BattleMechs
+plant on New Avalon might be the first sign of this, making it
+essential for ROM to keep it under close observation.
+
+
+                                                  d
+
+Equipment                                  Mass
+                                            5.5
+Internal Structure                          8.0
+
+Engine              275 XL                  2.0
+                                             3.0
+            Walking MP: 5                   3.0
+                                            7.5
+            Running MP: 8
+
+            Jumping MP: 5
+
+Heat Sink           12
+
+Gyro
+
+Cockpit
+
+Armor Factor        120
+
+              Internal Armor
+
+              Structure Value
+
+Head                3       8
+
+Center Torso 18 20
+
+Center Torso (R)            4
+
+R/L Torso           13 15
+
+R/L Torso (rear)            4
+
+R/L Arm             9 10
+
+R/L Leg             13 15
+
+Right Arm Actuators: Shoulder, Upper Arm,
+                            Lower Arm
+
+Left Arm Actuators: Shoulder, Upper Arm,
+                          Lower Arm
+
+W&E                 Loc Crit Heat Mass
+
+2 Jump Jet          LL 2                   1.0
+
+Heat Sink           CT 1                   1.0
+
+Jump Jet            CT 1                   0.5
+
+CASE                RT 1                   0.5
+
+LRM 15              RT 3 5 7.0
+
+Ammo (LRM) (24) RT 3                       3.0
+
+Medium Laser LA 1 3 1.0
+
+Ammo (SRM) (50) LA 1                       1.0
+
+SRM 2               LA 1 2 1.0
+
+LRM 15              LT 3 5 7.0
+
+2 Jump Jet          RL 2                   1.0
+
+Medium Laser RA 1 3 1.0
+
+Ammo (SRM) (50)RA 1                        1.0
+
+SRM 2         RA 1 2 1.0
+
+
+Mass: 85 tons
+Chassis: Standard Biped
+Power Plant: 255 Fusion
+Cruising Speed: 32.4 kph
+Maximum Speed: 54 kph
+Jump Jets: None
+
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament:
+
+   4 Medium Laser
+   2 SRM 6
+   2 Large Laser
+   2 LRM 10
+Manufacturer: Defiance Industries
+   Primary Factory: Hesperus II
+Communication System: Cronol PR
+Targeting & Tracking System: Spar 3c Tight Band
+
+ >Slow. Plodding. Unstoppable. The design of the Stalker
+doesn't rely on technology or clever design, being simply a
+massive slab of standard armor with heavy firepower. In
+continuous production in the Inner Sphere since the fall of the
+Star League, the existence of these `Mechs in the cache lowers
+the risk of forbidden technology in the hands of the Great
+Houses.
+ >The potential of these units and the future missions they
+undertake for the nascent future Federated Commonwealth
+remains a concern for the ComGuard to address in the future,
+complicated by the possibility for future upgrades with the
+SLDF components salvaged from the cache from House
+Davion's NAIS.
+
+
+Equipment                                 Mass
+                                            8.5
+Internal Structure                        13.0
+
+Engine              255 Fusion            10.0
+                                            3.0
+           Walking MP: 3                   3.0
+                                          13.5
+           Running MP: 5
+
+           Jumping MP: 0
+
+Heat Sink           20
+
+Gyro
+
+Cockpit
+
+Armor Factor           216
+
+               Internal Armor
+
+               Structure Value
+
+Head                3       9
+
+Center Torso 27 36
+
+Center Torso (R)            11
+
+R/L Torso           18 25
+
+R/L Torso (R)               7
+
+R/L Arm             14 23
+
+R/L Leg             18 25
+
+Right Arm Actuators: Shoulder, Upper Arm
+Left Arm Actuators: Shoulder, Upper Arm
+
+W&E                 Loc Crit Heat Mass
+
+2 Heat Sink         LL 2                  2.0
+
+2 Heat Sink         CT 2                  2.0
+
+Heat Sink           RT 1                  1.0
+
+SRM 6               RT 2 4 3.0
+
+Large Laser         RT 2 8 5.0
+
+Ammo (SRM) (15) RT 1                      1.0
+
+Heat Sink           LA 1                  1.0
+
+2 Medium Laser LA 2 3 2.0
+
+Ammo (LRM) (12) LA 1                      1.0
+
+LRM 10              LA 2 4 5.0
+
+Heat Sink           LT 1                  1.0
+
+SRM 6               LT 2 4 3.0
+
+Large Laser         LT 2                  5.0
+
+Ammo (SRM) (15) LT 1                      1.0
+
+2 Heat Sink         RL 2                  2.0
+
+Heat Sink           RA 1                  1.0
+
+2 Medium Laser RA 2 3 2.0
+
+Ammo (LRM) (12) RA 1                      1.0
+
+LRM 10              RA 2 4 5.0
+
+
+Mass: 85 tons
+Chassis: Standard Biped
+Power Plant: 255 Fusion
+Cruising Speed: 32.4 kph
+Maximum Speed: 54 kph
+Jump Jets: Standard
+
+   Jump Capacity: 90 meters
+Armor: Standard
+Armament:
+
+   1 ER PPC
+   2 LRM 15
+   2 SRM 6
+Manufacturer: Mitchell Vehicles
+   Primary Factory: Terra
+Communication System: HartfordCo COM 4000
+Targeting & Tracking System: HartfordCo XKZ 1
+
+ >One of the mysteries of the Succession Wars, the Shogun is
+rumored to have been among the salvaged equipment and
+strengthens the conclusions reached by ROM on the origins of
+Wolf's Dragoons. An urban combatant, the Shogun has little
+advanced technology and had previously been thought extinct
+when its production line had been destroyed.
+ >Like many of the `Mechs from the cache, the study of the
+advanced components may eventually become a concern to
+the completion of Blake's Great Plan. In the meantime, the
+Shogun remains the exclusive concern of the ComGuards.
+
+
+Equipment                                  Mass
+                                             8.5
+Internal Structure                           3.0
+
+Engine              255 Fusion              7.0
+                                             3.0
+           Walking MP: 3                     3.0
+                                           15.5
+           Running MP: 5
+
+           Jumping MP: 3
+
+Heat Sink           17
+
+Gyro
+
+Cockpit
+
+Armor Factor        248
+
+               Internal Armor
+
+               Structure Value
+
+Head                3     9
+
+Center Torso 27 40
+
+Center Torso (R)          11
+
+R/L Torso           18 28
+
+R/L Torso (R)             8
+
+R/L Arm             14 22
+
+R/L Leg             18 36
+
+Right Arm Actuators: Shoulder, Upper Arm,
+                            Lower Arm
+
+Left Arm Actuators: Shoulder, Upper Arm,
+                         Lower Arm
+
+W&ER           Loc Crit Heat Mass
+
+Heat Sink           LL 1                   1.0
+
+Jump Jet            LL 1                   1.0
+
+Heat Sink           CT 1                   1.0
+
+Jump Jet       CT 1                        1.0
+
+2 Heat Sink         RT 2                   2.0
+
+CASE                RT 1                   0.5
+
+SRM 6               RT 2 4 3.0
+
+Ammo (LRM) (8) RT 1                        1.0
+
+ER PPC              RT 3 15 7.0
+
+Ammo (SRM) (15) RT 1                       1.0
+
+LRM 15              LA 3 5 7.0
+
+2 Heat Sink         LT 2                   2.0
+
+CASE                LT 1                   0.5
+
+SRM 6               LT 2 4 3.0
+
+Ammo (LRM) (8) LT 1                        1.0
+
+Ammo (SRM) 15) LT 1                        1.0
+
+Heat Sink           RL 1                   1.0
+
+Jump Jet       RL 1                        1.0
+
+LRM 15         RA 3                        7.0
+
+
+Mass: 80 tons
+Chassis: Technicron Type G
+Power Plant: Pitban 240
+Cruising Speed: 32.4 kph
+Maximum Speed: 54 kph
+Jump Jets: None
+
+   Jump Capacity: 0 meters
+Armor: Durallex Heavy Special
+Armament:
+
+   1 Small Laser
+   3 PPC
+Manufacturer: Lycomb-Davion IntroTech
+   Primary Factory: Demeter
+Communication System: Garrett T19-G
+Targeting & Tracking System: Dynatec 2780
+
+ >For centuries the saying, "The only defense against an
+Awesome is another Awesome." was considered true. That
+the Awesome has been confirmed to have been in the cache is
+a matter of concern for the balance of power in the Inner
+Sphere - even Our Blessed Order with its hidden military
+stores will be forced to tread lightly around Assault Battalions
+formed around such `Mechs.
+ >With the sole remaining production facility located in the
+Free Worlds League the Steiner/Davion alliance has been
+unable to obtain these `Mechs domestically, forcing them to
+salvage them off the battlefields of the Succession Wars.
+
+
+Equipment                                  Mass
+                                            8.0
+Internal Structure                         11.5
+
+Engine              240 Fusion             18.0
+                                             3.0
+           Walking MP: 3                    3.0
+                                           15.0
+           Running MP: 5
+
+           Jumping MP: 0
+
+Heat Sink           28
+
+Gyro
+
+Cockpit
+
+Armor Factor        240
+
+               Internal Armor
+
+               Structure Value
+
+Head                3     9
+
+Center Torso 25 30
+
+Center Torso (R)          19
+
+R/L Torso           17 24
+
+R/L Torso (R)             10
+
+R/L Arm             13 24
+
+R/L Leg             17 33
+
+Right Arm Actuators: Shoulder, Upper Arm,
+                            Lower Arm
+
+Left Arm Actuators: Shoulder, Upper Arm,
+                         Lower Arm, Hand
+
+W&E            Loc Crit Heat Mass
+2 Heat Sink
+2 Heat Sink         LL 2                   2.0
+3 Heat Sink
+PPC                 CT 2                   2.0
+5 Heat Sink
+PPC                 RT 3                   3.0
+2 Heat Sink
+Small Laser         RT 3 10 7.0
+5 Heat Sink
+PPC                 LT 5                   5.0
+
+                    LT 3 10 7.0
+
+                    RL 2                   2.0
+
+               HD 1 1 0.5
+
+               RA 5                        5.0
+
+               RA 3 10 7.0
+
+
+Mass: 85 tons
+Chassis: Standard Biped
+Power Plant: 255 Fusion
+Cruising Speed: 32.4 kph
+Maximum Speed: 54 kph
+Jump Jets: None
+
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament:
+
+   2 LRM 20
+   2 Medium Laser
+   2 LRM 5
+Manufacturer: StarCorps Industries
+   Primary Factory: Crofton
+Communication System: O.P 3000 COMSET, Irian TelStar
+Targeting & Tracking System: AntiAir Flak System-1, Octagon
+
+                                     Tartrac Systems C
+
+ >Much like the Archer had become the standard support for
+SLDF Regiments, the larger Longbow served the same purpose
+to the remainder of the Inner Sphere. Produced through the
+Succession Wars and available to all the Great Houses,
+attempts to modify them generally ended in failure.
+ >Without the advanced technology of other units deemed
+too dangerous to allow into general availability among the
+militaries of the Successor States, the Longbow remains the
+concern of the ComGuards.
+ >Should the nascent Federated Commonwealth seek to
+upgrade the design with salvage from the cache, however, its
+general availability may conceal any experimentation,
+requiring careful monitoring by ROM.
+
+
+Equipment                                 Mass
+                                           8.5
+Internal Structure                        13.0
+
+Engine              255 Fusion            12.0
+                                            3.0
+           Walking MP: 3                   3.0
+                                          14.5
+           Running MP: 5
+
+           Jumping MP: 0
+
+Heat Sink           22
+
+Gyro
+
+Cockpit
+
+Armor Factor        232
+
+               Internal Armor
+
+               Structure Value
+
+Head                3     9
+
+Center Torso 27 37
+
+Center Torso (R)          12
+
+R/L Torso           18 26
+
+R/L Torso (R)             10
+
+R/L Arm             14 23
+
+R/L Leg             18 28
+
+Right Arm Actuators: Shoulder, Upper Arm
+Left Arm Actuators: Shoulder, Upper Arm
+
+W&E            Loc Crit Heat Mass
+
+2 Heat Sink         LL 2                  2.0
+
+Ammo (LRM) (24) CT 1                      1.0
+
+4 Heat Sink         RT 4                  4.0
+
+Medium Laser RT 1 3 1.0
+
+LRM 5               RT 1 2 2.0
+
+Ammo (LRM) (12) RT 2                      2.0
+
+LRM 20              LA 5 6 10.0
+
+4 Heat Sink         LT 4                  4.0
+
+Medium Laser LT 1 3 1.0
+
+LRM 5               LT 1 2 2.0
+
+Ammo (LRM) (12) LT 2                      2.0
+
+2 Heat Sink         RL 2                  2.0
+
+LRM 20              RA 5 6 10.0
+
+
+Mass: 90 tons
+Chassis: Standard Biped
+Power Plant: 360 Fusion
+Cruising Speed: 43.2 kph
+Maximum Speed: 64.8 kph
+Jump Jets: None
+
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament:
+
+   2 Medium Laser
+   1 AC/20
+   1 SRM 4
+   1 LRM 10
+Manufacturer: Stormvanger Assemblies, Unlimited
+   Primary Factory: Hesperus II
+Communication System: Olmstead 840
+Targeting & Tracking System: Tacticon Tracer 280
+
+ >Much like the Mobile HQ, the value of the Cyclops is less the
+physical intimidation of a 90-ton Assault `Mech with an AC/20
+but in the advanced electronics it contains, allowing the
+MechWarrior to effectively coordinate up to a Brigade-sized
+force of up to four Regiments in the field. After the devas-
+tation of the Succession Wars, functioning Tacticon B-2000
+Battle Computers became a world's ransom leaving enemy
+Cyclops priority targets, thinning their numbers further.
+ >The existence of this advanced Star League command `Mech
+is a threat to Our Blessed Order's goal to reunite the Inner
+Sphere, making its existence outside the control of our Order
+unacceptable. At all costs, these `Mechs and the units
+accompanying them must be targeted by ROM for destruction.
+
+
+Equipment                                    Mass
+                                               9.0
+Internal Structure                           33.0
+
+Engine              360 Fusion                2.0
+                                               4.0
+           Walking MP: 4                      3.0
+                                             10.0
+           Running MP: 6
+
+           Jumping MP: 0
+
+Heat Sink           12
+
+Gyro
+
+Cockpit
+
+Armor Factor        160
+
+               Internal Armor
+
+               Structure Value
+
+Head                3     9
+
+Center Torso 29 30
+
+Center Torso (R)          11
+
+R/L Torso           19 20
+
+R/L Torso (R)             8
+
+R/L Arm             15 10
+
+R/L Leg             19 17
+
+Right Arm Actuators: Shoulder, Upper Arm,
+                            Lower Arm, Hand
+
+Left Arm Actuators: Shoulder, Upper Arm,
+                         Lower Arm, Hand
+
+W&E                 Loc Crit Heat Mass
+
+SRM 4               CT 1 3 2.0
+
+Ammo (SRM) (25) CT 1                         1.0
+
+Ammo (AC) (10) RT 2                          2.0
+
+AC/20               RT 10 7 14.0
+
+Medium Laser LA 1 3 1.0
+
+Ammo (LRM) (12) LT 1                         1.0
+
+AC/20 Ammo (10) LT 2                         2.0
+
+LRM 10              LT 2 4 5.0
+
+Medium Laser RA 1 3 1.0
+
+
+Mass: 100 tons                                                   >Should enough time and money fund research at NAIS into
+Chassis: Foundation Type 10X                                    the technology, we could see refits and new production to
+Power Plant: Vlar 300                                           benefit the nascent Federated-Commonwealth.
+Cruising Speed: 32.4 kph
+Maximum Speed: 54 kph
+Jump Jets: None
+
+   Jump Capacity: 0 meters
+Armor: Durallex Special Heavy
+Armament:
+
+   1 LRM 20
+   4 Medium Laser
+   1 AC/20
+   1 SRM 6
+Manufacturer: Defiance Industries
+   Primary Factory: Hesperus II
+Communication System: Angst Discom
+Targeting & Tracking System: Angst Accuracy
+
+ >With specifications from General Kerensky himself, the Atlas
+has caused fear and dread for hundreds of years through the
+Succession Wars. No `Mech is as famously dangerous and
+unflinching. With communications intercepts and informants
+alike indicating that `Many' of these fearsome units were
+salvaged from the cache, the fact that these `Mechs are almost
+completely without advanced technology is both a blessing
+and a curse to the ComGuard MechWarriors who may face
+them one day.
+ >The sole weakness of the design is the five tons of ammo it
+carries for its own weapons, a weakness it may be possible to
+remove with enough time and research into the CASE
+technology pioneered by the Terran Hegemony for the SLDF.
+
+
+Equipment                                    Mass
+                                             10.0
+Internal Structure                           19.0
+
+Engine              300 Fusion               10.0
+                                              3.0
+           Walking MP: 3                      3.0
+                                             19.0
+           Running MP: 5
+
+           Jumping MP: 0
+
+Heat Sink           20
+
+Gyro
+
+Cockpit
+
+Armor Factor        304
+
+                Internal Armor
+
+                Structure Value
+
+Head                3     9
+
+Center Torso 31 47
+
+Center Torso (R)          14
+
+R/L Torso           21 32
+
+R/L Torso (R )            10
+
+R/L Arm             17 34
+
+R/L Leg             21 41
+
+Right Arm Actuators: Shoulder, Upper Arm,
+                            Lower Arm, Hand
+
+Left Arm Actuators: Shoulder, Upper Arm,
+                         Lower Arm, Hand
+
+W&E             Loc Crit Heat Mass
+
+2 Heat Sink         LL 2                     2.0
+
+Ammo (AC) (10) RT 2                          2.0
+
+AC/20               RT 10 7 14.0
+
+Heat Sink           LA 1                     1.0
+
+Medium Laser LA 1 3 1.0
+
+Heat Sink           LT 1                     1.0
+
+LRM 20              LT 5 6 10.0
+
+Ammo (LRM) (12) LT 2                         2.0
+
+SRM 6               LT 2 4 3.0
+
+Ammo (SRM) (15) LT 1                         1.0
+
+2 Medium Laser CT(R) 2 3 2.0
+
+2 Heat Sink         RL 2                     2.0
+
+Heat Sink           HD 1                     1.0
+
+Heat Sink           RA 1                     1.0
+
+Medium Laser RA 1 3 1.0
+
+
+Mass: 100 tons                                                   >Our Blessed Order has no qualms with the technological
+Chassis: Standard Biped                                         standards used in the construction of the Mackie, but finds the
+Power Plant: 300 Fusion                                         ComGuards' most powerful units will have to fight on an equal
+Cruising Speed: 32.4 kph                                        basis with the Mackie. With countless redesigns and
+Maximum Speed: 54 kph                                           improvements contributing to its durability and ease of
+Jump Jets: None                                                 maintenance, the possibility of seeing the Mackie reverse-
+                                                                engineered by Davion's NAIS to re-enter production is enough
+   Jump Capacity: 0 meters                                      to ensure the destruction of any such facilities.
+Armor: Standard                                                  >Should ROM fail to keep the Mackie from contributing to
+Armament:                                                       future Federated Commonwealth military operations, the
+                                                                ComGuards could one day face a heavy price for the fulfillment
+   2 PPC                                                        of Blake's Vision of a reunited humanity by Our Blessed Order.
+   2 Medium Laser
+   1 AC/20
+Manufacturer: Skobel Mechworks
+   Primary Factory: Terra
+Communication System: Unknown
+Targeting & Tracking System: Unknown
+
+ >With over three hundred years of production on the single
+most industrialized and technologically advanced planet in the
+Inner Sphere, the infamous Mackie evolved as technology
+advanced through the Age of War. The existence of several
+models in the cache thus identifies one of the most terrifying
+aspects of the Star League; the Mackie was considered for
+almost 200 years before the First Succession War to be a
+Garrison unit for the Hegemony militia units, and not a front-
+line unit.
+ >While early models were Primitive designs without modern
+standardization, later models in the War against the Usurper
+were comparable in Armor and technology that compares well
+to the Atlas and in some cases surpasses it.
+
+
+Equipment                                 Mass
+                                          10.0
+Internal Structure                        19.0
+
+Engine              300 Fusion            10.0
+                                           3.0
+           Walking MP: 3                   3.0
+                                          19.0
+           Running MP: 5
+
+           Jumping MP: 0
+
+Heat Sink           20
+
+Gyro
+
+Cockpit
+
+Armor Factor        304
+
+               Internal Armor
+
+               Structure Value
+
+Head                3     9
+
+Center Torso 31 45
+
+Center Torso (R)          14
+
+R/L Torso           21 32
+
+R/L Torso (R)             10
+
+R/L Arm             17 34
+
+R/L Leg             21 42
+
+Right Arm Actuators: Shoulder, Upper Arm
+Left Arm Actuators: Shoulder, Upper Arm,
+
+                         Lower Arm
+
+W&E            Loc Crit Heat Mass
+
+2 Heat Sink         LL 2                  2.0
+
+2 Medium Laser CT 2 3 2.0
+
+CASE                RT 1                  0.5
+
+Ammo (AC) (20) RT 4                       4.0
+
+3 Heat Sink         LA 3                  3.0
+
+2 PPC               LA 6 10 14.0
+
+Heat Sink           LT 1                  1.0
+
+Active Probe LT 2                         1.5
+
+2 Heat Sink         RL 2                  2.0
+
+AC/20               RA 10 7 14.0
+
+
+Mass: 100 tons                                                     >For all of these reasons, the Thunder Hawk was eventually
+Chassis: Standard Biped                                           taken out of production as General Kerensky led the SLDF on
+Power Plant: 300 XL                                               the Exodus from the Inner Sphere. For the design to return to
+Cruising Speed: 32.4 kph                                          the Inner Sphere in the service of the Federated Common-
+Maximum Speed: 54 kph                                             wealth is a direct threat to those that would oppose its
+Jump Jets: None                                                   military ambitions, including ROM and Our Blessed Order's
+                                                                  ComGuards.
+   Jump Capacity: 0 meters                                         Units in the field are thus high-value targets for sabotage and
+Armor: Standard                                                   covert action, although the danger of NAIS may see an attempt
+Armament:                                                         made to locate and destroy the research that may see the
+                                                                  technology behind the Thunder Hawk return to the Inner
+   4 Medium Laser                                                 Sphere.
+   3 Gauss Rifle
+Manufacturer: Norse-Storm Battlemechs, Inc.   Array  Sensor
+   Primary Factory: Loxley
+Communication System: Tek BattleCom
+Targeting & Tracking System: DLK Type Phased
+
+                                     System
+
+ >Designed and built during the campaign to retake the
+Hegemony from Amaris, the Thunder Hawk epitomized the
+use of technology and firepower over mobility with three
+massive Gauss Rifles. In contrast to the Atlas or Mackie, the
+Thunder Hawk relies on several advanced technologies no
+longer available to the Great Houses and of great concern to
+Our Blessed Order.
+ >These technologies also identify weaknesses in this design,
+chiefly the bulky XL Fusion engine requiring additional space in
+the side Torsos, multiplying the risk of catastrophic damage
+and immediate shutdown. The second and less well-known is
+the potential detonation of the capacitors that power these
+powerful weapons, directly damaging the Internal Structure of
+the `Mech and killing the pilot.
+
+
+Equipment                                    Mass
+                                             10.0
+Internal Structure                            9.5
+
+Engine              300 XL                    3.0
+                                              3.0
+             Walking MP: 3                   19.5
+
+             Running MP: 5
+
+             Jumping MP: 0
+
+Heat Sink           10
+
+Gyro
+
+Cockpit
+
+Armor Factor        307
+
+              Internal Armor
+
+              Structure Value
+
+Head                3       9
+
+Center Torso 31 50
+
+Center Torso (R)            12
+
+R/L Torso           21 32
+
+R/L Torso (rear)            10
+
+R/L Arm             17 34
+
+R/L Leg             21 42
+
+Right Arm Actuators: Shoulder, Upper Arm,
+                            Lower Arm, Hand
+
+Left Arm Actuators: Shoulder, Upper Arm,
+                         Lower Arm, Hand
+
+W&E           Loc Crit Heat Mass
+
+Ammo(GR) (16) CT 2                           2.0
+
+Gauss Rifle   RT 7 1 15.0
+
+Ammo (GR) (16) RT 2                          2.0
+
+2 Medium Laser LA 2 3 2.0
+
+Gauss Rifle         LT 7 1 15.0
+
+Ammo (GR) (16) LT 2                          2.0
+
+Medium Laser HD 1 3 1.0
+
+Medium Laser RA 1 3 1.0
+
+Gauss Rifle   RA 7 1 15.0
+
+
+Mass: 25 tons                                                              b
+Chassis: Endo Steel Biped
+Power Plant: 200 XL                                             existence of this unit is a definite threat to Our Blessed Order
+Cruising Speed: 86.4 kph                                        and the successful completion of the Great Plan. ROM agents
+Maximum Speed: 129.6 kph                                        are ordered to infiltrate and engage in covert actions and
+Jump Jets: None                                                 sabotage to destroy these units where possible.
+
+   Jump Capacity: 0 meters
+Armor: Ferro-Fibrous
+Armament:
+
+   1 Small Laser
+   2 Medium Laser
+   1 ER Large Laser
+Manufacturer: Diplan `Mechyards
+   Primary Factory: Ozawa
+Communication System: ON-5
+Targeting & Tracking System: ON-6 W/BAP
+
+ >Reserved for MechWarriors raised within the Terran
+Hegemony, the Royal MON-66b improved on the standard
+MON-66 with a XL fusion engine and (x2) Heatsinks, allowing it
+to exchange the Medium laser in the Center Torso for an
+Extend-Range Large laser. This quickly reduced losses as once
+the Beagle Active Probe identified the enemy or penetrated its
+ECM, the Mongoose could use its ground speed to stay at
+range where it could escape and keep from being surrounded.
+ >As the Royal variant uses most of the mass-saving
+technologies available to the Star League, any surviving
+examples provides a road map to drastically improve the
+performance of Light `Mechs created to serve the two Houses.
+As this would detract from the technical superiority of the
+ComGuard (and overwhelm the other Great Houses) the
+
+
+Equipment                                   Mass
+                                             1.5
+Internal Structure Endo Steel                4.5
+
+Engine            200 XL                      2.0
+                                             3.0
+           Walking MP: 8                     5.0
+
+           Running MP: 12
+
+           Jumping MP: 0
+
+Double Heat Sink 10 [20
+
+Gyro
+
+Cockpit
+
+Armor Factor (F-F) 89
+
+                Internal Armor
+
+                Structure Value
+
+Head              3        9
+
+Center Torso 8 12
+
+Center Torso (R)           4
+
+R/L Torso         6 10
+
+R/L Torso (R)              2
+
+R/L Arm           4        8
+
+R/L Leg           6 12
+
+Right Arm Actuators: Shoulder, Upper Arm,
+                           Lower Arm, Hand
+
+Left Arm Actuators: Shoulder, Upper Arm,
+                         Lower Arm, Hand
+
+W&E             Loc Crit Heat Mass
+ER Large Laser
+(x2) Heat Sink  CT 2 12 5.0
+Medium Laser
+Active Probe    RT 3                        1.0
+(x2) Heat Sink
+Small Laser     LA 1 3 1.0
+Medium Laser
+                LT 2                        1.5
+
+                LT 3                        1.0
+
+                HD 1 1 0.5
+
+                RA 1 3 1.0
+
+
+Mass: 75 tons                                                                   b
+Chassis: Technicron 1L Endo Steel
+Power Plant: Vlar 300                                             engineer the design to duplicate it. This urgent state of affairs
+Cruising Speed: 43.2 kph                                          makes the facilities involved with these activities a priority
+Maximum Speed: 64.8 kph                                           target, with ROM agents ordered to infiltrate and engage in
+Jump Jets: None                                                   covert actions and sabotage to destroy these units where
+                                                                  possible.
+   Jump Capacity: 0 meters
+Armor: Valiant Lamellor
+Armament:
+
+   1 ER PPC
+   1 Small Laser
+   4 Medium Laser
+   2 Large Pulse Laser
+Manufacturer: Kong Interstellar Corporation
+   Primary Factory: Connaught
+Communication System: TransComm Alpha
+Targeting & Tracking System: TransComm Beta
+
+ >Designed to fight on the front lines while offering advanced
+electronics to command a Company of `Mechs in combat while
+linking Regimental communications with orbital support, the
+Royal Black Knight makes several improvements over the
+standard. Chief among these is the use of (x2) Heat sinks,
+which provided the mass savings to upgrade the Large lasers
+to Large Pulse lasers and the PPC to an ER-PPC. Capable of
+putting out a massive quantity of ranged fire with only a slight
+Overheat, the Medium lasers are substituted for the ER-PPC
+when fighting at close-range.
+ >That these `Mechs are known to have existed in the cache
+leaves an extremely dangerous and sophisticated `Mech in the
+hands of the two Houses most likely to study and reverse-
+
+
+                                                 b
+
+Equipment                                  Mass
+                                            4.0
+Internal Structure Endo Steel
+                                           19.0
+Engine            300 Fusion
+                                            6.0
+           Walking MP: 4                    3.0
+                                            3.0
+           Running MP: 6                   13.0
+
+           Jumping MP: 0
+
+Double Heat Sink 16 [32]
+
+Gyro
+
+Cockpit
+
+Armor Factor      208
+
+               Internal Armor
+
+               Structure Value
+
+Head              3             9
+
+Center Torso 23 29
+
+Center Torso (R)          10
+
+R/L Torso         16 24
+
+R/L Torso (R)                   8
+
+R/L Arm           12 24
+
+R/L Leg           16 24
+
+Right Arm Actuators: Shoulder, Upper Arm,
+
+               Lower Arm, Hand
+
+Left Arm Actuators: Shoulder, Upper Arm,
+
+               Lower Arm, Hand
+
+W&E            Loc Crit Heat Mass
+
+Active Probe CT 2                          1.5
+
+Large Pulse Laser RT 2 10 7.0
+
+Medium Laser RT 1 3 1.0
+
+(x2) Heat Sink RT 3                        1.0
+
+Medium Laser LA 1 3 1.0
+
+(x2) Heat Sink LA 3                        1.0
+
+Large Pulse Laser LT 2 10 7.0
+
+Medium Laser LT 1 3 1.0
+
+(x2) Heat Sink LT 3                        1.0
+
+Small Laser    HD 1 1 0.5
+
+Medium Laser RA 1 3 1.0
+
+(x2) Heat Sink RA 3                        1.0
+
+ER PPC         RA 3 15 7.0
+
+
+Mass: 75 tons
+Chassis: Standard Biped
+Power Plant: 300 Fusion
+Cruising Speed: 43.2 kph
+Maximum Speed: 64.8 kph
+Jump Jets: None
+
+   Jump Capacity: 0 meters
+Armor: Ferro-Fibrous
+Armament:
+
+   2 ER PPC
+   2 Medium Laser
+   1 AC/5
+Manufacturer: General Motors
+   Primary Factory: Kathil
+Communication System: Dalban Micronics
+Targeting & Tracking System: Dalban HiRez
+
+ >Much like the Royal Mongoose the Marauder benefitted
+from an upgrade to its cooling system and weapons payload,
+upgrading to the hotter ER-PPCs. Able to outrange standard
+PPCs available to the Great Houses, the Royal Marauder kept
+the standard VLAR 300 Fusion engine to ensure durability and
+reduce the internal space required for the engine.
+ >Although concerning, the known salvage from the cache
+ensures that further upgrades to the Royal Marauder are
+possible making these units extremely important to NAIS and
+the nascent Federated Commonwealth. ROM agents are thus
+ordered to infiltrate and engage in covert actions and sabotage
+to destroy these units where possible.
+
+
+Equipment                                  Mass
+                                            7.5
+Internal Structure                         19.0
+
+Engine              300 Fusion              6.0
+                                            3.0
+           Walking MP: 4                    3.0
+                                           11.0
+           Running MP: 6
+
+           Jumping MP: 0
+
+Double Heat Sink 16 [32]
+
+Gyro
+
+Cockpit
+
+Armor Factor (F-F) 197
+
+               Internal Armor
+
+               Structure Value
+
+Head                3     9
+
+Center Torso 23 36
+
+Center Torso (R)          10
+
+R/L Torso           16 21
+
+R/L Torso (R)             8
+
+R/L Arm             12 22
+
+R/L Leg             16 20
+
+Right Arm Actuators: Shoulder, Upper Arm,
+                           Lower Arm
+
+Left Arm Actuators: Shoulder, Upper Arm,
+                         Lower Arm
+
+W&E            Loc Crit Heat Mass
+
+CASE                RT 1                   0.5
+
+(x2) Heat Sink RT 3                        1.0
+
+AC/5                RT 4 1 8.0
+
+Ammo (AC) (20) RT 1                        1.0
+
+Medium Laser LA 1 3 1.0
+
+ER PPC         LA 3 15 7.0
+
+3 (x2) Heat Sink LT 9                      3.0
+
+Medium Laser RA 1 3 1.0
+
+ER PPC         RA 3 15 7.0
+
+
+Mass: 80 tons                                                    >Again, the risk of allowing the study and experimentation
+Chassis: Endo Steel Biped                                       calls for ROM agents to infiltrate research facilities and engage
+Power Plant: 320 XL                                             in covert actions and sabotage to destroy these units and the
+Cruising Speed: 43.2 kph                                        research data where possible.
+Maximum Speed: 64.8 kph
+Jump Jets: None
+
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament:
+
+   2 Medium Laser
+   2 Large Pulse Laser
+   2 LB 10-X AC
+Manufacturer: Kallon IndustriesUnknown
+   Primary Factory: None
+Communication System: Unknown
+Targeting & Tracking System: Unknown
+
+ In the midst of the Star League Civil War, SLDF Quarter-
+masters and engineers managed to produce a `Field Upgrade'
+to the standard Rifleman. The source and authority of the
+person or group behind the upgrade has been lost to history
+leaving few records referencing it and all physical examples
+were thought to have been either destroyed after the Civil War
+or taken with General Kerensky.
+ >A more powerful AA platform than the original, its
+specifications lead technical experts to speculate the design
+was meant to defend against DropShips on suicide runs.
+Despite a combination of XL engine, (x2) Heat sinks, and
+Beagle Active Probe, the utility of the design on the
+battlefields of the Succession Wars seems limited.
+
+
+Equipment                                 Mass
+                                           4.0
+Internal Structure Endo Steel             11.5
+
+Engine            320 XL                   4.0
+                                           4.0
+            Walking MP: 4                  3.0
+                                          12.0
+            Running MP: 6
+
+            Jumping MP: 0
+
+(x2) Heat Sink    14 [28]
+
+Gyro
+
+Cockpit
+
+Armor Factor      192
+
+                Internal Armor
+
+                Structure Value
+
+Head              3        9
+
+Center Torso 25 29
+
+Center Torso (R)           10
+
+R/L Torso         17 20
+
+R/L Torso (R)              6
+
+R/L Arm           13 20
+
+R/L Leg           17 26
+
+Right Arm Actuators: Shoulder, Upper Arm
+Left Arm Actuators: Shoulder, Upper Arm
+
+W&E             Loc Crit Heat Mass
+
+Ammo (LB-C) (10) CT 1                     1.0
+
+Ammo (LB) (10) CT 1                       1.0
+
+Medium Laser RT 1 3 1.0
+
+(x2) Heat Sink RT 3                       1.0
+
+Large Pulse Laser LA 2 10 7.0
+
+LB 10-X AC      LA 6 2 11.0
+
+Medium Laser LT 1 3 1.0
+
+Active Probe LT 2                         1.5
+
+(x2) Heat Sink LT 3                       1.0
+
+Large Pulse Laser RA 2 10 7.0
+
+LB 10-X AC      RA 6 2 11.0
+
+                                                File Image: Rifleman RFL-3N
+
+
+                                                                 b
+
+Mass: 80 tons
+Chassis: Endo Steel Biped
+Power Plant: 320 Fusion
+Cruising Speed: 43.2 kph
+Maximum Speed: 64.8 kph
+Jump Jets: None
+
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament:
+
+   2 ER PPC
+   2 SRM 6
+Manufacturer: Maltex Corporation
+   Primary Factory: Errai
+Communication System: Colmax 90
+Targeting & Tracking System: TharHes Ares-5
+
+ >Heavier than the popular Warhammer that inspired it, the
+Thug never truly replaced the older design. When the time
+came for a Royal variant to supply the SLDF, designers chose to
+simply provide Extended Range PPCs without modifying its
+existing Heat Sinks, leading analysts to speculate about the
+original reason for the design.
+ >Considered a `zombie' `Mech (i.e., `undying') the heavier
+armor and excellent heat management made the design a
+popular choice among MechWarriors as escorts to
+commanders in the field.
+ >With little advanced technology to attract the ire of Our
+Blessed Order, the Thug falls to ComGuard strategists and
+tacticians to concern themselves with in the field. Should the
+design or concept proliferate, ROM may be forced to become
+involved in the future, however.
+
+
+Equipment                                    Mass
+                                              4.0
+Internal Structure Endo Steel
+                                             22.5
+Engine            320 Fusion
+                                               8.0
+           Walking MP: 4                       4.0
+                                              3.0
+           Running MP: 6                     15.5
+
+           Jumping MP: 0
+
+Double Heat Sink 18 [36]
+
+Gyro
+
+Cockpit
+
+Armor Factor      247
+
+               Internal Armor
+
+               Structure Value
+
+Head              3       9
+
+Center Torso 25 34
+
+Center Torso (R)          16
+
+R/L Torso         17 25
+
+R/L Torso (R)             9
+
+R/L Arm           13 26
+
+R/L Leg           17 34
+
+Right Arm Actuators: Shoulder, Upper Arm,
+                            Lower Arm, Hand
+
+Left Arm Actuators: Shoulder, Upper Arm,
+                          Lower Arm, Hand
+
+W&E            Loc Crit Heat Mass
+
+CASE           RT 1                          0.5
+
+SRM 6          RT 2 4 3.0
+
+(x2) Heat Sink RT 6                          2.0
+
+Ammo (SRM (15) RT 1                          1.0
+
+(x2) Heat Sink LA 3                          1.0
+
+ER PPC         LA 3 15 7.0
+
+CASE           LT 1                          0.5
+
+SRM 6          LT 2 4 3.0
+
+(x2) Heat Sink LT 6                          2.0
+
+Ammo (SRM) (15) LT 1                         1.0
+
+(x2) Heat Sink RA 3                          1.0
+
+ER PPC         RA 3 15 7.0
+
+
+Mass: 85 tons                                                                   b
+Chassis: Endo Steel Biped
+Power Plant: 340 Fusion                                        >Another concern is the interest in the BattleMaster's
+Cruising Speed: 43.2 kph                                      detachable "rifle"-style ER-PPC mounts, perhaps signifying a
+Maximum Speed: 64.8 kph                                       program to investigate the option of multiple `modular'
+Jump Jets: None                                               systems capable of utilizing the same mount, representing a
+                                                              dangerous aspect to the current stalemate in the Inner Sphere.
+   Jump Capacity: 0 meters                                     >Regardless of the future research possibilities, the design is
+Armor: Standard                                               clearly too disruptive to the goals of Our Blessed Order to be
+Armament:                                                     allowed to proliferate, and ROM agents have been ordered to
+                                                              infiltrate research facilities and engage in covert actions and
+   2 ER PPC                                                   sabotage to destroy these units and the research data where
+   4 Medium Laser                                             possible.
+   1 Large Pulse Laser
+Manufacturer: Hollis Industries
+   Primary Factory: Corey III
+Communication System: HarfordCo COM 4000
+Targeting & Tracking System: HarfordCo XKZ 1
+
+ >Produced through the Succession Wars, the BattleMaster
+quickly became one of the most famous `Mechs ever
+produced. Beyond the unusual height and armament, a
+variant with a rare Command Console allows a unit
+commander to direct his forces from the cockpit with its
+sophisticated electronics and a complete second set of
+controls in case the primary MechWarrior is incapacitated.
+ >Informants have confirmed the presence of a small number
+of BattleMasters in the cache, making this one of the most
+dangerous of the salvaged units due to its command potential
+and sterling reputation among MechWarriors. Fast, heavily
+armored and armed, the BattleMaster is a capable and
+versatile unit found among our own forces with the -1Gb,
+-1Gbc and -1Gc among them.
+
+
+Equipment                                    Mass                      b
+                                              4.5
+Internal Structure Endo Steel                      File image: BattleMaster BLR-1G
+                                             27.0
+Engine            340 Fusion
+                                              7.0
+           Walking MP: 4                      4.0
+                                              3.0
+           Running MP: 6                     14.5
+
+           Jumping MP: 0
+
+Double Heat Sink 17 [34]
+
+Gyro
+
+Cockpit
+
+Armor Factor      232
+
+               Internal Armor
+
+               Structure Value
+
+Head              3       9
+
+Center Torso 27 40
+
+Center Torso (R)          11
+
+R/L Torso         18 28
+
+R/L Torso (R)             8
+
+R/L Arm           14 24
+
+R/L Leg           18 26
+
+Right Arm Actuators: Shoulder, Upper Arm,
+                            Lower Arm, Hand
+
+Left Arm Actuators: Shoulder, Upper Arm,
+                         Lower Arm, Hand
+
+W&E            Loc Crit Heat Mass
+
+Large Pulse Laser CT 2 10 7.0
+
+2 Medium Laser RT 2 3 2.0
+
+(x2) Heat Sink RT 3                          1.0
+
+(x2) Heat Sink LA 3                          1.0
+
+ER PPC         LA 3 15 7.0
+
+2 Medium Laser LT 2 3 2.0
+
+(x2) Heat Sink LT 3                          1.0
+
+(x2) Heat Sink RA 3                          1.0
+
+ER PPC         RA 3 15 7.0
+
+
+Mass: 90 tons                                                                    b
+Chassis: Standard Biped
+Power Plant: 270 Fusion                                          >With the salvaged components and parts making it likely
+Cruising Speed: 32.4 kph                                        that the design will be a candidate for reverse-engineering and
+Maximum Speed: 54 kph                                           new variants, the Royal Highlander is a legitimate target of Our
+Jump Jets: Standard                                             Blessed Order as we strive to fulfil Blake's Plan for the
+                                                                reunification of humanity. ROM agents have thus been
+   Jump Capacity: 90 meters                                     ordered to infiltrate research facilities and engage in covert
+Armor: Ferro-Fibrous                                            actions and sabotage to destroy these units and the research
+Armament:                                                       data where possible to delay its deployment.
+
+   1 LRM 20
+   3 Medium Laser
+   1 Gauss Rifle
+   1 SRM 6
+Manufacturer: Hollis Industries
+   Primary Factory: Corey III
+Communication System: Hector VII
+Targeting & Tracking System: Starlight LX-1
+
+ >Determined to have been found in the Helm cache, the
+Royal Highlanders have been extinct in the Inner Sphere since
+the First Succession War. With good mobility, armor, and a
+diverse weapons load that saw it spread through the SLDF as a
+capable general-purpose Assault unit romanticized by the 4th
+Royal Regiment of the 191st Division, First Corps, First Army,
+SLDF - the Royal Black Watch.
+ >Although the advanced technology of the Highlander is
+limited, the design stays true to its roots as a rounded
+combatant with the added advantage of its 90-meter Jump
+capacity, having been re-designed to use the popular
+`Highlander Burial' tactic to leap into the air before landing
+and crushing smaller units under it.
+
+
+Equipment                                  Mass
+                                            9.0
+Internal Structure                         14.5
+
+Engine              270 Fusion               3.0
+                                            3.0
+             Walking MP: 3                 15.5
+
+             Running MP: 5
+
+             Jumping MP: 3
+
+Double Heat Sink 10 [20]
+
+Gyro
+
+Cockpit
+
+Armor Factor (F-F) 277
+
+               Internal Armor
+
+               Structure Value
+
+Head                3       9
+
+Center Torso 29 40
+
+Center Torso (R)            16
+
+R/L Torso           19 28
+
+R/L Torso (R)               10
+
+R/L Arm             15 30
+
+R/L Leg             19 38
+
+Right Arm Actuators: Shoulder, Upper Arm,
+                            Lower Arm
+
+Left Arm Actuators: Shoulder, Upper Arm,
+                         Lower Arm, Hand
+
+W&E            Loc Crit Heat Mass
+
+Jump Jet       CT 1                        2.0
+
+3 Medium Laser RT 3 3 3.0
+
+Jump Jet       RT 1                        2.0
+
+CASE                RT 1                   0.5
+
+Ammo (GR) (16) RT 2                        2.0
+
+Artemis IV FCS LA 1                        1.0
+
+SRM 6          LA 2 4 3.0
+
+Jump Jet       LT 1                        2.0
+
+Artemis IV FCS LT 1                        1.0
+
+LRM 20         LT 5 6 10.0
+
+CASE                LT 1                   0.5
+
+Ammo (SRM-A) (15) LT 1                     1.0
+
+Ammo (LRM-A) (12) LT 2                     2.0
+
+Gauss Rifle    RA 7 1 15.0
+
+
+Mass: 100 tons                                                  has carefully nurtured. With NAIS surely the beneficiary of
+Chassis: Standard Biped                                         both the secretive design information and the sole prototype
+Power Plant: 300 XL                                             known to exist in the Inner Sphere, ROM is anticipating the
+Cruising Speed: 32.4 kph                                        Devastator to be put into production sometime in the next
+Maximum Speed: 54 kph                                           decade if attempts at covert action fail to prevent it.
+Jump Jets: None                                                  >This possibility raises the specter of an arms race between
+                                                                the ComGuard and Federated Commonwealth, the outcome of
+   Jump Capacity: 0 meters                                      which is far from certain. For now, ROM agents have been
+Armor: Standard                                                 ordered to infiltrate research facilities and engage in covert
+Armament:                                                       actions and sabotage to destroy these units and the research
+                                                                data where possible.
+   2 PPC
+   4 Medium Laser
+   2 Gauss Rifle
+Manufacturer: Norse-Storm Technologies Incorporated
+   Primary Factory: Loxley
+Communication System: Johnston Wide Band
+Targeting & Tracking System: Randar Pinpoint-HY
+
+ >With a troubled history, another short-lived Star League
+`Mech was unearthed from the Helm cache. The Devastator,
+another `Mech whose specifications came directly from
+General Kerensky, had been believed to exist only as
+prototypes at the time of the Exodus. That belief seemed
+justified as plans for the abandoned design were discovered in
+an unnamed Star League facility on Hoff in 3023 was
+concerning, but in 3023 the design was safely beyond the
+reach of the Federated Suns.
+ >The Helm cache is believed to have contained most of the
+hardware necessary for a limited production run of the
+Devastator, quickly closing the technological gap that
+developed after three Succession Wars and upending the
+balance of power in the Inner Sphere that Our Blessed Order
+
+
+Equipment                                  Mass
+                                           10.0
+Internal Structure                          9.5
+
+Engine              300 XL                   4.0
+                                             3.0
+           Walking MP: 3                    3.0
+                                           18.5
+           Running MP: 5
+
+           Jumping MP: 0
+
+Double Heat Sink 14 [28]
+
+Gyro
+
+Cockpit
+
+Armor Factor            296
+
+                Internal Armor
+
+                Structure Value
+
+Head                3        9
+
+Center Torso 31 47
+
+Center Torso (R)             12
+
+R/L Torso           21 30
+
+R/L Torso (rear)             10
+
+R/L Arm             17 34
+
+R/L Leg             21       40
+
+Right Arm Actuators: Shoulder, Upper Arm,
+                            Lower Arm
+
+Left Arm Actuators: Shoulder, Upper Arm,
+                         Lower Arm
+
+W&E             Loc Crit     Heat Mass
+Medium Laser    RT 1           3 1.0
+(x2) Heat Sink  RT 3                 1.0
+PPC             RT 3          10 7.0
+Ammo (GR) (8)   RT 1                 1.0
+Gauss Rifle     LA 7           1 15.0
+Ammo (GR) (8)   LA 1                 1.0
+Medium Laser     LT 1          3 1.0
+(x2) Heat Sink   LT 3                1.0
+PPC              LT 3         10 7.0
+Ammo (GR) (8)    LT 1                1.0
+Medium Laser    CT(R) 1        3 1.0
+Medium Laser    HD 1           3 1.0
+Gauss Rifle     RA 7           1 15.0
+Ammo (GR)(8)    RA 1                  1.0
+
+
+r s
+e h
+c e
+o e
+r t
+d s

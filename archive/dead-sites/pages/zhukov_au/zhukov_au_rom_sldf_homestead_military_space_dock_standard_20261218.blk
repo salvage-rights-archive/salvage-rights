@@ -1,0 +1,276 @@
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+SpaceStation
+</UnitType>
+
+<Name>
+Homestead Military Space Dock
+</Name>
+
+<Model>
+(Standard)
+</Model>
+
+<year>
+2550
+</year>
+
+<originalBuildYear>
+2550
+</originalBuildYear>
+
+<type>
+IS Level 4
+</type>
+
+<motion_type>
+None
+</motion_type>
+
+<transporters>
+navalrepairunpressurized:2000000.0:1:1:f0
+smallcraftbay:12.0:4:2
+mechbay:12.0:4
+2ndclassquarters:7000.0:0
+crewquarters:595.0:0
+1stclassquarters:150.0:0
+steeragequarters:125.0:0
+cargobay:27800.0:1:4
+</transporters>
+
+<SafeThrust>
+0
+</SafeThrust>
+
+<heatsinks>
+523
+</heatsinks>
+
+<sink_type>
+0
+</sink_type>
+
+<fuel>
+50000
+</fuel>
+
+<armor_type>
+41
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+52
+52
+52
+52
+52
+52
+</armor>
+
+<Nose Equipment>
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Nose Equipment>
+
+<Left Front Side Equipment>
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Left Front Side Equipment>
+
+<Right Front Side Equipment>
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Right Front Side Equipment>
+
+<Aft Equipment>
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Equipment>
+
+<Aft Left Side Equipment>
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Left Side Equipment>
+
+<Aft Right Side Equipment>
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Right Side Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<structural_integrity>
+1
+</structural_integrity>
+
+<tonnage>
+100000.0
+</tonnage>
+
+<sail>
+0
+</sail>
+
+<grav_decks>
+300
+300
+</grav_decks>
+
+<crew>
+169
+</crew>
+
+<officers>
+15
+</officers>
+
+<gunners>
+20
+</gunners>
+
+<passengers>
+1000
+</passengers>
+
+<marines>
+25
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<life_boat>
+50
+</life_boat>
+
+<escape_pod>
+50
+</escape_pod>
+

@@ -1,0 +1,348 @@
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Warship
+</UnitType>
+
+<Name>
+Cormoran Light Cruiser
+</Name>
+
+<Model>
+(Variant 2)
+</Model>
+
+<year>
+2750
+</year>
+
+<originalBuildYear>
+2750
+</originalBuildYear>
+
+<type>
+IS Level 3
+</type>
+
+<motion_type>
+Aerodyne
+</motion_type>
+
+<transporters>
+asfbay:24.0:8:1
+smallcraftbay:8.0:2:2
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+steeragequarters:600.0:0
+1stclassquarters:440.0:0
+crewquarters:1834.0:0
+cargobay:77890.0:2:10
+</transporters>
+
+<SafeThrust>
+4
+</SafeThrust>
+
+<heatsinks>
+4103
+</heatsinks>
+
+<sink_type>
+0
+</sink_type>
+
+<fuel>
+15000
+</fuel>
+
+<engine_type>
+1
+</engine_type>
+
+<armor_type>
+13
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+120
+120
+120
+120
+120
+120
+</armor>
+
+<Nose Equipment>
+(B) Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/20)
+Ammo NAC/20:150
+(B) Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+(B) LRM 20
+LRM 20
+LRM 20
+LRM 20
+IS Ammo LRM-20:120
+(B) PPC
+PPC
+PPC
+PPC
+PPC
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Nose Equipment>
+
+<Left Front Side Equipment>
+(B) Naval PPC (Medium)
+Naval PPC (Medium)
+Naval PPC (Medium)
+(B) Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Ammo Killer Whale:30
+(B) LRM 20
+LRM 20
+LRM 20
+LRM 20
+IS Ammo LRM-20:120
+(B) PPC
+PPC
+PPC
+PPC
+PPC
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Left Front Side Equipment>
+
+<Right Front Side Equipment>
+(B) Naval PPC (Medium)
+Naval PPC (Medium)
+Naval PPC (Medium)
+(B) Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Ammo Killer Whale:30
+(B) LRM 20
+LRM 20
+LRM 20
+LRM 20
+IS Ammo LRM-20:120
+(B) PPC
+PPC
+PPC
+PPC
+PPC
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Right Front Side Equipment>
+
+<Aft Equipment>
+(B) Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/20)
+Ammo NAC/20:150
+(B) Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+(B) LRM 20
+LRM 20
+LRM 20
+LRM 20
+IS Ammo LRM-20:120
+(B) PPC
+PPC
+PPC
+PPC
+PPC
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Equipment>
+
+<Aft Left Side Equipment>
+(B) Naval PPC (Medium)
+Naval PPC (Medium)
+Naval PPC (Medium)
+(B) Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Ammo Killer Whale:30
+(B) LRM 20
+LRM 20
+LRM 20
+LRM 20
+IS Ammo LRM-20:120
+(B) PPC
+PPC
+PPC
+PPC
+PPC
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Left Side Equipment>
+
+<Aft Right Side Equipment>
+(B) Naval PPC (Medium)
+Naval PPC (Medium)
+Naval PPC (Medium)
+(B) Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Ammo Killer Whale:30
+(B) LRM 20
+LRM 20
+LRM 20
+LRM 20
+IS Ammo LRM-20:120
+(B) PPC
+PPC
+PPC
+PPC
+PPC
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Right Side Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<Left Broadsides Equipment>
+(B) Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/20)
+Ammo NAC/20:150
+(B) Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+(B) LRM 20
+LRM 20
+LRM 20
+LRM 20
+IS Ammo LRM-20:120
+(B) PPC
+PPC
+PPC
+PPC
+PPC
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Left Broadsides Equipment>
+
+<Right Broadsides Equipment>
+(B) Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/20)
+Ammo NAC/20:150
+(B) Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+(B) LRM 20
+LRM 20
+LRM 20
+LRM 20
+IS Ammo LRM-20:120
+(B) PPC
+PPC
+PPC
+PPC
+PPC
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Right Broadsides Equipment>
+
+<structural_integrity>
+75
+</structural_integrity>
+
+<tonnage>
+750000.0
+</tonnage>
+
+<kf_core>
+1
+</kf_core>
+
+<sail>
+1
+</sail>
+
+<grav_decks>
+120
+120
+</grav_decks>
+
+<crew>
+350
+</crew>
+
+<officers>
+44
+</officers>
+
+<gunners>
+67
+</gunners>
+
+<passengers>
+0
+</passengers>
+
+<marines>
+120
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<life_boat>
+25
+</life_boat>
+
+<escape_pod>
+25
+</escape_pod>
+

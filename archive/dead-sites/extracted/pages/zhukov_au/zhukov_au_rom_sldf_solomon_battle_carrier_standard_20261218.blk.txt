@@ -1,0 +1,368 @@
+SOURCE: https://drive.google.com/file/d/1HSATTGbCWziIPH1Qz-TzRHF04_vFel52/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/zhukov_au/zhukov_au_rom_sldf_solomon_battle_carrier_standard_20261218.blk
+TITLE: Solomon Battle Carrier (Standard).blk - The Zhukov AU
+
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Warship
+</UnitType>
+
+<Name>
+Solomon Battle Carrier
+</Name>
+
+<Model>
+(Standard)
+</Model>
+
+<year>
+2592
+</year>
+
+<originalBuildYear>
+2592
+</originalBuildYear>
+
+<type>
+IS Level 3
+</type>
+
+<motion_type>
+Aerodyne
+</motion_type>
+
+<transporters>
+asfbay:48.0:5:1
+asfbay:48.0:5:2
+smallcraftbay:24.0:4:3
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+1stclassquarters:430.0:0
+2ndclassquarters:175.0:0
+crewquarters:1785.0:0
+steeragequarters:250.0:0
+cargobay:161635.0:2:12
+</transporters>
+
+<SafeThrust>
+2
+</SafeThrust>
+
+<heatsinks>
+4526
+</heatsinks>
+
+<sink_type>
+0
+</sink_type>
+
+<fuel>
+15625
+</fuel>
+
+<engine_type>
+1
+</engine_type>
+
+<armor_type>
+11
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+158
+158
+158
+158
+158
+158
+</armor>
+
+<Nose Equipment>
+(B) Naval PPC (Heavy)
+Naval PPC (Heavy)
+(B) Naval Laser 55
+Naval Laser 55
+Naval Laser 55
+Naval Laser 55
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:90
+(B) LRM 20
+LRM 20
+IS Ammo LRM-20:48
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Nose Equipment>
+
+<Left Front Side Equipment>
+(B) Capital Missile Launcher (AR10 Launcher)
+Capital Missile Launcher (AR10 Launcher)
+Ammo AR10 Barracuda:20
+Ammo AR10 Killer Whale:20
+Ammo AR10 White Shark:20
+(B) Naval Laser 55
+Naval Laser 55
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:120
+(B) LRM 20
+LRM 20
+LRM 20
+IS Ammo LRM-20:72
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Left Front Side Equipment>
+
+<Right Front Side Equipment>
+(B) Capital Missile Launcher (AR10 Launcher)
+Capital Missile Launcher (AR10 Launcher)
+Ammo AR10 Barracuda:20
+Ammo AR10 Killer Whale:20
+Ammo AR10 White Shark:20
+(B) Naval Laser 55
+Naval Laser 55
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:120
+(B) LRM 20
+LRM 20
+LRM 20
+IS Ammo LRM-20:72
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Right Front Side Equipment>
+
+<Aft Equipment>
+(B) Naval PPC (Heavy)
+Naval PPC (Heavy)
+(B) Naval Laser 55
+Naval Laser 55
+Naval Laser 55
+Naval Laser 55
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:90
+(B) LRM 20
+LRM 20
+IS Ammo LRM-20:48
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Equipment>
+
+<Aft Left Side Equipment>
+(B) Capital Missile Launcher (AR10 Launcher)
+Capital Missile Launcher (AR10 Launcher)
+Ammo AR10 Barracuda:20
+Ammo AR10 Killer Whale:20
+Ammo AR10 White Shark:20
+(B) Naval Laser 55
+Naval Laser 55
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:120
+(B) LRM 20
+LRM 20
+LRM 20
+IS Ammo LRM-20:72
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Left Side Equipment>
+
+<Aft Right Side Equipment>
+(B) Capital Missile Launcher (AR10 Launcher)
+Capital Missile Launcher (AR10 Launcher)
+Ammo AR10 Barracuda:20
+Ammo AR10 Killer Whale:20
+Ammo AR10 White Shark:20
+(B) Naval Laser 55
+Naval Laser 55
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:120
+(B) LRM 20
+LRM 20
+LRM 20
+IS Ammo LRM-20:72
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Right Side Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<Left Broadsides Equipment>
+(B) Naval PPC (Heavy)
+Naval PPC (Heavy)
+(B) Naval Laser 55
+Naval Laser 55
+Naval Laser 55
+Naval Laser 55
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:90
+(B) LRM 20
+LRM 20
+IS Ammo LRM-20:48
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Left Broadsides Equipment>
+
+<Right Broadsides Equipment>
+(B) Naval PPC (Heavy)
+Naval PPC (Heavy)
+(B) Naval Laser 55
+Naval Laser 55
+Naval Laser 55
+Naval Laser 55
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:90
+(B) LRM 20
+LRM 20
+IS Ammo LRM-20:48
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Right Broadsides Equipment>
+
+<structural_integrity>
+75
+</structural_integrity>
+
+<tonnage>
+750000.0
+</tonnage>
+
+<kf_core>
+1
+</kf_core>
+
+<sail>
+1
+</sail>
+
+<grav_decks>
+90
+90
+</grav_decks>
+
+<crew>
+567
+</crew>
+
+<officers>
+43
+</officers>
+
+<gunners>
+60
+</gunners>
+
+<passengers>
+25
+</passengers>
+
+<marines>
+50
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<life_boat>
+30
+</life_boat>
+
+<escape_pod>
+30
+</escape_pod>
+
+

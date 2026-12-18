@@ -1,0 +1,243 @@
+SOURCE: https://drive.google.com/file/d/11Xo4J7eHaMiy-jWiJZE_jeLvqxqENn5N/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/zhukov_au/zhukov_au_rom_sldf_overlord_pocket_warship_20261218.blk
+TITLE: Overlord Pocket Warship.blk - The Zhukov AU
+
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Dropship
+</UnitType>
+
+<Name>
+Overlord
+</Name>
+
+<Model>
+Pocket Warship
+</Model>
+
+<year>
+3145
+</year>
+
+<originalBuildYear>
+3145
+</originalBuildYear>
+
+<type>
+IS Level 2
+</type>
+
+<motion_type>
+Spheroid
+</motion_type>
+
+<transporters>
+steeragequarters:190.0:0
+</transporters>
+
+<SafeThrust>
+5
+</SafeThrust>
+
+<heatsinks>
+474
+</heatsinks>
+
+<sink_type>
+1
+</sink_type>
+
+<fuel>
+12000
+</fuel>
+
+<armor_type>
+19
+</armor_type>
+
+<armor_tech>
+1
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+800
+700
+700
+540
+</armor>
+
+<Nose Equipment>
+(B) Sub-Capital Missile Launcher (Manta Ray)
+Sub-Capital Missile Launcher (Manta Ray)
+Sub-Capital Missile Launcher (Manta Ray)
+Ammo Manta Ray:30
+(B) Sub-Capital Laser (SCL/1)
+Sub-Capital Laser (SCL/1)
+Sub-Capital Laser (SCL/1)
+(B) ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Nose Equipment>
+
+<Left Side Equipment>
+(B) Sub-Capital Missile Launcher (Piranha)
+Sub-Capital Missile Launcher (Piranha)
+Sub-Capital Missile Launcher (Piranha)
+Ammo Piranha:30
+(B) Sub-Capital Laser (SCL/1)
+Sub-Capital Laser (SCL/1)
+Sub-Capital Laser (SCL/1)
+(B) ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+(R) (B) ISERPPC
+(R) ISERPPC
+(R) ISERPPC
+(R) (B) ISLargePulseLaser
+(R) ISLargePulseLaser
+(R) ISLargePulseLaser
+(R) ISLargePulseLaser
+(R) (B) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAMS Ammo:252
+</Left Side Equipment>
+
+<Right Side Equipment>
+(B) Sub-Capital Missile Launcher (Piranha)
+Sub-Capital Missile Launcher (Piranha)
+Sub-Capital Missile Launcher (Piranha)
+Ammo Piranha:30
+(B) Sub-Capital Laser (SCL/1)
+Sub-Capital Laser (SCL/1)
+Sub-Capital Laser (SCL/1)
+(B) ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+(R) (B) ISERPPC
+(R) ISERPPC
+(R) ISERPPC
+(R) (B) ISLargePulseLaser
+(R) ISLargePulseLaser
+(R) ISLargePulseLaser
+(R) ISLargePulseLaser
+(R) (B) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAMS Ammo:252
+</Right Side Equipment>
+
+<Aft Equipment>
+(B) ISERPPC
+ISERPPC
+ISERPPC
+(B) ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Aft Equipment>
+
+<Hull Equipment>
+CasparDroneControlSystem
+</Hull Equipment>
+
+<structural_integrity>
+40
+</structural_integrity>
+
+<tonnage>
+9700.0
+</tonnage>
+
+<designtype>
+1
+</designtype>
+
+<crew>
+31
+</crew>
+
+<officers>
+7
+</officers>
+
+<gunners>
+25
+</gunners>
+
+<passengers>
+0
+</passengers>
+
+<marines>
+0
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<otherpassenger>
+0
+</otherpassenger>
+
+<life_boat>
+0
+</life_boat>
+
+<escape_pod>
+0
+</escape_pod>
+
+

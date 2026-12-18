@@ -1,0 +1,1597 @@
+SOURCE: https://drive.google.com/file/d/1zepdbUAy2FbaB8TlxvPvHTNkqvyNQSSe/view?usp=drive_link
+LIVE FETCH: 20261218 UTC
+FILE: pages/battletechfanon/battletechfanon_tro_whetstone_industrial_20261218.pdf
+TITLE: TRO Whetstone Industrial.pdf - Technical Readout: Whetsone Industrial (BattleTech Fanon Wiki)
+
+TRO: WHETSTONE INDUSTRIAL
+
+A Battletech Fanbook
+
+
+TRO: WHETSTONE INDUSTRIAL
+
+
+                      TRO: WHETSTONE INDUSTRIAL
+
+A Battletech Fanbook
+
+
+Introduction     Conceived as a peaceful effort to maintain,      did not always understand that sometimes
+              then later, restore, the star league during the     `having more' was better than `having the best'.
+              brief period under which the Inner Sphere was
+              reunited, these `cold war' era designs were            Enter the former Blakist reformist movement,
+              created with the idea of `interdependency' in       "Whetstone Industrial" an interstellar
+              mind, forcing houses to rely on other factions to   corporation with seemingly unlimited capital
+              design and supply them with equipment from          that sought to reconcile the house and Clan
+              all over the Inner Sphere, thereby reducing the     deficiencies by creating more efficient designs
+              overall conflict between rival houses and even      that combined technology from all houses and
+              Clans in an effort to produce, in the case of the   Clans who were willing to participate. Having
+              Inner Sphere, the best war machines available       divorced themselves from the more radical
+              at the time, or in regards to the Clans, retool     elements of radical Blakists, they sought peace
+              their factories and designs to mesh better with     through trade, hoping to create trade
+              the captured Inner Sphere logistic networks         dependencies that would mitigate conflict and
+              after being cut off from the Clan home worlds.      advance technology throughout the Inner
+                                                                  Sphere.
+                 There was, and still is a need for IS `Mechs to  Whetstone managed to procure, (read:
+              counter the Clan technological advantage, but       "poach") many industrious and innovative
+              sadly many of the `Clanbuster' `Mechs from          engineers throughout the IS, and had a great
+              earlier never resurfaced, and many of the new       deal of pull among the senior staff at the NAIS
+              designs were, in practice, sub-par, even            and other high-level manufacturers. Often
+              compared with old designs. The IS strategy of       working through Solaris to recruit talent and
+              throwing more `Mechs at the problem had             develop and field test rapid prototypes, only a
+              already started to become less cost effective       few of the designs saw limited production, and
+              than it was before, with many designs showing       most were mothballed well into the dark age
+              their true age on and off the field, both when it   and ilkhan era, where they have resurfaced as
+              came to upgrades, repair and replacement            an alternative to manufacturing expensive Clan
+              parts, and when it came to field effectiveness.     tech and a solution to Clan production
+              Other, newer designs loaded with new                bottlenecks.
+              technology hadn't been properly tested and
+              rushed into production, performing poorly and          Though only manufactured in limited
+              costing a fortune to produce.                       quantities, without the red tape and usual
+                                                                  hassle of house bureaucracies and
+                 Meanwhile, the Clans, who had slowly             manufacturing restraints, design and
+              become more and more distanced from the             construction went eerily smoothly, to the point
+              Clan home worlds, were relying more and more        where clients often had to be re-assured.
+              on (inferior) Inner Sphere manufacturing and        Unfortunately, as the jihad progressed,
+              salvage. It was becoming very difficult for the     Whetstone was deemed not only liable for
+              Clans to build and even maintain their front line   patent and copyright violations, but also seen as
+              omni-'Mechs, with many front-line warriors          being attached to the radical Blakists, who they
+              reduced to piloting `Mechs that at one time         had worked hard to distance themselves from.
+              might have been reserved for Solhoma units,         They eventually went bankrupt due to their
+              while Solhoma units were forced to use IS           liabilities, but not before a disgruntled senior
+              machines that were decades, even centuries          engineer released the following designs
+              old. Clan merchants and logistics officers would    throughout the Inner Sphere, disseminating
+              often butt heads with hidebound warriors who        them to whoever wanted them.
+
+
+Credits Disclaimer Notes                                         CREDITS
+
+                                                                      WRITING
+                                                           Written by Ringringlingling
+
+                                                                Editing by Red Pins
+
+                                                              `MECH DESIGN (MML)
+                                                    All original designs by Ringringlingling
+
+                                                                       LAYOUT
+                                                                       Red Pins
+
+                                                          LEGAL DISCLAIMER
+
+                           This is an unofficial, not for profit, fan-made online project. The makers have no claims and make no
+                          challenges on the intellectual property within and makes no claim of ownership of any trademarked
+                          material or trademarks belonging to either The Topps Company, Inc. or InMediaRes Productions, LLC.
+                          Artwork is the property of the artist and the group or groups responsible for publication. No malicious
+                          intent is intended. No part of this work may be altered or sold for profit, nor otherwise circulated in any
+                          form other than that in which it is published.
+                           Classic BattleTech, BattleTech, Battle'Mech, and `Mech are registered trademarks of The Topps
+                          Company, Inc. in the United States and/or other countries. Catalyst Game Labs and the Catalyst Game
+                          Labs logo are trademarks of InMediaRes Productions, LLC.
+
+                                                                  NOTES
+
+                          ringringlingling            Red Pins
+                          For my Homies!              If you have a project, I hope
+                          ringringlingling@gmail.com  you'd consider letting me
+                                                      help, too! You can find me
+                                                      on the OF at;
+
+                                                      https://bg.battletech.com/forums/index.php
+
+
+                   Table of Contents
+
+                   House Davion
+
+                   Rockabilly RBY-D1        6
+
+                   Bushwacker II BSW-X5, -X6 8
+
+                   House Kurita
+
+                   Iaijutsu IJT-I1          11
+
+                   Bullfrog BFG-5           13
+
+Table of Contents  House Steiner
+
+                   Poacher POC-X1, -X2      15
+
+                   House Liao
+
+                   Bishamon II BSN-R1, -R2  18
+
+                   House Marik
+
+                   Crosshair CSH-X1         21
+
+                   Clan Jade Falcon
+
+                   Nova IIC                 23
+
+                   Clan Ghost Bear
+
+                   Awesome IIC-1, -2, -3    25
+
+                   Clan Wolf
+
+                   Hunchback IIC-1, -2      29
+
+                                                5
+
+
+              Rockabilly                                                               RBY-D1
+
+              Mass: 25 tons
+              Chassis: RBY-1
+              Power Plant: GM 150
+              Cruising Speed: 64.8kph
+              Maximum Speed: 97.2 kph
+              Jump Jets: None
+
+                 Jump Capacity: None
+              Armor: Lexington Limited
+              Armament:
+
+                 RAC/5
+                 ER-Flamer
+              Manufacturer: Whetstone Industries
+                 Primary Factory: Solaris 7
+              Communication System: TharHes Crystal Flower RG-2
+              Targeting & Tracking System: TharHes Star Shark
+
+House Davion  Overview
+              The Rockabilly was originally conceived as a joint venture between
+              [CENSORED], a private security contractor, and Whetstone
+              Industrial, who entered into a rare joint partnership, matching
+              [CENSORED]'s funding contributions instead of its usual role of
+              being a silent backer.
+              It was so effective in its primary role as a private security `Mech,
+              soon military buyers were lining up to purchase one. In the field it
+              was regarded as a glass cannon, it had its uses but IS light `Mechs
+              were generally falling out of favor as being `too fragile' to keep up
+              with modern designs.
+              That left it in the unenviable position of being overkill for its
+              security duties, but too fragile for front line combat. The design
+              has seen some moderate success as a `luxury' design for private
+              contractors, who want the best and can afford it, and the `Mech is
+              still being manufactured today in limited quantities and being sold
+              at inflated prices.
+
+              Capabilities                                                             Type: Rockabilly
+              The Rockabillies sole armament is a Rotary Autocannon. It packs a        Technology Base: Inner Sphere
+              powerful punch for such a little `Mech, and is generally very            Tonnage: 25 tons
+              popular among its light `Mech pilots for its mobility and firepower.     Battle Value: 764
+              It uses single heat sinks, a rarity in the modern era. The `Mech's
+              150 XL fusion engine gives it a top speed of over 97 kph (64             Equipment                       Mass
+              cruising), but weighing in at 25 tons with 4.5 tons of ferro fibrous                                      1.5
+              armor, it is a rarity on the battlefield, as it is too heavily armed to  Internal Structure: Endo-Steel   3.0
+              be ignored but too light to survive extended engagements, even
+              with the `Mechs impressive speed and evasive capability. Part of         Engine            150 XL          1.0
+              the `Mechs premium is in its endo steel construction, which has to                                        2.0
+              be bought from third party military contractors in limited               Walking MP: 6                    4.5
+              quantities. Some pilots complain about the small cockpit and XL
+              gyro claiming they are a liability, but the `Mech generally isn't        Running MP: 9
+              meant for extended engagements and the XL gyro isn't much
+              more likely to fail before the `Mech is destroyed altogether.            Jumping MP: 0
+
+              Deployment                                                               Heat Sink:        10
+              Because the `Mech is generally overpriced when sold on the open
+              market, it is considered a rare prize for salvage or when bought         Gyro (XL):
+              used, but only thrifty commanders or those who do not need to
+              worry too much about finance purchase more than a few at a               Cockpit (S):
+              time. It is fairly easy to repair and maintain the `Mech despite
+              limited production, due to the rather generous warranty packages         Armor Factor: 80 AP (F-F)
+              provides by WI.
+              The `Mech has seen a slow but steady trickle throughout the inner                       Internal Armor
+              sphere, and while nowhere near as ubiquitous as classic designs,
+              manages to show up just about anywhere.                                                 Structure Value
+
+              Variants                                                                 Head              3       9
+              No variants are known to exist at this time.
+                                                                                       Center Torso      8 12
+
+                                                                                       Center Torso (R)          3
+
+                                                                                       R/L Torso         6       9
+
+                                                                                       R/L Torso (R)             2
+
+                                                                                       R/L Arm           4       7
+
+                                                                                       R/L Leg           6 10
+
+                                                                                       W & E                 Loc Slots Mass
+                                                                                       Rotary AC/5
+                                                                                       Ammo (RAC) 40         RT 6 10.0
+                                                                                       ER Flamer
+                                                                                       2 Heat Sink           RT 2 2.0
+                                                                                       2 Heat Sink
+                                                                                                             HD 1      1.0
+
+                                                                                                             RL 2      2.0
+
+                                                                                                             LL 2 2.0
+
+                                                                                                                              6
+
+
+   House Davion
+
+7
+
+
+House Davion  Bushwacker                                                            II BSW-X5
+
+              Mass: 55 tons                                                         Variants
+              Chassis: Earthwerks BSW                                               Of particular note was the 'Rattler' variant,
+              Power Plant: Defiance 275 Light                                       piloted in opposition to the 'Buster' variant,
+              Cruising Speed: 54 kph                                                featuring two, nose mounted [CENSORED]
+              Maximum Speed: 86.4 kph                                               Rotary Auto Cannons, with light ferro fibrous
+              Jump Jets: McCloud Specials                                           armor it removes the jump jets and some heat sinks
+                                                                                    to balance the large autocannon mountings in the torso
+                 Jump Capacity: 150 meters                                          and carry enough ammo. With 4 tons of ammo, it often
+              Armor: StarGuard III                                                  needs to reload during extended engagements, but for the
+              Armament: 3 Snub-Nose PPC                                             skirmishing role it was designed for most pilots find the ammo
+              Manufacturer: Whetstone Industrial                                    load adequate. It also mounts a battery of 3 medium lasers,
+                                                                                    primarily a secondary armament for some additional firepower
+                 Primary Factory: Solaris 7                                         during short range engagements and finishing off damaged
+              Communication System: TharHes Euterpe HM-14                           opponents when its autocannons need to cool down.
+              Targeting & Tracking System: TharHes Ares-8a
+                                                                                    Famous Pilots
+              Overview                                                              Brent Evans and Charles Kiva were famous for piloting the 'Buster'
+              Conceived originally as an attempt to mass produce highly             and 'Rattler' variants respectively, and had a long, drawn-out
+              customized, popular Solaris machines, the main bottleneck in          rivalry in the Solaris arena. Their animosity was mostly relegated
+              production were access to the Rotary Auto Cannon's and Snub           to the spectacle of the arena, and the two actually admire and
+              Nose PPCs, which, while becoming more commonplace with                respect each other, becoming close friends after they semi-retired.
+              limited in-house production, were still somewhat exclusive to
+              [CENSORED] and [CENSORED] respectively. The DC and FS                 Type: Bushwacker II (Buster)
+              manufacturers would often have to buy them from a third party at
+              exorbitant prices, which led to Whetstone developing their own        Tech Base: Inner Sphere (Standard)
+              versions, thinly veiled knockoffs that skirted the edge of legality,
+              featuring an 'improved' ejector rod to clear jams in the Rotary       Equipment                           Mass
+              Cannon, that notoriously failed during a major Solaris match.
+              Despite this, both designs entered limited production under           Internal Structure: Endo-Steel 3.0
+              contract with the FS as conversions to existing Bushwacker
+              designs. The machines proved quite popular with independent           Engine            275 Light 12.0
+              mercs and other units who could get a hold of them.
+                                                                                    Walking MP: 5
+              Performance
+              The Bushwacker II platform is a complete overhaul to the original.    Running MP: 8
+              Fitted for a 275 LFE, it is mobile and far more durable than many IS
+              `Mechs that rely on fragile XL engines. It has a top speed of over    Jumping MP: 5
+              80 km per hour, 50 cruising, allowing it to quickly outpace slower
+              machines and still engage with faster ones. The 'Buster' version      Heat Sink (x2):   16 (32)           6.0
+              mounts 3 Hound's Tooth Snub-nosed PPCs, and enough heat sinks
+              for continuous, sustained fire, bringing as much firepower as a the   Gyro (XL):                          1.5
+              venerated Awesome at brawling ranges. Also added were
+              mountings for jump jets, though only the 'Buster' version mounts      Cockpit (S):                        2.0
+              them, and an overall more symmetrical design. With 10 tons of
+              armor, it is not afraid of getting up close and personal, and its     Armor Factor:     160 AP            10.0
+              jump jets allow it to outmaneuver its opponents, with a maximum
+              jump range of 150 meters. Its main weakness is its cramped                             Internal Armor
+              cockpit, which makes it difficult to maneuver when jumping or
+              engaging in risky maneuvers due to its lack of peripheral vision,                      Structure Value
+              and uncomfortable when being deployed in the field for extended
+              periods of time.                                                      Head
+
+              Deployment                                                            Center Torso
+              The FS commissioned several units for its forces in a limited
+              production run, ordering the upgrade kits from NAIS and installing    Center Torso (R)
+              them in-house. Several mercenary companies also ordered the
+              kits, but overall production volume was kept low to increase the      R/L Torso
+              value from the Solaris sponsorship of the `Mechs. Unlike many
+              Solaris machines, it proved effective in the field, but performed     R/L Torso (R)
+              best when combined with another unit that could take advantage
+              of its anti-armor capabilities to tear into armored units fragile     R/L Arm
+              internal structure. The 'Rattler' variant also sold well, though not
+              as many were sold due to the pilot's 'sinister' reputation, and it    R/L Leg
+              often sold better outside of Davion space. The DC initially ordered
+              several dozen, but pulled out of the deal when some of                W & E             Loc Slots Mass
+              Whetstone's trade practices were revealed, including violating a
+              non-disclosure agreement regarding its Snub-nosed PPCs and            Snub-Nose PPC     RA 2 6.0
+              several alleged patent violations.
+                                                                                    3 Double Heat Sinks RT 9 3.0
+
+                                                                                    Snub-Nose PPC     H 2 6.0
+
+                                                                                    3 Jump Jet        LT 3 1.5
+
+                                                                                    2 Double Heat Sinks LT 6 2.0
+
+                                                                                    Snub-Nose PPC     LA 2 6.0
+
+                                                                                    Jump Jet          RL 1 0.5
+
+                                                                                                                                                         8
+
+
+   House Davion
+
+9
+
+
+              Bushwacker II BWS-X6
+
+House Davion  BSW-X6
+              Mass: 55 tons
+              Chassis: Earthwerks BSW
+              Power Plant: 275 XL
+              Cruising Speed: 54 kph
+              Maximum Speed: 86.4 kph
+              Jump Jets: None
+
+                 Jump Capacity: None
+              Armor: Kallon Light Ferro-Fibrous
+              Armament:
+
+                 3 Medium Laser
+                 2 Rotary AC/5
+              Manufacturer: Whetstone Industrial
+                 Primary Factory: Solaris 7
+              Communication System: TharHes Euterpe HM-14
+              Targeting & Tracking System: TharHes Ares-8a
+
+              Type: Bushwacker II
+              Technology Base: Inner Sphere
+              Tonnage: 55 tons
+              Battle Value:1,759
+
+              Equipment                        Mass
+                                                3.0
+              Internal Structure: Endo-Steel    8.0
+
+              Engine            275 XL           3.0
+                                                 3.0
+              Walking MP: 5                    11.0
+
+              Running MP: 8
+
+              Jumping MP: 0
+
+              Heat Sink (x2): 10 (20)
+
+              Gyro:
+
+              Cockpit:
+
+              Armor Factor: 185 AP (L F-F)
+
+                              Internal Armor
+
+                              Structure Value
+
+              Head              3       9
+
+              Center Torso 18 27
+
+              Center Torso (R)          9
+
+              R/L Torso         13 20
+
+              R/L Torso (R)             6
+
+              R/L Arm           9       18
+
+              R/L Leg           13 26
+
+              W & E                Loc Slots Mass
+              Rotary AC/5
+              Rotary AC/5          RT 6 10.0
+              3 Medium Laser
+              Ammo (RAC) 40        LT 6 10.0
+              Ammo (RAC) 40
+                                   LA 3        3.0
+
+                                   RL 1        2.0
+
+                                   LL 1        2.0
+
+                                                            10
+
+
+MaIss:a70tonsijutsu IJT-I1
+
+Chassis: FLS/HV-1 and Kallon Type IV
+Power Plant: Ford 350 XL
+Cruising Speed: 54 kph
+Maximum Speed: 86.4 kph
+Jump Jets: None
+
+   Jump Capacity: None
+Armor: Kemplar 5000
+Armament:
+
+   6 Defiance 1002 Light-PPC
+Manufacturer: Whetstone Industrial
+
+   Primary Factory: None
+Communication System: Duoteck 100
+Targeting & Tracking System: Faust/Shinji AT/TS (R-P)
+
+Overview                                                                Type: Iaijutsu
+Called `accident of design' by some, a `Franken'Mech', by others,       Technology Base: Inner Sphere
+the design began as a desperate attempt to recoup losses on a           Tonnage: 70 tons
+couple of logistical blunders. The catalyst for this was a recall that  Battle Value: 1,916
+began in 3071 of Flashman `Mechs' XL engines manufactured by
+Defiance Industries. Some of the fragile ceramic components of          Equipment                         Mass
+the fusion engine would, over time, crack with wear and cause                                              3.5
+dangerous, often fatal, radiation leaks. During the recall, while the   Internal Structure: Endo-Steel
+Flashman `Mechs engines were being serviced, there were many                                              15.0
+mothballed Flashman chassis in storage, not being used. This            Engine            350 XL
+coincided with several experimental Light PPC systems with                                                  6.0
+advanced capacitor systems being designed for the classic               Walking MP: 5                       2.0
+Rifleman Chassis, to be mounted in the arms. The rifleman's                                                 3.0
+ancient electrical system could not handle the power load, and          Running MP: 8                     13.5
+would have to be redesigned from the ground up. Somehow
+someone came upon the idea of grafting the Rifleman's new arms          Jumping MP: 0
+on the Flashman's robust electronics suite, with an overpowered
+engine that could handle the energy requirements. The resulting         Heat Sink (x2): 16 (32)
+`Mech, the "Iaijitsu", proved popular enough to become an official
+refit of the DC.                                                        Gyro (XL):
+
+Capabilities                                                            Cockpit:
+Despite its 70-ton chassis, the Iajitsu is a fast, long-range
+skirmisher. With a speed of over 83kmh, it is armed with 6 Light        Armor Factor: 216 AP
+PPC's, 3 in each arm, and is powered by a massive 350XL engine
+with 16 double heat sinks. Each Light PPC has its own capacitor,                         Internal Armor
+standard practice is to alternate between firing the left and right
+arms while overcharging. It also has an experimental cooling                             Structure Value
+system and mounts a C3 network slave module.
+                                                                        Head              3       9
+Deployment
+The specially-made Rifleman arms are produced in limited                Center Torso 22 33
+quantity, and the large XL engines are expensive, so the Iaijitsu is
+produced in limited numbers. Many decry the new model as                Center Torso (R)          10
+being over extravagant, with the old Flashman still being, `good
+enough'. The experimental nature of the system also causes some         R/L Torso         15 23
+pilots to dread it, as the heat inside the cockpit is almost
+unbearable, and when the Capacitors are used at full Power, they        R/L Torso (R)             7
+often cause small distracting and painful shocks.
+It has performed impressively, despite this, managing to stay just      R/L Arm           11 22
+out of range of Clan `Mechs such as the Kodiak and the Nova while
+returning fire from just outside their range. Despite its               R/L Leg           15 30
+effectiveness, pilots will often draw straws to avoid piloting the
+`Mech.                                                                  W & E                Loc Slots Mass
+
+Variants                                                                2 L-PPC w/Capacitor RA 6 8.0
+No variants are known to exist at this time.
+                                                                        L-PPC w/Capacitor RT 2 3.0
+
+                                                                        Double Heat Sink RT 3 - 1.0
+
+                                                                        Coolant Pod (1)      RT 1         1.0
+
+                                                                        C3 Slave             H 1 1.0
+
+                                                                        L-PPC w/Capacitor LT 2 3.0
+
+                                                                        Coolant Pod (1)      LT 1 1.0
+
+                                                                        Double Heat Sink LT 3 1.0
+
+                                                                        2 L-PPC w/Capacitor RA 6 8.0
+
+                                                                                                                 11
+
+
+    House Kurita
+
+12
+
+
+              Bullfrog BFG-5
+
+              Mass: 100 tons                                                          almost exclusively and usually reserved for high priority missions
+
+              Chassis: Star League Monster (Salvage)                                  and elite units, who often face stiff competition requisitioning one,
+
+              Power Plant: Vlar 300                                                   assuming they even are aware the reclamation program exists.
+
+              Cruising Speed: 32.4 kph
+
+              Maximum Speed: 54 kph
+
+              Jump Jets: None
+
+              Jump Capacity: None
+
+              Armor: Maximillian 42
+
+              Armament:
+
+              2 PPC
+
+              3 LB 10-X
+
+              Manufacturer: Whetstone Industrial
+
+              Primary Factory: None
+
+              Communication System: Garret L15 (Salvage)
+
+              Targeting & Tracking System: RCA Instatrac Version 8a (Salvage)
+
+House Kurita  Overview                                                                Type: Bullfrog
+              A homegrown effort by ambitious Combine designers, the BFG-5            Technology Base: Inner Sphere
+              "Bullfrog" was meant to go toe to toe with Clan Assaults at             Tonnage: 100
+              Medium- to Long-range. The design is generally applied to a             Battle Value:2,074
+              stripped Stone Rhino Chassis, using homegrown components,
+              while the original Clan components are mostly salvaged and resold       Equipment                       Mass
+              or installed elsewhere. This has generally proven more cost                                              5.0
+              effective than trying to get the original Behemoths operating and       Internal Structure: Endo-Steel  19.0
+              maintaining them in the field, and the DCMS has a generous
+              reclamation program that will offer cash bounties on the chassis,       Engine            300 Fusion      3.0
+              no matter what the condition of the `Mech or how much of the                                              1.5
+              original hardware remains. There has been a slow but steady             Walking MP: 3                     3.0
+              turnover, as the original `Mech, while heavily armed and armored,                                       17.5
+              also has a fragile XL engine and a horrible design flaw that makes      Running MP: 5
+              it difficult to pick up speed from a standing start, which the IS
+              version has eliminated. Some Clans are rumored to have traded           Jumping MP: 0
+              some of the less-than-pristine Omnis for IS credit to ease their
+              logistics headaches while in the occupation zones, using third          Heat Sink (x2): 13 (26)
+              parties and go-betweens to purchase IS war material to help keep
+              their war machines going. This is generally considered very             Gyro (XL):
+              dishonorable, but some more pragmatic commanders have
+              chosen to do so anyway, though the inner dealings of such               Cockpit:
+              transactions are often left to more mercantile Clans or Clan
+              Merchant Castes.                                                        Armor Factor: 280 AP
+
+              Capabilities                                                                           Internal Armor
+              The Bullfrog has the standard maneuverability of a `Mech of its
+              tonnage and weight class, with a top speed of 50 kph (30 kph                           Structure Value
+              cruising) but seem to have overcome the design limitations of the
+              original Behemoth that made it accelerate slowly from a standing        Head              3      9
+              or walking start.
+              The main difference between the original and new model is that          Center Torso 31 46
+              the new model is not an omni-'Mech, and fields completely in-
+              house manufactured equipment without the need to rely on                Center Torso (R)         15
+              Clantech components or salvage.
+              Mounting 17 and a half tons of armor with a Standard 300 fusion         R/L Torso         21 30
+              engine, 13 heat sinks, and an Endo-Steel chassis, its primary
+              armament consists of twin PPCs, and three LB 10-X autocannons.          R/L Torso (R)            10
+              This gives it a devastating and versatile salvo at Medium- to Long-
+              range, punching large holes in armor with solid shot then               R/L Arm           17 30
+              switching to cluster munitions when their opponents fragile inner
+              structure is exposed.                                                   R/L Leg           21 35
+
+              Deployment                                                              W & E                Loc Slots Mass
+              The Bullfrog (AKA Stone Rhino II) remains a rare sight on the
+              battlefield due to the limited availability of original chassis the DC  LB 10-X AC           RA 6 11.0
+              has available to convert. It is somewhat of a unicorn, often being
+              mistaken for some other `Mech, as it only somewhat resembles            LB 10-X AC           RT 6 11.0
+              the original Rhino, with a bulbous, round, protruding `chin' that
+              resembles its namesake. It is deployed by the Draconis Combine          Ammo (Cluster) 10 RT 1          1.0
+
+                                                                                      Ammo (LB) 10         RT 1       1.0
+
+                                                                                      LB 10-X AC           LT 6 11.0
+
+                                                                                      Ammo (Cluster) 10 LT 1          1.0
+
+                                                                                      Ammo (LB) 10         LT 1       1.0
+
+                                                                                      Double Heat Sink LA 3           1.0
+
+                                                                                      2 PPC                LA 6 14.0
+
+                                                                                                                                                             13
+
+
+    House Kurita
+
+14
+
+
+               Poacher                                      POC-X1 range large lasers as a secondary armament. It is capable of
+
+               Mass: 75 tons                                                        delivering a lot of Long-range firepower to the front, but packs a
+               Chassis: POC-1                                                       nasty Short-range punch that makes opponents wary of getting
+               Power Plant: Defiance 300 Light                                      too close.
+               Cruising Speed: 43.2 kph
+               Maximum Speed: 64.8 kph
+               Jump Jets: None
+
+                  Jump Capacity: None
+               Armor: Krupp 205 Light Ferro-Fibrous
+               Armament:
+
+                  2 Gauss Rifle
+                  4 ER-Medium Laser
+               Manufacturer: Whetstone Industrial
+                  Primary Factory: Solaris 7
+               Communication System: TharHes Calliope ZE-2
+               Targeting & Tracking System: TharHes Ares-7
+
+House Steiner  Overview
+               The Poacher was created to compete with the Clans ubiquitous
+               heavy hitters like the Vulture and Timber Wolf. By the end of the
+               FedCom Civil War, it had become apparent that the Steiner
+               strategy of throwing more tonnage at the problem was outdated,
+               costly, and not cost effective. Some younger officers were
+               demanding `Mechs that could compete with Clan tech, being fast,
+               mobile, and heavily armed, capable of going toe to toe with Clan
+               Heavy `Mechs.
+               Whetstone saw this niche market as an opportunity, and went
+               about designing a `Mech that could meet this high standard. Right
+               away it became apparent that matching the Clans speeds with an
+               equivalent armament would be impossible, and chose to sacrifice
+               speed for a more heavily armed platform. Two rival designs were
+               submitted, but in the end, they decided to go with both variants,
+               staggering production at their single factory between the two.
+
+               Capabilities                                                           Type: Poucher
+               The first variant focused on matching the Clan range and               Technology Base: Inner Sphere
+               firepower from a distance, mounting two state-of-the-art Poland        Tonnage: 75
+               Main Model A Gauss Rifles on a Heavy `Mech with a 300 Light            Battle Value: 2,100
+               fusion engine. In addition to its primary armament, it also has a
+               battery of 4 ER Medium Lasers, to make use of the Fusion Engine's      Equipment                       Mass
+               built in double heat sinks. With a top speed of 60mph it is slower                                      4.0
+               than the designers would have liked, but it is still a far more        Internal Structure: Endo-Steel  14.5
+               mobile platform for mounting Gauss Rifles than the typical
+               Assaults Steiner forces use. Even with one of its side torsos          Engine            300 Light       1.0
+               destroyed, the `Mech remains dangerous. While it is not quite a                                          1.5
+               match for a Timber Wolf of Vulture on its own, it is still a potent    Walking MP: 4                     3.0
+               threat that challenges the Clans range advantage and is far more                                       13.0
+               mobile than the typical Assault `Mech, especially as part of a         Running MP: 6
+               larger group.
+                                                                                      Jumping MP: 0
+               Deployment
+               Unfortunately, Steiner high command did not quite know what to         Heat Sink (x2): 11 (22)
+               do with this `Mech, and had trouble integrating it into their forces.
+               While they were all in agreement it was a capable machine, there       Gyro (XL):
+               just wasn't much of a place for it in the typical Steiner TOE. Some
+               of the older commanders felt that the machine just wasn't as           Cockpit:
+               robust as tried and true designs, performing well when at peak
+               condition but needing expensive and high-tech replacement parts        Armor Factor: 220 AP (L-F-F)
+               and being somewhat fragile to mount the expensive Gauss Rifles.
+               Production of the machine remained limited, with the `Mech often                      Internal Armor
+               being sold at high prices to mercenaries and allied nations, or
+               being incorporated into Elite or specialized units.                                   Structure Value
+
+               Variants                                                               Head              3          9
+               The other variant of the Poacher is a no less capable machine, but
+               has a different focus. Mounting 4 Doombud MML 7's with Artemis         Center Torso 23 33
+               IV Guidance Systems as its primary armament and two extended
+                                                                                      Center Torso (R)         10
+
+                                                                                      R/L Torso         16 25
+
+                                                                                      R/L Torso (R)                7
+
+                                                                                      R/L Arm           12 22
+
+                                                                                      R/L Leg           16 30
+
+                                                                                      W & E                Loc Slots Mass
+
+                                                                                      Gauss Rifle          RA 7 1 15.0
+
+                                                                                      2 ER Medium Laser RT 2 5 2.0
+
+                                                                                      Ammo (GR) 16         RT 2 - 2.0
+
+                                                                                      2 ER Medium Laser LT 2 5 2.0
+
+                                                                                      Ammo (GR) 16         LT 2 - 2.0
+
+                                                                                      Gauss Rifle          LA 7 1 15.0
+
+                                                                                                                                                        15
+
+
+    House Steiner
+
+16
+
+
+                         Poacher POC-X2
+
+House Steiner  Mass: 75 tons
+               Chassis: POC-1
+               Power Plant: Vlar 300 Fusion
+               Cruising Speed: 43.2 kph
+               Maximum Speed: 64.8 kph
+               Jump Jets: None
+
+                  Jump Capacity: None
+               Armor: Krupp 205 Light Ferro-Fibrous
+               Armament:
+
+                  2 ER-Large Laser
+                  4 MML-7
+               Manufacturer:
+                  Primary Factory: Whetstone Industrial
+               Communication System: TharHes Calliope ZE-2
+               Targeting & Tracking System: TharHes Ares-7
+
+               Type: Poacher
+               Technology Base: Inner Sphere
+               Tonnage: 75
+               Battle Value: 1,526
+
+               Equipment                       Mass
+                                               19.0
+               Internal Structure: Endo-Steel
+                                                 1.0
+               Engine            300 Fusion      1.5
+                                                 3.0
+               Walking MP: 4                   13.5
+
+               Running MP: 6
+
+               Jumping MP: 0
+
+               Heat Sink (x2): 11 (22)
+
+               Gyro (XL):
+
+               Cockpit:
+
+               Armor Factor: 228 AP (L-F-F)
+
+                              Internal Armor
+
+                              Structure Value
+
+               Head              3      9
+
+               Center Torso 23 35
+
+               Center Torso (R)         11
+
+               R/L Torso         16 25
+
+               R/L Torso (R)            7
+
+               R/L Arm           12 24/21
+
+               R/L Leg           16 32
+
+               W & E                Loc Slots Mass
+               2 ER Large Laser
+               2 MML 7              RA 4 10.0
+               Ammo (SRM) 14
+               Ammo (LRM) 17        RT 8       9.0
+               Ammo (SRM) 14
+               2 MML 7              RT 1 1.0
+               Ammo (SRM) 14
+               Ammo (LRM) 17        RL 1       1.0
+
+                                    HD 1 1.0
+
+                                    LT 8 9.0
+
+                                    LT 1 1.0
+
+                                    LL 1 1.0
+
+                                                            17
+
+
+            Bishamon                                     II                        BSN-R1
+
+            Mass: 40 tons                                                          campaigns against vehicles and infantry, and, it is sometimes
+            Chassis: Fortune VII Endo-Steel                                        rumored, civilians. It is also sometimes reserved for deployment
+            Power Plant: 280 XL                                                    on planets where heat management will be a problem for `Mechs,
+            Cruising Speed: 75.6 kph                                               as its Rifles can easily overload a `Mechs heat sinks and cause
+            Maximum Speed: 118.8 kph                                               `Mechs to shut down or its ammo to cook off. It has even been
+            Jump Jets: None                                                        deployed in a scenario where a `Mech and its pilot had to be taken
+                                                                                   intact and alive, though for the most part it is seen as somewhat
+               Jump Capacity: None                                                 overspecialized and too niche for most applications.
+            Armor: Nimakachi Type 3
+            Armament:
+
+               2 Snub-Nose PPC
+               TAG
+            Manufacturer: Ceres Metals
+               Primary Factory: Capella
+            Communication System: Omicron 5000
+            Targeting & Tracking System: Eagle Eye B-16
+
+House Liao  Overview                                                               Type: Bishamon
+            The Bishamon II was created as a joint effort between the              Technology Base: Inner Sphere
+            Draconis Combine and Capellan Confederation, in an effort to           Tonnage: 40
+            bolster production of the Bishamon quad assembly lines using the       Battle Value: 1,365
+            Capellan's more centralized, streamlined process. Over the years
+            the production of the `Mech had slowed due to logistics problems
+            sourcing the customized parts and obsolete components, causing
+            production delays.
+            When Whetstone redesigned the `Mech, they stripped quite a bit
+            of material from it, resulting in a lighter chassis with an oversized
+            engine. As part of the agreement the Capellans leased the use of
+            their ECM technology as a 'black box' unit that was nearly
+            impossible to reverse engineer.
+            Many of the parts to restore the original Bishamon production
+            lines to full capacity had to be sourced from the Confederation in
+            exchange for several modified Bishamon chassis being sent to the
+            Capellan Confederation, and the project has remained an open
+            secret with top Combine officials turning a blind eye to the
+            exchange so long as the assembly lines continue to run at full
+            capacity.
+
+            Capabilities                                                           Equipment                       Mass
+            The Bishamon II mounts two Snub Nosed PPCs, a targeting                                                 2.0
+            computer, an ECM suite, and a TAG system for spotting targets. It      Internal Structure: Endo-Steel   8.0
+            has the capability to stagger a `Mech at 270 yards, and combined
+            with its top speed of 110 kph, is both fast and deadly, able to        Engine            280 XL          1.0
+            dodge most incoming fire and flank using its quad movement,                                              1.5
+            becoming a threat that is too costly to ignore and too quick to take   Walking MP: 7                    2.0
+            down easily. Its small cockpit is offset by the quad's natural                                           8.0
+            stability, and runs cool with its 11 double heat sinks.                Running MP: 11
+
+                                                                                   Jumping MP: 0
+
+                                                                                   Heat Sink (x2): 11 (22)
+
+            Deployment                                                             Gyro (XL):
+            Seeing as how the unit 'falls off the back of a truck' from the
+            Draconis Combine and is not officially sanctioned, it is often used    Cockpit (S):
+            for clandestine or secret missions where deniability is an asset. Its
+            profile is different enough from the DC's original Bishamon to add     Armor Factor: 128 AP
+            plausible deniability. Due to its limited numbers and relative
+            secrecy, it is fielded almost exclusively by the Confederation.                       Internal Armor
+            Those who know about the `Mech are often eager to obtain one,
+            but they are generally assigned on a need-to-know basis, being                        Structure Value
+            reserved for special operations and operational commands that
+            can make use of its all terrain capabilities and advanced              Head              3       9
+            electronics gear. It is a decent scout and is often deployed in
+            desert environments with lots of flat, open terrain.                   Center Torso 12 16
+
+                                                                                   Center Torso (R)          5
+
+                                                                                   R/L Torso         10 15
+
+                                                                                   R/L Torso (R)             4
+
+                                                                                   FR/L Leg          10 15
+
+                                                                                   RR/L Leg          10 15
+
+                                                                                   W & E                Loc Slots Mass
+
+            Variants                                                               Snub-Nose PPC        RT 2 6.0
+            The Capellans made a variant of the `Mech that mounts two
+            Plasma Rifles, but does not have the expensive electronics gear. It    TAG                  RT 1 1.0
+            is less popular than the ECM version, but has its uses, though it
+            has a less than savory reputation as being used in terror              ECM Suite            RT 2 1.5
+
+                                                                                   Snub-Nose PPC        LT 2       6.0
+
+                                                                                   Targeting Computer LT 3         3.0
+
+                                                                                                                                                       18
+
+
+    House Liao
+
+19
+
+
+            MaBss: 40 toinsshamon                        II  BSN-R2
+
+            Chassis: Fortune VII Endo-Steel
+            Power Plant: 280 XL
+            Cruising Speed: 75.6 kph
+            Maximum Speed: 118.8 kph
+            Jump Jets: None
+
+               Jump Capacity: None
+            Armor: Nimakachi Type 3
+            Armament:
+
+               2 Plasma Rifle
+               1 ER-Flamer
+            Manufacturer: Ceres Metals
+               Primary Factory: Capella
+            Communication System: Omnicron 5000
+            Targeting & Tracking System: Eagle Eye B-16
+
+            Type: Bishamon II                                                 Internal   Armor
+            Technology Base: Inner Sphere                                     Structure  Value
+            Tonnage: 40
+            Battle Value: 1,523                                                    3        9
+                                                                                  12       16
+House Liao  Equipment            Endo-Steel  Mass            Head           (R)
+            Internal Structure:  280 XL       2.0            Center Torso         10        5
+            Engine                            8.0            Center Torso                  15
+                                 11 (22)                     R/L Torso            10
+               Walking MP: 7     136 AP        1.0           R/L Torso (R)       10         4
+               Running MP: 11                  1.5           FR/L Leg                     17
+               Jumping MP: 0                  2.0            RR/L Leg                     17
+            Heat Sink (x2):                    8.5
+            Gyro (XL):                                       W & E          Loc Slots Mass
+            Cockpit (S):                                     Plasma Rifle
+            Armor Factor:                                    Ammo (PR) 10   RT 2                6.0
+                                                             Ammo (PR) 10
+                                                             ER-Flamer      RT 1                1.0
+                                                             Plasma Rifle
+                                                             Ammo (PR) 10   RRL 1               1.0
+                                                             Ammo (PR) 10
+                                                                            H 1                 1.0
+
+                                                                            LT 2                6.0
+
+                                                                            LT 1                1.0
+
+                                                                            RLL 1               1.0
+
+                                                                                                     20
+
+
+             MCass:70trons osshair                        CSH-X1
+
+             Chassis: CSH-1
+             Power Plant: 280 XL
+             Cruising Speed: 75.6 kph
+             Maximum Speed: 118.8 kph
+             Jump Jets: None
+
+                Jump Capacity: None
+             Armor: Durallex Light
+             Armament:
+
+                ER-PPC
+                2 Light Gauss Rifles
+                4 MagShot Gauss Rifles
+             Manufacturer: Whetstone Industrial
+                Primary Factory: Solaris 7
+             Communication System: Neil 8000
+             Targeting & Tracking System: Angst Accuracy
+
+House Marik  Overview                                                               Type: Crosshair
+             A victim of its own success, the `Mech known as the Crosshair was      Technology Base: Inner Sphere
+             designed to counter the extreme range of Clantech weapons. A           Tonnage: 70 tons
+             heavy, mobile platform that can outdistance even `Mechs like the       Battle Value: 1,612
+             Timberwolf or Vulture, the unprecedented success of this `Mech
+             came about by the manufacturer borrowing heavily to rush the           Equipment                          Mass
+             `Mech into production and produce as many as possible as fast as                                           3.5
+             possible. Unfortunately the manufacturer, [CENSORED],                  Internal Structure: Endo Steel      8.0
+             continued borrowing against its sales. Using pre-orders of the
+             `Mech to expand, and soon, it had one factory up and running and       Engine             280 XL            1.0
+             another on the way, when disaster struck. An order of a dozen                                               4.5
+             `Mechs fell through when they saw how long the waiting list was,       Walking MP: 4                        3.0
+             and the loss of that sale caused [CENSORED] to default on its                                             12.5
+             financing, causing Whetstone to withdraw from the project and          Running MP: 6
+             halt its funding as well. The second factory was sold and
+             converted to a more established line, and while the first factory      Jumping MP: 0
+             remained up and running [CENSORED] went out of business and
+             its assets were absorbed by Whetstone Industrial for pennies on        Heat Sink (x2): 11 (22)
+             the dollar in a massive buyout.
+                                                                                    Gyro (C):
+             Capabilities
+             The Crosshair's primary armament is two Corean Light Gauss Rifles      Cockpit:
+             and a Defiance 1001 ER PPC. In addition, it carries 4 Magshot
+             Gauss Rifles with a ton of ammo between them as a close-range          Armor Factor: 212 AP (L F-F)
+             deterrent. As a counter to potential LRM volleys, it also carries a
+             Laser Anti-Missile System. With 11 Double Heat Sinks and 12 and                           Internal Armor
+             a half tons of Light Ferro Fibrous armor, it is well armored, and its
+             Endo Steel frame and 300XL Engine allows it a top speed of 60                         Structure Value
+             kph, 40 kph cruising.
+                                                                                    Head               3       9
+             Deployment
+             Though limited to a single factory, there is a steady trickle of this  Center Torso 22 33
+             `Mech into the Inner Sphere. The `Mech has been backordered
+             throughout the Inner Sphere, so it is not uncommon to find one         Center Torso (R)           10
+             nearly anywhere. It is mostly used as a long-range sniper,
+             deployed in rough terrain, with an abundance of cover. While it        R/L Torso          15 23
+             can outdistance even Clan `Mechs, it does not produce much in
+             the way of firepower, so it is generally used in extended              R/L Torso (R)              7
+             engagements. It tends to be sought after by those with good
+             gunnery skills who can make the most of its Extended-range             R/L Arm            11 21
+             armaments.
+                                                                                    R/L Leg            15 29
+
+                                                                                    W & E                 Loc Slots Mass
+                                                                                    Light Gauss Rifle     RA 5 12.0
+                                                                                    Ammo (LGR) 16         RT 1 1.0
+                                                                                    2 MagShot             RT 4 1.0
+                                                                                    Laser AMS             RT 2 1.5
+                                                                                    Ammo (MS) 50          CT 1 1.0
+                                                                                    ER PPC                CT 3 7.0
+                                                                                    2 MagShot             LT 4 1.0
+                                                                                    Ammo (LGR) 16         LT 1 1.0
+                                                                                    Light Gauss Rifle     LA 5 12.0
+
+                                                                                                                              21
+
+
+    House Marik
+
+22
+
+
+Clan Jade Falcon  Nova IIC                                                            Type: Nova IIC
+                                                                                      Technology Base: Clan
+                  Mass: 55 tons                                                       Tonnage:55 tons
+                  Chassis: Model MHO-7E Endo-Steel                                    Battle Value: 2,314
+                  Power Plant: 275 XL Model SF-2
+                  Cruising Speed: 54 kph                                              Equipment                       Mass
+                  Maximum Speed: 86.4 kph                                                                              3.0
+                  Jump Jets: Varies                                                   Internal Structure: Endo-Steel   8.0
+
+                     Jump Capacity: 240 meters                                        Engine            275 XL          6.0
+                  Armor: Alpha Compound Plate                                                                           3.0
+                  Armament:                                                           Walking MP: 5                     3.0
+                                                                                                                      10.0
+                     7 Medium Pulse Lasers                                            Running MP: 8
+                  Manufacturer: Whetstone Industrial
+                                                                                      Jumping MP: 8
+                     Primary Factory: None
+                  Communication System: Varies                                        Heat Sink (x2): 16 (32)
+                  Targeting & Tracking System: Varies
+                                                                                      Gyro:
+                  Overview
+                  When approached by Whetstone Manufacturing in regard to             Cockpit:
+                  making new, custom machines, the Jade Falcons assumed it was
+                  some sort of joke. They flat out rejected the proposal, but out of  Armor Factor: 160 AP
+                  curiosity, a junior officer skimmed the proposals and admitted
+                  there was some wisdom in streamlining their logistics, though                      Internal Armor
+                  they would never consider sharing their secrets with freebirths.
+                  The resulting consultation with the Warrior Caste resulted in                      Structure Value
+                  another strange `Mech, made from the remains of a Stormcrow
+                  and a Nova, dubbed the Nova II.                                     Head              3       9
+                  The Nova II is actually a modified Stormcrow chassis. It was
+                  created when there was a production bottleneck in Clan ER lasers,   Center Torso 18 24
+                  while having a surplus of mid-sized Clan-spec pulse lasers. It was
+                  given expanded jump capability, designed to close quickly and       Center Torso (R)          7
+                  strike at the rear and flanks. Because of the massive attrition
+                  suffered due to infighting among officers, it was seen as a means   R/L Torso         13 18
+                  for disgraced warriors to redeem themselves, though the `Mech
+                  and tactics it uses are considered somewhat `dezgra' or             R/L Torso (R)             5
+                  dishonorable among the Clans.
+                                                                                      R/L Arm           9 15
+                  Capabilities
+                  The Nova II `s primary and only armament is a battery of 7          R/L Leg           13 22
+                  medium pulse lasers. Its 275 rated Clan XL engine gives a top
+                  speed of 80kph. With 10 tons of standard armor, it has 16 Clan      W & E                Loc Slots Mass
+                  double heat sinks, enough to sink its heat from firing all its
+                  weapons and jumping its full range. Its main feature is its         Double Heat Sink RA 2 1.0
+                  expanded jump capacity, nearly 240 meters at a stretch, enough to
+                  generally land behind much heavier `Mechs and blast at its weak     4 Improved Jump Jet RT 8 4.0
+                  rear armor, often destroying or crippling an enemy `Mech in one
+                  deft maneuver. Unfortunately, despite its effectiveness with this   2 Medium Pulse Laser RT 2 4.0
+                  tactic, it is seen as somewhat shameful to engage in such close
+                  combat and strike at the enemies back, and the `Mech is often       2 Medium Pulse Laser CT 2 4.0
+                  reserved for warriors who have somehow disgraced themselves in
+                  the eyes of their commander.                                        Medium Pulse Laser HD 1 2.0
+
+                  Deployment                                                          4 Improved Jump Jet LT 8 4.0
+                  The Nova II is often a field commission done when there is not
+                  enough left of a Nova or Stormcrow to piece together both           2 Medium Pulse Laser LT 2 4.0
+                  `Mechs. The installation of arm and torso grafts from the Nova
+                  have been streamlined through a standardized engineering            2 Double Heat Sink LA 4         2.0
+                  process. Most warriors do not like being assigned the `Mech as it
+                  is a stain on their honor, and it is often seen as more of a
+                  punishment than a reward. The `Mech is rare but as the parts for
+                  the Nova and Stormcrow are both rather common, it is becoming
+                  more commonplace. Unfortunately, due to the nature of the
+                  assignment, these `Mechs do not have a long field life, and are
+                  often destroyed prematurely, either in a futile engagement
+                  ordered by cynical commanders, or as a last-ditch effort to redeem
+                  the pilot in the heat of battle.
+
+                                                                                      Double Heat Sink RL 2           1.0
+
+                                                                                      Double Heat Sink LL 2           1.0
+
+                                                                                                                             23
+
+
+    Clan Jade Falcon
+
+24
+
+
+                 Awesome                                    IIC-1
+                                                                           Variants
+                 Mass: 85 tons                                             The Awesome IIC-2 uses Inner Sphere reflective armor, does not
+                 Chassis: Technicron Type G                                mount the small lasers or flamer, but is otherwise identical to the
+                 Power Plant: Vox 340                                      Awesome A. It is often used in Clan warfare against other Clans,
+                 Cruising Speed: 43.2 kph                                  kept in the pocket of canny commanders and used when they are
+                 Maximum Speed: 64.8 kph                                   most needed and effective in their roles.
+                 Jump Jets: None                                           The Awesome IIC-3 uses Hardened Armor and has a slower
+                                                                           engine, with a cruising speed of 30 kph and a max speed of 50
+                    Jump Capacity: None                                    kph. While slower and less mobile, it still mounts the same
+                 Armor: Compound H17                                       weaponry and can take nearly double the amount of punishment
+                 Armament:                                                 as an Atlas, which is already a very robust `Mech. It has been
+                                                                           touted as almost impossible to kill in the field, though the
+                    3 ER-PPC                                               occasional lucky shot still finds its way through. It is still quite rare
+                    2 ER-Small Laser                                       and used almost exclusively in siege warfare.
+                    Flamer
+                 Manufacturer: Whetstone Industrial
+                    Primary Factory: Varies
+                 Communication System: Garrett T19-G
+                 Targeting & Tracking System: Dynatec 2780
+
+Clan Ghost Bear  Overview                                                                Type: Awesome IIC-1
+                 When approached by Whetstone Industrial, Ghost Bear leadership          Technology Base: Clan
+                 scoffed at the idea of sharing its innovations and design secrets.      Tonnage: 85 tons
+                 However, when urged to consider Whetstone's proposal, their             Battle Value: 2,630
+                 high command was forced to admit that it was a very tempting
+                 offer. The Ghost Bear Dominion was having problems meeting its          Equipment                        Mass
+                 quota of Endo-Steel, and purchasing it from locally sourced Inner                                         4.5
+                 Sphere factories seemed to be the answer to their problem.              Internal Structure: Endo-Steel   27.0
+                 It so happened that at the time, Ghost Bear had quite a few
+                 Awesomes that they had procured through salvage, that they              Engine            340 Fusion     13.0
+                 weren't quite sure what to do with. While originally a Marik                                               4.0
+                 machine, the Awesome had become ubiquitous throughout the               Walking MP: 4                      3.0
+                 inner sphere, with new variants often replacing the old ones.                                            14.0
+                 While they respected the durability of the `Mech, they found it         Running MP: 6
+                 generally under gunned for a Clan machine. Whetstone
+                 approached them with an offer: to refit the Awesome with                Jumping MP: 0
+                 Clantech components, while utilizing exclusive Inner Sphere armor
+                 technology, replacing key components with Clan Endo-Steel which         Heat Sink (x2): 23 (46)
+                 they outsourced through exclusive agreements to Inner Sphere
+                 manufacturers. This helped spread the secrets of Clan                   Gyro:
+                 manufacturing throughout the Inner Sphere well into the Republic
+                 Era and into the future.                                                Cockpit:
+
+                 Capabilities                                                            Armor Factor: 263 AP (F-F)
+                 The reconceived Awesome II-1 is a durable machine capable of
+                 matching or even exceeding `Mechs like the Warhawk's long range                         Internal Armor
+                 firepower. Firing a deadly salvo of 3 Clan ERPPCs continuously
+                 without pause, it has been likened to the power of a barrage of                         Structure Value
+                 heavy direct fire artillery in terms of its effectiveness in defeating
+                 enemy armor and suppressing enemy forces at a distance.                 Head              3      9
+                 Sporting Clan Ferro-Fibrous armor and Endo-Steel, it carries Clan
+                 ER Small Lasers and a Clan Flamer as backup weapons, for a little       Center Torso 27 41
+                 extra punch up close and starting fires to deter invaders and keep
+                 them at a distance. While a bit heavier than the original               Center Torso (R)         13
+                 Awesome, it is also considerably faster, moving at 60 kph and
+                 having a cruising speed of 40 kph. Also, unlike the original, it runs   R/L Torso         18 27
+                 cool, and sink the heat from firing all three of its primary weapons
+                 without needing to break.                                               R/L Torso (R)            9
+                 Deployment
+                 Ghost Bear command is excited about this new `Mech, but it has          R/L Arm           14 28
+                 annoyed some traditionalists, as every Awesome II produced
+                 results in Warhawk production being delayed. Though produced            R/L Leg           18 36
+                 in limited quantity, Ghost Bear has procured a great deal of
+                 Awesome `Mechs through trade and salvage, and their exclusive           W & E                Loc Slots Mass
+                 endo steel and armor contract is rumored to be in FWL space, so it
+                 is not as uncommon as one might think. Ghost Bear tends to use          ER Small Laser       RA 1        0.5
+                 them where there is a need for heavily armored, heavily armed
+                 presence, such as during a siege or base defense.                       3 Double Heat Sink RA 6 3.0
+
+                                                                                         ER PPC               RA 2        6.0
+
+                                                                                         Double Heat Sink RT 2            1.0
+
+                                                                                         ER PPC               CT 2        6.0
+
+                                                                                         Flamer               HD 1 0.5
+
+                                                                                         Double Heat Sink LT 2            1.0
+
+                                                                                         ER Small Laser       LA 1        0.5
+
+                                                                                         3 Double Heat Sink LA 6          3.0
+
+                                                                                         ER PPC               LA 2 6.0
+
+                                                                                         Double Heat Sink RL 2 1.0
+
+                                                                                         Double Heat Sink LL 2            1.0
+
+                                                                                                                                                      25
+
+
+    Clan Ghost Bear
+
+26
+
+
+                 Awesome IIC-2
+
+Clan Ghost Bear  Mass: 85 tons
+                 Chassis: Technicron Type G
+                 Power Plant: Vox 340
+                 Cruising Speed: 43.2 kph
+                 Maximum Speed: 64.8 kph
+                 Jump Jets: None
+
+                    Jump Capacity: None
+                 Armor: Compound H17
+                 Armament:
+
+                    3 ER-PPC
+                 Manufacturer: Whetstone Industrial
+
+                    Primary Factory: Varies
+                 Communication System: Garrett T19-G
+                 Targeting & Tracking System: Dynatec 2780
+
+                 Type: Awesome IIC-2
+                 Technology Base: Clan
+                 Tonnage: 85 tons
+                 Battle Value: 2,881
+
+                 Equipment                       Mass
+                                                  4.5
+                 Internal Structure: Endo-Steel  27.0
+
+                 Engine            340 Fusion    13.0
+                                                   4.0
+                 Walking MP: 4                     3.0
+
+                 Running MP: 6                   15.5
+
+                 Jumping MP: 0
+
+                 Heat Sink (x2): 23 (46)
+
+                 Gyro:
+
+                 Cockpit:
+
+                 Armor Factor: 248 AP (Ref)
+
+                                Internal Armor
+
+                                Structure Value
+
+                 Head              3      9
+
+                 Center Torso 27 39
+
+                 Center Torso (R)         12
+
+                 R/L Torso         18 27
+
+                 R/L Torso (R)            8
+
+                 R/L Arm           14 26
+
+                 R/L Leg           18 33
+
+                 W & E                Loc Slots Mass
+
+                 3 Double Heat Sink RA 6 3.0
+
+                 ER PPC               RA 2 6.0
+
+                 Double Heat Sink RT 2 1.0
+
+                 ER PPC               CT 2 6.0
+
+                 Double Heat Sink LT 2           1.0
+
+                 3 Double Heat Sink LA 6         3.0
+
+                 ER PPC               LA 2 6.0
+
+                 Double Heat Sink RL 2 1.0
+
+                 Double Heat Sink LL 2           1.0
+
+                                                            27
+
+
+                 Awesome IIC-3
+
+Clan Ghost Bear  Mass: 85 tons
+                 Chassis: Technicron Type G
+                 Power Plant: Vox 340
+                 Cruising Speed: 43.2 kph
+                 Maximum Speed: 64.8 kph
+                 Jump Jets: None
+
+                    Jump Capacity: None
+                 Armor: Compound H17
+                 Armament:
+
+                    3 ER-PPC
+                 Manufacturer: Whetstone Industrial
+
+                    Primary Factory: Varies
+                 Communication System: Garrett T19-G
+                 Targeting & Tracking System: Dynatec 2780
+
+                 Type: Awesome IIC-3
+                 Technology Base: Clan
+                 Tonnage: 85
+                 Battle Value: 2,766
+
+                 Equipment                       Mass
+                                                  4.5
+                 Internal Structure: Endo-Steel  13.0
+
+                 Engine            255 Fusion    13.0
+                                                   3.0
+                 Walking MP: 3                     3.0
+
+                 Running MP: 4                   30.5
+
+                 Jumping MP: 0
+
+                 Heat Sink (x2): 23 (46)
+
+                 Gyro:
+
+                 Cockpit:
+
+                 Armor Factor: 244 AP (Hard)
+
+                                Internal Armor
+
+                                Structure Value
+
+                 Head              3      9
+
+                 Center Torso 27 37
+
+                 Center Torso (R)         12
+
+                 R/L Torso         18 27
+
+                 R/L Torso (R)            8
+
+                 R/L Arm           14 25
+
+                 R/L Leg           18 33
+
+                 W & E                Loc Slots Mass
+
+                 3 Double Heat Sink RA 6 3.0
+
+                 ER PPC               RA 2 6.0
+
+                 Double Heat Sink RT 2 1.0
+
+                 ER PPC               CT 2 6.0
+
+                 4 Double Heat Sink LT 8         4.0
+
+                 3 Double Heat Sink LA 6         3.0
+
+                 ER PPC               LA 2 6.0
+
+                 Double Heat Sink RL 2 1.0
+
+                 Double Heat Sink LL 2           1.0
+
+                                                            28
+
+
+           MaHss:50touns nchback                                                     IIC-1
+
+           Chassis: Series III Endo Steel
+           Power Plant: General Systems 200 XL
+           Cruising Speed: 43.2 kph
+           Maximum Speed: 64.8kph
+           Jump Jets: Clan Medium Series Mk. III
+
+              Jump Capacity: 120 meters
+           Armor: Series Ab
+           Armament:
+
+              3 Large Pulse Laser
+              4 ER-Medium Laser
+           Manufacturer:
+              Primary Factory: Whetstone Industrial/Clan Wolf
+           Communication System: Circe Special MilComm
+           Targeting & Tracking System: DeadEye Superlock 18K
+
+Clan Wolf  Overview                                                                  Type: Hunchback IIC
+           When approached by Whetstone Industrial, Clan Wolf humored                Technology Base: Clan
+           the upstart Spheroids. Given some preliminary design                      Tonnage: 50 tons
+           specifications and asking nothing in return, Clan Wolf rejected           Battle Value: 2,177
+           their trade proposal, but thanked them for their offer. The designs
+           were well met by the Technician Caste, however, and came at a             Equipment                       Mass
+           time when Clan Wolf was relying more and more on Solhoma and                                               2.5
+           second line units, and an upgrade to those units' capabilities was        Internal Structure: Endo-Steel   4.5
+           sorely needed. The most obvious candidate had been the
+           Hunchback, which is what Whetstone had proposed.                          Engine            200 XL          5.0
+           The design called for a Jump-capable unit capable of operating                                              2.0
+           without need of ammunition, relying entirely on energy weapons,           Walking MP: 4                     3.0
+           with a high damage output that could be used by aging senior                                                9.0
+           `MechWarriors and Freebirth Bondsmen with ease. After making              Running MP: 6
+           some design changes of their own, it was relatively easy to
+           redesign the venerable Hunchback to the new specifications,               Jumping MP: 4
+           giving the venerable `Mech a significant upgrade in terms of
+           firepower and sustained long range engagements.                           Heat Sink (x2): 15 (30)
+
+           Capabilities                                                              Gyro:
+           The Hunchback IIC-1 is a durable machine, with an Endo-Steel
+           chassis and 9 tons of ferro fibrous armor. It has a 200 rated XL          Cockpit:
+           Clan Fusion Engine that gives it a top speed of 60 kph. Its primary
+           armament is three large Clan pulse lasers, which, with its 15 Clan        Armor Factor: 169 AP (F-F)
+           double heat sinks, it can fire indefinitely if it remains standing in
+           place. Its secondary armament is a battery of 4 Clan Extended-                           Internal Armor
+           Range Medium Lasers, which give it a bit more firepower at close
+           range, while still allowing it to chain-fire a single Large Pulse Laser.                 Structure Value
+           Lastly, it has four jump jets, allowing it to jump 120 meters at a
+           time.                                                                     Head              3       9
+
+           Deployment                                                                Center Torso 16 24
+           While not as common, adapting the more expensive armament on
+           the older models has proven quite effective. The `Mech has seen           Center Torso (R)          8
+           wide-scale deployment in Clan Wolf's Solhoma units located on
+           the front lines, and it does a decent job at garrison and defense         R/L Torso         12 18
+           there. It is a strong anti-armor unit with powerful Long-range
+           capabilities, and its lack of ammo makes it useful for commanders         R/L Torso (R)             6
+           who do not want to rely on logistics or where it is expected to be
+           fielded during extended sorties.                                          R/L Arm           8 16
+
+           Variants                                                                  R/L Leg           16 24
+           Another variant conceived soon after its debut, the -2 has similar
+           capabilities. Carrying only two Clan Large Pulse Lasers, its              W & E                Loc Slots Mass
+           secondary armament switches the ER-Mediums for 5 Clan
+           Medium Pulse Lasers instead. It is used when the action is                Double Heat Sink RA 2 1.0
+           expected to get close and personal, and has a reputation as
+           punching above its weight class in terms of firepower.                    Jump Jet             RT 1 0.5
+
+                                                                                     3 Large Pulse Laser RT 6 18.0
+
+                                                                                     Double Heat Sink RT 2           1.0
+
+                                                                                     2 Jump Jet             CT 2     1.0
+
+                                                                                     Jump Jet             LT 1       0.5
+
+                                                                                     4 ER Medium Laser LT 4          4.0
+
+                                                                                     2 Double Heat Sink LT 4 2.0
+
+                                                                                     Double Heat Sink LA 2 1.0
+
+                                                                                     Double Heat Sink RL 2 1.0
+
+                                                                                     Double Heat Sink LL 2 1.0
+
+                                                                                                                            29
+
+
+    Clan Wolf
+
+30
+
+
+           Hunchback IIC-2
+
+Clan Wolf  Mass: 50 tons
+           Chassis: Series III Endo Steel
+           Power Plant: General Systems 200 XL
+           Cruising Speed: 43.2 kph
+           Maximum Speed: 64.8kph
+           Jump Jets: Clan Medium Series Mk. III
+
+              Jump Capacity: 120 meters
+           Armor: Series Ab
+           Armament:
+
+              2 Large Pulse Laser
+              5 Medium Pulse Lasers
+           Manufacturer:
+              Primary Factory: Whetstone Industrial/Clan Wolf
+           Communication System: Circe Special MilComm
+           Targeting & Tracking System: DeadEye Superlock 18K
+
+           Type: Hunchback II-14
+           Technology Base: Clan
+           Tonnage: 50 tons
+           Battle Value:2,052
+
+           Equipment                       Mass
+                                            2.5
+           Internal Structure: Endo-Steel   4.5
+
+           Engine            200 XL          5.0
+                                             2.0
+           Walking MP: 4                     3.0
+                                             9.0
+           Running MP: 6
+
+           Jumping MP: 4
+
+           Heat Sink (x2): 15 (30)
+
+           Gyro:
+
+           Cockpit:
+
+           Armor Factor: 169 AP (F-F)
+
+                          Internal Armor
+
+                          Structure Value
+
+           Head              3       9
+
+           Center Torso 16 24
+
+           Center Torso (R)          8
+
+           R/L Torso         12 18
+
+           R/L Torso (R)             6
+
+           R/L Arm           8 16
+
+           R/L Leg           12 24
+
+           W & E                Loc Slots Mass
+
+           Double Heat Sink RA 2 1.0
+
+           Jump Jet             RT 1 0.5
+
+           2 Large Pulse Laser RT 4 12.0
+
+           2 Double Heat Sink RT 4 2.0
+
+           2 Jump Jet             CT 2     1.0
+
+           Jump Jet             LT 1       0.5
+
+           5 Medium Pulse LaserLT 5 10.0
+
+           Double Heat Sink LT 2           1.0
+
+           Double Heat Sink LA 2           1.0
+
+           Double Heat Sink RL 2           1.0
+
+           Double Heat Sink LL 2 1.0
+
+                                                               31
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+``
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.
+
+       THE
+       END

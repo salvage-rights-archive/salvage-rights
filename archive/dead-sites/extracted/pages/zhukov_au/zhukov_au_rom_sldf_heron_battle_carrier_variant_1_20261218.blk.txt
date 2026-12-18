@@ -1,0 +1,361 @@
+SOURCE: https://drive.google.com/file/d/1QrjUhuL0PtVY_oamat6iwAYvC0Lv2HFV/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/zhukov_au/zhukov_au_rom_sldf_heron_battle_carrier_variant_1_20261218.blk
+TITLE: Heron Battle Carrier (Variant 1).blk - The Zhukov AU
+
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Warship
+</UnitType>
+
+<Name>
+Heron Battle Carrier
+</Name>
+
+<Model>
+(Variant 1)
+</Model>
+
+<year>
+2750
+</year>
+
+<originalBuildYear>
+2750
+</originalBuildYear>
+
+<type>
+IS Level 3
+</type>
+
+<motion_type>
+Aerodyne
+</motion_type>
+
+<transporters>
+steeragequarters:600.0:0
+smallcraftbay:24.0:1:4
+asfbay:54.0:5:3
+asfbay:54.0:5:2
+asfbay:54.0:5:1
+1stclassquarters:490.0:0
+crewquarters:2044.0:0
+cargobay:119005.0:1:5
+</transporters>
+
+<SafeThrust>
+3
+</SafeThrust>
+
+<heatsinks>
+4503
+</heatsinks>
+
+<sink_type>
+0
+</sink_type>
+
+<fuel>
+25000
+</fuel>
+
+<engine_type>
+1
+</engine_type>
+
+<armor_type>
+41
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+103
+103
+103
+103
+103
+103
+</armor>
+
+<Nose Equipment>
+(B) Naval PPC (Medium)
+Naval PPC (Medium)
+(B) Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Ammo Killer Whale:20
+(B) Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:400
+</Nose Equipment>
+
+<Left Front Side Equipment>
+(B) Naval PPC (Medium)
+Naval PPC (Medium)
+(B) Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Ammo Killer Whale:20
+(B) Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:400
+</Left Front Side Equipment>
+
+<Right Front Side Equipment>
+(B) Naval PPC (Medium)
+Naval PPC (Medium)
+(B) Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Ammo Killer Whale:20
+(B) Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:400
+</Right Front Side Equipment>
+
+<Aft Equipment>
+(B) Naval PPC (Medium)
+Naval PPC (Medium)
+(B) Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Ammo Killer Whale:20
+(B) Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:400
+</Aft Equipment>
+
+<Aft Left Side Equipment>
+(B) Naval PPC (Medium)
+Naval PPC (Medium)
+(B) Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Ammo Killer Whale:20
+(B) Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:400
+</Aft Left Side Equipment>
+
+<Aft Right Side Equipment>
+(B) Naval PPC (Medium)
+Naval PPC (Medium)
+(B) Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Ammo Killer Whale:20
+(B) Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:400
+</Aft Right Side Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<Left Broadsides Equipment>
+(B) Naval PPC (Medium)
+Naval PPC (Medium)
+Naval PPC (Medium)
+Naval PPC (Medium)
+(B) Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Ammo Killer Whale:40
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:400
+</Left Broadsides Equipment>
+
+<Right Broadsides Equipment>
+(B) Naval PPC (Medium)
+Naval PPC (Medium)
+Naval PPC (Medium)
+Naval PPC (Medium)
+(B) Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Ammo Killer Whale:40
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:400
+</Right Broadsides Equipment>
+
+<structural_integrity>
+85
+</structural_integrity>
+
+<tonnage>
+835000.0
+</tonnage>
+
+<kf_core>
+1
+</kf_core>
+
+<sail>
+1
+</sail>
+
+<grav_decks>
+150
+150
+150
+</grav_decks>
+
+<crew>
+736
+</crew>
+
+<officers>
+49
+</officers>
+
+<gunners>
+80
+</gunners>
+
+<passengers>
+0
+</passengers>
+
+<marines>
+120
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<life_boat>
+40
+</life_boat>
+
+<escape_pod>
+40
+</escape_pod>
+
+

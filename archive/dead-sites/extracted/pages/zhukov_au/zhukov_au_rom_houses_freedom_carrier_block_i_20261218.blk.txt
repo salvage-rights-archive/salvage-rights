@@ -1,0 +1,353 @@
+SOURCE: https://drive.google.com/file/d/1B44YsiKt2H51R5LK4CO91_rh-kUR6_FE/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/zhukov_au/zhukov_au_rom_houses_freedom_carrier_block_i_20261218.blk
+TITLE: Freedom Carrier (Block I).blk - The Zhukov AU
+
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Warship
+</UnitType>
+
+<Name>
+Freedom Carrier
+</Name>
+
+<Model>
+(Block I)
+</Model>
+
+<year>
+2550
+</year>
+
+<originalBuildYear>
+2550
+</originalBuildYear>
+
+<type>
+IS Level 3
+</type>
+
+<motion_type>
+Aerodyne
+</motion_type>
+
+<transporters>
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+asfbay:108.0:6:7
+asfbay:108.0:6:8
+smallcraftbay:64.0:3:9
+1stclassquarters:440.0:0
+2ndclassquarters:1400.0:0
+crewquarters:1813.0:0
+steeragequarters:1000.0:0
+cargobay:180335.0:1:14
+</transporters>
+
+<SafeThrust>
+2
+</SafeThrust>
+
+<heatsinks>
+2023
+</heatsinks>
+
+<sink_type>
+0
+</sink_type>
+
+<fuel>
+25000
+</fuel>
+
+<engine_type>
+1
+</engine_type>
+
+<armor_type>
+41
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+94
+93
+93
+94
+93
+93
+</armor>
+
+<Nose Equipment>
+(B) Naval Autocannon (NAC/10)
+Naval Autocannon (NAC/10)
+Ammo NAC/10:100
+(B) Capital Missile Launcher (White Shark)
+Capital Missile Launcher (White Shark)
+Ammo White Shark:20
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Nose Equipment>
+
+<Left Front Side Equipment>
+(B) Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Left Front Side Equipment>
+
+<Right Front Side Equipment>
+(B) Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Right Front Side Equipment>
+
+<Aft Equipment>
+(B) Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Equipment>
+
+<Aft Left Side Equipment>
+(B) Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Left Side Equipment>
+
+<Aft Right Side Equipment>
+(B) Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Right Side Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<Left Broadsides Equipment>
+(B) Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Left Broadsides Equipment>
+
+<Right Broadsides Equipment>
+(B) Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+Naval Laser 35
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Right Broadsides Equipment>
+
+<structural_integrity>
+80
+</structural_integrity>
+
+<tonnage>
+800000.0
+</tonnage>
+
+<kf_core>
+1
+</kf_core>
+
+<sail>
+1
+</sail>
+
+<grav_decks>
+85
+85
+85
+</grav_decks>
+
+<crew>
+1011
+</crew>
+
+<officers>
+44
+</officers>
+
+<gunners>
+54
+</gunners>
+
+<passengers>
+200
+</passengers>
+
+<marines>
+200
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<life_boat>
+100
+</life_boat>
+
+<escape_pod>
+100
+</escape_pod>
+
+

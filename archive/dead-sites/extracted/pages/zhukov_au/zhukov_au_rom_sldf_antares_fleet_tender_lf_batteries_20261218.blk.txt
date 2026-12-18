@@ -1,0 +1,360 @@
+SOURCE: https://drive.google.com/file/d/1wxLnOy7_7AItuAcAicgLTabkt3Yh84tA/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/zhukov_au/zhukov_au_rom_sldf_antares_fleet_tender_lf_batteries_20261218.blk
+TITLE: Antares Fleet Tender (LF Batteries).blk - The Zhukov AU
+
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Warship
+</UnitType>
+
+<Name>
+Antares Fleet Tender
+</Name>
+
+<Model>
+(LF Batteries)
+</Model>
+
+<year>
+2640
+</year>
+
+<originalBuildYear>
+2640
+</originalBuildYear>
+
+<type>
+IS Level 3
+</type>
+
+<motion_type>
+Aerodyne
+</motion_type>
+
+<transporters>
+navalrepairunpressurized:1000000.0:1:1:f0
+liquidcargobay:10010.000000000002:1:2
+smallcraftbay:24.0:8:3
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+1stclassquarters:410.0:0
+crewquarters:1701.0:0
+2ndclassquarters:1750.0:0
+steeragequarters:1250.0:0
+cargobay:170055.0:7:14
+</transporters>
+
+<SafeThrust>
+3
+</SafeThrust>
+
+<heatsinks>
+592
+</heatsinks>
+
+<sink_type>
+0
+</sink_type>
+
+<fuel>
+10000
+</fuel>
+
+<engine_type>
+1
+</engine_type>
+
+<armor_type>
+13
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+128
+126
+126
+127
+126
+126
+</armor>
+
+<Nose Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Capital Missile Launcher (Barracuda)
+Ammo Barracuda:20
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:240
+(B) LRM 20
+LRM 20
+IS Ammo LRM-20:120
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Nose Equipment>
+
+<Left Front Side Equipment>
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:240
+(B) LRM 20
+LRM 20
+IS Ammo LRM-20:120
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Left Front Side Equipment>
+
+<Right Front Side Equipment>
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:240
+(B) LRM 20
+LRM 20
+IS Ammo LRM-20:120
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Right Front Side Equipment>
+
+<Aft Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Capital Missile Launcher (Barracuda)
+Ammo Barracuda:20
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:240
+(B) LRM 20
+LRM 20
+IS Ammo LRM-20:120
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Equipment>
+
+<Aft Left Side Equipment>
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:240
+(B) LRM 20
+LRM 20
+IS Ammo LRM-20:120
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Left Side Equipment>
+
+<Aft Right Side Equipment>
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:240
+(B) LRM 20
+LRM 20
+IS Ammo LRM-20:120
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Right Side Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<Left Broadsides Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Capital Missile Launcher (Barracuda)
+Ammo Barracuda:20
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:240
+(B) LRM 20
+LRM 20
+IS Ammo LRM-20:120
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Left Broadsides Equipment>
+
+<Right Broadsides Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Capital Missile Launcher (Barracuda)
+Ammo Barracuda:20
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:240
+(B) LRM 20
+LRM 20
+IS Ammo LRM-20:120
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Right Broadsides Equipment>
+
+<structural_integrity>
+75
+</structural_integrity>
+
+<tonnage>
+830000.0
+</tonnage>
+
+<kf_core>
+1
+</kf_core>
+
+<lithium-fusion>
+1
+</lithium-fusion>
+
+<sail>
+1
+</sail>
+
+<grav_decks>
+200
+200
+200
+200
+</grav_decks>
+
+<crew>
+363
+</crew>
+
+<officers>
+41
+</officers>
+
+<gunners>
+32
+</gunners>
+
+<passengers>
+250
+</passengers>
+
+<marines>
+250
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<life_boat>
+100
+</life_boat>
+
+<escape_pod>
+0
+</escape_pod>
+
+

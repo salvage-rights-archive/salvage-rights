@@ -1,0 +1,385 @@
+SOURCE: https://drive.google.com/file/d/1ToTaD1KtZ9QNr3vAq_znarrAH7DtSfM4/view?usp=sharing
+LIVE FETCH: 20261218 UTC
+FILE: pages/battletechfanon/battletechfanon_tro3069_20261218.pdf
+TITLE: TRO3069.pdf - Technical Readout: 3069 Orion Aerospace LTD (BattleTech Fanon Wiki)
+
+Orion Aerospace LTD
+
+Technical Readout 3069
+
+          By Colonel Johannes Mohr ( AFFS Reserve )
+                       Publication Year: 3069
+                          Avalon Press Inc.
+
+
+                   AF-47 Lightning Heavy Aerospace                         Fighter
+
+Mass: 90  T Move: 6/9 SI:9 Engine: Orion 360XL HS: 31 (62) Fuel: 6T (480)
+Weapons                         Armor: Carbonax � 13 T (120/85/85/85)
+
+            2 X Laser Cannon NOSE HT:32 30/30/30/30
+            1 X ER Large Laser LW HT:12 8/8/8
+            1 X ER Large Laser RW HT:12 8/8/8
+            2 X ER Med Laser AFT HT:10 10/10/0
+            2 X Decoy Launcher AFT HT:0 0/0/0
+
+Ordinance Bay: 2 T  8 X 500 lb Bombs       Hardpoints: 4 ( 2 Ea LW / RW )
+                    16 X 250 lb Bombs      Black Knight EWS
+                    10 X Arrow V Missiles  TargeTrak II TTS
+
+ Developed in response to an AFFS need for an advanced heavy aerospace fighter, the prototype Lightning first flew
+in February 3068. It performed up to design specifications, and a little more. By January 3069, it was in full
+production.
+
+The Lightning mounts two of the new Laser Cannons in the nose, with an ER Large Laser in each wing. There are also
+two ER Medium Lasers aft. Two decoy launchers dispense flares that mimic it's heat signature or aluminum foil chaff
+packs that confound radar. Equipped with an internal Black Knight EWS, the Lightning is extremely difficult to track
+and target. A TargeTrak II system gives the pilot an edge when targeting an enemy craft. Six tons of fuel give it
+extended range, and the standard two ton ordinance bay lets it wreak havoc on the battlefield. There are also four
+under-wing hardpoints for carrying extra fuel or an under-wing laser TAG pod.
+
+                    Unit Cost: 19,000,000 C-Bills
+
+
+Image: Wikipedia. Soviet built Su-47 prototype
+
+
+ER Gauss Rifle (EGauss)
+
+         Another Extended Range weapon from the R&D department of Orion Aerospace, this version of the Gauss Rifle
+adds 6 % to the length of the barrel and some extra turns to the accelerator coil. This gives the EGauss a maximum
+range of 25 hexes ( 750 m on the ground or in atmosphere, 12.5 km in space ). Carbonax � materials kept the mass
+the same 15 tons, but the heat increased to two. It fires the standard 250 lb ( 114 kg ) hardened steel slug, for 15
+damage points ( small scale ) or 1.5 fire factors ( capital scale ). The cost only increased by 6 %.
+
+TYPE: Extreme Range Ballistic Weapon
+MASS: 15 Tons (15 Criticals)
+HEAT: 2
+RANGE: 6/12/18/25
+DAMAGE: 15 / 1.5
+AMMO: 8 / Ton
+COST: 315,000 C-Bills
+AMMO COST: 20,000 C-Bills / Ton (8)
+AVAILABILITY: 3068
+
+
+Arrow VB ( A-5B )
+
+         This version of the Arrow V Missile adds a `drop-away' booster stage, increasing the range from 10 km to 15 km.
+This increases the mass to 500 lb ( 227 kg ) so you only get four to the ton. The 20 kg Pentaglycerine warhead has a
+proximity detonator, exploding when within 25 m of the target. The guidance system is Imaging Infrared ( IIR ),
+memorizing the size, shape and intensity of the target's heat signature.
+
+         Developed for use on dropships, jumpships and space stations, the A-5B gives these units an extreme range
+missile weapon. It is not capable of orbital bombardment, lacking the heat shielding required. It can, however, be fired
+from the surface to intercept incoming capital missiles. It is highly recommended that the magazine be equipped with
+CASE ( Cellular Ammunition Storage Equipment ) to minimize the risk of a `cook-off' if the magazine is hit.
+
+TYPE: Extreme Range Missile
+MAX RANGE: 15 km
+MASS: 500 lb ( 227 kg )
+VELOCITY: Mach 3
+WARHEAD: 20 kg pentaglycerine, proximity detonator
+
+                           (<25m )
+GUIDANCE: Imaging Infrared ( IIR )
+DAMAGE: 100 (small scale) 10 (capital scale)
+HEAT: 10
+LAUNCHER: 15 Tons ( 15 criticals )
+MISSILE INTERCEPT: Yes
+ANTI-AIRCRAFT: Yes
+COST: Launcher 450,000 C-Bills
+
+          Ammo 30,000 C-Bills / Ton (4)
+AVAILABILITY: 3068
+
+
+Odin                                            TYPE: Military Aerodyne               BAY DATA
+                                                TECH: IS Advanced                     Bay 1 Fighters (6) 4 Doors
+         Named after the king of the Norse      USE: Heavy Assault                    Bay 2 Marines (28)
+gods, the Odin lives up to its namesake. At     INTRO: 3068                           Bay 3 Cargo 579T/Bombs 2 Doors
+6,500 tons, it is one of the largest            MASS: 6,500 Tons
+aerodynes ever built. Packing more              LENGTH: 225 m                         COST: 236,000,000
+firepower than many warships, and armor         WINGSPAN: 220 m
+to match, the Odin is to be feared by any       SAFE THRUST: 6
+ship commander.                                 MAX THRUST: 9
+                                                SI: 20
+         The Odin carries six aerospace         FUEL: 350 Tons ( 190 B/D )
+fighters, but unlike other fighter carriers it  TONS/BD: 1.84
+can launch or recover them while in             HEAT SINKS: 360
+atmospheric flight. Using maglev                ARMOR: Carbonax � 230 AP
+catapults, launch and recovery can be done
+in level flight or while hovering on VTOL.               Fore: 60
+                                                         Sides: 60 / 60
+         The crew cabins are spacious, single            Aft: 50
+occupancy. With the VTOL acting as a            WEAPONS: Each Arc (5)
+transit drive, the Odin has a very                       3 X Laser Cannon 5/5/5/5
+comfortable ride. A twenty ton bomb bay                  3 X EGauss 5/5/5/5
+makes it an unholy terror on the                         1 X A-5B 10/10/10/10
+battlefield. It also carries a platoon of                2 X Med Pulse Laser 1/0/0/0
+marines for boarding actions. Equipped                   2 X Decoy Launcher ( AFT )
+with a tug/tow adapter, the Odin can            EACH BAY (5)
+perform salvage and recovery operations.                 21/20/20/20
+                                                AMMUNITION
+         The prototype Odin first flew in July           60 T Gauss Ammo (480)
+3066, shortly before Orion Aerospace shut                50 T A-5B Ammo (200)
+down to deprive Archon Katherine of it's        DuoTrak FCS
+facilities. A couple `glitches' occurred with   TargeTrak II TTS
+the catapults, but were corrected by the        BOMB BAY: 20 Tons
+time the facilities shut down.                           80 500 lb Bombs
+                                                CREW: 23
+                                                MARINES: 28
+                                                ESCAPE PODS: 8
+
+
+
+
+Mercury IIC/M                                          INTRO: 3069                           BAY DATA (IIC)
+                                                       TECH: IS Advanced                              Bay 1: (2) SM Craft
+         This updated version of the Mercury           MASS: 120,000 Tons                             Bay 2: Passengers (80)
+jumpship utilizes the new Silicon Core K-F Drive.      SI: 2                                          Bay 3: Cargo 10,903 T
+It greatly reduces the cost of both versions. With     LOA: 320 m
+its enormous grav deck, the crew and passenger         SAIL DIA: 940 m                       BAY DATA (IIM)
+cabins are each 100 square meters, single              FUEL: 320 T ( 162 BD/20 Jumps/                 Bay 1: (6) FTR (2) SC
+occupancy. There is a tremendous amount of                                                            Bay 2: Passengers (80)
+space for recreational facilities as well.                               600 LY )                     Bay 3: Cargo 9,617 T
+                                                       TONS/BD: 1.975 ( SK )
+         The Mercury II still carries enough fuel to   THRUST: 0.1 / 0.2 Gee                 CREW (IIC) 18
+travel an average of 600 light years before            SAIL INTEGRITY: 3                     CREW (IIM) 32
+refueling. The average recharge time is eight          DRIVE INTEGRITY: 3                    LIFEBOATS (IIC) 15
+days. Both versions carry 80 passengers, to            HEAT SINKS: 98 (IIC)                  LIFEBOATS (IIM) 18
+accommodate the crews of docked dropships. This
+makes for a luxurious journey.                                              144/288 ( IIM)   COST (IIC) 180,000,000
+                                                       GRAV DECK: 1 (80m, 40,192 sq m )      COST (IIM) 192,000,000
+         Both versions carry two small craft, and the  DOCKING COLLARS: 2
+M variant adds six aerospace fighters. The C           ARMOR ( IIC ) Crystal-Steel (108 AP)  AVAILABLE: Late 3069
+variant is armed with six EGauss Rifles and 12
+medium pulse lasers. The M variant is armed with                Fore: 20
+12 Laser Cannons, 12 EGauss Rifles and 18                       Fore Sides: 18/18
+medium pulse lasers. The C mounts 133 tons of                   Aft Sides: 18/18
+crystal-steel armor, the M mounts 133 tons of                   Aft: 16
+Carbonax � armor. Both versions still have the         ARMOR (IIM) Carbonax � (188 AP)
+large hydroponics deck, and a recycling deck.                   Fore: 35
+                                                                Fore Sides: 31/31
+         Production of both versions began in mid               Aft Sides: 31/31
+3069. Orion Aerospace's two 150,000 ton yards                   Aft: 29
+are both running 24/7. A third yard, 250,000 ton       WEAPONS (IIC) Ea of 6 Arcs
+capacity, will be operational by the end of 3069.               1 X EGauss Rifle 2/2/2/2
+With the vastly reduced cost of the Silicon Core                2 X Med Pulse 1/0/0/0
+K-F Drive, both versions should prove to be very       WEAPONS (IIM) Ea of 6 Arcs
+attractive to smaller merchant cartels and military             2 X LasCannon 4/4/4/4
+units.                                                          2 X EGauss Rifle 4/4/4/4
+                                                                3 X Med Pulse 2/0/0/0
+                                                       AMMO ( Both )
+                                                                60 T Gauss Ammo (480)
+
+
+
+
+Neptune IIC/M                                          INTRO: 3069                         CREW IIC: 20
+                                                       TECH: IS Advanced                             IIM: 100
+         Like the Mercury II, the Neptune II uses the  MASS: 150,000 Tons
+new Silicon Core K-F Drive, greatly reducing the       LOA: 500 m                          LIFEBOATS IIC: 15
+cost of both versions. The same 80 m diameter          SAIL DIA: 1,010 m                                     IIM: 30
+grav deck provides 100 square meter cabins for         FUEL: 320 Tons (162 BD/ 20 Jumps/
+both the crew and 80 passengers, single                                                    BAY DATA IIC
+occupancy. The fuel capacity allows for 20                               600 LY)              Bay 1: 2 Sm Craft 2 Drs
+jumps, an average of 600 light years before            TONS/BD: 1.975 (SK)                    Bay 2: Passengers (80)
+refueling. The average recharge time is eight          SK THRUST: 0.1 Gee                     Bay 3: Cargo 13,123 T 2 Drs
+days.                                                  SAIL INTEGRITY: 4
+                                                       DRIVE INTEGRITY: 4                  BAY DATA IIM
+         Both versions retain the large hydroponics    DOCKING COLLARS: 3                     Bay 1: 36 Ftr 2 SC 12 Drs
+deck and a recycling deck. The IIC is clad with 167    SI: 2                                  Bay 2: Passengers (80)
+tons of crystal-steel armor, the IIM 167 tons of       HEAT SINKS: IIC 105                    Bay 3: Cargo 6,618 T 2 Drs
+Carbonax � armor. The IIC carries two small
+craft, the IIM adds 36 aerospace fighters, a                                IIM 228 / 456  COST IIC: 195,000,000
+complete tactical wing.                                ARMOR IIC Crystal-Steel 134 AP      COST IIM: 220,000,000
+
+         The Neptune IIC is armed with six ER PPCs              Fore: 25
+and 12 Anti-Missile systems. The IIM mounts 18                  Fore-Sides: 22/22
+Laser Cannons, 18 EGauss Rifles, 6 A-5B missile                 Aft Sides: 22/22
+launchers, and 18 Medium Pulse Lasers. The IIM is               Aft: 21
+classified as a combat jumpship.                       ARMOR IIM Carbonax � 236 AP
+                                                                Fore: 45
+         Both versions become available in late 3069,           Fore Sides: 40/40
+though a backlog of orders will delay delivery.                 Aft Sides: 40/40
+Orion Aero's board of directors is contemplating                Aft: 31
+the construction of a fourth shipyard to help meet     WEAPONS IIC (ea of 6 arcs)
+demand. The Neptune II should be popular with              1 X ER PPC 1/1/1/0
+mid-sized merchant cartels and military units.             2 X AMS 1/0/0
+                                                       AMMO
+                                                           AMS 20T (240)
+                                                       WEAPONS IIM (ea of 6 arcs)
+                                                           3 X LasCannon 5/5/5/5
+                                                           3 X EGauss 5/5/5/5
+                                                           1 X A-5B 10/10/10/10
+                                                           3 X Med Pulse 2/0/0/0
+                                                       AMMO
+                                                           EGauss 60 T (480)
+                                                           A-5B 100 T (400)
+
+
+
+
+MK-1 Torpedo
+
+         Patterned after the Barracuda capital missile,
+the MK-1 incorporates several improvements. The
+guidance system is Imaging Infrared (IIR) that locks
+on to the target's heat signature-size, shape and
+intensity. It is impossible to fool.
+
+         The warhead is pentaglycerine, with a damage
+potential of 10 (capital) or 100 (standard). The
+detonator is a proximity type, exploding when within
+25 meters of the target. The blast wave and shrapnel
+are what causes the damage.
+
+         The MK-1 has the heat shielding for orbital
+bombardment, though this is prohibited by the Ares
+Conventions. Since there are groups that do not
+adhere to this rule, this weapon is for use against
+them. Sale is restricted solely to the AFFS.
+
+INTRO: 3069                                              TARGETS: Ships, Fighters, Small Craft, Stations,
+TECH: Inner Sphere Advanced                                              Ground Targets
+TYPE: Capital Missile
+RANGE: 20/30/40/50 (500m hexes)                          Range Data: sarna.net
+HEAT: 10
+VELOCITY: Hypersonic
+GUIDANCE: Imaging Infrared (IIR)
+WARHEAD: Pentaglycerine
+DAMAGE: 10 (capital) 100 (standard)
+DETONATOR: Proximity (<25m)
+MASS: Launcher 90 T/Missile 30 T
+COST: Launcher 90,000/Missile 9,000 Each
+ORBITAL BOMBARDMENT: Yes
+MISSILE INTERCEPT: Yes
+SURFACE-TO-ORBIT: Yes
+ANTI-AIRCRAFT: Yes
+NUCLEAR CAPABLE: Yes (50 kiloton)
+
+         (Not available from Orion Aerospace)
+
+
+Watchdog SDS                                          TYPE: System Defense Station (SDS)
+                                                      TECH: IS Advanced
+         Patterned after the Capitol class System     INTRO: 3070 ( projected )
+Defense Station (SDS), the Watchdog was               MASS: 30,000 Tons
+originally designed to protect Orion Aero's           DIAMETER: 175 m
+orbital facilities after the close call with the FCS  SI: 15
+Murmansk in 3067. It's small size and low cost        SK THRUST: 0.1 G
+have proven attractive to the AFFS, however,          FUEL: 1,000 Tons ( 506 BD )
+and they have ordered several.                        TONS/BD: 1.975 (SK)
+                                                      HEAT SINKS: 441
+         The Watchdog's port-side docking collar      DOCKING COLLARS: 2
+is equipped with a K-F boom, allowing transport       ARMOR: Carbonax � 250 T
+via jumpship (with the grav decks shut down).
+Once in the destination system, it can be towed                Fore: 90
+to it's final position by a dropship equipped with             Fore-Sides: 90 / 90
+a tug-tow adapter, though at a maximum                         Aft Sides: 90 / 90
+thrust of 0.5 gees. Then the grav decks can be                 Aft: 85
+spun up.                                              WEAPONS (Ea of 6 Arcs)
+                                                               3 X Laser Cannon 5/5/5/5
+         Two 150 meter diameter grav decks                     3 X EGauss 5/5/5/5
+provide spacious single-occupancy cabins for                   1 X A-5B 10/10/10/10
+the crew of 90 and 40 passengers. The                          3 X Med Pulse Laser 2/0/0/0
+Watchdog carries 36 aerospace fighters and 4          NOSE 1 X Lt. Naval Gauss 15/15/15/15
+small craft. The majority of the weapons are                   RANGE 14/28/40/56 (500m Hexes)
+standard scale that reach to extreme range, but       AMMO
+it does mount a single Light Naval Gauss Rifle                 EGauss 100 T (800)
+in the nose weapon bay.                                        A-5B 200 T (800)
+                                                               LNGauss 100 T (500)
+         At 30,000 tons, the Watchdog can be          GRAV DECKS: 2 (150m Diameter)
+assembled four at a time in one of the 150,000        CREW: 90
+ton shipyards. At a unit cost of 88,000,000           PASSENGERS: 40
+C-Bills, it provides a serious deterrent to any       LIFEBOATS: 20
+vessel that gets within range. The sensor range       BAY DATA
+is 220,000 km.                                                 Bay 1: Ftrs 36 SC 4 (12 Doors)
+                                                               BAY 2: Passengers (40)
+(Range Data for the LNGauss: sarna.net )                       Bay 3: Cargo 10,769 T (2 Doors)
+                                                      COST: 88,000,000 C-Bills
+                                                      DuoTrak FCS
+                                                      TargeTrak II TTS
+
+
+
+
+Mule-IIC/P/T                                         TYPE: Civilian Spheroid
+                                                     USE: Cargo/Passenger/Tanker
+         This version of the venerable Mule class    TECH: IS Advanced
+freighter uses Orion Aero's Carbonax � in the        INTRO: 3056
+structure to save 35% of the mass of a metal         MASS: 11,200 Tons
+structure. The engines are fitted with the more      DIAMETER: 160 m
+efficient heat-expansion fuel-feed system.           SI: 10
+                                                     SAFE THRUST: 3
+         All three versions are basically the same,  MAX THRUST:5
+the only difference being the payload. The IIC       FUEL: 350 Tons (190 B/D)
+is a standard freighter, carrying 7,995 tons of      TONS/BD: 1.84
+cargo. The IIP is a passenger conversion,            ARMOR: All Three Versions
+carrying 350 first-class passengers and 4,089
+tons of cargo. The IIT is a tanker, carrying                  Fore: 16
+5,000 tons of bulk liquid (fuel, fresh water, etc)            Sides: 16 / 16
+and 2,995 tons of other cargo. All three have a               Aft: 14
+crew of 15.                                          WEAPONS: Ea of 6 arcs
+                                                              1 X Gauss Rifle 2/2/2/0
+         All three versions mount 36 tons of                  2 X Medium Pulse 1/0/0/0
+crystal-steel armor, six Gauss Rifles, and 12        HEAT SINKS: 59
+Medium Pulse Lasers. They all carry 350 tons of      CREW: 15
+fuel, for 190 burn-days at 1 Gee. The crew and       ESCAPE PODS
+passenger cabins are spacious, single                         IIC / IIT: 2
+occupancy. All three versions mount a tug/tow                 IIP: 60
+adapter, but are limited to 0.5 Gee when using       BAY DATA (IIC)
+it.                                                           Bay 1: N/A
+                                                              Bay 2: Cargo 3,997 T (2 Doors)
+         Orion Aerospace has been using these                 Bay 3: Cargo 3,998 T (2 Doors)
+since 3056, and resumed production in late           BAY DATA (IIP)
+3067 to meet the demand for a multi-role                      Bay 1: N/A
+civilian spheroid to help with the relocation of              Bay 2: Passengers (350)
+Civil War POWs under the amnesty program.                     Bay 3: Cargo 4,089T (4 Doors)
+The low cost and payload capacity are proving        BAY DATA (IIT)
+very popular.                                                 Bay 1: N/A
+                                                              Bay 2: Bulk Liquid 5,000 T
+                                                              Bay 3: Cargo 2,995 T (4 Doors)
+                                                     COST
+                                                              ( IIC/IIT) 67,000,000 C Bills
+                                                              (IIP) 86,000,000
+                                                     AVAILABLE: 3068
+
+
+Image: Internet Artist: Unknown
+
+
+ExecJet                                            TYPE: Civilian Aerodyne
+                                                   TECH: IS Advanced
+         I must admit, I designed the ExecJet for  USE: Corporate/Personal
+myself and my family to travel on. At 1,900        INTRO: 3069
+tons, it is a small ship. Of course, the version   MASS: 1,900 Tons
+built for me is `tricked out' and armed. But the   SI: 10
+base model isn't too shabby, either. With a        SAFE THRUST: 6
+move of 6/9, the ExecJet is both fast and          MAX THRUST: 9
+maneuverable.                                      FUEL: 200 Tons ( 108 B/D )
+                                                   TONS/BD: 1.84
+         With luxurious accommodations for the     SPECIFICATIONS: >BASE MODEL<
+crew and ten passengers, there are even two
+stewards to attend to the passengers.                       HEAT SINKS: 37
+Equipped with VTOL, the ExecJet can even                    ARMOR: Crystal Steel (76 AP)
+land on the rooftop of a reinforced building.
+                                                                     Fore: 20
+         The ExecJet carries enough fuel for 108                     Sides: 20/20
+burn-days at one gee. It is equipped with the                        Aft: 16
+more efficient heat-expansion fuel system.                  WEAPONS: None
+The base model has 537 tons of cargo                        CREW: 8
+capacity, but adding options (from a long list)             PASSENGERS: 10
+will reduce this (and increase the cost).                   ESCAPE PODS: 3
+                                                            BAY DATA
+         I personally flew the prototype over                        Bay 1: N/A
+Avalon City several times in March 3069,                             Bay 2: Passengers (10 1st Class)
+which drew some inquiries from corporations                          Bay 3: Cargo 537 T (1 Door)
+and noble houses. There are already several                 COST: 31,000,000
+customized orders on the books. The ExecJet
+is built on the same assembly line as the
+Valkyrie (there are three of them now).
+
+
+Image: Internet Artist: Unknown Prototype ExecJet in flight over Avalon City March 3069

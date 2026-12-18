@@ -1,0 +1,364 @@
+SOURCE: https://drive.google.com/file/d/12M-PtV0G1LyHSzHDQ1n9Onwc2FqfSSZO/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/zhukov_au/zhukov_au_rom_sldf_skyguard_system_defence_vessel_block_i_20261218.blk
+TITLE: Skyguard System Defence Vessel (Block I).blk - The Zhukov AU
+
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Warship
+</UnitType>
+
+<Name>
+Skyguard System Defence Vessel
+</Name>
+
+<Model>
+(Block I)
+</Model>
+
+<year>
+2380
+</year>
+
+<originalBuildYear>
+2380
+</originalBuildYear>
+
+<type>
+IS Level 3
+</type>
+
+<motion_type>
+Aerodyne
+</motion_type>
+
+<transporters>
+smallcraftbay:6.0:3:1
+cargobay:11500.0:2:2
+1stclassquarters:200.0:0
+crewquarters:812.0:0
+steeragequarters:250.0:0
+</transporters>
+
+<SafeThrust>
+3
+</SafeThrust>
+
+<heatsinks>
+1268
+</heatsinks>
+
+<sink_type>
+0
+</sink_type>
+
+<fuel>
+15000
+</fuel>
+
+<engine_type>
+1
+</engine_type>
+
+<armor_type>
+41
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+21
+21
+21
+21
+21
+21
+</armor>
+
+<Nose Equipment>
+(B) Naval Autocannon (NAC/20)
+Ammo NAC/20:100
+(B) Naval Laser 35
+Naval Laser 35
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:240
+(B) SRM 6
+SRM 6
+SRM 6
+SRM 6
+SRM 6
+SRM 6
+IS Ammo SRM-6:240
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:600
+</Nose Equipment>
+
+<Left Front Side Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:10
+(B) Naval Laser 35
+Naval Laser 35
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:240
+(B) SRM 6
+SRM 6
+SRM 6
+SRM 6
+SRM 6
+SRM 6
+IS Ammo SRM-6:240
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:600
+</Left Front Side Equipment>
+
+<Right Front Side Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:10
+(B) Naval Laser 35
+Naval Laser 35
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:240
+(B) SRM 6
+SRM 6
+SRM 6
+SRM 6
+SRM 6
+SRM 6
+IS Ammo SRM-6:240
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:600
+</Right Front Side Equipment>
+
+<Aft Equipment>
+(B) Naval Autocannon (NAC/20)
+Ammo NAC/20:100
+(B) Naval Laser 35
+Naval Laser 35
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:240
+(B) SRM 6
+SRM 6
+SRM 6
+SRM 6
+SRM 6
+SRM 6
+IS Ammo SRM-6:240
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:600
+</Aft Equipment>
+
+<Aft Left Side Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:10
+(B) Naval Laser 35
+Naval Laser 35
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:240
+(B) SRM 6
+SRM 6
+SRM 6
+SRM 6
+SRM 6
+SRM 6
+IS Ammo SRM-6:240
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:600
+</Aft Left Side Equipment>
+
+<Aft Right Side Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:10
+(B) Naval Laser 35
+Naval Laser 35
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:240
+(B) SRM 6
+SRM 6
+SRM 6
+SRM 6
+SRM 6
+SRM 6
+IS Ammo SRM-6:240
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:600
+</Aft Right Side Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<Left Broadsides Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:10
+(B) Naval Laser 35
+Naval Laser 35
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:240
+(B) SRM 6
+SRM 6
+SRM 6
+SRM 6
+SRM 6
+SRM 6
+IS Ammo SRM-6:240
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:600
+</Left Broadsides Equipment>
+
+<Right Broadsides Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:10
+(B) Naval Laser 35
+Naval Laser 35
+(B) Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+Autocannon/5
+IS Ammo AC/5:240
+(B) SRM 6
+SRM 6
+SRM 6
+SRM 6
+SRM 6
+SRM 6
+IS Ammo SRM-6:240
+(B) Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+Machine Gun
+IS Ammo MG - Full:600
+</Right Broadsides Equipment>
+
+<structural_integrity>
+50
+</structural_integrity>
+
+<tonnage>
+120000.0
+</tonnage>
+
+<kf_core>
+1
+</kf_core>
+
+<sail>
+1
+</sail>
+
+<grav_decks>
+50
+</grav_decks>
+
+<crew>
+146
+</crew>
+
+<officers>
+20
+</officers>
+
+<gunners>
+47
+</gunners>
+
+<passengers>
+0
+</passengers>
+
+<marines>
+50
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<life_boat>
+10
+</life_boat>
+
+<escape_pod>
+10
+</escape_pod>
+
+

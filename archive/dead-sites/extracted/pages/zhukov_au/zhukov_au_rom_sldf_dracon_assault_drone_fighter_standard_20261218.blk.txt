@@ -1,0 +1,119 @@
+SOURCE: https://drive.google.com/file/d/1PY0KGBGp7yGqYC3C6cM7_ZqDcKVUDl9E/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/zhukov_au/zhukov_au_rom_sldf_dracon_assault_drone_fighter_standard_20261218.blk
+TITLE: Dracon Assault Drone Fighter (Standard).blk - The Zhukov AU
+
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Aero
+</UnitType>
+
+<Name>
+Dracon Assault Drone Fighter
+</Name>
+
+<Model>
+(Standard)
+</Model>
+
+<year>
+2760
+</year>
+
+<originalBuildYear>
+2760
+</originalBuildYear>
+
+<type>
+IS Level 4
+</type>
+
+<motion_type>
+Aerodyne
+</motion_type>
+
+<transporters>
+</transporters>
+
+<SafeThrust>
+5
+</SafeThrust>
+
+<cockpit_type>
+0
+</cockpit_type>
+
+<heatsinks>
+21
+</heatsinks>
+
+<sink_type>
+1
+</sink_type>
+
+<fuel>
+800
+</fuel>
+
+<engine_type>
+0
+</engine_type>
+
+<armor_type>
+19
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<armor>
+100
+72
+72
+60
+</armor>
+
+<Nose Equipment>
+ISLargePulseLaser
+ISLargePulseLaser
+Medium Laser
+Medium Laser
+</Nose Equipment>
+
+<Left Wing Equipment>
+ISERPPC
+Medium Laser
+</Left Wing Equipment>
+
+<Right Wing Equipment>
+ISERPPC
+Medium Laser
+</Right Wing Equipment>
+
+<Aft Equipment>
+Medium Laser
+Medium Laser
+</Aft Equipment>
+
+<Wings Equipment>
+</Wings Equipment>
+
+<Fuselage Equipment>
+ImprovedShieldedAeroSRCS
+</Fuselage Equipment>
+
+<tonnage>
+100.0
+</tonnage>
+
+

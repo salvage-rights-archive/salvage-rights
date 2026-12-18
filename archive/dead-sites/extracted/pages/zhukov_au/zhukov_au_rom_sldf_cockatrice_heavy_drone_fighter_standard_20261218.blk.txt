@@ -1,0 +1,115 @@
+SOURCE: https://drive.google.com/file/d/1gL4F7TX3ED4xXk_7KOUbJasAdBtZjjkk/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/zhukov_au/zhukov_au_rom_sldf_cockatrice_heavy_drone_fighter_standard_20261218.blk
+TITLE: Cockatrice Heavy Drone Fighter (Standard).blk - The Zhukov AU
+
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Aero
+</UnitType>
+
+<Name>
+Cockatrice Heavy Drone Fighter
+</Name>
+
+<Model>
+(Standard)
+</Model>
+
+<year>
+2760
+</year>
+
+<originalBuildYear>
+2760
+</originalBuildYear>
+
+<type>
+IS Level 4
+</type>
+
+<motion_type>
+Aerodyne
+</motion_type>
+
+<transporters>
+</transporters>
+
+<SafeThrust>
+6
+</SafeThrust>
+
+<cockpit_type>
+0
+</cockpit_type>
+
+<heatsinks>
+12
+</heatsinks>
+
+<sink_type>
+1
+</sink_type>
+
+<fuel>
+640
+</fuel>
+
+<engine_type>
+0
+</engine_type>
+
+<armor_type>
+19
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<armor>
+70
+56
+56
+50
+</armor>
+
+<Nose Equipment>
+ISERLargeLaser
+ISERLargeLaser
+</Nose Equipment>
+
+<Left Wing Equipment>
+ISLargePulseLaser
+</Left Wing Equipment>
+
+<Right Wing Equipment>
+ISLargePulseLaser
+</Right Wing Equipment>
+
+<Aft Equipment>
+Medium Laser
+Medium Laser
+</Aft Equipment>
+
+<Wings Equipment>
+</Wings Equipment>
+
+<Fuselage Equipment>
+ShieldedAeroSRCS
+</Fuselage Equipment>
+
+<tonnage>
+75.0
+</tonnage>
+
+

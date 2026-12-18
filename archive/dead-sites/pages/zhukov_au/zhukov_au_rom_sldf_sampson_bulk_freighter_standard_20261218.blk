@@ -1,0 +1,186 @@
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Dropship
+</UnitType>
+
+<Name>
+Sampson Bulk Freighter
+</Name>
+
+<Model>
+(Standard)
+</Model>
+
+<year>
+2600
+</year>
+
+<originalBuildYear>
+2600
+</originalBuildYear>
+
+<type>
+IS Level 2
+</type>
+
+<motion_type>
+Spheroid
+</motion_type>
+
+<transporters>
+1stclassquarters:50.0:0
+crewquarters:133.0:0
+cargobay:17000.0:2:3
+cargobay:17000.0:2:4
+cargobay:17000.0:2:5
+smallcraftbay:10.0:2:6
+2ndclassquarters:308.0:0
+</transporters>
+
+<SafeThrust>
+2
+</SafeThrust>
+
+<heatsinks>
+248
+</heatsinks>
+
+<sink_type>
+0
+</sink_type>
+
+<fuel>
+10000
+</fuel>
+
+<engine_type>
+1
+</engine_type>
+
+<armor_type>
+41
+</armor_type>
+
+<armor_tech>
+1
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+217
+212
+212
+209
+</armor>
+
+<Nose Equipment>
+(B) Large Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+</Nose Equipment>
+
+<Left Side Equipment>
+(B) Large Laser
+Medium Laser
+Medium Laser
+(R) (B) Large Laser
+(R) Medium Laser
+(R) Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+(R) (B) Small Laser
+(R) Small Laser
+(R) Small Laser
+</Left Side Equipment>
+
+<Right Side Equipment>
+(B) Large Laser
+Medium Laser
+Medium Laser
+(R) (B) Large Laser
+(R) Medium Laser
+(R) Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+(R) (B) Small Laser
+(R) Small Laser
+(R) Small Laser
+</Right Side Equipment>
+
+<Aft Equipment>
+(B) Large Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+</Aft Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<structural_integrity>
+40
+</structural_integrity>
+
+<tonnage>
+70000.0
+</tonnage>
+
+<designtype>
+1
+</designtype>
+
+<crew>
+74
+</crew>
+
+<officers>
+5
+</officers>
+
+<gunners>
+6
+</gunners>
+
+<passengers>
+44
+</passengers>
+
+<marines>
+0
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<otherpassenger>
+0
+</otherpassenger>
+
+<life_boat>
+4
+</life_boat>
+
+<escape_pod>
+10
+</escape_pod>
+

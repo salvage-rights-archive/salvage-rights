@@ -1,0 +1,31 @@
+SOURCE: https://drive.google.com/file/d/10eMLBUBml80JY3EWUzmYOZwWJBy0fe9e/view?usp=sharing
+LIVE FETCH: 20261218 UTC
+FILE: pages/battletechfanon/battletechfanon_fan_tro_3145_lyrcom_supplemental_20261218.zip
+TITLE: FAN_TRO_3145_LyrCom_Supplemental.zip - Technical Readout: 3150 Lyran Commonwealth Supplemental Revised (BattleTech Fanon Wiki)
+
+ZIP archive with 22 entries:
+  MegaMek_FAN_TRO_3145_LyrCom_Supplemental/ (0 bytes)
+  MegaMek_FAN_TRO_3145_LyrCom_Supplemental/Cuchulainn (Upgrade).BLK (768 bytes)
+  MegaMek_FAN_TRO_3145_LyrCom_Supplemental/Cuchulainn_Upgrade.gif (559 bytes)
+  MegaMek_FAN_TRO_3145_LyrCom_Supplemental/Gauntlet GTL-1OE.mtf (1815 bytes)
+  MegaMek_FAN_TRO_3145_LyrCom_Supplemental/Gauntlet GTL-1OF.mtf (1737 bytes)
+  MegaMek_FAN_TRO_3145_LyrCom_Supplemental/Hauptmann HA1-OF.mtf (1912 bytes)
+  MegaMek_FAN_TRO_3145_LyrCom_Supplemental/Hauptmann_F.gif (1688 bytes)
+  MegaMek_FAN_TRO_3145_LyrCom_Supplemental/How to incorporate the image files.txt (268 bytes)
+  MegaMek_FAN_TRO_3145_LyrCom_Supplemental/Managarm 2.mtf (1795 bytes)
+  MegaMek_FAN_TRO_3145_LyrCom_Supplemental/Managarm.gif (1302 bytes)
+  MegaMek_FAN_TRO_3145_LyrCom_Supplemental/Managarm.mtf (1772 bytes)
+  MegaMek_FAN_TRO_3145_LyrCom_Supplemental/Nibelung NIB-2S.mtf (1703 bytes)
+  MegaMek_FAN_TRO_3145_LyrCom_Supplemental/Nibelung NIB-3S.mtf (1571 bytes)
+  MegaMek_FAN_TRO_3145_LyrCom_Supplemental/Nibelung_NIB2S.gif (1751 bytes)
+  MegaMek_FAN_TRO_3145_LyrCom_Supplemental/Nibelung_NIB3S.gif (1613 bytes)
+  MegaMek_FAN_TRO_3145_LyrCom_Supplemental/Terror TRR-10S.mtf (1853 bytes)
+  MegaMek_FAN_TRO_3145_LyrCom_Supplemental/Terror TRR-11S.mtf (1970 bytes)
+  MegaMek_FAN_TRO_3145_LyrCom_Supplemental/Terror.gif (587 bytes)
+  MegaMek_FAN_TRO_3145_LyrCom_Supplemental/Yggdrasil YGG-4H.mtf (1959 bytes)
+  MegaMek_FAN_TRO_3145_LyrCom_Supplemental/Yggdrasil YGG-4S.mtf (1955 bytes)
+  MegaMek_FAN_TRO_3145_LyrCom_Supplemental/Yggdrasil.gif (1426 bytes)
+  Fan_TRO_3145_Steiner_Supplemental_v1.pdf (16279006 bytes)
+
+--- Preview: MegaMek_FAN_TRO_3145_LyrCom_Supplemental/How to incorporate the image files.txt ---
+Add the images to data/images/units/mechs (or vehicles as appropriate) and then edit the localclient_mechset.txt file in the data/images/units folder. The text file should have examples of what to add to get the chassis / exact models to recognize the new unit images.

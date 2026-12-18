@@ -1,0 +1,372 @@
+SOURCE: https://drive.google.com/file/d/1MQrUqkugECCUY2jsTRbqDhF0A0Tx9VmU/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/zhukov_au/zhukov_au_rom_houses_amazon_heavy_cruiser_standard_20261218.blk
+TITLE: Amazon Heavy Cruiser (Standard).blk - The Zhukov AU
+
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Warship
+</UnitType>
+
+<Name>
+Amazon Heavy Cruiser
+</Name>
+
+<Model>
+(Standard)
+</Model>
+
+<year>
+2570
+</year>
+
+<originalBuildYear>
+2570
+</originalBuildYear>
+
+<type>
+IS Level 3
+</type>
+
+<motion_type>
+Aerodyne
+</motion_type>
+
+<transporters>
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+asfbay:16.0:8:5
+smallcraftbay:12.0:6:6
+1stclassquarters:4410.0:0
+cargobay:92070.0:2:8
+</transporters>
+
+<SafeThrust>
+3
+</SafeThrust>
+
+<heatsinks>
+3224
+</heatsinks>
+
+<sink_type>
+0
+</sink_type>
+
+<fuel>
+10000
+</fuel>
+
+<engine_type>
+1
+</engine_type>
+
+<armor_type>
+11
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+152
+152
+152
+152
+152
+152
+</armor>
+
+<Nose Equipment>
+(B) Naval Autocannon (NAC/30)
+Naval Autocannon (NAC/30)
+Ammo NAC/30:100
+(B) Naval Autocannon (NAC/30)
+Naval Autocannon (NAC/30)
+Ammo NAC/30:100
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:10
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:120
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:120
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Nose Equipment>
+
+<Left Front Side Equipment>
+(B) Naval Autocannon (NAC/30)
+Naval Autocannon (NAC/30)
+Ammo NAC/30:100
+(B) Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Ammo Killer Whale:30
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:120
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:120
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Left Front Side Equipment>
+
+<Right Front Side Equipment>
+(B) Naval Autocannon (NAC/30)
+Naval Autocannon (NAC/30)
+Ammo NAC/30:100
+(B) Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Ammo Killer Whale:30
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:120
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:120
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Right Front Side Equipment>
+
+<Aft Equipment>
+(B) Naval Autocannon (NAC/30)
+Naval Autocannon (NAC/30)
+Ammo NAC/30:100
+(B) Naval Autocannon (NAC/30)
+Naval Autocannon (NAC/30)
+Ammo NAC/30:100
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:10
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:120
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:120
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Equipment>
+
+<Aft Left Side Equipment>
+(B) Naval Autocannon (NAC/30)
+Naval Autocannon (NAC/30)
+Ammo NAC/30:100
+(B) Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Ammo Killer Whale:30
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:120
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:120
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Left Side Equipment>
+
+<Aft Right Side Equipment>
+(B) Naval Autocannon (NAC/30)
+Naval Autocannon (NAC/30)
+Ammo NAC/30:100
+(B) Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Ammo Killer Whale:30
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:120
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:120
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Right Side Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<Left Broadsides Equipment>
+(B) Naval Autocannon (NAC/30)
+Naval Autocannon (NAC/30)
+Ammo NAC/30:100
+(B) Naval Autocannon (NAC/30)
+Naval Autocannon (NAC/30)
+Ammo NAC/30:100
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:10
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:120
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:120
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Left Broadsides Equipment>
+
+<Right Broadsides Equipment>
+(B) Naval Autocannon (NAC/30)
+Naval Autocannon (NAC/30)
+Ammo NAC/30:100
+(B) Naval Autocannon (NAC/30)
+Naval Autocannon (NAC/30)
+Ammo NAC/30:100
+(B) Capital Missile Launcher (Barracuda)
+Ammo Barracuda:10
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:120
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:120
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Right Broadsides Equipment>
+
+<structural_integrity>
+75
+</structural_integrity>
+
+<tonnage>
+720000.0
+</tonnage>
+
+<kf_core>
+1
+</kf_core>
+
+<sail>
+1
+</sail>
+
+<grav_decks>
+150
+150
+</grav_decks>
+
+<crew>
+341
+</crew>
+
+<officers>
+42
+</officers>
+
+<gunners>
+60
+</gunners>
+
+<passengers>
+50
+</passengers>
+
+<marines>
+100
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<life_boat>
+18
+</life_boat>
+
+<escape_pod>
+18
+</escape_pod>
+
+

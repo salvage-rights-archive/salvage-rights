@@ -1,0 +1,353 @@
+SOURCE: https://drive.google.com/file/d/10w6kNsx92ExHqjj1hfjQ6Lpy4W5Sz65H/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/zhukov_au/zhukov_au_rom_sldf_sparrow_corvette_variant_2_20261218.blk
+TITLE: Sparrow Corvette (Variant 2).blk - The Zhukov AU
+
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Warship
+</UnitType>
+
+<Name>
+Sparrow Corvette
+</Name>
+
+<Model>
+(Variant 2)
+</Model>
+
+<year>
+2750
+</year>
+
+<originalBuildYear>
+2750
+</originalBuildYear>
+
+<type>
+IS Level 3
+</type>
+
+<motion_type>
+None
+</motion_type>
+
+<transporters>
+asfbay:4.0:2:1
+smallcraftbay:1.0:1:2
+1stclassquarters:230.0:0
+steeragequarters:125.0:0
+crewquarters:945.0:0
+cargobay:9630.0:1:3
+</transporters>
+
+<SafeThrust>
+4
+</SafeThrust>
+
+<heatsinks>
+2103
+</heatsinks>
+
+<sink_type>
+0
+</sink_type>
+
+<fuel>
+15000
+</fuel>
+
+<armor_type>
+13
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+22
+20
+20
+22
+20
+20
+</armor>
+
+<Nose Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Capital Missile Launcher (Barracuda)
+Capital Missile Launcher (Barracuda)
+Ammo Barracuda:30
+(B) Naval Laser 45
+Naval Laser 45
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:150
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:96
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Nose Equipment>
+
+<Left Front Side Equipment>
+(B) Naval Autocannon (NAC/20)
+Ammo NAC/20:100
+(B) Naval Laser 45
+Naval Laser 45
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:200
+(B) LRM 15
+LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:120
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Left Front Side Equipment>
+
+<Right Front Side Equipment>
+(B) Naval Autocannon (NAC/20)
+Ammo NAC/20:100
+(B) Naval Laser 45
+Naval Laser 45
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:200
+(B) LRM 15
+LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:120
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Right Front Side Equipment>
+
+<Aft Equipment>
+(B) Capital Missile Launcher (Barracuda)
+Capital Missile Launcher (Barracuda)
+Capital Missile Launcher (Barracuda)
+Ammo Barracuda:30
+(B) Naval Laser 45
+Naval Laser 45
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:150
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:96
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Equipment>
+
+<Aft Left Side Equipment>
+(B) Naval Autocannon (NAC/20)
+Ammo NAC/20:100
+(B) Naval Laser 45
+Naval Laser 45
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:200
+(B) LRM 15
+LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:120
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Left Side Equipment>
+
+<Aft Right Side Equipment>
+(B) Naval Autocannon (NAC/20)
+Ammo NAC/20:100
+(B) Naval Laser 45
+Naval Laser 45
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:200
+(B) LRM 15
+LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:120
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Right Side Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<Left Broadsides Equipment>
+(B) Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Ammo Killer Whale:30
+(B) Naval Laser 45
+Naval Laser 45
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:150
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:96
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Left Broadsides Equipment>
+
+<Right Broadsides Equipment>
+(B) Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Ammo Killer Whale:30
+(B) Naval Laser 45
+Naval Laser 45
+(B) Autocannon/10
+Autocannon/10
+Autocannon/10
+IS Ammo AC/10:150
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:96
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Right Broadsides Equipment>
+
+<structural_integrity>
+35
+</structural_integrity>
+
+<tonnage>
+180000.0
+</tonnage>
+
+<kf_core>
+1
+</kf_core>
+
+<sail>
+1
+</sail>
+
+<grav_decks>
+50
+</grav_decks>
+
+<crew>
+148
+</crew>
+
+<officers>
+23
+</officers>
+
+<gunners>
+54
+</gunners>
+
+<passengers>
+0
+</passengers>
+
+<marines>
+25
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<life_boat>
+5
+</life_boat>
+
+<escape_pod>
+5
+</escape_pod>
+
+

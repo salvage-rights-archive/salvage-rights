@@ -1,0 +1,152 @@
+Version:1.0
+Badb
+
+
+Config:Biped
+techbase:Inner Sphere
+era:3145
+rules level:4
+
+mass:45
+engine:270 XL Engine(IS)
+structure:IS Standard
+myomer:Standard
+
+heat sinks:14 Double
+walk mp:6
+jump mp:0
+
+armor:Standard(Inner Sphere)
+LA armor:12
+RA armor:12
+LT armor:16
+RT armor:16
+CT armor:19
+HD armor:9
+LL armor:19
+RL armor:19
+RTL armor:4
+RTR armor:4
+RTC armor:6
+
+Weapons:6
+Machine Gun, Left Arm
+Machine Gun, Left Arm
+Machine Gun, Left Arm
+Machine Gun, Left Arm
+SRM 6, Right Torso
+ER Large Laser, Right Arm
+
+Left Arm:
+Shoulder
+Upper Arm Actuator
+Lower Arm Actuator
+Machine Gun
+Mek Null Signature System
+Chameleon Light Polarization Shield
+Machine Gun
+Machine Gun
+Machine Gun
+ISDoubleHeatSink
+ISDoubleHeatSink
+ISDoubleHeatSink
+
+Right Arm:
+Shoulder
+Upper Arm Actuator
+Lower Arm Actuator
+Mek Null Signature System
+Chameleon Light Polarization Shield
+ISERLargeLaser
+ISERLargeLaser
+ISDoubleHeatSink
+ISDoubleHeatSink
+ISDoubleHeatSink
+-Empty-
+-Empty-
+
+Left Torso:
+Fusion Engine
+Fusion Engine
+Fusion Engine
+Mek Null Signature System
+Chameleon Light Polarization Shield
+IS Ammo MG - Full
+ISDoubleHeatSink
+ISDoubleHeatSink
+ISDoubleHeatSink
+BeagleActiveProbe
+BeagleActiveProbe
+-Empty-
+
+Right Torso:
+Fusion Engine
+Fusion Engine
+Fusion Engine
+Mek Null Signature System
+Chameleon Light Polarization Shield
+ISDoubleHeatSink
+ISDoubleHeatSink
+ISDoubleHeatSink
+SRM 6
+SRM 6
+IS Ammo SRM-6
+IS Ammo SRM-6
+
+Center Torso:
+Fusion Engine
+Fusion Engine
+Fusion Engine
+Gyro
+Gyro
+Gyro
+Gyro
+Fusion Engine
+Fusion Engine
+Fusion Engine
+Mek Null Signature System
+-Empty-
+
+Head:
+Life Support
+Sensors
+Cockpit
+-Empty-
+Sensors
+Life Support
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Left Leg:
+Hip
+Upper Leg Actuator
+Lower Leg Actuator
+Foot Actuator
+Mek Null Signature System
+Chameleon Light Polarization Shield
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Right Leg:
+Hip
+Upper Leg Actuator
+Lower Leg Actuator
+Foot Actuator
+Mek Null Signature System
+Chameleon Light Polarization Shield
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+

@@ -1,0 +1,162 @@
+Version:1.0
+Mordred
+MO-D6b
+
+Config:Biped
+techbase:Inner Sphere
+era:2750
+rules level:3
+
+mass:55
+engine:220 XL Engine(IS)
+structure:IS Standard
+myomer:Standard
+
+heat sinks:10 IS Double
+walk mp:4
+jump mp:4
+
+armor:Standard(Inner Sphere)
+LA armor:17
+RA armor:17
+LT armor:19
+RT armor:19
+CT armor:27
+HD armor:9
+LL armor:24
+RL armor:24
+RTL armor:6
+RTR armor:6
+RTC armor:8
+
+Weapons:3
+Gauss Rifle, Left Arm
+ER PPC, Right Arm
+Medium Laser, Right Arm
+
+Left Arm:
+Shoulder
+Upper Arm Actuator
+ISGaussRifle
+ISGaussRifle
+ISGaussRifle
+ISGaussRifle
+ISGaussRifle
+ISGaussRifle
+ISGaussRifle
+IS Gauss Ammo
+IS Gauss Ammo
+-Empty-
+
+Right Arm:
+Shoulder
+Upper Arm Actuator
+Lower Arm Actuator
+Hand Actuator
+ISERPPC
+ISERPPC
+ISERPPC
+Medium Laser
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Left Torso:
+Fusion Engine
+Fusion Engine
+Fusion Engine
+Jump Jet
+Jump Jet
+ISDoubleHeatSink
+ISDoubleHeatSink
+ISDoubleHeatSink
+ISCASE
+-Empty-
+-Empty-
+-Empty-
+
+Right Torso:
+Fusion Engine
+Fusion Engine
+Fusion Engine
+Jump Jet
+Jump Jet
+ISDoubleHeatSink
+ISDoubleHeatSink
+ISDoubleHeatSink
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Center Torso:
+Fusion Engine
+Fusion Engine
+Fusion Engine
+Gyro
+Gyro
+Gyro
+Gyro
+Fusion Engine
+Fusion Engine
+Fusion Engine
+-Empty-
+-Empty-
+
+Head:
+Life Support
+Sensors
+Cockpit
+-Empty-
+Sensors
+Life Support
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Left Leg:
+Hip
+Upper Leg Actuator
+Lower Leg Actuator
+Foot Actuator
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Right Leg:
+Hip
+Upper Leg Actuator
+Lower Leg Actuator
+Foot Actuator
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+overview: The Griffin has flitted through multiple roles throughout its long and illustious existence. Originally developed to fill a middle ground between lumbing assaults and fragile light 'Mechs, the Griffin at its inception was popular, effective, and dangerous. The steady march of time and technology would eventually make the Griffin's performance less exceptional, generally pushing it into mobile fire-support roles. In this, though, it still offers sterling service, and it remains one of the most-produced medium BattleMechs in the Inner Sphere.
+capabilities: The powerful PPC of most Griffins give it a reliable punch. Secondary missile launchers, often generously fed with ammunition, give it steady follow up damage. When combined with its mobile nature and average armor, the Griffin is hard to pin down and dangerous to take likely. If the Griffin has a flaw, it is that its cooling system is inadequate for its firepower, forcing many pilots to choose between staying mobile and badly overheating.
+deployment: The Griffin, with its many manufacturing plants, can be found in all corners of human space. As its standard role keeps it out of most of the worst fighting, attrition is lower than with some designs. Even the many recent conflicts—be it the Clan Invasion, FedCom Civil War, or Jihad—have done little to reduce Griffin numbers.
+systemmanufacturer:CHASSIS:Earthwerks
+systemmode:CHASSIS:GRF
+systemmanufacturer:ENGINE:CoreTek
+systemmode:ENGINE:275
+systemmanufacturer:ARMOR:Starshield
+systemmode:ARMOR:A
+systemmanufacturer:COMMUNICATIONS:Neil
+systemmode:COMMUNICATIONS:6000
+systemmanufacturer:TARGETING:Octagon Tartrac
+systemmode:TARGETING:System C
+

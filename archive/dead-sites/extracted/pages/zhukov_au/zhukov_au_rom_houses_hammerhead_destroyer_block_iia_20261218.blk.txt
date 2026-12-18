@@ -1,0 +1,351 @@
+SOURCE: https://drive.google.com/file/d/1atJdCf1uW_YNOL3k98HKELGcaSyV2kl6/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/zhukov_au/zhukov_au_rom_houses_hammerhead_destroyer_block_iia_20261218.blk
+TITLE: Hammerhead Destroyer (Block IIA).blk - The Zhukov AU
+
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Warship
+</UnitType>
+
+<Name>
+Hammerhead Destroyer
+</Name>
+
+<Model>
+(Block IIA)
+</Model>
+
+<year>
+2752
+</year>
+
+<originalBuildYear>
+2752
+</originalBuildYear>
+
+<type>
+IS Level 3
+</type>
+
+<motion_type>
+Aerodyne
+</motion_type>
+
+<transporters>
+asfbay:12.0:6:1
+smallcraftbay:4.0:2:2
+1stclassquarters:400.0:0
+2ndclassquarters:350.0:0
+dockingcollar
+dockingcollar
+crewquarters:1624.0:0
+steeragequarters:250.0:0
+cargobay:107280.0:2:3
+</transporters>
+
+<SafeThrust>
+3
+</SafeThrust>
+
+<heatsinks>
+3753
+</heatsinks>
+
+<sink_type>
+0
+</sink_type>
+
+<fuel>
+25000
+</fuel>
+
+<engine_type>
+1
+</engine_type>
+
+<armor_type>
+13
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+70
+70
+70
+70
+70
+70
+</armor>
+
+<Nose Equipment>
+(B) Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/20)
+Ammo NAC/20:300
+(B) Capital Missile Launcher (White Shark)
+Capital Missile Launcher (White Shark)
+Ammo White Shark:20
+(B) Naval Laser 45
+Naval Laser 45
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:96
+(B) PPC
+PPC
+PPC
+PPC
+PPC
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Nose Equipment>
+
+<Left Front Side Equipment>
+(B) Naval PPC (Medium)
+Naval PPC (Medium)
+(B) Naval Laser 45
+Naval Laser 45
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:96
+(B) PPC
+PPC
+PPC
+PPC
+PPC
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Left Front Side Equipment>
+
+<Right Front Side Equipment>
+(B) Naval PPC (Medium)
+Naval PPC (Medium)
+(B) Naval Laser 45
+Naval Laser 45
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:96
+(B) PPC
+PPC
+PPC
+PPC
+PPC
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Right Front Side Equipment>
+
+<Aft Equipment>
+(B) Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/20)
+Ammo NAC/20:300
+(B) Capital Missile Launcher (White Shark)
+Capital Missile Launcher (White Shark)
+Ammo White Shark:20
+(B) Naval Laser 45
+Naval Laser 45
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:96
+(B) PPC
+PPC
+PPC
+PPC
+PPC
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Aft Equipment>
+
+<Aft Left Side Equipment>
+(B) Naval PPC (Medium)
+Naval PPC (Medium)
+(B) Naval Laser 45
+Naval Laser 45
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:96
+(B) PPC
+PPC
+PPC
+PPC
+PPC
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Aft Left Side Equipment>
+
+<Aft Right Side Equipment>
+(B) Naval PPC (Medium)
+Naval PPC (Medium)
+(B) Naval Laser 45
+Naval Laser 45
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:96
+(B) PPC
+PPC
+PPC
+PPC
+PPC
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Aft Right Side Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<Left Broadsides Equipment>
+(B) Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/20)
+Ammo NAC/20:300
+(B) Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/20)
+Ammo NAC/20:300
+(B) Capital Missile Launcher (White Shark)
+Capital Missile Launcher (White Shark)
+Ammo White Shark:20
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:96
+(B) PPC
+PPC
+PPC
+PPC
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Left Broadsides Equipment>
+
+<Right Broadsides Equipment>
+(B) Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/20)
+Ammo NAC/20:300
+(B) Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/20)
+Ammo NAC/20:300
+(B) Capital Missile Launcher (White Shark)
+Capital Missile Launcher (White Shark)
+Ammo White Shark:20
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:96
+(B) PPC
+PPC
+PPC
+PPC
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Right Broadsides Equipment>
+
+<structural_integrity>
+50
+</structural_integrity>
+
+<tonnage>
+650000.0
+</tonnage>
+
+<kf_core>
+1
+</kf_core>
+
+<sail>
+1
+</sail>
+
+<grav_decks>
+50
+50
+</grav_decks>
+
+<crew>
+276
+</crew>
+
+<officers>
+40
+</officers>
+
+<gunners>
+57
+</gunners>
+
+<passengers>
+50
+</passengers>
+
+<marines>
+50
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<life_boat>
+15
+</life_boat>
+
+<escape_pod>
+15
+</escape_pod>
+
+

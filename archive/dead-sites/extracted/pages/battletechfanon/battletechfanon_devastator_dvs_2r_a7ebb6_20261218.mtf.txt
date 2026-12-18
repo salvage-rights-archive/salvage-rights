@@ -1,0 +1,160 @@
+SOURCE: https://drive.google.com/file/d/1WHAdkti2eFIxqttfTznOe_yKyNZZpNhe/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/battletechfanon/battletechfanon_devastator_dvs_2r_a7ebb6_20261218.mtf
+TITLE: Devastator_DVS-2R - fan TRO (BattleTech Fanon Wiki)
+
+Version:1.0
+Devastator
+DVS-2R
+
+Config:Biped
+techbase:Inner Sphere
+era:3053
+rules level:2
+
+mass:100
+engine:300 XL Engine(IS)
+structure:IS Standard
+myomer:Standard
+
+heat sinks:14 Double
+walk mp:3
+jump mp:0
+
+armor:Standard(Inner Sphere)
+LA armor:33
+RA armor:33
+LT armor:32
+RT armor:32
+CT armor:46
+HD armor:9
+LL armor:42
+RL armor:42
+RTL armor:10
+RTR armor:10
+RTC armor:15
+
+Weapons:8
+AC/20, Left Torso
+Gauss Rifle, Right Arm
+ER Large Laser, Left Torso
+Medium Pulse Laser, Left Torso
+ER Large Laser, Right Torso
+Medium Pulse Laser, Right Torso
+Small Pulse Laser, Center Torso
+Small Pulse Laser, Center Torso
+
+Left Arm:
+Shoulder
+Upper Arm Actuator
+Lower Arm Actuator
+Autocannon/20
+Autocannon/20
+Autocannon/20
+Autocannon/20
+Autocannon/20
+Autocannon/20
+Autocannon/20
+Autocannon/20
+Autocannon/20
+
+Right Arm:
+Shoulder
+Upper Arm Actuator
+Lower Arm Actuator
+ISGaussRifle
+ISGaussRifle
+ISGaussRifle
+ISGaussRifle
+ISGaussRifle
+ISGaussRifle
+ISGaussRifle
+IS Gauss Ammo
+IS Gauss Ammo
+
+Left Torso:
+Fusion Engine
+Fusion Engine
+Fusion Engine
+IS Ammo AC/20
+ISCASE
+IS Ammo AC/20
+Autocannon/20
+ISERLargeLaser
+ISERLargeLaser
+ISMediumPulseLaser
+IS Ammo AC/20
+IS Ammo AC/20
+
+Right Torso:
+Fusion Engine
+Fusion Engine
+Fusion Engine
+ISDoubleHeatSink
+ISDoubleHeatSink
+ISDoubleHeatSink
+ISDoubleHeatSink
+ISDoubleHeatSink
+ISDoubleHeatSink
+ISERLargeLaser
+ISERLargeLaser
+ISMediumPulseLaser
+
+Center Torso:
+Fusion Engine
+Fusion Engine
+Fusion Engine
+Gyro
+Gyro
+Gyro
+Gyro
+Fusion Engine
+Fusion Engine
+Fusion Engine
+ISSmallPulseLaser (R)
+ISSmallPulseLaser (R)
+
+Head:
+Life Support
+Sensors
+Cockpit
+-Empty-
+Sensors
+Life Support
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Left Leg:
+Hip
+Upper Leg Actuator
+Lower Leg Actuator
+Foot Actuator
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Right Leg:
+Hip
+Upper Leg Actuator
+Lower Leg Actuator
+Foot Actuator
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+
+

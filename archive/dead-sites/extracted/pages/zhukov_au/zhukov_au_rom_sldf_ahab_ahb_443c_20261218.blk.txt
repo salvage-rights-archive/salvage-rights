@@ -1,0 +1,132 @@
+SOURCE: https://drive.google.com/file/d/1MIk943lmyDRSyl1MCCSjY89jCGjb71pm/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/zhukov_au/zhukov_au_rom_sldf_ahab_ahb_443c_20261218.blk
+TITLE: Ahab AHB-443c.blk - The Zhukov AU
+
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Aero
+</UnitType>
+
+<Name>
+Ahab
+</Name>
+
+<Model>
+AHB-443c
+</Model>
+
+<year>
+2750
+</year>
+
+<originalBuildYear>
+2750
+</originalBuildYear>
+
+<type>
+IS Level 2
+</type>
+
+<motion_type>
+Aerodyne
+</motion_type>
+
+<transporters>
+</transporters>
+
+<SafeThrust>
+5
+</SafeThrust>
+
+<cockpit_type>
+0
+</cockpit_type>
+
+<heatsinks>
+14
+</heatsinks>
+
+<sink_type>
+1
+</sink_type>
+
+<fuel>
+400
+</fuel>
+
+<engine_type>
+0
+</engine_type>
+
+<armor_type>
+19
+</armor_type>
+
+<armor_tech>
+1
+</armor_tech>
+
+<armor>
+92
+66
+66
+53
+</armor>
+
+<Nose Equipment>
+ISERLargeLaser
+ISERLargeLaser
+</Nose Equipment>
+
+<Left Wing Equipment>
+LRM 20
+ISArtemisIV
+ISStreakSRM2
+ISStreakSRM2
+</Left Wing Equipment>
+
+<Right Wing Equipment>
+LRM 20
+ISArtemisIV
+ISStreakSRM2
+ISStreakSRM2
+</Right Wing Equipment>
+
+<Aft Equipment>
+Medium Laser
+Medium Laser
+</Aft Equipment>
+
+<Wings Equipment>
+</Wings Equipment>
+
+<Fuselage Equipment>
+IS Streak SRM 2 Ammo
+IS Streak SRM 2 Ammo
+IS Ammo LRM-20 Artemis-capable
+IS Ammo LRM-20 Artemis-capable
+IS Ammo LRM-20 Artemis-capable
+IS Ammo LRM-20 Artemis-capable
+IS Ammo LRM-20 Artemis-capable
+IS Ammo LRM-20 Artemis-capable
+</Fuselage Equipment>
+
+<source>
+TRO 3075 - Star League
+</source>
+
+<tonnage>
+90.0
+</tonnage>
+
+

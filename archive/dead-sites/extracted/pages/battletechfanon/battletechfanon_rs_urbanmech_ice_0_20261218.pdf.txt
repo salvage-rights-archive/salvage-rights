@@ -1,0 +1,117 @@
+SOURCE: https://battletechfanon.fandom.com/wiki/File%3ARS_-_UrbanMech_ICE-0.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/battletechfanon/battletechfanon_rs_urbanmech_ice_0_20261218.pdf
+TITLE: RS_-_UrbanMech_ICE-0.pdf - fan TRO (BattleTech Fanon Wiki)
+
+ARMOR DIAGRAM
+
+                                                                                                                         Standard Armor
+
+                                                                                                                                  He ad ( 9 )
+
+                                                                                                                    Le ft Tors o                Right Tors o
+                                                                                                                          ( 10 )               ( 10 )
+
+                                BATTLEMECH RECORD SHEET
+
+'MECH DATA                                                  WARRIOR DATA
+
+Type: UrbanMech ICE-0           Tonnage: 30                 Name:                   Piloting Skill:
+                                Tech Base: Inner Sphere     Gunnery Skill:
+ Movement Points:               Rules Level: Experimental
+ Walking: 2                                                      Hits Taken 1 2 3 4 5 6
+ Running: 3                                                 Consciousness # 3 5 7 10 11 Dead
+ Jumping: 2
+ Engine Type: 60 ICE
+
+Weapons & Equipment Inventory                  (hexes)
+                                          Min Sht Med Lng
+Qty Type                Loc Ht Dmg
+
+1 Jump Booster          RL/LL -- [E]      --------
+
+1 Machine Gun           LA -- 2 [DB,AI] -- 1 2 3                                                     Le ft Arm                    Ce nte r                         Right Arm
+                                                                                                        ( 9 )                     Tors o                               ( 9 )
+1 Heavy Rifle           RA 4 9 [DB,S]     2 6 12 18                                                                                ( 15 )
+
+                                                                                                     Le ft                        Ce nte r                         Rig ht
+                                                                                                     Le g                         Tors o                            Le g
+                                                                                                     ( 12 )                                                        ( 12 )
+                                                                                                                                    ( 4 )
+
+Ammo: (Heavy Rifle) 6, (Machine Gun) 100                                                                  Le ft                                    Rig ht
+                                                                                                     Tors o Re ar                              Tors o Re ar
+
+                                                                                                          ( 3 )                                     ( 3 )
+
+BV: 453                                                                                              INTERNAL STRUCTURE DIAGRAM
+
+                                                                                                                    Standard Structure                             Heat
+                                                                                                                                                                   Scale
+CRITICAL TABLE                                                                                                           He ad
+                                                                                                                                                                   Overflow
+                                            Head                                                     Le ft Tors o ( 7 )                        Right Tors o ( 7 )
+
+       Left Arm                           1. Life Support          Right Arm                                                                                       30*
+                                          2. Sensors
+1-3  1. Shoulder                          3. Cockpit        1-3  1. Shoulder                                                                                       29
+     2. Upper Arm Actuator                4. Roll Again          2. Upper Arm Actuator
+     3. Machine Gun                       5. Sensors             3. Heavy Rifle                                                                                    28*
+     4. Ammo (Machine Gun) 100            6. Life Support        4. Heavy Rifle
+     5. Roll Again                                               5. Heavy Rifle
+     6. Roll Again                                               6. Roll Again                       Le ft                                     Rig ht              27
+                                                                                                     Arm
+         1. Roll Again                      Center Torso            1.  Roll Again                   ( 5 )                                     Arm                 26*
+         2. Roll Again                                              2.  Roll Again
+         3. Roll Again                    1. I.C.E. Engine          3.  Roll Again                         Le ft                               ( 5 )               25*
+                                          2. I.C.E. Engine              Roll Again                         Le g
+4-6 4. Roll Again                         3. I.C.E. Engine  4-6 4.      Roll Again                           ( 7 )                Ce nte r                         24*
+                                          4. Gyro                       Roll Again                                                Tors o
+         5. Roll Again          1-3       5. Gyro                   5.                                                             ( 10 )                          23*
+         6. Roll Again                    6. Gyro                   6.
+                                                                                                                                                                 22*
+       Left Torso                       1. Gyro                    Right Torso                                                                 Right 21
+                                        2. I.C.E. Engine                                                                                        Le g
+     1. Roll Again                      3. I.C.E. Engine         1. Ammo (Heavy Rifle) 6                                                        ( 7 ) 20*
+     2. Roll Again                                               2. Roll Again
+     3. Roll Again              4-6 4. I.C.E. Engine             3. Roll Again                                                                                   19*
+     4. Roll Again                                               4. Roll Again
+     5. Roll Again                      5. Roll Again            5. Roll Again                                                                                     18*
+     6. Roll Again                      6. Roll Again            6. Roll Again
+                                                                                                                                                                   17*
+
+1-3                                                         1-3                                      HEAT DATA                                 Heat Sinks:         16
+
+                                                                                                      Heat                                                         15*
+                                                                                                     Level*                                    1 14*
+                                           Engine Hits                                                               Effects
+         1. Roll Again                       Gyro Hits              1.  Roll Again                     30    Shutdown                                              13*
+         2. Roll Again                                              2.  Roll Again                     28    Ammo Exp, avoid on 8+
+         3. Roll Again                    Sensor Hits               3.  Roll Again                     26    Shutdown, avoid on 10+                                12
+                                          Life Support                  Roll Again                     25    -5 Movement Points
+4-6 4. Roll Again                                           4-6 4.      Roll Again                     24    +4 Modifier to Fire                                   11
+                                                                        Roll Again                     23    Ammo Exp, avoid on 6+
+         5. Roll Again                                              5.                                 22    Shutdown, avoid on 8+                                 10*
+         6. Roll Again                                              6.                                 20    -4 Movement Points
+                                                                                                       19    Ammo Exp, avoid on 4+                                 9
+                                                                                                       18    Shutdown, avoid on 6+
+                                                                                                       17    +3 Modifier to Fire                                   8*
+                                                                                                       15    -3 Movement Points
+                                                                                                       14    Shutdown, avoid on 4+                                 7
+                                                                                                       13    +2 Modifier to Fire
+       Left Leg                                                    Right Leg                           10    -2 Movement Points                                    6
+                                                                                                        8    +1 Modifier to Fire
+     1. Hip                                                      1. Hip                                 5    -1 Movement Points                                    5*
+     2. Upper Leg Actuator                                       2. Upper Leg Actuator
+     3. Lower Leg Actuator                                       3. Lower Leg Actuator                                                                             4
+     4. Foot Actuator                                            4. Foot Actuator
+     5. Jump Booster                                             5. Jump Booster                                                                                   3
+     6. Jump Booster                                             6. Jump Booster
+                                          Damage Transfer                                                                                                          2
+                                               Diagram
+                                                                                                                                                                   1
+
+                                                                                                                                                                   0
+
+� 2024 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.

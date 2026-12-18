@@ -1,0 +1,904 @@
+SOURCE: https://drive.google.com/file/d/1J352NLXvDMaaRD2NcAYXyLn2NBH-tOBX/view?usp=sharing
+LIVE FETCH: 20261218 UTC
+FILE: pages/battletechfanon/battletechfanon_tro3027b_20261218.pdf
+TITLE: TRO3027b.pdf - Technical Readout: 3027 (BattleTech Fanon Wiki)
+
+INTRODUCTION
+_______________________________
+
+         This compendium to the 3025 technical readout covers star league era Battlemechs that have been forced to undergo radical revisions
+in the face of the ravages of lost tech. Many of these `mechs are produced in facilities that have been restored after severe damage or
+destruction during the meat-grinder of the succession wars. Others have been born from designs and schematics long thought useless. Most
+of these designs were believed to be lost, but desperation and innovation in the face of severe adversity has led to a new generation of less
+capable but no less effective designs. In many cases they are slower, less capable of shedding heat and employing shorter range or less
+accurate ballistic, missile and energy weapons. But despite all of these handicaps, each is a welcome addition to the forces of the Successor
+State or mercenary unit that employ them.
+
+Legal Disclaimer
+Battletech, Battlemech, `mech and Aerotech are registered trademarks of Wizkids, Inc. All rights reserved
+All images are used without permission but without intent for profit and should not be
+considered a challenge to the trademarks or copyright of Catalyst Game Labs, Wizkids,
+Inc. or the respective owners.
+Images taken from the following Technical Readouts: 2750, 3055, 3058, 3060, 3067 and
+3075
+
+                                                          2
+
+
+CONTENTS                  Name          Tons  Page
+                          Icarus II
+                          Sentinel      40    22
+                          Kyudo
+Introduction        1     Wyvern        40    23
+                          Chameleon
+                          Crab          45    24
+                          Enfield
+Light Mechs               Starslayer    45    25
+                          Gladiator
+Name          Tons  Page  Hoplite       50    26
+                          Kintaro
+Flea          20    4     Lynx          50    27
+
+Mercury       20    5                   50    28
+
+Thorn         20    6                   50    29
+
+Hornet        20    7                   55    30
+
+Cameroon      25    8                   55    31
+
+Jackrabbit    25    9                   55    32
+
+Sling         25    10                  55    33
+
+Mongoose      25    11
+
+Falcon        30    12    Heavy Mechs
+
+Firefly       30    13    Name          Tons  Page
+
+Hermes        30    14    Champion      60    34
+
+Hussar        30    15    Crossbow      60    35
+
+Falcon Hawk   35    16    Galahad       60    36
+
+Night Hawk    35    17    Lancelot      60    37
+
+Spector       35    18    Merlin        60    38
+
+Firebee       35    19    Cestus        65    39
+
+Talon         35    20    Exterminator  65    40
+
+\Wolfhound    35    21    Bombardier    65    41
+
+Medium Mechs
+
+
+Hebis          65    42       Ymir          90   63
+
+Koschei        65    43       Highlander    90   64
+
+Battleaxe      70    44       Devastator    95   65
+
+Cataphract     70    45       Night Star    95   66
+
+Excalibur      70    46       King Crab     100  67
+
+Guillotine     70    47       Pillager      100  68
+
+Shootist       70    48       Thunder Hawk  100  69
+
+Black Knight   75    49       Titan         100  70
+
+Flashman       75    50       Xanthos       100  71
+
+Dragon Fire    75    51
+
+Hammerhands    75    52
+
+Maelstrom      75    53
+
+War Dog        75    54
+
+Assault Mechs
+
+Name           Tons  Page
+
+Spartan        80    55
+
+Thug           80    56
+
+Striker        80    57
+
+Rising Star    85    58
+
+Crocket        85    59
+
+Longbow        85    60
+
+Shogun         85    61
+
+Emperor        90    62
+
+                           4
+
+
+Type: CM-1RN Cameroon              225                           Mass
+                                    9                             2.5
+Equipment                          14
+Internal Structure:                 0                               0
+Engine:                            10                               3
+                                                                    3
+             Walking MP:                         56  Armor         3.5
+             Running MP:           Internal          Value
+             Jumping MP:           Structure                        1
+Heatsinks:                                              6           1
+Gyro:                                  3                8           1
+Cockpit:                               8                2
+Armor Factor:                                           6
+                                       6                1
+             Head:                                      6
+             Center Torso:             4                7
+             Center Torso (Rear):      6
+             R / L Torso:                            Cr itical:
+             R / L Torso (Rear):   Location:             1
+             R / L Arm:               H                  1
+             R / L Leg:               RT                 1
+                                      RA
+Weapons and Ammo:
+SRM 2
+Ammo (SRM) 50
+Medium Laser
+
+
+Type: SLG-99 Sling                 150                    Mass
+                                    6                      2.5
+Equipment                           9                      5.5
+Internal Structure:                 6
+Engine:                            10                        0
+                                                             2
+             Walking MP:               64     Armor          3
+             Running MP:                      Value          4
+             Jumping MP:           Internal
+Heatsinks:                         Structure     9           1
+                                                10           1
+Gyro:                                  3         3           2
+Cockpit:                               8         8           1
+Armor Factor:                                    2           1.5
+                                       6         5           1.5
+             Head:                               6
+             Center Torso:             4
+             Center Torso (Rear):      6      Cr itical:
+             R / L Torso:                        1
+             R / L Torso (Rear):   Location:     1
+             R / L Arm:               RA         1
+             R / L Leg:               LA         1
+                                      CT         3
+Weapons and Ammo:                     RT         3
+Medium Laser                          RT
+Medium Laser                          LT
+LRM 5
+Ammo (LRM) 24
+Jump Jets
+Jump Jets
+
+                                              6
+
+
+Type: FNHK-9A Falcon Hawk          175                            Mass
+                                    5                              3.5
+Equipment                           8                                7
+Internal Structure:                 0
+Engine:                            13                                3
+                                                                     2
+             Walking MP:                         104  Armor          3
+             Running MP:           Internal           Value         6.5
+             Jumping MP:           Structure
+Heatsinks:                                               9           7
+Gyro:                                  3                 13          1
+Cockpit:                              11                 6           1
+Armor Factor:                                            12         .5
+                                       8                 4          .5
+             Head:                                       10
+             Center Torso:           6                   12
+             Center Torso (Rear):      8
+             R / L Torso:                             Cr itical:
+             R / L Torso (Rear):   Location:              3
+             R / L Arm:               RA                  1
+             R / L Leg:               LA                  1
+                                      LA                  1
+Weapons and Ammo:                     H                   1
+PPC
+Medium Laser                        CT (R)
+Medium Laser
+Small Laser
+Small Laser
+
+
+Type: NTK-3Q Nighthawk             175                           Mass
+                                    5                             3.5
+Equipment                           8                               7
+Internal Structure:                 0
+Engine:                            12                               2
+                                                                    2
+             Walking MP:                        112  Armor          3
+             Running MP:           Internal          Value          7
+             Jumping MP:           Structure
+Heatsinks:                                              9           5
+Gyro:                                  3               17           5
+Cockpit:                              11                4          0.5
+Armor Factor:                                          13
+                                       8                3
+             Head:                                     10
+             Center Torso:           6                 15
+             Center Torso (Rear):     8
+             R / L Torso:                            Cr itical:
+             R / L Torso (Rear):   Location:             2
+             R / L Arm:               CT                 2
+             R / L Leg:               RA                 1
+                                      LA
+Weapons and Ammo:
+Large Laser
+Large Laser
+Small Laser
+
+                                                     8
+
+
+Type: SPR-5A Spector                          175               Mass
+                                               5                 3.5
+Equipment                                      8                   7
+Internal Structure:                            5
+Engine:                                       12                   2
+                                                                   2
+             Walking MP:                      120                  3
+             Running MP:                                         7.5
+             Jumping MP:           Internal Armor
+Heatsinks:                                                         5
+Gyro:                              Structure Value                 1
+Cockpit:                                                           1
+Armor Factor:                      3                9             .5
+                                                                  .5
+             Head:                 11               17             1
+             Center Torso:                                         1
+             Center Torso (Rear):                   5
+             R / L Torso:
+             R / L Torso (Rear):   8                12
+             R / L Arm:
+             R / L Leg:                             4
+
+Weapons and Ammo:                  6                12
+Large Laser
+Medium Laser                       8                16
+Medium Laser
+Small Laser                        Location:        Cr itical:
+Jump Jets                             RA                 2
+Jump Jets                             LA                 1
+Jump Jets                             LA                 1
+                                       H                 1
+                                     CT                  1
+                                      RT                 2
+                                      LT                 2
+
+
+Type: TLN-5R Talon                 210                           Mass
+                                    6                             3.5
+Equipment                           9                               9
+Internal Structure:                 0
+Engine:                            10                               0
+                                                                    3
+             Walking MP:                        120  Armor         3
+             Running MP:           Internal          Value        7.5
+             Jumping MP:           Structure
+Heatsinks:                                              9           7
+Gyro:                                 3                17           1
+Cockpit:                              11                5           1
+Armor Factor:                                          12
+                                      8                 4
+             Head:                                     12
+             Center Torso:            6                16
+             Center Torso (Rear):    8
+             R / L Torso:                            Cr itical:
+             R / L Torso (Rear):   Location:            3
+             R / L Arm:               RA                1
+             R / L Leg:               LA                1
+                                      LA
+Weapons and Ammo:
+PPC
+Medium Laser
+Medium Laser
+
+                                                     10
+
+
+Type: END-7Q Enfield               200                           Mass
+                                    4                               5
+Equipment                           6                             9.5
+Internal Structure:                 0
+Engine:                            10                               0
+                                                                    2
+             Walking MP:                        160  Armor          3
+             Running MP:           Internal          Value         10
+             Jumping MP:           Structure
+Heatsinks:                                              9          12
+Gyro:                                 3                25           1
+Cockpit:                              16                6           5
+Armor Factor:                                          20           1
+                                      12                4           1
+             Head:                                     16          .5
+             Center Torso:           8                 20
+             Center Torso (Rear):   12
+             R / L Torso:                            Cr itical:
+             R / L Torso (Rear):   Location:             7
+             R / L Arm:               RA                 1
+             R / L Leg:               RT                 2
+                                      LA                 1
+Weapons and Ammo:                     LA                 1
+AC/10                                 CT                 1
+Ammo (AC) 10                          H
+Large Laser
+Medium Laser
+Medium Laser
+Small Laser
+
+
+Type: STC-3R Starslayer         250                           Mass
+                                 5                               5
+Equipment                        8
+Internal Structure:              5                             12.5
+Engine:                         13
+                                                                 3
+             Walking MP:                     152  Armor          3
+             Running MP:        Internal          Value          3
+             Jumping MP:        Structure                        9.5
+Heatsinks:                                           9
+Gyro:                              3                 23 (6)      5
+Cockpit:                           16                17 (5)      1
+Armor Factor:                      12                14          2
+                                   8                 21          2
+             Head:                 12                            1
+             Center Torso (R):                    Cr itical:    .5
+             R / L Torso (R):   Location:             2         .5
+             R / L Arm:            RT                 1          1
+             R / L Leg:            RA                 2          1
+                                 LT                   1
+Weapons and Ammo:                  LT                 1
+Large Laser                        CT                 1
+Medium Laser                     H(R)                 1
+2x Medium Laser                   CT                  2
+SRM4                              RT                  2
+Ammo (SRM) 25                     LT
+Small Laser
+Jump Jet
+Jump Jets
+Jump Jets
+
+                                                  12
+
+
+Type: LNX-8Q Lynx                  220                           Mass
+                                    4                             5.5
+Equipment                           6                              10
+Internal Structure:                 4
+Engine:                            15                               5
+                                                                    3
+             Walking MP:                        184  Armor          3
+             Running MP:           Internal          Value       11.5
+             Jumping MP:           Structure
+Heatsinks:                                              8           7
+Gyro:                                  3               28           1
+Cockpit:                              18                8           1
+Armor Factor:                                          20           1
+                                      13                6           5
+             Head:                                     18           1
+             Center Torso:         9                   26           1
+             Center Torso (Rear):  13
+             R / L Torso:                            Cr itical:
+             R / L Torso (Rear):   Location:             3
+             R / L Arm:               RA                 1
+             R / L Leg:               LA                 1
+                                      LT                 1
+Weapons and Ammo:                     CT                 2
+PPC                                   RT                 2
+Medium Laser                          RL                 2
+Medium Laser                          LL
+Medium Laser
+Large Laser
+Jump Jets
+Jump Jets
+
+
+Type: CTS-6R Cestus                260                           Mass
+                                    4                             6.5
+Equipment                           6                             14
+Internal Structure:                 0
+Engine:                            14                               4
+                                                                    3
+             Walking MP:                        211  Armor          3
+             Running MP:           Internal          Value       13.5
+             Jumping MP:           Structure
+Heatsinks:                                              9           8
+Gyro:                                 3                 32          1
+Cockpit:                              21                10          1
+Armor Factor:                                           22          1
+                                      15                8           5
+             Head:                                      20          5
+             Center Torso:         10                   30
+             Center Torso (Rear):  15
+             R / L Torso:                            Cr itical:
+             R / L Torso (Rear):   Location:             4
+             R / L Arm:               RT                 1
+             R / L Leg:               RT                 1
+                                      RA                 1
+Weapons and Ammo:                     LA                 2
+AC/5                                  RA                 2
+Ammo (AC) 20                          LA
+Medium Laser
+Medium Laser
+Large Laser
+Large Laser
+
+                                                     14
+
+
+Type: EXC-A1 Excalibur             280                           Mass
+                                    4                               7
+Equipment                           6                              16
+Internal Structure:                 4
+Engine:                                                             2
+                                   12                               3
+             Walking MP:                                            3
+             Running MP:                        120  Armor       7.5
+             Jumping MP:           Internal          Value
+Heatsinks:                         Structure                        12
+Gyro:                                                   9           2
+Cockpit:                               3                16          10
+Armor Factor:                         22                5           2
+                                                        14         0.5
+             Head:                    15                5           1
+             Center Torso:                              13          2
+             Center Torso (Rear):     11                13          2
+             R / L Torso:             15
+             R / L Torso (Rear):                     Cr itical:
+             R / L Arm:            Location:             7
+             R / L Leg:               RA                 2
+                                      RT                 5
+Weapons and Ammo:                     LT                 2
+AC/10                                 LT                 1
+Ammo (AC) 20                          LT                 1
+LRM 20                                CT                 2
+Ammo (LRM) 12                         RL                 2
+Machine Gun                           LL
+Ammo (MG) 200
+Jump Jets
+Jump Jets
+
+
+Type: ST-7A Shootist                   280                      Mass
+                                        4                         7
+Equipment                               6                         16
+Internal Structure:                     0
+Engine:                                13                          3
+                                                                   3
+             Walking MP:                        216      Armor     3
+             Running MP:           Internal              Value   13.5
+             Jumping MP:           Structure
+Heatsinks:                                                  9      14
+Gyro:                                  3                    35     3
+Cockpit:                              22                    10     5
+Armor Factor:                                               24     1
+                                      15                    5      1
+             Head:                                          22     .5
+             Center Torso:            11                    30
+             Center Torso (Rear):     15
+             R / L Torso:
+             R / L Torso (Rear):   Location: Cr itical:
+             R / L Arm:
+             R / L Leg:            LT                    10
+
+Weapons and Ammo:                  RT                    3
+AC/20
+Ammo (AC) 15                       RA                    2
+Large Laser
+Medium Laser                       LA                    1
+Medium Laser
+Small Laser                        CT                    1
+
+                                   H                     1
+
+                                                         16
+
+
+Type: DGR-3R Dragon Fire                      300                Mass
+                                               4                  7.5
+Equipment                                      6                   19
+Internal Structure:                            0
+Engine:                                       15                    5
+                                                                    3
+             Walking MP:                        231  Armor          3
+             Running MP:           Internal          Value       14.5
+             Jumping MP:           Structure
+Heatsinks:                                              9           7
+Gyro:                                  3               38           8
+Cockpit:                              20                9           1
+Armor Factor:                                          26           5
+                                      14                6           1
+             Head:                                     24           1
+             Center Torso:            10               32
+             Center Torso (Rear):     14
+             R / L Torso:
+             R / L Torso (Rear):   Location:         Cr itical:
+             R / L Arm:               RA                 3
+             R / L Leg:               LA                 4
+                                      LT                 1
+Weapons and Ammo:                     CT                 2
+PPC                                    H                 1
+AC/5                                  LT                 1
+Ammo (AC) 20
+Large Laser
+Medium Laser
+Medium Laser
+
+
+Type: MTR-5R Maelstrom             300                           Mass
+                                    4                             7.5
+Equipment                           6                             19
+Internal Structure:                 4
+Engine:                            19                              9
+                                                                   3
+             Walking MP:                        231  Armor         3
+             Running MP:           Internal          Value       14.5
+             Jumping MP:           Structure
+Heatsinks:                                              9          7
+Gyro:                                  3                38         5
+Cockpit:                              23                9          1
+Armor Factor:                                           26         1
+                                      16                6          1
+             Head:                                      24         2
+             Center Torso:            12                32         2
+             Center Torso (Rear):     16
+             R / L Torso:                            Cr itical:
+             R / L Torso (Rear):   Location:             3
+             R / L Arm:               RA                 2
+             R / L Leg:               LA                 1
+                                       H                 1
+Weapons and Ammo:                     CT                 1
+PPC                                   CT                 1
+Large Laser                           RL                 1
+Medium Laser                          LL
+Medium Laser
+Medium Laser
+Jump Jets
+Jump Jets
+
+                                                     18
+
+
+Type: WR-DG-01 WarDog         300                           Mass
+                               4                             7.5
+Equipment                      6                              19
+Internal Structure:            0
+Engine:                       13                               3
+                                                               3
+             Walking MP:                   216  Armor          3
+             Running MP:      Internal          Value       13.5
+             Jumping MP:      Structure
+Heatsinks:                                         9           12
+Gyro:                             3              41/16         2
+Cockpit:                         23              23/10         1
+Armor Factor:                    16                20          1
+                                 12                22          1
+             Head:               16                            5
+             Center Torso/R:                    Cr itical:     1
+             R / L Torso/R:   Location:             7          1
+             R / L Arm:          RA                 2          .5
+             R / L Leg:          RT                 1          .5
+                                 RL                 1          1
+Weapons and Ammo:                LL                 1
+AC/10                            CT                 2
+Ammo (AC) 20                     LA                 1
+SRM2                             LT                 1
+SRM2                             RA                 1
+Ammo (SRM) 50                   H(R)                1
+Large Laser                      RT                 1
+Medium Laser                     RT
+Medium Laser
+Small Laser
+Machine Gun
+Ammo (MG) 200
+
+
+Type: SPT-N1 Spartan               320                           Mass
+                                    4                               8
+Equipment                           6                             22.5
+Internal Structure:                 4
+Engine:                                                            11
+                                   20                               4
+             Walking MP:                                            3
+             Running MP:                        224  Armor        14
+             Jumping MP:           Internal          Value
+Heatsinks:                         Structure                        7
+Gyro:                                                   9           1
+Cockpit:                               3                31          1
+Armor Factor:                         25                12          1
+                                                        26          1
+             Head:                    17                8           .5
+             Center Torso:                              26          1
+             Center Torso (Rear):     13                26          2
+             R / L Torso:             17                            2
+             R / L Torso (Rear):                     Cr itical:
+             R / L Arm:            Location:             3
+             R / L Leg:               LT                 1
+                                      RA                 1
+Weapons and Ammo:                     CT                 1
+PPC                                   CT                 1
+3x Medium Laser                       LT                 1
+SRM2                                  RT                 1
+SRM2                                  RT                 2
+Ammo (SRM) 50                         RL                 2
+Machine Gun                           LL
+Ammo (MG) 200
+Jump Jets
+Jump Jets
+
+                                                     20
+
+
+Type: RGSR-01 Rising Star     240                     Mass
+Equipment                       3                        8
+Internal Structure:             5
+Engine:                         3                     11.5
+                               12
+             Walking MP:                                 12
+             Running MP:         247      Armor          3
+             Jumping MP:      Internal    Value          3
+Heatsinks:                    Structure                 15.5
+                                             9
+Gyro:                             3       40/10          2
+Cockpit:                         25       27/7           1
+Armor Factor:                    17         26           12
+                                 13         34           2
+             Head:               17                      12
+             Center Torso/R:              Cr itical:     2
+             R / L Torso/R:   Location :     2           2
+             R / L Arm:          RA          1           1
+             R / L Leg:          LA          7           1
+                                 RT          2           1
+Weapons and Ammo:                RT          7           1
+2x Medium Laser                  LT          2
+Medium Laser                     LT          1
+AC/10                            RT          1
+Ammo (AC) 20                     CT          1
+AC/10                            CT          1
+Ammo (AC) 20                     RL          1
+SRM 4                             LL
+Ammo (SRM) 25
+Jump Jet
+Jump Jet
+Jump Jet
+
+
+Type: EMP-7A Emperor               180                           Mass
+                                    3                               9
+Equipment                           5                             14.5
+Internal Structure:                 3
+Engine:                            17                               7
+                                                                    2
+             Walking MP:                        279  Armor          3
+             Running MP:           Internal          Value       17.5
+             Jumping MP:           Structure
+Heatsinks:                                              9           8
+Gyro:                                  3                48          1
+Cockpit:                              29                10          8
+Armor Factor:                                           30          1
+                                      19                8           5
+             Head:                                      30          5
+             Center Torso:            15                38          1
+             Center Torso (Rear):     19                            1
+             R / L Torso:                            Cr itical:     1
+             R / L Torso (Rear):   Location:            4           2
+             R / L Arm:               RA                1           2
+             R / L Leg:               RT                4           2
+                                      LA                1
+Weapons and Ammo:                     LT                2
+AC/5                                  RA                2
+Ammo (AC) 20                          LA                1
+AC/5                                  RT                1
+Ammo (AC) 20                          LT                1
+Large Laser                            H                1
+Large Laser                           RL                1
+Medium Laser                          LL                1
+Medium Laser                          CT
+Medium Laser
+Jump Jet
+Jump Jet
+Jump Jet
+
+                                                     22
+
+
+Type: NSR-7J NightStar             285                           Mass
+                                    3                             9.5
+Equipment                           5                              17
+Internal Structure:                 0
+Engine:                            16                               6
+                                                                    3
+             Walking MP:                        296  Armor          3
+             Running MP:           Internal          Value        18.5
+             Jumping MP:           Structure
+Heatsinks:                                              9          12
+Gyro:                                  3                50          1
+Cockpit:                              30                11         12
+Armor Factor:                                           32          1
+                                      20                9           2
+             Head:                                      32          2
+             Center Torso:            16                40          7
+             Center Torso (Rear):     20                            1
+             R / L Torso:                            Cr itical:
+             R / L Torso (Rear):   Location:             7
+             R / L Arm:               RA                 1
+             R / L Leg:               RA                 7
+                                      LA                 1
+Weapons and Ammo:                     LA                 2
+AC/10                                 RT                 2
+Medium Laser                          LT                 3
+AC/10                                 RT                 1
+Medium Laser                           H
+Ammo (AC) 20
+Ammo (AC) 20
+PPC
+Medium Laser
+
+
+Type: DVS-1 Devestator             300                           Mass
+                                    3                              10
+Equipment                           5                              19
+Internal Structure:                 0
+Engine:                            14                               4
+                                                                    3
+             Walking MP:                        304  Armor         3
+             Running MP:           Internal          Value         19
+             Jumping MP:           Structure
+Heatsinks:                                              9           12
+Gyro:                                 3                 51          12
+Cockpit:                              31                12          5
+Armor Factor:                                           32          5
+                                      21                10          1
+             Head:                                      34          1
+             Center Torso:            17                40          1
+             Center Torso (Rear):     21                            1
+             R / L Torso:                            Cr itical:     1
+             R / L Torso (Rear):   Location:             7          1
+             R / L Arm:               RA                 7          1
+             R / L Leg:               LA                 2          1
+                                      RT                 2
+Weapons and Ammo:                     LT                 1
+AC/10                                 CT(R)              1
+AC/10                                  H                 1
+Large Laser                           RT                 1
+Large Laser                           LT                 1
+Medium Laser                          RA                 1
+Medium Laser                          LA                 1
+Medium Laser                          RT                 1
+Medium Laser                          LT
+Ammo (AC) 10
+Amm0 (AC) 10
+Ammo (AC) 10
+Ammo (AC) 10
+
+                                                     24
+
+
+Type: PLG-3R Pillager              200                           Mass
+                                    2                             10
+Equipment                           3                             8.5
+Internal Structure:                 2
+Engine:                            20                              10
+                                                                    2
+             Walking MP:                        312  Armor          3
+             Running MP:           Internal          Value       19.5
+             Jumping MP:           Structure
+Heatsinks:                                              9           14
+Gyro:                                  9               52           14
+Cockpit:                              31               15           1
+Armor Factor:                                          32           1
+                                      21               10           1
+             Head:                                     34           1
+             Center Torso:            17               42           5
+             Center Torso (Rear):     21                            2
+             R / L Torso:                            Cr itical:     2
+             R / L Torso (Rear):   Location:            10          1
+             R / L Arm:               RT                10          1
+             R / L Leg:               LT                 1          2
+                                      LA                 1          2
+Weapons and Ammo:                     LA                 1
+AC/20                                 CT                 1
+AC/20                                  H                 2
+Medium Laser                          RA                 2
+Medium Laser                          RT                 2
+Medium Laser                          LT                 1
+Medium Laser                          RL                 1
+Large Laser                           LL                 1
+Ammo (AC) 10                          RL                 1
+Ammo (AC) 10                          LL
+Ammo (AC) 5
+Ammo (AC) 5
+Jump Jet
+Jump Jet
+
+
+Type: TDK-7A ThunderHawk           300                           Mass
+                                    3                              10
+Equipment                           5                              19
+Internal Structure:                 0
+Engine:                            10                               0
+                                                                    3
+             Walking MP:                        304  Armor          3
+             Running MP:           Internal          Value         19
+             Jumping MP:           Structure
+Heatsinks:                                              9           12
+Gyro:                                  3                47          12
+Cockpit:                              31                12          12
+Armor Factor:                                           32          1
+                                      21                10          1
+             Head:                                      34          1
+             Center Torso:            17                42          1
+             Center Torso (Rear):     21                            2
+             R / L Torso:                            Cr itical:     2
+             R / L Torso (Rear):   Location:             7          2
+             R / L Arm:               RA                 7
+             R / L Leg:               LT                 7
+                                      RT                 1
+Weapons and Ammo:                     LA                 1
+AC/10                                 LA                 1
+AC/10                                  H                 1
+AC/10                                 RA                 2
+Medium Laser                          LT                 2
+Medium Laser                          RT                 2
+Medium Laser                          CT
+Medium Laser
+Ammo (AC) 20
+Ammo (AC) 20
+Ammo (AC) 20
+
+                                                     26
+
+
+Type: TI-1A Titan                  300                           Mass
+                                    3                              10
+Equipment                           5                              19
+Internal Structure:                 0
+Engine:                            22                              12
+                                                                    3
+             Walking MP:                        304  Armor          3
+             Running MP:           Internal          Value         19
+             Jumping MP:           Structure
+Heatsinks:                                              9           7
+Gyro:                                  3                47          7
+Cockpit:                              31                12          1
+Armor Factor:                                           32          1
+                                      21                10          3
+             Head:                                      34          4
+             Center Torso:            17                42          4
+             Center Torso (Rear):     21                            1
+             R / L Torso:                            Cr itical:     1
+             R / L Torso (Rear):   Location:             3          2
+             R / L Arm:               RA                 3          1
+             R / L Leg:               LA                 1          1
+                                      RA                 1          1
+Weapons and Ammo:                     LA                 2
+PPC                                   LT                 2
+PPC                                   RT                 2
+Medium Laser                          LT                 1
+Medium Laser                          RT                 1
+SRM 6                                 LT                 2
+2x SRM 4                              CT                 1
+2x SRM 4                              LT                 1
+Medium Laser                          RT                 1
+Medium Laser                          RT
+2x Medium Laser
+Ammo (SRM) 15
+Ammo (SRM) 25
+Ammo (SRM) 25

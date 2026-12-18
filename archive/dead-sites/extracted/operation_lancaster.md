@@ -93453,3 +93453,27 @@ UNIT INSIGNIA WALLPAPERS BY MATT MAEDA
 
 510  -  Operation Lancaster             -  A BattleTech Fan Project Led by Devin Ramsey
 
+## BattleTech - OpLancaster MegaMekLab Files.rar - Operation Lancaster (BattleTech Fanon Wiki)
+
+- Local file: `pages/operation_lancaster/operation_lancaster_battletech_oplancaster_megameklab_files_20261218.rar`
+- Source: https://www.dropbox.com/s/089rujkp7fa2pn1/BattleTech%20-%20OpLancaster%20MegaMekLab%20Files.rar?dl=0
+- Live fetch: 20261218 UTC
+
+RAR archive part (392858 bytes).
+
+## BattleTech - OpLancaster Alpha Strike Cards.rar - Operation Lancaster (BattleTech Fanon Wiki)
+
+- Local file: `pages/operation_lancaster/operation_lancaster_battletech_oplancaster_alpha_strike_cards_20261218.rar`
+- Source: https://www.dropbox.com/s/k0ihki6fnghhxj7/BattleTech%20-%20OpLancaster%20Alpha%20Strike%20Cards.rar?dl=0
+- Live fetch: 20261218 UTC
+
+RAR archive part (99275782 bytes).
+
+## BattleTech - OpLancaster Art Collection.rar - Operation Lancaster (BattleTech Fanon Wiki)
+
+- Local file: `pages/operation_lancaster/operation_lancaster_battletech_oplancaster_art_collection_20261218.rar`
+- Source: https://www.dropbox.com/s/2v82g7dy0avcfjz/BattleTech%20-%20OpLancaster%20Art%20Collection.rar?dl=0
+- Live fetch: 20261218 UTC
+
+RAR archive part (455122917 bytes).
+

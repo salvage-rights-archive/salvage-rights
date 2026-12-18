@@ -1,0 +1,1025 @@
+SOURCE: https://drive.google.com/file/d/1gtpxOMlx8T8rqNPq7Z1cKGTb6QKGlPGG/view?usp=drive_link
+LIVE FETCH: 20261218 UTC
+FILE: pages/battletechfanon/battletechfanon_tro_helm_refits_20261218.pdf
+TITLE: TRO Helm Refits.pdf - Technical Readout: Helm Refits (BattleTech Fanon Wiki)
+
+book
+
+ 2
+
+
+ based on the wildly popular fanfic, this book outlines the refitted
+designs created by the lyran commonwealth and federated suns with
+
+
+credits, legal matters, contributor's notes
+
+>credits                                                                                           Sire,
+
+   >Chris O'Farrell - Author of the fanfic, `This Was Easier On The Tabletop'                       The future has taken a turn for the better since John Smith was transferred to our
+   >Worktroll - AI Art Contributor                                                                 reality - and his intervention has allowed the combined military of our two Houses
+   >Red Pins - Art, Writing, and Layout                                                            to begin developing new variants of military units that have served since the end of
+                                                                                                   the Star League utilizing lessons learned from the Succession Wars and salvage from
+>legal matters                                                                                     the Helm cache for the future AFFS.
+
+   >This is an unofficial, not for profit, fan-made online project. The maker has no claims and     John has suggested many of these new variants, and the results are being
+makes no challenges on the intellectual property within and makes no claim of ownership of         developed and studied closely for clues to how these new configurations will
+any trademarked material or trademarks belonging to either The Topps Company, Inc. or              perform on the battlefield. Many of these new variants, however, are limited by the
+InMediaRes Productions, LLC. Artwork is the property of the artist and the group or groups         availability of the Helm salvage and represent enormous time and expense to make
+responsible for publication. No malicious intent is intended. No part of this work may be          a reality, leaving us a significant delay before we can begin domestic production.
+altered or sold for profit, nor otherwise circulated in any form other than that in which it is
+published.                                                                                          Armored vehicles, more economical and significantly easier to manufacture, could
+                                                                                                   greatly impact the future Clan Invasion expected sometime in the next twenty years
+   >Classic BattleTech, BattleTech, BattleMech, and 'Mech are registered trademarks of The         and thus are being prioritized for development by Katrina Steiner. AeroSpace
+Topps Company, Inc. in the United States and/or other countries. Catalyst Game Labs and the        forces, fighting on an equal basis according to John's belief, are similarly being
+Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC.                             developed at NAIS as Star League-era Fighters and DropShips are being considered
+                                                                                                   for new production even as new DropShips are being developed to maximize
+>note on new technology                                                                            tonnage and DropCollar usage in both military and civilian operations.
+
+   >The -FC-X upgrades denote experimental designs under development to serve in the                More importantly, however, the technical specifications for several innovative
+future Armed Forces of the Federated Commonwealth, not yet established by the two                  weapons systems provided by John are now being rushed through the development
+nations. Incorporating salvage from the Helm cache and a logical, focused research program         and distribution pipeline - these systems are not being openly announced or
+following the main character's outside viewpoint this TRO tries to identify reasonable             advanced beyond the prototype phase at the time of this report but have been the
+improvements that would enhance the current performance of military units common to the            subject of intense debate and analysis among senior Steiner and Davion officers
+shared 3025-3032 timeline and the end of the 4th Succession War.                                   despite the efforts of the joint Intelligence agencies.
+
+   >At this point in the story's timeline there are only a few known cases of these designs, so     Included in this TRO are most of the Upgrades being considered for domestic
+most of these remain `Conjectural'. In the meantime, since Chris has declined to reveal more       production - perhaps John could take a look at and submit a report?
+about these refits, consider these designs the result of idle hands taking advantage of open
+rulebooks, nothing more. An update of this TRO may occasionally be required as a result.                                                     -Quintus
+
+>contributor's notes
+
+   >"I do this for fun. If you have a project, and no-one else will help, if you can find me, you
+could just ask." Red Pins
+
+Thanks to Worktroll for AI art and test reading, and Wrangler for hosting this TRO at the
+Battletech Fanon Wiki!
+
+**As this book was being produced, the official forum was in the process of being updated
+and moved, leaving it unavailable for over a month. The designs submitted for the project by
+the public were thus unavailable, forcing me to create them from scratch. Red Pins
+
+
+Credits, Legal Matters, Contributor's Notes, 3  BattleMech Upgrades  14  AeroSpace Upgrades  24
+
+and Introduction                                Locust               14  Seydlitz            24
+
+Table of Contents                 4             Stinger              14  Sparrowhawk         24
+
+                                                Wasp                 14  Corsair             24
+
+Armor Upgrades                                  Commando             15  Lucifer             25
+
+APC (Hover, Tracked and Wheeled)  5             Javelin              15  Chippewa            25
+
+Savannah Master                   5             Valkyrie             15  Stuka               25
+
+J. Edgar                          5             Firestarter          15
+
+Defender (Fighter)                6             Wolfhound            16
+
+Skulker Wheeled Scout Tank        6             Vulcan               16
+
+Warrior H-7 Attack Helicopter     6             Whitworth            16
+
+Harasser Missile Platform         6             Blackjack            16
+
+Striker Light Tank                7             Hatchetman           17
+
+Scorpion Light Tank               7             Phoenix Hawk         17
+
+Sea Skimmer Hydrofoil             7             Vindicator           17
+
+Karnov UR Transport               7             Centurion            17
+
+Hunter Light Support Tank         8             Enforcer             18
+
+Pegasus Scout Hover Tank          8             Hunchback            18
+
+Saladin Assault Hover Tank        8             Dervish              18
+
+Saracen Medium Hover Tank         8             Shadow Hawk          18
+
+Scimitar Medium Tank              9             Rifleman             19
+
+Hetzer Wheeled Assault Gun        9             Catapult             19
+
+Goblin Medium Tank                9             JagerMech            19
+
+`MechBuster (Fighter)             9             Orion                19
+
+Condor Heavy Hover Tank           10            Marauder             20
+
+Drillson Heavy Hover Tank         10            Thug                 20
+
+Maxim Heavy Hover Tank            10            Awesome              20
+
+Vedette Medium Tank               10            Victor               20
+
+Bulldog Medium Tank               11            Zeus                 21
+
+Manticore Heavy Tank              11            Stalker              21
+
+MML Carrier                       11            Cyclops              21
+
+Pike Support Vehicle              11            Banshee              21
+
+Rommel                            12            Atlas                23
+
+Monitor Naval Vessel              12            Mackie               23
+
+Demolisher Heavy Tank             12            Marauder II          23
+
+MRM Bombardment Vehicle           12
+
+Partisan Heavy Tank               13
+
+
+armor upgrades           APC                                          Savannah Master                             J. Edgar
+
+ Focused on the          Manufacturer: Various                        Manufacturer: S. L. Lewis Incorporated      Overview
+financial cost of what                                                                                             The J. Edgar was built in the thousands
+will be the most         Overview                                     Overview                                    before spreading across the Inner Sphere
+massive military seen     Small and inoffensive but vital on the       Due to the speed and fragility of the      during the Succession Wars - despite
+in the Inner Sphere      battlefield to transfer troops and occupy    Savannah Master, S. L. Lewis Incorpor-      speed and strong Armor protection, the
+since the Fall of the    terrain, a variety of motive styles provide  ated was chosen to be among the             J. Edgar was not heavily armed enough to
+Star League and the      Armored Personnel Carriers a balance         lightest vehicles selected by the Lyran     prevent it from sinking into obscurity
+Exodus of the SLDF,      between durability, speed, and the ability   Commonwealth to be chosen for an            until now.
+the surge in research    to traverse the battlefield. Rather than     upgrade to a -FC-X variant to serve the      With limited numbers of Light `Mechs,
+into the efficiency of   complicate the many thousands of these       new Armed Forces of the Federated-          the LCAF has relied on Light vehicles as
+the F-C Armor Corps is   simple vehicles, John suggested the          Commonwealth.                               scouts and harassers against more
+a warning sign of        Federated-Commonwealth improve the            Seeking to provide increased durability,   nimble opponents, making an Upgraded
+things to come.          Armor protection keeping their soldiers      the new variant uses Ferro-Fibrous          hovercraft a priority. With thousands of
+                         safe from enemy fire.                        Armor to protect an unusual weapons         the J. Edgar among their forces, the use
+ Prototypes of            Prototypes of the new upgrade have          package consisting solely of a TAG (Target  of Ferro-Fibrous Armor and paired SRM-2
+innovative, cost-        simply removed the basic Armor plate         Acquisition Gear) Artillery designator.     (Streak) launchers from Helm provide a
+effective solutions are  and substituted Ferro-Fibrous armor,         Able to use the blinding speed of the       significant boost to their military
+thus quickly being put   leaving the upgrade to technicians of        Hovercraft to cross the battlefield to      potential.
+into service with        different military units to replace the      illuminate targets, the new variant allows   A conjectural design, the -FC-X regains
+Steiner and Davion       armor without additional training.           heavier units equipped with Arrow IV        and improves upon the armor protection
+troops, offering                                                      Artillery systems to quickly provide        sacrificed to carry the second SRM-2 (ST)
+practical feedback up                                                 accurate fire at long range.                by upgrading to the 145 XL Fusion engine
+the chain of                                                           Delighted with the significant increase    sometime in the future. As a side effect
+command.                                                              in firepower accompanying its new           of the change, the J. Edgar will also gain
+                                                                      mission, the opportunity to stay out of     an advanced CASE system protecting the
+                                                                      the deadly Medium range bracket of its      crew from ammunition explosions in
+                                                                      previous weapon has drivers clamoring       newly produced vehicles.
+                                                                      for additional units.
+                                                                       Several prototypes have been created,
+                                                                      assigned primarily to the 4th Royals RCT,
+                                                                      to excellent reviews.
+
+
+Medium Strike Fighter (Defender) Skulker Wheeled Scout Tank                                  Warrior H-7 Attack Helicopter Harasser Missile Platform
+
+Manufacturer: Various                            Manufacturer: JES Systems                   Manufacturer: Lockheed CBM Corporation     Manufacturer: Brooks Incorporated
+
+Overview                                         Overview                                    Overview                                   Overview
+ Developed at NAIS with the cooperation           Now being transferred across borders to     Considered beneath the notice of `Mech     Fragile but capable of bursts of speed
+of the Crucis March Militia, the newly-          the LCAF, the Upgrade planned for the       forces across the Inner Sphere, the        over 150 kph the Harasser is famous for
+developed -FC-X variant drops the                Skulker relies on an increase in            Warrior has been used as a consummate      its heavy short-range firepower and the
+existing missile launchers in favor of           protection and a significant change in      harasser of less-mobile forces for nearly  thin armor protecting it. Designed for
+cheaper, one-shot `Rocket Launchers'.            equipment for this veteran of the           a century.                                 operations against slower and heavier
+The resulting air frame carries the heavy        Succession Wars.                             This record may be coming to an end, as   targets, the Harasser under development
+firepower of ten RL-10s, providing a slow         Removing the tank's Medium laser and       the Warrior serves as a test-bed for the   is notable for the massive increase in
+stream of fire or single devastating burst       Heat Sinks in favor of additional           Federated-Commonwealth's new               protection as well as a switch to Ferro-
+before escaping to rearm.                        equipment to benefit its role as a Scout,   Medium Range Missiles. Carrying a          Fibrous armor.
+ With the thousands of conventional              the addition of an AMS System is seen as    single, massive launcher with significant   Rather than overload the design with
+fighters across the Inner Sphere, the            an effort to ensure its safety at extended  ammunition supplies the lack of            offensive weapons while leaving it
+existence of this technology is expected         range, while its Flamer and Turret-         additional upgrades leads analysts to      practically unprotected, the conjectural
+to revolutionize the way this sort of            mounted TAG deter approaching units.        suspect the range of these missiles will   variant seems designed for extended
+vehicle is used.                                  Less visible is the addition of a single   allow the Warrior to remain out of range   combat with a MML-5 and a copious
+                                                 ton of Communications Gear, granting it     of most weapons while serving in an        amount of ammunition rather than
+      Author's Note: There is no `Phantom'       additional communications range and         Assault role for the first time.           relying on the Harasser's notable speed
+      Conventional Fighter, and Chris' design    allowing it to communicate with orbital      Should it successfully serve as a Proof-  to remain untouched.
+      doesn't add up; I took the opportunity to  satellites or manned stations.              of-Concept unit, it seems likely the        So far, crews operating prototypes have
+      correct it. The Defender can also carry     Some crews are pointing out the lack of    prototypes will be returned to their       approved the proposed design, although
+      Rocket Launchers on five Hardpoints.       a self-defense weapon as a detriment,       original loadouts, and a new, purpose-     the proposed MRM-variant has also
+                                                 some favor the lack of `bait' equipment     built design built for the Assault role.   drawn interest. The deterrence of the
+                                                 to give themselves away. The Comms                                                     MRM-20 offsets the loss of a ton of
+                                                 equipment has no equivalent in the field;                                              armor in some minds, but the lack of
+                                                 most troopers are blind to the potential                                               near/far flexibility may impede anti-
+                                                 for orbital support, as there hasn't been                                              Elemental attacks in the future.
+                                                 such a thing since the First Succession
+                                                 War.
+
+
+Striker Light Tank                           Scorpion Light Tank                         Sea Skimmer Hydrofoil                        Karnov UR Transport
+
+Manufacturer: Valiant Vehicles               Manufacturer: Joint Equipment Systems       Manufacturer: Skye Pleasure Craft Ltd.       Manufacturer: New Earth Trading Co.
+
+Overview                                     Overview                                    Overview                                     Overview
+ A successful fire support unit gaining       Available in massive quantities to the      Officially, the niche Sea Skimmer is         Ironically supplied to NETC by ComStar,
+popularity with the Federated Suns           Successor States, the humble Scorpion is    undergoing exercises to determine the        the existing machines in service to the
+Armor Branch, the proposed Striker           an unexpected beneficiary of the Helm       ability of the Rocket Launchers to           two Houses appears to have prompted
+variant combines Ferro-Fibrous armor and     cache's stores. The reason behind the       operate in a maritime environment.           an unusual variant equipped with an
+multiple MML launchers for flexibility.      move, however, is less military necessity    Not an entrenched member of the             advanced Beagle Active Probes being
+Crews were initially concerned, but the      and more political expediency, as the       military-industrial complex, SPC was         tested by the Department of Military
+potential for fielding multiple variants as  Scorpion provides a significant percent-    unable to lobby the Lyran Quartermaster      Intelligence.
+part of the `Modular Turret' program         age of Militia forces.                      Corps of the need to Upgrade the design,      Based on the unarmed VTOL, trials of
+(leading up to fully-modular `Mechs and       Clearly intended to reinforce the value    but was selected for testing as a political  the Upgraded Karnov URs have focused
+vehicles) has led to crews being issued      the future F-C puts on the safety and       rather than military requirement due to      on domestic political threats in the
+repeated cautions about operational          survival of its soldiers, the four tons of  the influence of the Skye nobility.          Federation of Skye. Katrina has not
+security issues.                             Ferro-Fibrous armor is over-shadowed by      As a side effect, civilian manufacturers    moved against Lestrade yet, but the new
+ A total of three variants (MML, MRM,        the advanced LB-5X carried in the Turret.   are clamoring for the opportunity to         variant is definitely closing the noose.
+and LB-5X) have been created, with           Unable to carry a second ton of ammo,       provide samples for testing before            Whether this concept will continue after
+preliminary exercises confirming the         the Upgraded Scorpion is expected to        approaching the Lyran military for           the current political situation is resolved
+ability of the Striker to accommodate the    carry Cluster rounds exclusively.           purchase orders, something Katrina is no     is still uncertain, but the risks to and
+different characteristics of each variant.                                               doubt grateful for.                          production of these irreplaceable
+                                                                                                                                      systems will limit deployment for the
+                                                                                                                                      foreseeable future.
+
+
+Hunter Light Support Tank                   Pegasus Scout Hover Tank                     Saladin Assault Hover Tank                 Saracen Medium Hover Tank
+
+Manufacturer: Defiance Industries           Manufacturer: Valiant Systems                Manufacturer: Scarborough, Ltd.            Manufacturer: Scarborough, Ltd.
+
+Overview                                    Overview                                     Overview                                   Overview
+ A rare Fusion-powered vehicle, the          Despite its inclusion in the Upgrade        Part of the successful Medium hovercraft    Captured Saracens from House Marik
+Hunter is in an awkward situation; too      program the Pegasus project is being         series by Scarborough, Ltd. on Al'nair in  and Kurita have been selected for secret
+light for real energy-oriented loadouts,    closed as a failure due to the number of     the Draconis Combine, captured Saladins    OPFOR testing intended to determine the
+but too anchored in a supporting role to    outrageous demands on the platform           took part in secret OPFOR testing          effect of Star League technology on the
+be blindly considered as an offensive       and lack of technological developments       intended to determine the effect of Star   design. While an effective missile
+weapon.                                     in the expected timeframe.                   League technology on the design. Ferro-    platform for light Armored units and
+ Combining both MRM and MML                  Counting on successful research into        Fibrous armor, the first thought of        situations calling for harassment fire, the
+systems, the previous prototypes were       duplicating John's civilian electronics and  engineers and crewmen, was canceled        Saracen found itself unable to deliver
+also unable to be part of the `Modular      merging the two technological concepts       when tests proved the miniscule amount     concentrated damage to destroy its
+Turret' program due to its simpler          the initial attempts to recreate the         of Armor would be too small to benefit     targets.
+structure. John was right, again, that the  Kanga's unique Jump capabilities showed      from the change.                            Focused on the possible outcomes,
+vehicle is a useless sinkhole of advanced   potential, but has since stalled.             John's description of fighting the SM-1   designers were unsatisfied with the use
+technology better stripped and used on       Rather than produce the Upgraded            in later periods has led Morgan to insist  of Ferro-Fibrous armor and the increased
+more sophisticated units; I owe him         Pegasus, researchers have set aside the      the F-C develop a similar design. While    protection, deciding to add a MML-5 to
+another 10 Pounds.                          design for a time to await developments      an UItra version of the standard Auto-     the Turret in place of the trio of SRM
+ The failure of the prototypes has          and maintain secrecy on the project to       Cannon or Heavy Gauss Rifle will require   launchers.
+brought another candidate for the -FC-X     replace the Kanga.                           excessive time and effort to develop, the   Despite not solving the issue, crews are
+program to light, however, stripping the                                                 Saladin is looked at as an effective       inclined to approve the production of an
+Fusion engine and thus providing a more                                                  shortcut to the development of the new     equivalent vehicle for the F-C.
+economical bombardment vehicle.                                                          vehicle.
+Without a Turret, Fusion engine, and a                                                    Attracting interest from the LCAF
+cheaper weapon system that provides                                                      Quartermasters Corps due to the
+50% more firepower with greater                                                          similarity of the Arrow IV system and
+endurance, the new variant is still                                                      Gauss Rifle, Defiance may rush both
+undergoing manufacturer's tests on                                                       variants of the original into service as
+Hesperus II.                                                                             long as the salvaged components from
+ Shrinking profits on the sale of Hunters                                                the Helm cache holds out. These
+may provoke further political concerns                                                   vehicles are expected to deploy with the
+for the Archon as another new vehicle                                                    4th Royals as part of its attached Armor
+will probably be proposed to preserve                                                    Regiment.
+profits, but I doubt Katrina will mind.
+
+
+Scimitar Medium Hover Tank                  Hetzer Wheeled Assault Gun Goblin Medium Tank                                               `MechBuster (Fighter)
+
+Manufacturer: Scarborough, Ltd.             Manufacturer: Quikscell Company               Manufacturer: Johnston Industries             Manufacturer: Jalastar Aerospace
+
+Overview                                    Overview                                      Overview                                      Overview
+ Captured Saracens have been selected        Despite quality and ethical concerns,         A rarity on the battlefields of the           With the successful trials of the Medium
+for secret OPFOR testing intended to        the businessmen of Quikscell were able        Succession Wars, the Goblin is a urban        Strike Fighter, engineers and pilots began
+determine the effect of Star League         to convince Nondi Steiner of the need to      combatant with integral Infantry support      to clamor for a larger platform to
+technology on the design along with the     include the Hetzer Wheeled Assault Gun        reminiscent of John's descriptions of         experiment on - the `MechBuster,
+other Scarborough-produced Hover            in the -FC-X Upgrade program.                 Armored Fighting Vehicles (AFVs). Using       captured on the Combine world of
+tanks.                                       Worth several times the chassis in terms     a combination of offensive and defensive      Sevren during G�tterd�mmerung by
+ Able to operate closer to the enemy        of cost and rarity, the choice of replacing   strategies centered around the Infantry       Lyran forces was pressed into service as a
+than the Saracen due to the Turret-         the heavy Autocannon with a long-             component, the vehicle is attracting          test bed.
+mounted SRM launchers, the new variant      ranged Gauss Rifle was a simple one.          interest for the possibility of establishing   Unable to realistically carry enough
+uses the mass-saving qualities of Ferro-    With significant ammunition aboard, the       a framework for anti-Elemental                Rocket Launchers to make a difference on
+Fibrous armor to reduce the total           slightly heavier Gauss Rifle still carries a  operations against Clan forces.               the heavier frame, engineers chose to
+amount of protection while replacing the    larger number of shells due to the             Upgraded to Ferro-Fibrous armor with         install MRM-10s as a substitute. Too
+SRM launchers with a MRM-10 mounted         smaller size of its ammunition.               an additional ton of protection and           slow and fragile to realistically threaten
+on the front of the Hovertank.               With engineers insisting the new             Turret-mounted Machine Gun, the Gobin         AeroSpace fighters and `Mechs the new
+ Able to remain further from the enemy      weapon's longer range reduces the need        is well-suited for urban combat. Most         `TankBuster' is instantly recognizable as it
+while providing increased firepower, the    for the increased protection of Ferro-        importantly, John notes the Infantry Bay      ripple-fires the MRMs into its targets.
+reduced cost of the MRMs make the           Fibrous Armor, crews oppose what they         would require four tons to carry a four-       Ironically, John's comment that the
+Scimitar cheaper to operate than the        consider `penny-pinching' tactics by the      man Squad of armored Infantry leading         pilots `May as well shoot the ground,
+Saracen without the risk losing the costly  `Bean Counters' at Quikscell.                 to some clever sleight-of-hand.               since that's all they're going to hit' has
+Gauss Rifle.                                 Despite their concerns the basic design       With a focus on a Binary laser weapon        led engineers to suggest the creation of
+                                            lends itself well to modification, resulting  mounted in the turret, the Upgrade            `Thunder' MRMs, instantly laying large
+                                            in a conjectural variant utilizing an Arrow   eventually settled on a Fusion engine         minefields to deter enemy Armor and
+                                            IV launcher with three tons of ammo,          adapted from the Blackjack Battlemech         `Mech forces. The cheaper guidance
+                                            providing a basic Artillery piece capable     to provide most of the Heat Sinks             modules of the MRMs is seen as an
+                                            of being mass-produced to fight the           required with six additional ones hidden      advantage in such weapons, and research
+                                            Clans.                                        within the body of the tank.                  into adapting the technology has begun.
+                                                                                           Planners envision further modifications
+                                                                                          in the future, removing the weapons
+                                                                                          package with one centered around an
+                                                                                          enlarged Infantry Bay, allowing it to
+                                                                                          charge and support the Infantry it is
+                                                                                          intended to carry into battle.
+
+
+Condor Heavy Hover Tank                     Drillson Heavy Hover Tank                    Maxim Heavy Transport                       Vedette Medium Tank
+
+Manufacturer: Jalastar Aerospace            Manufacturer: Cyclops Inc.                   Manufacturer: Cyclops Inc.                  Manufacturer: Quikscell Company
+
+Overview                                    Overview                                     Overview                                    Overview
+ Working from John's description of the      Much like the Condor the Drillson has        Selected as a Infantry transport due to     Duplicating the specifications and name
+advanced SM-1 hovercraft, the Upgraded      no specific role other than to operate as    its size and capabilities the Upgraded      of a simple tank produced for the SLDF,
+Condor will be the closest we can come      a multi-purpose vehicle able to operate      Maxim is earmarked for greater              Quikscell produces the Vedette for both
+for many years. With a slight reduction     on the battlefield. Deployed in 3025 by      emphasis in the future, when the            the LCAF and AFFS making it an ideal
+in armor, the Condor is able to carry a     the Lyran Quartermaster Corps, the           possibilities of Battlearmored Infantry     subject for the Upgrade program.
+single Gauss Rifle in the Turret at 130     Drillson was added to the Upgrade pro-       units become available.                      The versatility of the LB-X Autocannons
+kph, making it an extremely dangerous       gram due to its size and its unusually high   With this in mind, the Maxim has been      and tons of spare parts found in the
+platform.                                   top speed.                                   secretly refitted to use the same Ferro-    cache make them Ultra AC/5 a likely
+ Condor crews are celebrating this, as       The addition of Ferro-Fibrous Armor         Fibrous Armor and Fusion engine as the      candidate to become the first
+the Upgraded hovertank has become the       allowed a slight decrease, that allowed      Drillson. Assigning most of the unit's      successfully produced item since the raid
+terror of the proving ground - unless       designers to add a pair of MML-5s to         mass and interior to the Infantry Bays      on Helm. With this in mind, the role of
+ambushed or confronting equally capable     replace the mixed missile launchers on       and a new 5-ton Cargo Bay, the new          the Vedette and made it the ideal
+units, the tank is capable of controlling   the design, simplifying the design.          `Transport' has received authorization for  candidate for the Upgrade, further
+the encounter and smashing other, less       Unable to match the devastating power       full production from the Lyran Quarter-     endearing it to crews.
+well-armed units with the LosTech           of the Condor's Gauss Rifle, crews are       masters Corps.                               Exercises have brought the Upgrade into
+weapon.                                     lobbying for further modifications            Future manufacture of the Drillson and     focus, however; several vehicles have
+ Attempting to protect it from close-in     including an ER-Large laser, claiming        Maxim is currently in doubt; the Maxim      been ruled `destroyed' due to the Ultra
+threats, the Condor is also the first unit  removal of the Machine Guns and second       has thousands of units across the Inner     jamming during combat, cooling the
+to experiment with the newly-designed       ton of LRMs would provide enough mass        Sphere, making it possible other states     enthusiasm felt by crews for the new
+A-Pods to deter ambush tactics against      for the change.                              could duplicate it, but Cyclops may not     weapon and a mechanical means of
+the tank. Infantry attacks have proven to    Engineers are still studying the request,   be able to meet the demand forecast to      clearing jammed ammunition has been
+be less of a concern given its high speed,  but the lack of salvage available to the     meet the future Clan Invasion. For now,     added as an essential upgrade for the
+and further refits are being planned to     LCAF means the proposal will likely wait     it seems to be more economical to           technology before its general release.
+remove the pods and concentrate on          for domestic production before               simply upgrade existing units.
+heavier armor as John advised.              becoming available.
+
+
+Bulldog Medium Tank                          Manticore Heavy Tank                         MML Carrier                                  Pike Support Vehicle
+
+Manufacturer: Quikscell Company              Manufacturer: Defiance Industries            Manufacturer: Joint Equipment Systems        Manufacturer: Canopus Industries Alpha
+
+Overview                                     Overview                                     Overview                                     Overview
+ Still conjectural due to the lack of         On the face of it, DI and the Manticore      Modified from the conventional LRM           John's description of advanced Pike
+vehicles to carry it, the Upgraded Bulldog   are the cutting-edge of the Lyran military.  Carrier, the MML Carrier is under            variants utilizing the Snub-PPCs
+removes the weaponry which gave it its       Behind the scenes, the Upgrade program       development by JES in the Federated          rediscovered in the New Dallas core and
+characteristic profile. Accepting a lighter  favors the lower-cost units Defiance has     Suns. Intended to provide security for       several systems still in development with
+loadout of Ferro-Fibrous Armor from the      not produced in generations. The             Lances of support vehicles rather than       equivalent masses prompted Katrina to
+Helm cache, the Bulldog will carry both a    inclusion of the Manticore, however, has     mixing launchers, the MML Carrier is         dispatch Intelligence agents to obtain
+MRM rack as its primary weapon with          provided a wedge into the trillions of S-    following the pattern suggested by John      copies of the Pike's technical specs from
+MML-3s providing the distinctive `ears'      Bills spent on military hardware as the F-   by keeping the main battery in the frontal   the Canopian manufacturer.
+on either side.                              C becomes a reality, and Defiance is         arc with a Turret and secondary battery       With further modeling and some work,
+ Crews are enthusiastic about the MMLs       working hard to cut a massive piece of       allowing close-in or flank defense to limit  a -FC-X variant has been designed as a
+replacing the SRMs in exercises, but the     that pie.                                    Turret weight.                               conjectural project for future production.
+prospect of relying on an unproven            Still, military advisors organizing the      Intelligence agencies have already noted    Until then, the Magestrix has already
+weapon still not revealed to the crews       Upgrade program were unanimous in the        a burst of activity at Quikscell facilities  been approached with a generous offer
+has left them proposing the Large laser      need to provide an effective deterrent       across both realms as preparations for       to license the design to Joint Equipment
+remain.                                      against `Mechs for the future Clan           mass-producing such designs override         Systems.
+ The resulting design is a definite          Invasion. Upgraded with Ferro-Fibrous        Security concerns. That nothing has
+improvement, but the objective of            Armor, designers have reduced the            leaked so far - to our knowledge -
+testing the MRM rack leaves it only          number of weapons to an ER-PPC and           justifies the draconian security cut-outs
+partially successful.                        MML-7 with A-Pods on the Front and           Quikscell executives are busy complain-
+                                             flanks to prevent ambushes at close          ing about to government representatives
+                                             range.                                       and nobility in both nations.
+                                              Seeking to find an advantage, Defiance       Still, trials of the new vehicle are going
+                                             is brutally using Capital to invest in the   very well, with glowing reports on the
+                                             manufacture of the new systems still in      versatility of the MML Carrier proving
+                                             development - Katrina is reluctantly         John right yet again.
+                                             allowing it, aware sources of supply close
+                                             to the front of the Clan Invasion will be
+                                             necessary. Fortunately, no technical
+                                             information is available to leak to
+                                             ComStar's ROM or other Intelligence
+                                             agencies yet.
+
+
+Rommel                                      Monitor Naval Vessel                         Demolisher                                   MRM Bombardment Vehicle
+
+Manufacturer: Defiance Industries           Manufacturer: Nav Hull                       Manufacturer: Trellshire Heavy Industries    Manufacturer: None
+
+Overview                                    Overview                                     Overview                                     Overview
+ The unexpected beneficiary of several       With the importance of advanced              Long considered a lethally effective city-   John's steadfast belief in the need for
+factors at once, the Rommel/Patton has      Artillery systems to the modern military,    fighter dreaded by Mechwarriors, the         these specialized units seems - again - to
+been recalled to, `Incorporate combat       the Arrow IV system is indispensable to      Demolisher Upgrade was a heated topic        have kernel of truth to them. Modified
+experience' by Defiance Industries.         many military units. The difficulty finding  among engineers and designers. Rather        from conventional support vehicles for
+Throwing over 5 years of field testing by   units capable of carrying the launcher       than take away from the established role     military exercises, the design has
+Hansen's Roughriders aside, engineers at    and a strategically significant amount of    the Demolisher fulfilled, the Upgraded       produced a series of favorable results
+DI have initiated a crash program to        ammunition has made several unusual          design simply adds Ferro-Fibrous armor       leading to enthusiastic suggestions for
+adapt the final configuration as described  choices more likely.                         to enhance the durability of the             modified ammunition types centered on
+by John.                                     Coastal defense ships (The `wet' naval      Demolisher.                                  the FASCAM round developed before the
+ Taking advantage of Helm-salvaged          vessels.) are providing a solution,           Due to the weight savings of the Armor,     creation of the Star League.
+Ferro-Fibrous Armor the Rommel              addressing the need for long-range anti-     a pair of A-Pods were fitted to the Left      Following the Turret-mounted design of
+manages to fit a Gauss Rifle, twin          ship and support weapons. Provided a         and Right flanks to help protect the tank    SRM and LRM carriers, the MRM
+Medium lasers and one of two Machine        pair of Arrow IV launchers, the Monitor is   in the urban environment best suited to      Bombardment Carrier is tentatively
+Gun in the Turret. Limiting it to a single  no longer required to close to short-        the design.                                  scheduled to be developed and
+Machine Gun mounted forward reduces         range to bring its main weapons to bear       Exercises are favorable and prove the       manufactured by Joint Equipment
+the ammunition problem he described,        insuring a longer engagement as `Mechs       effectiveness of these A-Pods, but an        Systems. Exercises have proved John's
+and the Rommel carries three A-Pods         and Conventional Fighters have to locate     improved vehicle will rely on new            suggestion of keeping a portion of the
+intended to protect the Rear and flanks     and engage further out from the              construction that incorporates more          tank's firepower out of the Turret to save
+from ambush instead.                        shoreline than practical.                    defensive weapons and equipment.             mass a useful one, so the design will be
+ Unable to produce the -FC-X due to the      Vulnerability to fast hovercraft are the                                                 expected to incorporate this moving
+inclusion of LosTech, Defiance has          chief weakness to be addressed in later                                                   forward.
+announced the failure and cancelation of    refits or new construction, as exercises                                                   The mass savings of a Fusion engine also
+the Patton, reducing the production line    prove the use of the Arrow IV system an                                                   make a significant improvement, but the
+to secretly produce conversion kits while   excellent weapon for these types of                                                       hurdle of a better engine will persist until
+awaiting domestic production of Armor       warship.                                                                                  the industrial revolution provided by the
+and the advanced Gauss Rifle.                                                                                                         recovery of the Helm core becomes
+                                                                                                                                      widespread.
+
+
+Partisan Heavy Tank
+
+Manufacturer: Kallon Industries
+
+Overview
+ The fall of Nanking has provided the F-C
+an important addition; Kallon Industries,
+makers of the Partisan Heavy Tank.
+While the Liaos will be unable to respond
+in the near future to the near-total
+decimation of the Confederation, steps
+are being taken to encourage Kallon
+Industries to move their facilities to
+another world deeper in the F-C.
+ With an equivalent amount of Ferro-
+Fibrous Armor, the main guns of the
+design have been replaced with LB-5X
+Autocannons able to fire specialized
+Cluster munitions.
+
+Future Variants
+ Exercises have confirmed the effective-
+ness of the Upgrade, but a 240 XL engine
+would remove ammunition constraints.
+Reduced to just 9 tons, the engine could
+be used in almost a dozen different units,
+reducing its cost of development.
+
+
+    battlemech           Locust                                      Stinger                                     Wasp
+
+      upgrades           Manufacturer: Archernar BattleMechs         Manufacturer: Coventry Metal Works          Manufacturer: Archernar BattleMechs
+                                            Defiance Industries                                                                    Defiance Industries
+ While politicians                                                   Overview                                                      General Motors
+negotiate and work to    Overview                                     Another Light `Mech considered too frail
+cement the political      The Locust serves in reconnaissance and    to endure combat with Clan militaries,      Overview
+alliance described in    quick strike missions before fleeing back   the Stinger is to be transferred to          Completing the lineup of Light recon
+the Fed-Com Accords,     to friendly lines. Previous iterations      security and other roles away from the      `Mechs the Wasp is being converted to
+scientists and           attempted to increase its offensive         battlefield rather than serve in the AFFC.  match its capabilities and roles more
+engineers struggle       potential, but with the discovery of the     Existing Stingers are being optimized for  closely with the Stinger. Built with a
+with the technical       Helm memory core the Locust has been        the delivering- and defending against       significant degree of similar electronics
+aspects of Star League   earmarked for increased emphasis as a       Battlearmor, with its Machine Guns          and components, the two `Mechs will be
+technology to develop    scout leaving the combat role to vehicles   removed for a second Medium laser.          deployed to security units together,
+the means to deter       or `Mechs more suited to battle, and the    This configuration has attracted some       training to provide security for command
+the fanatical Warrior    -FC-X carries a single LRM-5 to protect     interest, but the production line in the    units or second-line forces. Experienced
+Caste of the Clans.      itself when cornered.                       former Lyan Commonwealth is scheduled       Mechwarriors will be transferred to
+ Involving every level                                               for conversion to a new design yet to be    larger, more effective units to take
+of society, the Helm     Future Variants                             determined.                                 advantage of their experience and skills.
+core and the technical    With domestic production replacing
+resurgence of the        salvage or LosTech, designers hope to       Future Variants                             Future Variants
+Inner Sphere is the key  take advantage of Endo-Steel skeletal        No variants are being considered.           No variants are being considered.
+to the survival of the   members to add CASE and a Small laser
+nascent Federated-       to increase survivability. An Extra-Light
+Commonwealth.            Engine was considered to add either an
+                         Active Probe or ECM Suite, but was
+                         refused given the expense and fragility of
+                         the XL Engine and electronics.
+
+
+Commando                                      Javelin                                     Valkyrie                                      Firestarter
+
+Manufacturer: Arcturian Arms                  Manufacturer: Jalastar Aerospace            Manufacturer: Corean Enterprises              Manufacturer: Coventry Metal Works
+                  Coventry Metal Works                                                                       Defiance Industries                           Defiance Industries
+                  Maxell Metals, Inc.         Overview
+                                               Despite the need to optimize and           Overview                                      Overview
+Overview                                      commit to the mass-production of             With production of the Valkyrie begun         Normally restricted to command units
+ Previously chosen as one of the Light        military equipment that will best defend    in 3025 at Hesperus II, its status as one of  as a pure anti-Infantry unit, that
+`Mechs chosen for more emphasis by the        the F-C, Jalastar will continue to produce  the most heavily emphasized Light `Mech       proximity and restricted deployment
+future AFFC, the Commando uses Torso-         the Javelin into the next decade. Much      to serve in the AFFC is confirmed with        made it a suitable substitute for a
+mounted MMLs to provide flexibility           like the other units, the location of Jump  the new -FC-X variant to begin                dedicated scout `Mech equipped with a
+while adding a second Medium laser to         Jets and Heat Sinks has been changed        construction soon. The -FC-X sacrifices       Beagle Active Probe.
+add to its potential firepower and avoid      slightly to allow it to use water features  its Jump Jets for additional armor and         Seeking to protect the Firestarter as
+logistical concerns.                          to vent heat more efficiently.              lasers for logistic independence,             much as possible, the increased Ferro-
+ Plans to diversify production facilities in                                              accommodated with Double Heat Sinks,          Fibrous armor is aided by a TAG seeking
+the former Federated Suns are still being     Future Variants                             of which the Valkyrie is one of the           to provide additional deterrence from
+drawn up, but there are no shortage of         Due to the decision to emphasize other     lightest units to carry them so far.          units closing to attack it.
+offers given the importance of the design.    designs, the Javelin will be Upgraded to
+                                              the -FC-X standard as refit stations based  Future Variants                               Future Variants
+Future Variants                               around IndustrialMech production sites       As with all light `Mechs without the           Due to the decision to emphasize other
+ Arguments behind the scenes between          are organized.                              benefits of CASE, the argument for an XL
+senior officers aware of the Clan threat       Unlikely to effectively counter Clan       engine variant has been fierce but come       designs, the Firestarter will be Upgraded
+continue, as arguments to embrace an XL       units, the Javelin will likely continue to  to an end with the agreement of the           to the -FC-X standard as refit stations
+engine point out the opportunity to           serve in the former Federated Suns          Archon; until production of XL engines        based around IndustrialMech production
+match speeds with their Light `Mechs at       against less dangerous opponents.           and more complex construction material        sites are organized. As future production
+the risk of losing the engine completely                                                  ramps up, the new design will serve to        replaces the design as a scout the
+when the side Torsos are destroyed by                                                     bolster the new AFFC with distinction.        Firestarter will be converted to a more
+the superior range and damage of Clan                                                                                                   militant variant against other Inner
+weapons.                                                                                                                                Sphere militaries and Clan second-line
+                                                                                                                                        forces.
+
+
+Wolfhound                                    Vulcan                                     Whitworth                                   Blackjack
+
+Manufacturer: TharHes Industries             Manufacturer: Coventry Metal Works         Manufacturer: None                          Manufacturer: General Motors
+
+Overview                                     Overview                                   Overview                                    Overview
+ With a stunning appearance in the            With the concept of Battlearmor, the       No longer produced in the Inner Sphere,     Another of the slow units being pushed
+opening of the 4th Succession War, the       need to provide Battlemechs the means      the Whitworth has gradually begun to        from front-line units as too slow, the
+deficiencies in the Wolfhound have been      to kill unarmored Infantry will become     fade into the background. As a support      Blackjack is expected to perform best
+invisible to most casual onlookers.          outdated. The Vulcan, one of those         unit similar to the Valkyrie the Mech was   against Clan Light Stars and Infantry.
+Behind the scenes, future variants are       dedicated units, is being updated to face  undervalued, unable to serve in fast        Intended to work in Lances with the
+being considered as performance reports      other Battlemechs instead.                 lances and eventually relegated to the      Whitworth and other slow Mediums
+are being collated and analyzed.                                                        background. If the Dieron production        units, the Blackjack's heavy firepower will
+                                             Future Variants                            facilities can be seized by the LCAF,       be more noticeable.
+Future Variants                               The future Vulcans coming from CMW        however, continued production may be
+ Unable to produce the ER-Large laser        are being Upgraded with a Large laser      authorized.                                 Future Variants
+domestically, the Wolfhound -FC-X will       and MML-5, with a Medium laser as                                                       The Upgraded Blackjack uses twin Large
+sacrifice a single Medium laser and          backup. The new weapons package            Future Variants                             lasers and Double Heat Sinks to allow a
+convert to Ferro-Fibrous armor to            requires a switch to Ferro-Fibrous armor    The Upgraded Whitworths use Ferro-         high rate of fire, with a small Medium
+upgrade its main weapon to a PPC, with       and sacrifices half a ton in the process.  Fibrous Armor and remove the Jump Jets      laser battery. With 9.5 tons of Standard
+plans to convert it to an ER-Large laser or   The design is earmarked to eventually     to accommodate twin MML-9s - with the       Armor and only a slight overheat when
+ER-PPC as domestic production becomes        upgrade to a 240 XL, allowing it to        Medium lasers as backups the design         Alpha striking, its Jump Jets allow it to
+available.                                   increase the Armor protection              offers significantly increased firepower.   evade when necessary
+ An advanced Endo-Steel skeleton is a        significantly and adding a Small laser to   Due to the lack of production, once refit   In the future, the -FC-Y will finish the
+likely addition, allowing the Wolfhound      diversify its weapons.                     stations are in operation no further        conversion to Ferro-Fibrous armor, ER-
+to duplicate the advantages to carry a                                                  investments in the design are planned.      Large lasers, six Medium lasers, and a
+Beagle Active Probe like the Star League's                                                                                          pair of A-pods that serve as a final line of
+Mongoose BattleMech.                                                                                                                defense.
+
+
+Hatchetman                                 Phoenix Hawk                              Vindicator                                     Centurion
+
+Manufacturer: Defiance Industries          Manufacturer: Archernar Battlemechs       Manufacturer: Ceres Metals                     Manufacturer: Corean Enterprises
+                   Johnston Industries                        Coventry Metal Works                                                                     Jalastar Aerospace
+                                                                                     Overview
+Overview                                   Overview                                   Despite not serving the F-C in any            Overview
+ Following John's warning that it would     With accents on Infantry and Armored     significant numbers, the Vindicator was         A popular `Mech due to the strong
+rarely reach its target, the Hatchetman    vehicles taking precedence, the Phoenix   included in the Upgrade program due to         armor protection and good heat
+has been highlighted for an Upgrade to     Hawk is less dominant in the Scouting     the near-certainty that its production         dissipation, the Centurion was selected
+prevent its unfortunate reputation from    role. As the Clan Invasion approaches     facilities would eventually be absorbed as     for refits early in the process.
+being repeated. Because of the urban       the design has been singled out for less  part of Operation Rat due to the way the
+combat implicit in the its cumbersome      emphasis in the AFFC.                     Vindicator meshed with the Vulcan,             Future Variants
+Hatchet, it will be assigned to Medium                                               Whitworth and Blackjack.                        Replacing the armor with salvage from
+Assault Lances with the Whitworth,         Future Variants                                                                          the Helm cache, the Davion engineers
+Blackjack and Vindicator.*                  With excellent mobility, the `Mech uses  Future Variants                                immediately added a Gauss Rifle to
+                                           an ER-PPC to strike from a distance. As    With early Upgrades limited to ER-PPCs        replace the AC/10. Removal of the LRM
+Future Variants                            the weapon becomes available, refit       to prevent the Capellans from duplicating      rack for twin LRM-5s and a single ton of
+ This Upgrade takes the opportunity to     stations around the F-C will ensure it    the design, the eventual Upgrade path          ammo preserved the bulk of the
+make the Hatchetman more balanced          begins to reach second-line units soon    will see Double Heat Sinks required for        Centurion's firepower at the cost of the
+and as fast as possible with a XL 270-315  after.                                    the Plasma Rife, MML-5, and twin               rear-mounted Medium laser.
+fusion engine.                              A controversial Upgrade planned for      Medium lasers. The second Medium                Despite its performance, the Centurion
+ In order to accomplish this, the Upgrade  some time in the future, the -FC-Y        laser will eventually be sacrificed for        was reluctantly scheduled for
+adds Ferro-Fibrous Armor, Double Heat      upgrades to Ferro-Fibrous with a Large    CASE technology, due to the amount of          replacement as refit stations became
+Sinks, and a Medium laser battery in       Pulse laser rather than the ER-PPC.       ammunition carried by the design,              available to supply Upgrades due to the
+place of the AC/10.                                                                  replacing it once again with a Small laser.    limited potential of the design
+
+                                                                                     *Ceres Metals, the manufacture of the
+                                                                                     Vindicator, is a priority target for capture.
+
+
+Enforcer                                   Hunchback                                 Dervish                                      Shadow Hawk
+
+                                                     No Picture
+                                                      Available
+
+Manufacturer: Archernar BattleMechs        Manufacturer: Coventry Metal Works        Manufacturer: Archernar BattleMechs          Manufacturer: No domestic manufacture
+                   Defiance Industries                                                                 Arcturan Arms
+                                           Overview                                                    Coventry Metal Works       Overview
+Overview                                    Project Blackhawk has delivered a                                                      With only the Free Worlds League
+ Common across the AFFS, the Enforcer      successful variant in testing; With only  Overview                                     producing the design in the Inner Sphere,
+was chosen for the Upgrade program but     standard Medium lasers, the design is      While the DV-6Md Dervish found in the       the design released as part of the
+had few choices suitable to maintain the   capable of massive Alpha strikes with     Helm cache served the Star League, the       Upgrade program was left deliberately
+original theme behind the design.          only modest overheating. With Double      infrastructure to construct it is no longer  unattainable without Star League tech.
+                                           Heat Sinks now in full production, this   available and NAIS is still working with
+Future Variants                            upgrade is being considered for full      the units from Helm to convert the           Future Variants
+ Hoping to replicate the Clan Thor, the    production.                               design to Double Heat Sinks. The -FC-X         Newly equipped with Double Heat
+future Enforcer substitutes an LB 10X and                                            variant looks to be a step beyond its Star
+ER-Large laser for its signature weapons.  Future Variants                           League predecessor as it offers superior     Sinks, the removal of the Autocannon
+Saving mass through the use of Double       Due to the space taken up by Heat Sinks  defensive armament after the ammo bins       allows the Upgrade to carry an additional
+Heat Sinks, Ferro-Fibrous armor and the    and lasers, the options for advanced      run out.                                     Jump Jet and half-ton of armor.
+removal of the Small- and Medium lasers    weight-saving equipment are negligible,                                                Increasing the short-ranged firepower
+Jump Jets, a MRM-10 is added to            and no further variants are being         Future Variants                              with additional laser and missile systems
+complete the Upgrade.                      considered.                                Using Ferro-Fibrous Armor to reduce         that nearly double the damage potential
+ In the future, the removal of the Ferro-   Due to the potential of the design, the  mass with equivalent protection, the -FC-    of the -2H.
+Fibrous armor and the addition of an XL    Hunchback may be approved for             X adds a pair of Medium lasers and            The Shadow Hawk will be Upgraded to
+Fusion engine, Endo-Steel skeleton, and    increased production in the future.       enlarges its Torso-mounted missile           the -FC-X standard as refit stations based
+CASE would neatly duplicate the Thor                                                 launchers to LRM-15 with additional          around IndustrialMech production sites
+with Inner Sphere technology.                                                        ammunition.                                  are organized.
+
+
+Rifleman                                           Catapult                                    JagerMech                                 Orion
+
+Manufacturer: Precision Weaponry                   Manufacturer: None                          Manufacturer: Independence Weaponry       Manufacturer: Kali Yama Weapons
+                   Red Devil Industries                                                                          Kallon Industries                           Industries
+                                                   Overview
+                      Trellshire Heavy Industries   Despite not being produced by the          Overview                                  Overview
+                                                   Inner Sphere for hundreds of years, the      Looked at hopefully by the Upgrade        Built only in the Free Worlds League,
+                   Kallion Industries (CC)         survival of the Catapult has made it an     committee, John's input and the           the "Poor Man's Atlas" was regretfully set
+                                                   oddity on the battlefield. As part of the   JagerMech's record saw it labeled as      aside as the AFFC is unable to obtain the
+Overview                                           -FC-X program, the Catapult has been        unsalvageable despite the fondness of     design from the rival FWL. With only Star
+ Well known for fragile Armor in the rear          selected to carry Star League technology    the Federated Suns military for AC-       League salvage from the Helm cache
+arc, the design is built by several                that will improve its performance but       carrying `Mechs.                          authorized for use to Upgrade the design,
+companies including Kallion Industries at          foreign states consider LosTech.                                                      engineers petitioned the committee for
+Nanking, a priority target of Operation                                                        Future Versions                           additional options.
+Rat.                                               Future Variants                              Chosen to Upgrade as a final attempt to
+                                                    Selected to carry the Arrow IV, the        salvage the design, the JagerMech saw it  Future Variants
+Future Variants                                    Catapult side-steps the limits enforced on  steered to serve as the base of Project    The -FC-X variant of the Orion uses a
+ The -FC-X variant downsizes the AC/5s -           it by embracing Double Heat Sinks,          Warhawk.                                  variety of new technologies as well as
+an act that seems to reduce its efficiency.        allowing it to carry additional Armor and    Replacing the Autocannons with Large     salvage from the Helm cache to
+In exchange, however, the design                   ammunition.                                 lasers, the use of 14 Double Heat Sinks   modernize the design. A LB 10-X and
+removes its biggest deficiency while                Despite the interest around this variant,  neatly allows the JagerMech continuous,   Double Heat Sinks (Indistinguishable
+adding a pair of Medium lasers.                    the Catapult is not considered for          aimed fire. With the remaining tonnage    from SLDF issue.) serve as the basis, with
+ The design also converts to Double Heat           production since Artillery tanks found in   occupied by a MRM-10 and a ton of         a pair of MML-7s replacing both the LRM
+Sinks, making it capable of continuous             the cache are considered more practical.    ammunition, the JagerMech is scheduled    and SRM racks. With a ton of Armor
+fire.                                                                                          for Upgrades as refit stations became     removed, the design adds a pair of
+ Either an XL engine or E-S Internal                                                           available.                                Medium lasers.
+Structure would allow it to regain the                                                                                                    Unless the AFFC can license the design,
+firepower of the AC/5s with a second ton                                                                                                 refit stations will begin scheduling the
+of ammo, in standard or LB variants with                                                                                                 Orion's final Upgrade after the war.
+the sacrifice of two of the Medium lasers.
+
+
+Marauder                                     Thug                                      Awesome                                     Victor
+
+Manufacturer: Bowie Industries               Manufacturer: Earthwerks                  Manufacturer: None                          Manufacturer: Independence Weaponry
+                   Independence Weaponry
+                                             Overview                                  Overview                                    Overview
+Overview                                      Rare outside the FWL, the Thug was        The Awesome retained one of the most        With a combination of speed, armor
+ The -2R variants of the Marauder found      found among the salvage found in the      basic oversights of Star League designers;  and striking power, the Victor was
+in the cache were split between the 4th      cache. Future units are expected to       the lack of Double Heat Sinks. Once         nominated to address certain troublesom
+Royal Guards and NAIS; as part of the        exploit Star League technology to         Upgraded to the technology, the             issues with the design with the salvage
+Upgrade program, NAIS has completed          improve its performance, while in the     Awesome was able to fully embrace its       found in the Helm cache to reduce the
+its experiments and one has been set         mean-time, a secondary laser battery      potential and become the success of         likelihood other realms could imitate it.
+aside and sent to Sakhara for John.          offers increased offensive potential.     Project Warhawk.
+                                                                                                                                   Future Variants
+Future Variants                              Future Variants                           Future Variants                              Removing the AC/20 was key to solving
+ Embracing an all-energy loadout, the         Modified by NAIS, the mass reduction in   Armed with a fourth PPC, the Awesome       the range concern of MechWarriors,
+engineers at NAIS substituted a Large        Double Heat Sinks was converted directly  seems to have become a satisfied design     allowing the prototypes to substitute the
+Pulse laser in place of the AC/5. Using      offensive potential, with six Medium      as it uses a Guardian ECM system to         hard-hitting Gauss Rifle common to SLDF
+the left-over tonnage, a pair of Medium      lasers spread across the Torsos and Arms  protect itself.                             Royal upgrades. With the saved tonnage,
+lasers improved the close-ranged             of the `Mech.                              Mindful of damage to the complex           the Armor was changed to Ferro-Fibrous
+firepower, and while the CASE was             Future variants would see a conversion   electronics, a component unable to be       to maximize protection, with four
+removed for study an additional ton of       to MML-5s, offering an additional long-   reproduced by the Inner Sphere at this      Medium lasers added to provide
+Ferro-Fibrous Armor protects the frame.      ranged weapon with similar close-range    time, the -FC-Y removes the Small laser     additional firepower.
+ Beyond the -FC-X, a return to its original  characteristics.                          and ECM Suite for a pair of additional       Future upgrades suggest an XL engine
+Ballistic nature would exchange an XL                                                  Medium lasers.                              allowing the Victor to upgrade to an ER-
+engine and the Large Pulse for a Gauss                                                                                             PPC in the left arm, but the design is still
+Rifle and two tons of ammo. Endo-Steel                                                                                             being studied to determine the best use
+is not an attractive option, as the                                                                                                of the remaining space and tonnage.
+Marauder's internals are already quite
+full.
+
+
+Zeus                                       Stalker                                         Cyclops                                      Banshee
+
+Manufacturer: Defiance Industries          Manufacturer: Defiance Industries               Manufacturer: None                           Manufacturer: Defiance Industries
+                                                              StarCorps Industries
+Overview                                                      Trellshire Heavy Industries  Overview                                     Overview
+ An immense source of Lyran national                                                        With the loss of production facilities in    A contemporary of the Mackie, the
+pride, the Zeus was earmarked early in     Overview                                        the Succession Wars, the Cyclops is not      Banshee was eventually deemed a failure
+the decision-making process to benefit      Most common in the Lyran Common-               considered essential for the future AFFC,    at the close-assault role, with a weak
+from the Helm cache and Upgraded with      wealth, the existence of production             although the electronics are of interest to  weapons package the cost of a higher
+future technical developments.             facilities in both realms assured its           scientists and engineers.                    average speed that other Assaults.
+                                           inclusion in the Upgrade program.                                                             The new -FC-X builds off the -3S
+Future Variants                                                                            Future Variants                              introduced by DI, now anticipated to
+ With the Zeus' role as the premier        Future Variants                                  With Double Heat Sinks, Ferro-Fibrous       serve in the 4th Lyran Guards.
+Assault unit in the LCAF, the urgency       The strain on production facilities            Armor, and a Gauss Rifle replacing the
+behind the Upgrade program has seen a      manufacturing Double Heat Sinks                 AC/20 of the -10-Z, the design will          Future Variants
+return to the original Arm-mounted PPC,    severely impacts the Stalker, but future        eventually be replaced with dedicated         With the -FC-X requiring a rare XL
+the interference between weapon and        Upgrades are centered around better             Assault units that maximize firepower.       engine the more reasonable -FC-Y will be
+Engine shielding easily solved with        Heat dissipation with MML-9s and MRM-            While none of the Inner Sphere rivals       the design to serve in the AFFC. Using
+information gleaned from the New Dallas    20s substituted for the LRMs and SRMs.          field units that can compare favorably to    Triple Strength Myomer due to be
+core.                                       Bracket fire remains a necessity, with         the design, unless a decision is made to     removed by 3030, the Banshee carries an
+ With mass savings from converting to      the increase in long-range damage               begin manufacturing the design the           AC/20 with future variants upgrading it
+fourteen Double Heat Sinks, the addition   potential hopefully letting it be more          Cyclops will be phased out of the future     to a Gauss Rifle when domestic
+of a second ton of LRM ammunition and      effective against Clan opponents. Due to        AFFC with the proposed refit stations        production is available. Like the -3S, it
+significant addition of Armor protection   the amount of ammunition carried, CASE          either upgrading the existing units or       carries a pair of reliable PPCs and relies
+the Zeus easily compares to Federated      is expected to be involved in all future        salvaging valuable components before         on standard medium lasers for backup.
+Suns Assault units like the Victor.        variants with a slight reduction of its         scrapping or selling the remainder.           Seventeen and a half tons of standard
+ With technological developments still in  Medium laser battery and an additional                                                       Armor protects it, giving it protection
+the future, the use of MMLs has been       Double Heat Sink.                                                                            close to similar units.
+highlighted for further tests.
+
+
+Atlas                                        Mackie                                      Marauder II                                 Future Variants
+                                                                                                                                      No other variants have been designed at
+Manufacturer: Defiance Industries            N                                           Manufacturer: Blackwell Heavy Industries    this time, but an upgraded design with
+                   Independence Weaponry                                                 Overview                                    Clan technology has been prepared with
+                  Robinson Standard          Manufacturer: None                           With the Blackwell plant under             input from John with what he remember
+                   BattleWorks               Overview                                    observation by MI-4, an operation to        of the design.
+                                              With the decision to standardize the mix   steal the design is on hold as plans call
+Overview                                     and quality of the Mackies found in the     for the Dragoons to be convinced to                           **Apocryphal Content**
+ With production dominated by the            Helm cache, the design is expected to       declare their support for the Federated-     The belief John Smith will be provided a replacement
+Lyran Commonwealth and Federated             find its way into several front-line units  Commonwealth.                               `Mech from the Dragoons has led many to speculate on
+Suns, the sole production facility of Yori   including the 4th Royals RCT alongside the  Future Variants                             such a design.
+`Mech Works in the Draconis Combine is       Banshee, a `Mech it closely resembles.       With Star League components found in        My concept uses the common 300 XL fusion engine as
+slated for capture as part of Operation       Future production will take place at       the cache including an XL engine and        a weight-saving measure and reduces its Double Heat
+G�tterd�mmerung.                             Hesperus II if the Mackie proves itself in  Double Heat Sinks, the -FC-X compares       Sinks to 14, leaving Heat as a dangerous risk John will
+Future Variants                              the field as expected.                      well with the standard Marauder as it       have to monitor closely. With no other modifications,
+ The largesse from the Helm cache is         Future Variants                             carries a similar payload of ER-PPCs,       it has been adapted to a Commander's role while
+going to an Upgraded Atlas with a Gauss       Intended to be tested in the close-        Large Pulse laser, and additional           closely following the `Mad Cat' configuration.
+Rifle replacing the AC/20, with more         assault role, the -9Hb carries a Beagle     secondary lasers for self-defense.
+ammunition for the Gauss and LRM, new        Active Probe to protect the MechWarrior      The remaining tonnage is dedicated to      A RS has been included at the back as a starting point
+Double Heat Sinks, and Medium Pulse          from ambush.                                enhancing its electronics for senior        to make your own.
+lasers protecting the rear arc.               Considered a satisfied design, the         officers with both an Active Probe and
+ Future variants await domestic              Mackie will not be Upgraded further until   Guardian ECM and participating in           Marauder II -FC-X (John Smith)
+production of new MML systems, Gauss         the Ultra series of ACs reaches             Project: Mad Cat, equipping it with twin
+Rifles and Pulse lasers, with TAG installed  production in the distant future, with the  LRM-15s and three tons of ammo to           Technology Base: Inner Sphere (Standard)
+in the Head for defensive Artillery fire to  design sacrificing a single Medium laser    complete the distinctive profile described
+further deter Clan opponents at the cost     to accommodate the third ton of             by John.                                    Equipment                       Mass
+of a half-ton of Armor.                      ammunition for the larger Autocannon.
+                                                                                                                                     Internal Structure              10.0
+
+                                                                                                                                     Engine              300 XL      9.5
+
+                                                                                                                                               Walking MP: 3
+
+                                                                                                                                               Running MP: 5
+
+                                                                                                                                               Jumping MP: 3
+
+                                                                                                                                     (x2) Heat Sink 14 [28]          4.0
+
+                                                                                                                                     Gyro                            3.0
+
+                                                                                                                                     Cockpit                         3.0
+
+                                                                                                                                     Armor Factor        304         19.0
+
+                                                                                                                                                   Internal Armor
+
+                                                                                                                                                   Structure Value
+
+                                                                                                                                     Head                3       9
+
+                                                                                                                                     Center Torso 31 45
+
+                                                                                                                                     Center Torso (R)            16
+
+                                                                                                                                     R/L Torso           21 31
+
+                                                                                                                                     R/L Torso (rear)            11
+
+                                                                                                                                     R/L Arm             17 34
+
+                                                                                                                                     R/L Leg             21 41
+
+                                                                                                                                     Right Arm Actuators: Shoulder, Upper Arm, Lower Arm
+                                                                                                                                     Left Arm Actuators: Shoulder, Upper Arm, Lower Arm
+
+                                                                                                                                     W&E                 Loc Crit Heat Mass
+
+                                                                                                                                     Jump Jet            LL 1        2.0
+
+                                                                                                                                     Jump Jet            CT 1        2.0
+
+                                                                                                                                     Large Pulse Laser RT 2 10 7.0
+
+                                                                                                                                     Active Probe RT 2               1.5
+
+                                                                                                                                     LRM 15              RT 3 5 7.0
+
+                                                                                                                                     2 Medium Laser LA 2 3 2.0
+
+                                                                                                                                     Double Heat Sink LA 3           1.0
+
+                                                                                                                                     ER PPC              LA 3 15 7.0
+
+                                                                                                                                     CASE                LT 1        0.5
+
+                                                                                                                                     LRM 15              LT 3 5 7.0
+
+                                                                                                                                     Ammo (LRM) (24) LT 3            3.0
+
+                                                                                                                                     ECM Suite           LT 2        1.5
+
+                                                                                                                                     Jump Jet            RL 1        2.0
+
+                                                                                                                                     2 Medium Laser RA 2 3 2.0
+
+                                                                                                                                     Double Heat Sink RA 3           1.0
+
+                                                                                                                                     ER PPC              RA 3 15 7.0
+
+
+     aerospace            Seydlitz     Manufacturer: Shipil Company
+                          Sparrowhawk
+      upgrades            Corsair      Overview
+                                        Among the fastest fighters ever made, the Seydlitz combines high speed and long-range
+ Neglected since the                   firepower.
+fall of the Star League,
+the need to update                     Future Variants
+and rebuild both the                    With speed, heat dissipation and Armor providing the most important aspects of
+industrial base and                    Aerospace fighter design, the use of an XL Engine, ER-PPC and Double Heat Sinks is a
+Navy of the Federated                  given. Updating to Ferro-Aluminum armor allows a significant increase in protection, but
+Commonwealth is                        due to the significant development cost the use of F-A might be covertly restricted until
+essential.                             Reflective Armor can be openly produced.
+ These developments
+will be a major                        Manufacturer: Jalastar Aerospace
+undertaking as the
+current designs are                    Overview
+largely satisfied and                   Larger and stronger than the Seydlitz, the Sparrowhawk carries lighter weapons with
+new concepts will be                   shorter range. With range a key factor in the future Clan Invasion, the Sparrowhawk has
+necessary to take                      been earmarked for the support of ground forces.
+maximum advantage
+of the Star League                     Future Variants
+technology recovered                    Taking advantage of an XL Engine and Double Heat Sinks, the Sparrowhawk adds a
+in the Helm memory                     Beagle Active Probe to assist locating hidden units for its allies on the ground. In the
+core.                                  event they are called to provide air support, the weapons suite has been expanded to six
+ Until then, increased                 Medium and two Small lasers with the Standard Armor remaining until R-A can be
+production and new                     developed.
+weapons packages will
+provide a considerable                 Manufacturer: Wangker Aerospace
+advantage against the
+rest of the Great                      Overview
+Houses.                                 Highly maneuverable, the Corsair quickly became the darling of Davion pilots after the
+                                       -V12 eliminated the last of its design problems. The Corsair is likely to serve as a Naval
+                                       Strike Fighter during the transition before being replaced by a new modular design still in
+                                       development.
+
+                                       Future Variants
+                                        With mass and cooling vital for energy-based Fighters, the Corsair uses an XL Engine and
+                                       Double Heat Sinks as essential components. Additional fuel and longer-ranged weapons
+                                       are also considered essential given the danger of Clan Aerospace Fighters.
+
+
+Lucifer      Manufacturer: Lockheed-CBM Corporation
+Chippewa                        Wakizashi Enterprises
+Stuka
+             Overview
+              Dominating the Medium AeroSpace Fighter slot in the LCAF, the Lucifer will remain in service with an Upgraded design, but will be phased-
+             out in favor of a new, modular design still in development.
+             Future Variants
+              Designed with XL Engines, F-A Armor, and Double Heat Sinks the Lucifer II will carry significantly increased firepower. The fighter will be
+             deployed to deter hostile DropShips and Assault DropShips or serving as an escort for military DropShip convoys until Corvettes and Frigates
+             can be designed and built.
+
+             Manufacturer: Bowie Industries
+             Overview
+              The performance of the Chippewa Heavy Fighter is a near-perfect match to the Stuka, allowing military planners to approve both for a
+             transition to a new Heavy Aerospace design.
+             Future Variants
+              Pursuing the same standards as the other Upgrades, the Chippewa will convert to an XL Engine and Double Heat Sinks, with a significant
+             addition of F-A Armor to better protect the Chippewa .
+
+          Manufacturer: Lycomb IntroTechnologies, Inc.
+          Overview
+           Slightly larger than the Chippewa, a refit to carry the identical weapons payload will allow Pilots in both realms to share tactics and
+          ammunition types. With more armor but otherwise identical to the lighter design, the Stuka will remain in service until a new, modular design
+          can be designed and built.
+          Future Variants
+           With both fighters in service, military planners are unwilling to plan Upgrades that will complicate the merger of the two realms until a single
+          design has been approved and in mass production.
+
+
+record sheets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+the end
+
+       ..for now

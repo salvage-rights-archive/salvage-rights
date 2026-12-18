@@ -1,0 +1,282 @@
+SOURCE: https://drive.google.com/file/d/1qUfQqTYX_AFgVv6t_4HgZ4Xm9_NFh8Pu/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/zhukov_au/zhukov_au_rom_sldf_model_96c_howdah_block_ii_20261218.blk
+TITLE: Model 96C 'Howdah' (Block II).blk - The Zhukov AU
+
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Dropship
+</UnitType>
+
+<Name>
+Model 96C 'Howdah'
+</Name>
+
+<Model>
+(Block II)
+</Model>
+
+<year>
+2750
+</year>
+
+<originalBuildYear>
+2750
+</originalBuildYear>
+
+<type>
+IS Level 3
+</type>
+
+<motion_type>
+Spheroid
+</motion_type>
+
+<transporters>
+1stclassquarters:40.0:0
+crewquarters:119.0:0
+artsasfbay:6.0:4:1
+smallcraftbay:2.0:2:2
+cargobay:700.0:2:3
+</transporters>
+
+<SafeThrust>
+5
+</SafeThrust>
+
+<heatsinks>
+268
+</heatsinks>
+
+<sink_type>
+1
+</sink_type>
+
+<fuel>
+21000
+</fuel>
+
+<engine_type>
+1
+</engine_type>
+
+<armor_type>
+19
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+502
+342
+342
+325
+</armor>
+
+<Nose Equipment>
+(B) ISGaussRifle
+ISGaussRifle
+ISGaussRifle
+IS Gauss Ammo:120
+ISArtemisIV
+ISArtemisIV
+(B) LRM 20
+LRM 20
+LRM 20
+IS Ammo LRM-20 Artemis-capable:60
+(B) ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+ISArtemisIV
+</Nose Equipment>
+
+<Left Side Equipment>
+(B) ISGaussRifle
+ISGaussRifle
+ISGaussRifle
+IS Gauss Ammo:120
+ISArtemisIV
+ISArtemisIV
+ISArtemisIV
+(B) LRM 20
+LRM 20
+LRM 20
+IS Ammo LRM-20 Artemis-capable:90
+(B) ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+(R) (B) ISGaussRifle
+(R) ISGaussRifle
+(R) ISGaussRifle
+(R) IS Gauss Ammo:120
+(R) ISArtemisIV
+(R) ISArtemisIV
+(R) ISArtemisIV
+(R) (B) LRM 20
+(R) LRM 20
+(R) LRM 20
+(R) IS Ammo LRM-20 Artemis-capable:90
+(R) (B) ISERPPC
+(R) ISERPPC
+(R) ISERPPC
+(R) ISERPPC
+(R) (B) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAMS Ammo:252
+</Left Side Equipment>
+
+<Right Side Equipment>
+(B) ISGaussRifle
+ISGaussRifle
+ISGaussRifle
+IS Gauss Ammo:120
+ISArtemisIV
+ISArtemisIV
+ISArtemisIV
+(B) LRM 20
+LRM 20
+LRM 20
+IS Ammo LRM-20 Artemis-capable:90
+(B) ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+(R) (B) ISGaussRifle
+(R) ISGaussRifle
+(R) ISGaussRifle
+(R) IS Gauss Ammo:120
+(R) ISArtemisIV
+(R) ISArtemisIV
+(R) ISArtemisIV
+(R) (B) LRM 20
+(R) LRM 20
+(R) LRM 20
+(R) IS Ammo LRM-20 Artemis-capable:90
+(R) (B) ISERPPC
+(R) ISERPPC
+(R) ISERPPC
+(R) ISERPPC
+(R) (B) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAMS Ammo:252
+</Right Side Equipment>
+
+<Aft Equipment>
+ISArtemisIV
+ISArtemisIV
+ISArtemisIV
+(B) ISGaussRifle
+ISGaussRifle
+ISGaussRifle
+IS Gauss Ammo:120
+(B) LRM 20
+LRM 20
+LRM 20
+IS Ammo LRM-20 Artemis-capable:90
+(B) ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Aft Equipment>
+
+<Hull Equipment>
+ISNavalTugAdaptor
+AutoTacticalAnalysisComputer:SIZE:20.0
+</Hull Equipment>
+
+<structural_integrity>
+25
+</structural_integrity>
+
+<tonnage>
+15000.0
+</tonnage>
+
+<designtype>
+1
+</designtype>
+
+<crew>
+27
+</crew>
+
+<officers>
+4
+</officers>
+
+<gunners>
+10
+</gunners>
+
+<passengers>
+0
+</passengers>
+
+<marines>
+0
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<otherpassenger>
+0
+</otherpassenger>
+
+<life_boat>
+5
+</life_boat>
+
+<escape_pod>
+5
+</escape_pod>
+
+

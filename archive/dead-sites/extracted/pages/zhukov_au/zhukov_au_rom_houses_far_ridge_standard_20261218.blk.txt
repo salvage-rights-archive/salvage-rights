@@ -1,0 +1,239 @@
+SOURCE: https://drive.google.com/file/d/1usZ9v4hJCa1RQZRp2ihl_iy-_AQH9Wqc/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/zhukov_au/zhukov_au_rom_houses_far_ridge_standard_20261218.blk
+TITLE: Far Ridge (Standard).blk - The Zhukov AU
+
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Jumpship
+</UnitType>
+
+<Name>
+Far Ridge
+</Name>
+
+<Model>
+(Standard)
+</Model>
+
+<year>
+2550
+</year>
+
+<originalBuildYear>
+2550
+</originalBuildYear>
+
+<type>
+IS Level 3
+</type>
+
+<motion_type>
+None
+</motion_type>
+
+<transporters>
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+smallcraftbay:2.0:2:1
+1stclassquarters:620.0:0
+2ndclassquarters:350.0:0
+crewquarters:427.0:0
+cargobay:2850.5:2:2
+</transporters>
+
+<SafeThrust>
+0
+</SafeThrust>
+
+<heatsinks>
+303
+</heatsinks>
+
+<sink_type>
+0
+</sink_type>
+
+<fuel>
+1250
+</fuel>
+
+<armor_type>
+41
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+13
+13
+13
+12
+13
+13
+</armor>
+
+<Nose Equipment>
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Nose Equipment>
+
+<Left Front Side Equipment>
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Left Front Side Equipment>
+
+<Right Front Side Equipment>
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Right Front Side Equipment>
+
+<Aft Equipment>
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Equipment>
+
+<Aft Left Side Equipment>
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Left Side Equipment>
+
+<Aft Right Side Equipment>
+(B) Large Laser
+Large Laser
+Large Laser
+Large Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Right Side Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<structural_integrity>
+1
+</structural_integrity>
+
+<tonnage>
+350000.0
+</tonnage>
+
+<sail>
+1
+</sail>
+
+<grav_decks>
+100
+100
+</grav_decks>
+
+<designtype>
+1
+</designtype>
+
+<crew>
+46
+</crew>
+
+<officers>
+12
+</officers>
+
+<gunners>
+12
+</gunners>
+
+<passengers>
+100
+</passengers>
+
+<marines>
+25
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<life_boat>
+10
+</life_boat>
+
+<escape_pod>
+10
+</escape_pod>
+
+

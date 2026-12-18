@@ -1,0 +1,245 @@
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Warship
+</UnitType>
+
+<Name>
+Endeavour Long Range Explorer
+</Name>
+
+<Model>
+(Standard)
+</Model>
+
+<year>
+2505
+</year>
+
+<originalBuildYear>
+2505
+</originalBuildYear>
+
+<type>
+IS Level 4
+</type>
+
+<motion_type>
+None
+</motion_type>
+
+<transporters>
+smallcraftbay:6.0:3:1
+smallcraftbay:6.0:3:2
+dockingcollar
+dockingcollar
+1stclassquarters:680.0:0
+crewquarters:1141.0:0
+2ndclassquarters:700.0:0
+steeragequarters:550.0:0
+cargobay:82835.0:2:3
+cargobay:82835.0:2:4
+</transporters>
+
+<SafeThrust>
+2
+</SafeThrust>
+
+<heatsinks>
+392
+</heatsinks>
+
+<sink_type>
+0
+</sink_type>
+
+<fuel>
+25000
+</fuel>
+
+<armor_type>
+13
+</armor_type>
+
+<armor_tech>
+7
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+28
+24
+24
+24
+24
+24
+</armor>
+
+<Nose Equipment>
+ISHighResImager
+ISHypersprectralImager
+ISInfraredImager
+(B) Naval Laser 55
+Naval Laser 55
+(B) Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) PPC
+PPC
+(B) Medium Laser
+Medium Laser
+</Nose Equipment>
+
+<Left Front Side Equipment>
+(B) Capital Missile Launcher (White Shark)
+Capital Missile Launcher (White Shark)
+Ammo White Shark:40
+(B) Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) PPC
+PPC
+(B) Medium Laser
+Medium Laser
+</Left Front Side Equipment>
+
+<Right Front Side Equipment>
+(B) Capital Missile Launcher (White Shark)
+Capital Missile Launcher (White Shark)
+Ammo White Shark:40
+(B) Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) PPC
+PPC
+(B) Medium Laser
+Medium Laser
+</Right Front Side Equipment>
+
+<Aft Equipment>
+(B) Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) PPC
+PPC
+(B) Medium Laser
+Medium Laser
+</Aft Equipment>
+
+<Aft Left Side Equipment>
+(B) Capital Missile Launcher (White Shark)
+Capital Missile Launcher (White Shark)
+Ammo White Shark:40
+(B) Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) PPC
+PPC
+(B) Medium Laser
+Medium Laser
+</Aft Left Side Equipment>
+
+<Aft Right Side Equipment>
+(B) Capital Missile Launcher (White Shark)
+Capital Missile Launcher (White Shark)
+Ammo White Shark:40
+(B) Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) PPC
+PPC
+(B) Medium Laser
+Medium Laser
+</Aft Right Side Equipment>
+
+<Hull Equipment>
+ISLargeNavalCommScannerSuite
+</Hull Equipment>
+
+<Left Broadsides Equipment>
+(B) Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) PPC
+PPC
+(B) Medium Laser
+Medium Laser
+</Left Broadsides Equipment>
+
+<Right Broadsides Equipment>
+(B) Autocannon/5
+Autocannon/5
+IS Ammo AC/5:120
+(B) PPC
+PPC
+(B) Medium Laser
+Medium Laser
+</Right Broadsides Equipment>
+
+<structural_integrity>
+35
+</structural_integrity>
+
+<tonnage>
+500000.0
+</tonnage>
+
+<kf_core>
+1
+</kf_core>
+
+<sail>
+1
+</sail>
+
+<grav_decks>
+175
+175
+175
+175
+95
+</grav_decks>
+
+<crew>
+223
+</crew>
+
+<officers>
+28
+</officers>
+
+<gunners>
+18
+</gunners>
+
+<passengers>
+140
+</passengers>
+
+<marines>
+50
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<life_boat>
+27
+</life_boat>
+
+<escape_pod>
+54
+</escape_pod>
+

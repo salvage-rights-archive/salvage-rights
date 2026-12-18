@@ -1,0 +1,228 @@
+SOURCE: https://drive.google.com/file/d/1Te6jYBmQWj-IlAHKCWy52WIE2EsFxlAo/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/zhukov_au/zhukov_au_rom_sldf_provider_supply_20261218.blk
+TITLE: Provider (Supply).blk - The Zhukov AU
+
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Dropship
+</UnitType>
+
+<Name>
+Provider
+</Name>
+
+<Model>
+(Supply)
+</Model>
+
+<year>
+2680
+</year>
+
+<originalBuildYear>
+2680
+</originalBuildYear>
+
+<type>
+IS Level 2
+</type>
+
+<motion_type>
+Spheroid
+</motion_type>
+
+<transporters>
+smallcraftbay:2.0:2:1
+liquidcargobay:3185.0:1:2
+liquidcargobay:3185.0:1:3
+1stclassquarters:40.0:0
+crewquarters:140.0:0
+steeragequarters:50.0:0
+cargobay:6020.0:1:4
+</transporters>
+
+<SafeThrust>
+3
+</SafeThrust>
+
+<heatsinks>
+288
+</heatsinks>
+
+<sink_type>
+1
+</sink_type>
+
+<fuel>
+20000
+</fuel>
+
+<engine_type>
+1
+</engine_type>
+
+<armor_type>
+19
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+265
+265
+265
+252
+</armor>
+
+<Nose Equipment>
+(B) ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+(B) ISSmallPulseLaser
+ISSmallPulseLaser
+ISSmallPulseLaser
+ISSmallPulseLaser
+ISSmallPulseLaser
+</Nose Equipment>
+
+<Left Side Equipment>
+(B) ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+(R) (B) ISERLargeLaser
+(R) ISERLargeLaser
+(R) ISERLargeLaser
+(R) ISERLargeLaser
+(R) ISERLargeLaser
+(R) ISERLargeLaser
+(R) ISERLargeLaser
+(B) ISSmallPulseLaser
+ISSmallPulseLaser
+ISSmallPulseLaser
+ISSmallPulseLaser
+ISSmallPulseLaser
+(R) (B) ISSmallPulseLaser
+(R) ISSmallPulseLaser
+(R) ISSmallPulseLaser
+(R) ISSmallPulseLaser
+(R) ISSmallPulseLaser
+</Left Side Equipment>
+
+<Right Side Equipment>
+(B) ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+(R) (B) ISERLargeLaser
+(R) ISERLargeLaser
+(R) ISERLargeLaser
+(R) ISERLargeLaser
+(R) ISERLargeLaser
+(R) ISERLargeLaser
+(R) ISERLargeLaser
+(B) ISSmallPulseLaser
+ISSmallPulseLaser
+ISSmallPulseLaser
+ISSmallPulseLaser
+ISSmallPulseLaser
+(R) (B) ISSmallPulseLaser
+(R) ISSmallPulseLaser
+(R) ISSmallPulseLaser
+(R) ISSmallPulseLaser
+(R) ISSmallPulseLaser
+</Right Side Equipment>
+
+<Aft Equipment>
+(B) ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+(B) ISSmallPulseLaser
+ISSmallPulseLaser
+ISSmallPulseLaser
+ISSmallPulseLaser
+ISSmallPulseLaser
+</Aft Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<structural_integrity>
+20
+</structural_integrity>
+
+<tonnage>
+20000.0
+</tonnage>
+
+<designtype>
+1
+</designtype>
+
+<crew>
+30
+</crew>
+
+<officers>
+4
+</officers>
+
+<gunners>
+12
+</gunners>
+
+<passengers>
+0
+</passengers>
+
+<marines>
+0
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<otherpassenger>
+0
+</otherpassenger>
+
+<life_boat>
+6
+</life_boat>
+
+<escape_pod>
+0
+</escape_pod>
+
+

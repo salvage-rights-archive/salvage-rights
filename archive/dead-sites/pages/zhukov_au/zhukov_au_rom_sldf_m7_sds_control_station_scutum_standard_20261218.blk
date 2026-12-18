@@ -1,0 +1,250 @@
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+SpaceStation
+</UnitType>
+
+<Name>
+M7 SDS Control Station 'Scutum'
+</Name>
+
+<Model>
+(Standard)
+</Model>
+
+<year>
+2720
+</year>
+
+<originalBuildYear>
+2720
+</originalBuildYear>
+
+<type>
+IS Level 4
+</type>
+
+<motion_type>
+Aerodyne
+</motion_type>
+
+<transporters>
+artsasfbay:12.0:4:1
+smallcraftbay:2.0:1:2
+1stclassquarters:130.0:0
+crewquarters:511.0:0
+artsnavalrepairunpressurized:8000.0:1:4:f0
+cargobay:1850.0:2:3
+</transporters>
+
+<SafeThrust>
+0
+</SafeThrust>
+
+<heatsinks>
+113
+</heatsinks>
+
+<sink_type>
+1
+</sink_type>
+
+<fuel>
+7500
+</fuel>
+
+<engine_type>
+1
+</engine_type>
+
+<armor_type>
+11
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+25
+25
+25
+25
+25
+25
+</armor>
+
+<Nose Equipment>
+(B) ISGaussRifle
+ISGaussRifle
+ISGaussRifle
+IS Gauss Ammo:120
+(B) ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+IS LB 10-X Cluster Ammo:120
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:200
+(B) ISMediumPulseLaser
+ISMediumPulseLaser
+ISMediumPulseLaser
+</Nose Equipment>
+
+<Left Front Side Equipment>
+(B) ISGaussRifle
+ISGaussRifle
+ISGaussRifle
+IS Gauss Ammo:120
+(B) ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+IS LB 10-X Cluster Ammo:120
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:200
+(B) ISMediumPulseLaser
+ISMediumPulseLaser
+ISMediumPulseLaser
+</Left Front Side Equipment>
+
+<Right Front Side Equipment>
+(B) ISGaussRifle
+ISGaussRifle
+ISGaussRifle
+IS Gauss Ammo:120
+(B) ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+IS LB 10-X Cluster Ammo:120
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:200
+(B) ISMediumPulseLaser
+ISMediumPulseLaser
+ISMediumPulseLaser
+</Right Front Side Equipment>
+
+<Aft Equipment>
+(B) ISGaussRifle
+ISGaussRifle
+ISGaussRifle
+IS Gauss Ammo:120
+(B) ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+IS LB 10-X Cluster Ammo:120
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:200
+(B) ISMediumPulseLaser
+ISMediumPulseLaser
+ISMediumPulseLaser
+</Aft Equipment>
+
+<Aft Left Side Equipment>
+(B) ISGaussRifle
+ISGaussRifle
+ISGaussRifle
+IS Gauss Ammo:120
+(B) ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+IS LB 10-X Cluster Ammo:120
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:200
+(B) ISMediumPulseLaser
+ISMediumPulseLaser
+ISMediumPulseLaser
+</Aft Left Side Equipment>
+
+<Aft Right Side Equipment>
+(B) ISGaussRifle
+ISGaussRifle
+ISGaussRifle
+IS Gauss Ammo:120
+(B) ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+IS LB 10-X Cluster Ammo:120
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:200
+(B) ISMediumPulseLaser
+ISMediumPulseLaser
+ISMediumPulseLaser
+</Aft Right Side Equipment>
+
+<Hull Equipment>
+AutoTacticalAnalysisComputer:SIZE:64.0
+ISLargeNavalCommScannerSuite
+CasparDroneControlSystem
+</Hull Equipment>
+
+<structural_integrity>
+1
+</structural_integrity>
+
+<tonnage>
+20000.0
+</tonnage>
+
+<sail>
+0
+</sail>
+
+<grav_decks>
+200
+</grav_decks>
+
+<crew>
+83
+</crew>
+
+<officers>
+13
+</officers>
+
+<gunners>
+12
+</gunners>
+
+<passengers>
+0
+</passengers>
+
+<marines>
+0
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<life_boat>
+5
+</life_boat>
+
+<escape_pod>
+5
+</escape_pod>
+

@@ -1,0 +1,113 @@
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Aero
+</UnitType>
+
+<Name>
+Stuka
+</Name>
+
+<Model>
+(Drone Fighter)
+</Model>
+
+<year>
+2770
+</year>
+
+<originalBuildYear>
+2770
+</originalBuildYear>
+
+<type>
+IS Level 4
+</type>
+
+<motion_type>
+None
+</motion_type>
+
+<transporters>
+</transporters>
+
+<SafeThrust>
+5
+</SafeThrust>
+
+<cockpit_type>
+0
+</cockpit_type>
+
+<heatsinks>
+24
+</heatsinks>
+
+<sink_type>
+1
+</sink_type>
+
+<fuel>
+400
+</fuel>
+
+<engine_type>
+2
+</engine_type>
+
+<armor_type>
+19
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<armor>
+85
+68
+68
+56
+</armor>
+
+<Nose Equipment>
+ISLBXAC10
+ISLBXAC10
+</Nose Equipment>
+
+<Left Wing Equipment>
+ISERLargeLaser
+ISERLargeLaser
+</Left Wing Equipment>
+
+<Right Wing Equipment>
+ISERLargeLaser
+ISERLargeLaser
+</Right Wing Equipment>
+
+<Aft Equipment>
+</Aft Equipment>
+
+<Wings Equipment>
+</Wings Equipment>
+
+<Fuselage Equipment>
+ImprovedSmartRoboticControlSystem
+IS LB 10-X Cluster Ammo
+IS LB 10-X Cluster Ammo
+IS LB 10-X Cluster Ammo
+IS LB 10-X Cluster Ammo
+</Fuselage Equipment>
+
+<tonnage>
+100.0
+</tonnage>
+

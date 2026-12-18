@@ -1,0 +1,1252 @@
+SOURCE: https://drive.google.com/file/d/1Xj-fzpw5tC4a9HUiK7n3HharZHs3WB4X/view?usp=sharing
+LIVE FETCH: 20261218 UTC
+FILE: pages/battletechfanon/battletechfanon_battletech_xtro_delranes_combat_equipment_3059_20261218.pdf
+TITLE: BattleTech (XTRO) - Delranes Combat Equipment 3059.pdf - Delranes Military Equipment 3059 (BattleTech Fanon Wiki)
+
+DELRANES COMBAT EQUIPMENT (3059)
+
+
+                                        TA B L E O F C O N TEN TS
+
+Insid e Cover Pag e                  2  ArtPag e                                11  D OOM R D evelop m ents           37
+Table ofContents
+Forew ord                            3  Arm oury Section                        12  RA-1 Rang er                      37
+Cred its
+W ar IsTh e M oth er OfInvention     4  M -8 8 Keiler (SelfProp elled G un)     13  JM -6SM Sm ash erm ech            37
+Th e H elm M em ory Core
+Com e Th e Clans                     4  BrutusAssaultTank(Blaz er)              15  W H M -6D S`Energ y h am m er'    37
+W eap on D evelop m ent
+                                     5  RB-F1 Robber Fly                        17  N ew Tech , N ew Up g rad es      37
+      Ch em icalLaser
+      M ed ium Rang e M issile       5  TE-1LX Teufel                           19  BJ-1LAC Blackjack                 37
+      H y p er-Velop cty AutoCannon
+      Lig h tAutoCannon              5  M E-7M M inutem an                      21  CN -9 -H V Centurion              37
+      Th und erboltM issile Sy stem
+M ercenaries                         6  KTO-20KKinta ro                         23  D RG -1N -H V D rag on            38
+      Rosenritter:RosesOfSteel
+                                     6  TR-8 D Trap d oor                       25  CG R-1A8 Ch arg er                38
+
+                                     6  ARC-AG C-1 Arch er (Ag incourt)         27  Z EU-6S-RR Z eus                  38
+
+                                     6  M TR-5H M aelstrom (H otsp ur)          29  Striker Lig h tTank(LAC)          38
+
+                                     7  Y M -5SY m ir (D uch ess)               31  Ved ette M ed ium Tank(LAC)       38
+
+                                     8  D VS-2R D evastator (W ied erg ang er)  33  Po H eavy Tank(G arrison)         38
+
+                                     8  M SK-9 KG M ackie (Karl-G reat)         35  D em olish er AssaultTank(H VAC)  38
+
+                                     9                                              Close Call(Fiction)               39
+
+
+                                        FOREWORD
+
+                                          DELRANES MILITARY EQUIPMENT 3059
+
+     The history of the Inner Sphere is filled with tales of Mercenaries, of their brave, despicable, noble, heroic and monstrous deeds depending on whom you ask. Its also
+full of tales of individual MechWarriors, heroes, monsters, and everything else in between. And what often marks them out, apart from their skill at arms and their deeds is
+their `Mechs. The Black Widow's Warhammer, the Bounty Hunter's Marauder, Legend Killer, Yen-Lo-Wang, these are `Mechs that live in legend and story.
+
+     But these are an outlier, most Mercenary forces do not last long, coming together for a job and then drifting apart, or failing in their mission and ending their lives
+either on the battlefield, as prisoners, or simply vanishing, never to be seen again. And, likewise many `Mechs, from mass produced Wasps to FrankenMech's cobbled
+together in a backwater by a team of eager amateurs that might be the only example of their kind are forgotten. But some designs are fortunate enough to be noticed by
+firms, or are produced in limited runs for special roles. Just as common in this category are prototypes and special builds requested by only the most wealthy firms or
+individuals for testing or even offered for full scale production, or a small firm that takes a gamble and gets very lucky even in the face of the Inner Sphere's Military-
+Industrial Complex.
+
+     To be a MechWarrior who strikes it lucky like this is to become wealthy beyond their grandest dreams and to have a legacy that continues, even after the designer is
+dead and gone. In this book you will find some of the designs made through expediency, wealth, power and luck that would appear in the Inner Sphere during the Clan
+Invasion, as well as some attempts by the Great Houses to counter their enemies technological advantages.
+
+     First I'd like to thank you for checking this out and I hope you have as much fun reading it and enjoying the art as I did working to write it and working with the people
+who did the art and helped put this together.
+
+     I hope you have as much fun reading this as I did writing it and watching it come together.
+
+Steve
+
+Credits
+
+Writing by - Steven Cross,
+PDF Created by - Willis Teal
+Proof reading by - Nicolas Hausler
+Art by - Matt Plog - http://mattplog.deviantart.com/
+
+         WildCat 144
+         Octobomb - https://www.deviantart.com/octobomb
+
+This is a fan-made book and has no association or approval, implied or otherwise, from Topps, Catalyst Game Labs, InMediaRes, Piranha Games Inc or Harebrained Schemes
+LLC. No part of this work may be altered or sold for profit, nor otherwise circulated in any form other that in which it is published.
+
+
+DELRANES COMBAT EQUIPMENT (3059)
+
+                             WAR IS THE MOTHER OF INVENTION     systems such as the SRM and LRM launchers, already                Terran Hegemony design, and began producing the HEP-
+                                                                considered simple weapons themselves, many backwater              2X. By 3012, the Federated Suns would start selling
+      Conflict drives innovation; a millennia-old Terran        militias began replacing them with one-shot, unguided             Helepolis `Mechs to its ally, House Steiner, who were
+maxim, but one that remains ever relevant in the 31st           Rockets and guided mortar systems, respectively. Of course,       impressed-enough with the unusual `Mech to begin
+Century. Whilst the First and Second Succession Wars            these weapons were no true replacement for either missile         exploring the development of their own equivalent.
+incurred a horrifying cost in both human lives and inhabited    launcher, as Rocket Launchers lack the endurance for
+worlds, it was the long, grinding desolation of the Third       lengthy battles, and Mortars lack the punch and sheer range                                                 THE HELM MEMORY CORE
+Succession War that had, arguably, the greatest impact on       of LRMs, making them both unpopular with commanders at
+the state of the Inner Sphere.                                  the time.                                                               The discovery of the Helm Memory Core by the Gray
+                                                                                                                                  Death Legion in 3028 marked a turning point in the Inner
+      The loss of so much vital industry during the first two         The Draconis Combine would attempt a more                   Sphere's technological decline. A vast data bank containing
+Succession Wars in the century following the collapse of the    ambitious solution in replacing their guided launchers,           blueprints and specifications for many of the technologies
+Star League had gradually eroded the Inner Sphere's             developing a medium-range launcher firing large salvos of         lost of the last few centuries, its dissemination by the still
+technological state. By the time the Third Succession War       unguided rockets, similar to the one-shot Rocket Launchers,       fledgling mercenary company would stoke the flames of a
+began, so much data essential to producing and                  although with a conventional loading system. Although             technological renaissance throughout the Great Houses.
+maintaining many of the technologies developed during           ready for production in 3001, elitism in the Combine's            Despite the initial excitement, however, there was an
+the Star League-era was lost, beginning the era of lost         leadership would see the new weapon sidelined until nearly        understanding that it would take decades for the Inner
+technology, or LosTech.                                         half a century later, under different circumstances and           Sphere's industrial capabilities to be able to replicate Star
+                                                                leadership.                                                       League-era equipment, not to mention the necessary know-
+      As a consequence of the horrendous losses suffered                                                                          how to train the technicians to maintain it.
+during the prior wars, the armies of the Great Houses no              Even BattleMechs themselves would be threatened by
+longer possessed the manpower and equipment needed to           the worsening technological regression. `Mechs that weren't             The new industrial boom would spell an end to the
+launch major military operations. Instead, nearly the entirety  rendered extinct by their factories being bathed in nuclear       production of what began to be jokingly-referred to as
+of the 3rd Succession War would be marked by back-and-          fire were instead forced to be downgraded with inferior           `RetroTech', such as Rocket Launchers and `Mech-scale
+forth raids, with the goal of either seizing target military    components, whilst formerly-extinct designs would                 mortars. Given the spread of technical specifications for
+assets and technologies, or denying it to their owners          resurface for the first time in centuries. This would be the      guided missile systems, enabling some level of LRM and
+through their destruction, continuing the cycle of              case with the Mackie, the first BattleMech in history, which      SRM production on even low-tech planets, the need for
+technological decline.                                          would begin low-level production in the Lyran                     their RetroTech replacements would ultimately fade. By the
+                                                                Commonwealth in 2989.                                             3040s, these weapons can only be reliably found on the
+      Faced with an increasingly decrepit military industry,                                                                      poorest planets in the Inner Sphere, with examples trickling
+the Great Houses were forced to innovate in order to                  Little more than an armoured box on legs, the Mackie's      into the Periphery.
+protect their territories from the predations of their          simple, rugged construction made it an evident candidate
+neighbours. This came in the form of stop-gap technologies      to replace the more expensive and complex assault `Mechs                Given the wealth of reclaimed knowledge from the
+like the Binary Laser Cannon, and even adaptations of           popular within the Steiner realm. The appearance of Lyran         Helm Memory Core, it was inevitable that new technologies
+millennia-old weapon systems such as rocket launchers and       Mackies on the Marik and Kurita borders proved an                 would begin to see the light of day. The new-found
+mortars.                                                        unwelcome surprise for House Steiner's historic enemies,          understanding of complex composites used in advanced
+                                                                who soon learned not to underestimate the ancient design.         Star League-era autocannons would lead to the
+      The development of the Blazer Cannon came to be as a      Given the effectiveness of these machines, every Great            development of several new variations, centred around
+result of the increasing scarcity of particle cannons. Little   House began scouring their stockpiles for mothballed units,       either reduced weight or extended effective range.
+more than two Large Lasers fused into one weapon, the           especially the Capellan Confederation, who were eager for
+Blazer's obscene heat generation overwhelmed `Mech              any assault `Mech it can get its hands on. Each nation would                                                           COME THE CLANS
+coolant systems, and frequently damaged the weapon's            refit these Mackies with whatever equipment they had, and
+delicate components, leading to reliability problems.           these `Mechs would begin to appear all throughout the                   By 3050, the Inner Sphere was on the cusp of reaching
+Unable to solve it's myriad issues, the Blazer was all but      Inner Sphere.                                                     the technological standard of the Star League at the time of
+forgotten, with many prototypes left in scrapyards or                                                                             its demise. JumpShips, a piece of technology so vital to the
+warehouses.                                                           The similarly ancient, but hyper-specialized Helepolis      continued operation of the Great Houses that their
+                                                                would also find itself on the battlefield once again. An avid     destruction was virtually forbidden throughout the Inner
+      Obsolete equipment such as Rocket launchers and           user of field artillery, the idea of an artillery `Mech drew the  Sphere, saw more new units built in the last two decades
+`Mech Mortars would be used in the same vein as the Blazer.     Federated Suns into uncovering the blueprints for the old
+Lacking the industry or funds to obtain guided missile
+
+
+DELRANES COMBAT EQUIPMENT (3059)
+
+than the entire prior century combined. Likewise, rumours                  The primary drawback is the laser's reliance on a single-  would only allow the best in his nation's military. Defeated
+abounded to the possible reintroduction of the extinct               use chemical cartridge, requiring a dedicated feeding            from their wasted effort, the design team would put the
+Warship, although most dismissed these claims as                     system and storage bin like a ballistic weapon, however          MRM's blueprints in storage, hoping that their weapon
+preposterous, given the technical hurdles of such a large-           without the explosive volatility common to most forms of         would find acceptance some time in the future.
+scale project.                                                       ammunition. The Chemical Laser would enter limited
+                                                                     production in 3046 for use in Home Guard forces, who make              That time came when the Combine was faced with the
+      It would be the arrival of the invading Clans that year        particular use of cheap, ICE-powered combat vehicles. The        Clan blitzkrieg at their doorstep. Flush with new recruits in
+that the people of the Inner Sphere realized just how much           increased effectiveness of Capellan tanks refitted with these    the years following the War of 3039, combined with eased
+the Succession Wars had robbed centuries of potential                lasers has drawn the interest of the Confederation's             training requirements, the DCMS had a large number of
+technological innovation. Sporting hyper-lethal military             neighbours, with rumours of multiple attempted                   inexperienced and relatively unskilled, but intensely
+equipment, incredible medical technologies, and even                 infiltrations by MI6 and SAFE agents to seize their design       fanatical mechwarriors at its disposal. Recognizing the need
+entire fleets of black navy warships, the Great Houses were          blueprints.                                                      for a cheap, easily mass-produced, and especially unfamiliar
+poorly-equipped to meet the descendants of the exiled                                                                                 (to the Clans) weapon, Kanrei Theodore Kurita, lacking his
+SLDF on the battlefield.                                                                                        MEDIUM RANGE MISSILE  grandfather's arrogance, approved the MRM launcher for
+                                                                                                                                      production. Proving its worth against the Clans, the warriors
+      Among the desperation of the encroaching Clan                        The MRM would begin development in the early years         of the DCMS came to appreciate the potent weapon,
+juggernaut, however, there are those who went above and              of what would become the 3rd Succession War, when                viewing its inherent inaccuracy as nothing more than a
+beyond to turn scraps into effective weapons against the             concerns about the DCMS's ability to mass-produce missile        challenge to overcome.
+invaders. Such was the case with the Ymir BWP-3S and                 guidance systems reached a crescendo. Given the extensive
+Devastator DVS-3W, which began as FrankenMechs cobbled               damage done to the Combine's economic and transport                                               HYPER-VELOCITY AUTOCANNON
+together from anything that could be locally-sourced; to the         infrastructure during the first two succession wars, some
+blood, sweat and tears of the tech crews that made them              units, particularly garrison forces, were beginning to replace         A staple weapon within the Inner Sphere, the
+possible.                                                            their SRM and LRM launchers with RetroTech rocket and            autocannon remained a common sight throughout the
+                                                                     mortar launchers.                                                Succession Wars, weathering the ensuing technological
+      Such displays of ingenuity did not go unnoticed by the                                                                          decline thanks to its rugged simplicity. That didn't mean
+various `Mech manufacturers of the Inner Sphere. In many                   The design goal of the MRM was to provide a launcher       that the AC wasn't affected by this regression, as the LB 10-
+cases, the unique `Mechs themselves were purchased for a             capable of repeatedly firing large salvos of cheap, unguided     X's advanced light-weight composites and advanced cluster
+hefty sum, given their proven track record, making their             rockets with an intermediate effective range between that        munitions, and the Ultra AC-5's electromagnetic ammo feed
+pilots and creators rich overnight. Replications of these            of the SRM and LRM. The MRM rocket is essentially a              system became LosTech for some time, forcing the Inner
+custom FrankenMechs would sometimes become official                  modified long-range missile, with the guidance electronics       Sphere to use the centuries-old, `Standard' ACs for the
+refit packages, if not full factory models, leading to               and manoeuvring gear removed, along with a downsized             remainder of the Succession Wars.
+substantial profits for the manufacturer without the need            fuel compartment and the booster of the SRM, since testing
+for expensive and time-consuming development and                     showed that the rockets proved to be wildly-inaccurate past            The scare surrounding the possible LosTech status of
+testing periods.                                                     the 450 meter mark. What resulted was a munition roughly         particle cannons by the 3rd Succession War pushed the Free
+                                                                     half the weight and overall size of an LRM, allowing for an      Worlds League and the Capellan Confederation to seek an
+                                           WEAPON DEVELOPMENT        ammo bin to carry twice as many MRMs as the former. The          effective replacement through the creation of an `extended-
+                                                                     reduced diameter of the missile, courtesy of the absence of      range' autocannon. Under the Concord of Kapteyn, the two
+                                                     CHEMICAL LASER  bulky guidance fins, also required a much smaller launching      nations both began parallel development of this new
+                                                                     tube, increasing the total number of tubes that can be           weapon, with each attempting to increase projectile
+      A modernized take on millennia-old technology, the             packed within a launcher.                                        velocity through different means, whilst the Combine would
+Capellan Confederation's Chemical Laser was developed in                                                                              purchase production licenses for the final product.
+response to the limited effectiveness of energy weapons on                 The final product was a relatively simple and low-cost
+the many combustion-powered vehicles common                          weapon that, despite its overall inaccuracy compared to                House Marik scientists would take inspiration from the
+throughout the Confederation's military since the 4th                guided launchers, was capable of inflicting horrendous           common gyrojet infantry weapon. Rather than propelling a
+Succession War. By using chemical reactions to generate the          damage with a well-aimed shot. Whilst Coordinator Hohiro         projectile via explosive pressure like a traditional firearm, a
+necessary energy to power the laser, the Chemical Laser              Kurita praised the efforts of the design team, he shocked        gyrojet gun instead launched a rocket-propelled bullet out
+doesn't require heavy power amplifiers on non fusion-                them when he declared that the MRM was too crude a               of a perforated launching tube. Although more complex
+powered units and cooling systems, freeing a significant             weapon for the esteemed samurai of the DCMS, and that he         than the common cartridged projectile, the relative absence
+amount of weight for other equipment.                                                                                                 of recoil has made gyrojet guns ubiquitous in low or zero-g
+
+
+DELRANES COMBAT EQUIPMENT (3059)
+
+environments such as space stations and jumpships, since          old off to the Combine, who themselves made no headway                  Although some sacrifices were made, the test bed
+users can fire these weapons without being pushed                 in improving the weapon.                                          weapons were comparable to the Class 2 and Class 5
+backwards.                                                                                                                          Autocannons in performance, weapons seen on Davion
+                                                                        The Free Worlds League sold their autocannons on the        staples such as the Blackjack and Jagermech. Due to a
+      Upscaling this technology proved difficult. The weight      open market, particularly to mercenaries and gladiators,          downsized projectile, however, these weapons possess an
+of the rocket was greater than that of a traditional AC           who were interested in the prospect of a powerful new             inferior ballistic profile, reducing their effective range to that
+cartridge, which increased the weight of the resulting            weapon system. Whilst the HVAC's flaws were less apparent         of a comparatively larger autocannon class. What is most
+ammunition, and the unreliability of the rocket itself and its    in the short, intense combat of the arenas, which allowed         notable, however, is the weight savings, with both weapons
+stabilizing vents led to frequent problems with the munition      the weapons to be serviced before wear became an issue,           having shaved around a third of their overall tonnage from
+catching within the barrel and exploding, rendering the           mercenary commands found the weapon problematic. In               their parent designs.
+weapon unusable. The high-output fuel in the gyrojet round        some cases, weapon misfires caused ammunition cook-offs
+also produced a thick, black smoke behind the gun, which          that crippled the unit in question, and in others, the exhaust          Ultimately, these weapons were merely intended as
+could obscure the visibility of friendly units positioned         smoke created limited visibility in tight formations, forcing     proof-of-concepts, and were meant to exist solely to gather
+behind the firing unit. Under optimal operation, however,         them to spread apart. Some clever commanders have been            technical data on LosTech composites. This would change,
+these high-velocity gyrojet rounds proved incredibly              reported using the smoke to their advantage, however,             however, during a visit from the First Prince of the
+accurate, extending the autocannon's effective range              using HVAC-equipped units to create a smokescreen behind          Federated Suns, Hanse Davion, and his wife, the heir-
+anywhere from 33 to more than 50 percent over their               them, and launching indirectly-fired missiles from cover.         apparent of the Lyran Commonwealth, Melissa Steiner.
+standard counterparts.
+                                                                                                                  LIGHT AUTOCANNON        Having come to see the NAIS's endeavours in reverse-
+      House Liao's scientists took a much simpler approach                                                                          engineering the technologies from the Helm data, the two
+to boosting projectile velocity. By necking-down the barrel             The dissemination of the Helm Memory Core became a          monarchs observed a test-firing of the experimental guns,
+and increasing the size of the casing to incorporate a new,       source of great interest for the Great Houses in the second       as well as a full-scale mock-up of the planned production-
+experimental high-energy propellant, the Capellan AC was          quarter of the 31st Century. Replicating the various Star         grade LB 10-X. When Melissa queried the staff on the
+able to achieve a similar result to the gyrojet-assisted          League-era technologies lost during the Succession Wars           readiness of the light-weight autocannons for production,
+munitions.                                                        wouldn't be as simple as studying their schematics,               the scientists failed to provide an adequate answer.
+                                                                  however. In many cases, trial and error through test beds         Expressing equal interest in the weapons, First Prince Hanse
+      Much as was the case with the Marik gun, however, the       would be necessary in order to understand the specificities       Davion asked the scientists for a progress report as soon as
+Capellan autocannon was plagued with problems                     of an unfamiliar technology, and the means to replicate it        possible.
+throughout its development. Similarly-heavy to the gyro           on an industrial level.
+munitions, the sheer heat produced by the experimental                                                                                    Having promised the First Prince and Archon Designate
+propellant and the friction from the hyper-velocity rounds'             Traditionally lovers of the autocannon, the Davion half     an update within a month's time, the scientists flew into a
+sabots caused extensive wear to the weapon's rifled barrel.       of the Federated Commonwealth displayed a keen interest           panic, given that they had never intended for the test guns
+In one notable case, the gun's rifling was so mangled that        in uncovering the knowledge to remanufacture the                  to ever see a factory line. Following a frenzied period of late-
+the first round pulled out the barrel's inner lining altogether,  powerful and flexible LB 10-X AC. An advanced version of          night development at overtime hours, the developmental
+before the second round jammed itself in the warped barrel,       the Class-10 Autocannon, the LB 10-X was an improvement           team began to grow more confident that the weapons
+with the third impacting the second and completely                in nearly every metric, being longer-ranged, more compact,        would be viable on the battlefield. The simplification of the
+destroying the barrel. Although hoping that this was a freak      more heat-efficient and, most importantly, lighter than its       weapons' internals made them surprisingly durable, and the
+accident, extensive testing found that the barrel warping         parent weapon.                                                    loss of effective range over their `standard' counterparts was
+was a common issue, and the only solution was reducing                                                                              seen as a minor drawback to the weapons' vastly decreased
+the propellant charge, which nullified the main intent of the           Replicating the advanced composites and alloys that         weight.
+weapon.                                                           allowed the LB 10-X's reduced weight required significant
+                                                                  research and testing. In order to properly understand the               In only a few months' time, trial-ready autocannons
+      Ultimately, despite scientists privately labelling both     characteristics and capabilities of these cutting-edge            would be presented for testing, and would be swiftly
+versions of the Hyper-Velocity Autocannon as deeply flawed,       materials, FedCom scientists designed a series of test-bed        approved for production with the designation of Light
+they were nonetheless publicly advertised as viable               weapons, whose purpose was to see how extensively they            Autocannon. The Class-2 weapon would enter production a
+weapons, and began appearing within the militaries of the         can reduce overall weight through liberal use of these            year after the Class-5, due to attempts to increase the
+Concord member nations. The Capellan scientists' inability        materials throughout their construction, as well as               weapon's effective range. All testing of an upsized projectile
+to rectify the HVAC's flaws led to the entire team's execution    simplification of the loading mechanism for ease of use and       ended in failure, however, when the prototypes either had
+under the order of Chancellor Romano Liao, with their work        study during testing.                                             shell detonations within the barrel or breech as well as
+
+
+DELRANES COMBAT EQUIPMENT (3059)
+
+several catastrophic breach failures from the alloys' inability   than capable of intercepting the missile in flight posed a                  The Gray Death Legion's meteoric rise to fame after
+to withstand the increased pressures.                             significant threat. However when facing forces without this           their miraculous defence against Free Worlds attackers and
+                                                                  advanced system, the Thunderbolt Missile Launcher could               the simultaneous discovery of a LosTech memory core on
+                                  THUNDERBOLT MISSILE SYSTEM      be devastating, and it would go on to spread across the               Helm reshaped the mercenary landscape almost overnight.
+                                                                  militaries of the Great Houses in the 3060s.                          With many hoping to catch lightning in a bottle themselves,
+      The Thunderbolt was originally developed for use on                                                                               new merc units began to form at an unprecedented rate,
+the battlefields of Solaris, in the vicious gladiatorial battles                                                           MERCENARIES  right as the Federated Suns and Lyran Commonwealth
+that took place. Despite being of limited military use                                                                                  began building their forces for the impending 4th
+because of the inherent danger of strapping a large missile             Long a mainstay throughout the Inner Sphere,                    Succession War. This conflict would leave many
+to the exterior of a `Mech where an errant weapon strike          mercenaries have existed since the `sellswords' of ancient            MechWarriors dispossessed, and those that racked up debt
+might set off its fuel supply and warhead, House Liao would       Terran history. Although their use would wane during the              buying up increasingly more available `mechs would resort
+develop the system further under the Chancellorship of            relative peace of the Star League-era, primarily operating in         to forming their own mercenary commands to pay them off,
+Romano Liao, although development was initially ordered           the Periphery, its collapse following the Amaris Crisis would         further increasing the mercenary market boom.
+by her father.                                                    create the ideal environment for mercenary business to
+                                                                  thrive once-again. By the 3rd Succession War, every nation,                 Many of these new mercenary units would
+      The basis for the missile was actually the Arrow IV         both Spheroid and Periphery, would employ mercenary                   unfortunately find themselves in the coreward borders of
+artillery missile, but the guidance and electronics system for    commands to some capacity within their armed forces.                  the Inner Sphere when the Clans began their invasion. With
+which couldn't be produced since the end of the 2nd                                                                                     most possessing old hardware from the earlier Succession
+Succession War. The missile itself could be used, but                   Contrary to how most popular media portrays                     Wars, some even dating back to the beginning of the Star
+without its guidance system, the missile was just an              mercenaries, most units never exceed a Company in size,               League, these mercenaries were horribly outmatched by the
+inaccurate, long-range rocket that was far more expensive         with many fielding forces as small as a lance of `Mechs or            Clans' unfamiliar, bleeding-edge technologies and intense
+to produce and far less accurate than an artillery cannon.        vehicles, and some even being comprised primarily of                  training. Given the Clans' cultural disgust for sellswords,
+                                                                  infantry. Nonetheless, even a small mercenary unit is a               most of these defeated mercenaries would be passed over
+      However, the body of the missile itself held promise as     powerful asset in the right hands, and whilst the skill and           as Bondsman, being either left to die, or stranded on a
+it was a large round with considerable space for a payload,       discipline of a group can be anything from rag-tag to                 world now under hostile occupation and if captured by the
+and because of its size, it could be easily altered.              rivalling even the most elite house unit, each of them have           Clans, many were often executed out of hand.
+                                                                  the potential to alter the fate of an entire world.
+      Taking the Thunderbolt seen on Solaris as inspiration,                                                                                  Nevertheless, it was mercenaries who played a pivotal
+the Capellans' biggest challenge was creating a loading                 Given the hostile conditions faced in the mercenary             role in turning back the Clan attackers, as the Combine
+system for the missile. A simple rotary launcher was              business, most merc outfits are short-lived, as many fall             capital of Luthien would have likely fallen to Clans Smoke
+developed that would collect a round and rotate to bring it       apart from losses or disband after either a lucrative contract,       Jaguar and Nova Cat if not for Davion-sponsored
+up into a firing position. It was unfortunately bulky and         lack of funds, or clashing egos. Those that remain in                 mercenaries, most notably the Kell Hounds and Wolf's
+heavy, though its simplicity made it quite reliable.              business after multiple contracts often earn enough renown            Dragoons. Following the Truce of Tukayyid in 3052,
+                                                                  to catch the attention of House recruiters, where they can            mercenaries often led raids into the Clan occupation zones,
+      Four different missiles were made, all based on the         earn enough of a stable, safe income to enter the big                 where they were more evenly-matched against the less
+Arrow rocket, with the biggest common alteration being the        leagues.                                                              well-equipped and trained Clan second-line garrison units.
+use of a SRMs booster to increase flight speed and a                                                                                    Following a slew of heavily-publicized victories, featuring
+comparatively large fuel tank to give the weapons adequate              Names like the Kell Hounds, Wolf's Dragoons,                    tales of bravery and defiant last stands, a new generation of
+range. The missile body was lengthened or shortened               Northwind Highlanders and McCarron's Armored Cavalry                  hopeful mercenaries began applying for MechWarrior
+depending on the missile type with the rest of the room           are legendary throughout the Inner Sphere. With decades of            academies in droves, and a new surge of mercenary
+taken up by the fuse and the warhead. The largest missile         exemplary service and dozens of contracts under their belts,          applicants began flooding merc hubs such as Galatea, Arc-
+could deliver a punch similar to an AC-20 shell but with the      these companies are force multipliers for the fortunate few           Royal, and Outreach.
+range of an AC-10. Though the Confederation was                   who can afford their services, with military power on par
+seemingly on to a winning weapon, the 4th Succession War          with some Periphery states. Many live and die trying to                     It's safe to say that a new golden age of mercenaries is
+delayed development when prototypes were moved from               emulate these legends, hoping to become the next Morgan               taking hold throughout the Inner Sphere, and there's no
+Tikonov to deeper within the Confederation, and the               Kell or Jaime Wolf.                                                   shortage of young blood seeking fame, riches and glory,
+redevelopment of Anti-Missile Systems which were more                                                                                   whether in the trenches, or in the cockpit.
+
+
+ROSENRITTER: ROSES OF STEEL
+
+      Found ed by form er Ly ran m ilitary p ersonnel in th e        at od d s w ith h is p eers in th e Ly ran m ilitary , and h e w as all  Rosen r itter S k y K n ig h ts( A erospace)
+afterm ath ofOp eration G uerrero and th e resulting secession       too w illing to leave w h en th e Ly ran Alliance seced ed from          Two S quadr on s/ Veteran / Reliable
+ofth e Ly ran Alliance from th e Fed erated Com m onw ealth in       th e Fed erated Com m onw ealth , an act h e p erceived as               CO : Cap tain Olivier Pop lin
+3058 , th e Rosenritter are still relative new com ers to th e       traitorous.
+m ercenary m arket, but h ave alread y p roven th eir w orth                                                                                      Com m and ed by ace p ilot Olivier Pop lin, th e Sky Knig h ts
+fig h ting Cap ellan-backed forcesin th e reg ion now know n as      TACTICS                                                                  are m ad e up oftw o sq uad rons oflig h t, m ed ium and h eavy
+th e Ch aosM arch .Using th e consid erable p ersonalw ealth of            Th e Rosenritter are p roficient users ofcom bined -arm s          aerosp ace fig h ters, p rovid ing close air sup p ort, aerial
+its four found ers, th e unit w as able to set up a very cap able                                                                             intercep tion and p recision strikes ag ainst enem y g round
+com bined -arm sbattalion, w h ilst also p oach ing a num ber of     tactics, rely ing on rap id assault tactics by its m ech and             targ ets.
+talented p ilots, arm our crew s and sup p ort p ersonnelfrom        arm our units, w h ilst its infantry often cond ucts com m and o
+oth er m ercenary units.D uring itsm ostrecentop eration, th e       and assault op erations ag ainst both enem y com m and and               RO S E NRITTE R
+Rosenritter or Knig h ts ofth e Rose in Eng lish , sup p orted th e  controlnod es and enem y sup p ly lines w h en sup p orted by            Com m an din g O fficer : ColonelRich ard -H einrich D elling
+Arcad ians in recap turing th e Acam ar sy stem for th e             aerosp ace forces.                                                       E xecutive O fficer : M ajor W ilh elm Blum h ard t
+Fed erated Suns, cond ucting flanking op erations th at
+allow ed th em to strike th e rear ofenem y form ations.             SUPPOR T                                                                 S tren g th
+D rag oon Rating :B+                                                       W ith four d rop sh ip s, th e Rosenritter h as m ore th an        M ech s: 16
+                                                                                                                                              Veh icles: 24
+OFFICERS                                                             enoug h room to transp ortallitsassetsfrom p lanetto p lanet,            In fan tr y: 120 sold iersp lus12 lig h ttransp ortveh icles
+      Th e unit's CO, ColonelRich ard -H einrich D elling , is an    alth oug h itstillrelieson ch artered jum p sh ip sfor interstellar      A er ospace Fig h ters: 12
+                                                                     m obility .                                                              D r opsh ips: 4
+exp erienced com batant th at p articip ated in som e of th e
+m ost h eated conflicts of th e early 31st Century , includ ing      Rosen r itter S teel K n ig h ts( M ech )                                S teel K n ig h ts
+th e 4th Succession W ar, th e W ar of 3039 , and th e Clans'        Rein for ced Com pan y/ Veteran / Reliable                               CO : ColonelRich ard -H einrich D elling
+invasion ofth e Ly ran h alfofth e Fed erated Com m onw ealth .      CO : ColonelRich ard -H einrich D elling                                 XO : Cap tain Ly nn M cD onah ue
+D elling 'sd istaste for th e elitistnobility h ad alw ay sp uth im
+                                                                           Currently , th e SteelKnig h tsare m ad e up offour lances.        HQ L an ce ( Callsig n : Cuir assL an ce)
+                                                                     A lig h t scoutlance, tw o m ixed lancescom p osed ofm ed ium            CO : ColonelRich ard -H einrich D elling
+                                                                     and h eavy `M ech s, and a com m and lance m ad e ofassault              - BLR-1G b Battlem aster - Colonel Rich ard -H einrich
+                                                                     `M ech s. One of th e m ixed lances is entirely com p osed of            D elling
+                                                                     jum p -cap able `M ech s.                                                - BN C-5SBansh ee
+                                                                                                                                              - Z EU-5T Z eus
+                                                                     Rosen r itter Fir e K n ig h ts( A rm or )                               - Z EU-5SZ eus
+                                                                     Rein for ced Com pan y/ Veteran / Reliable                               - M obile H Q Veh icle and 3x W h eeled APC's
+                                                                     CO : M ajor W ilh elm Blum h ard t
+                                                                                                                                              S coutL an ce ( Callsig n : S pear poin tL an ce)
+                                                                           Th e Fire Knig h ts are a rath er lig h t unit, using p rim arily  CO : LieutenantD avid Lintz
+                                                                     h overtanks and VTOLs, but also p ossess an arm our lance                - D RT-4SD art
+                                                                     w ith h eavier tanks for fire sup p ort.In th e future, th e unit        - SCB-9 A Scarabus
+                                                                     p lans to ad d m ore h eavy arm our in ad d ition to p ossibly a         - W LF-2 W olfh ound "Teufel"- LieutenantD avid Lintz
+                                                                     lance ofartillery units.                                                 - VLK-Q D Valky rie
+
+                                                                     Rosen r itter Blood K n ig h ts( In fan try)                             1 stS trik e L an ce ( Callsig n : S word L an ce)
+                                                                     Rein for ced Com pan y/ E lite/ Fan atical                               CO : Cap tain Ly nn M cD onah ue
+                                                                     CO : M ajor W alter von Sch � nkop f                                     - AXM -1N Axm an - Cap tain Ly nn M cD onah ue
+                                                                                                                                              - FLC-8 R Falconer
+                                                                           Th e m ostelite unitofth e Rosenritter, th e Blood Knig h ts       - EN F-5D Enforcer
+                                                                     consist of four p latoons, of w h ich th ree are m ech aniz ed ,         - H CT-5SR H atch etm an
+                                                                     w h ilst th e fourth is an extensively -trained p ara-troop er
+                                                                     jum p infantry force led by M ajor W alter von Sch � nkop f
+                                                                     h im self.
+
+
+                                                  ROSENRITTER: ROSES OF STEEL
+
+2 n d S trik e L an ce ( Callsig n : S h ield L an ce)  Alexand er   1 stTan k L an ce ( Callsig n : Black L an ce)                 - Field G un s: G eneral M otors M -258 40m m
+CO : Cap tain Alexand er Tarasenko-Aum ann                           CO : M ajor W ilh elm Blum h ard t                             Autocannons (LAC /5)x4
+- EN F-5D Enforcer                                                   - VN L-K70r Von Luckner H eavy Tank- M ajor W ilh elm          Veh icles: G eneralM otorsM 1611 Lig h tTracked APC x4
+- CN 9 -D Centurion                                                  Blum h ard t
+- M AD -5D M araud er                                                - VN L-K70r Von Luckner H eavy Tank                            1 st Heavy Jum p In fan tr y Platoon ( Callsig n : D elta
+- M TR-6S M aelstrom "H otsp ur" - Cap tain                          - M anticore H eavy Tank(Stand ard )                           Platoon )
+Tarasenko-Aum ann                                                    - M anticore H eavy Tank(Stand ard )                           CO : M ajor W alter von Sch � nkop f
+                                                                                                                                    Task : Com m and o and Airborne Op erations
+Fire K n ig h ts                                                     Blood K n ig h ts                                              S tren g th : 30 m an (5 sq uad sw ith 6 m an each )
+CO : M ajor W ilh elm Blum h ard t                                   CO : M ajor W alter von Sch � nkop f                           E quipm en t:
+XO : Cap tain Peter Fries                                            XO : Cap tain M artin Buch h olz                               - Pr im ar y W eapon s: Fed erated -Barret M 61A Laser Rifle
+                                                                                                                                    Com batSy stem s
+1 stA r m or S tr ik e L an ce ( Callsig n : Red L an ce)            1 st M ech an ized Platoon , Tr ack ed ( Callsig n : A lph a   - S econ dary W eapon s: N ash an D iversified "Reaver"
+CO : Cap tain Peter Fries                                            Platoon )                                                      H eavy Vibroaxe
+- D rillson H over Tank(Stand ard )- Cap tain Peter Fries            CO : Cap tain M artin Buch h olz                               - Jum p Pack : Bow ie Ind ustriesL-Series056A
+- D rillson H over Tank(Stand ard )                                  Task : G eneralCom bat                                         Veh icles: transp orted by th e VTOL'softh e 2nd VTOLLance
+- Cond or H eavy H over Tank(Stand ard )                             S tr en g th : 28 m an (4 sq uad sw ith 7 m an each )
+- Cond or H eavy H over Tank(Stand ard )                             E quipm en t:                                                  S k y K n ig h ts
+                                                                     - Prim ary W eap ons:M y d ron M R332 AssaultRifles            CO : Cap tain Olivier Pop lin
+2 n d A r m or S trik e L an ce ( Callsig n : Blue L an ce)          - Second ary W eap ons: Arcturan Arm s S-66 Sup p ort          XO : Com m and er M aria Rom ero
+CO : LieutenantTillm an H ag ed orn                                  M ach ine G uns
+- D rillson H over Tank (Stand ard ) - Lieutenant Tillm an           Veh icles: G eneralM otorsM 1611 Lig h tTracked APC x4         1 stFig h ter S quadron ( Callsig n : G old S quadron )
+H ag ed orn                                                                                                                         CO : Cap tain Olivier Pop lin (Rap ier RPG -100 "Succubus")
+- D rillson H over Tank(Stand ard )                                  2 n d M ech an ized Platoon , Tr ack ed ( Callsig n : Beta     - 1 x Rap ier RPG -100
+- Cond or H eavy H over Tank(Stand ard )                             Platoon )                                                      - 1 x Rap ier RPG -200
+- Cond or H eavy H over Tank(Stand ard )                             CO : LieutenantH enry Stew art                                 - 2 x Lucifer LCF-R16
+                                                                     Task : G eneralCom bat                                         - 2 x Sey d litz SY D -21r
+1 stVTO L L an ce ( Callsig n : G r een L an ce)  Lieutenant  Klaus  S tr en g th : 28 m an (4 sq uad sw ith 7 m an each )
+CO : LieutenantKlausJah nke                                          E quipm en t:                                                  2 n d Fig h ter S quadron ( Callsig n : S ilver S quadr on )
+- H -7 W arrior Attack H elicop ter -                                - Prim ary W eap ons:M arx XX Laser Rifles                     CO : Com m and er M aria Rom ero (Lucifer LCF-R16)
+Jah nke                                                              - Second ary W eap ons: M ag na "Titan" H eavy Sup p ort       - 2 x Ch ip p ew a CH P-W 5b
+- H -7 W arrior AttackH elicop ter                                   Laser                                                          - 2 x Lucifer LCF-R16
+- H -7A W arrior AttackH elicop ter                                  Veh icles: G eneralM otorsM 1611 Lig h tTracked APC x4         - 2 x Sey d litz SY D -21r
+- H -7A W arrior AttackH elicop ter
+                                                                     3 rd M ech an ized Platoon , Tr ack ed ( Callsig n : G am m a  1 stD r opsh ip S quadron
+2 n d VTO L L an ce ( Callsig n : YellowL an ce)                     Platoon )                                                      CO : Lig h tCom m od ore CarlPrice
+CO : LieutenantAlice Freiberg                                        CO : LieutenantG ustav Tietg e                                 - G eiersburg - Union M ech Transp ort D rop sh ip
+- M arten Lig h t Scout H elicop ter (Stand ard )- Lieutenant        Task : Fire Sup p ort                                          (Stand ard )
+Alice Freiberg                                                       S tr en g th : 28 m an (4 sq uad sw ith 7 m an each )          - Sch attenburg - Seeker Com bined Arm s Transp ort
+- M arten Lig h tScoutH elicop ter (Stand ard )                      E quipm en t:                                                  D rop sh ip (Stand ard )
+- Karnov UR Transp ortVTOL(Stand ard )                               - Prim ary W eapon s: M y d ron M R332 AssaultRifles           - Rentenburg - Leop ard Lig h t M ech Transp ort D rop sh ip
+- Karnov UR Transp ortVTOL(Stand ard )                               - S econ dary W eapon s: D eltaD art Sh ortbow Tw o-Sh ot      (Stand ard )
+                                                                     SRM Launch ers                                                 - M arienburg - G az elle Veh icle Carrier D rop sh ip
+                                                                                                                                    (Stand ard )
+
+
+
+
+DELRANES COMBAT EQUIPMENT (3059)
+                 ARMOURY SECTION
+
+
+M-88 KEILER (SELF PROPELLED GUN)                                                                                                 15-tube LRM launchers, the first use of the hull for direct fire
+                                                                                                                                 support, although its weak armour still forces it to remain at
+      The formation of the Armed Forces of the Federated          on, being essentially the same, stable tracked chassis, but    the edge of the LRM's effective range. A similar, though later
+Commonwealth (AFFC) had presented the Davion and                  with light armour and a simple, low-cost, off-the-shelf        refit, named the M�rser, mounts a pair of medium-class
+Steiner halves of the nascent hybrid nation with a                military communications system. Most notably, the M-88         Mortar systems, granting it the ability to conduct strikes
+mammoth logistical challenge. Given that both component           possesses a modular engine bay, allowing the vehicle to        against units mounting point-defence systems that would
+realms had significantly different administrative systems, it     swap between two different fuel cell power packs in as little  normally defeat missile weapons. The last and most
+was essential to standardize all aspects of the AFFC in order     as two hours. In cases where mobility is paramount, the        noteworthy use of the M-88 platform was the Eber (male
+to ensure that it can operate smoothly and efficiently.           larger cell is capable of propelling the M-88 over 60 kph.     pig), which eschews long-range weapons altogether for a
+Among the first changes was the widespread adoption of            However, where endurance is needed, a smaller, more            mammoth LB 20-X Autocannon, changing its role to that of
+the Federated Suns' Regimental Combat Teams (RCT) into            compact fuel cell, capable of roughly 50 kph, is mounted,      a mech destroyer, like the Hetzer it was designed to replace.
+the Lyran half of the Realm, which had led to further calls for   allowing an enlarged ammunition bay to be mounted for
+standardization, including the creation of new military           extended bombardment missions.                                 Mass: 30-tons
+equipment to simplify the logistics of supply and                                                                                Chassis: Federated-Krupps CVT-30
+maintenance.                                                            The choice of cannon caused much debate between          Powerplant: Brennstoffzelle-90 Series 1 Fuel Cell
+                                                                  the Davion and Steiner engineers, as both had designed
+      This new project was far reaching, as its proposals         their own gun, each built around the `Thumper'                    Cruising Speed: 32kph
+included everything from new infantry rifles with shared          specifications. Those from the Lyran side wanted their larger     Maximum Speed: 54kph
+power packs and transport vehicles, to tanks and                  122mm gun, citing that its larger bursting charge made the     Jump Capable: No
+BattleMechs. The concept of shared `Mechs faced the               weapon easier to use, whilst those from the Davion side        Armour: KAW Lite Type 1 Standard
+greatest hurdles, however, as few BattleMech                      wanted to use their 105mm cannon, which possessed the          Armament:
+manufacturers were willing to share their own proprietary         same Multiple Round Simultaneous Impact (MRSI)                    1 x L-52 105mm Thumper Artillery Cannon
+designs with another company and retool their lines to            capabilities of the Davion Long Tom piece. Taking into         Primary Production Facility: Skye, Robinson, Tharkad,
+manufacture new components, threatening legal                     consideration the 105mm's improved fire rate, more             Target and Tracking System: Geo-Lock R454
+ramifications should they be forced to do so. Nonetheless,        compact ammo bins, and the fact that the advanced              Communications System: RD-8 Cold-Fox
+the program would yield a number of new combat units,             targeting system would reduce the M-88's crew from 3 to 2,
+including those suited to unconventional warfare.                 the AFFC would choose the smaller gun, now designated          Type: M-88 SPG
+                                                                  the L-52, as the M-88's dedicated weapon.                      Technology Base: Inner Sphere (Advanced)
+      Both the Davion and Steiner realms have historically                                                                       Tonnage: 30
+been avid users of field artillery. Unfortunately for the               The M-88 would be given the designation of Keiler, the   Battle Value: 222
+Federated Commonwealth, both of its halves used                   German name for a male boar, and would debut alongside a
+drastically different weapons systems, with the Lyrans            new iteration of the J-27 Ordinance Transport, dubbed the      Equipment           90 Fuel Cell          Mass
+opting for brute force with its massive 305mm Long Tom            Mule for its ruggedness. In order to prevent any form of       Internal Structure  3                     3
+Artillery, whilst the Suns preferred ingenuity with its multi-    perceived favouritism, the Keiler's chassis is produced in     Engine              5                     4
+shot 203mm gun. A complex weapon, the Davion-designed             both halves of the Commonwealth, with the cannon                                   1
+artillery utilized an advanced loading and fire-control           sourced from the Davion half, and the Fuel Cells from the         Cruising MP:                           0
+system that can fire three rounds within a few seconds, and       Steiner realm. Although such an arrangement did create            Flanking MP:           48              1.5
+calculate the optimal trajectory to ensure that all three         logistical bottlenecks, the first units would be produced in   Heat Sinks:         Internal              0
+rounds impact the same area within milliseconds of each           time for the War of 3039, and would appear in growing          Control Equipment:  Structure             3
+other. Given that not only the 12-inch Lyran piece would be       numbers throughout the conflict.                               Power Amplifier:    3
+incompatible with the smaller Suns munitions, but every                                                                          Armor Factor:       3/3        Armor
+other artillery system in both realms were also different               The M-88 platform's ease of transport and                                    3          Value
+calibres each, a new gun for use by both halves of the AFFC       straightforward maintenance led to the proposal of                Front                       14
+would be approved for development, with its own                   expanding the vehicle's use to different roles. Maintaining       R/L Side                    12/12
+dedicated unit for field it.                                      the Keiler's porcine nomenclature, the Bache (female boar)        Rear                        10
+                                                                  would replace the Keiler's Thumper with a formerly-LosTech
+      Massing 30 tons, the M-88 Self-Propelled Gun is a           Arrow-IV Artillery missile system, allowing the platform to    Weapons and Ammo    Location Critical     Tonnage
+lightweight, low cost, and compact artillery unit that can be     conduct precision strikes against targets designated by the    Thumper             Front 15              15
+easily transported to and from the battlefield. The M-88 has      similarly-reintroduced TAG system. The Frischling (boar        Thumper Ammo (60)   Body 3                3
+few differences from the civilian heavy lift vehicle it is based  piglet) is a less advanced modification that mounts a pair of  CASE                Body 1                0.5
+
+
+
+
+BRUTUS ASSAULT TANK (BLAZER)                                                                                                       Mass: 75-tons
+                                                                                                                                   Chassis: KWW-TAV-75
+      The sudden, shocking invasion by the SLDF's                the power of two large-class lasers into a single weapon.         Powerplant: Rawlings 225 Fusion
+descendants had thrown the Inner Sphere into turmoil.            With only a 50% increase in power over two Large Lasers, in
+Directly in the path of the Clan onslaught, the militaries of    combination with the limitations of cooling technology of            Cruising Speed: 34kph
+the Federated Commonwealth, Free Rasalhague Republic,            the time, the Binary Laser project would languish to the             Maximum Speed: 56kph
+and the Draconis Combine had to frantically redeploy units       current day. Having access to a stockpile of these weapons,       Armour: Kressly Stoneskin 45k
+to stem the tide of OmniMechs that were quickly                  however, DOOMR's scientists realized that the Binary              Armament:
+conquering their worlds. Faced with a technologically-           Cannon's firepower, even if unoptimal, had the capability to         1 x GBC-100 Blazer Cannon
+superior foe attacking from an unexpected direction, most        severely-damage, if not disable, light Clan OmniMechs in a           1 x Delta Dart LRM-20
+House units merely served as practice for the extensively-       single hit. Given that the Clans showed a particular lack of         2 x Federated SuperStreak Steak SRM-2
+trained Clan warriors, barely slowing down the advancing         regard for combat vehicles, DOOMR theorized that                     2 x M100H Machine Guns
+blitzkrieg.                                                      outfitting one with a Binary Laser could grant the element        Primary Production Facility: TharHes Industries Plant 2
+                                                                 of surprise that Hanse Davion was aiming for.                     Target and Tracking System: Dwyerson Mark XII
+      Although the discovery of the Helm Memory Core had                                                                           Communications System: Angst Clear Channel 3
+ended the era of LosTech throughout the Great Houses, the              Replacing the pair of lasers with the Blazer Cannon
+proliferation of these rediscovered technologies were still      proved straightforward, given the close placement of the          Type: Brutus Assault Tank
+victim to logistics. With it taking decades for factories to be  lasers on the original model. Less straightforward was the        Technology Base: Inner Sphere (Experimental)
+built or retooled, and supply lines to be established, many      modified LRM launcher, which now resided in a unique pop-         Tonnage: 75
+House units had to make due with technologies centuries          up mount that reduced the tank's profile whilst the weapon        Battle Value: 1,189
+behind that of the Star League. With this in mind, First         was in standby. The SRM launchers were replaced with twin
+Prince Hanse Davion authorized the creation of a design          Streak launchers, reducing potential firepower in exchange        Equipment                    225 Fusion          Mass
+group to provide solutions to fighting Clan forces using         for increased missile accuracy, and twin machine-guns were        Internal Structure           3                   7.5
+available technology.                                            placed in the turret to discourage Clan Elemental suits.          Engine                       5                   15
+                                                                                                                                                                16
+      In what can be best described as `a collection of mad            Survivability was also a particular focus of the project,      Cruising MP:                                  6
+scientists, barn yard inventors and pyromaniacs', the            with the tank's armour increased by four tons, nearly half-          Flanking MP:           200                    4
+Department of Ordinance and Military Research, or DOOMR,         again its prior coverage. This increase prioritized the Brutus'   Heat Sinks:         Internal                     0
+was founded, an acronym that appealed to Hanse's sense of        side protection, nearly doubling armour thickness, whilst         Control Equipment:  Structure                    2
+humour. Essentially locked in a warehouse of spare parts,        the rest was applied to the tank's front, making the vehicle      Power Amplifier:    8                            12.5
+these engineers had full freedom to build anything they can      far more durable with ideal positioning. Completing this          Turret:             8/8
+that would take the Clans by surprise.                           upgrade was a CASE system protecting the tank's missile           Armor Factor:       8                  Armor
+                                                                 and MG ammo stores, which would redirect the force of an                              8                  Value
+      It was immediately observed that the Clans commonly-       ammo explosion, sparing the vehicle and crew in such an              Front                               49
+fielded light units on the front-lines, likely due to the        event, a popular upgrade among tank personnel.                       R/L Side                            40/40
+Clanners' confidence in their hyper-advanced weapons,                                                                                 Rear                                31
+which were usually more powerful, longer-ranged, and                   Proving to be cheaper, easier to refit, and generally          Turret                              40
+often even lighter than their Spheroid counterparts. Clan        more viable than DOOMR's other big project, the
+technology didn't increase their `Mechs' durability, however,    `SmasherMech' Jagermech armed with assault-class                  Weapons and Ammo             Location  Critical  Tonnage
+and light Clan OmniMechs such as the Koshi, Uller and            autocannons, the Brutus Blazer refit kit was approved for         2 Streak SRM 2s              Front     2         3
+Puma could still be disabled with a single, solid hit, which     production and subcontracted to several companies, so that        LRM 20                       Turret    5         10
+can prove to be decisive during these conflicts. This insight    these kits could quickly reach the front lines. Although the      2 Machine Guns               Turret    2         1
+had led to the development of one of DOOMR's most                dissemination of these kits was slow to start, the first RCTs     Binary Laser Cannon          Turret    4         9
+successful projects, an unusual upgrade of the Brutus            would begin to receive Brutus Blazers in 3051 and the tank        LRM 20 Ammo (18)             Body      3         3
+Assault Tank.                                                    would see its first conflicts against the Clans, proving to be a  Half Machine Gun Ammo (100)  Body      1         0.5
+                                                                 popular unit in slowing the Clan advance.                         CASE                         Body      1         0.5
+      The Binary Laser Cannon was an experiment dating to                                                                          Streak SRM 2 Ammo (50)       Body      1         1
+the early 30th Century that attempted to combine
+
+
+
+
+RB-F1 ROBBER FLY                                                                                                                           Mass: 25-Tons
+                                                                                                                                           Chassis: ST-W-X
+      In a bid of desperation to boost their industrial capabilities        The bulk of the Robber Fly's firepower comes in the form       Powerplant: GM-150 XL Fusion
+following their disastrous losses in the 4th Succession War, the      of 3 Omicron 3000 Medium Lasers, which allow it to deal
+Capellan Confederation would begin a joint BattleMech                 substantial damage to similarly-sized scout `Mechs. Originally          Cruising Speed: 64kph
+developmental program with the Free Worlds League. Given              spread throughout the chassis, a proposal to ease maintenance           Maximum Speed: 96kph
+the slow spread of new technologies that both their neighbours        saw all three lasers mounted within a bulky housing in the           Jump Capable: 180 Meters
+were beginning to field in increasing numbers, both the CCAF          `Mech's right arm, a change that maximizes the Robber Fly's fire     Armour: Hellespont Battleplate.
+and FWLM were scrambling for an advanced, yet relatively low-         radius, but risks the `Mech losing most of its firepower with a      Armament:
+cost BattleMech that can fight on even footing with the latest        lucky or precise hit to the arm. A head-mounted Small Pulse             3 x Omnicron 3000 Medium Lasers
+from both halves of the Federated Commonwealth.                       Laser provides an accurate close-range backup weapon, and               1 x Diverse Optics Type 10P Small Pulse Laser
+                                                                      allows for effective anti-infantry capabilities in urban conflicts.  Primary Production Facility: Irian and Sian
+      Whilst relations between the League and the                                                                                          Target and Tracking System: C-Apple Churchill Mod 2
+Confederation were lukewarm, both understood that the other                 Defensively, 6 tons of standard plate provides the             Communications System: Ceres Metals Model 666
+possessed resources that the other needed. League scientists          maximum protection that the chassis allows, making the
+would provide the necessary design data for the `Mech, whilst         Robber Fly capable to absorbing fire from most light-scale                                            with Guardian ECM
+the more industrially-capable Confederation would produce             BattleMech weapons. With the efforts in the joint electronic
+the materials and manpower needed to build it. Of particular          warfare research finally bearing fruit, a recently-reintroduced      Type: Robber Fly
+note was the sharing of the Confederation's home-grown                Guardian ECM suite defends the Robber Fly and nearby allied          Technology Base: Inner Sphere (Standard)
+electronics warfare suite, which was originally used on the           units from advanced sensors and fire-control systems, and can        Tonnage: 25
+Raven to varied results, with the hope that the technical data        allow for the `Mech to jam enemy communications, throwing-           Battle Value: 757
+would accelerate the recreation of the Star league's cutting-         off a coordinated response.
+edge Guardian ECM system.                                                                                                                  Equipment                  150 XL                   Mass
+                                                                            The international logistics necessary for the Robber Fly's     Internal Structure         6                        2.5
+      Much as is the case in joint projects, disagreements            manufacturing proved difficult to sort out, with several             Engine                     9                        3
+between both halves of the developmental team over the                different external factors leading to a series of delays.                                       6
+`Mech's weight, design, role and parts logistics caused               Ultimately, the first examples would begin walking off the              Walking MP:             10 [20]                  0
+continuing delays for the project. It wouldn't be until               production lines in 3050, a silver-lining in the delays allowing        Running MP:                                      2
+Chancellor Romano Liao's intervention, when most of the               for the installation of newly-reintroduced Double Heat Sinks to         Jumping MP:             89                       3
+Capellan staff was executed under various pretences, that a           cool the `Mech, resolving the heat issues that the earlier Robber    Heat Sink:           Internal                       6
+picture of the final product would finally begin to surface.          Fly prototypes frequently experienced.                               Gyro:                Structure
+                                                                                                                                           Cockpit:             3                    Armor
+      Settling on a 25 ton chassis significantly reduced the                Whilst the Robber Fly wouldn't have been expected to           Armor Factor:        8                    Value
+`Mech's cost and resource burden on both nations' strained            face the invading Clans, given that the Free Worlds League and                                                 9
+economies, aided by incorporating as many ubiquitous                  Capellan Confederation were outside of the invasion corridors,          Head              6                    12
+components as possible. In fact, the `Mech concept, later called      the League's agreement with the other Great Houses in                   Center Torso                           4
+the Robber Fly after the predatory insect, was, at its core, little   providing material aid saw many Robber Flys sold and                    Center Torso (R)  4                    9
+more than an upsized Wasp or Stinger, two of the most                 deployed to the front lines. Here, the Clans' technological might       R/L Torso         6                    3
+common BattleMechs that can be found in known space.                  exposed the light `Mech's flaws, as whilst the Robber Fly was           R/L Torso (R)                          8
+Indeed, both these `Mechs are some of the intended targets for        well-suited to fighting scout `Mechs based on pre-SLDF                  R/L Arm                                12
+the new design, in addition to FedCom mainstay light `Mechs           technology, it couldn't match the speed, range and firepower of         R/L Leg
+such as the Steiner Commando and the Davion Valkyrie.                 Clan light OmniMechs like the comparable Koshi or Uller.
+                                                                                                                                           Weapons and Ammo     Location             Critical  Tonnage
+      In order to keep up with its designated targets, an Extra-            Although the Robber Fly's performance against Clan units       ECM Suite            CT                   2         1.5
+Light version of the GM 150 fusion engine propels the Robber          was disappointing for the `Mech's designers, it did find some        3 Jump Jets          RT                   3         1.5
+Fly to speeds exceeding 90 kph, allowing it to keep pace with         use as a mobile electronic warfare unit. Here, its ability to        3 Jump Jets          LT                   3         1.5
+most light `Mechs. Its agility is boosted by the inclusion of         disrupt communications and sensors allowed the Robber Fly to         Small Pulse Laser    HD                   1         1
+enough Jump Jets to allow it to leap up to 180 meters, a              draw Clan units into ambushes, and its relatively thick              3 Medium Lasers      RA                   3         3
+necessity in the broken terrain the `Mech will often find itself      protection and ammunition independence granted it surprising
+operating in. In all, the Robber Fly has the necessary mobility to    endurance in protracted engagements. The `Mech also proved
+keep up with the slower Valkyrie and the less nimble                  itself adequate in its intended role against other spheroid forces,
+Commando, allowing it to bring its weapons to bare.                   and its ease of maintenance made it a relatively common sight
+                                                                      throughout most of the Inner Sphere by 3060.
+
+
+
+
+TE-1LX TEUFEL                                                   for the `Mech's development. The Extra-Light engine had        Mass: 35-tons
+                                                                issues with its coolant system, causing heat spikes even       Chassis: WLTX Endo-Steel
+      The dissemination of the Helm Memory Core, following      when standing still. The location of the head-mounted          Powerplant: GM 280 Mod 1 XL Fusion
+its discovery by the Gray Death Legion, had sparked a           Flamer's plasma-vents caused cockpit temperatures to soar
+technological renaissance not seen since the early days of      while the weapon fired. The advanced ERPPC had rampant            Cruising Speed: 86kph
+the Star League. As decommissioned factories were being         bugs with the `Mech's target and tracking system, leading to      Maximum Speed: 129kph
+brought back to operation, the Great Houses began to            firing delays and accuracy issues. Most notably, however,      Jump Capable: No
+explore ways to use newly-rediscovered technologies to          was the `Mech's cutting-edge Endo-Steel skeleton, which        Armour: Durallex Medium
+improve the strength of their own military forces.              had the tendency to develop stress cracks along the knees,     Armament:
+                                                                ankles, and lower legs under strenuous use.                       1 x StarMax ER PPC
+      Wanting to avoid the time and expenses necessary to                                                                         2 x Defiance B3M Medium Lasers
+design a new BattleMech from the ground up, the Lyran                 It soon became apparent that the efforts to rectify the     1 x Defiance B3S Small Laser
+military would task TharHes Industries with creating a next-    Teufel's problems would soar the `Mech's production costs         1 x Zippo Flamer
+generation Wolfhound, a light design that itself is relatively  and delay production. Unfortunately, the onset of the Clan     Primary Production Facility: TharHes Industries Plant 2
+recent, and were given a blank cheque in regards to what        Invasion had brought about an immediate call for war           Target and Tracking System: Digital ScanLock 347 Mod Z
+they can do to the chassis.                                     material for the AFFC. As production of the Teufel was         Communications System: O/P Com-22/H49
+                                                                evidently beyond the immediate future, the Teufel's
+      Despite lacking the centuries of field data that the      contract was terminated, forcing TharHes to re-evaluate the    Type: Teufel
+majority of other `Mechs possess, the Wolfhound's               design. Not wanting to leave the `Mech's issues unresolved,    Technology Base: Inner Sphere (Standard)
+popularity had granted TharHes a wealth of data from the        they authorized a small pre-production run of iterative        Tonnage: 35
+pilots themselves. Using these MechWarrior testimonials,        prototypes, with the last ultimately having no major issues.   Battle Value: 1,203
+TharHes found that many pilots loved the Wolfhound's
+armour, but desired greater firepower and speed.                      Hoping to recoup costs from the program, TharHes         Equipment               Endo Steel                  Mass
+Unfortunately, little data was gathered from Wolfhound          would sell examples of the Teufel to a few Solaris stables     Internal Structure      280 XL                      2
+technicians, who loved its ease of work and reliability, an     and mercenary groups in 3059. The Teufel's final nail in the   Engine                  8                           8
+oversight that would cost TharHes dearly later on when they     coffin would come in 3065, as production would cease                                   12
+designed the Teufel, German for Devil.                          when TharHes would be contracted to develop the                   Walking MP:          0                           1
+                                                                Wolfhound WLF-3S, an upgraded variant that took design            Running MP:          11 [22]                     3
+      Addressing the feedback about speed, a large GM 280       influences from the Teufel's development, without any of its      Jumping MP:                                      3
+Extra-Light engine replaces the smaller, yet heavier            underlying flaws.                                              Heat Sink:                    119                   7.5
+standard power-plant. With this new engine, the Teufel can                                                                     Gyro:                   Internal
+reach speeds in excess of 120 kph, a third again that of the          One of the more well known Teufel pilots was David       Cockpit:                Structure         Armor
+Wolfhound. In terms of firepower, the saved weight from         Lintz, a Solaris IV Gladiator who managed to obtain a Teufel   Armor Factor:           3                 Value
+the engine, in combination with a new Endo-Steel skeleton,      for testing and demonstrations in the arenas of Solaris.                               11                9
+allowed for the large-class laser to be upgraded to a longer-   Although his `Techs hated the `Mech, Lintz was able to get        Head                                   17
+range and more powerful StarMax Extended-Range Particle         enough notice that several major stables would their own          Center Torso         8                 5
+Cannon. Up close, the Teufel can call on twin medium-class      Teufel's. Lintz was a noted duellist and was popular with the     Center Torso (rear)                    12
+lasers, the same, reliable Defiance B3Ms used on the            crowds with his somewhat exaggerated `Knightly' persona,          R/L Torso            6                 4
+Wolfhound, whilst an anti-infantry Zippo Flamer is mounted      and did nothing to dissuade the impression that he might          R/L Torso (rear)     8                 12
+in the head, just below the cockpit. Finally, more an           be a disinherited illegitimate son. After a few successful        R/L Arm                                16
+afterthought than anything, a rear-facing Defiance B3S          seasons on Solaris, although not winning any                      R/L Leg
+small-class laser discourages flanking attempts, although it    Championships, Lintz would take his 'Mech and join the
+lacks the punch of the rear laser found on the Wolfhound.       Rosen Ritter Mercenary Company just before the FedCom          Weapons and Ammo        Location          Critical  Tonnage
+                                                                Civil War.                                                     Small Laser             CT                1         0.5
+      Whilst the Teufel seemed like a solid performer in                                                                       Medium Laser            RT                1         1
+digital simulations, enough for a prototype to be approved                                                                     Medium Laser            LT                1         1
+for construction, the integration of so many bleeding-edge,                                                                    Flamer                  HD                1         1
+unproven technologies would cause no end of head-aches                                                                         ER PPC                  RA                3         7
+
+
+
+
+ME-7M MINUTEMAN                                                                                                                                 would see the autocannon replaced with an Extended-Range Large
+                                                                                                                                                Laser, the medium-class lasers upgraded to newer ER models, and
+                                                                                                                                                the LRM rack replaced with a versatile 7-tube Multi-Missile Launcher
+                                                                                                                                                system with CASE-protected ammo bins. This new weapons array
+                                                                                                                                                would provide the Minuteman with a far more potent bite, whilst
+                                                                                                                                                also granting it more endurance during protracted engagements.
+
+      The period following the 4th Succession War was a time of         in 3034, they were already seeing widespread use in militia units,      Mass: 40-Tons
+massive economic growth for the Federated Commonwealth, one             where they were offered as upgrade kits for many mainstay designs.      Chassis: MI-C
+that hadn't been seen since the `glory days' of the Star League.                                                                                Powerplant: Nissan 200 Standard Fusion
+Spurring this growth was not only the resources gained from the               To ease logistics in repairing and maintaining the Minuteman,
+recently-conquered Capellan worlds and trade relations with the         it shared many components common throughout the Lyran                      Cruising Speed: 56kph
+nascent St. Ives Compact, but the influx of data obtained from the      Commonwealth, particularly the Commando's sensors, fire control            Maximum Speed: 86kph
+Helm Memory Core that was slowly being spread throughout the            system and even the same pilot chair, while the `Mech was powered       Jump Capable: No
+Inner Sphere.                                                           by the time-proven Nissan 200 seen on the Centurion and                 Armour: Starshield A with CASE
+This new economic boom also extended to the Armed Forces of the         Hunchback. This let the `Mech reach a maximum speed of 86kph            Armament:
+Federated Commonwealth, as many of its units were being rebuilt         The only exotic technology incorporated into the Minuteman's               1 x Defiance LiteBore Model 2 LAC-5
+and restored to full strength following the 4th Succession War. This    chassis is Cellular Ammunition Storage Equipment integrated in             1 x Holly V LRM-5
+placed significant strain on the nation's Mechwarrior schools, who      each side torso, a recently-reintroduced technology that prevents          2 x Omnicron 3000 Medium Lasers
+needed to ramp up not only recruitment, but the available number        ammunition explosions from destroying the `Mech altogether,                2 x Defiance B3S Small Lasers
+of training `Mechs to train these new pilots. In addition, March Lords  providing it with surprising battlefield endurance.                     Primary Production Facility: Mountain Wolf Ind. Vendrell Plant
+requested new units to quickly and cheaply fill out their garrison                                                                              Target and Tracking System: TharHes Star Shark
+forces should hostilities rise once more. With this in mind, two new          Competing alongside the Watchman and a number of heavier          Communications System: TharHes Crystal Flower RG2
+Battlemechs would be commissioned to meet these demands.                designs during field trials, the Watchman was largely tied with the
+                                                                        former due to their impressive performance for being lightweight,       Type: Minuteman
+      The Federated Suns' Robinson Defence Conglomerate would           low-cost `mechs. Wanting to avoid backlash by choosing a finalist       Technology Base: Inner Sphere (Standard)
+unveil the Watchman, soon followed by the Lyrans' much smaller          from one of the Federated Commonwealth's realms and not the             Tonnage: 40
+Mitchell Weapons Works, who presented their similarly-named             other, both `mechs would be authorized for production.                  Battle Value: 981
+Minuteman. As per the design parameters set by the FedCom               Expecting to sell a small run of Minuteman to planetary militias or
+military for trainer `Mechs, both chassis were designed to be as        nobles, Mitchell Weapons Works never anticipated that they would        Equipment             200 Fusion                    Mass
+cheap and easy to maintain as possible, incorporating mostly `off       win a government contract, given that they lacked the production        Internal Structure    5                             4
+the shelf' components that can be readily found throughout the          capabilities to fulfil such a large-scale order. To be able to keep up  Engine                8                             8.5
+Inner Sphere. The Minuteman would prove the more interesting of         with the required production, MWW would contract Mountain Wolf                                0
+the two, given its particular history.                                  Industries to take up most of the manufacturing, giving them time          Walking MP:        10                            0
+                                                                        to expand their production facilities and hire the necessary               Running MP:                                      2
+      Unlike the Watchman, the Minuteman isn't a new design             personnel as quickly as possible.                                          Jumping MP:               136                    3
+altogether, but a rework of Jerricho Industries' ancient Swordsman.                                                                             Heat Sink:            Internal                      8.5
+Although the last of the active Swordsman were lost during the                The first Minuteman would walk off the assembly lines in 3038,    Gyro:                 Structure
+Succession Wars, with only a few examples remaining in private          although production wouldn't reach its pitch until 3044. At that        Cockpit:              3                   Armor
+hands and museums, schematics for the design had traded hands           time, losses from the War of 3039 would have a large number of          Armor Factor:         12                  Value
+several times. These schematics would eventually reach MWW, as          training academies and militia units purchase the design to keep up                                               9
+the previous owners either lacked the manufacturing capability to       with the increased recruitment rate for the former, and to bring            Head              10                  18
+build it, or didn't want to risk causing an uproar with a `Mech that    themselves back up to strength for the latter.                              Center Torso                          5
+was so closely associated with the despised Varnay family or the                                                                                    Center Torso (R)  6                   16
+traitorous Dmitri Rostov's Terran March. Instead, MWW opted to                Proving itself to be a well-rounded battlemech, with its sturdy       R/L Torso         10                  4
+redesign the `Mech, overhauling its skeleton, cladding it in a new      chassis, ample armour and firepower, and decent top speed, the              R/L Torso (R)                         12
+armour design, and making slight alterations to its weapons load        Minuteman would become a common sight among militia and                     R/L Arm                               20
+before offering it as a trainer and militia battlemech.                 border units. This meant that when the Clans launched Operation             R/L Leg
+                                                                        REVIVAL in 3049, a large number of Minutemans would end up
+      To keep costs down and ease maintenance, the Minuteman            fighting the Clan juggernaut, where the rugged `Mech would find         Weapons and Ammo      Location            Critical  Tonnage
+mostly uses common, reliable weapons. Like the Swordsman, the           itself outclassed by the technologically-superior Omnimechs they        LRM 5                 LT                  1         2
+Minuteman mounts a 5-tube LRM launcher alongside a pair of              were fighting. Despite this, the Minuteman's use of common parts        LRM 5 Ammo (24)       LT                  1         1
+Medium Lasers and Small Lasers. The `Mech's most noteworthy             and its ease of maintenance would see many examples put back on         CASE                  LT                  1         0.5
+change is the new Class-5 Light Autocannon replacing the                the battlefield after suffering crippling damage, where insurgents      Small Laser           LA                  1         0.5
+Swordsman's much heavier standard model, fed by a generous 2-           would put them to good use against Clan occupation forces.              Medium Laser          LA                  1         1
+ton ammo bin. Using formerly-LosTech technologies obtained from                                                                                 Light AC/5            RT                  2         5
+the Helm Memory Core, FedSuns scientists were able to use new                 Because the Minuteman's sole model continued to be a              LAC/5 Ammo (40)       RT                  2         2
+lightweight and more compact materials to redesign the lighter          popular product, it wouldn't see any major overhauls until the          CASE                  RT                  1         0.5
+autocannon calibers. Whilst less effective at range than the older      3060's, when Mountain Wolf and Mitchell Weapons Works would             Small Laser           RA                  1         0.5
+models, Light Autocannons are significantly lighter, allowing for       produce a much more expensive variant for frontline use. Making         Medium Laser          RA                  1         1
+more weapons and equipment to be mounted instead. Introduced            generous use of modern technologies, this model would use
+                                                                        lightweight Ferro-Fibrous armour and an overhauled cooling
+                                                                        system employing Double Heatsinks, whilst a redesigned loadout
+
+
+
+
+KTO-20K KINTARO                                                 inspired head design, layered armour plates on the legs, and   Mass: 55-tons
+                                                                a flag pole mounted on the `Mech's back to carry its unit's    Chassis: Technicron-1 Mod 3 With Endo-Steel
+      In the years leading to the War of 3039, Theodore         banner in combat.                                              Powerplant: Core Tek 275 Standard Fusion
+Kurita's dealings with ComStar would see a significant
+number of SLDF-era `Mechs given to the Draconis Combine,              Only a handful of these Kintaros were deployed during       Cruising Speed: 64kph
+some of which were formerly extinct within the Inner            Clan Smoke Jaguar and Clan Nova Cat's invasion of Luthien,        Maximum Speed: 86
+Sphere. Among these gifted `Mechs were several dozen            where they performed adequately-enough to warrant mass-        Jump Capable: No
+Kintaros, a potent brawler originally built around the use of   production of the design. One notable KTO-20K would be         Armour: ArcShield Maxi IV Ferro-Fibrous Plate
+the LosTech Narc Missile Beacon system. Although                used to devastating effect against Clan forces, earning its    Armament: Mitchell Argon with CASE
+downgraded from their original specifications (particularly     MechWarrior particular renown.                                    1 x Amdecker 300 Large Laser
+losing the Narc launchers), the Draconis Combine graciously                                                                       1 x Victory 23R Medium Laser
+accepted these Kintaros within their military, using the              Date Yukimura was a member of the legendary Otomo,          1 x Telos Six Shot SRM-6 Missile Launcher
+Federated Commonwealth's unfamiliarity with these `Mechs        the Coordinator's own personal bodyguard unit. Having             1 x Shigunga-20 MRM-20 Missile Launcher
+to their advantage during the conflict.                         been a member of the elite unit for 32 years, Yukimura was     Primary Production Facility: Luthien Armour Works
+                                                                among the most experienced MechWarriors within the
+      As formerly-LosTech equipment was slowly being            entirety of the DCMS, and had earned himself a brand new                                               Factory Kai Luthien
+reintroduced in the decade following the Combine's war          pre-production KTO-20K for his services. Alongside the rest    Target and Tracking System: Eagle Eye SY10-10
+with their neighbour, a number of the Combine's Kintaros        of the Otomo, Yukimura was tasked with supporting the          Communications System: Sipher CommSys 3
+would be allocated to Luthien Armor Works, where they           defending DCMS forces, either leading from the front or
+would serve as test beds for new technologies. Among            acting as a rear-guard should the nimble Clan OmniMechs        Type: Kintaro
+these was the Medium-Range Missile system, an unguided          surround them. Although he had performed admirably             Technology Base: Inner Sphere (Standard)
+missile launcher originally developed during the 3rd            fighting Clan units on the Tairakana Plains, the devastating   Tonnage: 55
+Succession War, but passed over due to the elitist samurai      counter-assault by the rallied Clan forces would shatter the   Battle Value: 1,381
+seeing the crude weapon as being beneath the esteemed           DCMS Company Yukimura was supporting, including his
+DCMS. Faced with the desperation of the Clan Invasion,          lance. He would only be spared from the bloodbath due to       Equipment            Endo Steel                              Mass
+however, the Combine military saw value in the simple,          being knocked unconscious during the vicious conflict.         Internal Structure   275 Fusion                              3
+cheap launcher, and approved it for production alongside a                                                                     Engine               5                                       15.5
+new Kintaro model as a showcase for the new technology.               Unable to die alongside his comrades, Yukimura                                8
+                                                                perceived his survival as a stain on his honour, despite the      Walking MP:       0                                       0
+      The KTO-20K, or `Kabutowari' (after the skull-shattering  two Clans being successfully driven from Luthien by the           Running MP:       10 [20]                                 3
+knife) represents a fairly substantial redesign of the Kintaro  combined might of the DCMS and FedSun-sponsored                   Jumping MP:                                               3
+chassis, trading the original model's Ferro-Fibrous armour      mercenary forces. Unwilling to let the life of such a skilled  Heat Sink:                 184                               11.5
+for a newly-reintroduced Endo-Steel skeleton. Offensively, a    and loyal samurai go to waste, Coordinator Takashi Kurita      Gyro:                Internal
+20-tube MRM launcher replaces the LRM system and one of         denied Yukimura's request for Seppuku, and instructed him      Cockpit:             Structure            Armor
+the SRM launchers, fed by a ton of ammo. Defensively, an        that he can avenge his fallen friends by continuing to fight   Armor Factor:        3                    Value
+extra half-ton of armour allows the KTO-20K to more easily      the Clans. Yukimura would be granted full autonomy, acting                          18                   9
+close-in, whilst the inclusion of CASE for both the MRM and     as the Coordinator's champion, and he would take his              Head                                   27
+SRM ammo bins provides additional endurance during              repaired KTO-20R, now painted solid black, to lead Combine        Center Torso      13                   8
+protracted fighting.                                            raiders across the truce line. Date Yukimura, at the helm of      Center Torso (R)                       20
+                                                                his black Kintaro, would always be seen at the front of           R/L Torso         9                    6
+      Among the most noteworthy changes to the KTO-20K          Combine offensives, seeking both to crush his enemies, and        R/L Torso (R)     13                   18
+was to its visual appearance. Taking inspiration from the       a glorious death.                                                 R/L Arm                                26
+redesigns that transformed the Combine's old Chargers into                                                                        R/L Leg
+the Hatamoto-chi, LAW gave the Kintaro a samurai-inspired
+aesthetic. Included in these modifications are a kabuto-                                                                       Weapons and Ammo     Location             Critical           Tonnage
+                                                                                                                               Large Laser          CT                   2                  5
+                                                                                                                               MRM 20 Ammo (12)     RT                   1                  1
+                                                                                                                               CASE                 RT                   1                  0.5
+                                                                                                                               MRM 20               RT                   3                  7
+                                                                                                                               SRM 6                LA                   2                  3
+                                                                                                                               CASE                 LT                   1                  0.5
+                                                                                                                               SRM 6 Ammo (15)      LT                   1                  1
+                                                                                                                               Medium Laser         RA                   1                  1
+
+
+
+
+TR-8D TRAPDOOR                                                 Trapdoor to keep pace with most Spheroid heavy `Mechs,           Mass: 65-tons
+                                                               although most comparable Clan Omnimechs can still                Chassis: Corean VXI Quad
+      Quadruped `Mechs have long suffered a stigma             outrun it.                                                       Powerplant: Nissan 260 XL Fusion
+throughout military and mercenary commands across the
+Inner Sphere, thanks in part to the disastrous Xanthos and           Offensively, the Trapdoor is intended to provide              Cruising Speed: 46kph
+Scorpion designs, which had doomed any interest in the         support fire at range, taking into account the rising threat of     Maximum Speed: 65kph
+layout (despite the otherwise solid Goliath) for the next      powered-armour, thanks to a Fusigon Longtooth Extended           Jump Capable: No
+several centuries. This would change when Corean               Range Particle Cannon, an Artemis-IV FCS-enhanced Holly          Armour: StarSlab/2
+Enterprises took a leap of faith and announced their new       10-tube Long-Range Missile launcher, and an Imperator            Armament:
+light scout quad `Mech, the Tarantula, which would redefine    Class-5 Ultra Autocannon. To help defend against Battle             1 x Fusigon Longtooth ER PPC
+perceptions of four-legged `Mechs and herald a quadruped       Armour and infantry, the Trapdoor can rely on a trio of Small       1 x Imperator Class-5 Ultra Autocannon.
+renaissance in the following decades.                          Pulse Lasers, whilst two Medium Lasers mounted rearward             1 x Holly 10-tube LRM with Artemis IV
+                                                               discourage attempts to get behind the `Mech.                        2 x Magna Mk II Medium Lasers
+      Sceptics would be shocked by the Tarantula's smooth                                                                          3 x Diverse Optics Type 10P Small Pulse Lasers
+and nimble ride, a far cry from the notoriously stiff and            Whilst initial sales in 3059 were encouraging, a number    Primary Production Facility: Stewart MekTek
+awkward gait of older quad `Mechs that had created the         of issues quickly began to damper excitement for the             Target and Tracking System: Corean CalcMaster 2
+stigma in the first place. Its exemplary performance, in       Trapdoor. First was the `Mech's punishing heat curve, given      Communications System: Garret T10B
+combination with a healthy dose of marketing and pilot         that the cramped confines of a quad chassis prevented the
+testimonials, allowed the Tarantula to reach demand never      Trapdoor from mounting more than the integral ten Double         Type: Trapdoor
+seen before in a four-legged design.                           Heat Sinks, generating waste heat just from firing all of its    Technology Base: Inner Sphere (Standard)
+                                                               ranged weaponry. Second was another consequence of the           Tonnage: 65
+      On the heels of the Tarantula's success, Corean began    mech's cramped internals, making it a hangar queen during        Battle Value: 1,459
+drawing up entire lineup of quadruped products, including      repairs or maintenance cycles. Lastly was the problematic
+an updated Goliath, what would become the Scirocco, and a      feed system on the autocannon (whose inclusion was a             Equipment                      260 XL               Mass
+new heavy-class design that would bridge the gap between       result of politics more than necessity) which caused it to       Internal Structure             4                    6.5
+the former and the Scorpion, hoping that this new `Mech        seize at a higher rate than the average Ultra-class AC.          Engine                         6                    7
+would catch lightning in a bottle much as the Tarantula had.                                                                                                   0
+The 65-ton Trapdoor is in many ways a scaled-up version of           Despite these issues, the Trapdoor continued to draw          Walking MP:                 10 [20]              0
+the Tarantula, incorporating its floating body design as well  in revenue for Corean Enterprises, who would upgrade the            Running MP:                                      3
+as the advanced control systems that would keep it stable in   design with newer technologies, including variants with a           Jumping MP:                 231                  3
+even the roughest terrain. Counter to the Tarantula,           Light Gauss Rifle, Snub-Nose PPC, or in a notable case, a        Heat Sink:               Internal                   14.5
+however, the Trapdoor is focused on firepower and              Sniper Artillery Cannon for anti-fortification capabilities.     Gyro:                    Structure
+protection over mobility, utilising an Extra-Light fusion      Whilst not the sales success that the Tarantula had been, the    Cockpit:                 3                Armor
+engine to mount as much armour as the chassis can support,     Trapdoor is nonetheless a respected force on the battlefield,    Armor Factor:            21               Value
+with the inclusion of CASE preventing a total loss should the  and a testament that few can match Corean in the                                                           9
+`Mech's ammo stores detonate, allowing it to still be          quadruped market.                                                   Head                  15               32
+salvaged after the battle. A top speed of 64 kph allows the                                                                        Center Torso                           10
+                                                                                                                                   Center Torso (R)      15               23
+                                                                                                                                   R/L Torso             15               7
+                                                                                                                                   R/L Torso (R)                          30
+                                                                                                                                   FR/L Leg                               30
+                                                                                                                                   RR/L Leg
+
+                                                                                                                                Weapons and Ammo         Location         Critical  Tonnage
+                                                                                                                                Small Pulse Laser        LT               1         1
+                                                                                                                                ER PPC                   LT               3         7
+                                                                                                                                CASE                     LT               1         0.5
+                                                                                                                                LRM 10 Ammo (12)         LT               1         1
+                                                                                                                                LRM 10 + Artemis IV FCS  LT               3         6
+                                                                                                                                Small Pulse Laser        RT               1         1
+                                                                                                                                CASE                     RT               1         0.5
+                                                                                                                                Ultra AC/5 Ammo (40)     RT               2         2
+                                                                                                                                Ultra AC/5               RT               5         9
+                                                                                                                                2 Medium Lasers          CT (R)           2         2
+                                                                                                                                Small Pulse Laser        HD               1         1
+
+
+
+
+ARC-AGC-1 ARCHER (AGINCOURT)                                                                                                                       Mass: 70-tons
+                                                                                                                                                   Chassis: WLTX Standard
+      The story of the `Agincourt' is not one of a particularly            trusted member of the Cavaliers for years. Unfortunately, decades       Powerplant: VOX 280XL Fusion Type 1
+noteworthy BattleMech, but rather of its exceptional pilots.               of alcohol abuse and injuries in combat would take a toll on him,
+Baron Oliver Kincaid was a member of the Free Worlds Guard, the            leading to his passing in 3023.                                             Cruising Speed: 46kph
+premier unit in the Free Worlds League, and a noble of the                                                                                             Maximum Speed: 64kph
+esteemed Kincaid family. Although House Kincaid was long past its                The distribution of Oliver's estate would cause frictions within  Jump Capable: No
+golden years at the height of the Terran Hegemony (having birthed          his family, when his daughter Kate Kincaid would inherit her father's   Armour: Maximillian 100 Standard
+the first MechWarrior in history), it still possessed particular prestige  title and BattleMech. Unwilling to accept a woman taking what he        Armament:
+and wealth by the tail-end of the Succession Wars.                         perceived as rightfully his, Oliver's son and youngest child, Bowen         2 x Gamma 10 LRM-10 Missile Launchers
+                                                                           Kincaid, would challenge his sister for her title and Archer in a one-      2 x IWW-60 SRM-6 Missile Launchers
+      Not afraid of using his family's coffers, Oliver would begin         on-one `Mech duel. Showcasing her inherited talent as a pilot and           2 x Hovertech Streak SRM-2 Missile Launchers
+tinkering with his Archer ARC-2R, as damage and wear necessitated          her cool-headedness, Kate would ultimately defeat her brother,              2 x Magna 400P Medium Pulse Lasers
+the replacement of parts. This Archer had been in the possession of        banishing doubts about her eligibility as the head of House Kincaid.        2 x Diverse Optics Type 18 Medium Lasers
+House Kincaid since the end of the 2nd Succession War, and was             Bowen would ultimately lose his life during the duel.                   Primary Production Facility: Earthwerks Inc Facility A Keystone
+eventually bequeathed to Oliver when he became Baron, and                                                                                          Target and Tracking System: RCA Instatrac Mark XII
+served him well in the Guards.                                                   As the new head of House Kincaid, Kate had a long road ahead      Communications System: Neil 9000
+                                                                           of her, given that her father's prior assault had tarnished the family
+      Suiting his preference for close-range brawling, Kincaid would       name and left it on the brink of bankruptcy. Thankfully, careful        Type: Archer 'Agincourt'
+re-orient the rear-firing lasers to forward mounts, and would              reorganization of her holdings would afford Kate some financial         Technology Base: Inner Sphere (Standard)
+downsize his Archer's LRM launchers to ten-tubes, using the spare          protection for the meantime, and her marriage to one of the most        Tonnage: 70
+tonnage to add a pair of six-tube SRM launchers and, most notably,         senior executives of Irian BattleMechs Unlimited would secure her       Battle Value: 1,409
+a pair of Streak launchers. The latter weapon system was                   house's continued future.
+exceedingly rare by the end of the 3rd Succession War, a piece of                                                                                  Equipment                      280 XL            Mass
+LosTech that Oliver had obtained during a raid in the Lyran                      Proving herself her father's daughter, Kate Kincaid was every     Internal Structure             4                 7
+Commonwealth, with enough ammunition to sustain him for a                  bit the tinkerer as Oliver, using her newfound wealth and her           Engine                         6                 8
+considerable amount of time. Although his custom Archer would              husband's connections to overhaul her family's Archer, which she                                       0
+be the source of envy among the Guards, these modifications had            has christened `Agincourt', with modern technologies. The switch           Walking MP:                 13 [26]           3
+exhausted a large amount of House Kincaid's wealth, and Oliver             to an Extra-Light Fusion Engine reduces the `Mech's durability, but        Running MP:                                   3
+himself would run up considerable debts to lessen the impact as a          frees up a significant amount of weight for a wealth of upgrades.          Jumping MP:                 216               3
+result.                                                                    Replacing the torso-mounted lasers are more advanced and                Heat Sink:              Internal                 13.5
+                                                                           accurate pulse versions, whilst an extra half-ton of armour and         Gyro:                   Structure
+      Unfortunately, debts weren't the only issue that the Baron           cellular storage systems for the `Mech's ammo bins help offset the      Cockpit:                3                 Armor
+faced, as rampant alcoholism and drunken rages were the norm for           inherent fragility of the new engine. Augmenting the `Mech's            Armor Factor:           22                Value
+Kincaid when outside the cockpit. Although these outbursts were            command abilities is a Beagle Active Probe tied to its sensor suite,                                              9
+tolerated within the Guards due to Oliver's privileges, this wouldn't      allowing Agincourt to detect threats waiting in ambush as well as           Head                15                33
+protect him when he would knock-out the Guards' CO after Kincaid           providing more detailed battlefield information. Finally, thirteen          Center Torso                          10
+started a fight with a fellow officer. No longer able to excuse such       Double Heat Sinks affords a nearly threefold increase in the `Mech's        Center Torso (R)    11                23
+an incident, Oliver would find himself dishonourably discharged            cooling capabilities, resolving its heat issues when using its close-       R/L Torso           15                7
+from the Free Worlds Guards, and would take his `Mech with him to          range weaponry.                                                             R/L Torso (R)                         22
+seek income elsewhere.                                                                                                                                 R/L Arm                               30
+                                                                                 At the controls of Agincourt, Katy would pass the acceptance          R/L Leg
+      Given the sheer time and resources poured into the Archer,           tests to join the 12th Marik Militia. There, she would fight both
+Kincaid was unwilling to sell what he perceived as his family's            periphery forces such as pirates and Marian raiders, and Lyran and      Weapons and Ammo        Location  Critical  Tonnage
+legacy, knowing that the Archer would be essential to keep his             later FedCom forces in a series of border skirmishes, attaining the     2 Medium Pulse Lasers   CT        2         4
+family's holdings solvent in the future.                                   rank of Major by that time. Although Kate enjoyed the life of a         Streak SRM 2            RT        1         1.5
+                                                                           Mechwarrior, the birth of her two daughters would have her re-          Active Probe            RT        2         1.5
+      As is the case with many who find themselves discharged              evaluate her priorities, and she would take a step back from her        CASE                    RT        1         0.5
+from the military, Oliver would dive into the mercenary business,          passion to make time for her family.                                    LRM 10 Ammo (12)        RT        1         1
+although his worsening addiction and ensuing outbursts would see                                                                                   LRM 10                  RT        2         5
+him drift from company to company, never staying in one group for                Using his connections, Kate's husband would sell Agincourt        Medium Laser            LA        1         1
+long. Things would take a turn when small-time mercenary leader            and its specifications to Irian MechWorks, who showed interest in       SRM 6                   LA        2         3
+Nicholai Mason would find a passed-out Kincaid in a Galatean alley,        its unusual departure from the typical Archer's role as a support       SRM 6 Ammo (15)         LA        1         1
+and would offer a helping hand and a place within the Nik's                platform. It wouldn't take long before the first ARC-AGC-1s would       Streak SRM 2            LT        1         1.5
+Cavaliers mercenary outfit.                                                begin to walk off their lines, with the versatile command `Mech         CASE                    LT        1         0.5
+                                                                           making its way first to FWLM units, and then the open market once       LRM 10 Ammo (12)        LT        1         1
+      Unable to defy such an act of compassion, Oliver would begin         the variant's favourable impressions were made public.                  Streak SRM 2 Ammo (50)  LT        1         1
+to turn his life around, overcoming his addiction and becoming a                                                                                   LRM 10                  LT        2         5
+                                                                                                                                                   Medium Laser            RA        1         1
+                                                                                                                                                   SRM 6                   RA        2         3
+                                                                                                                                                   SRM 6 Ammo (15)         RA        1         1
+
+
+
+
+MTR-5H MAELSTROM (HOTSPUR)                                                                                                     Mass: 75-tons
+                                                                                                                               Chassis: Norse TRA34 with TSM
+      Alexander Tarasenko-Aumann had become a legend            and compatriot he fought alongside against the Clans prior     Powerplant: Ford 375 Mod 3 XL Fusion
+throughout the Federated Suns following his exemplary           to Operation: BULLDOG.
+performance in the War of 3039, when the nation was in                                                                            Cruising Speed: 64kph
+need of heroes to overshadow the disappointing conclusion             Having finally found a home with the Rosenritter,           Maximum Speed: 86/110kph
+of the conflict. Despite his status as the illegitimate son of  Alexander would contact his half-brother Alfonse Maxwell,      Jump Capable: No
+George Maxwell, heir of Maxwell Industries' CEO, Alexander      who he had always maintained a strong bond with. After         Armour: ArcShield Maxi IV Ferro-Fibrous Plate
+lived a privileged life, graduating with top marks from a       having spent part of his mercenary earnings and inheritance    Armament:
+prestigious school and using his father's connections to        from his late father to purchase a brand new Maelstrom            2 x Cyclops XII ER Large Lasers
+enter MechWarrior training, as the life of a business man       Heavy Battlemech, Alexander would use his brother's status        4 x Diverse Optiocs Type 18 Medium Lasers
+never appealed to him.                                          as the new CEO of Maxwell Enterprises to have the company         2 x Defiance P5M Medium Pulse Lasers
+                                                                modify his `Mech to suit his preferences.                         2 x Zippo Mod 4 Flamers
+      As a cadet, Alexander gained a reputation as a skilled                                                                   Primary Production Facility: General Motors Heavy Werks 2 Kathil
+fencer and a playboy among both his male and female                   Extensive alterations to the Maelstrom would almost      Target and Tracking System: Cirxese RockeCheck Mod 2
+classmates, leading to a string of scandals that only his       result in a brand-new `Mech. Sporting a new visual aesthetic   Communications System: Sony MSF-21
+father's money could bury. Despite this, his bold and           and a completely-revised loadout, few would recognize the
+impetuous demeanor allowed him to quickly graduate, and         `Mech from its stock form. The switch to lighter Ferro-        Type: Maelstrom
+he would soon be deployed along the Draconis March              Fibrous armour allowed for a radically-altered weapons load    Technology Base: Inner Sphere (Standard)
+during the War of 3039.                                         suited to the dueling that Clans favour, namely two            Tonnage: 75
+                                                                Extended-Range Large Lasers, six Medium-Class lasers, four     Battle Value: 1,873
+      During three months of non-stop combat, Alexander         Standard and two Pulse versions, and finally twin Flamers
+gained acclaim after defeating two Combine samurai in           for anti-infantry work. The addition of a Guardian ECM Suite   Equipment                    375 XL                 Mass
+honour duels and, most notably, saving his CO when her          allows the Maelstrom to disrupt the advanced electronics       Internal Structure           5                      7.5
+`Mech suffered crippling damage, holding off Combine            commonly-used by the Clans, whilst Triple-Strength             Engine                       8                      19.5
+forces until a recovery team could retrieve her. These          Myomer works well in tandem with the `Mech's intense heat                                   0
+exploits, in combination with his good looks and enthralling    load, allowing it to reach speeds exceeding 100 kph and           Walking MP:               16 [32]                6
+charisma, would make Alexander a media darling overnight,       increasing its potency in melee combat.                           Running MP:                                      4
+and he would become a fixture of holo talk shows and                                                                              Jumping MP:               231                    3
+recruitment propaganda for Lyran academies.                           Although these modifications had cost a fortune, they    Heat Sink:             Internal                     13
+                                                                allowed Alexander to reach his full potential on the           Gyro:                  Structure
+      Unfortunately, this fame would get to Alexander's head,   battlefield. Taking inspiration from a fearless and hot-       Cockpit:               3                  Armor
+when a fling with a duchess would result in him killing her     headed knight from ancient history, Alexander would            Armor Factor (Ferro):  23                 Value
+husband, a Major in the AFFC, in a sword duel. Now caught       christen his `Mech Hotspur, a perfect match to his own fiery                                             9
+in such a massive scandal that even his father's connections    demeanor. At the controls of the gleaming Hotspur,                Head                16                 35
+couldn't save him, Alexander would find himself thrown out      Alexander would fight against both Clan and Inner Sphere          Center Torso                           11
+of the AFFS and disowned by his father.                         forces alongside his fellow "knights" in the Rosenritter,         Center Torso (R)    12                 25
+                                                                always in the thick of the battle.                                R/L Torso           16                 7
+      Now on his own, with his battered Phoenix Hawk and a                                                                        R/L Torso (R)                          24
+hefty sum of money from his father to keep him quiet and              Both GM and Norse-Storm would later model                   R/L Arm                                32
+out of trouble, Alexander would throw himself into the          production runs on the visual changes that turned a normal        R/L Leg
+mercenary life. In typical fashion, Alexander would find        Maelstrom into Hotspur, as sales were suffering because
+trouble at every turn, winning hearts, warming beds, and        pilots didn't like the original bulbous design, and GM was     Weapons and Ammo       Location           Critical  Tonnage
+getting himself into brawls wherever he went. Alexander's       finding it hard to market the `Mech as part of the Marauder    ECM Suite              CT                 2         1.5
+misadventures would have him bounce from company to             line when it didn't look anything like one, so visual changes  2 Medium Lasers        RT                 2         2
+company for years, until he signed up with the newly-           to streamline and make the `Mech look more aggressive          ER Large Laser         LA                 2         5
+formed Rosenritter, a company founded by a close friend         were carried out.                                              Medium Pulse Laser     LA                 1         2
+                                                                                                                               Flamer                 LA                 1         1
+                                                                                                                               2 Medium Lasers        LT                 2         2
+                                                                                                                               Small Laser            HD                 1         0.5
+                                                                                                                               ER Large Laser         RA                 2         5
+                                                                                                                               Medium Pulse Laser     RA                 1         2
+                                                                                                                               Flamer                 RA                 1         1
+
+
+
+
+YM-5S YMIR (DUCHESS)                                                                                                              Mass: 90-Tons
+                                                                                                                                  Chassis: BP-3
+      Although long replaced in frontline use by more            Medium Lasers and a pair of Streak SRM-2s sitting in storage,    Powerplant: GM 270 Standard Fusion
+modern designs, the sheer number of Ymir BWP-2Es                 leftover Double Heat Sinks removed from Zeus-9S refits, a
+produced guaranteed their participation well into the First      Small Pulse Laser "appropriated" from the Quartermaster's           Cruising Speed: 34kph
+and Second Succession Wars. Although the more modern -           stock and, most notably, a prototype Binary Laser Cannon            Maximum Speed: 56kph
+3A entered production in the 28th Century, the ongoing           belonging to a failed experimental Zeus from the early 30th      Jump Capable: 90 Meters
+technological decline of Inner Sphere following the collapse     Century.                                                         Armour: CDC Combat Alloy 4X Mod.
+of the Star League saw the majority of surviving examples                                                                         Armament:
+stripped for their valuable components. This fate did not              The Medium Lasers were incorporated into the Orion            1 x Firecore Blazer Cannon
+extend to the ageing -2E models, which were primarily            arm's armored core around the Large Laser, whilst the               1 x Coventry Star Fire LRM-15
+relegated to second-line units, and a lack of common spare       Blazer Cannon replaced the Ymir's PPC in the other, original        1 x Defiance B3L Large Laser
+parts, owing to the destruction of their sole factory in the     arm. The remaining weaponry was mounted throughout                  2 x Coventry T4H Streak SRM-2
+Second Succession War, would spare them from the                 the Ymir's torso, including the Zeus donor's arm-mounted            3 x Defiance B3M Medium Lasers
+ongoing destruction. By the onset of the Fourth Succession       LRM launcher, now grafted into the `Mech's left shoulder.           2 x Defiance D5S Small Pulse Lasers
+War, a sizeable number of Ymirs could still be found             The smaller fusion engine did reduce the Ymir's top speed        Primary Production Facility: None
+throughout the Inner Sphere, though rarely on the                to roughly fifty kph, although the addition of the Jump Jets     Target and Tracking System: RadCom TXX
+battlefield. Those not stripped for parts were usually           did help make up for the loss. Finally, to guarantee that their  Communications System: TharHes Calliope ZE-2
+employed as trainers, and those that were would be               hard work isn't immediately wasted in combat, armor was
+relegated to little more than practice targets.                  increased by another 4 and a half tons, and CASE was             Type: Ymir `Duchess'
+                                                                 installed in both side torsos to allow the `Mech to survive its  Technology Base: Inner Sphere (Experimental)
+      As Lyran units were facing ever-increasing pressure        missile stores detonating.                                       Tonnage: 90
+from the advancing Clan juggernaut, desperation would                                                                             Battle Value: 2,065
+breed innovation, as seen when the technicians of the 3rd              Now fully-operational (after several fires and assorted
+Arcturan Guard approached their CO with a proposal.              incidents), the custom Ymir, named `Duchess' by the tech         Equipment                270 Fusion           Mass
+Guarding the 3rd's HQ was a stripped-down, but still             crew, began field testing. Most problematic was the              Internal Structure       3                    9
+functioning BWP-2E that, although covered in nearly an inch      RadCom's issues with managing the sheer number of                Engine                   5                    14.5
+of paint and polish, was otherwise structurally-sound.           weapons mounted throughout Duchess, given that it was                                     3
+Confident that, with enough effort and free time, the 3rd        originally designed to direct only the handful different            Walking MP:           17 [34]              7
+could gain another assault `Mech, Chief Technician Daniel        weapon systems seen on a Wasp. The Binary Laser also                Running MP:                                3
+Holstheim began work on modifying the decrepit Ymir, in          proved ridden with issues, as custom firmware had to be             Jumping MP:                 279            3
+hopes that other mothballed 2Es can eventually receive the       coded for the T&T system to recognize the unusual weapon,        Heat Sink:               Internal             17.5
+same treatment. With nothing but locally-sourced parts to        and coolant lines needed to be rerouted throughout the           Gyro:                    Structure
+use, Holstheim and his team of tech began scouring shops         assembly to prevent it from melting its components during        Cockpit:                 3          Armor
+and scrapyards for anything they could use to make the old       firing, as was the case on the standard heat sink-equipped       Armor Factor:            29         Value
+`Mech combat-viable again.                                       Zeus-6Y. Once these issues were rectified, Duchess was                                               9
+                                                                 officially cleared for combat.                                      Head                  19         44
+      The team's effort resulted in a hodgepodge of                                                                                  Center Torso                     14
+equipment for the project. A General Motors 270 fusion                 Offered to the Guards without project commission              Center Torso (R)      15         29
+engine, sourced from an old Phoenix Hawk, was the only           costs, the AFFS accept Duchess as a registered combat unit          R/L Torso             19         9
+available engine capable of being retrofitted into the Ymir      in the 3rd, where it would remain for its operational life.         R/L Torso (R)                    30
+without extensive modifications. A RadCom TXX from a             Interest in the unique `Mech would see its plans studied and        R/L Arm                          38
+crippled Wasp was the only target and tracking system to         refined, and Holstheim and his team would be offered                R/L Leg
+be sold for a reasonable cost. To replace the Ymir's right arm,  advisory positions at Hesperus II's Defiance Industries for
+which was held-together more by the paint than the rotted        future `Mech refit and upgrade packages. A production            Weapons and Ammo         Location   Critical  Tonnage
+structure, Holstheim's team found the arm from an ancient        version of Duchess would revert the problematic Binary           Jump Jet                 CT         1         2
+Orion at a nearby scrapyard. The rest of the equipment was       Laser back to a particle cannon, this time a more advanced       Jump Jet                 RT / LT    1/1       2/2
+an LRM assembly from a scrapped Zeus, Jump Jets                  Extended-Range version, and the LRM launcher increased to        2 Streak SRM 2s          RT         2         3
+belonging to a vintage Highlander, a Large Laser, three          a twenty-tube version.                                           Streak SRM 2 Ammo (50)   RT         1         1
+                                                                                                                                  CASE                     RT         1         0.5
+                                                                                                                                  Binary Laser Cannon      LA         4         9
+                                                                                                                                  LRM 15 + Artemis IV FCS  LT         4         8
+                                                                                                                                  LRM 15 Ammo (24)         LT         3         3
+                                                                                                                                  CASE                     LT         1         0.5
+                                                                                                                                  Small Pulse Laser        CT         1         1
+                                                                                                                                  Small Pulse Laser        HD (R)     1         1
+                                                                                                                                  3 Medium Lasers          RA         3         3
+
+
+
+
+DVS-2R DEVASTATOR (WIEDERG�NGER)                                                                                                   Mass: 100 Tons
+                                                                                                                                   Chassis: Star League XT
+      Hauptmann David Weinfeld had a privileged                  the techs to do anything they can to bring Felix back to an       Powerplant: Vlar 300 XL Fusion Engine
+upbringing, thanks to his family's status as nobility, even if   operational state.'
+just a minor house. Born on Gallery in the Lyran                                                                                      Cruising Speed: 34kph
+Commonwealth, but raised on New Avalon after the                       Thankfully, the failed sortie had left the Guards' techs       Maximum Speed: 56kph
+formation of the Federated Commonwealth, David would             with a number of salvaged parts from other `Mechs too             Jump Capable: No
+defy traditional views on spoiled Lyran nobility by earning      damaged to repair. Although the Devastator's left arm was a       Armour: Durallex Heavy
+his entry at the NAIS through exceptional grades rather than     write-off, the techs had found an intact cannon arm from a        Armament:
+relying on political connections. That didn't mean that          scrapped Victor that would be compatible, along with its             1 x Poland Main Model A Gauss Rifle
+Weinfeld shied away from using his status when necessary,        massive Pontiac 100 assault autocannon. The torso                    1 x Pontiac 100 Autocannon-20
+however. Wanting to follow in his father's footsteps as a        weapons were sourced from a decapitated, but intact                  2 x Blankenburg 25 ER Lage Lasers
+MechWarrior, David would leverage his family's ties to get       Phoenix Hawk PXH-3D, namely its paired Extended-Range                2 x Magna 400P Medium Pulse Lasers
+an assignment to the 1st Davion Guards, as well as taking        Large Lasers and Medium Pulse Lasers, with a pair of Small           2 x Magna 200P Small Pulse Lasers
+possession of his family's imposing, if ageing, Atlas assault    Pulse Lasers to round out the `Mech with anti-infantry            Primary Production Facility: Loxley Heavy Industrial Plant
+Battlemech.                                                      capabilities.                                                     Target and Tracking System: Randar Pinpoint-HY
+                                                                                                                                   Communications System: Johnston Wide Band
+      With an overhaul and refit in order for Weinfeld's Atlas,        In all, the modifications were accomplished in far less
+he would instead be offered a cutting-edge Devastator,           time than it would have required to wait for replacement          Type: Devastator
+another 100 ton behemoth that performs in a similar role,        parts, and just in time for the Guards' next raid. Embracing      Technology Base: Inner Sphere (Standard)
+allowing him to seamlessly transition from one to the other      its nature as a FrankenMech, Weinfeld had the Devastator          Tonnage: 100
+when the time came. Christening his new `Mech Felix, David       given a patchwork paint-job, with stitching along the entire      Battle Value: 2,174
+would take it in battle during a raid on the Hell's Horses'      Victor arm assembly giving homage to Frankenstein's
+world of Svartstaad alongside the Guards, aiming to seize        Monster. As a final touch, David renamed the `Mech                Equipment                    300 XL                 Mass
+any ClanTech equipment from second-line forces before            Wiederg�nger, the German name for revenant, after the             Internal Structure           3                      10
+more dangerous and experienced reinforcements could be           vengeful spirit that seeks to punish those who wronged it in      Engine                       5                      9.5
+called in.                                                       life, a name that would prove prophetic.                                                       0
+                                                                                                                                      Walking MP:               14 [28]                4
+      Unfortunately, the raid's timing would cost the Guard            The 1st Davion Guards would conduct a revenge raid             Running MP:                                      3
+dearly, when they stumbled upon not only the local               on Svartstaad, where this time they would catch the 42nd             Jumping MP:               304                    3
+Provisional Garrison Cluster out in training, but the            Cavalry Cluster by surprise. In his first fight in Wiederg�nger,  Heat Sink:             Internal                     19
+accompanying 42nd Cavalry Cluster. Although the Guards           Weinfeld would challenge a Hell's Horses Star Captain to a        Gyro:                  Structure
+managed the best they can through hit and run tactics, a         duel in her Delta-configured Executioner. Taking advantage        Cockpit:               3                  Armor
+focused counter-attack by the Horses shattered the Suns          of his `Mech's non-standard loadout, David would bait the         Armor Factor:          31                 Value
+unit as they reached their dropships. Hauptmann Weinfeld         Star Captain to close the distance, under the assumption                                                    9
+would limp the barely-functional Devastator back to the          that she would fall within the minimum range of a standard           Head                21                 46
+safety of his transport, before being spirited away back to      Devastator's main guns. What she instead faced was the full          Center Torso                           15
+base.                                                            brunt of the Pontiac 100 Autocannon, which tore into her             Center Torso (R)    17                 32
+                                                                 Omnimech's arm, detonating the ammo stores and forcing               R/L Torso           21                 10
+      The disastrous raid had left Felix in no state to fight    her to eject. At the end of the day, Wiederg�nger found its          R/L Torso (R)                          35
+again. The `Mech's left arm had been blown apart when the        retribution, making it and its pilot legends overnight.              R/L Arm                                42
+Gauss Rifle's volatile capacitors had detonated, leaving                                                                              R/L Leg
+nothing left to salvage. Likewise, all of the assault `Mech's          Wiederg�nger's performance earned the interest of
+torso weapons had been slagged, which accounted for the          Norse-Storm Industries, who studied the `Mech's BattleROM         Weapons and Ammo       Location           Critical  Tonnage
+particle cannons and the brace of lasers. It was through         data, and ultimately offered Weinfeld to have the `Mech           AC/20                  LA/LT              10        14
+equal parts luck and skill that Weinfeld had spared Felix's      shipped to their factory on Loxley. There, they negotiated        AC/20 Ammo (20)        LT                 4         4
+remaining weapon, the opposite arm's Gauss Rifle. When           with David, offering to license an official variant of            CASE                   LT                 1         0.5
+David would be presented with the `Mech's repair invoice, a      Wiederg�nger for a hefty sum made to both him and his             ER Large Laser         LT                 2         5
+waiting period of at least half a year, he would ask             tech team, a deal he agreed to over a hangover from the           Medium Pulse Laser     LT                 1         2
+                                                                 night before. The first Devastator DVS-2Rs would begin to         Gauss Rifle            RA                 7         15
+                                                                 walk off the Loxley production lines in the 3060s.                Gauss Rifle Ammo (16)  RA                 2         2
+                                                                                                                                   ER Large Laser         RT                 2         5
+                                                                                                                                   Medium Pulse Laser     RT                 1         2
+                                                                                                                                   Small Pulse Laser      CT (R)             1         1
+                                                                                                                                   Small Pulse Laser      H                  1         1
+
+
+
+
+MSK-9KG MACKIE (KARL-GERAT)                                                                                                         Mass: 100 Tons
+                                                                                                                                    Chassis: Ford Super H QWR9
+      Although largely superseded by newer, more modern            cracking open fortified bunkers and level entire buildings in    Powerplant: Vlar 300 Standard Fusion
+`Mechs in the centuries that followed its introduction, the        a few shots. For self-defence, this Mackie retained its ventral
+Mackie had never been fully replaced in the various armed          lasers, whilst the particle cannons were exchanged for large-       Cruising Speed: 34kph
+forces of the Inner Sphere. Cycled into second-line units in       class lasers, completed by a six-tube SRM launcher                  Maximum Speed: 54kph
+the last few hundred years, the desperation of the 3rd             providing it with a close-range punch.                           Jump Capable: No
+Succession War would force the ancient chassis into front-                                                                          Armour: Durallex Special Heavy
+line use once more, sometimes in roles the `Mech was never               Intended to be used on the Draconis Combine's              Armament:
+intended for.                                                      heavily-fortified world of Dieron during the War of 3039, this      1 x K94 Long Tom Cannon
+                                                                   Mackie variant was designated the `Karl-Ger�t', or Karl             2 x Defiance B3L Large Lasers
+      The Mackie's simplicity proved a boon for the                Mortar, in order to disguise the nature of the unit should the      2 x Defiance B3M Medium Lasers
+industrially-devastated Great Houses. Where many                   ISF intercept Lyran communications. Ironically, issues              1 x Holly SRM-6 Launcher
+advanced `Mechs would fade into obscurity, as the ability to       stemming from mounting the massive cannon and shipping              1 x McArthur Mod 1 AMS
+produce and maintain their technologies would be lost, the         delays caused by the DCMS's unexpected counter-attack            Primary Production Facility: Hesperus II
+Mackie was little more than a walking box on legs, with a          delayed its introduction until the conflict had ended.           Target and Tracking System: TharHes Calliope MK-1
+roomy torso that made it popular with techs during repairs         Although it had missed its time in the limelight, production     Communications System: TharHes Ares-7
+and maintenance. Although it would take several decades,           of the Karl-Ger�t continued, if in a limited capacity.
+by the end of the 3rd Succession War the Mackie would re-          Ultimately, the Lyran Commonwealth hoped to continue             Type: Mackie Karl-Ger�t
+enter low-level production in every realm, with each               production until each RCT was in possession of a `heavy          Technology Base: Inner Sphere (Experimental)
+creating their own tailored variant.                               battery' of eight units.                                         Tonnage: 100
+                                                                                                                                    Battle Value: 2,072
+      House Steiner, in stereotypical fashion, would show a              The ongoing advance of the Clans through Lyran space
+particular interest in the assault `Mech. Their MSK-9S is a        would halt production of the Karl. There, some -9KGs would       Equipment                      300 Fusion          Mass
+rather unimaginative modification of the Terran                    see action against Kerensky's children, particularly during      Internal Structure             3                   10
+Hegemony's more advanced -9H, dropping the LosTech                 the frantic opening days of Operation: REVIVAL. Whilst the -     Engine                         5                   19
+active probe and CASE system for extra cooling, trading            9KG's cannon would fare poorly against the Clans' nimble                                        0
+enhanced sensors and durability for endurance. On the              Omnimechs, the high-explosive nature of its rounds would            Walking MP:                 14 [28]             4
+heels of the 4th Succession War and the imminent                   prove devastating against the much slower Elemental suits.          Running MP:                                     3
+unification of House Steiner and Davion, a new, much more          In contrast to its original intended role, numerous -9KGs           Jumping MP:             296                     3
+radical variant of the Mackie would be drawn up, one suited        would be used to deny the Clans access to valuable               Heat Sink:           Internal                      18.5
+for an unconventional role.                                        infrastructure, razing fortifications, destroying bridges, and   Gyro:                Structure
+                                                                   caving-in tunnels before AFFC forces would withdraw from         Cockpit:             3                   Armor
+      Artillery units have traditionally lacked mobility and all-  the planet.                                                      Armor Factor:        31                  Value
+terrain capabilities. The Long Tom Artillery unit, with its                                                                                                                  9
+monstrous 305mm cannon, required open land and safe                      The -9KG's performance against battle armour would            Head              21                  45
+passage to reach its destination. While artillery `Mechs had       not only renew interest in the `Mech by the AFFS, but also          Center Torso                          14
+been designed in the past, none ever found any real success        garner the interest of the Rasalhague Free Republic's               Center Torso (R)  17                  32
+on the field.                                                      military. In order to help their ally fight off the Clans, the      R/L Torso         21                  10
+                                                                   AFFS would donate three batteries of Karl-Ger�ts to the             R/L Torso (R)                         32
+      Taking inspiration from the Terran Hegemony's                young nation, who would use them to good effect.                    R/L Arm                               40
+Helepolis artillery `Mech, House Steiner would outfit the          Ultimately, these Mackies wouldn't prove to be the force            R/L Leg
+recently-developed 240mm Kanone 94 Long Tom Cannon,                multipliers the KungArm� had hoped, as their territory
+essentially a down-scaled version of the 305mm weapon, to          continued to be devoured by the encroaching Clans.               Weapons and Ammo               Location  Critical  Tonnage
+their ageing Mackie units. Whilst lacking its larger brother's                                                                      2 Medium Lasers                CT        2         2
+immense firing range, the Kanone 94 was still capable of                                                                            CASE                           RT        1         0.5
+                                                                                                                                    Long Tom Cannon                RA/RT     15        20
+                                                                                                                                    Long Tom Cannon Ammo (20)      RT        4         4
+                                                                                                                                    2 Large Lasers                 LA        4         10
+                                                                                                                                    Anti-Missile System Ammo (12)  LT        1         1
+                                                                                                                                    CASE                           LT        1         0.5
+                                                                                                                                    SRM 6                          LT`       2         3
+                                                                                                                                    SRM 6 Ammo (15)                LT        1         1
+                                                                                                                                    Anti-Missile System            HD        1         0.5
+
+
+
+
+DOOM R DEVELOPM EN TS
+
+                                           DOOMR DEVELOPMENTS         th e Clan th reat. Recog nising th at th e Fed Com could n't                Ad d itionalp rotection in th e form of2 tons ofp lating
+                                                                      m atch w eap ons to counter th e rang e and firep ow er ofClan        ensured survivability and w ith out any am m unition aboard
+      One of H anse's p et p rojects th e D ep artm ent Of            w eap ons, th e answ er w as, in D r M anley 's m ind , to beat       th e `M ech seem ed to be p rom ising .
+Ord inance and M ilitary Research w as a th inktankth at w as         th em atclose q uarters.
+p ut tog eth er in th e first m onth s of w h at w ould becom e                                                                                   Unfortunately field tests found th at th e integ ration of
+know n as th e Clan Invasion.Th ey w ere tasked w ith com ing               Taking a com m on Jag erM ech th e `M ech w as strip p ed       th e W arh am m er's O/P 1500 ARB targ eting sy stem and th e
+up w ith solutions to th e Fed erated Com m onw ealth 's              of arm our and h ad sig nificant p ortions of th e skeleton           lasers w as at best `sp otty 'and w ould req uire severalm ajor
+new est enem ies using any eq uip m ent th at could be easily         rep laced w ith end ostealcom p osites to save w eig h t as w ell     p atch es and up d ates to g et th e w eap ons w orking at full
+p rocured and th ey w ere told to th inkoutsid e th e box.Th is       as reinforce th e `M ech s sh ould ers and up p er torso.Th is w as   cap acity .Taking p artin severalraid sth e `Energ y H am m er'as
+lead to som e uniq ue and `bold 'solutions as w ellas m ore           because th e p aired lig h t autocannons in each arm w ere            it w as nicknam ed w as a som ew h at lim ited success. Still
+th an a few firesand exp losionsbutitw asn'tentirely w asted          rep laced rep laced w ith a m assive Pontiac 100 AC-20, fed by        affected by a sh arp h eat-curve th e `M ech 's firep ow er at
+as th e D OOM R Team w ould w orkw ith th e N AIS to h elp            a 2-ton am m o bin in th e ad jacenttorso.                            long er rang es w ould be outsh one by th e m ore w id esp read
+d evelop refit p ackag es for `M ech s as w ell as p rod uce                                                                                introd uction ofER PPC's and Lasers as w ellas G auss Rifles.
+testbed sfor new and old tech nolog iesto testth eir p ractical             Th e orig inalM ag na M k.IIM ed ium Lasersw ere retained       Th e inability to take ER w eap ons w ith out a crip p ling h eat
+battlefield ap p lications                                            but th e `M ech s h eating sy stem w as not aug m ented ow ing        burd en ensured th at th e few sm all-scale p rod uction runs of
+                                                                      to a lackofw eig h t and sp ace w h ilst th e new ly d evelop ed      th is`M ech w ere th e only onescom p leted .
+                                                        RA1-R RANGER  D ouble-H eatsinks w ere in m assive d em and for refit
+                                                                      p ackag es for units g oing to face th e Clans. Arm our                                                     NEW TECH, NEW UPGRADES.
+      One of D OOM R's p rojects th e Rang er w as alw ay s a         p rotection w asslig h tly im p roved to 8 -tonsofstand ard p late
+d ig italconcep t and never left th e d raw ing board , but its       but th is w as still inad eq uate. It w as h op ed th at a full                                                        BJ-1LAC BLACKJACK
+p lans w ould later g o on to insp ire th e H olland er, a sim ilar   p rod uction m od elw ould feature d ouble h eatsinks, but only
+d esig n w ith th e sam e kind ofrole.                                a d oz en p rototy p es w ould be converted , d elay ed by th e             It w asn't surp rising th at th e Blackjack w ould be
+                                                                      availability of End o-Steel w ith m ost ap p earing in units          selected to field th e new ly d evelop ed LAC-5:th e `M ech s
+      A rad ical d ep arture from m ost Inner Sp h ere Lig h t        follow ing th e Battle ofTukay y id .                                 p op ularity and th e larg e num ber of available h ulls for
+`M ech s of th e tim e th e Rang er w as a 30 ton `M ech th at                                                                              refitting saw th e `M ech 's old er AC-2s rep laced w ith th e
+w ould feature th e latest XL version of th e Om ni-150 th at               M ost w ould be rebuilt as stand ard Jag erM ech s              new er w eap ons.
+featured on th e Valky rie, letting it h it up to 8 6kp h w h ich ,   alth oug h a few d id end out in th e h and s of various
+w h ilst slow for a Lig h t `M ech w as a necessary sacrifice to      M ercenary form ations.                                                     Th e w eig h t saved w as p ut into ad d itional arm our
+carry a cop y ofth e CeresArm sM od elZ H VAC-10.                                                                                           p rotection, resulting in a sturd ier d esig n th at w as alm ost
+                                                                                                           WHM-6DS `ENERGYHAMMER'           visually ind isting uish able from th e stand ard Blackjackand
+      Th isw eap on w ould g ive th e `M ech a consid erable long                                                                           h ad enh anced firep ow er at still-useful com bat rang es. A
+rang e p unch w ith out stressing its cooling sy stem s w h ilst            Th e p olar op p osite of th e `Sm ash erM ech ' th e           p op ular refit, th e big g est issue th e AFFS h ad w as th e
+tw o tons ofam m unition w ould ensure ad eq uate battlefield         `Energ y H am m er'w as an attem p t to com e up w ith a retrofit     sh ip p ing d elay s in m oving LACs, th eir tooling , eq uip m ent,
+end urance.Unfortunately , even w ith Ferro-Fibrous arm our,          using com m only available p arts to try and g ive AFFC               and am m unition from factoriesto unitsw h o w anted th em .
+th e d esig n carried a m eag re 3-tons of arm our p rotection        `M ech W arriorsth e ability to eng ag e Clan `M ech son roug h ly
+w h ich w as entirely inad eq uate. Th e p rod uction costs of        th e sam e term s.                                                                                                    CN-9-HV CENTURION
+h aving to set up a p rod uction line for th e H VAC as w ellas
+th e facilities to build th e Ferro-Fibrous arm our w ere                   Using th e com m on W arh am m er a testbed ch assis w as             Alth oug h p rod uced larg ely by th e Fed erated
+d eem ed excessive and th e `M ech w as w ritten off as an            strip p ed ofw eap ons as it w as felt th at th e larg e battery of   Com m onw ealth , enoug h Centurions h ad been cap tured by
+`interesting 'th oug h t exp erim ent.Th e w orkd one on eng ine      sh orter rang ed w eap ons w ere oflim ited use as Clan forces        th e Cap ellan Confed eration over th e d ecad es of conflict
+d evelop m ent th oug h d id h elp p ush th e Om ni-150XL into        could eng ag e outsid e th e rang e ofany ofany w eap on w ith        betw een th e tw o G reat H ouses to m ake th e `M ech a rath er
+service as it w as orig inally feared th at such a sm all XL          ease save th e PPC'sw h ich w ere retained .                          com m on sig h t on th eir bord er.As th e d evelop m ent ofth e
+eng ine w ould be unstable.                                                                                                                 H VAC p rog ressed , several Com p anies'w orth of cap tured
+                                                                            W ith th e w eig h t freed up , a sing le Ch isCom p 43 Larg e  Centurions w ere refitted for field testing w ith th e new
+                                            JM-6SM SMASHERMECH        Laser w as m ounted on each sh ould er, g iving th e 'M ech a         w eap on.
+                                                                      d istinctive p rofile. And w h ilst th is p rovid ed an ad eq uate
+      A 'creative'counter to th e firep ow er ofClan `M ech sw as     rang ed p unch , it cam e at th e cost ofan im m ense h eat-load            Because ofth e w eig h tofth e new g un, th e LRM -10 w as
+p rop osed by D octor RobertM anley asa p ossible answ er to          th atcould n'tbe m anag ed by stand ard H eatsinks.Selling th e       rem oved and rep laced w ith a p air ofLRM -5s, and th e rear-
+                                                                      id ea to th e m ilitary th at w h at th ey h ad w as arg uably a      firing M ed ium Laser w asd eleted .Th isallow ed th e old Luxor
+                                                                      sound p rosp ect freed up a sm all num ber of d ouble
+                                                                      h eatsinksfor a sing le field p rototy p e to be tested .
+
+
+DOOM R DEVELOPM EN TS
+
+D -SeriesAC-10 to be rep laced w ith a new CeresArm sM od el          d isliked for itsunreliability .Th ish elp ed H ouse Liao focuson     start p rod ucing th eir ow n versions of th e w eap ons, w h ilst
+Z H VAC-10.Keep ing th e Luxor'sbarrelsleeve to d isg uise th e       d evelop m ent of th e new m issile launch er, albeit at a far        VM Ion N ew Vand enberg p rod uced unlicenced cop ies.
+w eap on th e new 9 -H V w as a rath er nasty surp rise for th e      low er levelth an w as h op ed follow ing th e 4th Succession         Th e LAC up g rad e of th e Ved ette is an exam p le of th e
+AFFC M ech W arriors w h o faced th e d esig n, alth oug h several    W ar, w h ilstth e H VAC w ould larg ely falloutoffavour.             veh iclesp rod uced by th e CCAFand th e Taurians.
+Centurions w ere crip p led by th eir w eap ons failing .H ouse
+Liao, w ith its ind ustrial base sh attered follow ing th e 4th                                                             ZEU-6S-RR ZEUS        Arm ed w ith a p air ofLAC-5s and th e new ly d evelop ed
+Succession W ar, h as continued to p rod uce th e 9 -H V in                                                                                 Th und erbolt M issile Sy stem , th e Ved ette LAC p acks a
+lim ited num bers, w ith m ost being offered to units like                  Th e RR or `Rap id Refit'ofth e stand ard 6SZ eusw asvery       sig nificant p unch , w h ilst p erform ance is m aintained th anks
+M cCarron'sArm oured Cavalry in lieuofp ay m ent.                     sim p le:th e old AC-5 w asrem oved and rep laced w ith a LAC-        to th e first use of a FuelCellin a m ilitary veh icle in Liao
+                                                                      5 and its am m unition. Rang e d rop p ed slig h tly , but            sp ace.Better arm ed th an th e stand ard veh icle and just as
+                                                DRG-1N-HV DRAGON      battlefield end urance w entup asth e LRM launch er received          fast, th e LAC Ved ette w ould be cop ied and sold across th e
+                                                                      a d esp erately need ed ton ofad d itionalam m unition w h ilst       Inner Sp h ere.
+      As p art of th e Concord of Kap ty en, th e D raconis           th e LAC-5 w as fitted for 2 tons of am m unition. Arm our
+Com bine also received som e exam p les of th e H VAC from            p rotection also increased by 16% , up to 13.5 tons.                                                        PO HEAVY TANK (GARRISON)
+H ouse M arikand w ould p ut th em on refitted D rag ons for
+field tests. Th e w eig h t of th e H VAC-5 m eant th at som e              Offered as an up g rad e for th e very com m on 6S version            D esig ned to stiffen H om e G uard forces on Cap ellan
+w eap ons h ad to be altered , th e trad itional LRM -10 w as         ofth e Z eus, it w ould see service in larg e num bers d esp ite      W orld s follow ing th e 4th Succession W ar, th e alread y basic
+rep laced w ith an SRM -4 w h ilst th e rear-firing M ed ium Laser    th e ap p earance ofth e m ore ad vanced 9 S in 3048 .Because         Po Tankw ash eavily m od ified , red ucing itsm axim um sp eed
+w as rem ounted to fire forw ard s.W h ilst th e D CM S W arriors     of its ease of m aintenance, th e 6S-RR w as p op ular w ith          to 54kp h but increasing its long -rang e firep ow er.Centralto
+assig ned to th e `M ech s liked th e increased sh ort-rang e         second -line forces as w ell as M ercenary forces in g ood            th isw asa H VAC-10 w h ich g ave th e tanka consid erable long
+firep ow er, th ey h eld noth ing but d isd ain for th e H VAC,       stand ing w ith th e AFFC w h o w ere allow ed to p urch ase th e     rang e p unch and w orked w ellw ith th e LRM -10 m ounted on
+seeing it as unreliable and far too h eavy and unw ield y .           `M ech .W h ilst und erg unned com p ared to Clan `M ech s, th e      th e rear ofth e veh icle, firing over th e eng ine d eckto th e
+Blam ing `inferior foreig n m ad e w eap ons', LAW w ould only        6S-RR w as stillp op ular d ue to its rug g ed survivability and      veh icle'sfront, w h ilsttw in M ach ine G uns, one in th e h ullth e
+convertth e D rag onsth ey h ad been assig ned for testing th e       ease ofrep air and m aintenance.                                      oth er in th e turret, p rovid e anti-infantry firep ow er and can
+cannon. M ost of th ese w ere recalled for conversions into                                                                                 be used ag ainstp rotestors.
+G rand D rag ons, alth oug h som e d id avoid or m iss th e recall;                                            STRIKER LIGHT TANK (LAC)
+h ow ever, th ey w ere allg one by 3052 asam m unition for th e                                                                                   Because ofits lim ited sp eed , th e H VAC-arm ed Po w as
+H VAC w asexh austed .                                                      A com m on m issile sup p ort veh icle, th e LAC version of     exclusively issued to d efensive form ations, and alth oug h
+                                                                      th e Striker m arks a sig nificant ch ang e in role and               th e ong oing issues w ith th e cannons' am m unition
+                                                  CGR-1A8 CHARGER     cap abilities.Featuring a Ly ran fuelcelleng ine w h ich saves        continued to cause p roblem s, th e rang e and p unch ofth e
+                                                                      w eig h t, th e arm am ent issig nificantly altered .Th e LRM s and   tankm ad e it p op ular w ith its crew s, w h o accep ted th e risks
+      A m od ification of th e com m on 1A5 variant of th e           SRM s are rem oved and rep laced w ith a p air ofLAC-2s and           th atcam e w ith th e cannonsasp artofth e costofd efend ing
+Ch arg er p rod uced by H ouse Liao, it keep s th e 1A5's slow er     th e new M ed ium Ch em icalLaser.Alth oug h nicknam ed th e          th e Confed eration.
+sp eed of64kp h butsw ap soutth e w eap ons:th e 1A8 ism ore          `Porta-Potty 'because of th e am ount of ch em icals carried
+ofa th reat at m ed ium -to-long rang es and w as d esig ned to       aboard , th e Striker LAC w as found to be a cap able all-round                                   DEMOLISHER ASSAULT TANK (HVAC)
+w orkw ith th e 1A5 to p rovid e long -rang e fire for its sh orter-  com batant, and m any units w ould use th em to screen th eir
+rang ed cousin.                                                       LRM -arm ed breth ren from h ostiles as w ellas in sup p ort of             Th e ultim ate evolution ofth e H VAC arm ed veh icle, th e
+                                                                      scouting forces.                                                      D em olish er w asrefitted by th e Cap ellansto carry th e H VAC-
+      Fitted w ith a M od elZ H VAC-10, th e 1A8 also featured                                                                              10 instead Ch em Jet AC-20s, w ith th e big g est visual
+th e new ly d evelop ed Th und erbolt M issile Launch er, w ith                                           VEDETTE MEDIUM TANK (LAC)         id entifier betw een th e tw o being th e long er and slim m er
+tw o TB-5s m ounted in th e left torso. Th ese larg e m issiles                                                                             barrelsofth e H VACs.Able to eng ag e at consid erable rang e,
+could d eliver a sig nificant p unch over q uite long rang e                It w as inevitable th at th e CCAF w ould cap ture enoug h      th e D em olish er H VAC, w h ilst uncom m on w ith in CCAF
+w h ilst a M ed ium and Sm all Laser round out th e `M ech 's         exam p les of th e LAC w eap ons to be able to reverse                form ations, w as a d ang erous op p onent to th ose not
+arm am ent.                                                           eng ineer th em , and w h ilst th ey oversh ad ow ed th e H VAC in    exp ecting a D em olish er-ty p e veh icle to reach outso far w ith
+                                                                      p rod uction, th ey w ould be q uickly p rod uced to arm              its ballistic w eap ons.Th e FW L w ould field th ese veh icles as
+      Roug h ly a Battalion's w orth of1A8 s served in th e 4th       eq uip m entalread y being field ed .N ETC and Q uikscellw ould       w ell, w h ilst th e TD F w ould p rod uce th em in larg e num bers
+Succession W ar, w ith p ilots rep orting th at th e Th und erbolt                                                                          for use in d efensive p ositions, view ing th em as m obile
+Launch ersw ere successful, butth e H VAC w asg enerally                                                                                    bunkers.
+
+
+CLOSE CA LL (FICTION )
+
+                                               CLOSE CALL (FICTION)          Th e left arm , th e entire assem bly , w as g one, leaving a           "I'llbe sure to tellth em ."D avid said w arm ly ."Com ing
+                                                                       m ang led , sm oking ruin. Felix's torso w as in sim ilarly -bad        to h ead ing 034."h e ad d ed as anoth er alarm lig h t started
+      H aup tm ann W einfeld 'sh ead rung as h e letout a g roan       sh ap e. One PPC w as non-functional, its p ow er feed s torn           flash ing and w orry ing g roans and rattles sound ed from
+and finally op ened h is ey es. Th e p ain felt like som eone          aw ay , w h ilst th e oth er w as lay ing at h is `M ech 's feet, th e  th roug h outh isd am ag ed `M ech .
+p lanted an ice p ickstraig h t th roug h h is skull, and h e could    barreltorn in h alf, likely from th e fall.Th ere w as a series of
+taste th e m etallic tang ofblood before h e realised h e w as         loud TH UD s and TH UN Ks from th e sid e of th e `M ech , and                D avid W einfeld carefully broug h t Felix around to face
+stillalive.                                                            D avid saw m etallic objectsfalling outofa h ole in th e `M ech s       th e d istant D rop Sh ip s, and h e started th e slow , careful, 20-
+                                                                       sid e. H e recog nised th em as som e of h is G auss rifle              m ile w alkbackto th e G uard s'evac site.
+      Com p eting alarm lig h ts, alld em and ing h is im m ed iate    am m unition, w h ich w ere falling out and bouncing off th e
+attention, illum inated h is `M ech 's cockp it, enh anced by a        `M ech 's leg . H e could see Leftenant D uPoint's Q uickd raw
+beam of sunlig h t trickling th roug h a breach overh ead .            stand ing nearby as h is `M ech lurch ed to its feet, and th e
+Feeling h is seat's restraints biting into h is sh ould ers, D avid    com p uter h elp fully w arned h im th at th e barrel for h is
+W einfeld tooka m om entto realise th ath is`M ech w aslay ing         rem aining g auss rifle w as blocked w ith d ebris and m ud
+on its ch est, its eng ine still read ing as op erational, if          from w h en h e'd used itlike a crutch to g etup rig h t.
+d am ag ed .
+                                                                             "Jesus, D avid ... .h ow th e h ellare y oustand ing ?"
+      "Sir!...H aup tm ann... G od d am m it itD avid !Com e in!Y ou
+stillalive?"a voice called on th e rad io.D avid sm iled before              "Th atbad , h uh ?"
+clearing h is th roat as h e recog nised th e voice ofLeftenant
+D uPoint."Y es...Y es... Stillalive.Rep ort."                                "Ican see th roug h y our `M ech .Th ere's a h ole p unch ed
+                                                                       clean th roug h y our torso, and y ou're p issing coolant too.
+      "Clannersare d iseng ag ing , sir."                              Ch ecky our eng ine status."
+
+      Clanners?Rig h t, th e 1st D avion G uard s w ere fig h ting a         "Y es, m oth er". D avid said sarcastically , before th e
+H ell's H orses g arrison force on Svartstaad , a w orld th ey         reality ofh is instrum ent p aneld isp lay d isp elled any furth er
+intend ed to raid to keep th e Clan off-balance.Th e H orses           attem p ts at joking :"Sch eisse... okay ... I've g ot d am ag e to
+foug h tsm art, w ag ing g uerrilla attacksusing a m ix ofm obile      som e ofth e sh ield ing .Pow er's sp iking , and itsrunning a bit
+`M ech s and lig h t tanks, w h ich w as unch aracteristic of th e     h ot."
+Clan com bat d octrine seen d uring th eir initialinvasion.Th is
+beh aviour only continued w h en a p air of M araud er IICs,                 "Y eah , Ican see th at on m y th erm alh ere, and its not
+w h ich served as th e g arrison force's anch or, sh ocked D avid      running a `bit'h ot, it's just sh y of a blood y m eltd ow n!
+w h en th e alien-esq ue `M ech ssim ultaneously op ened fire on       G od d am n, D avid ... Th ey d am n w elleviscerated y ou... "
+h isD evastator, a clear d isreg ard ofClan Z ellbrig en rules.
+                                                                             "G onna sh ut th e w eap ons d ow n and bring th e eng ine
+      G rip p ing h is `M ech 's control sticks, and ig noring th e    d ow n to m aintenance m od e... Care to w alkm e h om e?"
+lance ofp ain th at sh ot up and d ow n h is back, w h ich m ig h t
+h ave been sig nificantly w orse if not for th e full-bod y                  "Oh , h err W einfeld ... Y ou know just h ow to aska lad y
+h arness th at W einfeld w ore, D avid beg an th e slow p rocess       out on a d ate". M ary said , am usem ent clear in h er voice.
+ofg etting h is100-ton D evastator backto itsfeet.                     D avid ch uckled , and im m ed iately reg retting th e th robbing
+                                                                       p ain th atsh otth roug h h ish ead and jaw .
+      A g lance at h is `M ech 's d am ag e read outs told h im th at
+Felix h ad suffered sig nificant d am ag e. Find ing a w orking              "W h atw illm y p arentssay ?A Steiner and a D avion... "
+externalcam era to g et a better look, w h at D avid saw w as
+even w orse th an h e im ag ined .                                           "W ell, a `th anky ou for bring ing our son h om e alive'
+                                                                       w ould be nice, y ouknow ... "

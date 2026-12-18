@@ -1,0 +1,130 @@
+SOURCE: https://battletechfanon.fandom.com/wiki/File%3AMagpie_MGP-86_%28Magistracy_Monthly%29.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/battletechfanon/battletechfanon_magpie_mgp_86_magistracy_monthly_20261218.pdf
+TITLE: Magpie_MGP-86_(Magistracy_Monthly).pdf - fan TRO (BattleTech Fanon Wiki)
+
+ARMOR DIAGRAM
+
+                                                                                                                                   He ad ( 9 )
+
+                                                                                                                     Le ft Tors o                Right Tors o
+                                                                                                                           ( 11 )               ( 11 )
+
+                              BATTLEMECH RECORD SHEET
+
+  'MECH DATA                                                        WARRIOR DATA
+
+Type: Magpie MGP-86           Tonnage: 35                           Name:           Piloting Skill:
+                              Tech Base: Mixed                      Gunnery Skill:
+ Movement Points:             Rules Level: Experimental
+ Walking: 7                                                              Hits Taken 1 2 3 4 5 6
+ Running: 11                                                        Consciousness # 3 5 7 10 11 Dead
+ Jumping: 8
+
+Weapons & Equipment Inventory                    (hexes)
+                                            Min Sht Med Lng
+Qty Type                      Loc Ht Dmg     -- 4 8 12
+
+1 ER Medium Laser             LA 5 5 [DE]    -- 4 8 12
+
+     (IS)                                    --------                                                                                Ce nte r
+                                                                                                                                     Tors o
+1 ER Medium Laser             RA 5 5 [DE]    6 7 14 21                                                 Le ft Arm                      ( 13 )                        Right Arm
+                                             --3 6 9                                                      ( 9 )                                                         ( 9 )
+     (IS)                                    ------ 6                                                                              Stealth
+                                                                                                      Le ft                                                               Rig ht
+1 Partial Wing (Clan) LT -- [E]                                                                       Le g                          Ce nte r                               Le g
+                                                                                                      ( 12 )                         Tors o                               ( 12 )
+1 MML 3                       LT 2 [M,C,S]
+                                                                                                                                       ( 4 )
+     LRM                      1/Msl
+
+     SRM                      2/Msl
+
+1 ECM Suite                   HD -- [E]
+
+     (Guardian)
+
+Ammo: (MML 3/LRM) 40, (MML 3/SRM) 33                                                                       Le ft                                           Rig ht
+                                                                                                      Tors o Re ar                                     Tors o Re ar
+ BV: 966
+                                                                                                           ( 3 )                                            ( 3 )
+
+CRITICAL TABLE                                                                                               INTERNAL STRUCTURE DIAGRAM                             Heat
+                                                                                                                                                                    Scale
+                                                                                                                          He ad
+                                                                                                                                                                    Overflow
+                                             Head                                                     Le ft Tors o ( 8 )                        Right Tors o ( 8 )
+
+       Left Arm                            1. Life Support                 Right Arm                                                                                30*
+                                           2. Sensors
+1-3  1. Shoulder                           3. Small Cockpit         1-3  1. Shoulder                                                                                29
+     2. Upper Arm Actuator                 4. Sensors                    2. Upper Arm Actuator
+     3. Stealth                            5. ECM Suite (Guardian)       3. Stealth                                                                                 28*
+     4. Stealth                            6. ECM Suite (Guardian)       4. Stealth
+     5. ER Medium Laser                                                  5. ER Medium Laser
+     6. Double Heat Sink                                                 6. Double Heat Sink          Le ft                                     Rig ht              27
+
+         1. Double Heat Sink                 Center Torso                   1.  Double Heat Sink      Arm                                              Arm 26*
+         2. Double Heat Sink                                                2.  Double Heat Sink
+         3. Roll Again                     1. Light Fusion Engine           3.  Roll Again            ( 6 ) ( 6 ) 25*
+                                           2. Light Fusion Engine               Roll Again
+4-6 4. Roll Again                          3. Light Fusion Engine   4-6 4.      Roll Again                                         Ce nte r                         24*
+                                           4. XL Gyro                           Roll Again
+         5. Roll Again        1-3          5. XL Gyro                       5.                                                     Tors o 23*
+         6. Roll Again                     6. XL Gyro                       6.                                                     ( 11 )
+
+                                                                                                                                                                              22*
+
+                                                                                                             Le ft                              Right 21
+                                                                                                             Le g                               Le g
+                                                                                                              ( 8 )                                                 20*
+                                      1. XL Gyro                                                                                                ( 8 )
+                                      2. XL Gyro
+       Left Torso                     3. XL Gyro                           Right Torso                                                                              19*
+
+     1. Light Fusion Engine   4-6 4. Light Fusion Engine                 1. Light Fusion Engine                                                                     18*
+     2. Light Fusion Engine                                              2. Light Fusion Engine
+     3. Partial Wing [Clan]           5. Light Fusion Engine             3. Partial Wing [Clan]                                                                     17*
+     4. Partial Wing [Clan]           6. Light Fusion Engine             4. Partial Wing [Clan]
+1-3  5. Partial Wing [Clan]                                         1-3  5. Partial Wing [Clan]       HEAT DATA                    Double Heat Sinks:               16
+     6. Stealth                                                          6. Stealth
+                                                                                                      Heat                                                          15*
+                                                                                                                                                11 (22) 14*
+                                             Engine Hits                                              Level*         Effects
+                                               Gyro Hits
+         1. Stealth                                                         1.  Stealth               30 Shutdown                                                   13*
+         2. Jump Jet                        Sensor Hits                     2.  Jump Jet
+         3. Jump Jet                        Life Support                    3.  Jump Jet              28 Ammo Exp, avoid on 8+                                      12
+                                                                                Jump Jet
+4-6 4. Jump Jet                                                     4-6 4.      Ammo (MML 3/LRM) 40   26 Shutdown, avoid on 10+
+                                                                                Ammo (MML 3/SRM) 33
+         5. MML 3                                                           5.                        25 -5 Movement Points                                         11
+         6. MML 3                                                           6.
+                                                                                                      24 +4 Modifier to Fire                                        10*
+
+                                                                                                      23 Ammo Exp, avoid on 6+ 9
+                                                                                                      22 Shutdown, avoid on 8+
+                                                                                                                                                                    8*
+                                                                                                      20 -4 Movement Points
+
+                                                                                                      19 Ammo Exp, avoid on 4+                                      7
+
+       Left Leg                                                            Right Leg                  18 Shutdown, avoid on 6+                                      6
+
+     1. Hip                                                              1. Hip                       17 +3 Modifier to Fire 5*
+     2. Upper Leg Actuator                                               2. Upper Leg Actuator        15 -3 Movement Points
+     3. Lower Leg Actuator                                               3. Lower Leg Actuator                                                                      4
+     4. Foot Actuator                                                    4. Foot Actuator             14 Shutdown, avoid on 4+
+     5. Stealth                                                          5. Stealth
+     6. Stealth                                                          6. Stealth                   13 +2 Modifier to Fire                                        3
+
+                                            Damage Transfer                                           10 -2 Movement Points                                         2
+                                                 Diagram
+                                                                                                      8 +1 Modifier to Fire 1
+                                                                                                      5 -1 Movement Points
+
+                                                                                                                                                                                0
+
+� 2022 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.

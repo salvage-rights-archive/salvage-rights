@@ -1,0 +1,1159 @@
+SOURCE: https://drive.google.com/file/d/1BZ_zz-gCJfAbSA1kO2y6abrPfwA5B70W/view?usp=drive_link
+LIVE FETCH: 20261218 UTC
+FILE: pages/battletechfanon/battletechfanon_tro_imperial_series_vol_1_20261218.pdf
+TITLE: TRO Imperial Series Vol 1.pdf - TRO Imperial Series Vol. 1 (BattleTech Fanon Wiki)
+
+TRO: Imperial Series Vol 1.                                              could be found to maintain even the most finicky pieces of
+                                                                         equipment. For ground units, anti-infantry firepower was a
+The Imperial series of upgrades were officially the result of SLDF       requirement, primarily accomplished through the mounting of at
+Special Forces Command attempting to build up forces that could          least one small pulse laser. Many new technologies were
+disrupt member and associate states in the aftermath of the Amaris       demonstrated on the Imperial units, some of which would presage
+Civil War. Realizing the damage that had been done to Star League in     later Clan developments.
+general, and to the Terran Hegemony in particular by the apocalyptic
+war, Special Forces started drawing up plans to destabilize other        he black budget for the Imperial series was hidden through several
+polities, giving the Hegemony time to recover and re-establish itself.   means, including the development of the Phoenix Hawk PHX-1c. Due
+While the plans never came to fruition, groundwork was laid, and a       to this, Imperial units tend to have a 'c' designator, implying that they
+limited number of production runs were completed before Kerensky         are incremental upgrades to Royal designs like the PHX-1c was. Little
+took the majority of the SLDF into exile, including many of the          could be further from the truth. While Imperial designs were built off
+Imperial units. Much of the remaining Imperial units were destroyed      chassis in use by Royal units, they are new evolutions of these tested
+during the fires of the First Succession War, mistaken for Royal         models.
+variants..
+                                                                         The majority of development funds went into new `mech variants,
+There is some speculation, and in fact some evidence that the plans      with smaller programs for LAM and ASF variants. There are no known
+predate 2780, and may have their origins in the Amaris Empire.           Imperial combat vehicles.
+Obviously the name 'Imperial' gestures towards this, but Amaris
+would have a similar need to a reborn Terran Hegemony to throw the       -----------------------------------------------------------------------------------------------
+Great Houses and Periphery states off-balance so that he could
+reconsolidate his hold over them. Whether the Imperial designs were      Credits
+the products of skilled Rim Worlds Republic designers, captured or
+traitor SLDF engineers, a proactive Special Forces Command during or     Writing: Colonel deFraug
+following the war, or more probably, a combination of the three, the     Illustrations: Duane Loose, David White, Brent Evans, Matt Plog
+Imperial Series may represent the high-water mark of Inner Sphere
+design to this point.                                                    This is a fan-made book and has no association or approval, implied or
+                                                                         otherwise, from Topps, Catalyst Games Labs, InMediaRes, Piranha Games
+Imperial unit design philosophy emphasizes electronic warfare            Inc., or Harebrained Schemes LLC.
+supremacy, stealth, and mobility. Cost was never an object when
+designing an Imperial unit, and it was assumed that skilled technicians  No part of this work may be altered or sold for profit, nor otherwise circulated
+                                                                         in any form other than that in which it is published.
+
+
+Kanga Medium Hovertank (Upgrade) Fusion                                          Mass: 50 tons
+                                                                                 Movement Type: Hover
+The Kanga (Upgrade) was a short lived attempt to make something more             Power Plant: 165 Fusion
+viable out of the unique jumping Kanga hovertank. It is arguable whether         Cruising Speed: 86.4 kph
+anything of value was added. The power system was replaced by a fusion           Maximum Speed: 129.6 kph
+engine, attempting to simplify logistics and free up extra mass. In the same     Jump Jets: Vehicular Jump Jets
+spirit, the armor was switched from standard plate to ferrofibrous, and was      Jump Capacity: 240 meters
+thickened slightly, allowing the upgraded Kanga to take an AC 20 burst to        Armor: Ferro-Fibrous
+any armor facing to any facing except its rear without fear of breach, though    Armament:
+that was a trick it could perform precisely once. Using the excess power that    1 Small Pulse Laser
+came from a fusion engine, thrust to the vehicular jump jets was increased,      1 Ultra AC/5
+in hopes that the extra thrust would help ameliorate the tendency for the        1 LRM 10
+Kanga to damage itself while landing from a jump. While this did not occur,      Manufacturer: Unknown
+the jump capacity of the tank was increased. The weapons fit was also            Primary Factory: Unknown
+reworked. The LRM 10 remained, but the MG was replaced by a small pulse          Communication System: Unknown
+laser, and the primary cannon was replaced by an advanced Ultra 5 model.         Targeting & Tracking System: Unknown
+The SRM 4 was discarded to make room for sufficient ammunition storage           Introduction Year: 2653
+for the hungry new main cannon and CASE                                          Tech Rating/Availability: E/E-X-F-E
+                                                                                 Cost: 2,478,000 C-bills
+All in all, it is difficult to say whether the Kanga (Upgrade) was a worthwhile
+project or not. None of the fusion powered jumping hovertanks ever saw
+combat, falling into the clutches of SAS's Operation LEAD YEAR, which was
+cut short by Kerensky's Exodus.
+
+
+Type: Kanga Medium Hovertank (Upgrade)
+Technology Base: Inner Sphere (Experimental)
+Movement Type: Hover
+Tonnage: 50
+Battle Value: 926
+
+Equipment                    Mass
+Internal Structure           5
+Engine 165 Fusion            10
+- Cruising MP: 8
+- Flank MP: 12               10 0
+- Jumping MP: 8              2.5
+Heat Sinks:                  5.0
+Control Equipment:           0.0
+Lift Equipment:              5
+Power Amplifier:
+Armor Factor (Ferro) 89
+
+            Internal  Armor
+                      Value
+         Structure    30
+                      20/20
+- Front      5        19
+
+- R/L Side 5/5
+
+- Rear       5
+
+Weapons and Ammo Location Tonnage
+
+Small Pulse Laser Front 1.0
+
+Ultra AC/5            Front 9.0
+
+LRM 10                Front 5.0
+
+CASE                  Body 0.5
+
+Ultra AC/5
+
+- Ammo (40)                 Body 2.0
+
+- LRM 10 Ammo (12) Body 1.0
+
+8 Jump Jets           Body       4.0
+
+
+Imperial Ostscout OTT-7Jc                                                       which typically set to generate ghost targets the instant that CLPS/NSS
+                                                                                combination is deactivated in combat. Later marks would experiment with
+The Ostscout had a reputation as a scout mech par excellence in the SLDF,       modular EWAR capabilities, but the specialized full-spectrum suite that
+and the designers at Special Forces Command saw its potential in                made the Ostscout so attractive in the first place interfered with the
+information warfare. Already famed for its advanced sensor suite and            technology.
+mobility, the Imperial program knew a winner when they saw it. Where the
+Royal variant used an endo steel chassis to free up space for a Beagle Active
+Probe, the Imperial variant would be a far more extensive rebuild.
+
+Going back to the original OTT-7J, the 7Jc was rebuilt with endosteel, like
+the Royal version. However, it also gained a XL engine, equipped with a rare
+supercharger system. The increased vulnerability to damage was considered
+acceptable when compared to the warload and mobility this upgrade
+allowed. The gain in land speed was such that a minor downgrade in jump
+capability to 210 meters was deemed acceptable.
+
+The original Tronel II medium laser was replaced by a proprietary medium
+pulse laser more in line with the 7Jc's intended high speed combat style.
+Due to space constraints, this primary laser was moved from a center torso
+to a right torso mounting. Alongside the Ostscout's distinctive arm-mounted
+scanner pods, a small pulse laser is mounted on each arm, providing close in
+and anti-infantry firepower. A McArthur Anti Missile System is mounted on
+the head, allowing mostly unobstructed fields of fire, though the ammo feed
+from the right torso has been noted to have potential issues. A double-
+strength cooling loop in the XL 280 core is perfectly capable of handling the
+7Jc's motive and weapon heat without issues. However, the mech is capable
+of generating dangerous amounts of heat.
+
+The reason for this is found in the mech's advanced defensive systems.
+While the passive defense of 7.5 tons of standard plate is unremarkable, the
+7Jc mounts a paired Chameleon Light Polarization System and Null Signature
+System which stress the cooling loop on their own, leaving only the heat
+capacity for restricted movement and firing one small pulse laser while they
+are active, lest the mech build up heat. Instead of the Beagle Active Probe of
+the Royal version, the Imperial variant carries a Guardian ECM system,
+
+
+Mass: 35 tons                                                Head                            Internal  Armor
+Chassis: Kell/ES                                             Center Torso                   Structure  Value
+Power Plant: 280 XL                                          Center Torso (rear)
+Cruising Speed: 86.4 kph                                     R/L Torso                           3        9
+Maximum Speed: 172.8 kph                                     R/L Torso (rear)                   11       17
+Armor: Standard                                              R/L Arm                                      5
+Armament:                                                    R/L Leg                             8       12
+2 Small Pulse Laser                                                                                       4
+1 Anti-Missile System                                        Quirks:                             6       12
+1 Medium Pulse Laser                                         Battlefists                         8       16
+Communication System: AR-12 Sheathed Directional Beacon w/   Improved Communications
+Norse Guardian ECM                                           Improved Life Support
+Targeting & Tracking System: TRSS.2DLK5 Phased Array Hybrid  Improved Sensors
+Sensor System                                                Low Maintenance Weapons
+Introduction Year: 2782                                      Protected Actuators
+Tech Rating/Availability: E/F-X-X-F                          Reinforced Legs
+Cost: 13,053,330 C-bills                                     Rugged
+                                                             Rugged Weapons
+Type: Imperial Ostscout                                      Spectral Purity
+Technology Base: Inner Sphere (Experimental)                 VRT
+Tonnage: 35                                                  Difficult to Maintain
+Battle Value: 1,091                                          Non-Standard Parts
+                                                             Obsolete 2784
+             Equipment  Endo Steel            Mass           Compact Mech
+Internal Structure       280 XL                  2           Narrow/Low Profile
+Engine                       8                   8           Full-Spectrum Sensors
+Walking MP:               12(16)                             Ammunition Feed Problem (AMS)
+Running MP:                  7                   0
+Jumping MP:               10 [20]                3
+Double Heat Sink:                                3
+Gyro:                     119                  7.5
+Cockpit:
+Armor Factor:
+
+
+Imperial Spector SPR-4Fc
+
+One of the earliest fruits of the Imperial program, the Imperial
+Spector, designated SPR-4Fc, is a relatively minor upgrade compared
+to some of the other, more extensive rebuilds. Arguably, it is less
+successful than some of the later variants produced.
+
+The 4Fc model essentially takes a 4F model and replaces the
+Nightwind large laser with an Blankenburg extended range model and
+replaces one of the Defiance B3M medium lasers with a small pulse
+laser for anti-infantry work while upgrading the other to a superior
+Aberdovey product. The Guardian ECM suite and the CLPS/NSS
+systems are retained.
+
+The `mech, while an excellent ambusher, raider, and light sniper, can
+run extremely hot if a pilot is not careful to deactivate their stealth
+systems and go 'music on' with their ECM. Fortunately, the mech is as
+tough as lights come, with 7.5 tons of Starshield Light cladding the
+speedy light.
+
+
+Mass: 35 tons                                               Head                  Internal                               Armor
+Chassis: Norse XT-Light Type AE                             Center Torso         Structure                               Value
+Power Plant: 245 XL                                         Center Torso (rear)
+Cruising Speed: 75.6 kph                                    R/L Torso                 3                                     9
+Maximum Speed: 118.8 kph                                    R/L Torso (rear)          11                                   17
+Armor: Standard                                             R/L Arm                                                         5
+Armament:                                                   R/L Leg                   8                                    12
+1 Small Pulse Laser                                                                                                         4
+1 Medium Laser                                                                        6                                    12
+1 ER Large Laser                                                                      8                                    16
+Communication System: AR-12 Sheathed Directional Beacon w/
+Norse Guardian ECM Suite                                    Quirks
+Targeting & Tracking System: DLK Type Phased Array Sensor   Battlefists
+System                                                      Improved Communications
+Introduction Year: 2780                                     Improved Life Support
+Tech Rating/Availability: E/F-X-X-F                         Improved Sensors
+Cost: 8,859,330 C-bills                                     Low Maintenance Weapons
+Type: Imperial Spector
+Technology Base: Inner Sphere (Experimental)                         (Blakenburg IIIc, Aberdovey Mk Vc, Blankenburg Xc)
+Tonnage: 35                                                 Protected Actuators
+Battle Value: 1,277                                         Reinforced Legs
+                                                            Rugged
+             Equipment                Mass                  Rugged Weapons
+                                                            Spectral Purity
+Internal Structure                    3.5
+                                                                     (Blakenburg IIIc, Aberdovey Mk Vc, Blankenburg Xc)
+Engine                       245 XL   6                     VRT
+                                                            Difficult to Maintain
+Walking MP:                  7                              Non-Standard Parts
+                                                            Obsolete 2784
+Running MP:                  11                             Compact Mech
+
+Jumping MP:                  7                              Narrow/Low Profile
+
+Double Heat Sink:            10 [20]  0                     Full-Spectrum Sensors
+
+Gyro:                                 3                     Ammunition Feed Problem (AMS)
+
+Cockpit:                              3
+
+Armor Factor:           119           7.5
+
+
+Imperial Kintaro KTO-19c
+
+Unlike many of the Imperial variants, the Imperial Kintaro is not built
+for stealth. While it does mount a Guardian ECM system as a
+defensive measure, the Kintaro is meant to be deployed when heavy
+fighting is expected.
+
+Based off the KTO-19b Royal variant, the 19c has been extensively
+rebuilt. The left arm retains its original HoverTec SRM 6 rack, but now
+mounts a Streak SRM-2 system and a small pulse laser in the place of
+the original LRM 15 that caused such difficulties with feeding ammo.
+A redesigned feed has eliminated the jamming issues with the SRM
+system, enabled by the lesser feeding requirements of the Streak
+system. In the right arm, the original Magna medium lasers are
+replaced with Aberdovey Vcs, and joined by a second Streak SRM2
+and Small Pulse Laser. The NARC system is deleted, along with the
+second SRM 6, freeing up space and mass to mount a LRM 15 rack
+with an Artemis IV system in the right torso. The missile systems are
+fed by CASE protected bays, with a ton of ammo for the SRMs and
+Streak SRMs, and two tons for the LRMs. Finally, for times when the
+Imperial Kintaro's onboard firepower is simply not enough, a set of
+Target Acquisition Gear was mounted in the head, allowing the 19c to
+spot for friendly LRMs, artillery, or airstrikes.
+
+While the double strength cooling loop is very slightly overstressed by
+the firepower the Imperial Kintaro brings to the table, it is a minor
+concern compared to other variants of the KTO- line. And with 10
+tons of ferro-fibrous cladding the 19c, the Imperial Kintaro is quite at
+home in the fight.
+
+
+Mass: 55 tons                                               Head                  Internal  Armor
+Chassis: Technichron 1                                      Center Torso         Structure  Value
+Power Plant: 275 XL                                         Center Torso (rear)
+Cruising Speed: 54 kph                                      R/L Torso                 3        9
+Maximum Speed: 86.4 kph                                     R/L Torso (rear)          18      27
+Armor: Ferro-Fibrous                                        R/L Arm                            7
+Armament:                                                                             13      20
+2 Small Pulse Laser                                                                            6
+2 Medium Laser                                                                        9       18
+2 Streak SRM 2
+1 LRM 15 w/ Artemis IV                                      Quirks
+1 TAG                                                       Battlefists
+1 SRM 6                                                     Improved Communications
+Communication System: Unknown                               Improved Life Support
+Targeting & Tracking System: Unknown                        Improved Sensors
+Introduction Year: 2782                                     Low Maintenance Weapons
+Tech Rating/Availability: E/E-F(F*)-E-D
+Cost: 10,535,557 C-bills                                             (Blakenburg IIIc, Aberdovey Mk Vc, Blankenburg Xc)
+                                                            Protected Actuators
+Type: Imperial Kintaro                                      Reinforced Legs
+Technology Base: Inner Sphere (Standard)                    Rugged
+Tonnage: 55                                                 Rugged Weapons
+Battle Value: 1,390
+                                                                     (Blakenburg IIIc, Aberdovey Mk Vc, Blankenburg Xc)
+                  Equipment                  275 XL   Mass  Spectral Purity
+Internal Structure                               5     5.5
+Engine                                           8      8            (Blakenburg IIIc, Aberdovey Mk Vc, Blankenburg Xc)
+Walking MP:                                      0          VRT
+Running MP:                                             0   Difficult to Maintain
+Jumping MP:                                  10 [20]    3   Non-Standard Parts
+Double Heat Sink:                                       3   Obsolete 2784
+Gyro:                                    179            10
+Cockpit:
+Armor Factor (Ferro):
+
+
+Imperial Griffin GRF-2Nc
+
+The Imperial Griffin is directly based on the Royal Griffin GRF-2N, and
+in fact, was made to operate alongside the Royal model in the early
+stages of the Special Forces Command's operations.
+
+The standard 2N's weapon systems are stripped entirely. The left arm
+ER PPC is replaced by one of the new Snub-Nosed models, and the
+paired SRM launchers are replaced with an Artemis IV equipped LRM
+15 on the right shoulder with 2 tons of CASE protected ammo. The
+left shoulder mounting now holds the computing cluster and data
+compiler of a Beagle active probe, along with a McArthur AMS,
+supplementing the still-present Guardian ECM suite. Finally, a pair of
+small pulse lasers are mounted on the right forearm.
+
+Mass for all these systems has been freed up by switching to an XL
+engine. While this does make this mech more fragile as opposed to
+the original 2N, the Imperial project's designers considered this an
+acceptable tradeoff for the extra capability they were able to squeeze
+out of the chassis. One major flaw has been found with the 2Nc,
+however. When the AMS was mounted, the designers were unable to
+work in CASE for its ammo bin. While the Imperial Griffin, despite its
+move to standard plate, actually has a thicker hide than the Royal
+Griffin, it's XL fragility and the potential catastrophic detonation of
+defensive ammo has given it a poorer reputation than its designers
+might hope.
+
+
+Mass: 55 tons                                                  Head                  Internal                             Armor
+Chassis: Earthwerks GRF ES                                     Center Torso         Structure                             Value
+Power Plant: 275 XL                                            Center Torso (rear)
+Cruising Speed: 54 kph                                         R/L Torso                 3                                   9
+Maximum Speed: 86.4 kph                                        R/L Torso (rear)          18                                 27
+Armor: Standard                                                R/L Arm                                                       8
+Armament:                                                      R/L Leg                   13                                 20
+2 Small Pulse Laser                                                                                                          6
+1 LRM 15 w/ Artemis IV                                                                   9                                  18
+1 Snub-Nose PPC                                                                          13                                 26
+1 Anti-Missile System
+Communication System: Unknown                                  Battlefists
+Targeting & Tracking System: Octagon Tartrack System D
+Introduction Year: 2784                                        High Quality Conduits
+Tech Rating/Availability: E/X-X-F-D                                     (Kinslaughter Gc)
+Cost: 11,299,707 C-bills
+                                                               Improved Communications
+Type: Imperial Griffin                                         Improved Life Support
+Technology Base: Inner Sphere (Standard)                       Improved Sensors
+Tonnage: 55                                                    Low Maintenance Weapons
+Battle Value: 1,589
+                                                                        (Blankenburg IIIc, Holly III*c, Kinslaughter Gc)
+              Equipment        Endo Steel               Mass   Protected Actuators
+Internal Structure               275 XL                   3    Reinforced Legs
+Engine                               5                    8    Rugged
+Walking MP:                          8                         Rugged Weapons
+Running MP:                          5                    1
+Jumping MP:                      11 [22]                  3             (Blankenburg IIIc, Holly III*c, Kinslaughter Gc)
+Double Heat Sink:                                         3    Spectral Purity
+Gyro:                    184                             11.5  VRT
+Cockpit:                                                       Difficult to Maintain
+Armor Factor:                                                  Non-Standard Parts
+                                                               Obsolete 2784
+                                                               Jettison-Capable Weapon
+
+                                                                        (Blankenburg IIIc, Holly III*c, Kinslaughter Gc)
+
+
+Imperial Exterminator EXT-4Cc                                             off of, it has some sharp disadvantages, only bringing slightly more
+                                                                          firepower that a JR7-D Jenner to the battlefield. While the 4Cc excels
+When the Imperial project was conceived, the Exterminator was the         in its headhunting and command disruption role, it is not suited to a
+first designed slated for a redesign. A premier headhunting mech, the     standard heavy mech brawling role, and has no long range weaponry.
+Exterminator was considered to be an excellent candidate for the          In close, however, it can be a veritable terror, and was considered
+needs of Special Forces Command. The EXT-4Cc, occasionally referred       promising enough to expand the project.
+to as the Charles Charlie, was redesigned to focus in on ambushing
+and creating havoc in command structures.
+
+The four arm-mounted medium lasers of the 4C were retained, but
+the torso mounted LRM 10 rack was deleted, along with the center
+torso ammo bay. Likewise, the Buzzsaw AMS was taken out, along
+with its ammo stowage. Finally, the head mounted small laser was
+deleted. Of course, the 4C's claim to fame, its pioneering Chameleon
+Light Polarization System and Null Signature Suites were kept.
+
+Using the freed up space, the designers added a Guardian ECM suite
+to provide extra defense when the prohibitively heat-hungry CLPS
+and NSS are not running. It is standard practice for the 4Cc to emerge
+from stealth at close range, already generating a rash of false targets.
+The LRM 10 was replaced by a SRM 6 system for a greater focus on
+disabling and destroying high-value targets and command
+infrastructure. This launcher is fed by a single ton of ammo. Initial
+pilot complaints about only being able to carry Inferno or standard
+ammunition led to the development of an advanced dual feed ammo
+bin that reduces total carriage but allows a Mechwarrior to carry both
+standard and specialty ammo in a restricted mass budget, though it
+does reduce the reliability of the installed CASE. Finally, inspired by
+the old ball turret medium laser mounting of the Wolverine, the
+Imperial designers mounted a small pulse laser in a flexible turret tied
+to the pilot's sightline, giving the 4Cc rapid and precise anti-infantry
+capabilities.
+
+For all of the theoretical advantages and advances the Imperial
+Exterminator brings to the table, it, much like the design it was based
+
+
+Mass: 65 tons                                               Head                  Internal                              Armor
+Chassis: SL Special                                         Center Torso         Structure                              Value
+Power Plant: 390 XL                                         Center Torso (rear)
+Cruising Speed: 64.8 kph                                    R/L Torso                 3                                    9
+Maximum Speed: 97.2 kph                                     R/L Torso (rear)          21                                  21
+Armor: Standard                                             R/L Arm                                                        8
+Armament:                                                   R/L Leg                   15                                  20
+1 Small Pulse Laser                                                                                                        8
+4 Medium Laser                                                                        10                                  18
+1 SRM 6                                                                               15                                  19
+Communication System: AR-12 Sheathed Directional Beacon w/
+Norse Guardian ECM Suite                                    Quirks
+Targeting & Tracking System: DLK Type Phased Array Sensor   Battlefists
+System                                                      Improved Communications
+Introduction Year: 2779                                     Improved Life Support
+Tech Rating/Availability: E/F-X-X-F                         Improved Sensors
+Cost: 19,376,610 C-bills                                    Low Maintenance Weapons
+
+Type: Imperial Exterminator                                          (Blankenburg IIIc, Aberdovey Mk Vc, Hovertec VIc)
+Technology Base: Inner Sphere (Experimental)                Protected Actuators
+Tonnage: 65                                                 Reinforced Legs
+Battle Value: 1,456                                         Rugged
+                                                            Rugged Weapons
+                Equipment       390 XL        Mass
+Internal Structure                  6          6.5               (Blankenburg IIIc, Aberdovey Mk Vc, Hovertec VIc)
+Engine                              9           23          Spectral Purity
+Walking MP:                         6
+Running MP:                                     1               (Blankenburg IIIc, Aberdovey Mk Vc)
+Jumping MP:                     11 [22]         4           VRT
+Double Heat Sink:                               3           Difficult to Maintain
+Gyro:                      168                 10.5         Non-Standard Parts
+Cockpit:                                                    Obsolete 2784
+Armor Factor:
+
+
+Strike Sabre SB-27c
+
+The Strike Sabre actually predates the Imperial Project's official start
+point, and actually was designed for the SLDF's campaign to liberate
+the Terran Hegemony. Essentially a minor modification of the Royal
+Sabre, the 27c sacrifices one medium laser to mount a dedicated TAG
+system, allowing for highly precise buddy-TAGed airstrikes and
+airborne forward observation duties. Advanced software
+developments would allow the Strike Sabre to self-TAG targets, a
+breakthrough technology for ASFs. Another laser has been sacrificed
+to provide an extra ton of Ferro-Aluminum cladding over the Royal
+Sabre, improving the fighter's survivability in the strike role, and
+incorporating the sensor scattering geometry pioneered on the Spad.
+A later improvement saw later blocks of Strike Sabres mounting
+prototype Aerospace Null Signature Systems, developed from earlier
+experiments with LAMs mounting NSSs.
+
+Agile, fast, with reasonable firepower, and in later marks truly
+stealthy, the Strike Sabre brought a flexible platform to the Imperial
+Project that initially needed only minor work to provide a major force
+multiplier. Later, it proved a well-understood platform for further
+upgrades.
+
+
+Mass: 25 tons                                               Weapons         Location  Tonnage  Heat    SRV  MRV  LRV  ERV
+Chassis: Inazuma SI-35                                      and Ammo           NOS         2   3       5    0    0    0
+Power Plant: 225 XL                                         2 Medium Laser     NOS         1   0       0    0    0    0
+Cruising Thrust: 5.5 G                                                        RWG          1   3       5    0    0    0
+Maximum Thrust: 8.5 G                                       1 TAG
+Armor: Ferro-Aluminum                                                         LWG          1   3       5    0    0    0
+Armament:                                                   1 Medium
+4 Medium Laser                                              Lasers
+1 TAG
+                                                            1 Medium
+                                                            Lasers
+
+Communication System: BipStar 53-L Sheathed Beacon          Quirks
+Targeting & Tracking System: Ki VII Phased Array TTS        Atmospheric Flyer
+Introduction Year: 2778                                     Improved Communications
+Tech Rating/Availability: E/D-F(F*)-E-D                     Improved Life Support
+Cost: 3,145,781 C-bills                                     Improved Sensors
+                                                            Low Maintenance Weapons
+Type: Strike Sabre
+Technology Base: Inner Sphere                                        (Aberdovey MkVAc, Thundercaller)
+Tonnage: 25                                                 Rugged Weapons
+Battle Value:
+                                                                     (Aberdovey MkVAc, Thundercaller)
+                  Equipment    225 XL                 Mass  Spectral Purity
+Engine                            11                    5
+Safe Thrust:                      17                                 (Aberdovey MkVAc, Thundercaller)
+Max Thrust:                       11                    0   Difficult to Maintain
+Structural Integrity:                                   5   Obsolete 2784
+Heat Sinks:                    10 [20]                  3   Advanced Aero Designator (Thundercaller)
+Fuel:                            400                    7   Sensor Scattering (Early Marks)
+Cockpit:
+Armor Factor (Ferro):            125
+
+Nose                           Armor
+Wings                          Value
+Aft
+                                 41
+                               31/31
+
+                                 22
+
+
+Imperial Samurai SL-26c
+
+The Imperial Samurai can be seen as a revision of Fairchild Dornier's
+2620 upgrade of the venerable spaceframe, focusing on lessons
+learned through the hard fighting of the Amaris Civil War. With heat
+being such an issue for ASF pilots, it was no surprise that the first item
+was to improve the cooling system, dropping one of the 18 sinks, but
+upgrading the rest to double strength freezers. The triple nose
+medium laser cluster was retained, as was the pair of ER large lasers
+in the wings, but two of the small lasers were deleted, and the
+tailbeam was upgraded to a medium laser. Finally, a Norse Guardian
+ECM suite was added, giving the fighter the ability to generate false
+targets and provide ECM support to friendly fighters. This effect is
+heightened when the Imperial Samurai works in close concert with
+Spads of all marks, which have sensor scattering geometry in their
+wings. Late mark Imperial Samurai would be designed with this
+sensor scattering geometry of their own.
+
+Overall, the Imperial Samurai is a streamlined aerospace superiority
+bird that maintains the extremely long legs that the spaceframe is
+known for, allowing Imperial taskforces to operate under a defensive
+umbrella while they carry out their objectives. It's long-range punch
+makes it a danger for any fighter to approach, and its unrivaled
+jamming prowess allow it to support strike packages during the
+vulnerable ingress and egress.
+
+
+Mass: 50 tons                                             Nose                  Armor
+Chassis: FD 57-21                                         Wings                 Value
+Power Plant: 250 XL                                       Aft
+Cruising Thrust: 3.5 G                                                            53
+Maximum Speed: 5.5 G                                                             42/42
+Armor: Ferro-Aluminum
+Armament:                                                                         33
+1 Small Laser
+4 Medium Laser                                            Weapons         Location Tonnage Heat SRV MRV LRV ERV
+2 ER Large Laser                                          and Ammo
+Communication System: FD 235 w/ Norse Guardian ECM Suite  Small Laser     NOS   0.5 1 3 0 0 0
+Targeting & Tracking System: Scope 125G                   3 Medium
+Introduction Year: 2783                                   Lasers          NOS   3350 0 0
+Tech Rating/Availability: E/E-F(F*)-E-D                   ER Large Laser
+Cost: 6,404,604 C-bills                                   ECM Suite       RWG    5 12 8 8  8 0
+                                                          ER Large Laser  FSLG  1.5 - - -  - -
+                                                          Medium Laser    LWG    5 12 8 8  8 0
+                                                                          AFT    1 3 5 0   0 0
+
+Type: Imperial Samurai                                    Quirks
+Technology Base: Inner Sphere
+Tonnage: 50                                               Atmospheric Flyer
+Battle Value: 1,473                                       Improved Communications
+                                                          Improved Life Support
+                  Equipment    250 XL   Mass              Improved Sensors
+Engine                            7      6.5              Low Maintenance Weapons
+Safe Thrust:                      11
+Max Thrust:                       7       7                        (Starflash Ic, Aberdovey MkVAc, Blankenburg XAc)
+Structural Integrity:                     8               Rugged Weapons
+Heat Sinks:                    17 [34]    3
+Fuel:                            640     9.5                       (Starflash Ic, Aberdovey MkVAc, Blankenburg XAc)
+Cockpit:                                                  Sensor Scattering (Late Marks)
+Armor Factor (Ferro):            170                      Spectral Purity
+
+                                                                   (Starflash Ic, Aberdovey MkVAc, Blankenburg XAc)
+                                                          Difficult to Maintain
+                                                          Obsolete 2784
+
+
+Imperial Stinger LAM STG-A1c
+
+When the Imperial program turned their sights to LAMs, it only made
+sense to start with the STG-A1, the first viable LAM. Taking the
+refinements that had been made in the field since 2688, such as the
+Wasp LAM's rapid mode shifting, the Imperial engineers made a
+created a new benchmark in LAM technology.
+
+The A1c has a similar weapons loadout to the A1, with a medium
+laser in each side torso, but carries a small pulse laser in each arm.
+Further punch is provided by a 1-ton centerline wired LAM bomb bay.
+With a standard double-strength cooling loop, the A1c runs cool, even
+in the most heat-intensive configuration.
+
+The free tonnage for the extra warload was freed up by use of the
+new Compact Cockpit, a development of the CTNA systems used in
+high end Star League ASFs. While pilots appreciate the improvements
+made to the A1c, the Compact Cockpit has been controversial, both
+for the strict staffing requirements it imposes, and its limited creature
+comforts in a unit that could be expected to pull very long patrols.
+With only 5 tons of armor on the A1c, the Compact Cockpit's rumored
+difficult ejections are a rather major downside as well.
+
+Despite these complaints, the A1c was deemed a success, and the
+designers would adopt its paradigm moving forward.
+
+
+Mass: 30 tons                                       Gyro:                             80            2
+Chassis: LexaTech 327                               Compact Cockpit:                                2
+Power Plant: 180 Fusion                             Armor Factor:                   Internal        5
+Walk Speed: 64.8 kph                                                               Structure
+Run Speed: 97.2 kph                                 Head                                      Armor
+Cruise Thrust: 3G                                   Center Torso                        3     Value
+Maximum Thrust: 4.5G                                Center Torso (rear)                 10
+Armor: Standard                                     R/L Torso                                    9
+Armament:                                           R/L Torso (rear)                    7       12
+2 Small Pulse Lasers                                R/L Arm                                      3
+2 Medium Lasers                                     R/L Leg                             5        9
+                                                                                        7        3
+1 Wired Bomb Bay                                    Weapons                                      6
+Communication System: O/P 945                       and Ammo                                    10
+Targeting & Tracking System: O/P LAMTRACK 61        Wired Bomb Bay
+Introduction Year: 2782                             Medium Laser         Location  Critical   Tonnage
+Tech Rating/Availability: E/X-X-F-F                 Double Heat Sink
+Cost: 2,447,640 C-bills                             3 Jump Jets              CT        1           1
+                                                    Small Pulse Laser        RT        1           1
+Type: Imperial Stinger LAM                          Medium Laser             RT        3           1
+Technology Base: Inner Sphere (Experimental)        2 Double Heat Sinks      RT        3          1.5
+Tonnage: 30                                         3 Jump Jets              LA        1           1
+Battle Value: 924                                   Small Pulse Laser        LT        1           1
+                                                                             LT        6           2
+                  Equipment  180 Fusion       Mass                           LT        3          1.5
+Internal Structure                 6            3                            RA        1           1
+LAM Conversion Equipment           9            3
+Engine                             8            7
+Walking MP:                       18
+Running MP:                       27            0
+Jumping MP:                        6
+AirMech Cruising MP:               9
+AirMech Flanking MP:
+Safe Thrust:                   10 [20]
+Max Thrust:
+Double Heat Sink:
+
+
+Quirks
+Atmospheric Flyer
+Battlefists
+Hyper-Extending Actuators
+Improved Communications
+Improved Sensors
+Low-Maintenance Weapons
+
+         (Blankenburg IIIAc, Aberdovey MkVAc)
+Nimble Jumper
+Quick Conversion
+Reinforced Legs
+Rugged Weapons
+Spectral Purity
+
+         (Blankenburg IIIAc, Aberdovey MkVAc)
+VRT
+Difficult Ejection
+Difficult to Maintain
+Non-Standard Parts
+Obsolete 2784
+
+
+Imperial Phoenix Hawk LAM PHX-HK1Rc
+
+Following in the steps of the successful update of the STG-A1c, the
+LAM engineers of the Imperial project turned their attention to the
+Phoenix Hawk LAM, the mainstay medium LAM of the SLDF.
+
+Choosing to run with the compact cockpit allowed the designers to
+add a small pulse laser to the head that they hoped would be used for
+close combat as well as anti-infantry and anti-missile work.
+Otherwise, they left the weapons fit alone, retaining the left arm
+cluster of three medium lasers and the right arm snub-nose PPC. The
+Beagle Active Probe was replaced in a one-for-one swap with a
+Guardian ECM system, though provisions were made to swap back if
+necessary. The difficulty of making this swap would plant the seed for
+later developments.
+
+Overall, the Imperial Phoenix Hawk LAM was a minor upgrade in
+ability over the Royal Phoenix Hawk LAM, but a major leap in soft
+factors outside of crew comfort and ejection ease. With Wasp-like
+transformation ease, an Imperial Phoenix Hawk LAM can easily be
+distinguished from its Royal cousin in motion, even if the head SPL
+was not a giveaway.
+
+
+Mass: 50 tons                                               Max Thrust:                               8
+Chassis: Dort 117                                           Double Heat Sink:
+Power Plant: 250 Fusion                                     Gyro:                               10 [20]  0
+Walk Speed: 54 kph                                          Compact Cockpit:
+Run Speed: 86.4 kph                                         Armor Factor:                                3
+Cruise Thrust: 2.5 G
+                                                            Head                                         2
+                                                            Center Torso
+                                                            Center Torso (rear)            136           8.5
+                                                            R/L Torso
+Maximum Thrust: 4G                                          R/L Torso (rear)                Internal     Armor
+                                                            R/L Arm                        Structure     Value
+Armor: Standard                                             R/L Leg
+Armament:                                                                                       3           8
+1 Small Pulse Laser                                         Weapons                             16         23
+3 Medium Laser                                              and Ammo                                        5
+1 Snub-Nose PPC                                             Jump Jet                            12         19
+Communication System: Hartford J25 F w/ Norse Guardian ECM  2 Jump Jets                                     4
+Suite                                                       3 Medium Lasers                     8          12
+Targeting & Tracking System: Hartford S2450                 ECM Suite or BAP                    12         15
+Introduction Year: 2783                                     2 Jump Jets
+Tech Rating/Availability: E/X-X-F-F                         Small Pulse Laser    Location  Critical      Tonnage
+Cost: 5,639,000 C-bills                                     Snub-Nose PPC
+                                                                                     CT        1             0.5
+Type: Imperial Phoenix Hawk LAM                                                      RT        2              1
+Technology Base: Inner Sphere (Experimental)                                         LA        3              3
+Tonnage: 50                                                                          LT        2             1.5
+Battle Value: 1,877                                                                  LT        2              1
+                                                                                    HD         1              1
+                  Equipment                   Mass                                  RA         2              6
+Internal Structure                              5
+LAM Conversion Equipment     250 Fusion         5
+Engine                             5
+Walking MP:                        8           12.5
+Running MP:                        7
+Jumping MP:                       15
+AirMech Cruising MP:              23
+AirMech Flanking MP:               5
+Safe Thrust:
+
+
+Quirks
+Atmospheric Flyer LAM
+Battlefists
+High-Quality Conduits
+
+         (Kinslaughter GAc)
+Hyper-Extending Actuators
+Improved Communications
+Improved Sensors
+Low-Maintenance Weapons
+
+         (Blankenburg IIIAc, Aberdovey MkVAc, Kinslaughter GAc)
+Nimble Jumper
+Quick Conversion
+Reinforced Legs
+Rugged Weapons
+
+         (Blankenburg IIIAc, Aberdovey MkVAc, Kinslaughter GAc)
+Spectral Purity
+
+         (Blankenburg IIIAc, Aberdovey MkVAc)
+VRT
+Difficult Ejection
+Difficult to Maintain
+Non-Standard Parts
+Obsolete 2784
+Jettison-Capable Weapon (Kinslaughter GAc)
+
+
+Imperial Screamer LAM SCR-1Xc-LAM                                           weapons loads, should it become necessary to customize the Imperial
+                                                                            Screamer for missions.
+While the original Screamer prototype was lost in the climax of the
+Amaris Civil War, the original design specs had been smuggled out to        Designed as a rapid response unit for the Special Armed Services
+the SLDF. When it came time for the Imperial project to design its          officers leading the Imperial project task forces, the Imperial
+next-generation LAM, they used the Screamer as their base.                  Screamer also is outfitted with a battle computer similar to the
+Martinson Armaments had been asked to follow many different                 famous Tacticon B-2000 of Cyclops fame. While the Compact Cockpit
+potential avenues with the Screamer, and the specs contained                makes the command functions of the Imperial Screamer more
+documentation of the varied design paths they'd never got the               difficult to use than a Cyclops, the ability to command a unit's
+chance to try.                                                              operations across the battlespace, then rapidly move to troubleshoot
+                                                                            any crises that developed was a welcome addition to the Imperial
+Special Forces Command told the Imperial engineers to follow them           Screamer.
+all up, and throw in a Compact Cockpit for good measure.
+                                                                            One questions what the engineers behind the Imperial Screamer
+While not every technology worked out, the Imperial Screamer is a           might have been able to come up with given more time, but the SCR-
+marvel of Star League warfighting technology. It mounts the first           1Xc LAM was the last product of the LAM division of the Imperial
+practical LAM-based Null Signature System, the engineers being              project before the Exodus collapsed the Imperial project. One can
+unable to get the CLPS to work on the variable-geometry unit, a             only imagine what the SLDF could have made from this technology,
+Guardian ECM system, a two-ton Wired Bomb Bay, and a                        had they not disappeared.
+revolutionary new take of Jettisonable Weapons referred to as
+Swappable Weapons.
+
+The Imperial Screamer or Shrike, as some of it's pilots referred to it as,
+only had one totally fixed weapon system, a small pulse laser
+mounted in the head for anti-missile and anti-infantry work. The
+Wired Bomb Bay allowed the LAM to carry an additional two medium
+lasers or small pulse lasers, or up to 4 small lasers, if it forwent slung
+ordnance. The primary weapon of the original Screamer, an ER PPC,
+could be mounted to the right arm, or could be replaced by a Snub-
+nosed PPC on the right arm, with an additional medium laser added
+on the left arm. Software support was left for other potential
+
+
+Mass: 55 tons                                                                    Equipment               275 Fusion  Mass
+Chassis: AmMartTech 1X                                         Internal Structure                              5      5.5
+Power Plant: 275 Fusion                                        LAM Conversion Equipment                        8      5.5
+Walk Speed: 54 kph                                             Engine                                          7      15.5
+Run Speed: 86.4 kph                                            Walking MP:                                    15
+Cruise Thrust: 2.5 G                                           Running MP:                                    23       0
+                                                               Jumping MP:                                     5       3
+Maximum Thrust: 4 G                                            AirMech Cruising MP:                            8       2
+                                                               AirMech Flanking MP:                                   9.5
+Armor: Standard                                                Safe Thrust:                                10 [20]
+Armament:                                                      Max Thrust:
+1 Small Pulse Laser                                            Double Heat Sink:                      152
+2 Wired Bomb Bays                                              Gyro:
+                                                               Compact Cockpit:
+And                                                            Armor Factor:
+
+1 Medium Laser                                                 Head                                    Internal       Armor
+1 Snub-Nose PPC                                                Center Torso                           Structure        Value
+                                                               Center Torso (rear)
+Or                                                             R/L Torso                                   3              9
+                                                               R/L Torso (rear)                            18            21
+1 ER PPC                                                       R/L Arm                                                    6
+Communication System: Ghost Voice Sheathed Directional Beacon  R/L Leg                                13                 20
+w/ Norse Guardian ECM Suite                                    Weapons                                                    6
+                                                               and Ammo                     Location  9                  15
+Targeting & Tracking System: Ghost Eye Phased Array Sensor     Jump Jet                               13                 17
+System w/ Battle Computer                                      ECM Suite                        CT
+Introduction Year: 2784                                        2 Jump Jets                      RT    Critical       Tonnage
+Tech Rating/Availability: E/X-X-F-F                            Medium Laser                     RT
+Cost: 5,980,882 C-bills                                        Wired Bomb Bay                   LA         1             0.5
+                                                                                                LT         2             1.5
+Type: Imperial Screamer LAM                                                                                2              1
+Technology Base: Inner Sphere (Experimental)                                                               1              1
+Tonnage: 55                                                                                                1              1
+Battle Value: 1,712
+
+
+Wired Bomb Bay     RT  1  1
+2 Jump Jets
+Small Pulse Laser  LT  2  1
+Snub-Nose PPC
+                   HD  1  1
+
+                   RA  2  6
+
+Quirks
+Atmospheric Flyer LAM
+Battlefists
+High Quality Conduits (Kinslaughter GAc, Kinslaughter HAc)
+Hyper-Extending Actuators
+Improved Communications
+Improved Sensors
+Low-Maintenance Weapons
+
+         (Blankenburg IIIAc, Aberdovey MkVAc, Kinslaughter GAc,
+Kinslaughter HAc)
+Nimble Jumper
+Quick Conversion
+Reinforced Legs
+Rugged Weapons
+
+         (Blankenburg IIIAc, Aberdovey MkVAc, Kinslaughter GAc,
+Kinslaughter HAc)
+Spectral Purity (Blankenburg IIIAc, Aberdovey MkVAc)
+Swappable Weapons (Aberdovey MkVAc, Kinslaughter GAc,
+Kinslaughter HAc)
+VRT
+Difficult Ejection
+Difficult to Maintain
+Non-Standard Parts
+Obsolete 2784
+
+
+Imperial Union CVc Fighter Carrier DropShip
+
+As the Imperial Project entered its planning phases, it was pointed
+out that the starlift of the units engaged in LEAD YEAR and JUST
+CAUSE should be upgraded as well. With Warships projected to be in
+short supply, given the inevitable losses of the Amaris Civil War, the
+Dropships of the Imperial Project were addressed. The first to be
+modified was the Union CV, known alternately as the Imperial Union
+CV or the Union CVc. The Union CV had been chosed due to its ability
+to blend into traffic with minor cosmetic modifications, its ubiquity,
+and its ability to provide double the fighters on demand from a single
+jump collar as the common Leopard CV. The CVc was modified with
+ferro aluminum armor to start, thickening its armor slightly in the
+nose and rear arcs. The weapons fit was then reworked, focusing on a
+long range battery of LRM 20s with Artemis IV system, ER LLs and ER
+PPCs, and a trio of Gauss rifles. The improved medium lasers of the
+Imperial ASFs would help to guard the rear in case of close range
+combat, though it was thought that the pair of squadrons carried by
+the CVc would allow the dropship to focus on long range combat
+while it's fighters kept threats at a distance.
+
+Finally, the CVc was equipped with a high resolution satellite sensor
+suite, including imaging, infrared, and look down radar, allowing it to
+stay in orbit and coordinate aerospace superiority and strike missions
+over an entire hemisphere. While this did cut into total carrying
+capacity, it and the inbuilt hospital accommodations above and
+beyond the standard sickbay are looked at favorably by crews and
+fighter groups alike.
+
+
+Type: Military Spheriod                                              Weapons: Capital Attack Values (Standard)
+Mass: 3,600 tons
+Technology Base: Inner Sphere (Standard)                             Arc (Heat)           Heat SRV MRV LRV             ERV Class
+Introduced: 2782
+Mass: 3,600                                                          Nose (58 Heat)
+Battle Value: 5,190
+Tech Rating/Availability: E/X-F(F*)-D-D                              2 LRM 20+Artemis IV 12 2(24) 2(24) 2(24)          0(0) LRM
+Cost: 312,448,080 C-bills
+                                                                     - LRM 20 Artemis-capable Ammo (144 shots)         0(0) Laser
+Fuel: 215 tons (6,450)
+Safe Thrust: 3                                                       2 ER Large Laser 30 3(26) 2(16) 2(16)             0(0) PPC
+Maximum Thrust: 5                                                                                                      0(0) AC
+Heat Sinks: 69 (138)                                                 2 Medium Laser
+Structural Integrity: 11
+                                                                     1 ER PPC             15 1(10) 1(10) 1(10)
+Armor
+Nose: 191                                                            1 Gauss Rifle        1 2(15) 2(15) 2(15)
+Sides: 180/180
+Aft: 111                                                             - Gauss Rifle Ammo [IS] (192 shots)
+
+Cargo                                                                RS/LS Fwd (46 Heat)
+Bay 1: Fighter (2) 2 Doors
+Bay 2: Fighter (6) 3 Doors                                           2 LRM 20+Artemis IV 12 2(24) 2(24)         2(24)  0(0) LRM
+Bay 3: Fighter (4) 2 Doors                                                                                      1(8)   0(0) Laser
+Bay 4: Cargo (226 tons) 1 Door                                       LRM 20 Artemis-capable Ammo (144 shots)    2(15)  0(0) AC
+                                                                                                                1(10)  0(0) PPC
+Ammunition:                                                          1 ER Large Laser 18 2(18) 1(8)
+72 rounds of Gauss Rifle [IS] ammunition (9 tons),
+72 rounds of LRM 20 Artemis-capable ammunition (12 tons)             2 Medium Laser
+
+Escape Pods: 7                                                       1 Gauss Rifle        1 2(15) 2(15)
+Life Boats: 0
+Crew: 7 officers, 8 enlisted/non-rated, 6 gunners, 24 bay personnel  - Gauss Rifle Ammo [IS] (192 shots)
+
+Notes: Mounts 34.5 tons of ferro-aluminum armor.                     1 ER PPC             15 1(10) 1(10)
+
+                                                                     RS/LS Aft (6 Heat)   1(10) 0(0) 0(0) 0(0) Laser
+                                                                     2 Medium Laser 6
+
+                                                                     Aft (18 Heat)        18 2(18) 1(8) 1(8) 0(0) Laser
+                                                                     1 ER Large Laser
+                                                                     2 Medium Laser
+
+
+Imperial Fortress-c TransportDropShip
+
+When looking to upgrade the next dropship for the Imperial Project,
+the Fortress was high on the list. Even a standard Fortress was
+considered capable of overmatching most other transport dropships,
+and the ability to immediately set up a firebase capable of flinging
+high explosive (or even more devastating) hell at enemies minutes
+after touchdown was well beloved of aggressive commanders.
+
+The Imperial Fortress refit was very similar to other Imperial
+Dropships, consisting of a thickened skin of ferro aluminum,
+expanded hospital facilities, and a weapons refit with the latest
+weapons available to Star League SAS. In the case of the Fortress, this
+involved LRMs with Artemis, both 20 and 10 racks, ER Large Lasers,
+Medium Pulse Lasers, ER PPCs, Gauss Rifles, SRM 6s with Artemis, and
+LB-10X Autocannons firing cluster shells.
+
+At all ranges, an Imperial Fortress can lay down a withering hail of
+defensive fire, while slinging thunder and lightning at hard targets. Of
+course, the Long Tom retains pride of place in the nose of the
+Imperial Fortress, with deep ammo bunkers which are rated for all
+sorts of specialty ammunition. Rumors state that the Imperial Project
+engineers even cracked the ability to use the artillery weapon in
+flight, though this is not confirmed.
+
+
+Type: Military Spheriod                                                Weapons: Capital Attack Values (Standard)
+Mass: 6,000 tons
+Technology Base: Inner Sphere (Advanced)                               Arc (Heat) Heat SRV MRV LRV                   ERV Class
+Introduced: 2782                                                                                                     0(0) PPC
+Mass: 6,000                                                            Nose (84 Heat)                                0(0) AC
+Battle Value: 6,943
+Tech Rating/Availability: E/X-F(F*)-E-E                                2 ER PPC        30 2(20) 2(20) 2(20)          0(0) Laser
+Cost: 530,387,200 C-bills                                                                                            0(0) Pulse Laser
+                                                                       2 Gauss Rifle 2       3(30) 3(30) 3(30)
+Fuel: 350 tons (10,500)
+Safe Thrust: 3                                                         -Gauss Rifle Ammo [IS] (256 shots)
+Maximum Thrust: 5
+Heat Sinks: 140 (280)                                                  2 ER Large Laser
+Structural Integrity: 15
+                                                                                       24 2(16) 2(16) 2(16)
+Armor
+Nose: 270                                                              2 Medium Pulse Laser
+Sides: 228/228
+Aft: 185                                                                               8     1(12) 0(0) 0(0)
+
+Cargo                                                                  1 Long Tom 20 2(20) 2(20) 2(20) 2(20) Artillery
+Bay 1: Mech (12) 2 Doors                                               - Long Tom Ammo (625 shots)
+Bay 2: Heavy Vehicle (8) 2 Doors
+Bay 3: Infantry (Foot) (15) 1 Door                                     RS/LS Fwd (59 Heat)
+Bay 4: Cargo (390.5 tons) 1 Door
+Bay 5: Light Vehicle (8) 2 Doors                                       1 ER PPC        15 1(10) 1(10) 1(10) 0(0) PPC
+
+Ammunition:                                                            2 LRM 20+Artemis IV
+32 rounds of Gauss Rifle [IS] ammunition (4 tons),
+900 rounds of LB 10-X Cluster ammunition (60 tons),                                    12 2(24) 2(24) 2(24) 0(0) LRM
+125 rounds of Long Tom ammunition (25 tons),
+1350 rounds of SRM 6 Artemis-capable ammunition (6 tons),              - LRM 20 Artemis-capable Ammo (144 shots)
+864 rounds of LRM 10 Artemis-capable ammunition (3 tons),
+288 rounds of LRM 20 Artemis-capable ammunition (8 tons)               2 ER Large Laser 24 2(16) 2(16) 2(16) 0(0) Laser
+
+Escape Pods: 10                                                        2 Medium Pulse Laser
+Life Boats: 2
+Crew: 7 officers, 27 enlisted/non-rated, 9 gunners, 212 bay personnel                  8 1(12) 0(0) 0(0) 0(0) Pulse Laser
+
+Notes: Mounts 47.5 tons of ferro-aluminum armor.                       RS/LS Aft (38 Heat)
+
+                                                                       1 ER PPC        15 1(10) 1(10) 1(10) 0(0) PPC
+
+                                                                       2 LRM 10+Artemis IV
+
+                                                                                       8 1(12) 1(12) 1(12) 0(0) LRM
+
+                                                                       - LRM 10 Ammo (432 shots)
+
+                                                                       2 SRM 6+Artemis IV
+
+                                                                                       8 2(16) 0(0) 0(0) 0(0) SRM
+
+                                                                       SRM 6 Artemis-capable Ammo (675 shots)
+
+                                                                       1 Medium Laser 3      1(5) 0(0) 0(0) 0(0) Laser
+
+                                                                       2 LB 10-X AC 4 2(20) 2(20) 0(0) 0(0) LBX AC
+
+                                                                       LB 10-X Cluster Ammo (300 shots)
+
+                                                                       Aft (36 Heat)
+
+                                                                       2 ER Large Laser 24 2(16) 2(16) 2(16) 0(0) Laser
+
+                                                                       2 Medium Pulse Laser 8 1(12) 0(0) 0(0) 0(0) Pulse Laser
+
+                                                                       2 LB 10-X AC          4 2(20) 2(20) 0(0) 0(0) LBX AC
+
+                                                                       LB 10-X Cluster Ammo (300 shots)
+
+
+Imperial Technologies                                                            Rules:
+
+Dual Feed Ammo Bins                                                              The Aerospace Null Signature System may be mounted on any ASF. Like the
+                                                                                 `mech based NSS, the ANSS generates 10 points of heat when active.
+The dual feed ammo bin, prototyped on the -4Cc Exterminator, allows a unit
+to carry a mix of ammo types in the space of a single ton standard ammo          In space, the ANSS provides a flat +1 to-hit modifier at Medium through
+bay. Unfortunately, the complex feeding system does lead to a reduced            Extreme range. If an ANSS bearing unit turns their torch off and does not
+ammo capacity, and interferes with the reliability of any CASE system            thrust at Extreme range, the unit disappears from the enemy's sensors and
+mounted with it.                                                                 may NOT be targeted by attacks, unless they have been hit by a NARC
+                                                                                 beacon.
+Rules:
+                                                                                 In atmosphere, the ANSS provides a +1 to-hit modifier at Medium range,
+Dual feed ammo bins can be swapped for standard 1-ton ammo bins on a             and a +2 to-hit modifier at Long and Extreme range, much as with the `mech
+one for one basis. They only provide 80% the capacity of a standard bin (ex.     based version.
+80 SRM rounds or 100 LRM rounds), but allow the controlling player to
+allocate two types of ammunition for a single weapon type to that bin in         An ANSS may not be operative while a unit is using a TAG, and is
+whatever ratio the player chooses (ex. 6 rounds standard AC10, 2 rounds          incompatible with Targeting Computers and C3 networks of all types.
+flak AC10). Whatever ammo has the highest volatility controls the bin's
+detonation chance (ex. a bin containing standard ammo and Infernos would         Wired Bomb Bays
+detonate on the Inferno avoid roll). Finally, the complexity of the bin
+interferes with the operation of any CASE system mounted with it, requiring      An attempt to increase modularity, the Imperial project decided to see if
+the unit to roll 10 or below on 2D6. If the roll is passed, the CASE system      LAM bomb bays could be used for mounting other things than traditional
+functions as normal. If the roll is failed, CASE is ineffective, and the bin is  bombs and rockets. With some work and developments cribbed from the
+treated as if it does not have CASE.                                             Mercury Battlemech, they found that they could.
+
+Aerospace Null Signature System                                                  Rules:
+
+While an Aerospace Fighter's cyclonic torch makes true stealth impossible        A wired bomb bay allows the pod mounting of a weapon system of up to
+under powered flight, Special Forces Command saw value in degrading              the tonnage of the bomb bay in the place of suspended munitions, such as
+enemy targeting solutions through any means necessary. Working off of            bombs, rockets, or Arrow IV missiles. The weapon is treated as if it is a
+previous experiments with CLPS and NSS mounted on Imperial LAMs, it was          standard weapon built into the unit, but on a to-hit roll of 12, the weapon
+decided to try and adapt the mech-based NSS to aerospace applications.           malfunctions and is destroyed as if it suffered a critical hit. If the weapon is
+With void combat being conducted at such extreme ranges, NSS was                 ammo-based, roll to see if the crit hits the weapon or ammo. If the ammo
+considered the more important, and in fact, feasible technology to develop.      suffers the critical, resolve the ammo detonation as if the unit had standard
+First fielded on the late mark Strike Sabres, the ANSS was, while not perfect,   CASE in that hit location.
+considered to be a major success.
+
+
+Compact Cockpit                                                                Rules:
+
+A rare LAM only technology, the Compact Cockpit derived from the Imperial      Mechs and LAMs only. A mech may be designed so that it's arm mounted
+Project's drive to get slightly more warload onto the complex units. With the  weapons are swappable. Generate one primary and one secondary
+conversion gear making it difficult, if not impossible to use common weight    configuration that fit within the same mass allowance, and within the crit
+saving technologies such as XL engines, endosteel frames, and ferro fibrous    spaces in the arms. These can be swapped between as part of routine
+armor, the cockpit was targeted as a potential mass savings area. Using the    maintenance. If another configuration is wished for/required, new weapon
+CTNA technology of Royal ASFs, the standard cockpit of a LAM was shrunk in     clusters are required on the standardized mountings, and new software
+footprint by 1/6th and in mass by 1/3rd. This required a streamlining of       must be written for the mech's DI computer, both of which require a
+redundant life support functions, and decreased pilot comfort substantially.   technical check. Weapons clusters and software profiles may be traded
+Furthermore, it became clear that to use a Compact Cockpit unit required a     across units when created, but only between the same chassis.
+pilot with high neurohelmet compatibility and a fully functional advanced
+neurohelmet. To the Imperial program, these trade-offs as well as the          Modular Ewar (Quirk)
+difficult ejection Compact Cockpits imposed were deemed worthwhile.
+                                                                               This unit has been cunningly designed so that its phased array sensors can
+Rules:                                                                         work both as a sensor suite or as a jamming suite, depending on the core
+                                                                               processor installed.
+A Compact Cockpit is installed as a later-era Small Cockpit, and has no
+redundant life support slot as with a Small Cockpit. It imposes the Difficult  Rules:
+Ejection quirk. However, unlike the Small Cockpit, it does not impose a +1
+penalty to PSR TNs. When used with a SLDF Advanced Neurohelmet in good         A unit with the Modular Ewar quirk may swap out a Guardian ECM suite for
+repair, it imposes no piloting penalties, and allows the user to gain the      a Beagle Active Probe as part of a standard maintenance cycle.
+benefits of the Advanced Neurohelmet. If the pilot is not using an Advanced
+Neurohelmet, they take a +1 Gunnery penalty, a +2 Piloting penalty, and are    Full-Spectrum Sensors (Quirk)
+forced to be the first unit to move in their side's initiative order.
+                                                                               Not actually Imperial technology, this unit has an advanced sensor suite
+Swappable Weapons (Quirk)                                                      capable of gathering an extreme amount of data, so much that the unit's
+                                                                               onboard computing equipment has difficulty keeping up with it. This
+An expansion on the old technology of jettisonable weapons, a mech with        cohesive sensor suite is most famously mounted on the Ostscout.
+swappable weapons may be changed between pre-determined sets of
+weapons that slot into a standardized adapter system. Swappable weapons        Rules: A unit with Full-Spectrum Sensors may detect ANY other unit within
+may only be mounted on the arms, to let the mech's DI computer better          Active Probe range, regardless of other rules, and is assumed to be capable
+balance the mech. A certain amount of tonnage must be allocated for            of performing recon sweeps for any objective. However, Full-Spectrum
+swappable weapons, and the mech may not exceed this amount. Perhaps            Sensors may only be used when moving at half of Walk/Cruise MP, and may
+the ultimate expression of modularity in mechs by the time of the final fall   not be used while any stealth systems or ECM systems are active. A unit
+of Star League.                                                                with Full-Spectrum Sensors, if they have previously scanned ground using
+                                                                               Full-Spectrum Sensors, may acquire it's benefits in that ground while
+                                                                               moving at full speed. Use of stealth systems or ECM is still disallowed.
+
+
+Sensor Scattering (Quirk)                                                         Atmospheric Flyer LAM (Quirk)
+
+While true stealth was considered impossible for aerospace fighters for a         This LAM was carefully designed to maintain an aerodynamic shape and
+long time, various other methods were used to degrade enemies' abilities to       streamlining in all three modes, including access to wing surfaces. This
+track and lock them with certainty. One technique which proved effective          makes this LAM exceptionally maneuverable and easier to control in the air.
+was the incorporation of sensor scattering geometry and materials into the
+structure of aerospace units. Initially trialed on the Spad, the technique was    Rules:
+later applied to early marks of the Strike Sabre and was slated for use on
+other Imperial ASFs.                                                              LAMs only. In fighter mode, this quirk operates as Atmospheric Flyer on
+                                                                                  ASFs, providing a bonus to control rolls. In airmech mode, this quirk also
+Rules:                                                                            gives the unit a bonus to control rolls. In `mech mode, this quirk acts as if
+                                                                                  the mech has a partial wing system with respect to its jump mobility, gaining
+ASF only. When a unit with this Quirk is targeted at long or extreme range, it    an extra two hexes of jump movement. This does not enter into the
+is treated as if it is in a Ghost Targets field with an MoS of 1. If the unit is  calculation of airmech MP, which is derived from the unmodified jump
+within a friendly ECM bubble that is generating Ghost Targets, it acts as a       capacity. This pseudo-PWS also does not give mech mode any extra heat
+repeater, generating it's own bubble with an MoS one less than the original       dissipation.
+unit, to a minimum of one. The radius of this new bubble is half that of the
+original bubble, but can jump to another unit with the Sensor Scattering          Quick Conversion (Quirk)
+quirk. If a unit with Sensor Scattering is the ECM carrier, it gets to make it's
+Ghost Target generation roll at +0, instead of +2. Sensor Scattering is           One of the major flaws with the original Star League LAMs was their slow
+incompatible with Aerospace Null Signature System.                                conversion between modes. When engineers attempted to address this
+                                                                                  shortcoming to maintain the LAM's advantage of mobility, they were able to
+Advanced Aero Designator (Quirk)                                                  massively speed the conversion process. A LAM with this quirk benefits
+                                                                                  from these engineering advances.
+For a long time, TAG was an afterthought on ASFs, added on with a
+targeting pod if it was thought critical. Poorly integrated, it became            Rules:
+common knowledge that a pilot could either designate a target, or make
+attacks, never both. Looking at stories of exceptional pilots who were able       LAMs only. A LAM with this quirk may convert without losing MP in the
+to 'self-TAG', the designers of the Strike Sabre designed the new variant         movement phase, and may maneuver as normal, choosing which of the two
+with deep TAG integration. This integration on a spaceframe and software          movement modes it wishes to be in during the movement phase. Ex. A LAM
+level allows unprecedented levels of multitasking from fighters which follow      with quick conversion in Airmech Mode announces that it is converting to
+its design philosophy.                                                            Battlemech mode at the beginning of the movement phase. Normally, this
+                                                                                  LAM would be able to use half of its Airmech MP for its movement. With
+Rules:                                                                            this quirk, it can use full Airmech MP, then act as a Battlemech during the
+                                                                                  gunnery and physical combat phases, or immediately act as a Battlemech in
+ASF or LAMs mounting TAG only. A unit with Advanced Aero Designator may           the movement phase.
+both operate TAG and make weapon attacks in the same turn.

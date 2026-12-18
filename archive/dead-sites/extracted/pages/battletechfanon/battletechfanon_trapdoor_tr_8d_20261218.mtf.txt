@@ -1,0 +1,160 @@
+SOURCE: https://drive.google.com/file/d/1paEiIgaVX-9yeHWLoup1yljCKm3i_O4F/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/battletechfanon/battletechfanon_trapdoor_tr_8d_20261218.mtf
+TITLE: Trapdoor_TR-8D.mtf - fan TRO (BattleTech Fanon Wiki)
+
+Version:1.0
+Trapdoor
+TR-8D
+
+Config:Quad
+techbase:Inner Sphere
+era:3065
+rules level:4
+
+mass:65
+engine:260 XL Engine(IS)
+structure:IS Standard
+myomer:Standard
+
+heat sinks:10 Double
+walk mp:4
+jump mp:0
+
+armor:Standard(Inner Sphere)
+FLL armor:30
+FRL armor:30
+LT armor:23
+RT armor:23
+CT armor:32
+HD armor:9
+RLL armor:30
+RRL armor:30
+RTL armor:7
+RTR armor:7
+RTC armor:10
+
+Weapons:8
+ER PPC, Right Torso
+LRM 10, Right Torso
+Medium Laser, Center Torso
+Medium Laser, Center Torso
+Small Pulse Laser, Right Torso
+Small Pulse Laser, Head
+Small Pulse Laser, Left Torso
+Ultra AC/5, Left Torso
+
+Front Left Leg:
+Hip
+Upper Leg Actuator
+Lower Leg Actuator
+Foot Actuator
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Front Right Leg:
+Hip
+Upper Leg Actuator
+Lower Leg Actuator
+Foot Actuator
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Left Torso:
+Fusion Engine
+Fusion Engine
+Fusion Engine
+ISUltraAC5
+ISUltraAC5
+ISUltraAC5
+ISUltraAC5
+ISUltraAC5
+ISCASE
+IS Ultra AC/5 Ammo
+IS Ultra AC/5 Ammo
+ISSmallPulseLaser
+
+Right Torso:
+Fusion Engine
+Fusion Engine
+Fusion Engine
+ISERPPC
+ISERPPC
+ISERPPC
+LRM 10
+LRM 10
+ISArtemisIV
+ISCASE
+IS Ammo LRM-10
+ISSmallPulseLaser
+
+Center Torso:
+Fusion Engine
+Fusion Engine
+Fusion Engine
+Gyro
+Gyro
+Gyro
+Gyro
+Fusion Engine
+Fusion Engine
+Fusion Engine
+Medium Laser (R)
+Medium Laser (R)
+
+Head:
+Life Support
+Sensors
+Cockpit
+ISSmallPulseLaser
+Sensors
+Life Support
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Rear Left Leg:
+Hip
+Upper Leg Actuator
+Lower Leg Actuator
+Foot Actuator
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Rear Right Leg:
+Hip
+Upper Leg Actuator
+Lower Leg Actuator
+Foot Actuator
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+
+

@@ -1,0 +1,158 @@
+SOURCE: https://drive.google.com/file/d/1xhKhxfHQc7R79HGYNHSQ7Uut1XVI3lQ8/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/zhukov_au/zhukov_au_ghosts_dormarch_20261218.mtf
+TITLE: Dormarch.mtf - The Zhukov AU
+
+Version:1.0
+Dormarch
+
+
+Config:Biped
+techbase:Inner Sphere
+era:3145
+rules level:4
+
+mass:35
+engine:245 XL Engine(IS)
+structure:IS Standard
+myomer:Standard
+
+heat sinks:13 IS Double
+walk mp:7
+jump mp:0
+
+armor:Standard(Inner Sphere)
+LA armor:12
+RA armor:12
+LT armor:12
+RT armor:12
+CT armor:17
+HD armor:9
+LL armor:16
+RL armor:16
+RTL armor:4
+RTR armor:4
+RTC armor:5
+
+Weapons:6
+TAG, Left Arm
+Medium Laser, Left Torso
+Medium Laser, Right Torso
+Machine Gun, Right Torso
+Machine Gun, Left Torso
+Anti-Missile System, Head
+
+Left Arm:
+Shoulder
+Upper Arm Actuator
+Lower Arm Actuator
+Hand Actuator
+Mek Null Signature System
+Chameleon Light Polarization Shield
+ISDoubleHeatSink
+ISDoubleHeatSink
+ISDoubleHeatSink
+ISTAG
+-Empty-
+-Empty-
+
+Right Arm:
+Shoulder
+Upper Arm Actuator
+Lower Arm Actuator
+Mek Null Signature System
+Chameleon Light Polarization Shield
+BeagleActiveProbe
+BeagleActiveProbe
+ISDoubleHeatSink
+ISDoubleHeatSink
+ISDoubleHeatSink
+-Empty-
+-Empty-
+
+Left Torso:
+Fusion Engine
+Fusion Engine
+Fusion Engine
+Mek Null Signature System
+Chameleon Light Polarization Shield
+Medium Laser
+ISDoubleHeatSink
+ISDoubleHeatSink
+ISDoubleHeatSink
+Machine Gun
+IS Machine Gun Ammo - Half
+-Empty-
+
+Right Torso:
+Fusion Engine
+Fusion Engine
+Fusion Engine
+Mek Null Signature System
+Chameleon Light Polarization Shield
+ISDoubleHeatSink
+ISDoubleHeatSink
+ISDoubleHeatSink
+Medium Laser
+Machine Gun
+ISGuardianECMSuite
+ISGuardianECMSuite
+
+Center Torso:
+Fusion Engine
+Fusion Engine
+Fusion Engine
+Gyro
+Gyro
+Gyro
+Gyro
+Fusion Engine
+Fusion Engine
+Fusion Engine
+Mek Null Signature System
+ISAMS Ammo
+
+Head:
+Life Support
+Sensors
+Cockpit
+ISAntiMissileSystem
+Sensors
+Life Support
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Left Leg:
+Hip
+Upper Leg Actuator
+Lower Leg Actuator
+Foot Actuator
+Mek Null Signature System
+Chameleon Light Polarization Shield
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Right Leg:
+Hip
+Upper Leg Actuator
+Lower Leg Actuator
+Foot Actuator
+Mek Null Signature System
+Chameleon Light Polarization Shield
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+
+

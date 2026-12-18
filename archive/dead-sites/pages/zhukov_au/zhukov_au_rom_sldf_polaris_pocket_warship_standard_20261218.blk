@@ -1,0 +1,318 @@
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Dropship
+</UnitType>
+
+<Name>
+Polaris Pocket Warship
+</Name>
+
+<Model>
+(Standard)
+</Model>
+
+<year>
+3145
+</year>
+
+<originalBuildYear>
+3145
+</originalBuildYear>
+
+<type>
+IS Level 2
+</type>
+
+<motion_type>
+Spheroid
+</motion_type>
+
+<transporters>
+asfbay:12.0:4:1
+smallcraftbay:4.0:2:2
+1stclassquarters:210.0:0
+crewquarters:728.0:0
+steeragequarters:470.0:0
+cargobay:13300.0:2:6
+</transporters>
+
+<SafeThrust>
+4
+</SafeThrust>
+
+<heatsinks>
+1085
+</heatsinks>
+
+<sink_type>
+1
+</sink_type>
+
+<fuel>
+50000
+</fuel>
+
+<engine_type>
+1
+</engine_type>
+
+<armor_type>
+19
+</armor_type>
+
+<armor_tech>
+1
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+928
+825
+825
+805
+</armor>
+
+<Nose Equipment>
+(B) Sub-Capital Cannon (Heavy)
+Sub-Capital Cannon (Heavy)
+Sub-Capital Cannon (Heavy)
+Sub-Capital Cannon (Heavy)
+Sub-Capital Cannon (Heavy)
+Sub-Capital Cannon (Heavy)
+Ammo Heavy SCC:300
+(B) Sub-Capital Missile Launcher (Piranha)
+Sub-Capital Missile Launcher (Piranha)
+Sub-Capital Missile Launcher (Piranha)
+Ammo Piranha:60
+(B) Sub-Capital Missile Launcher (Piranha)
+Sub-Capital Missile Launcher (Piranha)
+Sub-Capital Missile Launcher (Piranha)
+Ammo Piranha:60
+(B) ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+(B) ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Nose Equipment>
+
+<Left Side Equipment>
+(B) Sub-Capital Cannon (Light)
+Sub-Capital Cannon (Light)
+Sub-Capital Cannon (Light)
+Sub-Capital Cannon (Light)
+Ammo Light SCC:200
+(B) Sub-Capital Missile Launcher (Manta Ray)
+Sub-Capital Missile Launcher (Manta Ray)
+Sub-Capital Missile Launcher (Manta Ray)
+Sub-Capital Missile Launcher (Manta Ray)
+Ammo Manta Ray:80
+(B) Sub-Capital Laser (SCL/3)
+Sub-Capital Laser (SCL/3)
+Sub-Capital Laser (SCL/3)
+Sub-Capital Laser (SCL/3)
+(R) (B) Sub-Capital Cannon (Light)
+(R) Sub-Capital Cannon (Light)
+(R) Sub-Capital Cannon (Light)
+(R) Sub-Capital Cannon (Light)
+(R) Sub-Capital Cannon (Light)
+(R) Ammo Light SCC:250
+(R) (B) Sub-Capital Missile Launcher (Piranha)
+(R) Sub-Capital Missile Launcher (Piranha)
+(R) Ammo Piranha:40
+(R) (B) Sub-Capital Laser (SCL/1)
+(R) Sub-Capital Laser (SCL/1)
+(R) Sub-Capital Laser (SCL/1)
+(R) Sub-Capital Laser (SCL/1)
+(R) Sub-Capital Laser (SCL/1)
+(B) ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+(R) (B) ISERPPC
+(R) ISERPPC
+(R) ISERPPC
+(R) ISERPPC
+(B) ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+(R) (B) ISLargePulseLaser
+(R) ISLargePulseLaser
+(R) ISLargePulseLaser
+(R) ISLargePulseLaser
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+(R) (B) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAMS Ammo:252
+</Left Side Equipment>
+
+<Right Side Equipment>
+(B) Sub-Capital Cannon (Light)
+Sub-Capital Cannon (Light)
+Sub-Capital Cannon (Light)
+Sub-Capital Cannon (Light)
+Ammo Light SCC:200
+(B) Sub-Capital Missile Launcher (Manta Ray)
+Sub-Capital Missile Launcher (Manta Ray)
+Sub-Capital Missile Launcher (Manta Ray)
+Sub-Capital Missile Launcher (Manta Ray)
+Ammo Manta Ray:80
+(B) Sub-Capital Laser (SCL/3)
+Sub-Capital Laser (SCL/3)
+Sub-Capital Laser (SCL/3)
+Sub-Capital Laser (SCL/3)
+(R) (B) Sub-Capital Cannon (Light)
+(R) Sub-Capital Cannon (Light)
+(R) Sub-Capital Cannon (Light)
+(R) Sub-Capital Cannon (Light)
+(R) Sub-Capital Cannon (Light)
+(R) Ammo Light SCC:250
+(R) (B) Sub-Capital Missile Launcher (Piranha)
+(R) Sub-Capital Missile Launcher (Piranha)
+(R) Ammo Piranha:40
+(R) (B) Sub-Capital Laser (SCL/1)
+(R) Sub-Capital Laser (SCL/1)
+(R) Sub-Capital Laser (SCL/1)
+(R) Sub-Capital Laser (SCL/1)
+(R) Sub-Capital Laser (SCL/1)
+(B) ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+(R) (B) ISERPPC
+(R) ISERPPC
+(R) ISERPPC
+(R) ISERPPC
+(B) ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+(R) (B) ISLargePulseLaser
+(R) ISLargePulseLaser
+(R) ISLargePulseLaser
+(R) ISLargePulseLaser
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+(R) (B) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAMS Ammo:252
+</Right Side Equipment>
+
+<Aft Equipment>
+(B) Sub-Capital Cannon (Light)
+Sub-Capital Cannon (Light)
+Sub-Capital Cannon (Light)
+Sub-Capital Cannon (Light)
+Sub-Capital Cannon (Light)
+Ammo Light SCC:250
+(B) Sub-Capital Missile Launcher (Piranha)
+Sub-Capital Missile Launcher (Piranha)
+Ammo Piranha:40
+(B) Sub-Capital Laser (SCL/1)
+Sub-Capital Laser (SCL/1)
+Sub-Capital Laser (SCL/1)
+Sub-Capital Laser (SCL/1)
+Sub-Capital Laser (SCL/1)
+(B) ISERPPC
+ISERPPC
+ISERPPC
+ISERPPC
+(B) ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Aft Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<structural_integrity>
+120
+</structural_integrity>
+
+<tonnage>
+100000.0
+</tonnage>
+
+<designtype>
+1
+</designtype>
+
+<crew>
+148
+</crew>
+
+<officers>
+21
+</officers>
+
+<gunners>
+80
+</gunners>
+
+<passengers>
+0
+</passengers>
+
+<marines>
+50
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<otherpassenger>
+0
+</otherpassenger>
+
+<life_boat>
+15
+</life_boat>
+
+<escape_pod>
+0
+</escape_pod>
+

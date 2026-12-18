@@ -1,0 +1,1481 @@
+SOURCE: https://drive.google.com/file/d/1hawtBqKlF9dUbnO3Cx31GLYaNz19FhUH/view?usp=drive_link
+LIVE FETCH: 20261218 UTC
+FILE: pages/battletechfanon/battletechfanon_new_clans_xtro_periphery_20261218.pdf
+TITLE: New Clans - XTRO Periphery.pdf - New Clans - XTRO Periphery (BattleTech Fanon Wiki)
+
+The New Clans
+XTRO: Periphery
+
+
+                                  Legal Matter
+
+                This is an unofficial, not for profit, fan-made online project. The maker has no claims
+ and makes no challenges on the intellectual property within, and makes no claim or ownership of
+ any trademarked material or trademarks belonging to either The Topps Company Inc. or InMedi-
+aRes Productions, LLC. Artwork is the property of the artist and the group or groups responsible for
+  publication. No malicious intent is intended. No part of this work may altered or sold for profit,
+
+              nor otherwise circulated in any form other than that in which it is published.
+Classic BattleTech, BattleTech, BattleMech, and 'Mech are registered trademarks and/or trade-
+marks of The Topps Company Inc. in the United States and/or other countries. Catalyst Game Labs
+and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC.
+
+                               About This Book
+
+ This book is intended as a fictitious companion to the official products of the 3145 period, explor-
+ ing an alternative setting from canon products. Readers may choose to completely ignore or use
+ selected portions of this product for their personal use. The Retrotech or Primitive units within
+ were created with the construction rules found in Jihad Secrets: The Blake Documents, while Bat-
+ tlearmor, `Mech, and AeroSpace units were created with the construction rules found in TechMan-
+ ual. Rules for using these units in game play are found in Total Warfare.
+ I had a great deal of pleasure coming up with an engaging (to me) and/or plausible reason for the
+ creation of these units within the framework of my `Alternate Universe' project, but this is a stand-
+ alone project created to learn more about desktop publishing and contribute to the fanbase of the
+ Battletech Universe. I hope you enjoy it, too.
+
+
+          Table of Contents
+
+Legal Disclaimer / About This Book   2
+
+Table of Contents                    3
+
+Introduction                         4
+
+Saboteur                             5
+
+Templar Mk II                        6
+
+CU-7 Cucurum Attack Helicopter       7
+
+HWH-12 Howdah Infantry Transport     8
+
+RM-1 Ram Light Tank                  9
+
+RDW-9 Raider WiGE APC                10
+
+LDT-X Brigand-X                      12
+
+LIB-0 Liberator                      13
+
+RGK-C(P) Green Knight                14
+
+MOR-S Mortis                         15
+
+PV-4(P) Privateer                    16
+
+NKE-01(P) Nike                       17
+
+WK-1 Winged Knight                   18
+
+ARG-0 Argus Observation Small Craft  19
+
+BGH-08 Bridgehead Small Craft        20
+
+
+                           Introduction
+
+                      "The future is a dangerous place."
+
+                                                                           -Unattributed Quote
+
+   "...And with the end of the Jihad, humanity breathed a sigh of relief. But the holdouts in the new Republic and the Blakists in the Periphery
+remained to be dealt with. As a result, the scourge of piracy was reduced to levels not seen for centuries as House and Periphery militaries
+began to systematically eliminate the major pirate bands and dismantle their operations and support bases."
+
+   "As the Republic grew steadier and the House Lords returned to their internecine bickering, the Periphery as a whole began to flourish. Na-
+tions continued to rebuild and foster new economic growth, as trade agreements and diplomacy began to lay the groundwork for a military
+alliance of Periphery nations determined not to sink back into old habits and a return to the status quo of the Succession Wars."
+
+   "Thus the eventual resurgence of piracy found us ready, militarily and politically, to dedicate the resources needed to crush the pirates
+quickly - and by any means necessary. By 3100, the process had become routine. The pirates, however, refused to admit they were beaten -
+they believed they were better, more ruthless, and smarter than the "sheeple" they preyed on and the farmers they trusted to defend them."
+
+   "The danger behind their continued military and economic growth was overlooked until almost too late. Despite decades of patrols, search
+and destroy missions and intelligence gathering, analysts eventually found themselves confronted with one too many unknowns to be comfort-
+able with - unknown pirate bands, mysterious disappearances, unidentified units - and sounded the alarm."
+
+   "Then, in 3124, low-flying Hegemony pilots of Viridis Ala on a strafing run caught two `Mechs burning a looted farmstead, forcing a radical
+reassessment of pirate capabilities. `Mechs, vehicles, and AeroSpace fighters formerly unidentified but believed to be produced somewhere in
+the Inner Sphere were suddenly revealed to be of unknown origin."
+
+   "Their source remains unknown today."
+
+   "Then came Grey Monday."
+
+   "Organized raiders struck the remaining operating HPGs with military precision immediately after the majority were rendered inert. Their
+origin unknown, they faded away, with none the wiser."
+
+   "And so, here we are, thirteen years later, with piracy once again experiencing a resurgence, and war once again brewing in the Inner
+Sphere."
+
+   "To you, the Collegium Bellorium graduating class of 3145, I wish you congratulations and good luck."
+
+   "I think we're going to need it."
+
+             -Except, speech to the Collegium Bellorium graduating class of 3145, Alphard, MH, by Marshal Scott Sanders, TDF.
+
+
+Saboteur                                                                                          a pre-set length of time before acti-
+                                                                                                  vating an emergency beacon for re-
+Produced By: Unknown (Salvage)                                                                    trieval.
+Introduced: Unknown
+Mass: 750 kg                                                                                         Having familiarized themselves
+Classification: Light Battlearmor                                                                 with ComStar's records of the Jarn-
+Tech Base: Star League                                                                            Folk, Watch operatives have con-
+Movement Type: Ground                                                                             cluded the suit is designed to give
+Maximum Speed: N/A                                                                                the occupant a "hero's death" with-
+Weapons and Equipment:                                                                            out the fear of reprisal.
+ Space Operations Adaption
+ Extended Life Support                                                                            Type: Saboteur
+ Cutting Torch                                                                                    Manufacturer: None
+ Fuel Tank
+ Mission Equipment                                                                                   Primary Factory: None
+
+Origin                                                                  Tech Base: Star League
+   Discovered adrift with a failing emergency beacon in 3143 by         Chassis type: Humanoid
+                                                                        Armor Type: Stealth (Basic)
+the crew of the Raven Alliance JumpShip Void Raven in the deep          Weight Class: Light (750 Max)
+Periphery, investigation of the mummified occupant has tenta-           Swarm/Leg Attack/Mechanized/AP: N/N/N/N
+tively identified the suit as JarnFolk in origin, providing an intri-
+guing glimpse into the feuds of the JarnFolk Great Families.            Equipment                 Slots Mass
+                                                                                                               100 kg
+Capabilities                                                            Chassis:
+   Fully adapted to its environment, the Saboteur appears to be                                                 30 kg
+                                                                        Motive System
+optimized for covert operations against space-based targets such
+as Jump- and DropShips. Equipped with an Extended Life Support          Ground MP:            2
+module and additional Fuel Tank, the Alliance Watch has con-
+cluded an operator would use its thrusters and SRB (Solid Rocket        Jump MP:
+Booster) to cross short distances between ships, relying on its
+Stealth armor (believed to have been salvaged from a suit of SLDF       Manipulators
+Nighthawk Mk XXI Power Armor) to remain undetected.
+                                                                        Left: Salvage Arm            30 kg
+   Upon reaching the target, the Saboteur`s Salvage Arm and cut-
+ting torch can be used to damage exterior components, while the         Right: Armored Glove
+explosives carried as part of the suit's Mission Equipment harness
+can be used to destroy smaller vessels or cripple a larger one. The     Armor Value:         2+1  3  110 kg
+suit also carries a temporary airlock, allowing the operator to exit
+the suit and infiltrate his target without raising an alarm.            W & E                Loc  Slots Mass
+
+Battle History                                                          Space Ops
+   At this time, it remains uncertain if the former occupants of the
+                                                                        Adaption              B   1  100 kg
+suit succeeded in their missions. Confirmation of the suit's exist-
+ence and updated safety protocols to defend against their use has       Extended Life Support B   1  25 kg
+been circulated to civilian authorities, but its actual abilities have
+been kept confidential to prevent its spread.                           Cutting Torch        RA   1              5 kg
+
+Variants                                                                Fuel Tank             B   1  50 kg
+   Given the advanced technology inherent to the design, Watch
+                                                                        Mission Equipment B       1  300 kg
+analysts expect it to remain exceedingly rare amongst the Jarn-
+Folk, and no variants are expected. Technicians and volunteer           Temporary Airlock
+Watch operatives have experimented with the suit to determine
+the desirability of creating a version with Clan technology and the     SRB (4x1s Duration)
+level of threat to Alliance shipping in the Periphery, but because
+of the inherent dishonor of such a role, no plans to manufacture        Explosives
+such a suit exist at this time.
+
+Notable Troopers
+Warrior Daniel, Clan Snow Raven
+
+   Warrior Daniel of the Alliance Watch, the senior test operator
+of the project, was unexpectedly killed during a long-endurance
+test under controlled conditions when a concealed mission clock
+activated a hidden circuit, disabling the suit and suffocating him.
+After intense scrutiny, Technicians identified the cause and have
+concluded the reprogrammable timer would allow an operator to
+fulfill his mission before cutting power to the suit and waiting for
+
+
+Templar Mk. II                                                        remainder of the pirates when they arrived to locate the rest of
+                                                                      their band. The militia fought a successful guerilla campaign,
+Produced By: Warrior Arms (Randis IV)                                 keeping the pirates on the defensive until the Order returned and
+Introduced: 3124                                                      assisted in their capture before returning home with their fallen
+Mass: 1,000 kg                                                        brothers.
+Classification: Medium Battlearmor
+Tech Base: Inner Sphere                                               Variants
+Movement Type: Ground Maximum Speed: 33.4 kph                            Due to issues with inaccuracy a LRM-equipped variant was de-
+Weapons and Equipment:
+ MRM-1 (7)                                                            veloped for the Brotherhood, exchanging launchers and sacrificing
+ Small Laser (50)                                                     the Battle Claw for a total of six missiles.
+ Light Machine Gun (30)
+                                                                      Notable Troopers
+Origin                                                                Brother Werner, Knights of Randis (formerly Point Commander
+   Despite the Brotherhood's decision to embrace BattleMechs as       Werner, Gamma Aimeg)
+
+the ultimate form of honorable combat, the Brotherhood was               Commander of the Sea Fox Elemental Point, Werner failed to
+forced to accept the need for Battlearmor on the battlefields of      interest his superiors in purchasing a licence to produce the suit.
+the 32nd Century after a Sea Fox Elemental Point attached to one      Having impressed the Order with his skill and moral courage, Wer-
+of the Brotherhood's pirate-hunting expeditions was responsible       ner was offered an opportunity to join the Brotherhood in 3118.
+for the capture of a pirate Union and the successful rescue of
+nearly a hundred women and children being transported as                 Upon acceptance into the Order, Werner helped develop the
+slaves.                                                               Templar Battlearmor and adopt the Brotherhood's moral code to
+                                                                      the needs of Infantry combat.
+   Deciding to manufacture a
+suit for the Periphery market,                                                                 Brother Evard Pope, First Battal-
+engineers kept to guidelines                                                                   ion, Knights of Randis
+which would give it Periphery-
+wide appeal; cost, reliability, and                                                               One of Randis' most respected
+survivability.                                                                                 Battlearmor trainers, Evard has
+                                                                                               spent most of his Infantry career
+Capabilities                                                                                   training recruits in the finer
+   The Mk. II relies on impres-                                                                points of Battlearmor strategy
+                                                                                               and tactics while upholding the
+sive ground speed to provide                                                                   Order's strict chivalrous code of
+mobility while remaining con-                                                                  conduct. Able to turn proud and
+cealed, reaching speeds over                                                                   independent Periphery volun-
+32.4 kph in tests. To reduce its                                                               teers into competent soldiers,
+vulnerability, engineers have                                                                  Evard's skill with his suit's MRM
+managed to improve both the                                                                    launcher is legendary across sev-
+quantity and quality of the suit's                                                             eral Periphery planets.
+armor, reaching its near-maxi-
+mum to extend its battlefield                                                                  Type: Templar MK II
+lifetime. Like the prototype Mk.                                                               Manufacturer: Warrior Arms
+I, the production Mk. II relies on
+the traditional small laser/ma-                                                                   Primary Factory: Volcroth,
+chinegun combination to pro-                                                                   Randis IV
+vide anti-armor and -personnel capabilities, although a Light Ma-
+chinegun has been substituted for the standard machinegun of                                                  Tech Base: Inner Sphere (Mod-
+the Mk. I.                                                                                                    ern)
+                                                                      Chassis type: Humanoid
+   The L-MG, capable of greater stand-off distance offers less        Armor Type: Standard (Advanced)
+damage to the enemy, but the Mk. II's new primary weapon - the        Weight Class: Medium (1000 Max)
+MRM-1 launcher, with its 8-round magazine - makes up for it.          Swarm/Leg Attack/Mechanized/AP: Y/Y/Y/Y
+Range and damage potential are not as high as some advanced In-
+ner Sphere or Clan designs due to the inherent inaccuracies of the    Equipment                Slots Mass
+MRM system, but the ammunition is cheap and easy to manufac-                                                175 kg
+ture while ensuring the Mk. II remains a threat as long as the ar-    Chassis:
+mor holds out.                                                                                               80 kg
+                                                                      Motive System
+Battle History
+   Farmers on the Periphery planet of Lastpost had reason to          Ground MP:          3
+
+praise the Order's Battlearmor troops in 3136, as a squad of Bat-     Jump MP:
+tlearmor instructors defended several settlements from a pirate
+band on the planet for `R+R'. Capturing the Leopard DropShip,         Manipulators:
+the squad began a systematic search for the survivors and nearly a
+dozen collaborators while training a volunteer militia.               Left: Basic Manipulator
+
+   The squad successfully captured the pirates and turned them        Right: Battle Claw          15 kg
+over to planetary authorities for trial, but died in action with the
+                                                                      Armor Value:        9+1  5  360 kg
+
+                                                                      W & E               Loc  Slots Mass
+
+                                                                      Small Laser (30)    RA   1  200 kg
+
+                                                                      Light-MG (50)       LA   1  75 kg
+
+                                                                      MRM-1               B    1  60 kg
+
+                                                                      Ammo (7)            B    2  35 kg
+
+
+                                                                        slower enemy VTOLs were engaged by the Legion's Cucurum pi-
+                                                                        lots en masse, relying on their greater speed and the scatter abili-
+                                                                        ties of their Rocket Launchers to make up for their lack of staying
+                                                                        power.
+
+                                                                           Although these tactics were successful on several occasions,
+                                                                        Marian pilots desperate enough to resort to the Cucurum's ma-
+                                                                        chine guns rarely succeeded.
+
+CU-7 Cucurum Attack Helicopter                                          Variants
+                                                                           Growing accustomed to the growing strength of Battlearmor
+Produced By: Marian Hegemony
+Introduced: 3078                                                        on the modern battlefield, Hadrian Mechanized Industries has re-
+Mass: 30 Tons                                                           duced the Cucurum's weaponry to create the CU-7i, allowing it to
+Classification: Light Vehicle                                           carry a 5-ton Infantry Bay or Battlearmor Compartment with an
+Engine Type: ICE                                                        extra half-ton of armor. Further modification created the CU-7e, a
+Tech Base: Inner Sphere (Modern)                                        lightly armed executive transport with twin machine guns, a pair
+Movement Type: VTOL Maximum Speed: 154.1 kph                            of underslung RL-10s, and a 3-ton Infantry compartment to ac-
+Weapons and Equipment:                                                  commodate one or two wealthy executives and their bodyguards
+ 2 x Machine Gun (100)                                                  or security forces.
+ 8 x Rocket Launcher-10
+                                                                           As a final variant, the CU-7c creates an unarmed domestic
+Origin                                                                  freight hauler, with a bare half-ton of armor to protect the craft.
+   The Legion's expansion under Caesar Julius had been piece-           The 10-ton cargo compartment has created a stir among smug-
+                                                                        glers in the Periphery, as exports of the versatile Cucurum con-
+meal, as military units and equipment were gathered by various          tinue to grow.
+means from several sources only to be lost in the Jihad and the af-
+termath. That began to change under Caesar Cassius, however.            Notable Vehicles and Crews
+Utilizing the pressures that re-introduced Primitive BattleMechs        Miles Arnus Rammage, Saul Goldman, and Cucunaut
+to the armies of the Inner Sphere, Cassius turned to create do-
+mestic production to replenish the fallen ranks of the MHAF.               Having survived the wrath of the Commandant of the Academy
+                                                                        with the quiet political support of a mysterious benefactor, the
+   Seeking a quick, reliable VTOL aircraft to fill several battlefield  two have become the personal flight crew and aircraft of Caesar
+roles, the Cucurum (Quiver) was immediately designed and put            Cassius. The two have since become familiar with most of the
+into production as part of the Hegemony's greater efforts to cre-       movers and shakers of Hegemony society, many of whom are ea-
+ate domestic production as soon as possible after the end of the        ger to learn of the other passengers the two have carried recently
+Jihad.                                                                  and the conversations they might have overheard.
+
+Capabilities                                                            Type: Cucurum
+   Able to move at a top speed of 150 kph, the Cucurum is heavily       Tech base: Inner Sphere (Modern)
+                                                                        Engine Type: ICE
+armored for a helicopter, as part of the Caesar's emphasis on pre-      Movement Type: VTOL
+serving the trained solders under his command. Intended to salvo        Armor Type: Standard
+its rockets and return to friendly territory to re-arm, the Cucurum     Tonnage: 30
+utilizes a system of quick-mounting pods to allow quick turn-
+around rather than force ground crews to reload by hand, a labo-        Equipment                   Mass
+rious and sometimes dangerous practice, especially in the field.                                     3.0
+Armed only with Machine Guns for self-defence, Cucurum Pilots           Internal Structure:         12.0
+generally avoid confrontations after expending their rockets.
+                                                                        Engine:              160
+Battle History
+   Perhaps the most famous incident involving the Cucurum took          Cruising MP:         10
+
+place during graduation exercises at the Alphard Flight Academy         Flank MP:            15
+in 3079, where Miles (Probationary) Arnus Rammage and Saul
+Goldman successfully penetrated the AA network around the fir-          Heat Sinks:          0
+ing range and volley-fired their practice rockets into the target.
+The two were hauled up on charges after judges determined that          Equipment
+the duo had broken most of the school's standing flight regula-
+tions during the exercise.                                              Control Equipment:                1.5
+
+   3104 saw the Cucurum cross the border into the former FWL as         Lift Equipment:                   3.0
+part of raiding parties sent to assess the fallout of the civil war,
+where it encountered the Hawk Moth and Yellowjacket VTOLs of            Power Amplifier:
+Michaelson Heavy Industries. Unable to compete with the sus-
+tained and direct firepower of the Marik vehicles, the Marians          Turret:
+were forced to order their VTOLs to support the main force as
+they engaged the defenders. Denied the opportunity to focus on          Armor Factor:        80 AP        5.0
+the Legion's `Mechs and supporting conventional vehicles, the
+                                                                        Front                28
+
+                                                                        L/R Side             19/19
+
+                                                                        Rear                 12
+
+                                                                        Rotors               2
+
+                                                                        W & E                Loc    Mass
+                                                                                                     1.0
+                                                                        2 Machine Guns       F       0.5
+                                                                                                     4.0
+                                                                        Ammo (MG) 100 B
+
+                                                                        8 RL-10              F
+
+                                                                        *Pictured here with RL pods jettisoned.
+
+
+HWH-12 Howdah Light Infantry Transport                                  the surviving Infantry and vehicle crews became instant celebrities
+                                                                        across the Imperio.
+Produced By: Clan Goliath Scorpion
+Introduced: 3112                                                        Variants
+Mass: 35 Tons                                                              Seeking to limit variants to speed production and lower costs,
+Classification: Ground
+Engine Type: Fuel Cell                                                  the Imperio has focused on trailer-equipped supporting units, of
+Tech Base: Mixed                                                        which several types such as MASH, minelayers, artillery (LRM and
+Movement Type: Wheeled Maximum Speed: 86.7 kph                          Arrow IV), and field guns are readily available.
+Weapons and Equipment:
+ 2 x LRM-10 (36)                                                        Notable Vehicles and Crew
+ 2 x AP-G (40)                                                          Star Commander Jose (Sanchez)
+ Flamer
+ Infantry Bay                                                              Charged with defending a strategic mountain pass during the
+ Trailer Hitch                                                          '14 raid on Cordoba, Star Commander Jose (Sanchez) summoned
+ CASE                                                                   the entire military force available to his military district down to
+                                                                        the last trailer available. With over a hundred active, damaged,
+Origin                                                                  and decommissioned trailers available, Sanchez put out an emer-
+   By 3110, the Scorpions had found themselves in a quandary.           gency message to summon any vehicle able to pull a trailer down
+                                                                        to farm tractors, filling those too damaged to use with high explo-
+The Imperio needed to accept volunteers to serve in the Warrior         sive and placed on the battlefield as decoys.
+Caste to quiet dissent, but educational and economic constraints
+(and a few military ones) dictated that the Clan's resources went       Type: Howdah Light Infantry Transport
+to equipping the finest Warriors available against the ongoing          Tech base: Mixed
+raids by the remaining Homeworld Clans. Aware of examples               Engine Type: Fuel Cell
+throughout history of the determination and tenacity of well-           Movement Type: Wheeled
+trained and -equipped infantry when properly supported, the             Armor Type: Standard
+Khan ordered the first in a series of armored vehicles to help de-      Tonnage: 35 Tons
+fend the Imperio - the Howdah Light Infantry Transport.
+                                                                        Equipment                   Mass
+Capabilities                                                                                         3.5
+   Built around a 5-ton Infantry bay, the Howdah is designed to         Internal Structure:          7.0
+
+maintain its distance from an opponent and shower a deadly rain         Engine:              155
+of LRMs on attackers. Provided with ample ammunition, at least a
+ton of which is normally FASCAM ammunition to deter enemy ve-           Cruising MP:         5
+hicles and Infantry from approaching dismounted Infantry units,
+twin side-mounted AP Gauss weapons and a Flamer help protect            Flank MP:            8
+the Howda from enemy Battlearmor while CASE works to mitigate
+a successful attack or ammo explosion. Perhaps the most far-            Heat Sinks:          0
+sighted addition, however, is the trailer hitch intended to pull ad-
+ditional supporting weapons and equipment.                              Equipment
+
+   While the design was enthusiastically received by Infantry           Control Equipment:          2.0
+units, time has shown the Howda to be designed with a degree of
+comfort unacceptable by normal Clan standards. However, part            Lift Equipment:
+of the Howda's role was to reassure new recruits flooding into the
+touman of their value to the Imperio, despite using less expensive      Power Amplifier:
+components such as a fuel cell rather than a Fusion or XL engine
+to reduce cost and simplify maintenance. Decades after its intro-       Turret:                     0.5
+duction, the new recruits who fill the Clan's Infantry units are still
+amazed by the comfort and durability of the design.                     Armor Factor:        96 AP  6.0
+
+Battle History                                                          Front                23
+   By March of 3111, units still familiarizing themselves with the
+                                                                        L/R Side             19/19
+Howda were in garrison posts across the Imperio when Points of
+Kirghiz-C AeroSpace Fighters began a blitzkrieg assault on Gra-         Rear                 14
+nada, dropping Elemental and Corona Battlearmor Points across
+the planet. Howda-equipped units rushed to defend isolated              Turret               21
+communities under attack, taking heavy casualties from the orbit-
+ing Fighters.                                                           W & E                Loc    Mass
+                                                                                                    2.5
+   After continued efforts to train commanders in the most effec-       LRM-10               T      2.5
+tive tactics, a Binary of the new vehicle with a mix of towed field                                 3.0
+guns and LRM bombardment trailers successfully crippled a Light         LRM-10               T      0.5
+OmniMech Star in July of 3114, forcing a Trinary of the Adder's 9th                                 0.5
+Armored Cavalry to abandon and destroy the entire Star rather           Ammo (LRM) 36 B             1.0
+than risk their destruction and capture. Enduring heavy losses,                                     0.5
+                                                                        A-P Gauss            LS     0.5
+                                                                                                    5.0
+                                                                        A-P Gauss            RS
+
+                                                                        Ammo (AP-G) 40 B
+
+                                                                        Flamer               R
+
+                                                                        CASE                 B
+
+                                                                        Infantry Bay         B
+
+                                                                        Trailer Hitch
+
+
+RM-1 Ram Light Tank                                                    `Mechs before firing Smoke rounds to mark their positions. Under
+                                                                       harassing fire from the surviving Rams with their target identified,
+Produced By: Filtvelt Coalition                                        the remainder of the raiders broke off their attack.
+Introduced: 3114
+Mass: 35 Tons                                                             Since 3118, however, the Ram has had fewer successful ram-
+Classification: Light Vehicle                                          ming engagements as pirates have grown accustomed to dealing
+Engine Type: ICE                                                       with the hovertank, forcing it to continue contributing to the de-
+Tech Base: Inner Sphere (Modern)                                       fense of the Coalition as a scout and harasser.
+Movement Type: Hover Maximum Speed: 152.3 kph
+Weapons and Equipment:                                                 Variants
+ LRM-5 (48)                                                               Due to the constraints of the Ram's role and a scarcity of ad-
+
+Origin                                                                 vanced electronics, limited numbers of the RM-10 have been pro-
+   When vital parts and equipment were stolen soon after deliv-        duced, equipped with both a Beagle Probe and Guardian ECM to
+                                                                       function as an advanced scout. Requiring the Ram to carry a sin-
+ery on Filtvelt, desperation brought several private citizens with     gle Medium Laser, the design proved extremely unpopular with
+personal hover vehicles together to defend their world, using ram-     crews and was withdrawn for refit to the standard model.
+ming attacks to cripple several lighter units that might have es-
+caped the pursuing Militia.                                               Sporadic attempts have been made to create an APC based on
+                                                                       the Ram, but the Coalition's limited resources have prevented en-
+   Casualties from the attacks notwithstanding, Filtvelt military of-  gineers from putting such a design into production.
+ficials took notice of the cost/benefit analysis of the attack, put-
+ting together a proposal to                                            Notable Vehicles and   Crews    Flitvelt  Speed Club) and Jerrod Sybel
+create a light unit with mili-                                         Sergeants Ben Frasier  (of the               (of the Death Race), 2nd
+tary technology to act as a                                                                                         Citizen's Militia
+scout/harasser while pre-                                                                                               Sole survivors of the ci-
+serving the option of a physi-                                                                                      vilian racing club that in-
+cal attack. The resulting                                                                                           spired the Ram, Frasier
+Light hovercraft was named                                                                                          and Sybel continued to
+the Ram after its primary                                                                                           advocate aggressive ram-
+purpose, and entered pro-                                                                                           ming attacks as the fastest
+duction in 3114.                                                                                                    way to cripple an oppo-
+                                                                                                                    nent. Still serving in the
+Capabilities                                                                                                        2nd Citizen's Militia each
+   Built around one of the                                                                                          crew has several success-
+                                                                                                                    ful attacks to their credit.
+largest commercially availa-
+ble engines in the Coalition,                                                                                    Type: Ram
+the Ram reaches speeds up                                                                                        Tech base: Inner Sphere
+to 150 kph, giving the charg-                                                                                    Engine Type: ICE
+ing attack of the Ram surpris-                                                                                   Movement Type: Hover
+ing force. In order to survive                                                                                   Armor Type: Heavy Ferro-
+such an attack, the Ram is                                                                                       Fibrous
+one of the few vehicles in the                                                                                   Tonnage: 35 Tons
+Coalition to use imported
+Heavy Ferro-Fibrous armor as standard issue to better protect the      Equipment                       Mass
+crew, with the majority of the armor concentrated in the forward                                         3.5
+arc.                                                                   Internal Structure:             14.0
+
+   When possible, the Ram will use its supporting LRM launcher to      Engine:                175
+fire Thunder or Smoke munitions to delay or impede the enemy
+and spot for friendly aircraft.                                        Cruising MP:           10
+
+Battle History                                                         Flank MP:              15
+   When members of the Filtvelt Speed Club chose to use their ve-
+                                                                       Heat Sinks:            0
+hicles to attack a pirate force in 3113, they suffered nearly 100%
+casualties. With that in mind, crews assigned to the 1st Citizen's     Equipment
+Militia took advantage of their stocks of Thunder munitions to
+mine trails through Filtvelt's Carson Forrest rather than expose       Control Equipment:              2.0
+themselves to enemy fire. The resulting damage forced several
+scouts to retire with internal damage and crippled a pirate War-       Lift Equipment:                 3.5
+hammer. Lamed and blinded without scouts, heavier units of the
+Militia managed to intercept the rest of the pirates short of their    Power Amplifier:
+DropShip and force their surrender.
+                                                                       Turret:
+   Growing familiarity and confidence in the Ram's preferred at-
+tack resulted in the first recorded use of its ramming attack on the   Armor Factor:          158 AP 8.0
+Coalition planet of Gillingham in 3114. Intercepting a pirate raid      Front                  42
+short of the small mining community of Spalling, Militia units at-      L/R Side              33/33
+tacked from ambush to successfully cripple three of the four            Rear                   20
+                                                                        Turret                 30
+
+                                                                       W & E                  Loc      Mass
+                                                                                                        2.0
+                                                                       LRM-5                  F         2.0
+
+                                                                       2xAmmo (LRM) 48 B
+
+
+RDW-9 Raider WiGE APC                                                 Variants
+                                                                         Prisoner interrogation has identified the Blakists' original Con-
+Produced By: Word of Blake Protectorate
+Introduced: 3099                                                      figurations, and the nature of their discovery ensured the news of
+Mass: 50 Tons                                                         the discovery spread widely between Pirate bands, so the intelli-
+Classification: Medium Vehicle                                        gence is likely reliable.
+Engine Type: XL Fusion
+Tech Base: Inner Sphere (Modern)                                         The Invictus carries a Level I of Battlearmor (6 Troopers), sup-
+Movement Type: WiGE Maximum Speed: 112.4 kph                          ported with a turret-mounted MML-9 and TAG.
+Weapons and Equipment:
+ CASE                                                                    The Dominus is also an Infantry transport, but carries both
+ Guardian ECM                                                         Foot- and Battlearmor troops. Suspected of being used as a pris-
+ C3i                                                                  oner transport, it is armed with an ER-Large Laser and a pair of
+ 16 Tons of Pod Space                                                 Heat Sinks for long-range support.
+
+Origin                                                                   The Infernus carries a turret-mounted RAC/5 with four tons of
+   Since its first sighting in May of 3099, intelligence agencies     ammo and twin nose-mounted ER-Medium Lasers, fighting at me-
+                                                                      dium ranges while providing targeting data to units at long range.
+across the Inner Sphere have suspected the Raider to be a product
+of Blakist R&D programs. Clearly designed to be operated by the          The Raider's Blakist roots show in the Comminus Configuration,
+Manei Domini, Dr. David Cortland (formerly Precentor Vapula)          utilizing a ELRM-10 mounted at the front of the vehicle and a tur-
+claimed to be unaware of its development, raising concerns a sur-     ret-mounted Snub-PPC to discourage attackers.
+viving fragment of the Word was seeking to rearm itself.
+                                                                         The Luminos Configuration provides another view of the
+Capabilities                                                          Raider, equipped with the core of a MASH facility and a total of
+   Due to its rarity, the presence of a Raider must usually be in-    nine surgical beds to reduce casualties by providing medical care
+                                                                      as soon as possible to the Master's faithful servants. The Luminos
+ferred after the fact. Sharing several attributes with the Spectral-  also carries a pair of ER-Medium Lasers in the turret for ground
+series of OmniFighters and the Bolla Stealth tank, the angular        security and a one ton suicide bomb in the event of capture.
+Raider uses variable-geometry wings to reduce the likelihood of
+detection and increase speed or maneuverability as required with         The Eminus offers a combination drone control and command
+the added benefit of being able to be carried as cargo before de-     platform, able to control up to twelve drones with a large cargo
+ploying midair at low altitudes to disappear before contact with      bay to convey them.
+ground installations or defenders is made.
+                                                                         The Caelestis acts as a personal transport among the Word's
+   Concern over the Raider's Stealth characteristics and non-         elite, providing first-class accommodations with a Foot Infantry
+standard Configurations has led PI (Periphery Intelligence) to ex-    Compartment to accommodate bodyguards and aides. A Super-
+pend considerable resources analyzing the vehicle's intended role,    charger helps to evade trouble, and a pair of turret-mounted ER-
+concluding that the Raider is intended to specialize in covert re-    Medium Lasers helps to deal with it.
+connaissance and surveillance or Intelligence gathering.
+                                                                         The Examinus seems to be a long-term observer, able to plant
+   Computer simulations give a high probability that a Level II of    and monitor remote sensors to monitor a large area. The Configu-
+Raiders with a mix of Battlearmor and Drone operators could suc-      ration is lightly armed with a turret-mounted TAG for laser-guided
+cessfully penetrate most civilian radar nets, with the Invictus       artillery and a L-PPC for security.
+providing air support and a Level I of Purifier Battlearmor to se-
+cure a landing zone for Eminus and Examinus Configurations to         Notable Vehicles and Crews
+deploy their drones and sensors over a wide area before an at-        Bobby, Fragger, the Whale, and Wayne "Yellow" Yellen, crew of
+tack.                                                                 the Silent But Deadly
+
+Battle History                                                           The captured crew were also present for the salvage operation
+   Suspicious flyovers by supposedly legitimate independent trad-     to recover the prototypes from the crippled DropShip in the Deep
+                                                                      Periphery, and were able to provide the intelligence to re-create
+ers in the Rim Federation prompted Delta Company of Able's Aces       the Raider's original Configurations. Their cooperation was
+to move into position to repulse a Pirate raid with almost com-       enough to commute their executions to life imprisonment, being
+plete success, wiping out a Company of Pirate `Mechs. The Air         served on an unnamed Periphery planet. So far, the crew has sur-
+Lance assigned to the operation managed to spot a low-flying air-     vived with no sign of interest from an outside group wanting to
+craft (now believed to be a Raider) but lost contact as they harried  eliminate the former pirates and informants.
+the Union DropShip back into orbit. A detailed search of the area
+revealed the area had been seeded with seismic sensors and sev-
+eral minefields in preparation for the attack, also believed to have
+been carried out by the mysterious aircraft.
+
+   The Raider has also proved itself to be a surprisingly effective
+support aircraft, carrying an advanced ELRM system to take ad-
+vantage of its C3i system. After reporting multiple blackmail and
+bribery attempts, the CEO of Majesty Metals and Manufacturing
+was assassinated with such missiles in June of 3104. MIM agents
+assigned to the investigation were the first to suggest several
+strange sightings and attacks were linked, leading to the first con-
+firmed sighting and capture of the Raider, confirming its Blakist
+origin.
+
+
+Type: Raider
+Tech base: Inner Sphere (Modern)
+Engine Type: XL Fusion
+Movement Type: WiGE
+Armor Type: Stealth
+Tonnage: 50 Tons
+
+Equipment                     Mass
+                               5.0
+Internal Structure: Standard   7.0
+
+Engine:             210 XL     0.0
+
+Cruising MP:        7
+
+Flank MP:           11
+
+Heat Sinks:         10
+
+Equipment
+
+Control Equipment:                2.5
+
+Lift Equipment:                   5.0
+
+Power Amplifier:
+
+Turret:                           1.0
+
+Armor Factor:       144 AP 9.0         Eminus
+ Front               34
+ L/R Side           30/30              Carrier Control
+ Rear                18
+ Turret              32
+
+Fixed Equipment                        System           B      2.0
+                                                               6.0
+CASE                              0.5  Drone Stations (12) B   8.0
+
+Guardian ECM                      1.5  Cargo            B     10.0
+                                                               3.0
+C3i                               2.5                          1.0
+                                                               2.0
+                                       Caelestis
+                                                                0.5
+W & E               Loc       Mass     First Class Cabin B      0.5
+
+                                       F-I Compartment B        6.0
+                                                                5.0
+Invictus                               Supercharger     B       1.0
+                                                                3.0
+BA Compartment B                  6.0  2 x ER Medium Laser B
+
+MML-9 W/Art IV T                  7.0  Examinus
+
+TAG                 T             1.0  Remote Sensor
+
+Ammo (SRM) 20 B                   1.0
+
+Ammo (LRM) 24 B                   1.0  Dispenser        B
+
+                                       Ammo (RSD) 30    B
+
+Dominus                                Communications
+
+BA Compartment B                  6.0  Equipment        B
+
+F-I Compartment B                 3.0  Infantry Bay (Foot) B
+
+ER-Large Laser      T             5.0  TAG              T
+
+2 x Heat Sinks      B             2.0  L-PPC            T
+
+Infernus
+
+RAC/5               T         10.0
+
+2 x ER-Medium Laser F             2.0
+
+Ammo (RAC/5) 80 B                 4.0
+
+Comminus
+
+ELRM-10             F         8.0
+
+Ammo (ELRM) 18 B              2.0
+
+Sn-PPC              T         6.0
+
+Luminos
+
+2 x ER-Medium Laser T         2.0
+
+Booby Trap          B         1.0
+
+Core medical facility B       3.5
+
+Surgical Bays (8) B           8.0
+
+Cargo               B         1.5
+
+
+LDT-X Brigand-X                                                                                 the lasers for a Clan ER-Large laser
+                                                                                                mounted in the right arm, while the -X3
+Produced By: Unknown                                                                            removes the lasers and Jump Jets for a
+Introduced: 3133                                                                                Clan ER-Medium laser and LRM-15 with
+Mass: 25 Tons                                                                                   two tons of ammo.
+Tech Base: Inner Sphere (Modern)
+                                                                                                   Intelligence also suggests the existence
+Cruising Speed: 64.8 kph                                                                        of a rare cargo-carrying variant, the -X4,
+Maximum Speed: 97.2 kph (162.0 kph)                                                             intended to secure valuable loot in rough
+Jump Jets: 150 m                                                                                terrain that sacrifices the torso-mounted
+                                                                                                Medium lasers for an internal cargo bay
+Weapons and Equipment:                                                                          in the Left Torso of two tons.
+ 2 ER-Medium Lasers
+ 2 Medium Lasers                                                                                     Notable Warriors
+ MASC                                                                                                `Maxie' and Looter
+ Supercharger
+ Guardian ECM                                                                                           Admitting to no name other than
+                                                                                                     `Maxie', the MechWarrior piloting a Brig-
+Origin                                                                                               and-X3 captured by the HAF escaped
+   The creation of Paula "Lady Death' Tre-                                                           death multiple times to become the sole
+                                                                                                     intelligence source on the mysterious
+vayne, the Brigand was the first known                                                               suppliers of the design to pirates. His sur-
+case of a unit produced by a pirate group.                                                           vival provided interrogators a description
+Supplied from a number of illegal sources, the design eventually                                     of being directed to an unknown system
+faded into obscurity. First identified in late 3133, amidst the gen-                                 with single inhabitable planet to recover
+eral resurgence of pirate activity in the Periphery the Brigand                                      an entire company of Brigands with tons
+seems to have been selected by an unknown group for mass pro-          of parts and supplies in sealed crates. Despite the automatic
+duction based on its origin and reputation.                            death sentence earned under Hegemony law, Maxie was turned
+                                                                       over to the still-forming Periphery Alliance Intelligence branch but
+Capabilities                                                           was found dead in his cell days later.
+   `Mechs have always been preferred by pirates for durability
+                                                                       Type: Brigand-X
+and versatility, as well as the terror value of such a machine on      Tech Base: Inner Sphere (Modern)
+the public. This new version utilizes a MASC/Supercharger combi-       Tonnage: 25
+nation to evade pursuit at up to one hundred and fifty kph, while
+Stealth armor and ECM make it even harder to hit. Its offensive        Equipment                              Tons
+weapons are limited, but consist almost entirely of medium-
+ranged weapons since the Mechwarrior is encouraged to fight            Internal Structure:                    1.5
+only as a last resort or in self-defence, leading to several common
+variants outlined below. Taken as a whole, the design is heavily       Engine:              150 XL            3.0
+oriented to hit-and-run or support missions rather than front-line
+combat.                                                                Walking MP:          6
+
+Battle History                                                         Running MP:          9 (12) (15)
+   Unknown units as far back as June of 3122 have recently been
+                                                                       Jumping MP:          5
+positively identified as Brigands by survivors and examination of
+physical evidence, with the first confirmed report from the Logan      Heat Sinks:          10 (20)           0.0
+League in June of 3122 where a Lance of unidentified pirate
+`Mechs sporting energy weapons and a variety of anti-personnel         Gyro:                                  2.0
+weapons killed most of the occupants of the village of Norwalk
+and the neighboring mine before escaping.                              Cockpit:                               3.0
+
+   In 3133, III Legio of the HAF responded to a raid on Islington, an  Armor Factor:        80 AP Stealth     5.0
+important manufacturing world. Aware the planet's factories and
+urban areas would be well-protected, the pirates attacked several                           Internals Armor
+isolated mines and seaports where substantial amounts of refined
+ore were stockpiled. Released from perimeter patrols, Brigands         Head                      3         9
+set fire to most of their targets and the surrounding countryside
+before aggressive Pilots of Ala Viridis crippled one of them with an   Center Torso              8       10
+armor breach to the head, providing the newly-formed Periphery
+Alliance with its first chance to examine the Brigand.                 Center Torso (Rear)                 3
+
+Variants                                                               R/L Torso                 6         8
+   Several common variants have been identified including a spe-
+                                                                       R/L Torso (Rear)                    3
+cialized scout variant, the -X1, which exchanges the torso-
+mounted lasers for a Bloodhound Active Probe. The -X2 removes          R/L Arm                   4         7
+
+                                                                       R/L Leg                   6       11
+
+                                                                       W & E                Loc      Crits    Tons
+
+                                                                       ER-Medium Laser RA                1    1.0
+
+                                                                       Medium Laser         RT           1    1.0
+
+                                                                       Medium Laser         LT           1    1.0
+
+                                                                       ER-Medium Laser LA                1    1.0
+
+                                                                       MASC                 LT           2    2.0
+
+                                                                       Supercharger         RT           1    0.5
+
+                                                                       Guardian ECM Suite RT             2    1.5
+
+                                                                       Jump Jets            RT           2    1.0
+
+                                                                       Jump Jet             CT           1    0.5
+
+                                                                       Jump Jets            LT           2    1.0
+
+
+LIB-0 Liberator                                                       and Light `Mechs with FASCAM ammunition before providing fire
+                                                                      support for Light units of the Aces moving through the ambush.
+Produced By: Rim Collection                                           Reversing course as the Lyran's Heavy `Mechs powered up and en-
+Introduced: 3112                                                      gaged, the Liberators expanded and thickened the minefields pre-
+Mass: 40 Tons                                                         venting their retreat while continuing to provide fire support
+Tech Base: Inner Sphere (Modern)                                      against enemy `Mechs and armored vehicles.
+
+Cruising Speed: 54.0 kph                                              Variants
+Maximum Speed: 86.4 kph                                                  Unable to secure the 200 XL engine required by the Liberator
+Jump Jets: None
+                                                                      due to Pirate activity in 3128, RM experimented with a Standard
+Weapons and Equipment:                                                160-rated engine, creating the LIB-R1 (sacrificing a half-ton of ar-
+ 2 Medium Lasers                                                      mor and a pair of Small lasers), and the LIB-R2, using a 240 XL and
+ 4 Small Lasers                                                       larger gyro in exchange for sacrificing the SRM-2 and ammo with a
+ 1 PPC                                                                half-ton of armor.
+ 2 LRM-5
+ 1 SRM-2                                                                 Beginning production in 3131, the LIB-R3 is an extensive up-
+                                                                      grade that begins with an Endo-Steel skeleton, converts the Me-
+Origin                                                                dium lasers and PPC to ER-versions, and replaces the missile racks
+   A general-purpose `Mech designed by Rim Motors to defend           with a single MML-7 and three tons of ammo. In order to cool the
+                                                                      improved weapons, a pair of double Heat Sinks are added.
+the Collection, input from Able's Aces was used to develop its
+specifications. The Collection government and Rim Motors began        Notable Warriors
+to assemble the required infrastructure to manufacture the            MechWarrior Edwina Bolton and the Pushme-pullyu
+newly-named Liberator in 3095, beginning production in 3112.
+                                                                         Piloting one of the original Liberators taking part in the defense
+Capabilities                                                          of the Rim Motors plant on Otisburg, Edwina was the only Libera-
+   Capable of reaching 86.4 kph, the Liberator uses double Heat       tor pilot credited with a partial kill before the capture of all Pirate
+                                                                      forces in the system.
+Sinks to dissipate the heat generated by its energy-based wea-
+ponry, minimizing ammunition concerns and allowing long-term          Type: Liberator
+deployments. For occasions when direct fire was impossible or in-     Tech Base: Inner Sphere (Modern)
+advisable, MechWarriors from Able's Aces suggested the use of         Tonnage: 40
+paired LRM-5s, preventing a single knock-out blow from destroy-
+ing them.                                                             Equipment                             Tons
+
+   Similarly, a single SRM-2 was provided to allow the use of In-     Internal Structure:                   4.0
+ferno rounds to quickly cripple `Mechs, vehicles, or Battlearmor
+too strong for the Liberator to defeat quickly. Aware of the need     Engine:              200XL            4.5
+for additional anti-infantry weapons, engineers provided a single
+Small Laser to each arm, minimizing the risk of ammunition explo-     Walking MP:          5
+sion with a single example of CASE II in the Left Torso.
+                                                                      Running MP:          8
+Battle History
+   The inevitable first blooding of the Liberator occurred on Otis-   Jumping MP:          0
+
+burg, as the first `Mechs off the production line received finishing  Heat Sinks:          10 (20)
+touches to correct armor and electronics issues. Anticipating a Pi-
+rate raid before the new `Mechs could be deployed, the Collection     Gyro:                                 2.0
+leaked plans to bolster security around the plant in early January
+of 3112.                                                              Cockpit:                              3.0
+
+   When a Pirate JumpShip arrived at a Pirate Point within hours      Armor Factor:        136 AP           8.5
+of Otisburg orbit in December of 3111, they were met by a Com-
+pany of Able's Aces concealed in ostensibly merchant DropShips                             Internals Armor
+at the spaceport, and a MHAF JumpShip to move Ala Rubrum (Red
+Wing) of III Legio to a Pirate point to intercept and cripple their   Head                      3       9
+JumpShip. The disgruntled Liberator MechWarriors contributed
+little except some long-range missile and PPC fire before the Pi-     Center Torso             12       17
+rates surrendered.
+                                                                      Center Torso (Rear)               6
+   The promised versatility of the Liberator began to attract atten-
+tion from House Steiner after a joint operation with the LCAF to      R/L Torso                10       15
+reduce the number of Pirate bands harassing the Defiance Kwang-
+jong-ni plant in 3115. Landing on Pain with House Steiner's 8th Ly-   R/L Torso (Rear)                  5
+ran Regulars, the Liberators of First Battalion helped protect the
+8th's flank from several determined probes by `Mechs and hover-       R/L Arm                   6       16
+craft before retreating through the 8th's shut-down A Company
+Command Lance. At the center of a close-range melee, the Liber-       R/L Leg                   10      20
+ators moved quickly to close attack lanes for conventional vehicles
+                                                                      W & E                Loc      Crits   Tons
+
+                                                                      Medium Laser         RA           1   1.0
+
+                                                                      Small Laser          RA           1   0.5
+
+                                                                      LRM-5                RT           1   2.0
+
+                                                                      Ammo (LRM)           LT           1   1.0
+
+                                                                      PPC                  RT           3   7.0
+
+                                                                      SRM-2                CT           1   1.0
+
+                                                                      Ammo (SRM)           LT           1   1.0
+
+                                                                      LRM-5                LT           1   2.0
+
+                                                                      Small Laser          LA           1   0.5
+
+                                                                      Medium Laser         LA           1   1.0
+
+                                                                      CASE II              LT           1   1.0
+
+
+RGK-C(P) Green Knight                                                 rushed the camp and the remainder of his Lance, Lt. Roberts man-
+                                                                      aged to turn and fire his laser at the Brotherhood's DropShip,
+Produced By: Warrior Arms (Randis IV)                                 warning the camp before turning at close range and delivering an
+Introduced: 3130                                                      alpha-strike at the nearest Pirate. The alert crew deduced the sit-
+Mass: 75                                                              uation immediately and sounded an alarm, blunting the effective-
+Tech Base: Inner Sphere (Primitive)                                   ness of the attack. Supported by their DropShips, Militia forces
+                                                                      drove off the attack with only light damage.
+Cruising Speed: 25.6 kph
+Maximum Speed: 38.8 kph                                               Variants
+Jump Jets: None                                                          Despite being the primary variant, production of the -C(P) has
+
+Weapons and Equipment:                                                waned as more advanced command `Mechs have become availa-
+ 1 ER-Large Laser                                                     ble and the Militia has become accustomed to a smaller unit size
+ 2 L-PPCs                                                             than originally envisioned.
+ 2 Medium Lasers (R)
+ Collapsible Command Module                                              With the production line idle, engineers re-tooled to produce a
+                                                                      variant focused on combat, the -A(P). A massive improvement in
+Origin                                                                armament moves the main gun to the Left Torso, substituting a
+   By 3100, Randis IV bore no resemblance to the struggling world     Heavy PPC for the design's main firepower. Paired Large Lasers in
+                                                                      the Right Torso provide backup, and the Medium Lasers are kept
+of less than a century ago; attracted to an independent world de-     in the Center Torso to protect the rear of this slow-moving unit.
+fended by the militant Brotherhood of Randis, the planet's indus-
+try remained untouched by Pirates or the Jihad                           Hidden from view are the three extra Heat Sinks and Armored
+and its population skyrocketed in the final dec-                      Components to enhance durability on the battlefield. Each Shoul-
+ade of the 31st century. In 3128, with the ma-
+jority of the Brotherhood off world, Randis IV                                     der and Hip benefit from the additional armor, while in
+suffered a battalion-sized raid on the Hope In-                                    the Head the Cockpit and a single LS and Sensor node
+dustrial Works as pirates sought to loot the                                       are so equipped.
+plant in return for the continued efforts of
+Grand Knight Lucas Beckett to exterminate pi-                                    Notable Warriors
+rate operations within the near Periphery.                                       Lt. Rudolph Roberts, Ret., and Gryphon
+
+   Realizing the need to keep their homes se-                                       The son of a Randis businessman, Rudy purchased
+cure, the Citizen's Council of Randis IV ordered                                 his Green Knight as scrap through his father's business
+the creation of the Randis Militia, a Regiment-                                  contacts. Despite retiring to run the family business
+sized combined-arms force. To provide a dedi-                                    after his father's death, Rudy has kept the `Mech that
+cated command unit for the expanding force, fi-                                  saved his life on Basra in the family, using it to train his
+nancial backers authorized Hope Industrial                                       daughter, Britney.
+Works to design and build a Primitive command
+`Mech based on the Star League's Black Knight.                                   Type: Green Knight
+                                                                                 Tech Base: Inner Sphere (Primitive)
+Capabilities                                                                     Tonnage: 75
+   Designed to provide the Militia with command facilities to con-
+                                                                      Equipment                               Tons
+trol up to a Regiment in size, the centerpiece of the Knight is the
+Collapsible Command Module first seen on the Cyclops Battle-          Internal Structure (Primitive):         7.5
+Mech. Requiring a team of communication specialists to operate,
+the CCM can detach and begin operating in fifteen minutes.            Engine:             180 Primitive       14.5
+
+   Intended to remain in the area to protect the CCM, the design      Walking MP:          2
+sacrifices speed for durability, carrying its design limit in armor
+protection. A ER-Large Laser in the left arm and a pair of L-PPCs in  Running MP:          3
+the Right Arm constitute the majority of the Knight's firepower,
+but designers also included a second pair of Medium Lasers in the     Jumping MP:          0
+Center Torso to protect the rear arc of the `Mech. When in
+transit, the CCM is stored in the left torso.                         Heat Sinks:         13                  3.0
+
+Battle History                                                        Gyro:                                   2.0
+   Because both Militia and the Brotherhood jointly garrison
+                                                                      Cockpit: Primitive                      5.0
+Randis IV, most of the Militia's field training and experience have
+come from Pirate hunting and aid missions, providing reinforce-       Armor Factor:       230 AP Primitive 21.5
+ments for the Brotherhood. Overlooked due to its low production
+rate and limited use the design's first encounter with Pirates oc-                        Internals Armor
+curred in 3134, as Brotherhood forces pursued a Lance-sized Pi-
+rate group on Basra. Militia `Mechs assigned to security duty for     Head                     3           9
+the Brotherhood's base camp were attacked by the remainder of
+the Pirate force, led by an ECM-equipped Thunderbolt-7SE, mak-        Center Torso            23         35
+ing communications with the camp impossible. As the Pirates
+                                                                      Center Torso (Rear)                10
+
+                                                                      R/L Torso               16         24
+
+                                                                      R/L Torso (Rear)                     8
+
+                                                                      R/L Arm                 12         24
+
+                                                                      R/L Leg                 16         32
+
+                                                                      W & E               Loc          Crits  Tons
+
+                                                                      ER-Large Laser      LA           2      5.0
+
+                                                                      L-PPC               RA           1      3.0
+
+                                                                      L-PPC               RA           1      3.0
+
+                                                                      Medium Laser(R) CT               1      1.0
+
+                                                                      Medium Laser(R) CT               1      1.0
+
+                                                                      Collapsible Command LT           12     16.0
+
+                                                                      Module
+
+                                                                      *Seen here is the RGK-A(P)
+
+
+MOR-S Mortis                                                          family, with a place reserved for his son at the Collegium Bello-
+                                                                      rium.
+Produced By: Marian Hegemony
+Introduced: 3101                                                      Variants
+Mass: 90 Tons                                                            Known as the Mortis-X, Winterborn is the test-bed for cutting-
+Tech Base: Inner Sphere (Modern)
+                                                                      edge technology at the Collegium Bellorium. Its configuration
+Cruising Speed: 36.6 kph                                              changes frequently, and is piloted by the Collegium's Aquilifer
+Maximum Speed: 57.5 kph                                               during training exercises.
+Jump Jets: None
+                                                                         Factory-built Mortis -E's adopt a 270 XL engine, drop a half-ton
+Weapons and Equipment:                                                of armor, and five Heat Sinks. MASC allows the Mortis to move
+ 4 Large Lasers                                                       quickly between sniper positions, where it can use the pair of
+ 2 MML-7 (34/28)                                                      arm-mounted Gauss Rifles and four tons of ammunition to best
+ 6 Medium Lasers                                                      effect.
+ Guardian ECM
+                                                                         Backing up the Rifles is a Heavy PPC in the Left Torso, with
+Origin                                                                paired ER-Medium Lasers in the Center Torso to defend against
+   Proposed by a conglomeration of Hegemony arms producers,           Battlearmor.
+
+the 90-ton Mortis was to become the largest and most ambitious        Notable Warriors
+`Mech produced to date by the Hegemony. Straining both the            Lt. James Archer and Beatdown
+coffers and production facilities of the Hegemony, the design of-
+fered firepower from commonly available (and easily produced)            Presented as a gift to the soldiers of Able's Aces as a gesture of
+laser weapons with a pair of versatile MML-7s for support. Ap-        respect between the MHAF and the Aces, Lt. Archer and
+proved by Caesar Cassius in 3092, the design was sealed but creat-    Beatdown become the bodyguard of Lt. William Able of 1st Battal-
+ing production facilities for Battlemechs and fusion engines de-      ion. With no other purpose than defending the son of his CO and
+layed the project until 3099, when Hegemony manufacturers ad-         ensuring his survival to inherit command of the Aces, James has
+mitted they were unable to provide the materials needed for pro-      become adept at using the Mortis' Large lasers to shoot out a lo-
+duction.                                                              cation at range, then switch to his battery of Medium lasers and
+                                                                      MMLs to batter opposing `Mechs to ruin.
+   Able to purchase the Light Fusion engines, and Guardian ECM
+suites from suppliers in the Inner Sphere, the Mortis began walk-     Type: Mortis
+ing off the Hadrian Mechanized Industries and Alphard Trading         Tech Base: Inner Sphere (Modern)
+Corporation lines on Pompey in 3101.                                  Tonnage: 90
+
+Capabilities                                                          Equipment                             Tons
+   Designed to be easily maintained and manufactured, the Mor-
+                                                                      Internal Structure:                   9.0
+tis is designed around a 270 Light fusion engine with Large Lasers
+in each of the arms and side torsos. Realizing the danger of allow-   Engine:              270 L            11.0
+ing an opponent to close within 300 meters, the Mortis carries a
+trio of defensive Medium lasers in each arm, providing them the       Walking MP:          3
+largest possible fields of fire.
+                                                                      Running MP:          5
+   Provided with CASE, the MMLs are buried deep in the side tor-
+sos, putting the Mortis at risk of an ammunition explosion which      Jumping MP:          0
+could gut the `Mech but providing them a maximum of armor pro-
+tection. As a final touch, the Guardian ECM system is placed in       Heat Sinks:          15 (30)          5.0
+the Center Torso.
+                                                                      Gyro:                                 3.0
+Battle History
+   Only a few examples of the Mortis exist outside the MHAF; one      Cockpit:                              3.0
+
+such unit was awarded posthumously to the heir of Principes Tuan      Armor Factor:        279 AP           17.5
+Ye, son of an immigrant from the Niops Association. Killed by
+mercenaries employed by the Lothario League on a punitive raid                             Internals Armor
+on Illyria, Ye had ordered his maniple to disperse rather than be
+destroyed, but after the razing of several small town and villages    Head                      3       9
+ordered his unit to converge on the mercenary DropShip and crip-
+ple it.                                                               Center Torso         29           48
+
+   Closest to the scene, Ye began harassing the retreating merce-     Center Torso (Rear)               10
+naries, using his Mortis' Guardian ECM suite to lure their scouts
+into close range before opening fire. Making three kills before the   R/L Torso            19           30
+mercenaries turned to eliminate the threat in their rear, he dam-
+aged several more while his troops crippled the enemy DropShip.       R/L Torso (Rear)                  8
+Fighting until the ruined Mortis was unable to stand and without a
+single remaining weapon, Ye was found executed in his cockpit.        R/L Arm              15           30
+
+   Wishing to show his respect and gratitude for Ye's sacrifice, the  R/L Leg              19           38
+Caesar ordered Ye's `Mech to be repaired and awarded to the
+                                                                      W & E                Loc      Crits   Tons
+
+                                                                      Large Laser          LA           2   5.0
+
+                                                                      3 x Medium Lasers LA              3   3.0
+
+                                                                      Large Laser          LT           2   5.0
+
+                                                                      Large Laser          RT           2   5.0
+
+                                                                      Large Laser          RA           2   5.0
+
+                                                                      3 x Medium Lasers RA              3   3.0
+
+                                                                      MML-7                LT           6   4.5
+
+                                                                      MML-7                RT           6   4.5
+
+                                                                      2 x Ammo (17/14) LT               2   2.0
+
+                                                                      2 x Ammo (17/14) RT               2   2.0
+
+                                                                      CASE                 L/RT         2   1.0
+
+                                                                      Guardian ECM         CT           2   1.5
+
+                                                                      *No Hand actuators
+
+
+PV-4(P) Privateer                                                       The Privateer has greatly expanded on the dangers of piracy in
+                                                                     the Periphery, as popular trade routes are picketed by small
+Produced By: Unknown                                                 groups of Privateers in jury-rigged stations or carriers. A high-
+Introduced: 3125                                                     value target due to its L-F battery, smugglers aboard the Mercury
+Mass: 35 Tons                                                        Vapor found themselves attacked by Privateers when a deal to
+Tech Base: Inner Sphere (Primitive)                                  transport a raiding party into the Marion Hegemony went sour in
+                                                                     3128. Jumping to an adjacent system, the Vapor found itself the
+Safe Thrust: 9 (4.5 G)                                               target of a squadron of Privateers within days of their arrival.
+Maximum Thrust: 14 (7.0 G)                                           Jumping again, the Vapor encountered another squadron, actively
+                                                                     searching for new arrivals, but too far away to establish radar con-
+Weapons and Equipment:                                               tact.
+ 2 Medium Pulse Lasers
+                                                                        Fast charging the K-F drive, Captain Krespin followed a circui-
+Origin                                                               tous course emerging at random distances from the standard zen-
+   First identified by AeroSpace fighters of the Magistracy Navy,    ith or nadir Jump Points. The crew of the Vapor managed to con-
+                                                                     tinue their mercenary careers for over a decade, but burned out
+the unknown AeroSpace fighter code-named "Privateer" seems to        the rare L-F battery that allowed them to demand high rates for
+be an effort by an unknown group or manufacturer to create a         rapid transit. Captured by the Magistracy Navy in 3139, the rec-
+small, fast, and reliable fighter
+to chase down civilian targets.                                                                                 ords of the incident proved an
+                                                                                                                organized attempt to capture
+Capabilities                                                                                                    JumpShips had been in opera-
+   With an emphasis on                                                                                          tion for over a decade, with
+                                                                                                                captured vessels disappearing
+speed, the Privateer sacrifices                                                                                 without a trace.
+armor and weapons to move
+as quickly as possible, a trait it                                                                  Variants
+shares with the Brigand. Pa-                                                                           No variants of the Privateer
+per-thin armor hides a large,
+five-ton fuel tank to chase                                                                         have been identified.
+down unfortunate Merchant
+Jump- and DropShips, and a                                                                          Notable Pilots and Fighters
+pair of Medium Pulse lasers to                                                                      Lt. John Smith and Firefly
+force them to surrender.
+                                                                                                       Planner behind the Priva-
+   Within a planet's atmos-                                                                         teer attack over Early Dawn,
+phere, the Privateer makes an                                                                       "Lt. Smith" was later identi-
+acceptable bomb truck, but                                                                          fied as Piotr Anasanko, for-
+there have been no recorded                                                                         merly a student of the Tikonov
+instances of successful straf-                                                                      Martial Academy.
+ing attacks on anything other
+than civilian buildings and ve-                                                                     Type: Privateer
+hicles.                                                                                             Tech Base: Inner Sphere
+                                                                                                    (Primitive)
+   While the fighter seems to                                                                       Tonnage: 35
+be in mass-production, the
+supply of trained pilots seems to have become the primary stum-      Equipment                                  Mass
+bling block, with the number of sightings dropping quickly as the                                               18.0
+green pilots quickly die off, either in action or fatal accidents.   Engine:                     295 Primitive
+                                                                                                                  5.0
+Battle History                                                       Safe Thrust:                9                5.0
+   The Privateer has been noted to have one kind of luck - bad.                                                   3.0
+                                                                     Maximum Thrust:             14
+Although dozens of poorly-trained pilots have been shoved be-
+hind its controls and been lost in normal operations, the highest    Structural Integrity:       9
+number of survivors have come from engagements with defend-
+ing AeroSpace forces.                                                Heat Sinks:                 10
+
+   The Magistracy Navy's first experience with the Privateer was     Fuel:                       400
+in rescue operations as pilots of an entire squadron surrendered
+rather than try dogfighting with the Navy's heavier Lightning and    Cockpit: Primitive
+Thunderbird AeroSpace Fighters over Early Dawn. Left to cover
+the retreat of the pirate DropShips, the Privateers surrendered      Armor Factor:          32 AP Primitive
+within seconds of making contact with the attackers. Leaving a
+pair of fighters to guard their captives, the remainder of the Navy                 Armor Value
+fighters continued on a heading to intercept their carriers.
+                                                                     Nose                   9
+   At close range, the Privateers turned to engage and cripple the
+single Air Lance before boosting in pursuit of the rest of their     Wings                  9/9
+force, only to surrender to the pursuing DropShips as the green pi-
+lots began to run low on fuel.                                       Aft                    5
+
+                                                                     Weapons & Ammo Location Mass Heat SRV MRV LRV ERV
+                                                                     Medium Pulse Laser Nose 2 4 6
+                                                                     Medium Pulse Laser Nose 2 4 6
+
+
+NKE-01(P) Nike                                                        pilots in Clan AeroSpace fighters, who destroyed the TDF's Nadir
+                                                                      blockade forces in retaliation.
+Produced By: Marion Hegemony
+Introduced: 3096                                                      Variants
+Mass: 50 Tons                                                            The original NKE-01(P) continues to serve in the Periphery, par-
+Tech Base: Inner Sphere (Primitive)
+                                                                      ticularly on worlds considering membership in the Hegemony and
+Safe Thrust: 6 (3.0 G)                                                the Cohors Morituri, the Hegemony's second-line militia forces.
+Maximum Thrust: 9 (4.5 G)
+                                                                         The modern NKE-01 serves in front-line forces using technology
+Weapons and Equipment:                                                such as a 300 XL fusion engine, Double Heatsinks, and Reflective
+ 1 LB 10-X AC (20)                                                    armor to allow the Nike to carry an identical weapons load (con-
+ 2 L-PPC                                                              verting the standard Medium lasers to ER-versions) at a maximum
+ 2 Medium Laser                                                       thrust of 6.0 Gs.
+
+Origin                                                                   Still in the design phase, the Caesar and MHAF hope to design
+   Designed by Word of Blake engineers during their alliance with     the NKE-O, incorporating Omnitech with Clan Sea Fox's assistance.
+
+Caesar Sean O'Reilly, the Nike was to become the Hegemony's           Notable Pilots and Fighters
+first domestically produced AeroSpace Fighter. The success of his     Legatus Thaddeus "Thud" Friesen, Ret.
+son's coup and the expulsion of his allies left the plans for the
+Nike shelved as the Hegemony lacked the facilities and technical         A career Nike pilot, "Thud" flew the updated -01 variant for
+expertise needed for production.                                      most of his career, becoming famous among his fellow pilots for
+                                                                      preferring to negate or `mission kill' opposing AeroSpace forces to
+   After Cassius O'Reilly assumed power during the uncertainty of     reduce casualties among the green pilots under his command.
+the Jihad, the spread of so-called "Retrotech" inspired the new       Now an instructor at the Alphard Air Academy, Thaddeus reminds
+Caesar to curtail civilian manufacturing to produce a Primitive ver-  his students the most valuable component of their fighter is the
+sion of the design to equip the Legions.                              life of the pilot behind the controls.
+
+Capabilities                                                          Principes Leo Stella and the Stella Magistar
+   Uncertain of their own needs and abili-                                                          Chief pilot and organizer of the Stella
+
+ties, Hegemony engineers sought to design                                                        Magistar, a training program to create ace
+a general-purpose Fighter that sacrificed                                                        pilots, Leo has assembled AeroSpace fight-
+weapons for the equivalent speed and pro-                                                        ers and instructor pilots from across the In-
+tection of modern units. Depending on the                                                        ner Sphere and Clans. Pilots chosen to par-
+common GoreTex 240 fusion engine to pro-                                                         ticipate in the program take a leave of ab-
+duce a maximum of 4.5 Gs of thrust, the                                                          sence from the MHAF and train until they
+Nike carries the maximum practical amount                                                        manage to `kill' five of their instructors in
+of armor to protect the Hegemony's pilots.                                                       mock combat and earn the title of Ace.
+
+   Restricted to the use of antiquated single                                                       For his devotion to the Hegemony, Cas-
+Heatsinks, the Nike supports a nose-                                                             sius has declared Leo the chief test pilot of
+mounted Defiance Disintegrator with two tons of ammunition and                                   the NKE-O program.
+a pair of wing-mounted L-PPCs and Medium Lasers as backups.
+                                                                                                 Type: Nike
+Battle History                                                        Tech Base: Inner Sphere (Primitive)
+   The Nike's first appearance in combat came in 3097, intercept-     Tonnage: 50
+
+ing a pirate Union DropShip escorted by a pair of Heavy Aero-         Equipment                                    Mass
+Space Fighters over the Hegemony world of Illyria. As a Maniple                                                    11.5
+of Nikes (ten Fighters) engaged the defenders in orbit, a second      Engine:                       240 Primitive
+Maniple scrambled from their bases to engage the DropShip.                                                          5.0
+                                                                      Safe Thrust:                  6               5.0
+   Returning to defend their DropShip, the pirates escorted the                                                     7.5
+crippled Union back into orbit where the surviving Nikes joined       Maximum Thrust:               9
+their fellows to harass the enemy fighters. Denied the oppor-
+tunity to land and refuel, they were forced to eject and were cap-    Structural Integrity:         6
+tured while the Union made its escape.
+                                                                      Heat Sinks:                   10
+   Nikes are most commonly deployed in Maniples of ten Fighters
+in defensive roles across the Hegemony and lesser Periphery           Fuel:                         400
+states as part of an effort to foster military cooperation and good
+trade relations. In 3109, this lead to the loan of two Maniples       Cockpit: Primitive
+(twenty Fighters) to the Calderon Protectorate, where Hegemony
+pilots escorted neutral shipping with cargos of food and medical      Armor Factor:          80 AP Primitive
+supplies, through the Concordat's naval blockade.
+                                                                                     Armor Value
+   A tense situation quickly became violent when TDF personnel
+opened fire on a suspected smuggler, destroying the pair of es-       Nose                   26
+corting fighters in self-defence. Wishing to make a statement to
+the Protector and the rest of the Periphery, Caesar Cassius ar-       Wings                  22/22
+ranged for the next relief convoy to be escorted by elite Sea Fox
+                                                                      Aft                    10
+
+                                                                      Weapons & Ammo         Location Mass Heat SRV MRV LRV ERV
+                                                                      LB 10-X                  Nose 11 2 10 10
+                                                                      L-PPC                      LW 3 5 5 5
+                                                                      L-PPC                      LW 3 5 5 5
+                                                                      Medium Laser             Nose 1 3 5
+                                                                      Medium Laser             Nose 1 3 5
+                                                                      Ammo (LB) 20               Aft 2
+
+
+WK-1 Winged Knight                                                     hang their hopes on, the Veteran Pilots of the 11th Pesht Aero-
+                                                                       space with their Koroshiya AeroSpace Fighters quickly eliminated
+Produced By: Warrior Arms (Randis IV)                                  both the Pirate Leopard-CV and the rest of the pirate Fighters.
+Introduced: 3122
+Mass: 85 Tons                                                          Variants
+Tech Base: Inner Sphere (Modern)                                          Kept secret for nearly a decade, the WK-2 was a created to of-
+
+Safe Thrust: 6 (3.0G)                                                  fer the Brotherhood a means of quickly deploying squads of Tem-
+Maximum Thrust: 9 (4.5G)                                               plar Battlearmor. Sacrificing one of the RAC/5s, a half-ton of ar-
+                                                                       mor, and the Small laser, the Knight carries two Battlearmor
+Weapons and Equipment:                                                 squads in comfortable Infantry Bays in the body of the Fighter for
+ 2 RAC/5 (120)                                                         deployment either in zero-G or atmosphere. The -2 carries a pair
+ 2 Light PPC                                                           of ER-Medium lasers aft to defend itself from behind.
+ 6 ER Medium Laser
+ 1 Small Laser                                                            Looking to expand their Touman from sources outside the Im-
+                                                                       perio, Merchants from the Abjured Goliath Scorpions made in-
+Origin                                                                 quiries to purchase the design in 3133 resulting in the proposed
+   A successful Battlemech manufacturer, Warrior Arms of Randis        WK-C. Reducing fuel by five tons and armor by a half-ton, the
+                                                                       new fighter would carry three Clan-made ER-PPCs and seven ER-
+IV had previously produced a conventional fighter before setting       Medium lasers linked to an advanced targeting computer with an
+their sights on a domestically produced AeroSpace Fighter to sup-      additional fourteen Double Heatsinks but was cancelled after the
+ply the Brotherhood.                                                   Clan was unable to increase production of the Fighter's primary
+                                                                       armament.
+Capabilities
+   The WK-1 has only average thrust, but carries an abnormally         Notable Pilots and Fighters
+                                                                       Star Captain Jax of Clan Goliath Scorpion
+large ten ton fuel tank, reflecting the need to remain on station
+long after other Fighters have retired. Using fifteen tons of im-         Chief test pilot of the Winged Knight's Clan Acceptance Trials,
+ported Reflective armor and ballistic weapons to counter the           Jax was impressed with the Fighter's basic design and capabilities
+growing number of Fighters taking advantage of the specialty ar-       but never flew the prototype WK-C before the project's cancella-
+mor, twin RAC/5s fed by six tons of ammunition provide the bulk        tion. To date he remains the sole Clan AeroSpace Pilot Phenotype
+of the Knight's arsenal, allowing low probability fire to keep an op-  to fly the design.
+ponent on his toes.
+                                                                       Type: Winged Knight
+   The remaining armament is unflinchingly energy based, ori-          Tech Base: Inner Sphere (Modern)
+ented around paired Light PPCs in the nose and a trio of ER-Me-        Tonnage: 85
+dium lasers in each wing. Designed for strafing attacks to support
+the remainder of the Brotherhood, the WK-1 also mounts a Small         Equipment                                     Mass
+laser aft to discourage pursuit.                                                                                     13.5
+                                                                       Engine:                       340 XL
+Battle History                                                                                                         5.0
+      The knight had its first engagement during an aid mission to     Safe Thrust:                  6               10.0
+                                                                                                                       3.0
+the Rim Collection in 3123, as Fighters assigned to the Knight's 1st   Maximum Thrust:               9               15.0
+Battalion took advantage of their advanced armor to ignore the
+pirate fighters attempting to protect their Leopard DropShip over      Structural Integrity:         8
+Diik in the Calderon Protectorate. Destroying the Aerodyne Drop-
+Ship's transit drive, the Knight's enlarged fuel tanks allowed them    Heat Sinks:                   15 (30)
+to remain on station as the pirate Fighters were forced to land as
+their fuel grew short, the Brotherhood's Union DropShip managed        Fuel:                         800
+to rendezvous and transfer the crew of the crippled vessel to face
+charges of piracy in the Protectorate before the Knights ensured       Cockpit:
+the Leopard's destruction and returned to their DropShip.
+                                                                       Armor Factor:          240 Reflective
+   The Brotherhood's predilection for pirate hunting and aid mis-
+sions put the Fighter to good use, but a small number of the de-                      Armor Value
+sign have been captured over the years as pirate bands have man-
+aged to overcome the missions they supported. Four of these ef-        Nose                   80
+fective AeroSpace Fighters spearheaded a Pirate raid on Blanken-
+burg Technologies of Soul in the Draconis Combine in June of           Wings                  60/60
+3135, where what was originally a quick smash and grab turned
+into something more when the pirates discovered the weapons            Aft                    40
+and equipment originally expected to be in transit to a JumpShip
+at the Nadir jump point remained at the spaceport - along with         Weapons & Ammo         Location Mass Heat SRV MRV LRV ERV
+several others, stranded by bad weather.                               RAC/5
+Receiving confirmation the DropShip was on the way, the pirates        RAC/5                  Nose 10 6 20 20
+sprang from ambush only to find three DropShips travelling in          L-PPC
+company, with six fighters available. Despite the special armor to     L-PPC                  Nose 10 6 20 20
+                                                                       3 ER-Medium Lasers
+                                                                       3 ER-Medium Lasers     Nose 3 5 5 5
+                                                                       Small Laser (R)
+                                                                       Ammo (RAC) 120         Nose 3 5 5 5
+
+                                                                                              RW         3 15 15 15
+
+                                                                                              LW         3 15 15 15
+
+                                                                                              Body .5 1 3
+
+                                                                                              Body 6
+
+
+ARG-O Argus Observation Small Craft                                 several suspicious equipment failures and contaminated stores
+                                                                    until a series of poorly worded requests by officials for updates re-
+Produced By: Taurian Concordat                                      vealed the nature of the situation.
+Introduced: 3077
+Mass: 150 Tons                                                         Infuriated, the crew began sending falsified reports claiming an
+Tech Base: Inner Sphere (Modern)                                    attack was underway, sending military units to high alert and
+                                                                    causing panic as unconfirmed reports were leaked to the media.
+Safe Thrust: 4 (2G)                                                 Eventually locating the Raindancer on a ballistic orbit approaching
+Maximum Thrust: 6 (3G)                                              New Vandenburg, authorities passed off the event as an unan-
+                                                                    nounced readiness drill.
+Weapons and Equipment:
+ None                                                                  Besides the Captain and crew of the Raindancer, nearly a dozen
+                                                                    others (some of them volunteers with no connection to the pro-
+Origin                                                              gram) were publicly disciplined and removed from the TDF and
+   Brought face-to-face with the horrifying potential of DropShips  public service to protect the program.
+
+as weapons of mass destruction, the TDF began to address the        ARG-O Argus Observation Small Craft
+possibility of future attacks in 3077 as the Alliance began over-
+whelming the Blake Protectorate's defenders. Investigators and      Type: Military Spheroid  Dimensions
+scientists consulted on the matter eventually agreed that the keys
+to preventing future attacks were early detection and the ability   Tech Base: Inner Sphere  Length: 19 m
+to focus sufficient force to destroy or divert the attackers. How-
+ever, after the formation of the Calderon Protectorate, the solu-   Mass: 150 Tons           Width: 30.5 m
+tion needed to be something the Concordat could afford.
+                                                                    Structural Integrity: 6
+   With the need for secrecy to prevent attackers from taking ad-
+ditional precautions to conceal themselves, Protector Boris Tharn   Safe Thrust: 4
+ordered Taurus Territorial Industries to
+create a basic Small Craft design capable                           Maximum Thrust: 6
+of serving as long-term observation plat-
+forms to monitor Taurian systems.                                   Fuel: 10 Tons            Tons/Burn-day: 1.84
+                                                                    Heat Sinks: 8
+Capabilities                                                        Armor Value: 22
+   The Argus met several benchmarks set
+                                                                                             Cargo: 21.5 Tons
+by the TDF, primarily the ability to sus-                                                    Crew: 3
+tain a crew of eleven for three months                                                       Passengers: 8
+with sophisticated sensor and observa-
+tion equipment, but in order to do so is                                                     Notes:
+designed to spend most of their deploy-                                                       Carries 4 Tons of Communications and
+ment on a ballistic path.                                                                    Monitoring Equipment.
+
+   While deployed, a single crew mem-
+ber remains on stand-by at the controls
+while shifts of four specialists monitor or-
+bital traffic and new arrivals for suspi-
+cious flight profiles. The crew and pas-
+sengers enjoy austere but comfortable
+quarters before rotating to secured
+ground facilities to regain muscle tone
+lost despite the use of resistance ma-
+chines and a fitness regime designed to
+prevent medical concerns among the crews.
+
+Battle History
+   Since its inception, the TDF avoided revealing the existence of
+
+the Argus-Class Small Craft, even to the extent of allowing pirate
+attacks on Concordat possessions to go unchallenged. During
+such times, these craft use carefully hidden orbital caches to ex-
+tend mission duration until relieved.
+
+Variants
+   Because of the specific needs and secrecy of the program,
+
+there have been no variants produced.
+
+Notable Small Craft and Crews
+ Captain Norman Buck and the Raindancer
+
+   Captain Buck and the crew of the Raindancer were the victims
+of an overzealous Taurian military early in the program, suffering
+
+
+BGH-01 Bridgehead                                                                                              The Bridgehead-M removes the
+                                                                                                            vehicle bay and amenities and uses
+Produced By: Hanseatic League                                                                               commonly available four tons of
+Introduced: 3098                                                                                            Stealth armor to assist in covert in-
+Mass: 200 Tons                                                                                              sertions of Battlearmor or Infantry
+Tech Base: Inner Sphere (Modern)                                                                            units of various sizes. Supplied with
+                                                                                                            communications gear, medical facili-
+Safe Thrust: 4 (2G)                                                                                         ties, a single Arrow IV launcher, and
+Maximum Thrust: 6 (3G)                                                                                      twenty-five tons of supplies, the -M
+                                                                                                            carries 8 Battlearmor troopers and
+Weapons and Equipment:                                                                                      four foot Infantry Platoons in six
+ None                                                                                                       bays.
+
+Origin                                                                                                         Besides the military aspects, the
+   Despite having sufficient military                                                                       -M is also popular with relief agen-
+                                                                                                            cies within the Republic, using it for
+assets to defend the League's mer-                                                                          disaster relief in smaller areas. Able
+chant traffic, in 3055 the Hansa                                                                            to coordinate rescue efforts, pro-
+were defeated in a skirmish that                                                                            vide emergency medical care, and
+cost them several Jump- and Drop-                                                                           house aid workers in enlarged Infan-
+Ships of the CPF (Convoy Protection                                                                         try bays, the military Battlearmor is
+Force), convincing them to concen-                                                                          replaced with construction- or dem-
+trate on new markets further away from the route to the Clan            olition-oriented designs.
+Homeworlds and Chainelane Isles.                                           Slightly less common, the -LC(V) removes the first class Mer-
+                                                                        chant quarters for a small, ten ton cargo bay and a second Light
+    As part of the process, the League designed and began limited       Vehicle Bay.
+production of the Bridgehead, a Small Craft capable of carrying a
+single vehicle and small Infantry detachment to escort merchants        Notable Small Craft and Crews
+attempting to open the smaller but more numerous niche mar-             Standard Infantry and Muster
+kets of the more prosperous Periphery states in 3098.
+                                                                           Established in 3100, Standard Infantry offered professional se-
+Capabilities                                                            curity forces for planetary governments or corporate interests
+   Designed to ensure the safety of its merchants, the Bridgehead       across the Republic. Famous for offering its clients an "army in a
+                                                                        box", SI grew to nearly 3 Regiments with a fleet of small craft until
+is severely limited in many ways due to the trade-offs involved.        3110, when the company was accused of accepting a contract to
+Incapable of defending itself, it relies on the threat of retaliation   garrison Liao-occupied planets in the Republic.
+by the RDF or mercenaries to deter attackers. Intended for lim-
+ited deployment, the limited fuel supply is rarely a concern but re-    The Republic Aid Society and Lonesome Dove
+stricts it from extended operations.                                       Modified from the standard Bridgehead-M for aid missions
+
+   Able to land at isolated or unprepared sites, the Bridgehead of-     within the Republic, the crew of the Dove starred in a long-run-
+fers its passengers a secure base of operations with a choice of ve-    ning reality show eventually cancelled after accusations of favorit-
+hicles (normally a ground or VTOL transport) and small quantities       ism and extorting sexual favors for aid surfaced in 3122.
+of trade goods to interest buyers.
+                                                                        BGH-01 Bridgehead
+Battle History
+   The earnest attempts to open new markets and the lack of             Type: Civilian Spheroid  Dimensions
+
+available force has led to only a few standoffs with angry crowds       Tech Base: Inner Sphere (Modern)
+since its deployment. Most often, a member of the small crew vi-
+olates some local law or custom, and after negotiating and levying      Length: 28 meters
+a suitable fine or punishment the crewman is normally abandoned
+on the planet to fend for himself. Not surprisingly, such incidents     Mass: 200 Tons                    Width: 22.5 meters
+are suitable rare.
+                                                                        Structural Integrity: 6
+   Occupying the Gantz Forestry Preserve on Liao in Prefecture VI,
+guerillas in the service of House Liao began attacking legitimate       Safe Thrust: 4
+logging companies in the area to deter civilians from visiting the
+area. After company security proved inadequate, Standard Infan-         Maximum Thrust: 6
+try was called in on retainer to provide a military solution. Land-
+ing Bridgeheads in a remote area, SI began combing the area with        Fuel: 9 Tons             Tons/Burn-day: 1.84
+Infantry units able to call on artillery and air support. Quickly lo-   Heat Sinks: 9 (18)
+cating the guerrillas, airstrikes and artillery quickly eliminated the  Armor Value: 24
+threat.
+                                                                        Cargo: 50 Tons (1 Door)
+Variants                                                                Cargo: 1.0 ton (Secure storage, arms locker)
+   The Bridgehead-E is an executive transport, reducing cargo ca-       Light Vehicle Bay: 50 tons (1 Door)
+                                                                        Crew: 3
+pacity to ten tons but providing ten First-Class suites and commu-      Passengers: 29
+nal accommodations for a pair of additional passengers per VIP
+and eight additional domestic staff to assist the crew make the         Notes:
+VIPs comfortable.                                                        The standard Bridgehead maintains a single First-Class cabin for
+                                                                        merchants, crew quarters for the crew, and an Infantry Bay for
+                                                                        the security team and aides.

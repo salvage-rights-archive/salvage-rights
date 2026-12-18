@@ -1,0 +1,160 @@
+SOURCE: https://drive.google.com/file/d/1FIDQgooMsjBiIiMQsufyWxVWnTBQZrit/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/battletechfanon/battletechfanon_trapdoor_tr_9m_20261218.mtf
+TITLE: Trapdoor TR-9M.mtf - fan TRO (BattleTech Fanon Wiki)
+
+Version:1.0
+Trapdoor
+TR-9M
+
+Config:Quad
+techbase:Inner Sphere
+era:3072
+rules level:4
+
+mass:65
+engine:325 XL Engine(IS)
+structure:IS Standard
+myomer:Standard
+
+heat sinks:12 Double
+walk mp:5
+jump mp:0
+
+armor:Ferro-Fibrous(Inner Sphere)
+FLL armor:30
+FRL armor:30
+LT armor:23
+RT armor:23
+CT armor:32
+HD armor:9
+RLL armor:30
+RRL armor:30
+RTL armor:7
+RTR armor:7
+RTC armor:10
+
+Weapons:8
+Plasma Rifle, Left Torso
+Small Pulse Laser, Left Torso
+Snub-Nose PPC, Right Torso
+ER Large Laser, Right Torso
+Small Pulse Laser, Right Torso
+ER Small Laser, Center Torso
+ER Small Laser, Center Torso
+Small Pulse Laser, Head
+
+Front Left Leg:
+Hip
+Upper Leg Actuator
+Lower Leg Actuator
+Foot Actuator
+IS Ferro-Fibrous
+IS Ferro-Fibrous
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Front Right Leg:
+Hip
+Upper Leg Actuator
+Lower Leg Actuator
+Foot Actuator
+IS Ferro-Fibrous
+IS Ferro-Fibrous
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Left Torso:
+Fusion Engine
+Fusion Engine
+Fusion Engine
+ISPlasmaRifle
+ISPlasmaRifle
+ISSmallPulseLaser
+ISPlasmaRifleAmmo
+ISPlasmaRifleAmmo
+Supercharger
+IS Ferro-Fibrous
+IS Ferro-Fibrous
+IS Ferro-Fibrous
+
+Right Torso:
+Fusion Engine
+Fusion Engine
+Fusion Engine
+ISSNPPC
+ISSNPPC
+ISERLargeLaser
+ISERLargeLaser
+ISSmallPulseLaser
+IS Ferro-Fibrous
+IS Ferro-Fibrous
+IS Ferro-Fibrous
+-Empty-
+
+Center Torso:
+Fusion Engine
+Fusion Engine
+Fusion Engine
+Gyro
+Gyro
+Gyro
+Gyro
+Fusion Engine
+Fusion Engine
+Fusion Engine
+ISERSmallLaser (R)
+ISERSmallLaser (R)
+
+Head:
+Life Support
+Sensors
+Cockpit
+ISSmallPulseLaser
+Sensors
+Life Support
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Rear Left Leg:
+Hip
+Upper Leg Actuator
+Lower Leg Actuator
+Foot Actuator
+IS Ferro-Fibrous
+IS Ferro-Fibrous
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Rear Right Leg:
+Hip
+Upper Leg Actuator
+Lower Leg Actuator
+Foot Actuator
+IS Ferro-Fibrous
+IS Ferro-Fibrous
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+
+

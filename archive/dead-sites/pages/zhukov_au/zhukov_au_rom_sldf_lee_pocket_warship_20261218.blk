@@ -1,0 +1,295 @@
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Dropship
+</UnitType>
+
+<Name>
+Lee
+</Name>
+
+<Model>
+(Pocket Warship)
+</Model>
+
+<year>
+2763
+</year>
+
+<originalBuildYear>
+2763
+</originalBuildYear>
+
+<type>
+IS Level 2
+</type>
+
+<motion_type>
+Spheroid
+</motion_type>
+
+<transporters>
+asfbay:4.0:2:1
+smallcraftbay:2.0:1:2
+1stclassquarters:60.0:0
+crewquarters:182.0:0
+steeragequarters:125.0:0
+cargobay:2005.0:1:6
+</transporters>
+
+<SafeThrust>
+5
+</SafeThrust>
+
+<heatsinks>
+383
+</heatsinks>
+
+<sink_type>
+1
+</sink_type>
+
+<fuel>
+25500
+</fuel>
+
+<engine_type>
+1
+</engine_type>
+
+<armor_type>
+19
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+500
+450
+450
+413
+</armor>
+
+<Nose Equipment>
+(B) Capital Missile Launcher (AR10 Launcher)
+Capital Missile Launcher (AR10 Launcher)
+Capital Missile Launcher (AR10 Launcher)
+Ammo AR10 Barracuda:15
+Ammo AR10 Killer Whale:15
+(B) ISGaussRifle
+ISGaussRifle
+IS Gauss Ammo:80
+ISArtemisIV
+ISArtemisIV
+ISArtemisIV
+ISArtemisIV
+(B) LRM 20
+LRM 20
+LRM 20
+LRM 20
+IS Ammo LRM-20 Artemis-capable:120
+(B) ISERPPC
+ISERPPC
+ISERPPC
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Nose Equipment>
+
+<Left Side Equipment>
+(B) Capital Missile Launcher (AR10 Launcher)
+Capital Missile Launcher (AR10 Launcher)
+Ammo AR10 Barracuda:10
+Ammo AR10 Killer Whale:10
+(B) ISGaussRifle
+ISGaussRifle
+IS Gauss Ammo:80
+ISArtemisIV
+ISArtemisIV
+(B) LRM 20
+LRM 20
+IS Ammo LRM-20 Artemis-capable:60
+(B) ISERPPC
+ISERPPC
+ISERPPC
+(B) ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+(R) (B) ISGaussRifle
+(R) ISGaussRifle
+(R) IS Gauss Ammo:80
+(R) ISArtemisIV
+(R) ISArtemisIV
+(R) ISArtemisIV
+(R) ISArtemisIV
+(R) (B) LRM 20
+(R) LRM 20
+(R) LRM 20
+(R) LRM 20
+(R) IS Ammo LRM-20 Artemis-capable:120
+(R) (B) ISERPPC
+(R) ISERPPC
+(R) ISERPPC
+(R) (B) ISLargePulseLaser
+(R) ISLargePulseLaser
+(R) ISLargePulseLaser
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+(R) (B) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAMS Ammo:252
+</Left Side Equipment>
+
+<Right Side Equipment>
+(B) Capital Missile Launcher (AR10 Launcher)
+Capital Missile Launcher (AR10 Launcher)
+Ammo AR10 Barracuda:10
+Ammo AR10 Killer Whale:10
+(B) ISGaussRifle
+ISGaussRifle
+IS Gauss Ammo:80
+ISArtemisIV
+ISArtemisIV
+(B) LRM 20
+LRM 20
+IS Ammo LRM-20 Artemis-capable:60
+(B) ISERPPC
+ISERPPC
+ISERPPC
+(B) ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+(R) (B) ISGaussRifle
+(R) ISGaussRifle
+(R) IS Gauss Ammo:80
+(R) ISArtemisIV
+(R) ISArtemisIV
+(R) ISArtemisIV
+(R) ISArtemisIV
+(R) (B) LRM 20
+(R) LRM 20
+(R) LRM 20
+(R) LRM 20
+(R) IS Ammo LRM-20 Artemis-capable:120
+(R) (B) ISERPPC
+(R) ISERPPC
+(R) ISERPPC
+(R) (B) ISLargePulseLaser
+(R) ISLargePulseLaser
+(R) ISLargePulseLaser
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+(R) (B) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAntiMissileSystem
+(R) ISAMS Ammo:252
+</Right Side Equipment>
+
+<Aft Equipment>
+(B) ISGaussRifle
+ISGaussRifle
+IS Gauss Ammo:80
+ISArtemisIV
+ISArtemisIV
+ISArtemisIV
+ISArtemisIV
+(B) LRM 20
+LRM 20
+LRM 20
+LRM 20
+IS Ammo LRM-20 Artemis-capable:120
+(B) ISERPPC
+ISERPPC
+ISERPPC
+(B) ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Aft Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<structural_integrity>
+30
+</structural_integrity>
+
+<tonnage>
+17000.0
+</tonnage>
+
+<designtype>
+1
+</designtype>
+
+<crew>
+44
+</crew>
+
+<officers>
+6
+</officers>
+
+<gunners>
+18
+</gunners>
+
+<passengers>
+0
+</passengers>
+
+<marines>
+25
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<otherpassenger>
+0
+</otherpassenger>
+
+<life_boat>
+5
+</life_boat>
+
+<escape_pod>
+5
+</escape_pod>
+

@@ -1,0 +1,88 @@
+SOURCE: https://drive.google.com/file/d/17GClA2_NyzZRRQ6e04u-BlvipS5zw4pn/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/battletechfanon/battletechfanon_m_88_spg_frischling_20261218.blk
+TITLE: M-88 SPG Frischling.blk - fan TRO (BattleTech Fanon Wiki)
+
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Tank
+</UnitType>
+
+<Name>
+M-88 SPG
+</Name>
+
+<Model>
+Frischling
+</Model>
+
+<year>
+3145
+</year>
+
+<originalBuildYear>
+3145
+</originalBuildYear>
+
+<type>
+IS Level 3
+</type>
+
+<motion_type>
+Tracked
+</motion_type>
+
+<transporters>
+</transporters>
+
+<cruiseMP>
+3
+</cruiseMP>
+
+<engine_type>
+6
+</engine_type>
+
+<armor>
+14
+12
+12
+10
+</armor>
+
+<Body Equipment>
+ISCASE
+IS Ammo LRM-15
+IS Ammo LRM-15
+IS Ammo LRM-15
+IS Ammo LRM-15
+</Body Equipment>
+
+<Front Equipment>
+LRM 15
+LRM 15
+</Front Equipment>
+
+<Right Equipment>
+</Right Equipment>
+
+<Left Equipment>
+</Left Equipment>
+
+<Rear Equipment>
+</Rear Equipment>
+
+<tonnage>
+30.0
+</tonnage>
+
+

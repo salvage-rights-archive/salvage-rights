@@ -1,0 +1,336 @@
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Warship
+</UnitType>
+
+<Name>
+Chidori Light Corvette
+</Name>
+
+<Model>
+(Block II)
+</Model>
+
+<year>
+2580
+</year>
+
+<originalBuildYear>
+2580
+</originalBuildYear>
+
+<type>
+IS Level 3
+</type>
+
+<motion_type>
+Aerodyne
+</motion_type>
+
+<transporters>
+smallcraftbay:4.0:2:2
+asfbay:8.0:4:1
+1stclassquarters:200.0:0
+crewquarters:826.0:0
+steeragequarters:500.0:0
+cargobay:9040.0:2:6
+</transporters>
+
+<SafeThrust>
+4
+</SafeThrust>
+
+<heatsinks>
+1651
+</heatsinks>
+
+<sink_type>
+0
+</sink_type>
+
+<fuel>
+15000
+</fuel>
+
+<engine_type>
+1
+</engine_type>
+
+<armor_type>
+13
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+40
+40
+40
+40
+40
+40
+</armor>
+
+<Nose Equipment>
+(B) Naval Laser 45
+Naval Laser 45
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:96
+(B) PPC
+PPC
+PPC
+PPC
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Nose Equipment>
+
+<Left Front Side Equipment>
+(B) Capital Missile Launcher (White Shark)
+Ammo White Shark:10
+(B) Naval Laser 45
+Naval Laser 45
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:96
+(B) PPC
+PPC
+PPC
+PPC
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Left Front Side Equipment>
+
+<Right Front Side Equipment>
+(B) Capital Missile Launcher (White Shark)
+Ammo White Shark:10
+(B) Naval Laser 45
+Naval Laser 45
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:96
+(B) PPC
+PPC
+PPC
+PPC
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Right Front Side Equipment>
+
+<Aft Equipment>
+(B) Naval Laser 45
+Naval Laser 45
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:96
+(B) PPC
+PPC
+PPC
+PPC
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Equipment>
+
+<Aft Left Side Equipment>
+(B) Naval Laser 45
+Naval Laser 45
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:96
+(B) PPC
+PPC
+PPC
+PPC
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Left Side Equipment>
+
+<Aft Right Side Equipment>
+(B) Naval Laser 45
+Naval Laser 45
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:96
+(B) PPC
+PPC
+PPC
+PPC
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Aft Right Side Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<Left Broadsides Equipment>
+(B) Capital Missile Launcher (White Shark)
+Capital Missile Launcher (White Shark)
+Ammo White Shark:20
+(B) Naval Laser 45
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:96
+(B) PPC
+PPC
+PPC
+PPC
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Left Broadsides Equipment>
+
+<Right Broadsides Equipment>
+(B) Capital Missile Launcher (White Shark)
+Capital Missile Launcher (White Shark)
+Ammo White Shark:20
+(B) Naval Laser 45
+(B) LRM 15
+LRM 15
+LRM 15
+IS Ammo LRM-15:96
+(B) PPC
+PPC
+PPC
+PPC
+(B) Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Small Laser
+Small Laser
+Small Laser
+Small Laser
+Small Laser
+</Right Broadsides Equipment>
+
+<structural_integrity>
+80
+</structural_integrity>
+
+<tonnage>
+150000.0
+</tonnage>
+
+<kf_core>
+1
+</kf_core>
+
+<sail>
+1
+</sail>
+
+<grav_decks>
+30
+30
+</grav_decks>
+
+<crew>
+154
+</crew>
+
+<officers>
+20
+</officers>
+
+<gunners>
+43
+</gunners>
+
+<passengers>
+0
+</passengers>
+
+<marines>
+100
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<life_boat>
+10
+</life_boat>
+
+<escape_pod>
+10
+</escape_pod>
+

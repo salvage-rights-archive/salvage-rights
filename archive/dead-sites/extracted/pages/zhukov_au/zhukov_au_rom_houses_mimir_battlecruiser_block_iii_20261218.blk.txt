@@ -1,0 +1,395 @@
+SOURCE: https://drive.google.com/file/d/129-5n5MhXbRdh44_zqp2wCgQCsLQB6Hp/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/zhukov_au/zhukov_au_rom_houses_mimir_battlecruiser_block_iii_20261218.blk
+TITLE: Mimir Battlecruiser (Block III).blk - The Zhukov AU
+
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Warship
+</UnitType>
+
+<Name>
+Mimir Battlecruiser
+</Name>
+
+<Model>
+(Block III)
+</Model>
+
+<year>
+2743
+</year>
+
+<originalBuildYear>
+2743
+</originalBuildYear>
+
+<type>
+IS Level 3
+</type>
+
+<motion_type>
+Aerodyne
+</motion_type>
+
+<transporters>
+asfbay:24.0:8:1
+smallcraftbay:8.0:4:2
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+crewquarters:2485.0:0
+1stclassquarters:520.0:0
+steeragequarters:750.0:0
+cargobay:49760.0:4:10
+</transporters>
+
+<SafeThrust>
+3
+</SafeThrust>
+
+<heatsinks>
+3751
+</heatsinks>
+
+<sink_type>
+1
+</sink_type>
+
+<fuel>
+12500
+</fuel>
+
+<engine_type>
+1
+</engine_type>
+
+<armor_type>
+11
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<internal_type>
+-1
+</internal_type>
+
+<armor>
+200
+197
+197
+197
+197
+197
+</armor>
+
+<Nose Equipment>
+(B) Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/25)
+Naval Autocannon (NAC/25)
+Ammo NAC/20:100
+Ammo NAC/25:200
+(B) Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/25)
+Naval Autocannon (NAC/25)
+Ammo NAC/20:100
+Ammo NAC/25:200
+(B) Naval PPC (Heavy)
+Naval PPC (Heavy)
+Naval PPC (Heavy)
+Naval PPC (Heavy)
+(B) ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+IS LB 10-X Cluster Ammo:120
+(B) LRM 20
+LRM 20
+IS Ammo LRM-20:60
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Nose Equipment>
+
+<Left Front Side Equipment>
+(B) Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/25)
+Naval Autocannon (NAC/25)
+Ammo NAC/20:100
+Ammo NAC/25:200
+(B) Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Ammo Killer Whale:30
+(B) Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+(B) ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+IS LB 10-X Cluster Ammo:120
+(B) LRM 20
+LRM 20
+IS Ammo LRM-20:60
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Left Front Side Equipment>
+
+<Right Front Side Equipment>
+(B) Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/25)
+Naval Autocannon (NAC/25)
+Ammo NAC/20:100
+Ammo NAC/25:200
+(B) Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Ammo Killer Whale:30
+(B) Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+(B) ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+IS LB 10-X Cluster Ammo:120
+(B) LRM 20
+LRM 20
+IS Ammo LRM-20:60
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Right Front Side Equipment>
+
+<Aft Equipment>
+(B) Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/25)
+Naval Autocannon (NAC/25)
+Ammo NAC/20:100
+Ammo NAC/25:200
+(B) Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/25)
+Naval Autocannon (NAC/25)
+Ammo NAC/20:100
+Ammo NAC/25:200
+(B) Naval PPC (Heavy)
+Naval PPC (Heavy)
+Naval PPC (Heavy)
+Naval PPC (Heavy)
+(B) ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+IS LB 10-X Cluster Ammo:120
+(B) LRM 20
+LRM 20
+IS Ammo LRM-20:60
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Aft Equipment>
+
+<Aft Left Side Equipment>
+(B) Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/25)
+Naval Autocannon (NAC/25)
+Ammo NAC/20:100
+Ammo NAC/25:200
+(B) Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Ammo Killer Whale:30
+(B) Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+(B) ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+IS LB 10-X Cluster Ammo:120
+(B) LRM 20
+LRM 20
+IS Ammo LRM-20:60
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Aft Left Side Equipment>
+
+<Aft Right Side Equipment>
+(B) Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/25)
+Naval Autocannon (NAC/25)
+Ammo NAC/20:100
+Ammo NAC/25:200
+(B) Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Capital Missile Launcher (Killer Whale)
+Ammo Killer Whale:30
+(B) Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+Naval Laser 45
+(B) ISLBXAC10
+ISLBXAC10
+ISLBXAC10
+IS LB 10-X Cluster Ammo:120
+(B) LRM 20
+LRM 20
+IS Ammo LRM-20:60
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Aft Right Side Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<Left Broadsides Equipment>
+(B) Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/25)
+Naval Autocannon (NAC/25)
+Ammo NAC/20:100
+Ammo NAC/25:200
+(B) Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/25)
+Naval Autocannon (NAC/25)
+Ammo NAC/20:100
+Ammo NAC/25:200
+(B) Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/25)
+Naval Autocannon (NAC/25)
+Ammo NAC/20:100
+Ammo NAC/25:200
+(B) Naval PPC (Heavy)
+Naval PPC (Heavy)
+(B) ISLBXAC10
+ISLBXAC10
+IS LB 10-X Cluster Ammo:80
+(B) LRM 20
+LRM 20
+IS Ammo LRM-20:60
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Left Broadsides Equipment>
+
+<Right Broadsides Equipment>
+(B) Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/25)
+Naval Autocannon (NAC/25)
+Ammo NAC/20:100
+Ammo NAC/25:200
+(B) Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/25)
+Naval Autocannon (NAC/25)
+Ammo NAC/20:100
+Ammo NAC/25:200
+(B) Naval Autocannon (NAC/20)
+Naval Autocannon (NAC/25)
+Naval Autocannon (NAC/25)
+Ammo NAC/20:100
+Ammo NAC/25:200
+(B) Naval PPC (Heavy)
+Naval PPC (Heavy)
+(B) ISLBXAC10
+ISLBXAC10
+IS LB 10-X Cluster Ammo:80
+(B) LRM 20
+LRM 20
+IS Ammo LRM-20:60
+(B) ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAntiMissileSystem
+ISAMS Ammo:252
+</Right Broadsides Equipment>
+
+<structural_integrity>
+80
+</structural_integrity>
+
+<tonnage>
+890000.0
+</tonnage>
+
+<kf_core>
+1
+</kf_core>
+
+<sail>
+1
+</sail>
+
+<grav_decks>
+125
+125
+125
+</grav_decks>
+
+<crew>
+443
+</crew>
+
+<officers>
+52
+</officers>
+
+<gunners>
+89
+</gunners>
+
+<passengers>
+0
+</passengers>
+
+<marines>
+150
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<life_boat>
+50
+</life_boat>
+
+<escape_pod>
+50
+</escape_pod>
+
+

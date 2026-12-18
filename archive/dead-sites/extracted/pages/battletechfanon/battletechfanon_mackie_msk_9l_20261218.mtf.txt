@@ -1,0 +1,165 @@
+SOURCE: https://drive.google.com/file/d/1ak9xBxhGerkWw5tOKGMr3IjfKa5aBgEM/view
+LIVE FETCH: 20261218 UTC
+FILE: pages/battletechfanon/battletechfanon_mackie_msk_9l_20261218.mtf
+TITLE: Mackie MSK-9L.mtf - fan TRO (BattleTech Fanon Wiki)
+
+Version:1.0
+Mackie
+MSK-9L
+
+Config:Biped
+techbase:Inner Sphere
+era:2576
+source:TRO 3075
+rules level:2
+
+mass:100
+engine:300 Fusion Engine(IS)
+structure:IS Standard
+myomer:Standard
+
+heat sinks:20 Single
+walk mp:3
+jump mp:0
+
+armor:Standard(Inner Sphere)
+LA armor:34
+RA armor:34
+LT armor:32
+RT armor:32
+CT armor:45
+HD armor:9
+LL armor:42
+RL armor:42
+RTL armor:10
+RTR armor:10
+RTC armor:14
+
+Weapons:12
+Medium Laser, Center Torso
+Medium Laser, Center Torso
+PPC, Left Arm
+SRM 6, Right Arm
+SRM 6, Right Arm
+SRM 6, Right Arm
+SRM 6, Right Arm
+SRM 6, Right Arm
+LRM 10, Right Torso
+Machine Gun, Left Torso
+Machine Gun, Left Torso
+Machine Gun, Left Torso
+
+Left Arm:
+Shoulder
+Upper Arm Actuator
+Lower Arm Actuator
+Heat Sink
+PPC
+PPC
+PPC
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Right Arm:
+Shoulder
+Upper Arm Actuator
+SRM 6
+SRM 6
+SRM 6
+SRM 6
+SRM 6
+SRM 6
+SRM 6
+SRM 6
+SRM 6
+SRM 6
+
+Left Torso:
+Heat Sink
+Heat Sink
+Machine Gun
+Machine Gun
+Machine Gun
+IS Machine Gun Ammo - Half
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Right Torso:
+Heat Sink
+Heat Sink
+LRM 10
+LRM 10
+IS Ammo SRM-6
+IS Ammo SRM-6
+IS Ammo SRM-6
+IS Ammo SRM-6
+IS Ammo LRM-10
+-Empty-
+-Empty-
+-Empty-
+
+Center Torso:
+Fusion Engine
+Fusion Engine
+Fusion Engine
+Gyro
+Gyro
+Gyro
+Gyro
+Fusion Engine
+Fusion Engine
+Fusion Engine
+Medium Laser
+Medium Laser
+
+Head:
+Life Support
+Sensors
+Cockpit
+-Empty-
+Sensors
+Life Support
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Left Leg:
+Hip
+Upper Leg Actuator
+Lower Leg Actuator
+Foot Actuator
+Heat Sink
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Right Leg:
+Hip
+Upper Leg Actuator
+Lower Leg Actuator
+Foot Actuator
+Heat Sink
+Heat Sink
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+
+

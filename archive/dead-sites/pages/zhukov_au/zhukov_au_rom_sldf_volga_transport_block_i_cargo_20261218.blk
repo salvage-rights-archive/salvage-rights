@@ -1,0 +1,251 @@
+#building block data file
+<BlockVersion>
+1
+</BlockVersion>
+
+##Write the version number just in case...
+<Version>
+MAM0
+</Version>
+
+<UnitType>
+Warship
+</UnitType>
+
+<Name>
+Volga Transport
+</Name>
+
+<Model>
+(Block I Cargo)
+</Model>
+
+<year>
+2710
+</year>
+
+<originalBuildYear>
+2710
+</originalBuildYear>
+
+<type>
+IS Level 3
+</type>
+
+<motion_type>
+Aerodyne
+</motion_type>
+
+<transporters>
+asfbay:6.0:2:1
+asfbay:6.0:2:2
+dockingcollar
+dockingcollar
+dockingcollar
+dockingcollar
+1stclassquarters:470.0:0
+crewquarters:1631.0:0
+cargobay:251302.5:2:3
+</transporters>
+
+<SafeThrust>
+2
+</SafeThrust>
+
+<heatsinks>
+477
+</heatsinks>
+
+<sink_type>
+1
+</sink_type>
+
+<fuel>
+4750
+</fuel>
+
+<engine_type>
+1
+</engine_type>
+
+<armor_type>
+13
+</armor_type>
+
+<armor_tech>
+5
+</armor_tech>
+
+<armor>
+120
+106
+106
+106
+112
+106
+</armor>
+
+<Nose Equipment>
+(B) ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) ISMediumPulseLaser
+ISMediumPulseLaser
+ISMediumPulseLaser
+ISMediumPulseLaser
+(B) Naval Laser 45
+</Nose Equipment>
+
+<Left Front Side Equipment>
+(B) ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Naval Laser 45
+</Left Front Side Equipment>
+
+<Right Front Side Equipment>
+(B) ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) Naval Laser 45
+</Right Front Side Equipment>
+
+<Aft Equipment>
+(B) ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+ISERLargeLaser
+Medium Laser
+Medium Laser
+Medium Laser
+Medium Laser
+(B) ISMediumPulseLaser
+ISMediumPulseLaser
+ISMediumPulseLaser
+ISMediumPulseLaser
+(B) Naval Laser 45
+</Aft Equipment>
+
+<Aft Left Side Equipment>
+(B) ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+(B) Naval Laser 45
+Naval Laser 45
+(B) PPC
+PPC
+PPC
+PPC
+</Aft Left Side Equipment>
+
+<Aft Right Side Equipment>
+(B) ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+ISLargePulseLaser
+(B) Naval Laser 45
+Naval Laser 45
+(B) PPC
+PPC
+PPC
+PPC
+</Aft Right Side Equipment>
+
+<Hull Equipment>
+</Hull Equipment>
+
+<Left Broadsides Equipment>
+(B) ISMediumPulseLaser
+ISMediumPulseLaser
+ISMediumPulseLaser
+ISMediumPulseLaser
+(B) Naval Laser 35
+Naval Laser 35
+(B) PPC
+PPC
+PPC
+PPC
+</Left Broadsides Equipment>
+
+<Right Broadsides Equipment>
+(B) ISMediumPulseLaser
+ISMediumPulseLaser
+ISMediumPulseLaser
+ISMediumPulseLaser
+(B) Naval Laser 35
+Naval Laser 35
+(B) PPC
+PPC
+PPC
+PPC
+</Right Broadsides Equipment>
+
+<structural_integrity>
+75
+</structural_integrity>
+
+<tonnage>
+780000.0
+</tonnage>
+
+<kf_core>
+1
+</kf_core>
+
+<sail>
+1
+</sail>
+
+<grav_decks>
+145
+120
+</grav_decks>
+
+<crew>
+304
+</crew>
+
+<officers>
+47
+</officers>
+
+<gunners>
+33
+</gunners>
+
+<passengers>
+0
+</passengers>
+
+<marines>
+0
+</marines>
+
+<battlearmor>
+0
+</battlearmor>
+
+<life_boat>
+20
+</life_boat>
+
+<escape_pod>
+20
+</escape_pod>
+
