@@ -330,10 +330,10 @@ describe("JumpShip, WarShip and space station construction", () => {
   });
 
   eachRow([
-    ["aerotech2", 237500, 5.158333, 63.333333, 4.166667],
+    ["aerotech2", 237500, 5, 63.333333, 4],
     ["aerotech2-revised", 237500, 5, 63, 4],
     ["tw-tm-so", 237500, 6, 64, 5],
-  ])("%s: a 250,000-ton JumpShip's standard K-F drive and sail, rounded as the book rounds (AeroTech 2 prints none, Revised to the nearest, Strategic Operations up)", (editionId, kf, kfIntegrity, sail, sailIntegrity) => {
+  ])("%s: a 250,000-ton JumpShip's standard K-F drive and sail, rounded as the book rounds (the AeroTech 2 books round the integrity to the nearest, Strategic Operations up; AeroTech 2 leaves the sail's tons unrounded)", (editionId, kf, kfIntegrity, sail, sailIntegrity) => {
     const jumpship = ship(editionId, { unitType: "jumpship", tons: 250000 });
     expect(kfDrive(jumpship)?.tons).toBe(kf);
     expect(kfDrive(jumpship)?.integrity).toBeCloseTo(kfIntegrity, 5);
@@ -342,6 +342,15 @@ describe("JumpShip, WarShip and space station construction", () => {
     // A station-keeping drive: 1.2 percent of the tons, no Max Thrust and no SI to choose; the drive and sail belong to JumpShips and WarShips.
     expect([capitalEngineTons(jumpship), capitalMaxThrust(jumpship), capitalSiRange(jumpship), capitalSI(jumpship)]).toEqual([3000, null, null, 1]);
     expect([kfDrive({ ...jumpship, unitType: "space-station" }), kfDrive({ ...jumpship, unitType: "dropship" }), kfDrive({ ...jumpship, editionId: "battlespace" })]).toEqual([null, null, null]);
+  });
+
+  eachRow([
+    ["Conqueror", 780000, 16, 4],
+    ["Sovetskii Soyuz", 830000, 17, 5],
+    ["Feng Huang", 970000, 20, 5],
+  ])("aerotech2: the %s's K-F drive and sail integrity as AeroTech 2: Record Sheets prints them (pp. 300, 304, 308), rounded to the nearest", (_name, tons, kfIntegrity, sailIntegrity) => {
+    const warship = ship("aerotech2", { unitType: "warship", tons });
+    expect([kfDrive(warship)?.integrity, jumpSail(warship)?.integrity]).toEqual([kfIntegrity, sailIntegrity]);
   });
 
   it("a space station's SI is fixed at 1 whatever the record holds: Strategic Operations' Alliance (pp. 134-143) by value, and the AeroTech 2 books' limits it lacks", () => {
