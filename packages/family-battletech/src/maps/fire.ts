@@ -12,11 +12,13 @@
  * every missile (p. 138), and the damage arrives in the launcher's own Damage Value groupings (pp. 303-304), each on a
  * hit location of its own (p. 120).
  *
- * The range is counted in hexes, the way a map counts them. The line of sight is found by walking a line between the
- * two hex middles and reading the ground it crosses: a building or a cliff (cover 2) stops the line, and so do three
- * hexes of woods (p. 100).
+ * The range is counted in hexes, the way a map counts them. The line of sight (pp. 99-102) runs between the two hex
+ * middles and reads the levels it crosses: each unit's eyes stand at its hex's level plus its height, and a hill, a
+ * building, woods or water on the way intervenes when it is as high as both units, or stands next to one of them and is
+ * as high as that one. A hill or building that intervenes blocks the line, and so do three woods; a hex one level above
+ * a standing 'Mech's ground next to it on the line gives partial cover.
  */
-import { centreOf, hexAt, type HexCoord, type MapFile } from "./format";
+import { hexAt, type HexCoord, type MapFile } from "./format";
 import { armlessBody, isImmobile, mechRules, onMechSheet, type BoardUnit } from "./units";
 import { flyingMode, strikeOnSheet } from "./modes";
 import { bestWeapon, type BoardWeapon } from "./weapons";
@@ -36,7 +38,7 @@ import { arcLabel, attackDirection, vehicleAttackDirection, weaponCovers } from 
 import { armModifier, hitsOn, locationGone, mountLost } from "./critical";
 import { armourLeft, groupings, isOut, strike } from "./damage";
 import { hitPlatoon } from "./infantry";
-import { levelOf, moveMode } from "./move";
+import { levelOf, moveMode, waterMotive } from "./move";
 import { pilotGunnery } from "./pilot";
 import { TURRET_CITE, inTurret, turretSights, type TurretSight } from "./extendable-turret";
 import { stabilizerHit, strikeVehicle, vehicleFireModifier, vehicleFireProblem, vehicleWeaponWorks } from "./vehicles";
@@ -68,55 +70,171 @@ export function pointToHex(x: number, y: number): HexCoord {
   return { column, row: Math.round((y - step / 2 - shift) / step) + 1 };
 }
 
-/** Whether a line between two hexes is clear, and what stops it when it is not. A clear line counts its woods. */
-export type LineOfSight = { clear: true; woods: number } | { clear: false; blocker: HexCoord; why: string };
+/**
+ * Whether a line between two hexes is clear, and what stops it when it is not. A clear line counts the woods that
+ * intervene, and says `cover` when a hex next to the target on the line stands one level above the target's ground
+ * (p. 102); `sightFor` decides whether the target takes it.
+ */
+export type LineOfSight = { clear: true; woods: number; cover?: true } | { clear: false; blocker: HexCoord; why: string };
+
+/** Where a unit's eyes stand for line of sight (pp. 99-100), and whether it is under water (p. 102). */
+export interface Eyes {
+  level: number;
+  under: boolean;
+}
+
+/** The depth of a water hex below its surface. Our reading: the board's plain water is deep, Depth 2. */
+const SIGHT_DEPTH: Partial<Record<string, number>> = { "depth-1": 1, "depth-2": 2, water: 2 };
+
+/**
+ * A unit's eyes (pp. 99, 102): a standing 'Mech 2 levels above the level it stands at, a prone 'Mech 1, a vehicle,
+ * infantry or a ProtoMech 1, and a hexapod 1 (data/hexapod.ts, rule A). A 'Mech in water stands on the bottom; a
+ * hovercraft or a vessel rides the surface. Our reading: the board keeps no flight elevation, so a VTOL is taken at
+ * Elevation 1, 2 levels above its hex. A unit whose eyes are no higher than the water's surface is under water. `lift`
+ * adds levels (a raised extendable turret adds 1).
+ */
+export function eyesOf(map: MapFile, unit: Pick<BoardUnit, "column" | "row" | "role" | "vehicle"> & Partial<Pick<BoardUnit, "body" | "prone">>, lift = 0): Eyes {
+  const hex = hexAt(map, unit.column, unit.row);
+  const surface = hex?.elevation ?? 0;
+  const rides = waterMotive(unit) === "surface" || waterMotive(unit) === "naval" || flyingMode(unit);
+  const base = rides ? surface : levelOf(map, unit);
+  const height = flyingMode(unit) ? 2 : unit.role !== "mech" ? 1 : unit.body === "hexapod" || unit.prone === true ? 1 : 2;
+  const wet = (SIGHT_DEPTH[hex?.terrain ?? ""] ?? 0) > 0;
+  return { level: base + height + lift, under: wet && !rides && base + height <= surface };
+}
+
+/** The hex as cube axes, for a line between two hexes. */
+function cubeOf(place: HexCoord): [number, number, number] {
+  const { q, r } = axial(place);
+  return [q, -q - r, r];
+}
+
+/** The nearest hex to a point given in cube axes. */
+function roundCube(x: number, y: number, z: number): HexCoord {
+  let rx = Math.round(x);
+  const ry = Math.round(y);
+  let rz = Math.round(z);
+  const dx = Math.abs(rx - x);
+  const dy = Math.abs(ry - y);
+  const dz = Math.abs(rz - z);
+  if (dx > dy && dx > dz) rx = -ry - rz;
+  else if (dy <= dz) rz = -rx - ry;
+  return { column: rx, row: rz + (rx - (Math.abs(rx) % 2)) / 2 };
+}
+
+/**
+ * The hexes a line between two hex middles passes through, ends left out, in order from `from`. `side` nudges the line a
+ * hair to one side, so a line that runs exactly along a hexside gives the hexes on that side.
+ */
+function lineHexes(from: HexCoord, to: HexCoord, side: 1 | -1): HexCoord[] {
+  const a = cubeOf(from);
+  const b = cubeOf(to);
+  const nudge: [number, number, number] = [1e-6 * side, 2e-6 * side, -3e-6 * side];
+  const n = hexDistance(from, to);
+  const out: HexCoord[] = [];
+  for (let step = 1; step < n; step += 1) {
+    const t = step / n;
+    out.push(roundCube(a[0] + nudge[0] + (b[0] - a[0]) * t, a[1] + nudge[1] + (b[1] - a[1]) * t, a[2] + nudge[2] + (b[2] - a[2]) * t));
+  }
+  return out;
+}
+
+const spot = (place: HexCoord): string => `column ${String(place.column)}, row ${String(place.row)}`;
+
+/** Reads one line of hexes with the units' eyes (p. 100). */
+function traceLine(map: MapFile, path: HexCoord[], from: HexCoord, to: HexCoord, eyes: { from: Eyes; to: Eyes }, rules: PlayRules): LineOfSight {
+  const shooter = eyes.from.level;
+  const target = eyes.to.level;
+  const bothUnder = eyes.from.under && eyes.to.under;
+  const targetGround = levelOf(map, to);
+  let woods = 0;
+  let cover = false;
+  for (const place of path) {
+    const held = groundAt(map, place.column, place.row, rules);
+    const hex = hexAt(map, place.column, place.row);
+    if (held === null || hex === null) return { clear: false, blocker: place, why: "The line of sight runs off the map." };
+    const nextToShooter = hexDistance(place, from) === 1;
+    const nextToTarget = hexDistance(place, to) === 1;
+    // Intervening (p. 100): as high as both units, or next to one and as high as that one.
+    const intervenes = (top: number): boolean => (top >= shooter && top >= target) || (nextToShooter && top >= shooter) || (nextToTarget && top >= target);
+    const kind = held.kind;
+    const rule = held.rule;
+    const depth = SIGHT_DEPTH[kind] ?? 0;
+    const ground = hex.elevation - depth;
+    // Our reading: a building hex's elevation is the level of its roof, at least 1; a cliff is a face of rock as high as
+    // its elevation, at least 2; a cave's roof, and any ground the rules in force make a wall, always block.
+    const wall = kind === "building" ? Math.max(hex.elevation, 1) : kind === "cliff" ? Math.max(hex.elevation, 2) : null;
+    if (wall === null && rule.cover >= 2) return { clear: false, blocker: place, why: `${rule.label} at ${spot(place)} blocks the line of sight.` };
+    if (wall !== null && intervenes(wall)) {
+      return { clear: false, blocker: place, why: `${rule.label} at ${spot(place)} rises to level ${String(wall)} and blocks the line of sight (p. 100).` };
+    }
+    if (wall === null && intervenes(ground)) {
+      return { clear: false, blocker: place, why: `The ground at ${spot(place)}, level ${String(ground)}, stands in the way and blocks the line of sight (p. 100).` };
+    }
+    // Water intervenes at its surface, and blocks unless both units are under water (p. 100).
+    if (depth > 0 && !bothUnder && intervenes(hex.elevation)) {
+      return { clear: false, blocker: place, why: `The water at ${spot(place)} blocks the line of sight (p. 100).` };
+    }
+    // Woods stand 2 levels above their ground; three that intervene block the line (p. 100).
+    if (isWoods(rule.label) && intervenes(hex.elevation + 2)) {
+      woods += 1;
+      if (woods >= 3) return { clear: false, blocker: place, why: "Three hexes of woods on the way block the line of sight (p. 100)." };
+    }
+    // Partial cover (p. 102): a hill or building next to the target, one level above its ground; not woods, a bridge or water.
+    const shield = wall ?? (depth > 0 || kind === "bridge" ? null : hex.elevation);
+    if (nextToTarget && shield === targetGround + 1) cover = true;
+  }
+  return cover ? { clear: true, woods, cover: true } : { clear: true, woods };
+}
+
+/**
+ * The line of sight between two hexes (pp. 99-102) with the units' eyes; without them, two standing 'Mechs. Adjacent
+ * units always see each other unless one is under water and the other is not. A unit under water sees and is seen
+ * only by another under water. When the line runs exactly along hexsides, the target's player picks the side (p. 99).
+ * Our reading: the board picks for them the side that shelters the target most: blocked if either side is, else the
+ * side with more woods and cover.
+ */
+export function lineOfSight(map: MapFile, from: HexCoord, to: HexCoord, rules: PlayRules = NO_RULES, eyes?: { from: Eyes; to: Eyes }): LineOfSight {
+  const seen = eyes ?? { from: eyesOf(map, { ...from, role: "mech" }), to: eyesOf(map, { ...to, role: "mech" }) };
+  if (seen.from.under !== seen.to.under) {
+    const who = seen.from.under ? "The attacker" : "The target";
+    return { clear: false, blocker: seen.from.under ? from : to, why: `${who} is under water, and nothing above the surface sees it or is seen from it (p. 102).` };
+  }
+  if (hexDistance(from, to) <= 1) return { clear: true, woods: 0 };
+  const left = lineHexes(from, to, 1);
+  const right = lineHexes(from, to, -1);
+  const one = traceLine(map, left, from, to, seen, rules);
+  if (left.every((place, at) => place.column === right[at]?.column && place.row === right[at]?.row)) return one;
+  const other = traceLine(map, right, from, to, seen, rules);
+  if (!one.clear) return one;
+  if (!other.clear) return other;
+  const weight = (line: { woods: number; cover?: true }): number => line.woods + (line.cover === true ? 1 : 0);
+  return weight(other) > weight(one) ? other : one;
+}
 
 /** True for the board's woods. Our reading: the board's one kind of woods is light woods. */
 const isWoods = (label: string): boolean => /woods/i.test(label);
 
-/**
- * The line of sight between two hexes (p. 99): a building or a cliff on the way stops it, and so do three hexes of light
- * woods (p. 100). Both ends are left out. The rules in force may change the ground. Our reading: the board's flat line
- * ignores the levels of the ground.
- */
-export function lineOfSight(map: MapFile, from: HexCoord, to: HexCoord, rules: PlayRules = NO_RULES, over?: number): LineOfSight {
-  const a = centreOf(from.column, from.row, 1);
-  const b = centreOf(to.column, to.row, 1);
-  const steps = Math.max(8, Math.round(Math.hypot(b.x - a.x, b.y - a.y) * 6));
-  const seen = new Set<string>();
-  let woods = 0;
-  for (let step = 1; step < steps; step += 1) {
-    const t = step / steps;
-    const place = pointToHex(a.x + (b.x - a.x) * t, a.y + (b.y - a.y) * t);
-    const key = `${String(place.column)},${String(place.row)}`;
-    if (key === `${String(from.column)},${String(from.row)}` || key === `${String(to.column)},${String(to.row)}`) continue;
-    if (seen.has(key)) continue;
-    seen.add(key);
-    const held = groundAt(map, place.column, place.row, rules);
-    if (held === null) return { clear: false, blocker: place, why: "The line of sight runs off the map." };
-    // A raised extendable turret sees over a hex whose ground is no higher than `over` (maps/extendable-turret.ts).
-    if (over !== undefined && (hexAt(map, place.column, place.row)?.elevation ?? 0) <= over) continue;
-    const ground = held.rule;
-    if (ground.cover >= 2) {
-      return { clear: false, blocker: place, why: `${ground.label} at column ${String(place.column)}, row ${String(place.row)} blocks the line of sight.` };
-    }
-    if (isWoods(ground.label)) {
-      woods += 1;
-      if (woods >= 3) {
-        return { clear: false, blocker: place, why: "Three hexes of woods on the way block the line of sight (p. 100)." };
-      }
-    }
-  }
-  return { clear: true, woods };
-}
+/** True when the target can take partial cover from terrain (p. 102): a standing 'Mech, not a hexapod (data/hexapod.ts, rule A). */
+const takesCover = (target: BoardUnit): boolean => target.role === "mech" && target.prone !== true && target.body !== "hexapod";
 
-/** How a shot sees its target: the plain line of sight, or, when that is blocked, the first way over a raised extendable turret that is clear. */
+/**
+ * How a shot sees its target: the plain line of sight, or, when that is blocked, the first way that is clear with a raised
+ * extendable turret one level up at either end (maps/extendable-turret.ts). The line keeps `cover` only when the target
+ * takes it: a standing 'Mech, and an attacker whose eyes are no higher than the target's, since firing downhill negates
+ * it (p. 102).
+ */
 export function sightFor(map: MapFile, shooter: BoardUnit, target: BoardUnit, rules: PlayRules = NO_RULES): { seen: LineOfSight; turret: TurretSight | null } {
-  const plain = lineOfSight(map, shooter, target, rules);
-  if (plain.clear) return { seen: plain, turret: null };
-  for (const way of turretSights(map, shooter, target, levelOf)) {
-    const seen = lineOfSight(map, shooter, target, rules, way.over);
-    if (seen.clear) return { seen, turret: way };
+  const mine = eyesOf(map, shooter);
+  const theirs = eyesOf(map, target);
+  const plain = lineOfSight(map, shooter, target, rules, { from: mine, to: theirs });
+  if (plain.clear) {
+    const cover = plain.cover === true && takesCover(target) && mine.level <= theirs.level;
+    return { seen: cover ? plain : { clear: true, woods: plain.woods }, turret: null };
+  }
+  for (const way of turretSights(shooter, target)) {
+    const seen = lineOfSight(map, shooter, target, rules, { from: { ...mine, level: mine.level + way.shooterLift }, to: { ...theirs, level: theirs.level + way.targetLift } });
+    if (seen.clear) return { seen: { clear: true, woods: seen.woods }, turret: way };
   }
   return { seen: plain, turret: null };
 }
@@ -132,8 +250,8 @@ export function hexapodProneCover(map: MapFile | undefined, shooter: Pick<BoardU
 }
 
 /**
- * The partial cover modifier for the ground a target stands on (p. 107): +1 for a standing 'Mech in Depth 1 water.
- * Our reading: the board does not work out cover from a hill or building beside the target, only the water's.
+ * The partial cover modifier for the ground a target stands on (p. 107): +1 for a standing 'Mech in Depth 1 water, from
+ * any attacker. Cover from a hill or building beside the target comes from the line of sight (`sightFor`).
  */
 export function partialCoverOf(ground: { label: string } | null, target?: Pick<BoardUnit, "role" | "prone"> & { body?: BoardUnit["body"] }): number {
   if (target !== undefined && (target.role !== "mech" || target.prone === true)) return 0;
@@ -235,6 +353,7 @@ export function toHitTerms(
   map?: MapFile,
   rules: PlayRules = NO_RULES,
   turretOnly = false,
+  hill = false,
 ): { gunnery: number; terms: Term[] } {
   const terms: Term[] = [];
   // A: the attacker's movement mode, not its MP or hexes (p. 106); none for infantry. Prone +2, not for a quad (p. 117).
@@ -255,6 +374,8 @@ export function toHitTerms(
   if (ground !== null && isWoods(ground.label)) terms.push({ label: "woods", value: TW_TERRAIN_MODIFIER.lightWoods, page: 117 });
   const cover = partialCoverOf(ground, target) || hexapodProneCover(map, shooter, target);
   if (cover !== 0) terms.push({ label: target.body === "hexapod" && target.prone === true ? "partial cover, prone above the attacker (6 Legged mechs, rule M)" : "partial cover", value: cover, page: 117 });
+  // A hill or building one level above the target's ground, next to it on the line (p. 102).
+  else if (hill) terms.push({ label: "partial cover, higher ground in front", value: TW_TERRAIN_MODIFIER.partialCover, page: 102 });
   // Only the target's raised turret is seen: partial cover (data/extendable-turret.ts, rule E).
   else if (turretOnly) terms.push({ label: "partial cover, only the raised turret seen", value: TW_TERRAIN_MODIFIER.partialCover, page: 0, cite: `${TURRET_CITE}, rule E` });
   if (target.prone === true) terms.push({ label: range <= 1 ? "prone target, adjacent" : "prone target", value: range <= 1 ? -2 : 1, page: 117 });
@@ -312,7 +433,8 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
 
   const seen = sight.seen;
   const turretOnly = sight.turret?.targetTurretOnly === true;
-  const { gunnery, terms } = toHitTerms(shooter, target, weapon, range, seen.clear ? seen.woods : 0, map, rules, turretOnly);
+  const hill = seen.clear && seen.cover === true;
+  const { gunnery, terms } = toHitTerms(shooter, target, weapon, range, seen.clear ? seen.woods : 0, map, rules, turretOnly, hill);
   const number = gunnery + terms.reduce((sum, term) => sum + term.value, 0);
   const attack = `Gunnery ${String(gunnery)}${terms.map((term) => ` ${term.value < 0 ? "-" : "+"} ${term.label} ${String(Math.abs(term.value))} (${termCite(term)})`).join("")} = ${String(number)}`;
   // Over 12 the shot misses without a roll, and the player may hold it (p. 106). The board holds it.
@@ -373,7 +495,7 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
   const changeNote = changed.notes.map((note) => ` ${note}`).join("");
   // Our reading: a launcher whose grouping is not entered puts each missile on a location of its own.
   const groups = changed.points <= 0 ? [] : weapon.missiles !== undefined ? groupings(changed.points, weapon.group ?? weapon.damage) : [changed.points];
-  const cover = partialCoverOf(facts.targetGround, target) > 0 || (map !== undefined && hexapodProneCover(map, shooter, target) > 0);
+  const cover = hill || partialCoverOf(facts.targetGround, target) > 0 || (map !== undefined && hexapodProneCover(map, shooter, target) > 0);
   const struck =
     target.vehicle !== undefined && onMechSheet(target) ? strikeOnSheet(target, groups, direction, next, cover) : target.vehicle !== undefined ? strikeVehicle(target, groups, direction, next, { kind: map === undefined ? null : (hexAt(map, target.column, target.row)?.terrain ?? null), rules }) : strike(target, groups, direction, next, cover, turretOnly ? target.extTurret?.location : undefined);
   next = struck.seed;

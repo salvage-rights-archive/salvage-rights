@@ -25,10 +25,10 @@ const turreted = (patch: Partial<BoardUnit> = {}): BoardUnit => {
   return { ...base, slots, extTurret: { location: "LT", mount: "xt", weapons: ["tl"] }, weapons: [turretLaser, torsoGun], ...patch };
 };
 
-/** Red stands south of Blue, each facing the other, with a building between them. */
+/** Red stands south of Blue, each facing the other, with a Level 2 building midway between them. */
 const red = (patch: Partial<BoardUnit> = {}): BoardUnit => turreted({ id: "r", name: "Red Popper", side: 0, column: 4, row: 6, facing: 0, ...patch });
-const blue = (patch: Partial<BoardUnit> = {}): BoardUnit => turreted({ id: "b", name: "Blue Popper", side: 1, column: 4, row: 3, facing: 3, ...patch });
-const walled = (elevation = 0): MapFile => setHex(emptyMap("Field", 8, 8), 4, 4, { terrain: "building", elevation });
+const blue = (patch: Partial<BoardUnit> = {}): BoardUnit => turreted({ id: "b", name: "Blue Popper", side: 1, column: 4, row: 2, facing: 3, ...patch });
+const walled = (elevation = 2): MapFile => setHex(emptyMap("Field", 8, 8), 4, 4, { terrain: "building", elevation });
 
 const board = (units: BoardUnit[], map: MapFile = walled()): ClassicBoard => ({ ...newBoard({ map: map.name, mapFile: map }, 1), phase: "play", accepted: [true, true], units });
 function played(from: ClassicBoard, order: BoardOrder, seat: 0 | 1 = 0): { board: ClassicBoard; lines: string[] } {
@@ -101,8 +101,14 @@ describe("line of sight over a raised turret (rules D and E)", () => {
     }
   });
 
-  it("does not see over ground higher than the 'Mech stands on", () => {
-    expect(shotProblem(walled(1), [], red({ turretRaised: true }), blue())).toMatch(/Building/);
+  it("does not see over a building as high as the raised turret (pp. 99-100)", () => {
+    expect(shotProblem(walled(3), [], red({ turretRaised: true }), blue())).toMatch(/Building/);
+    expect(shotProblem(walled(3), [], red(), blue({ turretRaised: true }))).toMatch(/Building/);
+  });
+
+  it("is still blocked by a wall next to the target as high as the target's eyes, even from a raised turret (p. 100)", () => {
+    const close = setHex(emptyMap("Field", 8, 8), 4, 3, { terrain: "building", elevation: 2 });
+    expect(shotProblem(close, [], red({ turretRaised: true }), blue())).toMatch(/Building/);
   });
 });
 

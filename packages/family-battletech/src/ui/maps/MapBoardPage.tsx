@@ -1119,7 +1119,7 @@ export default function MapBoardPage() {
           {hex === null || rule === null || picked === null
             ? "No hex picked yet."
             : `Column ${String(picked.column)}, row ${String(picked.row)}: ${rule.label}${
-                hex.elevation === 0 ? "" : `, elevation ${String(hex.elevation)}`
+                hex.elevation === 0 ? "" : hex.terrain === "building" ? `, ${String(hex.elevation)} levels high` : `, level ${String(hex.elevation)}`
               }. ${
                 rule.impassable
                   ? "A unit on foot may not enter."
