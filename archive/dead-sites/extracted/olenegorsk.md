@@ -1217,44 +1217,6 @@ ZIP archive with 1 entries:
 ZIP archive with 1 entries:
   www/battle/Ptr4d.3ds (320756 bytes)
 
-## Fan 3D model file: rfl3n3ds
-
-- Local file: `pages/olenegorsk/olenegorsk_rfl3n3ds_20261217.zip`
-- Source: https://olenegorsk.murman.ru/bt/files/3D/rfl3n3ds.zip
-- Live fetch: 20261217223821 UTC
-
-ZIP archive with 11 entries:
-  rfl-10T.GIF (684 bytes)
-  rfl-9T.GIF (1580 bytes)
-  rfl-3T.GIF (617 bytes)
-  rfl-4T.GIF (606 bytes)
-  rfl-6T.GIF (7341 bytes)
-  rfl-7T.GIF (5850 bytes)
-  rfl-8T.GIF (655 bytes)
-  rfl-11T.GIF (864 bytes)
-  rfl-12T.GIF (423 bytes)
-  readme.txt (623 bytes)
-  rfl-3n.3ds (273775 bytes)
-
---- Preview: readme.txt ---
-This zip file contains the mesh and all texture maps necessary barring 
-commercially available procedural maps which are not freeware.
-
-Unzip the file copying the image files into a directory in your map
-path.
-
-This mesh is freely available for use in all non-commercial purposes.
-
-For the latest copies of all meshes be sure to visit my btech/wh40k
-3d resource at http://www.ice.org/~megalith
-
-G.W.Chapman (megalith@ice.org)
-
-Note, I am in no way, affiliated or recognized by Citadel Miniatures/
-Games Workshop or the FASA corporation.
-
-All copyrights and trademarks are property of their respective owners
-
 ## Fan 3D model file: qdr4gdxf
 
 - Local file: `pages/olenegorsk/olenegorsk_qdr4gdxf_20261217.zip`
@@ -1389,45 +1351,6 @@ ZIP archive with 1 entries:
 
 ZIP archive with 1 entries:
   www/battle/vtr-9b.dxf (3383766 bytes)
-
-## Fan 3D model file: whm6r3ds
-
-- Local file: `pages/olenegorsk/olenegorsk_whm6r3ds_20261217.zip`
-- Source: https://olenegorsk.murman.ru/bt/files/3D/whm6r3ds.zip
-- Live fetch: 20261217223821 UTC
-
-ZIP archive with 12 entries:
-  whm-9t.GIF (1730 bytes)
-  whm-8t.GIF (655 bytes)
-  whm-7t.GIF (5850 bytes)
-  whm-6t.GIF (7341 bytes)
-  whm-5t.GIF (950 bytes)
-  whm-4t.GIF (606 bytes)
-  whm-3t.GIF (588 bytes)
-  whm-2t.GIF (2762 bytes)
-  whm-1t.GIF (445 bytes)
-  whm-1b.gif (341 bytes)
-  readme.txt (623 bytes)
-  whm-6r.3ds (304494 bytes)
-
---- Preview: readme.txt ---
-This zip file contains the mesh and all texture maps necessary barring 
-commercially available procedural maps which are not freeware.
-
-Unzip the file copying the image files into a directory in your map
-path.
-
-This mesh is freely available for use in all non-commercial purposes.
-
-For the latest copies of all meshes be sure to visit my btech/wh40k
-3d resource at http://www.ice.org/~megalith
-
-G.W.Chapman (megalith@ice.org)
-
-Note, I am in no way, affiliated or recognized by Citadel Miniatures/
-Games Workshop or the FASA corporation.
-
-All copyrights and trademarks are property of their respective owners
 
 ## Fan 3D model file: wsp1a3ds
 
