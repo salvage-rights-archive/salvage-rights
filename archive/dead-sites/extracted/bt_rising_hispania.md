@@ -8694,3 +8694,1291 @@ Download
 Google apps
 Main menu
 
+## ASOCIACION EL OJO DEL TERROR - ENCUESTA SOBRE LAS JORNADAS - BATTLETECH RISING HISPANIA
+
+- Local file: `pages/bt_rising_hispania/bt_rising_hispania_thread_13016592_13016592_encuesta_sobre_las_jornadas_20261218.html`
+- Source: https://elojodelterror.mforos.com/2152576/13016592-encuesta-sobre-las-jornadas/
+- Live fetch: 20261218090000 UTC
+
+Foros
+ASOCIACIÓN OJO DEL TERROR
+Normas del Ojo Del Terror
+Presentaciones
+Tablón
+WARGAMES
+Wargames en General
+BATTLETECH RISING HISPANIA
+Partidas confirmadas
+Guantes en el suelo
+Infinity
+Warhammer 40k & Fantasy
+JUEGOS DE MESA
+Juegos de mesa, cartas y rol
+Kedadas
+ROL
+Rol en general
+Sesiones Rol
+EL PÁRAMO
+Eventos y Torneos
+Galería Fotográfica
+Pintura, escenografía y conversiones
+Compro - Vendo - Cambio
+Off - Topic
+Noticias
+Calendario
+Nuevos mensajes
+Buscar
+Usuarios
+Entrar Regístrate
+ASOCIACIÓN OJO DEL TERROR
+WARGAMES Y JUEGOS DE MESA
+GETAFE
+Conectar usuario
+Menú
+Foros
+Noticias
+Calendario
+Nuevos mensajes
+Buscar
+Usuarios
+|
+Inicio
+WARGAMES
+BATTLETECH RISING HISPANIA
+Buscar
+|
+ENCUESTA SOBRE LAS JORNADAS
+Responder
+|
+moonspell001
+Admin - Directivo del Ojo Del Terror
+Mensajes: 912
+#1
+• 19/Mar/2019, 23:40
+Hola a todos, lo primero agradecer a todos los participantes de las jornadas vuestra asistencia y entusiasmo.
+Desde el Ojo del Terror estamos muy contentos con el resultado de las jornadas y los componentes de Battletech Rising Hispania, aún más. Esperamos el año que viene repetir, pero queremos hacerlo mejor y para ello, necesitamos de vuestras opiniones y sugerencias, por ello os pedimos que rellenéis esta pequeña encuesta para poder ayudarnos a organizar futuras jornadas y eventos relacionados con battletech
+https://es.surveymonkey.com/r/HGPC7VK
+Muchas gracias a todos
+Arriba
+Responder
+|
+ATENCIÓN: Este tema no tiene actividad desde hace más de 6 MESES,
+te recomendamos abrir un nuevo tema en lugar de responder al actual
+|
+Inicio
+WARGAMES
+BATTLETECH RISING HISPANIA
+|
+Opciones:
+Suscribir
+Ir al subforo:
+Normas del Ojo Del Terror Presentaciones Tablón Wargames en General BATTLETECH RISING HISPANIA Partidas confirmadas Guantes en el suelo Infinity Warhammer 40k & Fantasy Juegos de mesa, cartas y rol Kedadas Rol en general Sesiones Rol Eventos y Torneos Galería Fotográfica Pintura, escenografía y conversiones Compro - Vendo - Cambio Off - Topic
+|
+Permisos:
+TU NO PUEDES Escribir nuevos temas
+TU NO PUEDES Responder a los temas
+TU NO PUEDES Editar tus propios mensajes
+TU NO PUEDES Borrar tus propios mensajes
+Temas similares |
+No se han encontrado temas similares
+|
+Contactar con el administrador de esta comunidad
+Ahora son las 21:25 UTC+01:00
+Powered by miarroba.com versión 1.9.9
+
+## ASOCIACION EL OJO DEL TERROR - Campaña Battletech - BATTLETECH RISING HISPANIA
+
+- Local file: `pages/bt_rising_hispania/bt_rising_hispania_thread_13016666_13016666_campana_battletech_20261218.html`
+- Source: https://elojodelterror.mforos.com/2152576/13016666-campana-battletech/
+- Live fetch: 20261218090000 UTC
+
+Foros
+ASOCIACIÓN OJO DEL TERROR
+Normas del Ojo Del Terror
+Presentaciones
+Tablón
+WARGAMES
+Wargames en General
+BATTLETECH RISING HISPANIA
+Partidas confirmadas
+Guantes en el suelo
+Infinity
+Warhammer 40k & Fantasy
+JUEGOS DE MESA
+Juegos de mesa, cartas y rol
+Kedadas
+ROL
+Rol en general
+Sesiones Rol
+EL PÁRAMO
+Eventos y Torneos
+Galería Fotográfica
+Pintura, escenografía y conversiones
+Compro - Vendo - Cambio
+Off - Topic
+Noticias
+Calendario
+Nuevos mensajes
+Buscar
+Usuarios
+Entrar Regístrate
+ASOCIACIÓN OJO DEL TERROR
+WARGAMES Y JUEGOS DE MESA
+GETAFE
+Conectar usuario
+Menú
+Foros
+Noticias
+Calendario
+Nuevos mensajes
+Buscar
+Usuarios
+|
+Inicio
+WARGAMES
+BATTLETECH RISING HISPANIA
+Buscar
+|
+Campaña Battletech
+Responder
+|
+Almirante_DeLezo
+Miembro de El Ojo Del Terror
+Mensajes: 16
+#1
+• 26/Jul/2019, 21:06 • Editado por Almirante_DeLezo
+Cómo bien ha adelantado Moonspell en otro Post, estamos preparando una campaña para Battletech... A grandes rasgos, puedo deciros que se iniciará en Octubre y la intención es, primeramente, disfrutar del juego que nos apasiona, segundo, compartir conocimientos, trasfondo y solucionar cualquier duda respecto al universo Battletech y por último, llenar las RRSS de fotos de la comunidad española jugando a este maravilloso juego (quizá haciendo ruido, alguien se decida a traducirlo de nuevo). Si estáis interesados en tomar parte en dicha campaña, comentadlo aquí o escribidnos al correo de la Sección (battletechrisinghispania@gmail.com) y os pondremos al día de lo que necesitáis. A día de hoy, somos siete participantes, pero cuántos más mejor... También tenemos intención de usar las nuevas reglas de Alpha Strike Commander's Edition. La fecha de inicio de la misma está prevista para principios de Octubre, cuando se nos pase la resaca de las Freak Wars...😂
+Arriba
+Responder
+|
+ATENCIÓN: Este tema no tiene actividad desde hace más de 6 MESES,
+te recomendamos abrir un nuevo tema en lugar de responder al actual
+|
+Inicio
+WARGAMES
+BATTLETECH RISING HISPANIA
+|
+Opciones:
+Suscribir
+Ir al subforo:
+Normas del Ojo Del Terror Presentaciones Tablón Wargames en General BATTLETECH RISING HISPANIA Partidas confirmadas Guantes en el suelo Infinity Warhammer 40k & Fantasy Juegos de mesa, cartas y rol Kedadas Rol en general Sesiones Rol Eventos y Torneos Galería Fotográfica Pintura, escenografía y conversiones Compro - Vendo - Cambio Off - Topic
+|
+Permisos:
+TU NO PUEDES Escribir nuevos temas
+TU NO PUEDES Responder a los temas
+TU NO PUEDES Editar tus propios mensajes
+TU NO PUEDES Borrar tus propios mensajes
+Temas similares |
+No se han encontrado temas similares
+|
+Contactar con el administrador de esta comunidad
+Ahora son las 21:25 UTC+01:00
+Powered by miarroba.com versión 1.9.9
+
+## ASOCIACION EL OJO DEL TERROR - II JORNADAS BATTLETECH RISING HISPANIA 28-29 FEB Y 01 MARZO 2020 - BATTLETECH RISING HISPANIA
+
+- Local file: `pages/bt_rising_hispania/bt_rising_hispania_thread_13016732_13016732_ii_jornadas_battletech_rising_hispania_28_29_feb_y__20261218.html`
+- Source: https://elojodelterror.mforos.com/2152576/13016732-ii-jornadas-battletech-rising-hispania-28-29-feb-y-01-marzo-2020/
+- Live fetch: 20261218090000 UTC
+
+Foros
+ASOCIACIÓN OJO DEL TERROR
+Normas del Ojo Del Terror
+Presentaciones
+Tablón
+WARGAMES
+Wargames en General
+BATTLETECH RISING HISPANIA
+Partidas confirmadas
+Guantes en el suelo
+Infinity
+Warhammer 40k & Fantasy
+JUEGOS DE MESA
+Juegos de mesa, cartas y rol
+Kedadas
+ROL
+Rol en general
+Sesiones Rol
+EL PÁRAMO
+Eventos y Torneos
+Galería Fotográfica
+Pintura, escenografía y conversiones
+Compro - Vendo - Cambio
+Off - Topic
+Noticias
+Calendario
+Nuevos mensajes
+Buscar
+Usuarios
+Entrar Regístrate
+ASOCIACIÓN OJO DEL TERROR
+WARGAMES Y JUEGOS DE MESA
+GETAFE
+Conectar usuario
+Menú
+Foros
+Noticias
+Calendario
+Nuevos mensajes
+Buscar
+Usuarios
+|
+Inicio
+WARGAMES
+BATTLETECH RISING HISPANIA
+Buscar
+|
+II JORNADAS BATTLETECH RISING HISPANIA 28-29 FEB Y 01 MARZO 2020
+Responder
+|
+moonspell001
+Admin - Directivo del Ojo Del Terror
+Mensajes: 912
+#1
+• 24/Dic/2019, 17:15 • Editado por moonspell001
+moonspell001
+Admin - Directivo del Ojo Del Terror
+Mensajes: 912
+#2
+• 24/Dic/2019, 17:24 • Editado por moonspell001
+Entre los días 28, 29 de Febero y 01 de Marzo del 2020 tendrán lugar en las instalaciones del Ojo del Terror las II Jornadas Battletech Rising Hispania.
+Gracias a la buena acogida del año pasado este año repetimos. Más Battletech en estado puro. Durante todo el fin de semana tendremos un espacio dedicado a nuestro juego favorito. En él podrás encontrar partidas, demostraciones y como no torneos.
+Si eres un mechwarrior novato y quieres venir a probar el juego, al igual que el año pasado, tendremos demostraciones de Battletech, tanto a nivel básico como si lo deseas con el reglamento que saldrá a partir de abril con el Kickstarter
+Si te apetece dar un paso más allá en el universo de battletech tendremos también partidas demostración de Alpha Strike, Aerotech y una nueva edición del circo mariano en donde  un grupo de mechs competiran al más típico estilo mariano por conseguir proclamarse campeón del circo.
+Para aquellos que ya saben de que va el juego y para los veteranos os ofrecemos este año no uno, sino dos torneos en los que demostrar vuestra capacidad. Tendremos un torneo en modo suizo con tecnologia de las diferentes eras y otro de estilo clasificatorio ambientado en el 3025.
+Tendremos de nuevo concurso de pintura y también un par de actividades nuevas, esperamos poder hacer una demostración de pintura de mechs de la mano de estudios MIG JIMENEZ
+Y esto no es todo, habrá más sorpresas.
+Iremos añadiendo información en breve.
+Para inscripciones y más información podeís remitir correo a infobtrh@gmail.com
+Reglamento del torneos
+https://elojodelterror.mforos.com/2[....]016742-reglamento-torneo-btrh-2020/
+https://elojodelterror.mforos.com/2[....]nto-de-torneo-lance-commander-2020/
+Arriba
+Responder
+|
+ATENCIÓN: Este tema no tiene actividad desde hace más de 6 MESES,
+te recomendamos abrir un nuevo tema en lugar de responder al actual
+|
+Inicio
+WARGAMES
+BATTLETECH RISING HISPANIA
+|
+Opciones:
+Suscribir
+Ir al subforo:
+Normas del Ojo Del Terror Presentaciones Tablón Wargames en General BATTLETECH RISING HISPANIA Partidas confirmadas Guantes en el suelo Infinity Warhammer 40k & Fantasy Juegos de mesa, cartas y rol Kedadas Rol en general Sesiones Rol Eventos y Torneos Galería Fotográfica Pintura, escenografía y conversiones Compro - Vendo - Cambio Off - Topic
+|
+Permisos:
+TU NO PUEDES Escribir nuevos temas
+TU NO PUEDES Responder a los temas
+TU NO PUEDES Editar tus propios mensajes
+TU NO PUEDES Borrar tus propios mensajes
+Temas similares |
+Tema | Autor | Respuestas | Visitas | Última respuesta |
+Jornadas Battletech Rising Hispania 2024 o V BTRH
+Por: moonspell001 , el 01/Ene/2024, 20:15
+| 01/Ene/2024, 20:15
+moonspell001
+| 5 | 19k |
+25/Ene/2024, 17:39
+moonspell001 |
+MW : Rising Hispania
+Por: ATA_agresor , el 02/Feb/2019, 19:11
+| 02/Feb/2019, 19:11
+ATA_agresor
+| 0 | 2k | No hay respuestas |
+Contactar con el administrador de esta comunidad
+Ahora son las 21:25 UTC+01:00
+Powered by miarroba.com versión 1.9.9
+
+## ASOCIACION EL OJO DEL TERROR - Reglamento de torneo Lance Commander 2020 - BATTLETECH RISING HISPANIA
+
+- Local file: `pages/bt_rising_hispania/bt_rising_hispania_thread_13016741_13016741_reglamento_de_torneo_lance_commander_2020_20261218.html`
+- Source: https://elojodelterror.mforos.com/2152576/13016741-reglamento-de-torneo-lance-commander-2020/
+- Live fetch: 20261218090000 UTC
+
+Foros
+ASOCIACIÓN OJO DEL TERROR
+Normas del Ojo Del Terror
+Presentaciones
+Tablón
+WARGAMES
+Wargames en General
+BATTLETECH RISING HISPANIA
+Partidas confirmadas
+Guantes en el suelo
+Infinity
+Warhammer 40k & Fantasy
+JUEGOS DE MESA
+Juegos de mesa, cartas y rol
+Kedadas
+ROL
+Rol en general
+Sesiones Rol
+EL PÁRAMO
+Eventos y Torneos
+Galería Fotográfica
+Pintura, escenografía y conversiones
+Compro - Vendo - Cambio
+Off - Topic
+Noticias
+Calendario
+Nuevos mensajes
+Buscar
+Usuarios
+Entrar Regístrate
+ASOCIACIÓN OJO DEL TERROR
+WARGAMES Y JUEGOS DE MESA
+GETAFE
+Conectar usuario
+Menú
+Foros
+Noticias
+Calendario
+Nuevos mensajes
+Buscar
+Usuarios
+|
+Inicio
+WARGAMES
+BATTLETECH RISING HISPANIA
+Buscar
+|
+Reglamento de torneo Lance Commander 2020
+Responder
+|
+moonspell001
+Admin - Directivo del Ojo Del Terror
+Mensajes: 912
+#1
+• 07/Ene/2020, 23:10
+Publicado el reglamento del torneo de Lance Commander de las II Jornadas BTRH, para inscripción y más información escribr a infobtrh@gmail.com
+Arriba
+Responder
+|
+ATENCIÓN: Este tema no tiene actividad desde hace más de 6 MESES,
+te recomendamos abrir un nuevo tema en lugar de responder al actual
+|
+Inicio
+WARGAMES
+BATTLETECH RISING HISPANIA
+|
+Opciones:
+Suscribir
+Ir al subforo:
+Normas del Ojo Del Terror Presentaciones Tablón Wargames en General BATTLETECH RISING HISPANIA Partidas confirmadas Guantes en el suelo Infinity Warhammer 40k & Fantasy Juegos de mesa, cartas y rol Kedadas Rol en general Sesiones Rol Eventos y Torneos Galería Fotográfica Pintura, escenografía y conversiones Compro - Vendo - Cambio Off - Topic
+|
+Permisos:
+TU NO PUEDES Escribir nuevos temas
+TU NO PUEDES Responder a los temas
+TU NO PUEDES Editar tus propios mensajes
+TU NO PUEDES Borrar tus propios mensajes
+Temas similares |
+Tema | Autor | Respuestas | Visitas | Última respuesta |
+Reglamento Concurso de pintura BTRH 2020
+Por: moonspell001 , el 02/Feb/2020, 23:20
+| 02/Feb/2020, 23:20
+moonspell001
+| 0 | 2k | No hay respuestas |
+Reglamento torneo BTRH 2020
+Por: moonspell001 , el 07/Ene/2020, 23:12
+| 07/Ene/2020, 23:12
+moonspell001
+| 0 | 2k | No hay respuestas |
+Contactar con el administrador de esta comunidad
+Ahora son las 21:25 UTC+01:00
+Powered by miarroba.com versión 1.9.9
+
+## ASOCIACION EL OJO DEL TERROR - Reglamento torneo BTRH 2020 - BATTLETECH RISING HISPANIA
+
+- Local file: `pages/bt_rising_hispania/bt_rising_hispania_thread_13016742_13016742_reglamento_torneo_btrh_2020_20261218.html`
+- Source: https://elojodelterror.mforos.com/2152576/13016742-reglamento-torneo-btrh-2020/
+- Live fetch: 20261218090000 UTC
+
+Foros
+ASOCIACIÓN OJO DEL TERROR
+Normas del Ojo Del Terror
+Presentaciones
+Tablón
+WARGAMES
+Wargames en General
+BATTLETECH RISING HISPANIA
+Partidas confirmadas
+Guantes en el suelo
+Infinity
+Warhammer 40k & Fantasy
+JUEGOS DE MESA
+Juegos de mesa, cartas y rol
+Kedadas
+ROL
+Rol en general
+Sesiones Rol
+EL PÁRAMO
+Eventos y Torneos
+Galería Fotográfica
+Pintura, escenografía y conversiones
+Compro - Vendo - Cambio
+Off - Topic
+Noticias
+Calendario
+Nuevos mensajes
+Buscar
+Usuarios
+Entrar Regístrate
+ASOCIACIÓN OJO DEL TERROR
+WARGAMES Y JUEGOS DE MESA
+GETAFE
+Conectar usuario
+Menú
+Foros
+Noticias
+Calendario
+Nuevos mensajes
+Buscar
+Usuarios
+|
+Inicio
+WARGAMES
+BATTLETECH RISING HISPANIA
+Buscar
+|
+Reglamento torneo BTRH 2020
+Responder
+|
+moonspell001
+Admin - Directivo del Ojo Del Terror
+Mensajes: 912
+#1
+• 07/Ene/2020, 23:12
+Publicada el reglamento del torneo BTRH 2020 que tendrá lugar en las II Jornadas Battletech Rising Hispania, entre el 29 de Febrero y el 01 de Marzo del 2020
+Para información e inscripciones enviar un correo a infobtrh@gmail.com
+Arriba
+Responder
+|
+ATENCIÓN: Este tema no tiene actividad desde hace más de 6 MESES,
+te recomendamos abrir un nuevo tema en lugar de responder al actual
+|
+Inicio
+WARGAMES
+BATTLETECH RISING HISPANIA
+|
+Opciones:
+Suscribir
+Ir al subforo:
+Normas del Ojo Del Terror Presentaciones Tablón Wargames en General BATTLETECH RISING HISPANIA Partidas confirmadas Guantes en el suelo Infinity Warhammer 40k & Fantasy Juegos de mesa, cartas y rol Kedadas Rol en general Sesiones Rol Eventos y Torneos Galería Fotográfica Pintura, escenografía y conversiones Compro - Vendo - Cambio Off - Topic
+|
+Permisos:
+TU NO PUEDES Escribir nuevos temas
+TU NO PUEDES Responder a los temas
+TU NO PUEDES Editar tus propios mensajes
+TU NO PUEDES Borrar tus propios mensajes
+Temas similares |
+Tema | Autor | Respuestas | Visitas | Última respuesta |
+Reglamento Concurso de pintura BTRH 2020
+Por: moonspell001 , el 02/Feb/2020, 23:20
+| 02/Feb/2020, 23:20
+moonspell001
+| 0 | 2k | No hay respuestas |
+Reglamento de torneo Lance Commander 2020
+Por: moonspell001 , el 07/Ene/2020, 23:10
+| 07/Ene/2020, 23:10
+moonspell001
+| 0 | 2k | No hay respuestas |
+Contactar con el administrador de esta comunidad
+Ahora son las 21:25 UTC+01:00
+Powered by miarroba.com versión 1.9.9
+
+## ASOCIACION EL OJO DEL TERROR - Reglamento Concurso de pintura BTRH 2020 - BATTLETECH RISING HISPANIA
+
+- Local file: `pages/bt_rising_hispania/bt_rising_hispania_thread_13016760_13016760_reglamento_concurso_de_pintura_btrh_2020_20261218.html`
+- Source: https://elojodelterror.mforos.com/2152576/13016760-reglamento-concurso-de-pintura-btrh-2020/
+- Live fetch: 20261218090000 UTC
+
+Foros
+ASOCIACIÓN OJO DEL TERROR
+Normas del Ojo Del Terror
+Presentaciones
+Tablón
+WARGAMES
+Wargames en General
+BATTLETECH RISING HISPANIA
+Partidas confirmadas
+Guantes en el suelo
+Infinity
+Warhammer 40k & Fantasy
+JUEGOS DE MESA
+Juegos de mesa, cartas y rol
+Kedadas
+ROL
+Rol en general
+Sesiones Rol
+EL PÁRAMO
+Eventos y Torneos
+Galería Fotográfica
+Pintura, escenografía y conversiones
+Compro - Vendo - Cambio
+Off - Topic
+Noticias
+Calendario
+Nuevos mensajes
+Buscar
+Usuarios
+Entrar Regístrate
+ASOCIACIÓN OJO DEL TERROR
+WARGAMES Y JUEGOS DE MESA
+GETAFE
+Conectar usuario
+Menú
+Foros
+Noticias
+Calendario
+Nuevos mensajes
+Buscar
+Usuarios
+|
+Inicio
+WARGAMES
+BATTLETECH RISING HISPANIA
+Buscar
+|
+Reglamento Concurso de pintura BTRH 2020
+Responder
+|
+moonspell001
+Admin - Directivo del Ojo Del Terror
+Mensajes: 912
+#1
+• 02/Feb/2020, 23:20 • Editado por moonspell001
+Publicamos el reglamento del concurso de pintura
+BASES LEGALES PARA EL
+CONCURSO DE PINTURA BATTLETECH RISING HISPANIA 2020
+El presente concurso está organizado por la asociación Ojo del Terror, asociación sin ánimo de lucro durante las jornadas Battletech Rising Hispania del 28 de febrero al 01 de marzo de 2020, en el centro cívico Leoncio Rojas 19 de Getafe.
+El concurso estará orientado a trabajos de pintura relacionados con el juego de mesa Battletech.
+1.- Forma de participación
+La entrega de los trabajos se realizará el viernes 28 de febrero de 19:00 a 20:30 y el sábado 29 de febrero de 11:00 a 12:30, en el propio centro cívico Leoncio Rojas de Getafe
+-          Se podrá presentar como máximo una lanza de mechs (cuatro figuras) por participante o su equivalente en el resto de vehículos del juego.
+-          La entrega de trabajos se realizará en la recepción del evento. Donde la organización se hará cargo de ellos y entregará a cada participante un código numérico de identificación de cada figura.
+-          Las miniaturas estarán expuestas durante el evento en la sala determinada a tal fín.
+-          Se podrá presentar al concurso cualquier miniatura oficial de battletech, ya sea actual o antigua. No se permitirán miniaturas no oficiales.
+-          La recogida de los trabajos se realizará el sábado 29 de 20:30 a 21:00 y el domingo 01 de marzo de 11:30 a 13:00, presentando el resguardo correspondiente.
+-          La organización del presente torneo queda excluida del mismo.
+-          Las obras presentadas quedarán a cargo de la organización y serán tratadas con el mayor cuidado posible. Aun así, la organización no se hace responsable de posibles desperfectos que puedan ocasionarse en los trabajos, ni de posibles sustracciones de las mismas.
+-          Las piezas podrán ser fotografiadas y mostradas en medios por parte de la organización y de los medios de prensa presentes en el evento.
+2.- Lugar de celebración
+El presente concurso tendrá lugar el día 28 de febrero en el marco de las II jornadas Battletech Rising Hispania, que tendrá lugar los días 28 de febrero al 01 de marzo de 2020
+3.- Inscripciones
+La inscripción en el concurso podrá hacerse a través del correo electrónico de la organización infobtrh@gmail.com  bien en el propio stand de recepción en el propio evento en los horarios indicados en el punto 1
+La inscripción será 100% gratuita
+4.- Categorías
+El concurso constará de una categoría única, con premios para los tres primeros clasificados
+5.- Jurado
+El jurado será el propio público asistente al evento, pudiendo votar a las tres figuras que más les gusten mediante una papeleta que proporcionará la organización y que podrán depositar en una urna ubicada en la zona de exposición dedicada a tal evento.
+Empates, en caso de empates, la organización otorgará un voto al trabajo que considere mejor para deshacer dicho empate.
+La decisión del jurado será irrevocable
+6.- Recuento de votos
+El sábado 29 a partir de las 20:00 la organización del concurso contabilizará los votos y anunciará los ganadores, procediendo a la entrega de premios a las 20:30
+7.- Premios
+Diploma Oro, Plata y bronce para los tres primeros clasificados y premio para el primer clasificado
+Set de pintura de para primer y segundo clasificados, entregado por nuestro patrocinador, pinturas MIG Jiménez
+8.- Causas de fuerza mayor
+La organización se reserva el derecho de anular el concurso, cuando concurran causas que así lo aconsejen, sin que ello pueda ser causa de reclamación alguna
+9.- Modificación de las bases
+La organización se reserva el derecho de efectuar, en cualquier momento, cualesquiera modificaciones, supresiones y/o adiciones a las presentes bases.
+10.- Aceptación de las bases
+La participación en el concurso supone la plena aceptación de las bases, quedando la organización facultada para resolver cualquier eventualidad no prevista en las mismas.
+Arriba
+Responder
+|
+ATENCIÓN: Este tema no tiene actividad desde hace más de 6 MESES,
+te recomendamos abrir un nuevo tema en lugar de responder al actual
+|
+Inicio
+WARGAMES
+BATTLETECH RISING HISPANIA
+|
+Opciones:
+Suscribir
+Ir al subforo:
+Normas del Ojo Del Terror Presentaciones Tablón Wargames en General BATTLETECH RISING HISPANIA Partidas confirmadas Guantes en el suelo Infinity Warhammer 40k & Fantasy Juegos de mesa, cartas y rol Kedadas Rol en general Sesiones Rol Eventos y Torneos Galería Fotográfica Pintura, escenografía y conversiones Compro - Vendo - Cambio Off - Topic
+|
+Permisos:
+TU NO PUEDES Escribir nuevos temas
+TU NO PUEDES Responder a los temas
+TU NO PUEDES Editar tus propios mensajes
+TU NO PUEDES Borrar tus propios mensajes
+Temas similares |
+Tema | Autor | Respuestas | Visitas | Última respuesta |
+Reglamento torneo BTRH 2020
+Por: moonspell001 , el 07/Ene/2020, 23:12
+| 07/Ene/2020, 23:12
+moonspell001
+| 0 | 2k | No hay respuestas |
+Reglamento de torneo Lance Commander 2020
+Por: moonspell001 , el 07/Ene/2020, 23:10
+| 07/Ene/2020, 23:10
+moonspell001
+| 0 | 2k | No hay respuestas |
+Bases concurso pintura
+Por: moonspell001 , el 12/Feb/2019, 13:45
+| 12/Feb/2019, 13:45
+moonspell001
+| 2 | 2k |
+13/Feb/2019, 22:04
+moonspell001 |
+Contactar con el administrador de esta comunidad
+Ahora son las 21:25 UTC+01:00
+Powered by miarroba.com versión 1.9.9
+
+## ASOCIACION EL OJO DEL TERROR - MANUAL PARA BATTLETECH IBERIAN PRIDE - BATTLETECH RISING HISPANIA
+
+- Local file: `pages/bt_rising_hispania/bt_rising_hispania_thread_13016778_13016778_manual_para_battletech_iberian_pride_20261218.html`
+- Source: https://elojodelterror.mforos.com/2152576/13016778-manual-para-battletech-iberian-pride/
+- Live fetch: 20261218090000 UTC
+
+Foros
+ASOCIACIÓN OJO DEL TERROR
+Normas del Ojo Del Terror
+Presentaciones
+Tablón
+WARGAMES
+Wargames en General
+BATTLETECH RISING HISPANIA
+Partidas confirmadas
+Guantes en el suelo
+Infinity
+Warhammer 40k & Fantasy
+JUEGOS DE MESA
+Juegos de mesa, cartas y rol
+Kedadas
+ROL
+Rol en general
+Sesiones Rol
+EL PÁRAMO
+Eventos y Torneos
+Galería Fotográfica
+Pintura, escenografía y conversiones
+Compro - Vendo - Cambio
+Off - Topic
+Noticias
+Calendario
+Nuevos mensajes
+Buscar
+Usuarios
+Entrar Regístrate
+ASOCIACIÓN OJO DEL TERROR
+WARGAMES Y JUEGOS DE MESA
+GETAFE
+Conectar usuario
+Menú
+Foros
+Noticias
+Calendario
+Nuevos mensajes
+Buscar
+Usuarios
+|
+Inicio
+WARGAMES
+BATTLETECH RISING HISPANIA
+Buscar
+|
+MANUAL PARA BATTLETECH IBERIAN PRIDE
+Responder
+|
+moonspell001
+Admin - Directivo del Ojo Del Terror
+Mensajes: 912
+#1
+• 05/Jun/2020, 12:10
+Hola a todos Nos complace presentar desde BTRH el primer manual que hemos creado para complementar el universo Battletech. Se trata de un manual basado en los grandes logros militares de la historia española. Con nuevos mechs y unidades para complementar y dar más sabor tanto a tus partidas de tablero como de rol en Battletech
+Te presentamos el IBERIAN PRIDE
+https://documentcloud.adobe.com/lin[....]3ab4c65-9988-4960-9c55-7ecea3c51a28
+Arriba
+Responder
+|
+ATENCIÓN: Este tema no tiene actividad desde hace más de 6 MESES,
+te recomendamos abrir un nuevo tema en lugar de responder al actual
+|
+Inicio
+WARGAMES
+BATTLETECH RISING HISPANIA
+|
+Opciones:
+Suscribir
+Ir al subforo:
+Normas del Ojo Del Terror Presentaciones Tablón Wargames en General BATTLETECH RISING HISPANIA Partidas confirmadas Guantes en el suelo Infinity Warhammer 40k & Fantasy Juegos de mesa, cartas y rol Kedadas Rol en general Sesiones Rol Eventos y Torneos Galería Fotográfica Pintura, escenografía y conversiones Compro - Vendo - Cambio Off - Topic
+|
+Permisos:
+TU NO PUEDES Escribir nuevos temas
+TU NO PUEDES Responder a los temas
+TU NO PUEDES Editar tus propios mensajes
+TU NO PUEDES Borrar tus propios mensajes
+Temas similares |
+No se han encontrado temas similares
+|
+Contactar con el administrador de esta comunidad
+Ahora son las 21:25 UTC+01:00
+Powered by miarroba.com versión 1.9.9
+
+## ASOCIACION EL OJO DEL TERROR - Reglamento introductorio Alpha Strke en castellano - BATTLETECH RISING HISPANIA
+
+- Local file: `pages/bt_rising_hispania/bt_rising_hispania_thread_13016784_13016784_reglamento_introductorio_alpha_strke_en_castellano_20261218.html`
+- Source: https://elojodelterror.mforos.com/2152576/13016784-reglamento-introductorio-alpha-strke-en-castellano/
+- Live fetch: 20261218090000 UTC
+
+Foros
+ASOCIACIÓN OJO DEL TERROR
+Normas del Ojo Del Terror
+Presentaciones
+Tablón
+WARGAMES
+Wargames en General
+BATTLETECH RISING HISPANIA
+Partidas confirmadas
+Guantes en el suelo
+Infinity
+Warhammer 40k & Fantasy
+JUEGOS DE MESA
+Juegos de mesa, cartas y rol
+Kedadas
+ROL
+Rol en general
+Sesiones Rol
+EL PÁRAMO
+Eventos y Torneos
+Galería Fotográfica
+Pintura, escenografía y conversiones
+Compro - Vendo - Cambio
+Off - Topic
+Noticias
+Calendario
+Nuevos mensajes
+Buscar
+Usuarios
+Entrar Regístrate
+ASOCIACIÓN OJO DEL TERROR
+WARGAMES Y JUEGOS DE MESA
+GETAFE
+Conectar usuario
+Menú
+Foros
+Noticias
+Calendario
+Nuevos mensajes
+Buscar
+Usuarios
+|
+Inicio
+WARGAMES
+BATTLETECH RISING HISPANIA
+Buscar
+|
+Reglamento introductorio Alpha Strke en castellano
+Responder
+|
+moonspell001
+Admin - Directivo del Ojo Del Terror
+Mensajes: 912
+#1
+• 21/Sep/2020, 15:49
+Buenas
+Estos meses los chicos de BTRH pese al confinamiento no hemos estado para nada inactivos, el manual Iberian Pride, el podcast BTRH Chanel y ahora os traemos la traducción al castellano del reglamento introductorio de Battletech Alpha Strike
+Se trata de un reglamento que te enseña practicamente todo lo necesario para jugar al sistema Alpha Strike, una vez dominado este reglamento, pasar al reglamento completo es bastante sencillo ya que el núcleo lo tendrás aprendido
+Aquí está el enlace para descargar el archivo
+Arriba
+Responder
+|
+ATENCIÓN: Este tema no tiene actividad desde hace más de 6 MESES,
+te recomendamos abrir un nuevo tema en lugar de responder al actual
+|
+Inicio
+WARGAMES
+BATTLETECH RISING HISPANIA
+|
+Opciones:
+Suscribir
+Ir al subforo:
+Normas del Ojo Del Terror Presentaciones Tablón Wargames en General BATTLETECH RISING HISPANIA Partidas confirmadas Guantes en el suelo Infinity Warhammer 40k & Fantasy Juegos de mesa, cartas y rol Kedadas Rol en general Sesiones Rol Eventos y Torneos Galería Fotográfica Pintura, escenografía y conversiones Compro - Vendo - Cambio Off - Topic
+|
+Permisos:
+TU NO PUEDES Escribir nuevos temas
+TU NO PUEDES Responder a los temas
+TU NO PUEDES Editar tus propios mensajes
+TU NO PUEDES Borrar tus propios mensajes
+Temas similares |
+No se han encontrado temas similares
+|
+Contactar con el administrador de esta comunidad
+Ahora son las 21:25 UTC+01:00
+Powered by miarroba.com versión 1.9.9
+
+## ASOCIACION EL OJO DEL TERROR - JORNADAS BTRH 2021 - BATTLETECH RISING HISPANIA
+
+- Local file: `pages/bt_rising_hispania/bt_rising_hispania_thread_13016790_13016790_jornadas_btrh_2021_20261218.html`
+- Source: https://elojodelterror.mforos.com/2152576/13016790-jornadas-btrh-2021/
+- Live fetch: 20261218090000 UTC
+
+Foros
+ASOCIACIÓN OJO DEL TERROR
+Normas del Ojo Del Terror
+Presentaciones
+Tablón
+WARGAMES
+Wargames en General
+BATTLETECH RISING HISPANIA
+Partidas confirmadas
+Guantes en el suelo
+Infinity
+Warhammer 40k & Fantasy
+JUEGOS DE MESA
+Juegos de mesa, cartas y rol
+Kedadas
+ROL
+Rol en general
+Sesiones Rol
+EL PÁRAMO
+Eventos y Torneos
+Galería Fotográfica
+Pintura, escenografía y conversiones
+Compro - Vendo - Cambio
+Off - Topic
+Noticias
+Calendario
+Nuevos mensajes
+Buscar
+Usuarios
+Entrar Regístrate
+ASOCIACIÓN OJO DEL TERROR
+WARGAMES Y JUEGOS DE MESA
+GETAFE
+Conectar usuario
+Menú
+Foros
+Noticias
+Calendario
+Nuevos mensajes
+Buscar
+Usuarios
+|
+Inicio
+WARGAMES
+BATTLETECH RISING HISPANIA
+Buscar
+|
+JORNADAS BTRH 2021
+Responder
+|
+moonspell001
+Admin - Directivo del Ojo Del Terror
+Mensajes: 912
+#1
+• 12/Oct/2021, 23:48
+Hola a todos
+Queremos realizar un par de anuncios que a nosotros nos parecen imporantes.
+Primero, este año 2021 finalmente no vamos a realizar las jornadas BTRH 2021.
+Llevamos varias semanas hablando y preparando material con la idea de organizarlas antes de que termine el año, pero vemos que lo que haríamos serían demasiado apresuradas, ya que aún hay muchas incognitas sobre la evolución de la actividad en el centro cívico que acoge las jornadas. En el mejor de los casos podríamos organizarlas para finales de Noviembre,(diciembre no es una opción con las navidades tan cerca) pero eso no nos dá casi tiempo para promocionarlas y para que mucha gente pueda planificarse posibles viajes a getafe a las jornadas. Asimismo estamos con el tiempo muy justo para buscar patrocinadores nuevos (aunque esto creemos que lo solucionaremos rápido).
+Así que finalmente hemos decidido postponerlas de forma que finalmente en este año 2021 no habrá Jornadas BTRH. Pero no os alarméis, no es el final, nos veremos en FEBRERO del 2022 en nuestra fecha tradicional de jornadas.
+Esperamos hacer unas grandes jornadas como las precedentes y que podáis venir y sobre todo disfrutar de ellas.
+Así que os esperamos en esa fecha
+Segundo.... no todo son malas noticias puesto que vamos a hacer lo posible porque se pueda celebrar antes de fin de año el NACIONAL DE BATTLETECH 2021. Así que os recomendamos que estéis atentos a nuestras próximas comunicaciones...
+Tower_Road
+Nuevo usuario
+Mensajes: 2
+#2
+• 26/Oct/2021, 18:56
+Muchas gracias por la información Moospell001. Es una lástima que no se puedan celebrar las jornadas este año. A la espera de saber si se podrá celebrar el NACIONAL BATTLETECH. Mientras tanto, me gustaría saber si ya habéis abierto la asociación ODT o pensáis abrirla en breve para pasarme y echar unas partidas de Battletech. Un saludo.
+moonspell001
+Admin - Directivo del Ojo Del Terror
+Mensajes: 912
+#3
+• 01/Nov/2021, 23:17
+Escrito originalmente por @Tower_Road
+Muchas gracias por la información Moospell001. Es una lástima que no se puedan celebrar las jornadas este año. A la espera de saber si se podrá celebrar el NACIONAL BATTLETECH. Mientras tanto, me gustaría saber si ya habéis abierto la asociación ODT o pensáis abrirla en breve para pasarme y echar unas partidas de Battletech. Un saludo.
+Buenas
+Finalmente el nacional también se va a celebrar en Febrero junto con las BTRH, no había tiempo de organizar algo decente. Así que finalmente lo aplazamos todo a febrero. Ya te puedo decir que estamos a tope con ello.
+Con respecto al club, abrió hace dos semanas, pero estamos en modo de prueba hasta que nos vayan dejando más libertad de acceso. De momento esta limitado a los socios. Además el centro de momento no abre los domingos, con lo cuál nos ha jorobado los domingos de Battletech... por ahora... vamos a buscar alternativas en breve
+En cuanto se reactive todo avisaremos a tope.
+Y en breve espero poder ampliar la info sobre las BTRH 2022
+Saludos
+moonspell001
+Admin - Directivo del Ojo Del Terror
+Mensajes: 912
+#4
+• 19/Nov/2021, 12:06
+Bueno ya estamos preparando las jornadas 2022.
+Más info aquí
+https://elojodelterror.mforos.com/2111817/13016794-jornadas-btrh-2022/
+y en facebook
+Log in or sign up to view
+See posts, photos and more on Facebook.
+Arriba
+Responder
+|
+ATENCIÓN: Este tema no tiene actividad desde hace más de 6 MESES,
+te recomendamos abrir un nuevo tema en lugar de responder al actual
+|
+Inicio
+WARGAMES
+BATTLETECH RISING HISPANIA
+|
+Opciones:
+Suscribir
+Ir al subforo:
+Normas del Ojo Del Terror Presentaciones Tablón Wargames en General BATTLETECH RISING HISPANIA Partidas confirmadas Guantes en el suelo Infinity Warhammer 40k & Fantasy Juegos de mesa, cartas y rol Kedadas Rol en general Sesiones Rol Eventos y Torneos Galería Fotográfica Pintura, escenografía y conversiones Compro - Vendo - Cambio Off - Topic
+|
+Permisos:
+TU NO PUEDES Escribir nuevos temas
+TU NO PUEDES Responder a los temas
+TU NO PUEDES Editar tus propios mensajes
+TU NO PUEDES Borrar tus propios mensajes
+Temas similares |
+Tema | Autor | Respuestas | Visitas | Última respuesta |
+VII JORNADAS BTRH 2026
+Por: moonspell001 , el 28/Dic/2025, 15:53
+| 28/Dic/2025, 15:53
+moonspell001
+| 1 | 618 |
+28/Dic/2025, 15:55
+moonspell001 |
+Jornadas Battletech Rising Hispania 2024 o V BTRH
+Por: moonspell001 , el 01/Ene/2024, 20:15
+| 01/Ene/2024, 20:15
+moonspell001
+| 5 | 19k |
+25/Ene/2024, 17:39
+moonspell001 |
+Contactar con el administrador de esta comunidad
+Ahora son las 21:25 UTC+01:00
+Powered by miarroba.com versión 1.9.9
+
+## ASOCIACION EL OJO DEL TERROR - Jornadas Battletech Rising Hispania 2024 o V BTRH - BATTLETECH RISING HISPANIA
+
+- Local file: `pages/bt_rising_hispania/bt_rising_hispania_thread_13016860_13016860_jornadas_battletech_rising_hispania_2024_o_v_btrh_20261218.html`
+- Source: https://elojodelterror.mforos.com/2152576/13016860-jornadas-battletech-rising-hispania-2024-o-v-btrh/
+- Live fetch: 20261218090000 UTC
+
+Foros
+ASOCIACIÓN OJO DEL TERROR
+Normas del Ojo Del Terror
+Presentaciones
+Tablón
+WARGAMES
+Wargames en General
+BATTLETECH RISING HISPANIA
+Partidas confirmadas
+Guantes en el suelo
+Infinity
+Warhammer 40k & Fantasy
+JUEGOS DE MESA
+Juegos de mesa, cartas y rol
+Kedadas
+ROL
+Rol en general
+Sesiones Rol
+EL PÁRAMO
+Eventos y Torneos
+Galería Fotográfica
+Pintura, escenografía y conversiones
+Compro - Vendo - Cambio
+Off - Topic
+Noticias
+Calendario
+Nuevos mensajes
+Buscar
+Usuarios
+Entrar Regístrate
+ASOCIACIÓN OJO DEL TERROR
+WARGAMES Y JUEGOS DE MESA
+GETAFE
+Conectar usuario
+Menú
+Foros
+Noticias
+Calendario
+Nuevos mensajes
+Buscar
+Usuarios
+|
+Inicio
+WARGAMES
+BATTLETECH RISING HISPANIA
+Buscar
+|
+Jornadas Battletech Rising Hispania 2024 o V BTRH
+Responder
+|
+moonspell001
+Admin - Directivo del Ojo Del Terror
+Mensajes: 912
+#1
+• 01/Ene/2024, 20:15
+Saludos a todos
+Este año 2024 durante los días 17 y 18 de Febrero tendrán lugar en las instalaciones del ojo del terror de getafe las V BTRH.
+Las quintas jornadas ya... parece mentira que tras todo lo que hemos pasado y sufrido lleguemos a este punto, pero aquí estamos. Cuatro jornadas previas y un año de parón como conscuencia del coronavirus... Pues esto hay que disfrutarlo. Os esperamos a todos tanto si os gusta battltetech como si no, seréis bienvenidos. Durante esos días tendremos el campeonato clásico de Battletech, incorporaremos por primera vez un campeonato de Alpha Strike. También haremos las carreras de mechs en el circo mariano, tendremos partida de rol de battletech y más cositas....
+Os esperamos
+moonspell001
+Admin - Directivo del Ojo Del Terror
+Mensajes: 912
+#2
+• 01/Ene/2024, 20:20
+moonspell001
+Admin - Directivo del Ojo Del Terror
+Mensajes: 912
+#3
+• 17/Ene/2024, 20:54 • Editado por moonspell001
+BASES TORNEO BATTLETECH BTRH 2024
+Versión 3.0
+El torneo de battletech de la V edición de las jornadas BTRH se realizará el día 17 de Febrero de 2024 en el salón de actos del centro cívico Leoncio Rojas entre las 10:00 y las 20:00.
+-Inscripción 10€
+-Para el mismo se realizarán dos listas, la primera de ella con un máximo 2500 puntos de Battlevalue 2 (BV2), la segunda lista se realizará con un máximo de 3500 puntos de Battlevalue 2 (BV2).
+-Las listas se realizarán siguiendo la aplicación MUL www.masterunitlist.info
+- En el momento de realizar la lista se seleccionará una afiliación que será la que se utilizará para seleccionar los mechs de las listas. Las afiliaciones disponibles serán todas de la esfera interior existentes en 3025, excluyendo Comstar y Palabra de Blake (debido a que en sus listas de 3025 aparecen mech con tecnología avanzada). No se permitirá afiliación de clanes.
+- Para la selección de mechs aplicaremos en MUL el filtro facción donde seleccionaremos la elegida y a continuación, para la lista de 2500 puntos restringiremos a era 2901-3019 (late succession war – lostech). Para la lista de 3500 puntos se restringirá a era 3050-3061 (clan invasión)
+-No se permiten mechs de los denominados “únicos” o con nombre propio, como por ejemplo el Centurion CN-9 Yen Lo wang
+-Las listas deberán estar compuestas por un mínimo de dos battlemech y un máximo de cuatro battlemech. Se recuerda que solo se permiten battlemech en el torneo.
+-El día del torneo cada jugador deberá llevar dos copias de cada lista al torneo.
+-Las habilidades de pilotaje y de disparo de los pilotos no podrán tener un valor por debajo de tres ni por encima de cinco. Adicionalmente no podrá haber más de un número de diferencia entre ellas. Es decir, no podrá haber pilotos con habilidad de disparo 3 y habilidad de pilotaje 5 ya que hay dos puntos de diferencia entre ellos. Si sería válido un piloto con habilidad de disparo 4 y pilotaje 5.
+- Se permitirá el uso de Proxys y miniaturas de impresión 3D. En el caso de proxys se pide a los jugadores que en la medida de lo posible el mech que se emplea de proxy sea del mismo tipo que el representado, es decir, si se utiliza un mech pesado que el proxy sea también un mech pesado.
+- No se podrá repetir más de dos chasis en total entre las dos listas. Por ejemplo, si se incluyen dos archer en la primera lista, no se podrá repetir en la segunda lista y viceversa. Si por ejemplo se incluye un archer en la primera lista entre otros chasis, se podría incluir un segundo archer (mismo modelo o diferente) en la segunda lista.
+- Se utilizarán las reglas contenidas en el Battlemech manual, sin reglas opcionales y se restringirá la munición especial, pudiendo emplear como única munición especial misiles inferno y deberá quedar indicado al principio de cada partida si se lleva dicha munición, donde está almacenada, que cantidad y que afuste la dispara.
+Se recuerda a los jugadores que el máximo de calor que puede recibir un mech por causas externas no puede superar los 15 puntos de calor.
+-El torneo constará de un total de tres rondas, con una duración de hora y media las dos primeras y de dos horas y media la tercera ronda.
+En la primera ronda se empleará la lista de 2500 puntos de BV
+En la segunda ronda se utilizará la lista de 3500 puntos de BV
+En la tercera ronda se utilizarán las dos listas sumando un total de 6000 puntos de BV.
+Una vez transcurrido el tiempo indicado se darán por terminadas las partidas indistintamente del estado en que se encuentren, no se podrá resolver ninguna tirada adicional, ni asignar daños, ni calor. Cualquier continuación no autorizada de las partidas conllevará un aviso, si se continua la partida se procederá a sancionar a los jugadores con un ko y se considerará la partida perdida para ambos y se les asignará un BV negativo equivalente a la mitad del BV de la fuerza desplegada como puntuación final de la misma.
+-Se ruega a los jugadores que sean deportivos y desde la organización se sancionará a aquellos jugadores que actúen de forma anticompetitiva. En primer lugar, recibirá un aviso y si continua con dicha actitud será sancionado. Por ejemplo, si se detecta que un jugador evita de forma deliberada y continua el combate sufrirá una sanción igual a la reducción del 50% de la puntuación obtenida.
+-La organización de las partidas será de forma aleatoria el primer enfrentamiento. A partir de ahí se procederá de la siguiente forma:
+-Los ganadores de la primera ronda se enfrentarán entre sí en la segunda ronda y los ganadores de la segunda ronda se enfrentarán entre sí en la tercera ronda. En caso de que no fuesen jugadores pares se enfrentarán con aquel jugador de la ronda precedente que haya perdido y mayor puntuación haya obtenido.
+-Si un jugador se inscribe en el torneo y finalmente no acude al mismo, no se procederá a la devolución de la inscripción y se dará por perdido cualquier regalo por inscripción al que se pudiera optar, quedando este en poder de la organización y se integrará en el pool de premios para el resto de jugadores.
+-Las listas que se utilizarán en el torneo serán las existentes en los TRO oficiales de catalyst. No se aceptarán listas impresas en aplicaciones de terceros como Flech sheets o similares. En el MUL se indica en que TRO aparece cada una de las fichas oficiales. En caso de no tener acceso al mismo, contactar con la organización y está se hará cargo de hacer llegar dicha ficha en formato catalyst.Hacemos esto debido a que hemos detectado que en alguna aplicación los modelos no coinciden con el TRO actual, son casos muy puntuales, pero ante la duda mejor prevenir que curar.
+-Para formalizar la inscripción y el envío de listas se contactará con el correo BTRHmedia@gmail.com . Desde donde se indicarán las instrucciones para al abono de la inscripción.
+-La inscripción y las listas se deberán haberse formalizado mediante el pago y el envío de fichas antes del 05 de Febrero de 2024 a las 23:59. Se recuerda a los jugadores que la organización precisa de tiempo para validar la legalidad de las listas y organizar material necesario para el mejor desarrollo de las distintas actividades.
+-La organización se reserva el derecho de modificar las presentes bases sin previo aviso para eliminar o incluir epígrafes que sirvan para solventar dudas y posibles erratas en el documento.
+-La inscripción al torneo conlleva la aceptación de las presentes bases.
+Sistema de puntuación torneo BTRH 2024
+Mech destruido                                              100% de BV
+Mech Crippled/Daño incapacitante                   65% de BV
+Dañado (la suma total de puntos obtenidos por BV en esta categoría no podrá superar el 40% del BV total del mech, el exceso de puntos de BV se ignorarán)
+-Extremidad superior amputada            10% de BV
+-Extremidad inferior amputada              20% de BV
+-Estructura interna en una localización
+le quedan 5 o menos puntos de daño
+y ha recibido al menos un impacto.       10% de BV
+-Impacto crítico en localización
+NO vital                                                5% de BV
+-Impacto crítico en localización
+Vital                                                    10% de BV
+Un mech solamente puede puntuar en una de las tres categorías, no siendo compatibles entre sí. Siempre se puntuará en la categoría que mayor daño haya generado en el mech.
+Que entendemos por localización no vital, toda aquel impacto critico recibido en el mech excluyendo, giroscopio, soporte vital y reactor.
+Cuando nos referimos a estructura interna en una localización le quedan 5 o menos puntos de daño, siempre que el blindaje frontal haya sido totalmente destruido en esa localización. Además, el indicar lo de que haya recibido al menos un impacto es debido a que hay algunos mechs que tienen menos de cinco puntos de daño de serie en algunas localizaciones, de manera que dejamos claro que la localización debe haber recibido daño previamente.
+Se reproducen a continuación las reglas del Battlemech manual relativas al daño incapacitante o crippled
+DAÑO INCAPACITANTE O CRIPPLED
+El daño crippled (incapacitante) se define como uno o más de los siguientes:
+4 o más puntos de daño al Mechwarrior.
+La destrucción de todas las ranuras críticas de sensores.
+Un impacto crítico en un giroscopio y en el motor.
+Dos impactos críticos en el motor.
+Una localización de torso lateral es destruida.
+Daño a la estructura interna en tres o más extremidades o en dos o más localizaciones del torso (el daño a la estructura interna del torso no cuenta como daño paralizante si esa localización todavía tiene blindaje frontal).
+La pérdida de todas las armas. Esta condición se activa si un Mech pierde todas las armas (ya sea por daño o por agotamiento de municiones) con un alcance superior a cinco hexágonos y si ya no puede causar más de 5 puntos de daño combinado de las armas restantes. Esto no se aplica si el Mech no comenzó con la capacidad de hacer 5 o más daños, o la capacidad de hacer daño a un alcance superior a cinco hexágonos; en este caso, el Mech nunca puede cumplir esta condición.
+moonspell001
+Admin - Directivo del Ojo Del Terror
+Mensajes: 912
+#4
+• 17/Ene/2024, 20:55
+Como seleccionar unidades en MUL
+moonspell001
+Admin - Directivo del Ojo Del Terror
+Mensajes: 912
+#5
+• 17/Ene/2024, 20:56
+Ejemplo del sistema de puntuación
+moonspell001
+Admin - Directivo del Ojo Del Terror
+Mensajes: 912
+#6
+• 25/Ene/2024, 17:39
+COMUNICADO ACLARATORIO SOBRE LAS BASES DEL TORNEO BTRH
+Hola a todos, en estos días estamos recibiendo múltiples consultas de jugadores sobre la “legalidad” de determinados mechs en el torneo de battletech classic.
+Analizando dichas consultas hemos detectado que en los listados de mechs disponibles en para la primera ronda hay casos muy puntuales de mechs que no cumplen los requisitos deseados para el campeonato. Son casos muy muy concretos, pero representan mechs que pueden ser desequilibrantes en la primera ronda.
+Antes de continuar, queremos agradecer a todos los jugadores que nos están haciendo llegar sus dudas y consultas ya que nos están sirviendo para afinar las bases y dejarlas más claras y entendibles.
+En base a lo anterior y en pro de la competitividad sana e igualitaria entre todos hemos decidido añadir la siguiente aclaración en las bases que puede afectar a determinados jugadores en varias de sus elecciones.
+En primera ronda solamente se podrán seleccionar mechs con tecnología introductoria.
+En ningún caso se pueden seleccionar los mechs denominados “heroicos” o con nombre propio, como el centurión CN5 Yen Lo Wang o el Marauder Bounty hunter.
+En segunda ronda los mechs seleccionables son aquellos que tengan tecnología introductoria o estándar, no siendo elegibles mechs de tecnología experimental.
+Se recuerda a los jugadores que las reglas que se van a emplear son las del Battlemech manual, que a efectos de juego son las consideradas como tecnología estándar (los antiguos nivel 1 y nivel 2), por lo que cualquier elección de tecnología que no sea introductoria o estándar no es elegible.
+Igualmente, no se contempla el uso de artillería ni misiles Arrow IV en el torneo, si se selecciona algún mech que lleve este tipo de equipo no podrá emplearse en las partidas.
+Muchas gracias
+Organización BTRH
+Arriba
+Responder
+|
+ATENCIÓN: Este tema no tiene actividad desde hace más de 6 MESES,
+te recomendamos abrir un nuevo tema en lugar de responder al actual
+|
+Inicio
+WARGAMES
+BATTLETECH RISING HISPANIA
+|
+Opciones:
+Suscribir
+Ir al subforo:
+Normas del Ojo Del Terror Presentaciones Tablón Wargames en General BATTLETECH RISING HISPANIA Partidas confirmadas Guantes en el suelo Infinity Warhammer 40k & Fantasy Juegos de mesa, cartas y rol Kedadas Rol en general Sesiones Rol Eventos y Torneos Galería Fotográfica Pintura, escenografía y conversiones Compro - Vendo - Cambio Off - Topic
+|
+Permisos:
+TU NO PUEDES Escribir nuevos temas
+TU NO PUEDES Responder a los temas
+TU NO PUEDES Editar tus propios mensajes
+TU NO PUEDES Borrar tus propios mensajes
+Temas similares |
+Tema | Autor | Respuestas | Visitas | Última respuesta |
+II JORNADAS BATTLETECH RISING HISPANIA 28-29 FEB Y 01 MARZO 2020
+Por: moonspell001 , el 24/Dic/2019, 17:15
+| 24/Dic/2019, 17:15
+moonspell001
+| 1 | 2k |
+24/Dic/2019, 17:24
+moonspell001 |
+MW : Rising Hispania
+Por: ATA_agresor , el 02/Feb/2019, 19:11
+| 02/Feb/2019, 19:11
+ATA_agresor
+| 0 | 2k | No hay respuestas |
+VII JORNADAS BTRH 2026
+Por: moonspell001 , el 28/Dic/2025, 15:53
+| 28/Dic/2025, 15:53
+moonspell001
+| 1 | 618 |
+28/Dic/2025, 15:55
+moonspell001 |
+JORNADAS BTRH 2021
+Por: moonspell001 , el 12/Oct/2021, 23:48
+| 12/Oct/2021, 23:48
+moonspell001
+| 3 | 2k |
+19/Nov/2021, 12:06
+moonspell001 |
+Contactar con el administrador de esta comunidad
+Ahora son las 21:25 UTC+01:00
+Powered by miarroba.com versión 1.9.9
+
+## ASOCIACION EL OJO DEL TERROR - VII JORNADAS BTRH 2026 - BATTLETECH RISING HISPANIA
+
+- Local file: `pages/bt_rising_hispania/bt_rising_hispania_thread_13313192_13313192_vii_jornadas_btrh_2026_20261218.html`
+- Source: https://elojodelterror.mforos.com/2152576/13313192-vii-jornadas-btrh-2026/
+- Live fetch: 20261218090000 UTC
+
+Foros
+ASOCIACIÓN OJO DEL TERROR
+Normas del Ojo Del Terror
+Presentaciones
+Tablón
+WARGAMES
+Wargames en General
+BATTLETECH RISING HISPANIA
+Partidas confirmadas
+Guantes en el suelo
+Infinity
+Warhammer 40k & Fantasy
+JUEGOS DE MESA
+Juegos de mesa, cartas y rol
+Kedadas
+ROL
+Rol en general
+Sesiones Rol
+EL PÁRAMO
+Eventos y Torneos
+Galería Fotográfica
+Pintura, escenografía y conversiones
+Compro - Vendo - Cambio
+Off - Topic
+Noticias
+Calendario
+Nuevos mensajes
+Buscar
+Usuarios
+Entrar Regístrate
+ASOCIACIÓN OJO DEL TERROR
+WARGAMES Y JUEGOS DE MESA
+GETAFE
+Conectar usuario
+Menú
+Foros
+Noticias
+Calendario
+Nuevos mensajes
+Buscar
+Usuarios
+|
+Inicio
+WARGAMES
+BATTLETECH RISING HISPANIA
+Buscar
+|
+VII JORNADAS BTRH 2026
+Responder
+|
+moonspell001
+Admin - Directivo del Ojo Del Terror
+Mensajes: 912
+#1
+• 28/Dic/2025, 15:53
+Saludos a todos.
+Como el título del post indica, este año haremos las séptimas jornadas BTRH, y ya van siete... madre mía... ni yo me lo creo...
+En fín, este año es particular para su realización ya que nos encontramos con que la ciudad de Getafe es una de las que, debido a normativa europea, ha tenido que implantar una zona de bajas emisiones o ZBE. Esta ZBE nos afecta de pleno, ya que el centro cívico donde realizamos las jornadas esta dentro de ella, por lo cual debemos hacer un post especial informando sobre la misma.
+Primero, ¿dónde se realizan las jornadas?
+Las jornadas se realizan en el centro cívico San Isidro de Getafe, en la Calle Leóncio Rojas 18.
+Como llegar en transporte público.
+Partiendo que se viene desde Madrid o similar, la parada de transporte público más cercana es la parada de metro Alonso de Mendoza de metro sur.  Desde allí son poco más de cinco minutos hasta llegar al centro cívico.
+En cercanías, ir a Getafe Central y desde allí enlazar de nuevo con el metro sur o andar unos 20 minutos
+En coche  con la ZBE
+Si tienes un coche con distintivo eco o cero, no tienes que preocuparte por nada, solo pones la dirección del centro en cualquier app y adelante.
+El problema es si vienes en coche con cualquier otra etiqueta que no sea esa o que no tengas, en ese caso no podrás acceder a la zona de las jornadas. La mejor solución es recurrir a aparcar lo más cercano posible. Para ello volvemos al mismo lugar que en el transporte público, lo más cercano sin ZBE es el parking de la estación de metro de alonso de mendoza y en la parte de la avenida del ferrocarril que da a las afueras del municipio. O en el parking del nuevo polideportivo, junto al instituto Matemático Puig Adam.
+En cualquiera de las localizaciones indicadas no hay ZBE y están a menos de diez minutos del centro cívico, permitiendo aparcar sin complicaciones.
+moonspell001
+Admin - Directivo del Ojo Del Terror
+Mensajes: 912
+#2
+• 28/Dic/2025, 15:55
+https://share.google/icrDVl6mXWj4pnQ2y
+Arriba
+Responder
+|
+ATENCIÓN: Este tema no tiene actividad desde hace más de 6 MESES,
+te recomendamos abrir un nuevo tema en lugar de responder al actual
+|
+Inicio
+WARGAMES
+BATTLETECH RISING HISPANIA
+|
+Opciones:
+Suscribir
+Ir al subforo:
+Normas del Ojo Del Terror Presentaciones Tablón Wargames en General BATTLETECH RISING HISPANIA Partidas confirmadas Guantes en el suelo Infinity Warhammer 40k & Fantasy Juegos de mesa, cartas y rol Kedadas Rol en general Sesiones Rol Eventos y Torneos Galería Fotográfica Pintura, escenografía y conversiones Compro - Vendo - Cambio Off - Topic
+|
+Permisos:
+TU NO PUEDES Escribir nuevos temas
+TU NO PUEDES Responder a los temas
+TU NO PUEDES Editar tus propios mensajes
+TU NO PUEDES Borrar tus propios mensajes
+Temas similares |
+Tema | Autor | Respuestas | Visitas | Última respuesta |
+JORNADAS BTRH 2021
+Por: moonspell001 , el 12/Oct/2021, 23:48
+| 12/Oct/2021, 23:48
+moonspell001
+| 3 | 2k |
+19/Nov/2021, 12:06
+moonspell001 |
+Jornadas Battletech Rising Hispania 2024 o V BTRH
+Por: moonspell001 , el 01/Ene/2024, 20:15
+| 01/Ene/2024, 20:15
+moonspell001
+| 5 | 19k |
+25/Ene/2024, 17:39
+moonspell001 |
+Contactar con el administrador de esta comunidad
+Ahora son las 21:25 UTC+01:00
+Powered by miarroba.com versión 1.9.9
+

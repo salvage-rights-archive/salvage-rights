@@ -1,0 +1,384 @@
+SOURCE: https://puntonadir.foroactivo.com/t1248-traducir-la-ficha-del-ssw
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/puntonadir/puntonadir_t1248_t1248_traducir_la_ficha_del_ssw_20261218.html
+TITLE: Traducir la ficha del SSW
+
+|
+¿Quieres reaccionar a este mensaje? Regístrate en el foro con unos pocos clics o inicia sesión para continuar. |
+El punto de encuentro de los aficionados a Battletech
+|
+Índice   Últimas imágenes   Buscar
+Buscar |
+|
+Resultados por: Mensajes Temas |
+Búsqueda avanzada |
+Registrarse   Conectarse   |
+|
+|  ::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+Traducir la ficha del SSW
+|   |
+|
++3
+Efesto
+Uriel
+majere
+7 participantes
+|
+Autor | Mensaje |
+majere
+Mensajes : 497
+|
+Tema: Traducir la ficha del SSW    Miér Jul 16, 2014 3:27 am | |
+|
+Trasteando entre los archivos del SSW he visto que los imprimibles que saca se basan en unas platillas situadas en la carpeta
+~/SSW_0.6.83/Data/Printing/*.png
+He pensado que si se traduce y maqueta respetando la colocacion de los textos, el tamaño y nombre de la imagen y
+se intercambia esta ultima por la original no seria dificil de tener un generador de fichas en castellano.
+por lo menos la ficha en blanco con los puntos de blindaje.
+Archivo RS_TW_BP.png
+Archivo Charsts.png
+Seguire estudiando el programa a ver de donde proviene la base de datos y si es factible modificarla para modificar y traducir el armamento, etc, pero aunque solo fuera la la ficha ya seria un gran abance para los que no nos manejamos con la lengua de Shakespeare. Que es algo que a los que intentas introducir en el juego les echa mucho para atras. Si ademas de entender la dinamica de juego tienen que ir buscando en la ficha concectos que tu les dices en español y en la ficha estan en ingles como que se saturan un poco, me pasa a mi que conozco el juego, como para no pasale a un novato.
+Me pondre con ello, pero ira para largo por que de retoque de imagenes como que pez y de ingle mas pez, asi que no se si lo terminare o para cuando, pero si alguien que controle quiere colaborar encantado.
+La idea final es conseguir algo como esto.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Uriel
+Mensajes : 5539
+Localización : Alpheratz
+|
+Tema: Re: Traducir la ficha del SSW    Miér Jul 16, 2014 1:52 pm | |
+|
+Una idea fabulosa.
+Yo ya ni me planteaba la posibilidad de tener fichas en castellano.
+De todos modos modificar la imagen para poner el texto traducido tiene pinta de complicado (para que quede bien, se entiene).
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Contenido patrocinado
+|
+Tema: Re: Traducir la ficha del SSW    | |
+|
+|
+|
+|
+|
+|
+majere
+Mensajes : 497
+|
+Tema: Re: Traducir la ficha del SSW    Miér Jul 16, 2014 2:56 pm | |
+|
+Ya he hecho algunos retoques pequeños en otras fichas con los programas Gimp ( Graficos) e Inkscape (Vectorial).
+Pero nunca una ficha entera.
+El proceso no me parece complicado y el resultado puede quedar decente. Lo que si es, es pesado, por que no
+esto habituado a usar programas de retoque de imagen y no se si tendre paciencia y constancia sufciente.
+Asi como hacer una traduccion correcta.
+Mi intencion es ir borrando los textos con el Gimp y sustitullendolos con la herramienta de texto del Inkscape.
+Esto lo que hara es que los textos que salen en la imagen estandas salgan siempre traducidos, no asi los que
+pertenecen a equipo, armamento, etc... que seguiran saliendo en ingles. Vamos que la Gun Machine seguira siendo
+Gun Machine en lugar de Ametralladora.
+Para modificar esto ultimo habria que acceder a las bases de datos de donde el programa recoja estos nombres y
+traducir los campos que hagan referencia a ellos (de ser posible).
+Por ahora he visto que estos puedan encontrarse en:
+~/SSW_0.6.83/Data/Equipment/*
+donde hay varios archivos con extension *.dat que pueden ser bases de datos, pero por ahora no he conseguido abrirlos
+correctamente para tratar de hacer pruevas.
+y en ~/SSW_0.6.83/Docs/*
+hay dos archivos que son bases de datos que pueden dar algun resultado estos son:
+Equipment.ods
+y Custom Equipment.ods
+se abren con excel. Tratare de trastear con ellos cambiando terminos de los campos para ver si luego estos cambios son
+recogidos al visualizar el probrama o la preimpresion de la ficha para ver que campos serian los que hay que modificar
+(de ser posible). Prueba-error.
+Si alguien tiene alguna otra idea, sugerencia, mas conocimientos de ingenieria invesa, etc..., Soy todo oidos.
+Si alguien con habilidad en tratamiento de imagen quiere colaborar o se ofrece a hacer algo, mi eterno agradecimiento
+por las horas que me evitara de enredos.
+Alguien por casualidad sabe las tipografias que usa battletech? para intentar que sea lo mas parecidas posible.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Efesto
+Mensajes : 1405
+|
+Tema: Re: Traducir la ficha del SSW    Miér Jul 16, 2014 3:01 pm | |
+|
+Wow!   Alucinante espero que el tema llegue a buen puerto.
+Lamento no poder ayudar es una idea estupenda.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+majere
+Mensajes : 497
+|
+Tema: Re: Traducir la ficha del SSW    Jue Jul 24, 2014 10:06 pm | |
+|
+La edicion de la ficha ya esta traducida y los datos salen en el sitio correcto ( todavia en ingles) desde el SSW,
+pero la base esta traducida, cuando tenga mas tiempo me pondre a ver si el resto se puede traducir y como.
+Creo que si se puede, pero ahora no tengo tiempo de ponerme a hacer prueva error que estoy metido en otros lios.
+En esta otra me acabo de dar cuenta que seria mas correcto "Caido" que "Cuerpo a tierra" Tampoco sabia muy bien
+por que terminos traducir los encabezados del cuadro de abajo. He traducido Espada u Cuchilla por sword y blade,
+pero no se si es mas correcto poner otra cosa.
+Solicito ayuda si algun termino puedes ser mejor traducido por otro y demas sujerencias
+Aparte de eso decir que probablemente despues de las LES continue con el proyecto ya sea editando la hoja de
+vehiculos, mech de 4 patas infanteria... o metiendle mano a la base de datos.
+Otra opcion es ir editando las salidas del SSW con esta ficha de base de cada una de las ficha para hacer un RS en castellano.
+Se podria empezar con el RS3025 dela caja de FASA, con los 26 de la Introductory box.
+Ya se vera.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Uriel
+Mensajes : 5539
+Localización : Alpheratz
+|
+Tema: Re: Traducir la ficha del SSW    Lun Jul 28, 2014 8:59 am | |
+|
+Respecto a la diferenciación de: "Caido" y "Cuerpo a tierra", pienso que es mas correcto "cuerpo a tierra" o poner ambas cosas "Caído/Cuerpo a tierra", mas que nada por que no es raro ver como un 'mech se pone cuerpo a tierra para protegerse, sobre todo cuando tiene que mantener una posición descubierta.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+PATXI FETT
+Mensajes : 15
+Localización : Sian
+|
+Tema: Re: Traducir la ficha del SSW    Mar Jul 29, 2014 10:45 pm | |
+|
+Majere, me parece una idea estupenda. Cuando pueda (la vida real, que nos mantiene alejados de las cosas realmente interesantes    ), le doy un vistazo y te ayudo en lo que pueda.
+Saludos!
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+majere
+Mensajes : 497
+|
+Tema: Re: Traducir la ficha del SSW    Sáb Sep 13, 2014 3:49 pm | |
+|
+A ver si alguien me puede ayudar con la traduccion y caracteristicas de un par de armas y equipos.
+El primero hace referencia al CDA-3MA CICADA. Como traduciriais
+Snub-Nose PPC
+El segundo corresponde al BattleMaster BLR-10S. Como traduciriais
+B-Pod
+Que armas y equipos son, que hacen, tienen caracteristicas especiales?
+Por otro lado comfirmar el parecier de la traduccion que he empleado en algun otro equipo por si acaso alguien
+tiene otra sugerencia mas acertada o la mia no es correcta.
+Compact Fusion Engine--Reactor Compacto
+Light Fusion Engine--Reactor Ligero
+Los equipos "Streak" el Compendiun creo que los traduce como "focal" asi eque es como lo estoy haciendo, pero
+tengo dudas.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Rinahe
+Mensajes : 5481
+Localización : Madrid, España, Terra
+|
+Tema: Re: Traducir la ficha del SSW    Sáb Sep 13, 2014 5:16 pm | |
+|
+El equipo que mencionas es demasiado "moderno" para mis gustos, así que no te puedo decir qué hacen exactamente (sarna.net te podrá ayudar)
+En cuanto a las traducciones:
+-CPP de cañón corto (o recortado)
+-Cápsula-B (o Panel-B), no estoy muy seguro del mejor modo de traducirlo...
+La traducción de los nombres de los motores están bien. Y efectivamente los 'streak' son 'focales'.
+Ánimo con las fichas!
+Rinahe
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Brian Cameron
+Mensajes : 2840
+Localización : Comunidad Valenciana
+|
+Tema: Re: Traducir la ficha del SSW    Dom Sep 14, 2014 1:47 am | |
+|
+Para leer archivos "raros" puedes utilizar Ultraedit. Va muy bien, y aunque no es gratuito, tiene una versión de prueba totalmente funcional, creo que de 1 mes.
+http://www.ultraedit.com/downloads/ultraedit_download.html
+Yo lo utilizaba para modificar el Command Conquer y ponerme dinero infinito, coste de vehiculos 1, cambiar los daños y los costes de todos los componentes... jejeje!!!
+PD: Por cierto, buen trabajo!! Lo que yo siempre he querido hacer y nunca me he puesto con ello es personalizar las fichas con la siluteta de cada mech. Recuerdo cuando empece a jugar (hace mucho tiempo, en una galaxia muy muy lejana...) tenía una ficha de un Phoenix Hawk con su silutea... No sé de donde salió, me la dio un amigo... Luego la perdí..
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+OuterSpace
+Mensajes : 13
+|
+Tema: Re: Traducir la ficha del SSW    Sáb Ene 18, 2020 9:01 pm | |
+|
+POST ACTUALIZADO
+Hola a todos,
+Retomo este tema antiguo porque, sin recordarlo, me puse a acondicionar la ficha que utiliza el programa SSW en su última versión. Brian me comentó que se había abierto un hilo en su momento pero he observado que está sin terminar (salvo que yo no lo vea y reciba luego una colleja, claro).
+Como ya la tenía lista la posteo en el hilo y si el resto realmente están pendientes, intentaré darles finalización próximamente.
+El enlace con todos los archivos:
+Mech 2P y Ejemplo
+La parte del armamento está en inglés, veré si puedo solucionarlo.
+Un saludo
+RESUMEN DE CAMBIOS: Cambio de enlaces, ligero reposicionamiento de 3 textos en la ficha, traducción de la palabra hexes y material completo para libre utilización, modificación o mejora.
+Última edición por OuterSpace el Dom Ene 19, 2020 8:33 pm, editado 2 veces |
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Uriel
+Mensajes : 5539
+Localización : Alpheratz
+|
+Tema: Re: Traducir la ficha del SSW    Dom Ene 19, 2020 2:59 pm | |
+|
+Muchas gracias por el aporte OuterSpace.
+En cuanto pueda lo pruebo. He visto que has añadido algunos detallitos que quedan muy bien.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+OuterSpace
+Mensajes : 13
+|
+Tema: Re: Traducir la ficha del SSW    Dom Ene 19, 2020 8:32 pm | |
+|
+Hola, de nuevo
+He terminado la ficha del 'Mech de 4 piernas. Subo la ficha y datos siguiendo el mismo procedimiento del post actualizado anterior.
+Se ha modificado ligeramente el espaciado del texto bajo Inventario, Armas y Equipo y se ha disminuido ligeramente la altura de la parte superior del 'Mech, en la zona de Blindaje Exterior, para evitar que se sobreescribiera con el número de casillas de blindaje que el programa sitúa en la configuración final de la ficha.
+Este es el enlace al archivo comprimido correspondiente:
+Mech 4P y Ejemplo
+Si observáis alguna errata o posibles mejoras nos ponemos al trabajo.
+Un saludo
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Uriel
+Mensajes : 5539
+Localización : Alpheratz
+|
+Tema: Re: Traducir la ficha del SSW    Jue Ene 23, 2020 9:31 pm | |
+|
+Genial
+Con esto ya lo tenemos completo.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Brian Cameron
+Mensajes : 2840
+Localización : Comunidad Valenciana
+|
+Tema: Re: Traducir la ficha del SSW    Sáb Feb 01, 2020 1:42 am | |
+|
+¡¡TIO!! ¡¡Eres un crack OuterSpace!! El resultado es genial. Por marcar un pequeñísimo detalle, las sombras de la imagen de 4 patas quizás habría que retocarlas un pelín... pero vamos, que ya es por dejar la ficha absolutamente perfecta.
+Por lo demás, ¿es una modificación para el programa o son solo las fichas?
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Contenido patrocinado
+|
+Tema: Re: Traducir la ficha del SSW    | |
+|
+|
+|
+|
+|
+|
+|
+Traducir la ficha del SSW
+|   |
+|
+Página 1 de 1 . |
+|
+Temas similares
+| |
+|
+Temas similares
+| |
+|
+»  ¿Que traducir a continuación?
+»  Ficha resumen de Chaos campaign
+»  Consulta sobre como traducir una cosa
+»  Ficha resumen Mechwarrior Destiny entre misiones usando TW/AS
+»  Ficha resumen Mechwarrior Destiny Combate a Escala de Mechs
+|
+|
+Permisos de este foro: | No puedes responder a temas en este foro.
+|
+::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+|
+::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+|
+| Cambiar a:  Seleccionar un foro | |--Enlace GHP |   |--Alistamiento |   |--BattleTech en general |   |--Wolfnet |    |--ComStar News Bureau -CNB- |   |--Noticias y Novedades |    |--Solaris VII, el Mundo del Juego |   |--Valhalla |   |--El Coliseo |   |   |--ARENA: Duelo a muerte en La Trituradora |   |   |--ARENA: Mi gozo en un ocho |   |    |   |--La Arena de Xolara |   |--Battle-ROM |   |--Academia de MechWarriors de Sun Zhang |   |--Ciudad Solaris-Zona Internacional |       |--UN COLOR, UN DESTINO |       |--LOS MERODEADORES DE MONTGOMERY |       |--BARCELONA BLUES |       |--LOS CABALLEROS DE CAMACHO |    |--Galatea, la Estrella del Mercenario |   |--Biblioteca del ICNA |   |--Parada Militar, Ciudad Imperial, Luthien |   |--Defiance Industries, Hesperus II |   |--Hellespont 'Mechs Works, Planos de Construcción |   |--Parlamento de la Liga, Atreus |   |--Mercado Negro de Partheria, Murchison |   |--Equipo del Doctor B. Banzai |   |--Skobel MechWorks |    |--Núcleo de Memoria de Helm |   |--El Espíritu de la Perditecnia, Foro de Proyectos |    |--Primer Circuito     |--Hilton Head, Planeta Tierra         |--Normas Generales del foro Punto Nadir         |--Solicitudes al Foro Punto Nadir   |
+|
+|
+|
+|
+Crear un foro gratis  |  © phpBB  |  Foro gratis de asistencia  |  Denunciar un abuso  |  Cookies  |  ForoActivo.com
+|

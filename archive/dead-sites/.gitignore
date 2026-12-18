@@ -112,3 +112,7 @@ pages/campbthist/*.pdf
 pages/hpgstation_de/*.pdf
 pages/samlib_ru/*.pdf
 pages/cargad_com/*.pdf
+
+# Pass 14 Spanish fan content (2026-12-18): raw PDF files stay local; HTML pages, extracts and English translations tracked.
+pages/puntonadir/*.pdf
+pages/classicbattletech_es/*.pdf

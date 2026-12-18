@@ -1,0 +1,414 @@
+SOURCE: https://dl.dropboxusercontent.com/s/c9r84a0w38wrut1/Dossier%20PN%203.7-Jinjiro.pdf?dl=1
+LIVE FETCH: 20261218120000 UTC
+FILE: pages/puntonadir/puntonadir_dossier_pn_3_7_jinjiro.pdf
+TITLE: Dossier PN 3.7-Jinjiro.pdf
+
+CR�DITOS                          Ricardo Navarro (Rinahe)
+                                  Sergio Garc�a (Wintermute)
+Texto:                            Sergio Garc�a (Wintermute)
+Maquetaci�n:                      Ricardo Navarro (Rinahe)
+Fotograf�as e im�genes:           Ricardo Navarro (Rinahe)
+                                  N�stor Solano (Surien)
+Logotipo y concepto Punto-Nadir:
+Logotipo Lince de Bruma:
+
+Agradecimientos:      Conoc� el juego de BattleTech a trav�s de amigo que, un buen d�a, camino
+
+de casa montados en el autob�s, me ense�� la ficha fotocopiada de un "robot" que se usaba en un
+
+juego de rol parecido a la serie de dibujos RoboTech. La ficha (un Thunderbolt de 65 t) me llam� la
+
+atenci�n inmediatamente, con sus circulitos marcando el blindaje y toda aquella informaci�n de armas y
+
+equipo. Cuando tuve la oportunidad de probar el juego, me encant�, y cuando me dejaron leer la
+
+introducci�n "Historia de la Esfera Interior" del manual de MechWarrior, ya me qued� enamorado para
+
+siempre del Universo BattleTech. Han pasado 20 a�os desde entonces, y puedo afirmar tranquilamente
+
+que �ste ha sido siempre mi juego favorito, con el que m�s he disfrutado, y con el que espero seguir
+
+divirti�ndome por el resto de mis d�as... Le doy las gracias a aquel amigo (Alberto Minaya, alias "Huma
+
+di Maverick"), y a todos aquellos verdaderos aficionados con los que he podido compartir tan buenos
+
+momentos.
+
+                                                              Ricardo Navarro (Rinahe)
+
+Battletech, Classic Battletech, BattleMech, �Mech es Copyright � de Wizkids, LLC. Fanpro y han sido utilizados sin permiso. El resto de marcas, nombres,
+im�genes, dise�os, etc., que puedan aparecer en este documento son propiedad exclusiva de sus respectivos autores y editores .Todas las ilustraciones
+expuestas pertenecen y tienen los derechos reservados a sus respectivos autores o propietarios. El presente reglamento ha sido creado por y para aficionados,
+sin ning�n tipo de �nimo de lucro. El contenido original de este documento puede ser reproducido y distribuido libremente, siempre que no se modifique y se
+cite la fuente. El presente reglamento no tiene car�cter oficial de ning�n tipo y no esta ni aprobado ni relacionado con ninguna de las empresas dedicadas al
+ramo Batletech (Wizkids y Fanpro). Los datos, ideas y reglas presentes en este reglamento no pueden ser vendidos ni sujetos a precio alguno. Punto nadir no
+se hace responsable del mal uso o abuso del material presentado en su p�gina web.
+
+                                                   http://puntonadir.foroactivo.com
+
+ERA LIGA ESTELAR      CLAN INVASION ERA  ERA DE LA JIHAD      Es una producci�n por y para
+                                                                aficionados realizada por:
+
+GUERRAS DE SUCESION GUERRA CIVIL MANFED  EDAD OSCURA
+
+                                                              &
+
+ERA DE LO NO OFICIAL      FREE WORLDS    NO CLANS ERA
+                      CONFEDERATION ERA
+
+                                                              �...Y ya sabes!. Puedes encontrarnos en:
+
+                                                               http//puntonadir.foroactivo.com
+
+
+                      INFORME DE PERSONA DE INTER�S 44A-5497228
+
+Nombre del sujeto: Jinjiro Rickenbacher
+�ltima actualizaci�n: 09-MAY-3051
+Clasificaci�n: Confidencial 3+
+Afiliaci�n del sujeto: Mercenario (originario de la Federaci�n de Soles)
+
+ El informe adjunto indica una Persona de Inter�s (PDI) con hechos relevantes para el personal de nivel
+de Confidencialidad 3 o superior. Todos estos hechos han de ser considerados como probados,
+verificados y actuales salvo indicaci�n expresa.
+
+ Por favor, t�ngase en cuenta que todas las PDI designadas con nivel de Confidencialidad 3 o superior
+son susceptibles de tener una influencia directa en la seguridad de la Sagrada Orden de la ComTecnia.
+
+ Por favor, t�ngase en cuenta tambi�n que cualquier PDI con afiliaci�n mercenaria debe ser
+considerada como potencialmente hostil hasta que su lealtad a ComStar sea verificada de forma
+fehaciente.
+
+   +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+   "Por la sangre de Blake, �de d�nde ha salido ese Commando?
+   Me ha fusilado a MCAs antes siquiera de que pudiera colocarme en la arena...
+   �Maldita sea! Estoy sangrando... y ya viene hacia m� otra vez...
+   Tendremos que darle la vuelta a esto, y�, �wakarimasu-ka?
+   O entonces ser� demasiado tarde..."
+   +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+   (Lecturas de sensores del Neurocasco del Mw Rickenbacher)
+
+
+EXPEDIENTE
+
+                                  JINJIRO
+
+                             RICKENBACHER
+
+                                                                  Rango/Posici�n: Capit�n
+
+                                                                  Fecha de Nacimiento: 19 de mayo de 2996
+
+                                                                  Afiliaci�n: Mercenario (Federaci�n de Soles)
+
+                                                                  Planeta Natal: Robinson
+
+                                                                  `Mech: VLK-QA Valkyrie/EXT-4D Exterminator
+
+                                                                  Perfil del MechWarrior
+
+                                                                             Jinjiro Rickenbacher es el �nico hijo del
+                                                                  diplom�tico davion�s Henry-Ichiro Rickenbacher,
+                                                                  agregado militar del Duque de Robinson en la
+                                                                  embajada federada en Luthien. Fruto del
+                                                                  romance secreto de Henry con la heredera del
+                                                                  imperio comercial Ichiba (una organizaci�n
+                                                                  kuritana a menudo vinculada con la yakuza),
+                                                                  Jinjiro se cri� entre las guarniciones militares de
+                                                                  la frontera y las cortes palaciegas de ambos
+                                                                  estados enfrentados. Es, por tanto, un aut�ntico
+                                                                  mestizo kuritano-davion�s, aunque f�sicamente
+                                                                  es totalmente cauc�sico. Mide 1'87m y es de
+                                                                  complexi�n ligera, con ojos casta�o-verdosos y
+                                                                  cabello oscuro, que suele llevar rapado desde la
+                                                                  mitad de la cabeza hacia atr�s siguiendo la moda
+                                                                  tradicional de los MechWarriors graduados en la
+                                                                  Academia Militar de Numenor. Habla a la
+                                                                  perfecci�n tanto el ingl�s paterno como el
+                                                                  japon�s materno, y se defiende bastante bien en
+                                                                  suecon�s desde su periodo de servicio en la
+                                                                  RLR. Jinjiro acostumbra a llevar siempre puesta
+                                                                  su equipo de MechWarrior y una pistola l�ser al
+                                                                  cinto, as� como los guantes reforzados que se
+                                                                  usan para pilotar `Mechs. Seg�n un informe
+                                                                  policial del planeta Galatea, Jinjiro tiene una serie
+                                                                  de horribles cicatrices en su costado izquierdo,
+     resultado de una pelea con varios MechWarriors davioneses que empez� a pu�etazos y acab�
+     con cuchilladas y varios disparos. Aparentemente, este incidente fue silenciado por la familia de
+     Jinjiro, y pocas personas han visto esas cicatrices o conocen su verdadero origen. A menudo el
+     Capit�n bromea diciendo que son fruto de un accidente de la adolescencia cuando fue atacado
+     por un joven ejemplar de tabirante, que estaba herido y se hab�a vuelto incontrolable.
+
+                Durante sus primeros a�os como MechWarrior, Jinjiro es adiestrado en el Condominio
+     Draconis por el afamado Tai-i Joseph Pepowsky, de los H�sares de Proserpina, amigo
+     personal de Henry Rickenbacher, que le ense�a los secretos del pilotaje de `Mechs r�pidos y
+     ligeros como el Jenner o el Phoenix-Hawk, y que imprime en el talentoso joven una disciplina y
+     un sentido del honor totalmente kuritanos. Se desconoce si durante esta �poca en el espacio
+     del Condominio Jinjiro mantuvo contacto o relaci�n con la familia de su madre o con alg�n clan
+     de yakuzas. Poco despu�s se traslada de nuevo a la Federaci�n, e ingresa en la Academia
+     Militar del planeta Numenor, cerca de la corte de Nueva Avalon.
+
+
+          Rickenbacher se grad�a con honores en 3014, y sirve durante dos a�os como jefe de
+Lanza de Reconocimiento en el Segundo Regimiento de Rangers de Robinson. Diversas
+disputas con sus compa�eros a resultas de su origen "enemigo" le llevan a no renovar con las
+FAFS, partiendo en su lugar hacia Galatea a los mandos de un VLK-QA de nueva fabricaci�n
+para iniciar una carrera como mercenario. Enseguida encuentra empleo como Teniente en la
+Lanza Ligera de Ataque de la unidad mercenaria "Las Brujas Blancas" del Comandante
+Diomedes Solow, destacando en las operaciones en Quentin y en Barlow's End, y jugando un
+papel clave en la reorganizaci�n de la unidad tras su enfrentamiento con los "Dragones de
+Wolf". Ascendido a Capit�n, Rickenbacher mantiene unidas a las tropas supervivientes y
+negocia un nuevo contrato en Galatea. En 3034 las Brujas son destinadas a defender varios
+planetas de la Rep�blica Libre de Rasalhague, frente a bandas de piratas y de guerreros Ronin
+renegados del Condominio. En el planeta Pomme de Terre, Jinjiro y su lanza desbaratan una
+operaci�n encubierta de ComStar para recuperar una Nave de Descenso de la Liga Estelar que
+hab�a sido localizada con un cargamento pr�cticamente intacto de BattleMechs de las FDLE. A
+pesar de los esfuerzos de los agentes ROM por encubrir el suceso, incluido un atentado contra
+la base de las Brujas que acaba con la explosi�n del propio Valkyrie del Capit�n, Rickenbacher
+consigue escapar con sus hombres y con un `Mech del modelo Exterminator equipado con
+tecnolog�a de Nivel 2.
+
+          De regreso a Galatea, la unidad se desbanda, y Jinjiro se traslada a Outreach donde es
+finalmente contratado por sus antiguos enemigos, los Dragones de Wolf. Desde 3036 ocupa el
+rango de Capit�n en una compa��a independiente, vinculada a las operaciones de los
+"Irregulares de Cranston Snord" en la frontera entre las Casas Marik y Steiner.
+
+VLK-QA Valkyrie y EXT-4D Exterminator
+          Rickenbacher es conocido como un
+
+h�bil piloto de `Mechs r�pidos y ligeros, con una
+habilidad innata para explotar las debilidades de
+los dise�os enemigos. El Valkyrie que Jinjiro
+pilot� hasta el 3034 era un modelo de nueva
+fabricaci�n ensamblado por la Corean en Nueva
+Avalon. Estaba pintado de color "azul horizonte"
+siguiendo el esquema propio de las Brujas
+Blancas, pero Rickenbacher orden� que dejaran
+sin repintar la secci�n inferior de las piernas del
+`Mech, que se quedaron con el patr�n de
+camuflaje rojo y negro de los Rangers de
+Robinson. El `Mech era conocido como "Mi Val".
+
+          Tras resultar totalmente destruido en un
+ataque con explosivos ejecutado por un
+comando de agentes ROM, el Valkyrie fue
+sustituido por un Exterminator de tecnolog�a de
+Nivel 2 recuperado de una nave de descenso
+estrellada de las FDLE. El Exterminator supone
+un claro avance en las capacidades de
+combate, aunque su perfil de acci�n es muy
+similar al del Valkyrie y el cambio no le supuso a
+Rickenbacher ninguna dificultad. Pintado
+completamente de negro, con el emblema de la
+cabeza del lobo en el pectoral izquierdo, el
+`Mech ha sido bautizado por los Techs de los
+Dragones en Outreach como "Wolfhound".
+
+
+                                  BATTLETECH                                                            CARACTERISTICAS DEL 'MECH
+                                                                                                        Modelo: VLK-QA Valkyrie
+                                                              Old School                                Tonelaje: 30
+
+                 E.I.  E.I.       E.I.                             BLINDAJE POSTERIOR                   Puntos de Movimiento:
+      Cabeza Torso                  Torso                                                                     Andando: 5
+                                                                                                              Corriendo: 8
+              Derecho                        Izquierdo             Torso                     Torso             Saltando: 5
+
+                                                                   Izquierdo                 Derecho
+
+                                                                   Posterior                 Posterior
+
+E.I.                                                    E.I.                  Torso Central                       ARMAMENTO
+                                                                                Posterior
+                                                                                                        N�  Tipo       Loc. Mn Cr Md Lr
+
+                                                                                                        1 AMLA 10      TI 6 7 14 21
+
+                                                                                                        1 Laser Medio BD 0 3 6 9
+
+     Brazo               Torso                            Brazo                                             MUNICION                      Eyc
+   Derecho               Central                        Izquierdo
+
+E.I.                      E.I.                               E.I.
+
+                                                                                                        Obuses de ca��n Automatico
+
+                                                                                                        Proyectiles de ametralladora
+
+                                                                                                        Salvas de MCA
+
+                                                                                                            Misiles por salva
+
+                                                                                                        Salvas de MLA          12
+
+                                                                                                            Misiles por salva 10
+
+             Pierna                Pierna                                                               MECHWARRIOR
+            Derecha               Izquierda                                                                            Nombre: J. Rickenbacher
+
+                                                                                                            Habilidad de disparo:                   3
+
+                         MODULO DE EQUIPO                                                                   Habilidad de pilotaje:                  5
+
+BRAZO IZQUIERDO                                           BRAZO DERECHO                                 Heridas: (N�mero de consciencia)
+                                                           1. Hombro
+1. Hombro                         CABEZA                1 2. Actuador brazo                             1� 2� 3� 4� 5�                6�
+                                                        2 3. Actuador antebrazo
+1 2. Actuador brazo               1. Soporte vital      3 4. Laser Medio                                (3) (5) (7) (10) (11) (Muerte)
+2 3. Actuador antebrazo           2. Sensores              5. Tira otra vez
+                                                           6. Tira otra vez                             Eyecci�n Automatica SI        NO
+
+3 4. Actuador mano                3. Cabina                1. Tira otra vez
+                                                        4 2. Tira otra vez
+5. Tira otra vez                  4. Tira otra vez      5 3. Tira otra vez                              MODULO DE TEMPERATURA INTERNA
+                                                        6 4. Tira otra vez
+6. Tira otra vez                  5. Sensores                                                            30 Desconexi�n
+                                  6. Soporte vital         5. Tira otra vez                              29
+                                                           6. Tira otra vez
+   1. Tira otra vez                                                                                      28 Explosi�n de Munici�n: se evita con 8+
+                                                                                                         27
+4 2. Tira otra vez                                                                                       26 Desconexi�n: se evita con 10+
+5 3. Tira otra vez                                                                                       25 -5 Puntos de Movimiento
+6 4. Tira otra vez
+                                                                                                         24 Modificador +4 al disparo
+   5. Tira otra vez                                                                                      23 Explosi�n de Munici�n: se evita con 6+
+                                                                                                         22 Desconexi�n: de evita con 8+
+   6. Tira otra vez                                                                                      21
+                                                                                                         20 -4 Puntos de Movimiento
+  TORSO IZQUIERDO              TORSO CENTRAL                       TORSO DERECHO                         19 Explosi�n de Munici�n: se evita con 4+
+   1. AMLA 10                  1. Reactor                                                                18 Desconexi�n: de evita con 6+
+1 2. AMLA 10                 1 2. Reactor                          1. Mun. MLA (12)                      17 Modificador +3 al disparo
+2 3. Radiador                2 3. Reactor                                                                16
+3 4. Radiador                3 4. Giroscopo             1 2.       Radiador                              15 -3 Puntos de Movimiento
+   5. Tira otra vez            5. Giroscopo             2 3.       Radiador                              14 Desconexi�n: se evita con 4+
+   6. Tira otra vez            6. Giroscopo             3 4.       Tira otra vez                         13 Modificador +2 al disparo
+                                                                   Tira otra vez                         12
+   1. Tira otra vez            1. Giroscopo               5.
+4 2. Tira otra vez           4 2. Reactor                                                                11
+5 3. Tira otra vez           5 3. Reactor                          6. Tira otra vez                      10 -2 Puntos de Movimiento
+6 4. Tira otra vez           6 4. Reactor                                                                09
+                                                          1.       Tira otra vez                         08 Modificador +1 al disparo
+   5. Tira otra vez            5. Radiador                         Tira otra vez                         07
+   6. Tira otra vez            6. Retrorreactor         4 2.       Tira otra vez
+                                                        5 3.       Tira otra vez                         06
+                                                        6 4.       Tira otra vez                         05 -1 Punto de Movimiento
+                                                                   Tira otra vez                         04
+                                                          5.
+                                                                                                         03
+                                                          6.                                             02
+                                                                                                         01
+PIERNA IZQUIERDA                  IMPACTOS EN:          PIERNA DERECHA                                   00
+1. Cadera                                                  1. Cadera
+2. Actuador muslo                 Reactor: OOO             2. Actuador muslo
+
+3. Actuador pierna                Giroscopo: OO            3. Actuador pierna
+4. Actuador pie                                            4. Actuador pie
+5. Retrorreactor                  Sensores:     OO         5. Retrorreactor
+6. Retrorreactor                                           6. Retrorreactor
+                                    TOTAL RADIADORES
+                                  OOOOOOOOOOO
+
+
+                                      BATTLETECH                                                 CARACTERISTICAS DEL 'MECH
+                                                                                                 Modelo: EXT-4D Exterminator
+                                                                  Old School                     Tonelaje: 65
+
+                  E.I.   E.I.         E.I.                  BLINDAJE POSTERIOR                   Puntos de Movimiento:
+               Torso       Cabeza          Torso                                                       Andando: 6
+             Derecho                                        Torso                     Torso            Corriendo: 9
+                             Torso       Izquierdo                                                      Saltando: 6
+E.I.                         Central                        Izquierdo                 Derecho
+                             E.I.
+        Brazo                                               Posterior                 Posterior
+      Derecho
+ E.I.                                                                  Torso Central                       ARMAMENTO
+                                                                         Posterior
+                                                     E.I.                                        N�  Tipo            Loc. Mn Cr Md Lr
+
+                                                                                                 2 Laser Medio BD 0 3 6 9
+
+                                                                                                 2 Laser Medio BI 0 3 6 9
+
+                                                                                                 1 AMLA 10           TI 6 7 14 21
+
+                                                                                                 1 Laser Ligero C 0 1 2 3
+
+                                                                                                 1 Sist. Anti-Misil TD - - - -
+
+                                                   Brazo                                             MUNICION                      Eyc
+                                                 Izquierdo
+                                                                                                 Obuses de ca��n Automatico
+                                                      E.I.
+
+                                                                                                 Proyectiles de ametralladora
+
+                                                                                                 Sistema Anti-misil  12
+
+                                                                                                 Salvas de MLA       12
+
+                                                                                                     Misiles por salva 10
+
+            Pierna                     Pierna                                                    MECHWARRIOR
+           Derecha                    Izquierda                                                                 Nombre: J. Rickenbacher
+
+                                                                                                     Habilidad de disparo:                   3
+
+                         MODULO DE EQUIPO                                                            Habilidad de pilotaje:                  3
+
+BRAZO IZQUIERDO                                        BRAZO DERECHO                             Heridas: (N�mero de consciencia)
+                                                        1. Hombro
+1. Hombro                CABEZA                      1 2. Actuador brazo                         1� 2� 3� 4� 5�                6�
+                                                     2 3. Actuador antebrazo
+1 2. Actuador brazo      1. Soporte vital            3 4. Actuador mano                          (3) (5) (7) (10) (11) (Muerte)
+2 3. Actuador antebrazo  2. Sensores                    5. Laser Medio
+                                                        6. Laser Medio                           Eyecci�n Automatica SI        NO
+
+3 4. Actuador mano       3. Cabina                      1. Tira otra vez
+                                                     4 2. Tira otra vez
+5. Laser Medio           4. Laser Ligero             5 3. Tira otra vez                          MODULO DE TEMPERATURA INTERNA
+                                                     6 4. Tira otra vez
+6. Laser Medio           5. Sensores                                                              30 Desconexi�n
+                         6. Soporte vital               5. Tira otra vez                          29
+                                                        6. Tira otra vez
+   1. Tira otra vez                                                                               28 Explosi�n de Munici�n: se evita con 8+
+                                                                                                  27
+4 2. Tira otra vez                                                                                26 Desconexi�n: se evita con 10+
+5 3. Tira otra vez                                                                                25 -5 Puntos de Movimiento
+6 4. Tira otra vez
+                                                                                                  24 Modificador +4 al disparo
+   5. Tira otra vez                                                                               23 Explosi�n de Munici�n: se evita con 6+
+                                                                                                  22 Desconexi�n: de evita con 8+
+   6. Tira otra vez                                                                               21
+                                                                                                  20 -4 Puntos de Movimiento
+  TORSO IZQUIERDO          TORSO CENTRAL                    TORSO DERECHO                         19 Explosi�n de Munici�n: se evita con 4+
+   1. Reactor XL           1. Reactor XL                                                          18 Desconexi�n: de evita con 6+
+1 2. Reactor XL          1 2. Reactor XL                    1. Reactor XL                         17 Modificador +3 al disparo
+2 3. Reactor XL          2 3. Reactor XL                                                          16
+3 4. Retrorreactor       3 4. Giroscopo              1 2.   Reactor XL                            15 -3 Puntos de Movimiento
+   5. Retrorreactor        5. Giroscopo              2 3.   Reactor XL                            14 Desconexi�n: se evita con 4+
+   6. Retrorreactor        6. Giroscopo              3 4.   Retrorreactor                         13 Modificador +2 al disparo
+                                                            Retrorreactor                         12
+   1. AMLA 10              1. Giroscopo                5.
+4 2. AMLA 10             4 2. Reactor XL                                                          11
+5 3. Tira otra vez       5 3. Reactor XL                    6. Retrorreactor                      10 -2 Puntos de Movimiento
+6 4. Tira otra vez       6 4. Reactor XL                                                          09
+                                                       1.   Sist. Anti-Misil                      08 Modificador +1 al disparo
+   5. Tira otra vez        5. Mun. MLA (12)                 Mun. AMS (12)                         07
+   6. Tira otra vez        6. Tira otra vez          4 2.   Tira otra vez
+                                                     5 3.   Tira otra vez                         06
+                                                     6 4.   Tira otra vez                         05 -1 Punto de Movimiento
+                                                            Tira otra vez                         04
+                                                       5.
+                                                                                                  03
+                                                       6.                                         02
+                                                                                                  01
+PIERNA IZQUIERDA         IMPACTOS EN:                PIERNA DERECHA                               00
+1. Cadera                                               1. Cadera
+2. Actuador muslo        Reactor: OOO                   2. Actuador muslo
+
+3. Actuador pierna       Giroscopo: OO                  3. Actuador pierna
+4. Actuador pie                                         4. Actuador pie
+5. Tira otra vez         Sensores:               OO     5. Tira otra vez
+6. Tira otra vez                                        6. Tira otra vez
+                         RADIADORES (DOBLES)
+                          OOOOOOOOOO

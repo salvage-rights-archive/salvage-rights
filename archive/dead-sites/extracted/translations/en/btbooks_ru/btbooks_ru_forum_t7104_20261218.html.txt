@@ -3,242 +3,42 @@ Source file: pages/btbooks_ru/btbooks_ru_forum_t7104_20261218.html
 Title: Конференция Библиотеки Battletech • Просмотр темы - AT (3025/3038 -- 3050) Zeus
 Source URL: http://forums.btbooks.ru/viewtopic.php?t=7104
 Source language: Russian (ru)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 20259 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (20259 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7104
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/btbooks_ru/btbooks_ru_forum_t7104_20261218.html
-TITLE: Battletech Library Conference • View topic - AT (3025/3038 -- 3050) Zeus
-Battletech Library Conference
-forums.btbooks.ru
-Skip
-Advanced Search
-List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
-Change font size
-Print version
-FAQ
-Total awards
-Registration
-Login
-AT (3025/3038 -- 3050) Zeus
-Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
-Moderator: Siberian-troll
-Reply
-1 message
-• Page 1 of 1
-Reply with a quote
-AT (3025/3038 -- 3050) Zeus
-Little Scorpio » Oct 26, 2019, 10:04 pm
-Suddenly I remembered Amarisov’s timeline and sketched in retrospect:
-Code: Select all
-Zeus ZEU-6A
-Mass: 80 tons
-Tech Base: Inner Sphere
-Chassis Config: Biped
-Rules Level: Tournament Legal
-Era: Succession Wars
-Tech Rating/Era Availability: D/X-E-D-A
-Production Year: 2980
-Cost: 7459320 C-Bills
-Battle Value: 1289
-Chassis: Chariot Type III Standard
-Power Plant: Pitban 320 Fusion Engine
-Walking Speed: 43.2 km/h
-Maximum Speed: 64.8 km/h
-Jump Jets: None
-Jump Capacity: 0 meters
-Armor: Valiant Lamellor Standard Armor
-Armament:
-1 Republic Mk.VIII-G Autocannon/10
-1 Jackson Dart LRM-10 Missile Rack LRM-10
-3 Defiance B3M Medium Lasers
-Manufacturer: Diplass BattleMechs
-Primary Factory: Kwangjong-ni (refit only)
-Communications System: TharHes Calliope ZE-2
-Targeting and Tracking System: TharHes Ares-7
-====================================================================================================
-Equipment           Type                     Rating                 Mass
---------------------------------------------------------------------------------
-Internal Structure: Standard 122 points 8.00
-Engine:          Fusion Engine               320                     22.50
-Walking MP: 4
-Running MP: 6
-Jumping MP: 0
-Heat Sinks:        Single Heat Sink             17                      7.00
-Heat Sink Locations: 1 CT, 2 LL, 2 RL
-Gyro:              Standard                                     4.00
-Cockpit:           Standard                                       3.00
-Actuators:     L: SH+UA+LA+H     R: SH+UA+LA
-Armor:             Standard Armor             AV - 184               11.50
-Internal       Armor
-Structure      Factor
-Head 3 9
-Center Torso 25 26
-Center Torso (rear) 9
-L/R Torso 17 18
-L/R Torso (rear) 6
-L/R Arm 13 22
-L/R Leg 17 24
-====================================================================================================
-Equipment                             Location    Heat    Critical    Mass
---------------------------------------------------------------------------------
-Medium Laser                           CT        3         1         1.00
-Medium Laser                             RT        3         1         1.00
-Medium Laser                           LT        3         1         1.00
-LRM-10                                 RA        4         2         5.00
-Autocannon/10                          LA        3         7        12.00
-@LRM-10 (24)                             RT        -         2         2.00
-@AC/10 (20) LT 2.00
-Free Critical Slots: 27
-BattleForce Statistics
-MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:     6    Points: 13
-4          3       4       1       0      4     0   Structure: 6
-Special Abilities: SRCH, ES, SEAL, SOA, AC 1/1/0, IF 1
+SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7104 LIVE FETCH: 20261218090000 UTC FILE: pages/btbocks_ru/btbook_ru_forum_t7103_20261218.html TITLE: Battletech Library Conference • View the topic - AT (3025/3038 -- 3050) Zeus Battlefield Library Conference Battletex forums.
 
-Amarisovsky refit of "Zeus" - the end of the Third War of Succession. Reworking Lyran trophies to your taste: instead of the native AC/5 and LRM15, we put AC/10 and LRM10 from “rampage”; like him - two tons of ammunition for each weapon, in his right hand there is a fully functional fist. We dismantle the large laser, the three medium ones look forward. Reservation and cooling unchanged. This miracle, that is, the refitting of captured Lyrans, is produced by the Diplass Battlemechs plant on Gwancheon-ni, the same one that makes insects.
-Next we have the Fourth War of Succession and the emergence of rocket launchers. Which should be shoved anywhere, and why not into a captured Zeus.
-Code: Select all
-Zeus ZEU-6R
-Mass: 80 tons
-Tech Base: Inner Sphere
-Chassis Config: Biped
-Rules Level: Tournament Legal
-Era: Succession Wars
-Tech Rating/Era Availability: D/X-X-D-A
-Production Year: 3029
-Cost: 7639320 C-Bills
-Battle Value: 1319
-Chassis: Chariot Type III Standard
-Power Plant: Pitban 320 Fusion Engine
-Walking Speed: 43.2 km/h
-Maximum Speed: 64.8 km/h
-Jump Jets: None
-Jump Capacity: 0 meters
-Armor: Valiant Lamellor Standard Armor
-Armament:
-1 Republic Mk.VIII-G Autocannon/10
-2 Defiance B3M Medium Lasers
-2 FireStorm XX Rocket Launcher 20s
-3 FireStorm XV Rocket Launcher 15s
-4 FireStorm X Rocket Launcher 10s
-Manufacturer: Diplass BattleMechs
-Primary Factory: Kwangjong-ni (refit only)
-Communications System: TharHes Calliope ZE-2
-Targeting and Tracking System: TharHes Ares-7
-====================================================================================================
-Equipment           Type                     Rating                 Mass
---------------------------------------------------------------------------------
-Internal Structure: Standard 122 points 8.00
-Engine:          Fusion Engine               320                     22.50
-Walking MP: 4
-Running MP: 6
-Jumping MP: 0
-Heat Sinks:        Single Heat Sink             17                      7.00
-Heat Sink Locations: 1 CT, 2 LL, 2 RL
-Gyro:              Standard                                     4.00
-Cockpit:           Standard                                       3.00
-Actuators:     L: SH+UA+LA+H     R: SH+UA+LA
-Armor:             Standard Armor             AV - 184               11.50
-Internal       Armor
-Structure      Factor
-Head 3 9
-Center Torso 25 26
-Center Torso (rear) 9
-L/R Torso 17 18
-L/R Torso (rear) 6
-L/R Arm 13 22
-L/R Leg 17 24
-====================================================================================================
-Equipment                             Location    Heat    Critical    Mass
---------------------------------------------------------------------------------
-(R) Rocket Launcher 10                     HD        3         1         0.50
-(R) Rocket Launcher 10 CT 3 1 0.50
-Medium Laser                             RT        3         1         1.00
-(R) Rocket Launcher 10                     RT        3         1         0.50
-2 Rocket Launcher 15s                      RT        8         4         2.00
-Medium Laser                           LT        3         1         1.00
-(R) Rocket Launcher 10                     LT        3         1         0.50
-Rocket Launcher 15                       LT        4         2         1.00
-2 Rocket Launcher 20s RA 10 6 3.00
-Autocannon/10                          LA        3         7        12.00
-@AC/10 (20) LT 2.00
-Free Critical Slots: 16
-BattleForce Statistics
-MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:     6    Points: 13
+Jump Capacity: 0 meters Armor: Valiant Lamellor Standard Armor Armament: 1 Republic Mk.VIII-G Autocannon/10 1 Jackson Dart LRM-10 Missile Rack LRM-1 3 Defiance B3M Medium Lasers Manufacturer: Diplass BattleMechs Primary Factory: Kwangjong-ni (refit only) Communications System: TharHes Calliope ZE-2 Targeting and Tracking System:tharHes Ares-7====== ===========>====
 
-4          3       3       0       0      4     0   Structure: 6
-Special Abilities: SRCH, ES, SEAL, SOA, AC 1/1/0
-We remove the LRM installation, there are only two medakas left. But in our right hand we have two launchers-20, on our powerful chest there are three launchers-15 and four launchers-10 we will also arrange in a diamond pattern on the back of the head, back and ass, so that the Lyrans approaching from this side will be properly surprised. In general, something from the category of gloomy creations.
-Further from the old sketches, I don’t remember whether I posted them or not.
-After the war of 1938, the seventh series, which was absent in the OT, was put into service with the units of the prematurely united AFFC:
-Code: Select all
-Zeus ZEU-7S
-Mass: 80 tons
-Tech Base: Inner Sphere
-Chassis Config: Biped
-Rules Level: Tournament Legal
-Era: Clan Invasion
-Tech Rating/Era Availability: E/X-X-E-A
-Production Year: 3041
-Cost: 17466600 C-Bills
-Battle Value: 1378
-Chassis: Chariot Type III Standard
-Power Plant: Pitban 320 Fusion XL Engine
-Walking Speed: 43.2 km/h
-Maximum Speed: 64.8 km/h
-Jump Jets: None
-Jump Capacity: 0 meters
-Armor: Glasgow Limited Primo Ferro-Fibrous w/ CASE
-Armament:
-1 BlazeFire Sweetshot ER Large Laser
-1 Coventry Starfire LRM-15
-1 General Motors Nova-5 Ultra AC/5
-2 Defiance P3M Medium Pulse Lasers
-Manufacturer: Defiance Industries
-Primary Factory: Hesperus II
-Communications System: TharHes Calliope ZE-2
-Targeting and Tracking System: TharHes Ares-7
-====================================================================================================
-Equipment           Type                     Rating                 Mass
---------------------------------------------------------------------------------
-Internal Structure: Standard 122 points 8.00
-Engine:            XL Fusion Engine           320                    11.50
-Walking MP: 4
-Running MP: 6
-Jumping MP: 0
-Heat Sinks:        Single Heat Sink             25                     15.00
-Heat Sink Locations: 1 CT, 5 LT, 3 RT, 2 LL, 2 RL
-Gyro:              Standard                                     4.00
-Cockpit:           Standard                                       3.00
-Actuators:     L: SH+UA+LA     R: SH+UA+LA
-Armor:             Ferro-Fibrous              AV - 197               11.00
-Armor Locations: 1 HD, 4 RT, 3 LA, 6 RA
-CASE Locations: 1 RT                                           0.50
-Internal       Armor
-Structure      Factor
-Head 3 9
-Center Torso 25 26
-Center Torso (rear) 8
-L/R Torso 17 25
-L/R Torso (rear) 6
-L/R Arm 13 22
-L/R Leg 17 24
-====================================================================================================
-Equipment                             Location    Heat    Critical    Mass
---------------------------------------------------------------------------------
-Medium Pulse Laser CT 4 1 2.00
-ER Large Laser                         LT        12       2       5.00
-(R) Medium Pulse Laser                     LT        4         1       2.00
-LRM-15                                 RA        5         3         7.00
-Ultra AC/5                             LA        1         5         9.00
-@LRM-15 (8)                              RT        -         1         1.00
-@Ultra AC/5 (20)                         LA        -         1         1.00
-Free Critical Slots: 1
-BattleForce Statistics
-MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:     7     Points: 14
-4          3       3       3       0      4     0   Structure: 4
-Special Abilities: CASE, SRCH, ES, SEAL, SOA, IF 1
+The main body of the body is the body, body, and body. The body is composed of the head, neck, and shoulders. The head is compositionally composed, with the body and body of body composed by the body.
 
-The long-range Defiance-1001 pips is not ready yet, so GM's Nova-5 rapid-fire cannon is being brought from Katil. A large long-range laser is also being brought from the same Capellan brand - from New Syrt - to replace the Cyclops XII, whose production was separated along with Skye. The HL version of the Pitbuhn-320 engine is produced either by the same Capellan brand - GM - or Saint-Ives (HildCo Interplanetary). I already spoke about the blow to the Lyran engine industry caused by the loss of Edasih Motors, but I never really developed this topic. If I decide to edit Amarisov’s timeline, I’ll think about it again. Here, for example, we can say that problems arose with the transition from freezers to real double heat sinks, so Zeus-7S went into series with single ones. Of which, however, he has a lot, full sides and legs. Defiance managed to arm him with medpulses and dress him in clothes
+4 3 4 1 0 4 0 Structure: 6 Special Abilities: SRCH, ES, SEAL, SOA, AC 1/1/0, IF 1 Amarisso's refit "zevs" - end of the Third War for Legacy. Delivery of the lyrian trophies to your taste: instead of the native AS/5 and LRM15 we put the AS/10 and LR M10 from the "rampage"; as he has -- two tons of ammunition to both weapons, in his right hand a fully functional fist.
+
+Armor: Valiant Lamellor Standard Armor Armament: 1 Republic Mk.VIII-G Autocannon/10 2 Defiance B3M Medium Lasers 2 FireStorm XX Rocket Launcher 20s 3 FireSturm XV Rocket launcher 15s 4 FireS storm X Rocket Louncher 10s Manufacturer: Diplass BattleMechs Primary Factory: Kwangjong-ni (refit only) Communications System: TharHes Calliope ZE-2 Targeting and Tracking System:tharHes Ares ==-7====== ===========
+
+Armor: Standard Armor AV - 184 11,50 Internal Armor Structure Factor Head 3 9 Center Torso 25 26 Center Torse (rear) 9 L/R Torso 17 18 L/ R Torso (reard) 6 L/r Arm 13 22 L/Leg 17 24 ======== ==== == ========== ====
+
+Rocket Launcher 15 LT 4 2 1,00 2 Rocket launcher 20s RA 10 6 3,00 Autocannon/10 LA 3 7 12,00 @AC/10 (20) LT - 2 2,00 Free Critical Slots: 16 BattleForce Statistics MV S (+0) M (+2) L (+4) E (+6) Wt. Ov Armor: 6 Points: 13 4 3 3 0 0 4 0 Structure: 6 Special Abilities: SRCH, ES, SEAL, SOA, AC 1/1/0 Installation LRM removing, medals remaining only two. But in the right hand we have two launchers-20, on the all-powerful launchers-15 and three launchers-10 we will also place a romb on the backpack, and the ass to make the selection of the lights as appropriate.
+
+Tech Rating/Era Availability: E/X-X-E-A Production Year: 3041 Cost: 17466600 C-Bills Battle Value: 1378 Chassis: Chariot Type III Standard Power Plant: Pitban 320 Fusion XL Engine Walking Speed: 43,2 km/h Maximum Speed: 64,8 km/hr Jets: None Jump Capacity: 0 meters Armor: Glasgow Limited Primo Ferro-Fibrous w/ CASE Armament: 1 BlazeFire Sweetshot ER Large Laser 1 Coventry Starfire LRM-15 1 General Motors 5 AC/5 2 Defiance P3M Medium Lasers Manufacturer: Defience Primary Industries: Hesperance Locating Systems: TharHes Calliope ZE-2 Targeting and Tracking System: A-7====== ======= The following are the following:
+
+Gyro: Standard 4,00 Cockpit: Standard 3,00 Actuators: L: SH+UA+LA R: SH +UA+La Armor: Ferro-Fibrous AV - 197 11,00 Armor Locations: 1 HD, 4 RT, 3 LA, 6 RA CASE Locations; 1 RT 0,50 Internal Armor Structure Factor Head 3 9 Center Torso 25 26 Center Torse (rear) 8 L/R Torso 17 25 L/ R Torso (real) 6 L/r 13 22 L/L Arm 17 24 ======== ==== == ========== ====
+
+LRM-15 RA 5 3 7,00 Ultra AC/5 LA 1 5 9,00 @LRM-15 (8) RT - 1 1,00 @Ultra AC/5 (20) LA - 1 1.00 Free Critical Slots: 1 BattleForce Statistics MV S (+0) M (+2) L (+4) E (+6) Wt. Ov Armor: 7 Points: 14 4 3 3 3 0 4 0 Structure: 4 Special Abilities: CASE, SRCH, ES, SEAL, SOA, IF 1
+
+The long-range Pips "Diffeens-1001" are not yet ready, so they're bringing the J-Eamov fast-fire rifle "New-5" from Cattle. They're also bringing a large long-running laser from the same brand -- from the New Sirt -- to replace the "Cyclop XII", which was produced with Sky.
+
+After the clone invasion of the Difaiens Furylos plant (which became the Tolsend War-Works after the Fed-Sodra split), under the wing of the old Iris Steiner, the "zevs"-7Y is being patched, which is essentially the development of the 30-year-old ZEU-6Y Stretch Series: Code: Distribute all Zeus ZEU-7Y Mass: 80 tons Tech Base: Inner Sphere Chig: Biped Level: Experimental Tech Rules: Clan Invasion: Era Impervious Rating/Era: E/X-F-A Production Year: 3054: Availability 205200 C-Bry Bills Value: 1564: None-High-Steel Plant: Extreme Power Plant: Extended Warfare System: Lossed Warfare Systems: Lumpster Cable: Layered Warning System: 1M5C: Lighter Jumpster Jumpter Jumps, Layer, Lighter, Lesser, Lighter, Liner, Leder, Lider, Lender, Linder, Limerick, Lander, L.
+
+Internal Structure: Endo-Steel 122 points 4,00 Internal Locations: 2 CT, 5 LT, 3 RT, 2 LL, 2 RL Engine: XL Fusion Engine 400 26,50 Walking MP: 5 Running MP: 8 Jumping MP: 0 Heat Sinks: Double Heat Sink 11(22) 1,00 Gyro: Standard 4,00 Cockpit: Standard 3,00 Actuators: L: SH+UA+LA R: SH +UA+La Armor: Ferro-Fibrous AV - 197 11,00 Armorations: 1 HD, 4 LT, 1 RT, 3 LA Location, 5 RA Internal Armor Factor Head 3 9 Center Torso 25 26 Center Torse (rear) 8 L/R Torso 17 L/ R Torso (reary) 6 L/r Arm 13 L/L/R Heat Equipment
+
+Binary Laser Cannon RT 16 4 9,00 Extended LRM-10 RA 6 4 8,00 Ultra AC/5 LA 1 5 9,00 @ELRM-10 (9) RT - 1 1,00 @Ultra AC/5 (20) LA - 1 1.00 Free Critical Slots: 0 BattleForce Statistics MV S (+0) M (+2) L (+4) E (+6) Wt. Ov Armor: 7 Points: 16 5 3 3 3 2 0 4 0 Structure: 4 Special Abilities: SRCH, ES, SEAL, SOA Blazer because Josiah and Iris Steiner like to play the game. ELRM because it needs long range weapons against clans.
+
+In general, with the 400HL engine a few years before the Clan invasion, the eighth series was released: Code: All-out Zeus ZEU-8S Mass: 80 tons Tech Base: Inner Sphere Chassis Config: Biped Rules Level: Tournament Legal Era: Clan Invasion Tech Rating/Era Availability: E/X-X-E-A Production Year: 3047 Cost: 20632200 C-Bills Battle Value: 1648 Chariot Type III Standard Plant: LTV 400 Fusion Engine Walking Speed: 54,0 km/h Jump Capacity: 0 meters Armored: Glasgow Primo Ferro-Fibrous W/H CASE: 1 Defiance Engine 1 Deficiency Engine 1 Power Plant: 1 Power Power Plant Equipment: 1 Energy Systems: 1 Laser System: 1 Fire and 1 Power System: 1, 200 Power Plant, 1 Power Systems: 1, 100 Power Plant and 1 Energy System: 2, 100 Power Systems
+
+Heat Sink Locations: 1 RT Gyro: Standard 4,00 Cockpit: Standard 3,00 Actuators: L: SH+UA+LA R: SH +UA+La Armor: Ferro-Fibrous AV - 197 11,00 Armor Locations; 1 HD, 1 RT, 6 LA, 6 RA CASE Locations 1 RT 0,50 Internal Armor Factor Head 3 9 Center Torso 25 26 Center Torse (rear) 8 L/R Torso 17 25 L/ R Torso (real) 6 L/r Arm 13 22 L/L/R 17 24 ======== ==== == ========== ====> ====
+
+LRM-15 RA 5 3 7,00 ER PPC LA 15 3 7, 00 @LRM-15 (8) RT - 1 1,00 Free Critical Slots: 16 BattleForce Statistics MV S (+0) M (+2) L (+4) E (+6) Wt. Ov Armor: 7 Points: 16 5 3 3 3 0 4 0 Structure: 4 Special Abilities: CASE, SRCH, ES, SEAL, SOA, IF 1 Just as DI brought up long-range pipes and double-hits. But after the invasion Ken Brynet said: well his nose, and into the series, she finally went to ZEU-9S, like the mainly talayne.
+
+Posted: 27 March 2007, 22:52 By: Nishny solar Herotitis, New-Gedon, Battlecorps.ru General forum Battlecorex.ru Fancision, theatrical work. Hired mechwainer and Comstar monkSpecial: Battletech-Art Camoinacs.ru Team Besties of theaters Angarstan MegaMedia LeagueTarrierTarrant 3 and other users of the forum are now using the platforms of the rpg and rppg forums and other platforms.

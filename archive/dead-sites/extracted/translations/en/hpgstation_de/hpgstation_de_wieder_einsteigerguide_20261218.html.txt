@@ -3,146 +3,52 @@ Source file: pages/hpgstation_de/hpgstation_de_wieder_einsteigerguide_20261218.h
 Title: Battletech (Wieder-)Einsteigerguide
 Source URL: https://hpgstation.de/2021/01/03/battletech-wieder-einsteigerguide/
 Source language: German (de)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 24274 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (24274 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://hpgstation.de/2021/01/03/battletech-wieder-einsteigerguide/
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/hpgstation_de/hpgstation_de_wieder_einsteigerguide_20261218.html
-TITLE: Battletech (re-)beginner's guide
-Skip to content
-HPG station
-Home page
-Announcements
-Battletech in German
-Literature
-German Battletech books
-German Battletech audio books
-CGL era (EN)
-Novels/Novellas – Chronological (EN) (2772 – 3149)
-Novels/Novellas – Chronological (EN) Page 2 (3150+)
-Anthologies (EN)
-Shrapnel
-Legends
-MechWarrior: Dark Age
-Source books
-Technical readouts
-Era TROs
-Annual TROs
-Battletech (re-)beginner's guide
-Battletech Rules – An Overview
-Alpha Strike beginner's guide
-Newcomers FAQ
-Miniature list
-How is the HPG Station financed?
-Kleiner Babymech / Little Baby Mech
-Archive
-Mech hangar 5
-Mech Warrior at Wallace
-conventions
-NordCon 2014
-BattleCon 2014
-Operation Götterdämmerung 2014
-Kittery 2013
-NordCon 2013
-BattleCon 2013
-NordCon 2012
-RPC 2012
-BattleCon 2012
-Kittery Con 2011
-Toblerone Con 2011
-Legal notice/data protection declaration
-newsletter
-Beginner help
-Battletech (re-)beginner's guide
-January 3, 2021
-DarkISI
-Content
-Ads
-1
-More starter articles
-2
-Alpha Strike
-3
-I'm new and would like to get started with Battletech, what do I need?
-3.1
-Step 1: Starter Box
-3.2
-Step 2: Core Box
-3.3
-Step 3: Your choice
-3.3.1
-Option A: Record Sheets
-3.3.2
-Option B: Maps (Map Packs)
-3.3.3
-Option C: Core Rulebook
-3.3.4
-Option D: Battle of Tukayyid
-3.4
-Step 4: Miniatures
-3.5
-Step 5: More!
-4
-FAQ
-Last updated on November 8, 2026 by DarkISI
-English version via Google Translate! You can switch to other languages.
-Do you want to start or get back into Battletech and are overwhelmed by the sheer number of products and selection? Do you want to know what you need to get started?
-Then you've come to the right place. This little guide is intended to show you what you can start with, what you can then continue with, and answer questions that come up regularly (if more questions come up, I'll expand on them here). There is also a reading list if you not only want to play, but also want to get started in the fresh ilClan era that is just starting.
-For anyone new to the lore, I recommend Battletech Universe. The book explains the universe from the beginning to the ilClan era and guides you safely through the timeline so that you know what people are talking about. There has never been a better overview of the Battletech universe. (Available as a PDF on Drivethru or as a hardcover on Amazon.)
-The table of contents is intended to help you jump to the right points so that you don't have to randomly search through the article to find answers. If an answer is missing or incomprehensible, please write in the comments so that I can help.
-You can find an overview of the various rules and what you can expect from them here.
-If you would like to be told something else or prefer visual media, here is a good introductory video.
-More starter articles
-Rules overview
-Miniature list
-FAQ
-Alpha Strike
-This is only supposed to be about the Battletech rules system. If you want to try Alpha Strike, Kharn has written a nice series of articles about it. [1, 2, 3]
-I'm new and would like to get started with Battletech, what do I need?
-The short answer is: actually not much.
-The longer answer is, as expected, a little longer.
+The following is the list of the official languages of the European Union: https://hpgstation.de/2021/01/03/battletech-re-enterguide/ LIVE FETCH: 20261218090000 UTC FILE: pages/hppg station_de/hbgstation_de_re_enterguid_20261218.html TITLE: Battletech (re-)Einsteigerguide About the content jump HPG Station Start page Announcements Battleteche on German Literature German Battleteach books German Battlettech audiobooks CGL Era (EN) Romance/Novellen  Chronologically (EN), How to (2772  3149) Chronological  Chronicleche (EN, One page 2 (3150) Anthologies (EN)) Sharrich (EN): The Dark Age (EN: The Dark Ages) Conventions of the Battle of the Year Battle of Battle of War (EN 2011) Battle of Northern War (en 2014) Battle of Britain (EN2014) Battle Battle of New Zealand (EN-2014) Battle for the Year (EN 2014 Battle of November) Battle of 2014 Battle for War (En 2014)
 
-Depending on whether you already have experience with tabletops or role-playing games, my recommendation for entry-level games differs. If you have never played a game like this before or want to start with your own children (of primary school age), I recommend starting with Step 1, the Starter Box.
-If you already have experience or don't want to get started with small children, you can also go straight to step 2, the Core Box.
-Step 1: Starter Box
-As mentioned at the beginning, if you have no experience or want to start with small children, then I recommend the Starter Box
-It offers two miniatures, a starter set of rules, record sheets, two dice and a card. At the start, this allows you to get to grips with the rules system and play a few rounds.
-But why the starter box? Because the rules are significantly simplified. There is no internal structure, no heat, no ammunition and a few more details are omitted. Here you can first learn the basic rules in a relaxed manner. How do mechs move, how do I calculate a hit roll, etc. This makes starting easy without destroying the basic Battletech feeling.
-The box is available to buy from Amazon and other retailers.
-Step 2: Core Box
-The next step (or your direct entry) would then be the Core Box, the larger box. All you “miss” compared to the starter box are two miniatures and the map, as both boxes contain different maps.
-The contents: 8 miniatures, a beginner's guide and a basic set of rules, record sheets, two cards and two dice.
-Basically, you first get all the rules you need to play Battletech almost to its full extent with mechs. Internal structure, heat, ammunition, a whole range of weapons, close combat... It's all there. And even more. Of course, the complete Core Rulebook contains even more rules, but you don't have to go there to start.
-With the Core Box you can definitely get very far and over a long period of time.
-You can buy the box at Amazon and other retailers.
-Step 3: Your choice
-If you've now got the rules down and are thinking about what you need next, then there are a number of options for how you can proceed. This largely depends on what you actually want.
-Do you want more rules? Other 'Mechs? Other maps you play on? A campaign? A little bit of everything?
-There are no limits to your own wishes here, so it is impossible to say what the ideal next step is for you. But of course I have a variant that I would recommend. And I'll follow that in the next steps, but you don't have to follow it meticulously.
-Option A: Record Sheets
-The simplest next step is record sheets so that you can get a little more variety on the record. Since Battletech isn't a WYSIWYG (what you see is what you get) game, you don't even need new miniatures for it.
-Catalyst kindly offers a truckload (several hundred) of free record sheets for download here. Completely legal.
-Option B: Maps (Map Packs)
-The maps you play on get boring at some point, so it doesn't help that the mechs are different thanks to the record sheets. You know all the good positions and the games may play out similarly. So now is the time to add a little more variety to your battlefields.
-Luckily, Catalyst has a whole range of map sets on offer for this purpose.
+I'm new and would like to start with Battletech, what do I need? 3.1 Step 1: Starter Box 3.2 Step 2: Core Box 3.3 Step 3: Your choice 3.3.1 Option A: Record Sheets 3.3.2 Option B: Maps (Map Packs) 3.3.3 Option C: Core Rulebook 3.3.4 Option D: Battle of Tukayyid 3.4 Step 4: Thumbnails 3.5 Step 5: More! 4 FAQ Last updated on November 8, 2026 from DarkISI English version via Google Translate! You can switch to other languages. You want to start or start shooting again with Battlettech and you're out of the mix of products and selection? You want the right answer?
 
-They are available both on paper with a whole bunch of new cards and on neoprene, but then only one printed card (which has two paper cards on it) with double-sided printing. It looks chic, but offers less variety. I therefore recommend paper cards to start with.
-The two map packs Savannah and Grasslands are recommended here.
-You can currently get the Savannah map pack at Mage Games, and both Savannah and Grasslands at Amazon.
-Option C: Core Rulebook
-The Core Rulebook is a big step forward. Here you can get the complete rules for mechs in all details. You don't lack anything anymore. There are also Battlefield Support Rules for other unit types. These are much simpler than the rules for mechs, which makes it much easier to get started with Combined Arms. However, if you want full rules there too, then you can also use the last edition, Total Warfare. If you still get the book, it will contain the full rules for vehicles, battle armor, airspace fighters and infantry. But that also makes getting started significantly more complex.
-If you want to pick up a printed book, you can get it from Amazon or Magician Games, for example.
-If you don't need the book physically and don't want to deal with paperwork when it comes to errata, I recommend using the PDF. It's cheap and completely searchable, so you can always find what you want to know quickly. And with every new edition, updates are available free of charge. All you have to do is download the new version and have all the errata ready immediately. Just make sure that you only buy the PDF, as the Catalyst Store charges absolutely absurd shipping costs when shipping physical products.
-Option D: Battle of Tukayyid
-Battle of Tukayyid is primarily a large campaign book, but also more. It works best if you already have the Core Rulebook.
-In Battle of Tukayyid you re-enact the Battle of Tukayyid. The book takes you through the campaigns of the various clans against Comstar in order to determine at the end whether ComStar is allowed to keep Terra or whether the clans take possession of Terra. Officially ComStar won, but maybe you can defeat ComStar if you control the clans.
-In addition to the box rules, the book also offers rudimentary rules for tanks and other vehicles so that you can bring them onto the battlefield. The rules are much more fluid than the complete vehicle rules from Total Warfare, but of course they also offer fewer options. If you don't want to play with full rules right away, but prefer to take it slowly, they are ideal. Even veterans can have fun with them if they don't shy away from them.
-In addition, the book contains a lot of background information, record sheets for the new mechs and a lot of fun. To use the campaign rules you still need Chaos Campaign: Succession Wars , but the PDF is free and you can focus on the campaign rules instead of playing two large scenario volumes. The scenarios are also fun, so you can play them too. That's up to you. Did I mention that the PDF is free?
-You can get Battle of Tukayyid as a PDF on Drivethru. You can get the printed book from Dragonworld (if it is sold out, supplies will come in again).
+For anyone new to the science, I recommend the rest of the Battletech Universe. The book explains the universe from the beginning to the ilClan era and takes you through the timeline so you know what people are talking about. There's never been a better overview of the battletech universe. (If you're using PDF on Drivethru or hardcover on Amazon.) The content directory is to help you jump to the right points so you don't have to pick the article to find answers. If you don 't have an answer or don' t understand it, please write in the comments, I can help you.
 
-The supplement also offers you a few more rules for campaigns on a global level, but above all over 100 record sheets so that you can field more different mechs. It only exists as a PDF.
-Step 4: Miniatures
-In theory, everything described is fully playable with the minis from the three boxes. Since miniatures are not compulsory in Battletech, you can also use them for other mechs or just put Kronkoren on the table as long as you can see where the front is. But of course it's not as fun as real miniatures. That's why Catalyst Game Labs also offers a whole range of other miniatures in force packs, each with 4 (Lance Packs), 5 (Star Packs) or 6 (Level II Packs) mechs in them.
-The force packs are basically available in specialist retailers, but of course they are sometimes sold out. This happens and Catalyst constantly provides supplies. So if a Force Pack isn't available today, it could look completely different next week. Just check regularly with your trusted dealer to see what’s going on. Or ask your local game retailer — if so
+I'm new and would like to start with Battletech, what do I need? The short answer is: not much. The longer answer is, as expected, but a little longer. Depending on whether you've had experience with tablets or role-playing games, my recommendation for starting is different. If you're never playing this game or want to start your own game with your kids (in elementary school), I suggest starting with step 1, the starter box. If your experience is already there or you don't want to get started with little kids, you can go straight to step 2, like the core box. Step 1: If you don 't have any experience or you want to go with little children, then I suggest the starterbox, which is a two-step record system, which allows you to start playing a few cards and a few rules, and then I'll give you a few minutes of the starter boxes, and I'd recommend starting with a few.
+
+But why the starter box? Because the rules are very simplified. There's no internal structure, no heat, no ammunition, and a few more details are missing. Here you can first learn the basic rules quite relaxedly. How do you move guys, how do I calculate a hit, etc. This makes starting easy without destroying the basic battle-tech feel.
+
+You can buy the box from Amazon and other retailers. Step 3: Your choice If you have the rules now and you're thinking about what you need next, then there are a number of ways you can move on. This depends largely on what you really want. Do you want more rules? Other guys? Other cards you play on? A campaign? Of anything? Your own wishes are not set limits here, so it's impossible to say what's the next step for you. But of course I have a variant that I don't recommend. And after I've gone into the next game, you don' t need to consider the option.
+
+Catalyst is nice to have a whole carload of free record sheets available for download. It's legal. Option B: Map packs. The cards you play on are boring at some point, because it doesn't help that the guys are different thanks to the record sheet. You know all the good positions and the games may run similarly. So now is the time to make your battlefields a little more diverse. Fortunately, Catalyst has a whole range of map sets on offer. These are available on paper with a whole roll of new cards as well as on Neoprene, but only one printed card (on the two paper cards) with double-squeeze.
+
+The Core Rulebook is a big step forward. Here you get the full rules for mechs in all the details. You don't need anything else. And then you get Battlefield Support Rules for other types of units. These are much simpler than the rules for Mechs, which makes it much easier to get into Combined Arms. But if you want full rules there, you can get the latest edition, Total Warfare. If you still get the book, it has the full Rules for vehicles, battle armors, air combatants and infantry. That makes the entry even more complex.
+
+If you don't need the book physically and you don 't want to go through Errata with paperwork, I suggest you go to the PDF. It's cheap and completely searchable, so you can always find what you want to know quickly. And then every new edition has free updates. All you have to do is download the new version and get all of Errata ready right away. Just make sure you really only buy the PDF, because the Catalyst store charges absolutely absurd costs when you ship physical products. Option D: Battle of Tukayyid Battle of tukayyid is best to deliver a campaign book first, but it also works. But at the end of the day, if it already owns the Battlebook of Tukayid, you can get the Battle of Comedy in the Core.
+
+In addition to the box rules, the book provides rudimentary rules for tanks and other vehicles so you can take them to the battlefield. The rules are much more fluid than the complete rules for vehicles from Total Warfare, but they also offer fewer options. If you don't want to play with the full rules, but rather let it go slowly, they are ideal. Even veterans can have fun with them if they don' t close themselves to them. In addition, the Book brings a lot of background information, record sheets for the new mechs and a lot more fun.
+
+Battle of Tukayyid is available as a PDF on Drivethru. The printed book is available at Dragonworld (if sold out, it comes back in stock). The supplement also offers you a few more rules for campaigns at a global level, but above all over 100 record sheets so you can bring more different mechs into the field. It exists exclusively as a pdf. Step 4: Miniatures All that is described is theoretically playable with the miniatures from the three boxes.
+
+The Force Packs are basically in the specialty store, but of course they sell out every now and then. This happens and Catalyst keeps on supplying. So if a Force Pack isn't available today, it might look very different next week. Just check regularly with the dealer you trust on what's going on. Or ask your local game dealer if the Battletech isn' t supposed to run yet, then they should change that. By the way, if you want to know which mechs are in which Force Pacts and which variants are available, I recommend you to leave my list of thumbnails, variants and alternative poses. Step more! From here it's about how to go about it.
+
+You can either follow one of the links on the page to Amazon or Drivethru or you can use PayPal to leave a thank you. Or you can buy and read my latest Battletech novel. You can also leave a review or a review. A PACK DIVIDED... Clan Wolf has gone to claim Terra to fulfill the promise made by Alexander Kerensky centuries ago. But for those left behind, their story is a very different one... Star Captain Jacinda of Clan Wolf Is one such warrior. Stuck onbelt Batton in the Wolf due to injury, she commands a dirko training facility while stewing over her chance to go with the touman to attain the campaign for Terra. But when a new Grine Belt Camp targets, Jacinda Wolf is able to buy a tear-down on the Battlefields.
+
+Which Mech is in which Force Pack/Boxed Set? [Update 11  Aces & Kurita Force Packs] 16 October 2022 DarkISI The ilClan Era. Where to start? 15 August 2021 DarkISI 12 Comments on  Battletech (Re-)Entrer Guide  Doom Eagle 12 January 2021 at 10:53 pm Permalink A nice overview of how to re-enter. Thank you very much. It definitely helped me. However, I still have a question. What would be recommended Clan Mechs if you wanted to play in the Clan invasion era. Icz first confine me to Clan Wolf and the plastic releases, however, you can hardly see here, but what are reasonable assumptions the Warriors would need to make later.
+
+For all of these machines you can find in the Recognition Guide: IlClan PDFs even new variants or configurations that are new at the time. So you can use them all continuously once they have appeared (a Timber Battler manual in the IS in 3025 is of course not included). Answers Doom Eagle January 15, 2021 at 5:11 pm Permalink Best. You try to keep the ten possibilities at hand to keep track of the overview, but I think this also makes the thing anyhow interesting.
+
+There is the old Clan Wolf Sourcebook https://www.drivethrurpg.com/product/3327/BattleTech-Wolf-Clan-Sourcebook?affiliate_id=295148 and Field Manual: Crusader Clans https:// www.driveethrorpg .com/product/120370/BightTech-Field-Manual-Crusader-Clans?affilate_id =2951408.
+
+Very nice. 30 years ago I had excessive battle tech with family members. Now (since the game 2 years ago) I have the new beginner box here and just want to start again. Let's see if I get the bigger box and maybe find people. 😀 Thanks for the current review.
+
+I saw the cover pictured here, which I believe has a red-blue background. Then there's a version with a blue background and an atlas that is directed in the opposite direction (right of the image). And finally I found another edition with a red background. For people like me, a simple number in the form of the cover number would be more informative. Despite the criticism, I'm very grateful for the offer here. 🙂 Answers to the post DarkISI author 15 October 2022 at 14:38 Permalink The publication is the 9th edition: https://bg.battletech.com/wp-content/uploads21/10/Total-Warfare-2021-10-1v9.
+
+If the list is still up to date, I'd have taken the beginner box and looked at what's coming up. But since some time has passed now, I would be interested in how it goes on after the beginners box answers DarkISI contributor January 30, 2025 at 6:43 pm Permalink Yes, the list's still up-to-date. There are a few more Force Packs than then, but nothing has changed for the start. Once the Mercenaries Box is in the market, this website will be added as a campaign game option. But at the moment I wouldn't include it in the list because it's not yet available in the store in Europe. Answers very cleanly Browser January 30, 2025, at 7:21 pm Perma Link for the Affiliates.
+
+Silent Assets - Buy now! No one is left behind - Listen now! Force Manual Mercenaries - Buy right now! MechWarrior does not age - Buy Right now!MechWarrieor, BattleMech, Mech and AeroTech are registered trademarks of The Topps Company, Inc. All Rights Reserved. This page uses affiliate links to Amazon and Drivethru. As an Amazon partner, I earn from qualified sales. Mastodon Cookie Copyright © 2026 HPG Station . All rights reserved. Theme: ColorMag by ThemeGrill. Presented by WordPress. X Links to Amazon, Thalia and Dethru are called affiliate Links.
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website . We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookie may affect your browsing experience.
+
+cookielawinfo-checkbox-necessary. ∙ 11 months ∙ This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Necessary". ∙ cookielaw Info-check box-others ∙ 10 months  This cookie was set by the GDPR Cookie consent plugin.
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc. Advertising Advertisement Advertisements cookies are employed to provide visitors with relevant ads and marketing campaigns. These Cookies track visitors across websites and collect information to provide customized ads. Others Others Other uncategorized cookies are those that are being analyzed and have not been classified into a category yet.

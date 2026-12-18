@@ -3,247 +3,36 @@ Source file: pages/campbthist/campbthist_post_northfield_8_missao_20261218.html
 Title: Campanha Battletech Histórias: northfield-8-missao
 Source URL: https://www.campbthist.club/post/northfield-8-missao
 Source language: Portuguese (pt)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 15681 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (15681 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://www.campbthist.club/post/northfield-8-missao
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/campbthist/campbthist_post_northfield_8_missao_20261218.html
-TITLE: Battletech Campaign Stories: northfield-8-missao
-top of page
-Login
-Home
-What is it?
-Rules
-Prelude
-Inner Sphere Missions
-Exodus Missions
-Posts
-Podcast
-Groups
-Chronology
-Members
-My Hangar
-Files
-Quiz
-Map Creation
-More
-Use tab to navigate through the menu items.
-All Posts
-First War of the Succession
-Second War of Succession
-Exodus
-Search
-Northfield - 8th Mission
-CBH
-Nov 9th 2025
-9 min read
-Updated: Nov 23 2025
-Battletech Campaign Stories
-Half Moon Train
-Northfield - 2802 September 13
-Location of the System in the Inner Sphere
-System
-Technical Information
-NORTHFIELD
-|
-​
-|
-NORTHFIELD SYSTEM
-|
-​
-|
-Star Type (cooldown time)
-|
-K5V (176 hours)
-|
-Charging Station
-|
-Zenith
-|
-WROXETER
-|
-​
-|
-Belonging Faction
-|
-Federated Suns
-|
-Type of Planet
-|
-Terrestrial
-|
-Diameter
-|
-12,600.0 km
-|
-Position in the System
-|
-1 (0.280 AU)
-|
-Time to Jump Point
-|
-4.12 days
-|
-Length of the Year
-|
-0.8 Earth year
-|
-Length of Day
-|
-24 hours
-|
-Surface Gravity
-|
-0.84g
-|
-Atmosphere
-|
-Breathable
-|
-Atmospheric Pressure
-|
-High
-|
-Atmospheric Composition
-|
-Nitrogen and Oxygen, plus waste gases
-|
-Equatorial Temperature
-|
-47ºC
-|
-Surface Water
-|
-40%
-|
-Greater Native Life
-|
-Amphibians
-|
-Satellites
-|
-None
-|
-Territories (Capital City)
-|
-Roberts (new North Campbell), Williams's Wheel
-|
-Population
-|
-2,687,052,909
-|
-Industrial Socio Level
-|
-Technological Sophistication C:
-Moderately advanced world. Medium local education and health care; minimal microelectronics industry.
-Industrial Development D:
-Low industrialization. Approximately equivalent to the mid-20th century level; fusion technology must be imported.
-Dependence on Raw Material C:
-Self-sustainable. The System produces some of the necessary raw materials and imports the rest.
-Industrial Production B:
-Good exit. Global industrial and commercial base sufficient for modest product exports.
-Agricultural Dependency D:
-Poor agriculture. Minimal agricultural production forces a heavy dependence on imports from outside the world to support the local population.
-|
-HPG Class
-|
-Class HPG type A
-|
-Source: MegaMekHQ
-Striker [Players]
-Federated Suns - Mercenary Company
-Defender [AI MegaMek]
-Draconis Combine
-C24M08 Start
-3:11
-2802 September 13 - Northfield
-The sun had barely broken the horizon when Northfield's dense clouds began to disperse over the valley. The Meia-Lua River meandered from north to south, reflecting silvery hues in the cold morning light. To the left of the natural war map, the terrain opened into green plains, followed by the great river; Soon after, a chain of rugged mountains delimited the horizon and, behind them, stretched another plain where the metal tracks of the sector's main railway corridor ran. This was where Convoy Tatsu-12 would pass — and it was there that the Mercenary Company was preparing to act.
-But this mission was not a simple interception. On board the train was Edwin Kellin, an AFFS intelligence agent who operated undercover in the ranks of the Draconis Combine. Discovered after months of espionage, he was now transferred under heavy escort for interrogation in Kesselrin. Its capture would compromise crucial information about the counteroffensive's logistical routes. Davion Command, upon learning of this, devised a risky plan: carry out a simulated attack on the convoy, disguised as a Kurita ambush, to rescue Kellin before the train left Northfield.
-On tactical channels, Marshal Thomas Halder-Davion conveyed the order personally:
+Source: https://www.campbthist.club/post/northfield-8-mission LIVE FETCH: 20261218090000 UTC FILE: pages/campbtist/campgthist_post_north field_8_mission_20261218.html Title: Battletech campaign Stories: northfield-8 - mission top of page Login What is it?
 
-— “Gentlemen, this is not an attack. It is a theater of war. We must appear as enemies… to save one of our own. The train must be intercepted, not destroyed. Live cargo is the objective. Fast, silent and accurate — the success of this mission depends on seconds.”
-The speed of the train required something that few knew how to do: precision in movement. Therefore, the Company's tactical plan highlighted light and agile Mechs, prepared to advance in difficult terrain, cross the river at narrow points and reach the tracks before the target passed. No heavy unit would be able to react in time. It was an operation for specialists — and suicides.
-The MacAres AI monitored the approach with its usual coolness, projecting real-time data and calculations onto the pilots' HUDs:
-— “Interception forecast: ninety seconds. Recommendation: prioritize units with acceleration capacity greater than 90 km/h. Note: the train will not stop out of politeness.”
-— “Excellent, so we run first and think later,”
-One of the MechWarriors responded, adjusting his Mech's jump thruster.
-— “Correction: Statistically, thinking before you run reduces deaths by 38.2%. But do what you think is most… heroic.”
-In the background, the echo of the river mixed with the growing sound of the vibrating tracks. The convoy approached — fast, heavy and without knowing what awaited it. On the slopes of the valley, the Company's sensors picked up signals from Kurite reinforcements coming from the south. The operation would have to be quick... or there would be no rescue, just wreckage.
-It was time to act.
-And, under the metallic arch of the Meia-Lua River, the fate of a man — and perhaps an entire campaign — remained tied to the rails.
-Situation
-The Esham Valley in Northfield became the scene of one of the most delicate operations of the Davion campaign. The region is crossed by a complex terrain, where humid plains to the west give way to the winding Meia-Lua River, which divides the natural war map. To the east of the river, a mountain range runs parallel to its course, hiding behind it a narrow strip of land through which the planet's main railway runs—a vital artery for transporting supplies from the Draconis Combine.
-It is precisely along this railway that the Tatsu-12 Train advances, a train designed to transport Kurite prisoners and officers. According to AFFS interceptions, the convoy carries in one of its wagons the undercover agent Edwin Kellin, a spy for the Federated Suns who was captured after months of infiltration. The Mercenary Company's mission is to rescue Kellin before the train crosses the sectoral border and disappears into territory under full Combined control.
-The attack must simulate a Kurita ambush so as not to arouse immediate suspicion. The train cannot be destroyed — only immobilized and taken quickly. MacAres Solon AI will provide tactical support throughout the operation, analyzing speed patterns, estimating trajectories and identifying optimal interception points. His calculations indicate that the interception needs to occur in a flat section to the north of the map, before the convoy reaches a village, where the railway cuts.
-The success of the mission will depend on speed and coordination. Enemy forces are alert and the use of light and agile Mechs will be essential to accompany the train and ensure the agent's extraction.
-Marshal Thomas Halder-Davion awaits the operation report. Edwin Kellin's fate—and the balance of AFFS intelligence—depends on the success of this action.
-This battle recreates the events that occurred in history, on September 13, 2802.
-Game Setup
-Use the MegaMek program, https://megamek.org/  to serve as a base for the game.
+Breathing space, high atmospheric pressure, high air composition, nitrogen and oxygen, more waste gases, more equatorial temperatures, 47 degrees Celsius, surface water, 40% more native life, amphibians, satellites, no territory, Roberts, Williams's Wheel, population, 2,687,052,909 Social and industrial technology, sophistication, moderate world class, local education and some medical care, minimal microelectronics industry, industrial development, low industrialization, about the mid-20th century, technology, which is supposed to be imported, is not.
 
-For in-person games, place map sheets as similar as possible to the map shown below.
-Place the players on team 1 – Striker, signed by Sóis Federados.
-The MegaMek GM or administrator must create a 2nd player, being team 2 - Defender, controlled by the AI ​​(Princess), to represent the Tatsu-12 train of the Draconis Combination.
-The MegaMek GM or administrator must create a 3rd player, being team 2 - Defender, controlled by the AI ​​(Princess), to represent the Draconis Combined units.
-Map
-Download Map for MegaMek
-32x100 Northfield .zip
-Download ZIP • 7.80MB
-Striker [Players]
-Federated Suns - Mercenary Company
-Each Battletech Stories Campaign player will be able to use any of their Mechs acquired in previous missions.
-For free games (outside the Battletech Stories Campaign), each player must choose only one Mech from the table below, and there cannot be repeated Mechs between players:
-Master Unit List
-Each player's MechWarrior will start with abilities based on the advancement achieved during previous missions in the Battletech Stories Campaign.
-If the player with their MechWarrior is new to the Campaign, it will start according to the Campaign's “Character Creation” rules. If this mission is played independently of the Campaign, the player will use 4 Artillery and 5 Piloting
-Defender [AI MegaMek]
-Draconis Combine
-The MegaMek GM or administrator must choose Draconis Combined Units according to the tables below:
-2nd Player represented by a Mobile Headquarters that has a walk of 6 and a run of 9, entering the 1st turn (sheet below);
-3rd Player composed of 100% of the Defender's BV (players), entering the 1st round;
-Master Unit List
-The Draconis Combined MechWarriors have 4 Artillery and 5 Piloting skills, without Special Abilities, which can be changed by the GM, and must be controlled by the AI of the MegaMek program.
-Mobile Headquarters data:
-Mobile Headquarters .pdf
-Download PDF • 70KB
-Disembarkation
-Attacker [Players]: Team 1, will land within 3 hexes of hex 0101;
-Defender [2nd Player]: Team 2, will land in hex 3001;
-Defender [3rd Player]: Team 2, will land in the center of the map;
-Objectives
-Striker [Players]:
-Take the train (100) Manage to prevent Tatsu-12 from leaving the southern edge of the map without damaging him. The train will stop moving when an attacker's mech is in front of it. If for any reason, the Mech that is holding the train leaves, Tatsu-12 will return to moving normally. (100 achievement points);
-Guards of Fenrir (100) Destroy or disable enemies represented by the 3rd Player (100 achievement points);
-Defender [2nd Player]:
-Okra (100)   Manage to escape to the southern edge of the map with the Tatsu-12 train following the tracks. (100 achievement points);
-Defender [3rd Player]:
-Protector (100)   Manage to survive until the 20th turn. (100 achievement points);
-Extraction
-Attacker (Players):  can exit from any edge of the map;
-Defender (2nd Player):  cannot leave the map just from the south edge.
-Defender (3rd Player): cannot leave the map, if this occurs it will be considered destroyed.
-Match End Condition
-When one or more of the options below are achieved:
-When you reach the end of the 20th turn;
-When all Attackers leave the map or are destroyed/disabled;
-When all Defenders leave the map or are destroyed/disabled;
-Environmental Conditions
-Gravity: 0.84g;
-Temperature: 47ºC;
-Period: afternoon (1 pm);
-Visibility: normal (natural lighting), clear weather.
-Special Rules
-Incapacitating Damage (optional):
+Defender [IA MegaMek] Combined Draconis C24M08 Start 3:11 2802, September 13 - Northfield The sun had barely broken the horizon when the dense clouds of Northfield began to disperse over the valley. The Mid-Moon River swirled north to south, reflecting silver tones under the cold morning light.
 
-Any Mech that suffers incapacitating damage counts as destroyed for mission purposes, but remains in play. However, you must move in the direction where you entered the map until you can escape. No incapacitated Mech can fire.
-The Mech takes disabling damage when in one or more of the following situations:
-One or both legs are destroyed;
-All your weapons are destroyed;
-Your gyroscope is destroyed;
-Suffered two critical hits to the engine.
-Mechwarrior Highlander! (optional)
-At the beginning of each Chapter, each player must declare whether their MechWarrior is using this rule or not.
-If you are not using the rule, you will not be able to use this rule again until the end of the chapter.
-If the player is using this rule and the MechWarrior suffers damage to the point of death, it will not be considered dead, but will not be able to complete the mission
+But this mission was not a simple interception. aboard the train was Edwin Kellin, an AFFS intelligence officer who operated infiltrated the ranks of the Combined Draconis. Discovered after months of espionage, he was now transferred under heavy escort to interrogation at Kesselrin. His capture would compromise crucial information about the counter-offensive logistical routes. Commander Davidon, knowing this, devised a risky plan: to carry out a simulated attack on the train disguised as a Kurita, to rescue Kellin before the train left Northfield.
+
+The speed of the train required something few knew how to perform: precision in motion. So the company's tactical plan highlighted light and agile Mechs, prepared to advance in difficult terrain, cross the river at narrow points and reach the tracks before the target passed. No heavy unit could react in time. It was an operation for specialists  and suicides. AI MacAres monitored the approach with the usual coolness, projecting data and real time calculations into the pilots' HUDs:   Interception forecast: ninety seconds. Recommendation: prioritize units with a speed capacity greater than 90 km/h. Observation: they will not shake by education.  Excellular  Resch, then a people, and then a person, thought, and thought,  Watty  Rate  But, before they did, they thought, they would be able to correctly reduce the rate of deaths.  
+
+The company's sensors picked up signals of Kurita reinforcements coming from the south. The operation would have to be fast... or there would be no rescue, only wreckage. It was time to act. And under the metal arc of the Half Moon River, the fate of a man  and perhaps an entire campaign  trapped on the tracks. The location of Esham in Northfield Valley became the setting for one of the closest operations of the Aoon campaign. The region is cut by a narrow terrain where the deadly artifacts divide the western side of the battlefield complex from the River Dracon to a vital transportation route from the mainland to the main land, where the main road runs from the river Mecon to the map of the main battlefield, where a map of a land runs behind the river David to its natural supply route.
+
+It is precisely on this railway that the Tatsu-12 train advances, a train designated for transporting Kurita prisoners and officers. According to AFFS intercepts, the train carries in one of its wagons the infiltrated agent Edwin Kellin, a spy for the Federated Soles who was captured after months of infiltration. The mission of the Mercenary Company is to rescue Kellin before the train crosses the sectoral border and disappears into territory under the Combined control. The attack must simulate a Kurita ambush to avoid immediately raising suspicions. The train cannot be destroyed  only immobilized and quickly taken.
+
+This battle recreates the events of the story on September 13, 2802. This battle is a reenactment of the events that took place in history on September 13th 2802. Setup of the Game Use the MegaMek program, https://megamek.org/ to serve as the basis for the game. For in-person games, place the most matched map sheets possible with the map presented below.
+
+For free games (outside the Battletech Stories Campaign), each player must select only one Mech from the table below, and there may be no repeated Mechs between players: Master Unit List The MechWarrior of each player will start with their skills based on the progress made during previous Battletec Stories Campanish missions. If the player with their Mechwarrior is new to the Campaigns, they will start according to the rules of Champaign Character Creation. If this mission is played independently of the Campanie, the player will use 4 Artillery and 5 Defender Pilot [IA MegaMek] Combined Draconis The GM or MegaMeker must choose the Unarrior from the Controlled Units of the Game: a player with a combined ability to play the game must be represented by the following players: 1 Headquarters, 1 Headquarter, 1 Mobile Team, and 4 Headquartered, and 5 Mobile Team (MegaMedia, 1 Team, 1 and 4 Team) and the ability to compete with the Game by entering the following rounds:
+
+Mobile Headquarters .pdf Download PDF • 70KB Attacking Landing [Gamer] : Time 1, will land on up to 3 hexes of the hex 0101; Defender [2nd Player] :Time 2, will land in hex 3001; Defendant [3rd Player]: Time 2, will make its landing in the center of the map; Attacking Objectives [Gamers]: Take the train (100) Manage to prevent the Tatsu-12 from leaving the southern edge of the Map without causing damage to it. The train will stop moving when an attacker mech leaves its front. If for any reason, the Mechatsu holding the train will move back normally. (100 points of conquest); Extra Fenrir (100) Destroy the enemy Player (100) Player Player (3rd Player): Defender (100 points) can survive the attack (100 points); Defender can only escape the south edge (100 points from the map); (100 points can only survive the conquest (100 points): Defendant (100 points; (100 points).
+
+Defender (3rd Player): cannot leave the map if it occurs will be considered destroyed. End of game condition When one or more of the following options is achieved: When reaching the end of the 20th turn; When all attackers leave the Map or are destroyed/disabled; When every Defender leaves the map or is destroyed/deactivated; Environmental conditions Gravity: 0.84g; Temperature: 47oC; Period: Late (13 hours); Visibility: Normal (natural damage), weather. Any Species of Damaged Damage (optional): Any player who suffers disabling damage for the purposes of the game but remains in the game. Any player must make a compulsory move in the direction wherever he can escape.
+
+If the player is using this rule and MechWarrior is damaged to death, he will not be considered dead but will not complete the mission but may be used again in future battles. In case of victory by the Attacker, they win as allies spy Edwin Kellin, who provides information on technology to improve heat in only one type of weapon for the mechs participating in this mission. Players choose a weapon from among the existing ones in the mech to have the quirk "improved cooling jacket".
+
+Northfield had finally been broken up. The infiltration attack led by the Mercenary Company paved the way for the main invasion. With Kurite defenses disorganized, the Combined forces were forced to retreat south of the mainland. The main cities fell one by one, without major confrontations. Within less than a week, House Davidon declared the planet as operatively safe. In the official records, the operation report only mentioned successful interdiction and neutralization of valuable hostile assets. No direct mention of espionage or Mercenarian Company were made, and only silence. But the troops of the AFFS line began a decisive war that could end in a series of historical battles that could change the paths of the group of people within the space: An uncontrollable movement of the enemy , and the uncontrolled movement of people around the planet: ἀ, the uncertainty of the internal and external worlds: ἐ: ̇ .  
+
+With Northfield under control, the AFFS turned to its next target  Anguilla, a arid and strategic world whose conquest promised to consolidate Davion's advance in the region. And for the Mercenary Company, there was no rest. Only the distant sound of engines and the promise of another battle ahead.
+
+Campbthist@gmail.com Battletech Stories© Campaign - created on 10/06/2022 Proudly developed by Rosemberg A. F. With support from Fernando C. M. We are part of the Battletex Brazil group Community of Battletec MechWarrior, BattleMech, Mech and Aerotech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and Catalyst Games Labs logo are trademark of InMediaRes Productions, LLC. bottom of page

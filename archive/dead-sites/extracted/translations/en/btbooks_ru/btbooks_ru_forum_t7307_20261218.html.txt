@@ -3,210 +3,44 @@ Source file: pages/btbooks_ru/btbooks_ru_forum_t7307_20261218.html
 Title: Конференция Библиотеки Battletech • Просмотр темы - Screamer
 Source URL: http://forums.btbooks.ru/viewtopic.php?t=7307
 Source language: Russian (ru)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 19644 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (19644 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7307
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/btbooks_ru/btbooks_ru_forum_t7307_20261218.html
-TITLE: Battletech Library Conference • View topic - Screamer
-Battletech Library Conference
-forums.btbooks.ru
-Skip
-Advanced Search
-List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
-Change font size
-Print version
-FAQ
-Total awards
-Registration
-Login
-Screamer
-Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
-Moderator: Siberian-troll
-Reply
-Posts: 10
-• Page 1 of 1
-Reply with a quote
-Screamer
-Strange_novice » Mar 25, 2022, 1:07 pm
+SoURCE: http://forums.btbooks.ru/viewtopic.php?t=7307 LIVE FETCH: 20261218090000 UTC FILE: pages/btbocks_ru/btbook_ru_forum_t7306_201218.html TITLE: Battletech Library Conference • View the topic - Screamer Library Conference Battletex forums.ptbooks
 
-It's been a while since Strange Industries' advanced development department has pleased the kind public with new concepts! And let's go straight to the 3140s and present to your strict judgment a combat vehicle for secret operations. Ladies and gentlemen, here is a mech for bounty hunting and special operations to capture enemy commanders! As we all know, violence is not always the answer, sometimes the target is needed alive and relatively healthy. For such rare cases, we are ready to provide you with our new development - the Screamer combat mech. Yes, yes, we all remember that a prototype with that name already appeared in the history of mechanical engineering. In our opinion, this was a very promising and unfairly forgotten development. A worthy name should not be lost over the centuries! So, let's take a closer look at our fur. The combat vehicle is assembled on a 55-ton endo-steel chassis. 10 tons of standard armor provides us with acceptable protection for short engagements. The torso and legs will withstand a shot from a large-caliber cannon, the arms will hold back a Gauss projectile, the back will stop a shot from a medium pulsating laser of a sphere. Everything is fine here. The heart of the combat vehicle is an extra-light engine rated 275, supplemented by jump engines in the legs and right torso. This gives us quite satisfactory mobility of 86 km/h running and jumping 150 meters (5/8/5). The design of the 'Mech includes a smaller cockpit and a lightweight gyroscope. This, of course, complicates the maintenance of the vehicle, but gives us a little much needed weight for armament. What can the “Screamer” offer to perform extremely specific tasks of capturing enemy fur guides? Each arm of the combat vehicle is equipped with a promising EM emitter, known to you as TSEMP-canon. At the same time, the arms do not have elbow and wrist actuators, so you can shoot both forward and backward, which makes it possible to disable the enemy even from not the most convenient angle. The cooling system includes 12 dual coolers, 11 of which are located in the engine, the last one is located in the left torso. This is more than enough for shooting from a walk and running, and when jumping we can heat up minimally. So the cooling system as a whole performs its assigned tasks. To render an incapacitated enemy helpless, the mech is equipped with conventional weapons - 2 medium and 8 small pulsating lasers. The simplicity of their guidance compensates for interference in systems from firing electromagnetic weapons. Please note that all weapons are placed in the hands of the mech, so that we can transport armored infantry on ourselves to open the cockpits and capture the driver. To interfere with radio broadcasts, disrupt communications and make it difficult to hit ourselves, our mech is equipped with an electronic warfare system "Angel", located at the head location. This does not make our vehicles invisible, but it is very useful when operating from ambushes. Unfortunately we were not able to equip our prototype with CASE II systems, but we are working on it. Full field trials are required to definitively resolve this issue. One way or another, this development is a niche product for special operations, just like the Raven-III we announced earlier. However, we are confident that this concept will be in demand on the market and will find its grateful buyer. Buy our furs and stay with us!
-Screamer SCR-01
-Base Tech Level: Experimental (IS)
-Level Era
-Experimental-
-Advanced 3145+
-Standard -
-Tech Rating: F/X-X-X-E
-Weight: 55 tons
-BV: 2.688
-Cost: 13,618,042 C-bills
-Movement: 5/8/5
-Engine: 275 XL
-Double Heat Sinks: 12 [24]
-Cockpit: Small Cockpit
-Gyro: XL Gyro
-Internal: 91 (Endo-Steel)
-Armor: 160/185
-Internal Armor
-Head 3 9
-Center Torso 18 21
-Center Torso (rear) 6
-Right Torso 13 20
-Right Torso (rear) 6
-Left Torso 13 20
-Left Torso (rear) 6
-Right Arm 9 16
-Left Arm 9 16
-Right Leg 13 20
+Strange Industries' forward development department has long not delighted the friendly public with new concepts! And we'll move into the 3140s and present to your strict court a combat vehicle for covert operations. Ladies and gentlemen, you have a warhead and a special operations warhead to capture enemy commanders! As we all know, violence is not always an outlet, and sometimes the goal needs to be alive and relatively healthy. For such rare cases we're ready to present you with our new development, the Screamer warhead (Crycoon). Yes, we all remember that the prototype with this name has been used so many times in the history of the industry.
 
-Left Leg 13 20
-Weapons Loc Heat
-TSEMP Cannon RA 10
-TSEMP Cannon LA 10
-Medium Pulse Laser LA 4
-Medium Pulse Laser RA 4
-Small Pulse Laser LA 2
-Small Pulse Laser LA 2
-Small Pulse Laser LA 2
-Small Pulse Laser LA 2
-Small Pulse Laser RA 2
-Small Pulse Laser RA 2
-Small Pulse Laser RA 2
-Small Pulse Laser RA 2
-Equipment Location
-Angel ECM Suite HD
-Once again, welcome to Strange Industries' advanced development department, ladies and gentlemen! We are pleased to announce that we have received the first reviews from grateful customers of our new combat vehicle. Despite the mostly positive reports, the phrases “You have hesitated with your high-tech delights!” met depressingly often. The army ones are so rude. For some reason, there were also a lot of complaints about our smaller cockpits and extra-light gyroscopes. And mechanical drivers - field testers sent many different reviews on the absence of elbow and hand actuators of the upper extremities on the provided samples. For censorship reasons, we can’t give them to you here, but we note that even the production department found several new expressions there. We were also asked to make the mech a little more combat-ready. So that he could be useful in some way. As if disabling enemy heavy and super-heavy vehicles is a waste of time! However, we always respond flexibly to the requests of our valued customers. And we are ready to provide you with a “front-line” version of our “Screamer”. We took into account all the wishes, assembled it using standard components, added actuators and simplified the electronic warfare system to a regular Guardian, which moved from the head location to the central torso. Yes, yes, we installed a regular gyroscope and a regular cockpit. For the sake of unification, we did not change the reservation and cooling scheme. Changes in free mass and armor space forced us to slightly reconsider the weapon layout, but the location of the weapons remained unchanged - everything is in the hands of our combat vehicle. The electromagnetic emitters are now supported by four medium and two small pulsed lasers. We are still quite a formidable force in close combat, even without taking into account electromagnetic emitters. The cooling system will not be able to absorb one point of heat when jumping at full range, the rest of the time it is more than enough. And despite the fact that the sympathies of the development department are entirely on the side of the first model of our combat mech, we are ready to take into account wishes for simplicity and unification of repairs and will follow with interest the fate of the second model of our “Screamer”. Buy our cars and stay with us!
-Screamer SCR-02
-Base Tech Level: Standard (IS)
-Level Era
-Experimental 3095-3108
-Advanced 3109+
-Standard -
-Tech Rating: E/X-X-X-E
-Weight: 55 tons
-BV: 2,800
-Cost: 12,514,907 C-bills
-Movement: 5/8/5
-Engine: 275 XL
-Double Heat Sinks: 12 [24]
-Gyro: Standard Gyro
-Internal: 91 (Endo-Steel)
-Armor: 160/185
-Internal Armor
-Head 3 9
-Center Torso 18 21
-Center Torso (rear) 6
-Right Torso 13 20
-Right Torso (rear) 6
-Left Torso 13 20
-Left Torso (rear) 6
-Right Arm 9 16
-Left Arm 9 16
-Right Leg 13 20
-Left Leg 13 20
-Weapons Loc Heat
-Medium Pulse Laser LA 4
-Medium Pulse Laser RA 4
-Medium Pulse Laser LA 4
-Medium Pulse Laser RA 4
-Small Pulse Laser LA 2
-Small Pulse Laser RA 2
-TSEMP Cannon LA 10
-TSEMP Cannon RA 10
-Equipment Location
-ECM Suite (Guardian)CT
+The engine is powered by a 275-speed ultralight engine, which is fitted with a jump motor in the legs and right half-torse, which gives us a very satisfactory speed of 86 km/h and a jump of 150 meters. 5/8/5). The engine has a reduced cockpit and a girdered gyroscope. This makes the machine's service difficult, but gives us the weight we need. What can the "Crycoon" offer to perform the most specific tasks of capturing the enemy's water?
 
-And again the advanced development department of Strange Industries is with you. Today we will look at the modified models of our new mech "Screamer". We took into account the wishes for a more combat use and finally decided on the niche of the new models. This will be a reconnaissance mech that can also be used for special operations if necessary. This concept will make the vehicle more versatile and applicable in the linear units of the armies of the Inner Sphere. Yes, we love our customers! So, without much preamble, welcome!
-The 3rd model of the "Screamer" leaves the movement, armor and cooling scheme unchanged. All weapons remain in the hands. The arms are equipped with a full set of actuators, because intelligence is fed not only by the legs, but also by the arms. And under other conditions, raising a combat vehicle to its feet with the help of elbows and hands is much easier than without them. In terms of weight saving, we go back to basics - a smaller cockpit and an ultra-light gyroscope are installed on the mech. The EM gun in the left hand has been replaced with a short-barreled PII. A natural question arises: where was the tonnage gained due to the gyroscope and cockpit spent? Oh, I guarantee you'll love it! The Angel electronic warfare system was returned to the head location, and the Bloodhound active probe was installed in the left torso. Thus, the mech is fully adapted both for reconnaissance needs and for performing the function of neutralizing and capturing targets. Weapons in your hands, as before, allow you to carry armored infantry for support in case of participation in special operations, and the increased firepower can unpleasantly surprise a possible enemy, since we left the battery of pulsating lasers completely intact.
-Screamer SCR-03
-Base Tech Level: Experimental (IS)
-Level Era
-Experimental 3095-3108
-Advanced 3109+
-Standard -
-Tech Rating: F/X-X-X-E
-Weight: 55 tons
-BV: 2.205
-Cost: 13,677,407 C-bills
-Movement: 5/8/5
-Engine: 275 XL
-Double Heat Sinks: 12 [24]
-Cockpit: Small Cockpit
-Gyro: XL Gyro
-Internal: 91 (Endo-Steel)
-Armor: 160/185
-Internal Armor
-Head 3 9
-Center Torso 18 21
-Center Torso (rear) 6
-Right Torso 13 20
-Right Torso (rear) 6
-Left Torso 13 20
-Left Torso (rear) 6
-Right Arm 9 16
-Left Arm 9 16
-Right Leg 13 20
-Left Leg 13 20
-Weapons Loc Heat
-TSEMP Cannon RA 10
-Snub-Nose PPC LA 10
-Medium Pulse Laser RA 4
-Medium Pulse Laser LA 4
-Medium Pulse Laser RA 4
-Medium Pulse Laser LA 4
-Small Pulse Laser LA 2
-Small Pulse Laser RA 2
-Equipment Location
-Bloodhound Active Probe LT
-Angel ECM Suite HD
-Since a smaller cockpit is more demanding on piloting skills, and the Angel and Bloodhound systems are sometimes unavailable, we have developed another Screamer model for such cases. The difference from the third version is that our cockpit is standard, and all the electronics are located in the left torso. In this case, the more common Guardian plays the role of electronic warfare, and the standard active Beagle probe forms the basis of the reconnaissance system.
-Screamer SCR-04
-Base Tech Level: Standard (IS)
-Level Era
-Experimental 3095-3108
-Advanced 3109+
-Standard -
-Tech Rating: E/X-X-X-E
-Weight: 55 tons
-BV: 2.251
-Cost: 12,398,657 C-bills
-Movement: 5/8/5
-Engine: 275 XL
-Double Heat Sinks: 12 [24]
-Gyro: XL Gyro
-Internal: 91 (Endo-Steel)
-Armor: 160/185
-Internal Armor
-Head 3 9
-Center Torso 18 21
-Center Torso (rear) 6
-Right Torso 13 20
-Right Torso (rear) 6
-Left Torso 13 20
-Left Torso (rear) 6
-Right Arm 9 16
-Left Arm 9 16
-Right Leg 13 20
-Left Leg 13 20
-Weapons Loc Heat
-TSEMP Cannon RA 10
-Snub-Nose PPC LA 10
-Medium Pulse Laser RA 4
-Medium Pulse Laser LA 4
-Medium Pulse Laser RA 4
-Medium Pulse Laser LA 4
-Small Pulse Laser LA 2
-Small Pulse Laser RA 2
-Equipment Location
-Active Probe (Beagle) LT
-ECM Suite (Guardian) LT
+For the purpose of disarming the enemy, the fuse is equipped with 2 medium and 8 small pulsating lasers. The ease of aiming them compensates for the interference in the systems from the firing of electromagnetic weapons. Note that all the weapons are placed in the fuses, so we can carry armoured infantry to open the cockpits and capture the fuselage. For radio interference, communication interference and difficulty in getting to the fence itself, our fuse has an REB "Angel" system located in the same location. However, this does not make our machines a fuse, but it is very convenient to use the fused fuse. We have not purchased the advanced advanced technology for this purpose, but we will be able to use our advanced technology and equipment in the advanced technology field.
 
-Thus, our customers can choose between more efficient operation of the reconnaissance systems of a combat vehicle and greater availability of components and ease of piloting. All models use the same armor, propulsion and cooling design. So, if necessary, you can refit from one modification to another. Buy our furs and stay with us!
-Last edited by Strange_novice on Mar 31, 2022 04:22 am, edited 4 times in total.
-Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
-Strange_novice
-Encyclopedist
-Soo
+Tech Rating: F/X-X-E Weight: 55 tons BV: 2,688 Cost: 13,618,042 C-bills Movement: 5/8/5 Engine: 275 XL Double Heat Sinks: 12 [24] Cockpit: Small Cock Pit Gyro: XL Gyro Internal: 91 (Endo-Steel) Armor: 160/185 Internal Armor Head 3 9 Center Torso 18 21 Center Torse (rear) 6 Right Torso 13 20 Right Torse 6 Left Torso (reard) 6 Left torso 13 19 Left Torse 2 Left Torsa (rearear)
+
+And welcome back to the forward-looking development department of Strange Industries, ladies and gentlemen! We are pleased to report that we have received the first feedback from appreciative buyers of our new combat vehicle. Despite the mostly positive feedback, the phrase "You've been trampling your way with high-tech inventions!" was met with a dismayingly frequent response.
+
+We took all the desires into account, assembled it on standard components, added actuators and simplified the REB system to the standard Guardian, which moved from the main location to the central torso. Yes, we put in the standard gyroscope and the standard cockpit. For unification we did not change the armour and cooling system. The change in free mass and the barrel space caused us to slightly revise the weapon system, but the weapon's position remained unchanged - everything is in the hands of our war machine. Now the electromagnetic emitters are supported by four medium and two small pulsating beamers at the base. We also jump to a pretty big moment in the battle without any further combat, even with the ability to repair the system.
+
+Experimental 3095-3108 Advanced 3109+ Standard - Tech Rating: E/X-X-E Weight: 55 tons BV: 2,800 Cost: 12,514,907 C-bills Movement: 5/8/5 Engine: 275 XL Double Heat Sinks: 12 [24] Gyro: Standard Gyro Internal: 91 (Endo-Steel) Armor: 160/185 Internal Armor Head 3 9 Center Torso 18 21 Center Torse (rear) 6 Right Torso 13 20 Right Torse 6 Left Torso (reard) 6 Left torso 13 19 Left Torse 9 Left Arm 9 16 Left Arm 16 Left 9 TS 16 Right 13 20 Left Leg 13 20 Weapons Location Heat Pulse LA 4 Medium Pulse 4 Medius Pulse Laser 4 Mediu Pulse RA 4 Small Laser 2 Pulse Pulse 2 Laser CEME. We will be using the latest models of the new model and the latest model of the RA 10 in the future.
+
+The 3rd model of the "Crycoon" leaves the movement, armor and cooling scheme unchanged. All weapons remain in the hands. The arms are equipped with a full set of actuators, as the intelligence is fed not only by the legs but also by the hands, and under other conditions it is much easier to lift a combat machine with elbows and wrists than without them. In terms of weight saving we return to the sources - a reduced cockpit and super-light gyroscope are installed on the fur. The EM-gun in the left is replaced by a short-range PI. The logical question arises: where was the ton spent by the Experimental Battery won by the elbowed hands using the Scream and Screamer cap?
+
+Experimental 3095-3108 Advanced 3109+ Standard - Tech Rating: F/X-X-E Weight: 55 tons BV: 2,205 Cost: 13,677,407 C-bills Movement: 5/8/5 Engine: 275 XL Double Heat Sinks: 12 [24] Cockpit: Small Cock Pit Gyro: XL Gyro Internal: 91 (Endo-Steel) Armor: 160/185 Internal Armor Head 3 9 Center Torso 18 21 Center Torse (rear) 6 Right Torso 13 20 Right Torse 6 Left Torso (real) 6 Left torso 13 19 20 Left Torse
+
+Base Tech Level: Standard (IS) Level Era Experimental 3095-3108 Advanced 3109+ Standard - Tech Rating: E/X-X-E Weight: 55 tons BV: 2,251 Cost: 12,398,657 C-bills Movement: 5/8/5 Engine: 275 XL Double Heat Sinks: 12 [24] Gyro: XL Gyro Internal: 91 (Endo-Steel) Armor: 160/185 Internal Armor Head 3 9 Center Torso 18 21 Center Torse (rear) 6 Right Torso 13 20 Right Torse
+
+Strange_novice Encyclopaedia Messages: 1608 Registered: 14 apr 2014,4 From: St. Petersburg Thanked (a): 1935 times. Thanked: 1112 times. Return to the beginning Reply with DELmar  25 march 2022, 16:41 And why are cases 2 in a machine with energy weapons? A we will build our humanity, without vices and political obstacles! A. Kerenesky (S) DELmar Academy of Societies: 3645 Registered:: 07 august 2009, 23:22 autumn 25, 17:42 Thanked by B. Strange  27:40  17:51 Thank you to the President of the United States.
+
+The EM-gun is not a frontal machine, but for special operations, so the chances of getting under enemy fire are not so bad. So the chances are not bad enough. And the fire is not going to be fired at all. But when the Strange Brigade is ready to give up its own battlefield, we must give it a full description of the award: 14 March, 2014: 16 March, at the Academy of Sciences of the Royal Academy of Engineering, and thank you for your contribution.
+
+Posted: 07 Aug 2009, 23:22 By: Bryansk Thanked (a): 2741 times Thanked: 855 times. Returning to the beginning Reply with a quote by Rodrivar Ticher  27 Mar 2022, 18:20 Fun machine. In general, for a richly decorated or large-scale experimental unit that can afford to register itself, this is a good tool for supporting "big good guys" in close/urban combat: a bunch of pulses with good sum damage - death of enemy infantry and combat armor, again - useful electronics to the place!
+
+From: St. Petersburg Thanked (a): 1935 times. Thanked: 1112 times. Return to the beginning Reply with a quote from Roderick Tiher  29 March 2022, 16:49 Strange_novice wrote(a): Added the model on more standard components for the needs of the front and the hiring units.
+
+There's a big chance that the first two shots will hit, and the second is that each subsequent shot in the same round will have a better chance of disconnecting the fire. Here's how to take two shells and not get a second or three thumps. Ah yes, the next round after a shot from an electromagnetic cannon the shell firer gets a fine of +2 to the shot. Although the idea is definitely interesting, you should think... can the case then put the vtorse?
+
+Strange_novice wrote: There is a point that first 2 shots are more likely to hit, and secondly each subsequent shot in the same round is more likely than not to fire the bullet. How did the bard sing? - "The chances are great and the chances are low...": The opponent will not be able to put the bult in just that way. So either the bulletin with a bunch of TCEPOs should be well covered, or let him get a chance to fire himself so as not to get caught in the bulet. This is especially important for relatively small units.
+
+Strange_novice wrote(a): Although the idea is certainly interesting, one should think... might the case then be put in half a threshold? To buy something unnecessary, one must first sell something unNecessary as Cat Matroskin said. However, one can donate one resin pulse in favor of KEYS-2, and the second can be changed to a firearm to meet small evil humans - four meds plus supplies and without a doubt damage.
+
+The World Computer Games Forum Battletech MechWarrior Online RPG-forum Holiday Mechwainer Holiday Forum SiberianForge Banquet hall Meeting place Archives Auction House Design Site and forum Work Who is at the conference Now this forum is being viewed: no registered users and guests: 1 List of forums Our team • Delete conference cookies • Time zone: UTC + 3 hours [ Summer time ] Created on the basis of phpBB ® Forum Software © php BB Group Russian support php

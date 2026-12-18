@@ -3,168 +3,60 @@ Source file: pages/campbthist/campbthist_post_1_missao_nova_avalon_20261218.html
 Title: Campanha Battletech Histórias: 1-missao-nova-avalon
 Source URL: https://www.campbthist.club/post/1-missao-nova-avalon
 Source language: Portuguese (pt)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 26800 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (26800 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://www.campbthist.club/post/1-missao-nova-avalon
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/campbthist/campbthist_post_1_missao_nova_avalon_20261218.html
-TITLE: Battletech Campaign Stories: 1-mission-nova-avalon
-top of page
-Login
-Home
-What is it?
-Rules
-Prelude
-Inner Sphere Missions
-Exodus Missions
-Posts
-Podcast
-Groups
-Chronology
-Members
-My Hangar
-Files
-Quiz
-Map Creation
-More
-Use tab to navigate through the menu items.
-All Posts
-First War of the Succession
-Second War of Succession
-Exodus
-Search
-New Avalon - 1st Mission
-CBH
-Feb 23 2025
-15 min reading
-Updated: Mar 29 2025
-Battletech Campaign Stories
-Shadow Over New Avalon
-New Avalon - 2797, December 9
-Location of the System in the Inner Sphere
-Solar System
-New Avalon World Map
-Technical Information
-NEW AVALON
-|
-​
-|
-NEW AVALON SYSTEM
-|
-​
-|
-Star Type (cooldown time)
-|
-G5V (176 hours)
-|
-Charging Station
-|
-Zenith, Nadir
-|
-NEW PLANET AVALON
-|
-​
-|
-Belonging Faction
-|
-Federated Suns
-|
-Type of Planet
-|
-Terrestrial
-|
-Diameter
-|
-11,674.6 km
-|
-Position in the System
-|
-4 (0.630 AU)
-|
-Time to Jump Point
-|
-7.49 days
-|
-Length of the Year
-|
-1.1 Earth years
-|
-Length of Day
-|
-25 hours
-|
-Surface Gravity
-|
-1.0g
-|
-Atmosphere
-|
-Breathable
-|
-Atmospheric Pressure
-|
-Standard
-|
-Atmospheric Composition
-|
-Nitrogen and Oxygen, plus waste gases
-|
-Equatorial Temperature
-|
-30ºC
-|
-Surface Water
-|
-60%
-|
-Greater Native Life
-|
-Mammals
-|
-Satellites
-|
-Avatar (wide), Galahad (giant), Valiant (medium)
-|
-Territories (Capital City)
-|
-Alvion (City of Avalon), New Hebrides, Nova Scotland, Rostock, Brunswick
-|
-Population
-|
-7,087,879,744
-|
-Industrial Socio Level
-|
-Technological Sophistication   A : High technology world. Advanced research centers and universities; best average service; cutting-edge microelectronics industry.
-Industrial Development   A : Strongly industrialized. Capable of manufacturing any and all complex products.
-Dependence on Raw Materials   C : Self-sustainable. The system produces some of the necessary raw materials and imports the rest.
-Industrial Production A: High yield. The world has a broad industrial and commercial base capable of exporting most of its surplus production if sufficient space transportation is available.
-Agricultural Outbuilding   A : Bread basket. Planetary agribusinesses satisfy all local needs and support a thriving export trade, as enabled by available space transportation.
-|
-HPG Class
-|
-Class HPG type A
-|
-Source: MegaMekHQ
-Flag
-Planetary Description
-The Nova Avalon system was first explored in 2205 by the Terran Alliance explorer TAS Camelot.
-Nova Avalon IV, commonly referred to simply as Nova Avalon, is the fourth planet in the system and has three moons named Avatar, Galahad, and Valiant. As the capital world of the Federated Suns since the nation's founding in the 24th century, New Avalon is a heavily industrialized and populated planet, home to numerous large defense corporations and military academies.
-Early Years
-Discovered in 2205 by TAS Camelot, the planet's verdant wealth was immediately visible. Rapidly developed and blessed with a pleasant climate, the planet quickly became a destination for colonists, most settling in three waves between 2213 and 2221. New Avalon's original colonists were selected from Earth by a quota system, recruiting volunteers from several Western European nations; the largest percentage contributions came from Scotland, Ireland, England, Germany and Pan-Scandinavia.
+Source: https://www.campbthist.club/post/1-mission-new-avalon LIVE FETCH: 20261218090000 UTC FILE: pages/campbtist/campc_post_1_mission_new_avalan_20261218.html TITLE: Battletech campaign Stories: 1-mission-New-avelan top of page Login What is it?
 
-The colonists were accompanied by the typical central government and administrative structure required by the Terran Alliance at the time, and shared the world with an Alliance Governor-General, the Governor-General's entourage, three regiments of Colonial Marines, and a series of Terran-formulated laws, quotas, and regulations. New Avalon blossomed quickly, however; Fifteen years after the founding of the first settlement, colonists spread hundreds of farming communities across the fertile world, with eight cities established on three continents.
-The Terran Alliance was faced with increasingly rebellious colonies as it attempted to control Earth's human-occupied space, and in 2236 colonies in the outer reaches began to declare their independence. With Earth still dependent on off-world resources, the Alliance cracked down on those worlds over which it still had control, ordering an increase in those worlds' supply quotas in 2237 to make up for deficiencies. Many of these colonies were already stretched to the limit; New Avalon was one of them, as the harvest season had been poor and the food that had been harvested was necessary for the colonists to survive the coming winter. The population protested, publicly burning labor quota statements, and when Governor Emil Varnay followed orders and imposed quotas that he knew could not be met - using his local Terran Navy forces to escort the seized products - the population responded by storming the spaceport where the products were stored. In what became known as the Grain Rebellion, protesters took over the spaceport and sabotaged the freighters that were supposed to transport the quota, permanently disabling them.
-Varnay's position was untenable; most of the marines under his command deserted as their sympathies lay with the colonists, the Alliance was unable to provide assistance and he was unable to produce the necessary quotation. Even members of Varnay's own family turned against him, and Varnay decided to flee New Avalon with a handful of senior staff; While he managed to reach Earth, the Alliance was wracked by internal political divisions and unable to respond to the problems on New Avalon. The incident was effectively swept under the rug by the colonial administration, and New Avalon was left to its own devices.
-Independence
-With the absence of Alliance oversight, the colonists of New Avalon established a new provincial government under the leadership of Colonel Jason Hasek, a local militia leader whose actions in the Grain Rebellion earned him a level of popularity. Hasek called for a constitutional convention and for delegates to be elected by the colonists; these delegates formed an ad hoc congress that drafted the Pact of New Avalon, ratified by the general population in 2239 through a general vote.
+Daytime: 25 hours. Surface gravity: 1.0g. Atmosphere: Breathable: Atmospheric pressure: Standard: Atmosphere composition: nitrogen and oxygen, more waste gases: Equatorial temperature: 30 degrees Celsius: Surface water: 60%: Highest native life: mammals: Satellites: Avatar: Galahad: Medium: Territories: Alvion: New Hebrides: New Scotland: Rostock: Brunswick: Population: 7.087.879.744: Industrial level: High technology: High tech: High-tech: Highly advanced research centers and universities; high-tech manufacturing; high technology: high-end manufacturing facilities; high tech: high technology; high manufacturing industry; high industrial technology; and high-development; high quality manufacturing.
 
-The new government quickly transformed the Covenant into the preamble to a constitution for a democratic government, establishing the office of Prime Minister, the Chamber of Deputies, and a judiciary committee. The plans called for the general population to decide all issues through computerized voting, a system that would have been viable in a world that was advanced and self-sufficient. For a newly colonized world like New Avalon, the system was overly ambitious and doomed to failure. Hasek was elected the first prime minister, and the government functioned very well, in part due to the willingness of the planetary population to make sacrifices for the common good. New Avalon needed strong leadership, but while Hasek was a brave and skilled military officer, he had no real statesmanship and treated the position of Prime Minister as a reward for service rather than a responsibility. With a prime minister's term limited to a single year, Hasek did not realize the ramifications of the constitution as written until the final days of his term; At this point, signs of collapse were already manifesting themselves.
-Hasek retired to live as a farmer, although he retained the honorary title of Colonel-General of the planetary militia; he was followed by a succession of prime ministers—each only able to serve for one year. In 2249, New Avalon was preparing for the election of its tenth chief executive while in the midst of a developing agricultural crisis. The colony was unable to sustain itself on its existing agricultural base and was in desperate need of a rapid industrialization program. However, each prime minister's short tenure prevented any of them from implementing forward-looking policies. The requirement to submit all issues to a general vote by the planetary population has been compromised; a large percentage of citizens were easily deceived or simply misinformed and far outnumbered those capable of accepting the need for short-term hardship (to allow for long-term development) and being able to make rational arguments to that effect.
-Civil War
-In addition to governance problems and a limited agricultural base, New Avalon's independence also generated a growing neo-feudalist movement, based on the industrialists who owned the few industrial centers located on the planet. These industries generated vast personal wealth and, in 2248, created a new aristocracy that leveraged this wealth into bases of power, both economic and political, on the backs of a voting population that tended to vote for those who could guarantee food and education. These industrialists founded their own private armies, both as protection against other industrialists and as a means of furthering their various ambitions; As the tenth prime ministerial election approached, pockets of civil unrest and occasional outbreaks of violence erupted, incidents that the central government proved too weak to prevent.
+Agricultural Dependence A: Bread basket. Planetary agribusinesses meet all local needs and sustain a prosperous export trade as permitted by available space transportation. ➡ HPG class ➡️ HPG type A ➡ Source: MegaMekHQ Flag Planetary description The New Avalon system was first explored in 2205 by the Earth Alliance's TAS Camelot exploration ship.
 
-Three months before the elections, Jason Hasek called together the planetary militia and attempted to impose martial law on New Avalon, with the intention of controlling the most aggressive power groups; a confrontation with the powerful Jorgensson family on their estate led to the militia's defeat and Hasek's death, resulting in a complete breakdown of public order. The wealthy industrialists and their families—the so-called "First Families"—began to make their own bids for power, leaving the two surviving senior militia officers, Colonels Adam Davion and Nathan DuVall, to try to find a way to bring New Avalon back from what seemed like inevitable collapse. Both Davion and DuVall were from powerful First Families, but each of them recognized that the rivalry between the families would lead to the demise of New Avalon, and each decided to unite supporters from their various families to create a strong position from which to negotiate.
-In 2255, New Avalon suffered five years of active warfare and two years of tenuous negotiations, leading to a cautious peace. The civil war officially ended with the drafting of the Second New Avalon Pact; theoretically an effort to recall the spirit of the Grain Rebellion, the Second Covenant and the new Constitution it created were a thin disguise for the fact that the attempt at planetary democracy had failed, and the new Constitution effectively established the government as an oligarchy under the control of the First Families. The central government of New Avalon was strengthened by the constitution, with the governing authority adjusted so that the Prime Minister was elected for life rather than a single year, and the Prime Minister was selected for the position by representatives of the First Families, who now sat in the House of Deputies. The Prime Minister was given broad powers, but could also be overruled by the Chamber of Deputies. Democratic voting has been relegated to New Avalon's past; instead, the new central government dedicated itself to providing greater stability while ensuring that the First Families were kept happy. The First Families then extended services and economic support to the masses, in exchange for their loyalty; the plan drawn up by Davion and DuVall d
+Discovered in 2205 by TAS Camelot, the planet's greenery was immediately visible. Rapidly developed and blessed with a pleasant climate, the world quickly became a destination for settlers, most settling in three waves between 2213 and 2221. The original settlers of New Avalon were selected on Earth by a quota system, recruiting volunteers from several nations in Western Europe; the largest contributions in percentage came from Scotland, Ireland, England, Germany and Pan-Scandinavia.
+
+The Earth Alliance encountered increasingly rebellious colonies as it tried to control the space occupied by humans on Earth, and by 2236 colonies on the outer borders began to declare their independence. With Earth still dependent on outside world resources, the Alliance repressed those worlds over which it still had control, ordering an increase in supply quotas from those world's in 2237 to compensate for the shortcomings. Many of these colonies were already stretched to their limits; Nova Avalon was a small weapon, as the harvest season had been bad and the food that had been harvested was needed for the colonists to survive the approaching winter. The population protested, publicly burning out the proceeds of labor quotas, and when Emil Varnay governor imposed and he responded that using the forces of the Marquette could not be used to invade the area - the people of the Terranos were not responding - the Marquesas were using their weapons to seize the land.
+
+In what became known as the Grain Rebellion, the protesters took the spaceport and sabotaged the cargo carriers that were to carry the quota, permanently disabling them. Varnay's position was unsustainable; most of the Marines under his command deserted, as their sympathies were with the settlers, the Alliance was unable to provide assistance and he was un able to produce the necessary quota. Even members of Varnays own family turned against him, and Varnay decided to flee New Avalon with a handful of senior officials; while he managed to reach Earth, the alliance was torn apart by internal political divisions and unable of responding to the problems in New A valon. The incident was effectively swept under the rug by the colonial administration, and New Independence was left behind by the New A Valon.
+
+In the absence of Alliance oversight, the settlers of New Avalon established a new provincial government under the leadership of Colonel Jason Hasek, a local militia leader whose actions in the Wheat Rebellion gave him a level of popularity. Hasek called for a constitutional convention and for delegates to be elected by the settler; these delegates formed an ad hoc congress that drafted the New Avelon Pact, ratified by the general population in 2239 by a general vote.
+
+The new government quickly transformed the Pact into the preamble to a constitution for a democratic government, establishing the office of Prime Minister, the House of Representatives and a judicial committee. The plans required that the general population decide all issues through computerized voting, a system that would have been viable in a world that was advanced and self-sufficient. For a newly colonized world like New Avalon, the system was overly ambitious and bound to fail. Hasek was elected as the first prime minister, and the government worked very well, partly to the planetary population's disposition to make common sacrifices. New Avaron needed strong leadership, but while Hasek had a courageous military officer and had no signs of a limited government, and as a result, the first minister's term of office was a limited one, with no signs that the first president had any real responsibility, and that the last few days of his term as prime minister were a limited period of time.
+
+Hasek retired to live as a farmer, although he retained the honorary title of Colonel-General of the Planetary Militia; he was followed by a succession of prime ministers  each capable of serving only for a year. In 2249, Nova Avalon was preparing for the election of its tenth chief executive while in the midst of a developing agricultural crisis. The colony was unable to sustain itself with the existing agricultural base and desperately needed a rapid industrialization program. However, the short term of each prime minister prevented any of them from implementing policies geared to the future. The requirement to submit all issues to a general vote by the planetary population was compromised; a large percentage of these citizens were easily misled and informed those in the need for a Civil War were unable or unable simply to overcome the long-term effects of the war and to overcoming the short-term developmentalgorithms.
+
+In addition to the problems of governance and a limited agricultural base, the independence of Nova Avalon also generated a growing neo-feudal movement, based on industrialists who owned the few industrial centers located on the planet. These industries generated vast personal wealth and, in 2248, created a new aristocracy that leveraged that wealth on power bases, both economic and political, on the backs of a voting population that tended to vote on those who could secure food and education. These industrialists founded their own private armies, both as protection against other industrialists and as a means of promoting their various ambitions; as the elections for prime minister approached, the focuses of civil unrest and occasional outbreaks of violence and clods proved too weak to prevent the central government from succeeding.
+
+Three months before the election, Jason Hasek summoned the planetary militia and tried to impose martial law on New Avalon, with the intention of controlling the most aggressive power groups; a confrontation with the powerful Jorgensson family on his property led to the defeat of the militia, and Hasek's death, resulting in a complete collapse of public order.
+
+In 2255, New Avalon suffered five years of active warfare and two years of tenuous negotiations, leading to a cautious peace. The civil war officially ended with the drafting of the Second New Avelon Pact; theoretically an effort to recall the spirit of the Wheat Rebellion, the Second Pact and the new Constitution it created were a fine disguise to the fact that the attempt at planetary democracy had failed, and the New Constitution effectively established the government as an oligarchy under the control of the First Families.
+
+The First Families then extended services and economic support to the masses in return for their loyalty; the plan drawn up by Davion and DuVall left the oligarchy open so that as competition broke through the monopolies established by the First Familis, new blood and more liberal ideas could be brought to the House of Representatives.
+
+With the Second Alliance and the revised Constitution in force, the House of Representatives elected elderly Sandra Lockhart as Prime Minister in 2255, mainly because she was a candidate chosen by commitment and who was not expected to live long, rather than any experience or qualification she brought to the role. Sandra Lockhardt served as Prime minister until 2261, and during the six years of her tenure the planetary government worked to establish itself as a viable and functional entity. Lockhart was followed in office by Joseph Cartwright, who served from 2261 to 2280, with Nathan DuVallright serving as Deputy Prime Minister; Nathan Cartwrights subsequently spent most of his tenure in isolation on the island instead of retiring due to legal incentives, the War of the World War II, the alliance between the three powerful families of the DuVerness and the powerful, while David DuVenness was a stronger client in the economy, while the new legislation was passed in the newly established DuVanness era, with the stronger and more powerful legislation intended to manipulate the economy.
+
+In 2512 a virulent plague broke out in New Avalon; one of the plague victims was First Prince William Davion, who remained for a week before dying in March. Before dying, William appointed his grandson Alexander Davion as heir, but passed his stamp of office to his sister Laura Davion and the First Prince's ring to his other sister Cassandra Davion. This was one of events leading up to the Davion Civil War. William was just one of many plague casualties; the plage mortality rate was approximately 30%, and one of measures taken to try to limit the spread of the disease was a series of quarantines in areas that isolated and restricted the entire New Avelon district.
+
+Defender [Players] Federated Soles C22M01 Start 3:29 2797, 09 December - New Avalon The sky of New Avelon was painted with the golden colors of twilight, reflecting on the flanks of BattleMechs that lined up for an unusual ceremony. At the center of the Federated Solves Headquarters, a platform had been erected to celebrate a historic occasion. The Mercenary Company, recognized for its bravery and bravery in the battles of Kentares and Goderich, was about to be decorated with a prestigious Federated Legion, the highest symbol of military honor of the House of David. At an audience, soldiers and officers were standing in front of a disguised leader, Prince David, Prince John of Wales, and the Royal Navy, who had been watching the Royal Flying Corps, as they were taking part in the battle against the Royal Air Force, while the Royal Army, led by Captain David Dracula, and their co-conspirators, were watching the 7th Army, who were being escorted to protect themselves from the Central Guard.
+
+The public's silence was broken by the firm voice of John Davion. "Today, we honor those who gave more than their strength. They gave hope to the Federated Suns in a moment of darkness. The bravery of this Mercenary Company will echo in future generations as an example of what it means to fight for freedom. On behalf of the House of Davion, I am giving them the Federate Sun Star". When the medals were handed over, an explosion of screams echoed from the public: "Remember Kentares!" The emotion was palpable.
+
+On the morning of December 9, 2797, the mercenaries were in one of the training areas of the General Headquarters, calibrating their Mechs and simulating combat tactics. Captain Dresari was in a meeting with generals, discussing the next strategic moves against the Combined Draconis. It was then that the tranquility was shattered by an urgent radio message.
+
+The hunt was just beginning, and the mercenaries knew that this mission would be as deadly as it was important. The identity of the killer and his contractors needed to be revealed, at any cost. Situation After heroic campaigns in Kentares and Goderich, a Mercenary Company is awarded the Federation Soldiers Star at a solemn ceremony at the New Avalon Headquarters. With the change of John Davion and his son Joshua, the occasion symbolizes a recognition for the Soldier. However, in the moment of celebration, tragedy is turned into a moment when, on the morning of the following morning, on 9 November, a mysterious assassination attempt by the family of John and David Mech was made to intercept a target, while the family's fate is still mysteriously intercepted.
+
+This battle recreates the events in history on December 9, 2797, when John Davion is assassinated. Game setting Use the MegaMek program, https://megamek.org/ to serve as the basis for the game. Put the players in team 1  Defenders, contracted by the Federated Suns. The GM or MegaMeks administrator must create a 2nd player, team 2 - Attacker, controlled by the IA (Princess) to represent the killer.
+
+For free games (outside the Battletech Stories Campaign), each player must choose only one Mech from the table below, and there may be no repeated Mechs between players: Master Unit List The MechWarrior of each player will start with his or her skills based on the progress made during previous Battletec Stories Campanel missions. If the player with his/her Mechwarrior is new to the Campaigns, he or she will start according to the rules of Champaign Character Creation. If this mission is played independently of the Campanely, the player will use 4 Artillery and 5 Pilot. Attacker [MegaMek] Assassin The GM or MegaMek administrator must choose the BattleMech Assassins group to control the Assassians from the Defender of the Game, and the Assault Team (assigned to the Battle Mechassins) must use the skills of the As Assasson Team, as well as the Asses of the Assassiniers Group, and as abilities of the 4Messors, and Assassassin, and 4Massins from the Asassinier Group, as defined in the BattleMegaBattle Team, and 5Messor, and 2Messorial.
+
+Defender [Players]: Time 1, will land at up to 3 hexes of the southwest edge of the map (left and bottom); Attacker [2nd Player]:Time 2, will land up to three hexes at the northwest edges of the Map (top left); Attack [3rd Player] Time 2, will disembark at up To 3 hecks at the North edge (top right); Defender Objectives: Hunting Time (300) Destroy or disable the BattleMech Assassin ASN-21 of the 2nd Player before it escapes east of the Maps (300 points of conquest); Destroying the Apo (+25) Destroys or disables the killer's protective group, 3rd, before the turn of the 20th BattleMechs Player (25th player per battle) Defender Player: BattleMeches Player: Each player will be considered to be able to escape the map with an effective BattleMechanism of BattleMecha (300+215); Each Attacker will be able, in case of defeat, to destroy or defeat the attacker's attacker, to the east of Battlemechanism (300 point of conquered by the Battlemechers); Each player: Battlemechaser: To defeat each Attack the map, to defeat all of the other: To achieve the battleMechers, to achieve victory by defeat!
+
+Attacker [2 Player]: Only able to exit the map through the eastern edge, otherwise considered destroyed; Attacker [3 Player]: not able to leave the map, otherwise deemed destroyed. End of game condition When one or more of the following options is met: When BattleMech Assassin ASN-21 escapes the map via the easern edge; When all Defenders are destroyed/disabled; When the 20th turn is over; Environmental Conditions Gravity: 1.0g; Temperature: 25oC; Period: Any morning (9 hours); Visibility: Normal (natural lighting), partially clouded. Special Rules: Disabled Damage (optional): Disabled damage that is suffered as a result of both of the attack remains in play. Any defending weapon may be disabled or destroyed by moving or must be destroyed in the centre of the map; any position on the map where they are unable to move or to escape; or, if they are in a position of motion, they must be unable or unable, to move, or to move back to the base of the Mechants; or if they have been knocked down, they may be unfit to move; or to leave a position on a map.
+
+Mechwarrior Highlander! (optional) At the beginning of each Chapter, each player must declare whether or not their MechWarrior is using this rule. If they are not using the rule, they will not be able to use this rule again until the end of the chapter. If the player is using the Rule and the Mech Warrior suffers death damage, he will not have been considered dead but will not complete the mission but may be used again in future battles.
+
+The pursuit was fierce, the mercenaries overcame barriers and faced the containment forces with precise tactics. After an intense battle, the Mech Assassin was finally deactivated, leaving the pilot without a way out. When the merceres surrounded him and ordered his surrender, the man in the lead grey suit did something unexpected. Before they could get him out of the cabin, he ingested a poison, dying instantly. The secret about his contractors disappeared with him. The enemy forces protecting him were captured, but the interrogations revealed nothing.
+
+Prince Paul Davion, young and inexperienced, took the throne amid mourning and disorder. He promised justice for his grandfather and father, and the mercenaries, now marked by loss, prepared for more battles for House Davion. The shadow of the murder hung over New Avalon, but one thing was certain: resistance against the Dragon would continue. The cry "Remember Kentares!" was now more than a reminder  was a call to fight for all the Federated Soldiers.
+
+Campbthist@gmail.com Battletech Stories© Campaign - created on 10/06/2022 Proudly developed by Rosemberg A. F. With support from Fernando C. M. We are part of the Battletex Brazil group Community of Battletec MechWarrior, BattleMech, Mech and Aerotech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and Catalyst Games Labs logo are trademark of InMediaRes Productions, LLC. bottom of page

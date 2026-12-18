@@ -3,177 +3,64 @@ Source file: pages/campbthist/campbthist_post_tancredi_iv_7_missao_20261218.html
 Title: Campanha Battletech Histórias: tancredi-iv-7-missao
 Source URL: https://www.campbthist.club/post/tancredi-iv-7-missao
 Source language: Portuguese (pt)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 28675 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (28675 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://www.campbthist.club/post/tancredi-iv-7-missao
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/campbthist/campbthist_post_tancredi_iv_7_missao_20261218.html
-TITLE: Battletech Campaign Stories: tancredi-iv-7-missao
-top of page
-Login
-Home
-What is it?
-Rules
-Prelude
-Inner Sphere Missions
-Exodus Missions
-Posts
-Podcast
-Groups
-Chronology
-Members
-My Hangar
-Files
-Quiz
-Map Creation
-More
-Use tab to navigate through the menu items.
-All Posts
-First War of the Succession
-Second War of Succession
-Exodus
-Search
-Tancredi IV - 7th Mission
-CBH
-June 1 2025
-16 min read
-Updated: Jun 21 2025
-Battletech Campaign Stories
-Hidden Secrets
-Trancredi IV - 2799, April 10
-Location of the System in the Inner Sphere
-Solar System
-Technical Information
-TANCREDI IV
-|
-​
-|
-TANCREDI SYSTEM
-|
-​
-|
-Star Type (cooldown time)
-|
-G5V (176 hours)
-|
-Charging Station
-|
-Nadir
-|
-PLANET TANCREDI IV
-|
-​
-|
-Belonging Faction
-|
-Federated Suns
-|
-Type of Planet
-|
-Terrestrial
-|
-Diameter
-|
-12,305.1 km
-|
-Position in the System
-|
-4 (0.900 AU)
-|
-Time to Jump Point
-|
-7.51 days
-|
-Length of the Year
-|
-1.3 Earth year
-|
-Length of Day
-|
-24 hours
-|
-Surface Gravity
-|
-1.02g
-|
-Atmosphere
-|
-Breathable
-|
-Atmospheric Pressure
-|
-Standard
-|
-Atmospheric Composition
-|
-Nitrogen and Oxygen, plus waste gases
-|
-Equatorial Temperature
-|
-35ºC
-|
-Surface Water
-|
-35%
-|
-Greater Native Life
-|
-Reptiles
-|
-Satellites
-|
-Pietra di Fortuna (wide)
-|
-Territories (Capital City)
-|
-Ajmer, Beawar, Jaipiu (Dolsonville), Kota, Udaipur
-|
-Population
-|
-1,040,005,648
-|
-Industrial Socio Level
-|
-Technological Sophistication  B:
-Advanced world. Access to many new technologies; hosts universities; good medical care available (although most cutting-edge medical technologies are lacking); basic microelectronics industry.
-Industrial Development  A:
-Heavily industrialized. Capable of manufacturing any and all complex products.
-Raw Material Dependence :
-Completely self-sufficient. The system produces all the necessary raw materials and can export in large quantities.
-Industrial Production l B:
-Good exit. Global industrial and commercial base sufficient for modest product exports.
-Agricultural Dependency   C :
-Modest agriculture. Most food is produced locally, although some agricultural needs depend on imports.
-|
-HPG Class
-|
-Class HPG type A
-|
-Source: MegaMekHQ
-Planetary Description
-Planetary History
-Age of War
-Due to an administrative error, the original exploration report for Tancredi IV was lost, leaving a gap of several decades between the planet being surveyed and the first colonization attempts. The settlers who came to Tancredi found that initial surveys had been too conservative in their assessment of colonization prospects; Tancredi had enough fresh water to support a large population, plenty of arable land, and huge deposits of metal buried beneath the ground. Two decades after the first settlements were established on the mainland of Jaipur, Tancredi IV had become a major manufacturing force in the local region of space and was regularly attracting new companies and investment as a result of an aggressive marketing campaign.
+Source: https://www.campbthist.club/post/tancredi-iv-7-mission LIVE FETCH: 20261218090000 UTC FILE: pages/campbtist/campcbthis_post_tancreri_iv_7_mission_20261218.html TITLE: Battletech campaign Stories: tancredi-7-Mission top of page Login What is it?
 
-Tancredi IV was originally settled in the late 24th century by descendants of the aboriginal peoples of the North American continent in Terra, who believed that the temperate lands with open plains would allow them to return to their cultural roots, reminiscent as the land was of their ancestral lands. The colonists managed to maintain their cultural beliefs even as additional resources discovered on the planet brought increased commercial investment and exploration to Tancredi, and a highly martial society evolved on the planet, one that encouraged the belief that the measure of an individual was proven through physical feats and combat.
-Tancredi IV's warrior culture led to the founding of a strong planetary defense force, as well as attracting the attention of the Federated Suns, still a young and growing kingdom at the time. Tancredi IV joined the Federated Suns, and the prowess of the local forces was recognized, with Tancredi IV becoming the capital of the Principality of the Draconis March and with the Federated Peacekeeping Forces establishing the nucleus of the March's combat brigade around Tancredi's planetary defense force.
-Davion Civil War
-Tancredi IV was still the capital of the March Draconis during the Davion Civil War, and was the seat of power of Princess Laura Davion and ultimately the site of the final battle between the forces led by Alexander Davion and Dmitri Rostov and those loyal to Laura. The two-year campaign against the Draconis March forces by Alexander and Rostov began in 2531 and culminated in the battle at Tancredi in 2533 between a massive Davion strike force and the cream of the remaining Draconis March forces. Laura's forces were comprehensively defeated, and on November 27, Laura wrote a 26-page suicide note before killing herself. This was followed on the 28th by the surrender of Laura's senior surviving officer, General K'trinka, who surrendered in the name of the Draconis March.
-Laura's defeat was hastened by the defection of a significant portion of the Tancredi Warrior Brigade to Prince Alexander's banner. A large portion of the Tancredi-born personnel within the Brigade declared their support for Alexander when he began his advance on the Draconis March, support that Alexander greatly needed, and after the war, Alexander recognized the loyalty of the surviving regiments by reorganizing them into a new brigade, the Tancredi Loyalists. The name of the new brigade was a direct reflection of the loyalty shown by its personnel during the war, and the brigade would continue to enjoy high status within the Armed Forces of the Federated Suns for at least two centuries afterwards.
-In the early 2500s, the Tancredi War School was founded on Tancredi IV; the school favored local applicants from the start, with only fifty percent of admission each year being open to foreigners. Over the next two and a half centuries, the reputation of the Tancredi War School grew, and it would be considered almost on par with the Albion Military Academy and the New Avalon Military Academy, specializing in the training of infantry soldiers and artillery crews, but also actively training MechWarriors and aerospace pilots. Most of the personnel recruited to serve in the Tancredi Loyalists would be natives of Tancredi IV or graduates of the Tancredi War School.
-War of Reunification
+1.02g. Atmosphere. ♪ Breathable atmosphere. ♫ Standard atmosphere ♫ Atmospheric composition. ♫ Nitrogen and oxygen, more waste gases. ♫ Equatorial temperature. ♫ 35oC. ♫ Surface water. ♫ 35%. More native life. ♫ Reptiles. ♫ Satellites. ♫ Stones of Fortune. ♫ Territories. ♫ Ajmer, Beawar, Jaipiu, Dolsonville, Kota, Udaipur. ♫ Population. ♫ 1,040.005.648 ♫ Some industrial societies. ♫ Advanced technology. ♫ B World. Access to many new technologies. ♫ Hosted by universities. ♫ Good medical care available. ♫ Although most of the medical technologies are lacking in the world. ♫ Modest industrial production. ♫ Small industrial production: Agriculture. ♫ The development of the industry. ♫ Strong industrial production.: A large number of agricultural products. ♫ Commercial production and exportation. ♫ All the world's industries need a large amount of food. ♫ A large amount. Agriculture and manufacturing. ♫ Industry.
 
-In the eyes of most people in the late 26th century, Tancredi IV was a smaller agricultural world inhabited by a few thousand farmers and ranchers, located on the border between the Alliance of Outer Worlds and the Federated Suns and continually wavering in allegiance between the nations. However, despite this smaller world's apparent lack of importance, Tancredi IV would play a vital role in the survival of the Outer Worlds Alliance before and during the Star League's five-year invasion of the Alliance.
-In the late 2570s, the Outer Worlds Alliance government was clandestinely purchasing military supplies from various sources to resist an anticipated invasion by the Star League following the widespread rejection of the Pollux Proclamation in 2575. Some of these sources were companies within the Federated Suns, and the illegal acquisitions were discovered by First Prince Alexander Davion in 2578. Instead of reporting the shipments to the Star League, Davion stopped material supplies and began what would be several years of negotiations between him and the president of the Alliance Grigori Avellar. These negotiations culminated in a secret meeting at Tancredi IV in March 2579 between Grigori Avellar and Lawrence Davion, the youngest son of Alexander Davion.
-These negotiations resulted in the resumption of arms shipments, with Tancredi IV as the final destination for supplies from sources in the Federated Suns before these supplies were then distributed across the Alliance. Negotiations between the two states did not end there, however; As the Star League's war against the Taurian Concordat intensified and the Star League began a campaign against the Magistracy of Canopus, Avellar and Davion concluded a secret agreement called the Tancredi Accord that would be signed at New Avalon on June 5, 2581, promising twelve undeveloped but water-rich worlds from the Alliance to the Federated Suns in exchange for secret military aid—including supplying the Pitcairn Legion—and a promise to support a fair peace solution for the Alliance within the Star League Council.
-Despite Tancredi IV's importance to the overall defense of the Outer Worlds Alliance, it was ignored by the Outer Worlds Alliance Star League task force until 2582. Having regrouped after the initial wave of invasion into the Alliance, General Amos Forlough responded to intelligence suggesting that Tancredi IV was somehow vital to the Alliance's defense efforts, deploying two brigades to annex the world and investigate the rumors. These two brigades — the Fourteenth Brigade and the Fifteenth Brigade — were drawn from the Fifth Division of II Corps and were commanded directly by the CO of the Fifth Division, Major General Angelo Rucker, and landed at Tancredi IV in January 2582.
-Tancredi IV had no permanent defense force, and both the SLDF landings and subsequent search for the planet were effectively unopposed. Despite Tancredi IV's quiet agrarian appearance, Rucker was determined to conduct a systematic search of the planet, and after a month was close to giving up on discovering any evidence contradicting the world's apparently lesser value when three military DropShips took off from a remote region. Despite a hastily formed SLDF blockade, the three DropShips executed the blockade using three squadrons of heavy fighters as cover before disappearing from the system via an rendezvous with a JumpShip at a local pirate hot spot.
+HPG Class  HPG Type A  Source: MegaMekHQ Planetary Description Planetary History Planetary Age of War Due to an administrative error, the original Tancredi IV exploration report was lost, leaving a gap of several decades between the planet being explored and the first attempts at colonization.
 
-When reconnaissance flights by Star League forces finally found the launch site of the three DropShips, they uncovered evidence indicating that dozens of DropShips likely used the location as a transfer point for military equipment of all types, including 'Mechs and armor, but no threat of violence or interrogation used against the inhabitants of Tancredi IV ever revealed conclusive evidence of who was operating covertly from the world.
-House Davion forces were authorized to effectively annex Tancredi IV in 2584 by the new commander of the Outer Worlds Alliance Task Force, Major General Franklin Barnex, following SLDF redeployments that removed units from occupied worlds in the Outer Worlds Alliance to fight the Taurian Concordat. On August 1, 2585, Tancredi IV was ceded to the Federated Suns along with eight other worlds as part of the terms set out in the Treaty of Cerberus.
-Star League Era
-In 2701, the Justice Building in Count Donvier Rossini's city-state was destroyed by the Count, who also executed his critics in defiance of the Laws of Noble Conduct and Revision, the state laws published by the First Prince in 2634 that guaranteed the right to public inquiries into the actions of the nobility. The First Prince's response was swift: an elite Royal Guard unit was quickly dispatched to bring Rossini to justice, and Rossini was tried, found guilty, and subjected to public execution for these actions.
-First War of the Succession
-The First War of Succession saw Tancredi IV become one of the first targets of the DCMS because of its strong industrial base, and the
+Tancredi IV was originally colonized in the late 24th century by descendants of the indigenous peoples of the North American continent on Earth, who believed that temperate lands with open plains would allow them to return to their cultural roots, reminiscent of how the earth was from their ancestral lands. The settlers managed to maintain their cultural beliefs even when additional resources discovered on the planet brought increased commercial investment and exploration to Tancreri, and a highly martial society evolved on the Planet, one that encouraged the belief that an individual's measure was proved through physical deeds and combat. Tancreti IV's warrior culture led to the foundation of a strong planetary defense force, as Mancredi's actors drew the attention of the Confederate forces, a young and growing Commonwealth forces in the Civil War, and the battle between the forces of the United States and the United Kingdom was established around the time of Marquis de Tancrede and the forces from the Confederacy.
+
+Tancredi IV was still the capital of the March of Draconis during the Davion Civil War, and was the seat of power for Princess Laura Davion and finally the site of the final battle between forces led by Alexander Davion, Dmitri Rostov and those loyal to Laura. The two-year campaign against the March's forces by Alexander and Rostv began in 2531 and culminated in the battle at Tancrede in 2533 between a huge attack force from Davion.
+
+Laura's defeat was accelerated by the defeat of a significant portion of the Tancredi Warrior Brigade to the Prince Alexander flag. A large part of the personnel born in Tancreti within the Brigade declared their support for Alexander when he began his advance in the Draconis March, support that Alexander needed very much, and after the war, Alexander recognized the loyalty of the surviving regiments by reorganizing them into a new brigade, the Tancred Loyalists.
+
+In the early 2500s, the Tancredi War School was founded in Tancreri IV; the school favoured local candidates from the outset, with only fifty percent of admission each year being open to foreigners. Over the next two and a half centuries, the reputation of the Tanceri War School grew, and it would be considered almost equal to the Albion Military Academy and the New Avalon Military School, specializing in training infantry soldiers and artillery teams, but also actively training MechWarriors and aerospace pilots.
+
+In the eyes of most people at the end of the 16th century, Tancredi IV was a smaller agricultural world inhabited by a few thousand farmers and ranchers, located on the border between the Outer Worlds Alliance and the Federated Solar System and continually oscillating in loyalty between nations.
+
+In the late 2570s, the Outer Worlds Alliance government was clandestinely buying military supplies from various sources to resist an early invasion of the Star League following the widespread rejection of the Pollux Proclamation in 2575. Some of these sources were companies within the Federated Solar System, and the illegal acquisitions were discovered by First Prince Alexander Davion in 2578.[citation needed] Instead of reporting the shipments to the Star Alliance, Davion interrupted the supply of material and began what would be several years of secret negotiations between him and Alliance president Grigori Avellar.[citations needed] These negotiations culminated in a secret meeting on Tancredi IV in March 2579 between Grigory Avel and Davidon, the new son of Lawrence Alexander Davidon.
+
+These negotiations resulted in the resumption of arms shipments, with Tancredi IV as the final destination for supplies of sources in the Federated Soles before these supplies were then distributed by the Alliance. Negotiations between the two states did not end there, however; as the Star League war against the Taurian Concordate intensified and the Star Alliance began a campaign against the Magistrateship of Canopus, Avellar and Davion concluded a secret agreement called the Tancreti Agreement that would be signed in New Avalon on 5 June 2581, promising the underdeveloped but water-rich worlds of the Alliance to the Federate Soles in exchange for secret military aid  including the supply of the Pitcairn Legion  and a promise of a peace solution to the alliance to develop a joint alliance within the Council.
+
+Despite Tancredi IV's importance to the overall defense of the Outer Worlds Alliance, it was ignored by the Oterworlds Alliance Star League task force until 2582. Having regrouped after the initial wave of invasion of the Alliance, General Amos Forlough responded to intelligence by suggesting that Tancrede IV was in some way vital to the Alliance's defense efforts, deploying two brigades to annex the world and investigate the rumors.
+
+Tancredi IV had no permanent defense force, and both the SLDF landings and the subsequent search for the planet were effectively unopposed. Despite Tancreti IV's silent agrarian appearance, Rucker was determined to conduct a systematic search for it, and after a month was about to give up on discovering any evidence contradicting the world's seemingly lesser value when three military DropShips took off from a remote region.
+
+When reconnaissance flights of Star League forces finally found the launch site of the three DropShips, they discovered evidence indicating that dozens of DropShops likely used the site as a transfer point for military equipment of all types, including 'Mechs and armor, but no threat of violence or interrogation used against the inhabitants of Tancredi IV ever revealed conclusive evidence of who was operating secretly from the world. House Davion forces were authorized to effectively annex Tancrede IV in 2584 by the new commander of the Alliance of the External World Task Force, Major General Franklin Barnex, after SLDF redistributions that removed the occupied worlds in the Alliance in the Exterior Worlds to Concordata Taverana.
+
+In 2701, the Court Building in the county-state town of Donvier Rossini was destroyed by the Count, who also executed his critics in defiance of the Noble Laws of Conduct and Review, the state laws published by the First Prince in 2634 that guaranteed the right to public inquiries into the actions of the nobility. The First Prince's response was swift: an elite Royal Guard unit was quickly sent to bring Rossini to justice, and Rossini is tried, found guilty and subjected to public execution for these actions. First War of Succession The First War only saw Tancredi IV become one of the first targets of the DCMS because of its strong industrial base, and the same industries that drove the economic expansion of Tancretions to become victims of war were quickly dismissed.
+
+The winds of the storm were blowing over the devastated plains of Red Creek, a region of extensive grassland north of Tancredi IV, where the ruins of the past mixed with the chaotic present of war. Between green fields and small irregular hills, lay a secret buried centuries ago - a secret that could redefine the campaign of the Federated Suns against the Combined Draconis.
+
+With the ruthless advance of the Federated Suns following the revenge of Kentares, any advantage could hasten the Dragon's defeat. Colonel Adrian Hawthorne, now one of Paul Davion's most influential commanders, knew that the discovery of these resources could secure supplies for the AFFS for decades. But the Combined also knew this. The Mercenary Company was contracted by the MIIO to investigate four distinct locations in the Red Creek region where records of the original Tancredi IV exploitation report could be stored.
+
+The goal is to locate the data and ensure its destruction after extraction, preventing the Combined from using the information for its own benefit. The Company needs to act quickly because the Dragon is already on the lookout. The Sun of Tancredi IV had already risen when the Mercenary Company reached the first point of exploration. Metallic ruins emerged from the earth as skeletons of a forgotten past, and the environment was restlessly silent. The Mercenaries Company's Captain scanned the area with his Mech scanners, but found nothing but signs of weak energy and weather-corroded structures.  "Nothing here. We're going to the next point". The Company continued, moving rapidly through the sandy terrain until a broadcast of the Kurchs began to break.
+
+ "Enemy contact! Protect the perimeter!" shouted a veteran MechWarrior, adjusting his Mech's weapons to respond to the assault. The first shots lit up the battlefield. High-energy lasers cut off the air, missiles tore the landscape, and explosions echoed through the Red Creek plains. The dust rose as the Mechs collided, fighting between wreckage and irregular terrain. The fighting was brutal and fast. The mercenaries were in smaller numbers but had experience and precision. They needed to use the terrain topography, deflections from attacks and inches that could destroy the Kurita front line.
+
+A new alert appeared on the scanners. Heavier Kurite units were on their way, including assault BattleMechs. If they wanted to leave alive, the mercenaries would need to destroy the facility before reinforcements arrived, so as to prevent the enemy from obtaining classified information. Time was against them. Situation On 10 April 2799, the forces of the Federated Sols continued their advance against the Combined Draconis, pushing the enemy back into their territory. During this offensive, the Ministry of Intelligence, Investigations and Operations (MIIO) identified a possible strategic breakthrough: a Tancredi IV exploration report, containing encrypted data on ancient rare and strategic mineral deposits.
+
+However, the mission was compromised even before it began. Combined Draconis intercepted MIIO communications and reacted quickly, sending a force to prevent the data recovery. Faced with this threat, the Mercenary Company, veteran of Kentares, Arcade and Bremond, was contracted to infiltrate the Red Creek region and investigate four distinct locations where the records could be stored. The operation quickly turned into a direct conflict. Kurita forces advanced to intercept the mercenaries, requiring a fierce battle for the previous raids.
+
+This battle recreates the events of April 2799 when the Federated Suns invade Tancredi IV with independent forces, taking the planet of Combined Draconis. Game Configuration Use the MegaMek program, https://megamek.org/ to serve as the basis for the game. For face-to-face games, place the map sheets as closely as possible to the map presented above. Place players on team 1  Attacker, contracted by the Federate Historians. The GM or MegaMak administrator must create a 2nd player, being team 2 - Defender, controller by AI (cess), to represent Combined Dragons; the GM or the Mega Mek administrator must make a 3rd, being under team 2 -- Defender (Prince), controller (Princes), to replicate the previous Battlefields.
+
+If the player with his MechWarrior is new to the Campaign, he will start according to the rules of Campaign Character Creation. If this mission is played independently of the Campanel, the player will use 4 of Artillery and 5 of Piloting. Defender [IA MegaMek] Combined Draconis The GM or MegaMem administrator must choose Combined Dragon Units tables below with 75% of Attackers (jogging) to the 2nd and 125% of BV:: Lightning (Controlled) to 3rd: Master Player Unit Defender and 5th: Player to the Upper (MegaMek) and Player to Power (Defender) to be unable to disembark from the North (Magazine), 3rd, 3rd and 5rd: Team Team (MGA), and up to the upper (Department) to their ability to be disembarked by the North, 3nd, 3D and Upper Team (Despartment), 3Drafted by the Master Player (MEGA), 3MegaD and 3D (MG), and their ability can be unlocked by their ability in the North and upper Time maps, 2Drafting up to their capabilities on the map, 3Magaines, 3demands, and 5Draftings, and up until they are unlocking from the up to a new player's ability to the South.
+
+Defender [3rd Player]: Time 2 will land on up to 3 hexes of the southern edge of the map (lower side) after the 10th turn; Attacker Objectives: Hacker (200) Find, scan the correct structure with the data and exit any edge on the map - see Special Rules. Specifically in this mission there are 4 possible locations for the data to be in the hexes 4303, 2226, 2731 and 4342 (200 points of conquest); Single Knowledge (200) D Construct the information after the scan to prevent the opponent from gaining the data. The build has 90 CF points (200 points for conquest) [2nd edge and 3rd edge (200) below: When the Attack Player reaches the Attacker's goal [2nd: When a Defender Player can escape the data from the Battlewall (2002) [2nd): When the Player attacks the Attacking player with the ability to destroy the data on the battlewall, the Attacked Player can exit the map by force of any one of the two forces; When the attacking player reaches a maximum of 200 points from the map; When a player with a built map, the attacker can destroy the map [2nd when the data is destroyed by force from the Attackside: When an Attack player can destroy any of the Battle Wall (200th: When attacking force) [2rd: When one of a Force: When Attackers forces from the attacked by the Battle wallside:
+
+When all Attacker BattleMechs are destroyed/disabled; When all Defender BattleMeches are destroyed /disable; Environmental Conditions: Gravity: 1.02g; Temperature: 28oC; Period: morning (06 hours); Visibility: normal (natural lighting), cloudy sky. Special Rules Scanning: The act of scanning a building consists of approaching BattleMech to an adjacent hex and staying in a complete standstill (without movement and attacks). Specifically in this mission there are 4 possible locations for the data to be in the hexes 4303, 2226, 2731 and 4342. To know if the location is correct BattleMeche must scan the building, determine the contents of the 1D arrival and check the results of the BattleMechanism: This is the next battle (Warrior) battlefield map: (Water) Mech: (Mech: Warfare) This is a video game, with the following results: (Mapping) Mechanism of BattleMecha: (Categor) Mecha:
+
+Server with encrypted data (event): mission objective. Warning: the encryption data (result 4) should never leave the first building (play again) and any of the results can never be repeated (play back). If the encryptive data does not appear until the third building, make it appear in the fourth building without playing the dice. If the BattleMech carrying a rescued character is disabled/destroyed, another BattleMec can go and retrieve the data if the building is still standing (optional): Any Mech that suffers disabled counts as destroyed for mission purposes but remains in the third house.
+
+If the player is using this rule and the MechWarrior is damaged to the point of death, he will not be considered dead but will not complete the mission but may be used again in future battles. If the Striker's force eliminated all the Defender's strength, the MecheWarriors can obtain information from the construction plants of 1 Mech for each character, making it possible to create a Mech (anyone) that was fully customizable.
+
+ "Here is Colonel Adrian Hawthorne of the AFFS. The Independent and Regular Forces of the Federated Suns have just broken the Combined defense line in the west of the continent. We're going to drive them out of Tancredi IV once and for all!" The Mercenary Company needed no further incentives. The facility was collapsing, the flames consuming files and databases before the Kurits could take them back. The Combined Dragonfly would never get their hands on these secrets. The Company Captain gave the final order. 
+
+The data were fragmented but with time and the decryptors were correct, what was left of the original exploitation of Tancredi IV could reveal secrets buried for centuries. Paul Davidon received the news with interest. The war was not yet over, but the Federated Soldiers now had a new key to reinforce their dominance over the region. The mercenaries, covered with dust and soot, just cleaned their weapons and prepared their Mechs. They knew that there would soon be another call to battle.
+
+Suggestions, reviews and compliments email to: campbthist@gmail.com Tags: Battletech Campaign MegaMek Battletex Stories First War of Succession Recent Posts See all Fairfax - 8th Mission Bremond - 6th Mission Saginaw - 5th Mission campbtthist @gmail

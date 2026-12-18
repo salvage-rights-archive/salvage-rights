@@ -3,237 +3,40 @@ Source file: pages/campbthist/campbthist_post_corydon_19_missao_20261218.html
 Title: Campanha Battletech Histórias: corydon-19-missao
 Source URL: https://www.campbthist.club/post/corydon-19-missao
 Source language: Portuguese (pt)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 18584 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (18584 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://www.campbthist.club/post/corydon-19-missao
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/campbthist/campbthist_post_corydon_19_missao_20261218.html
-TITLE: Battletech Campaign Stories: corydon-19-missao
-top of page
-Login
-Home
-What is it?
-Rules
-Prelude
-Inner Sphere Missions
-Exodus Missions
-Posts
-Podcast
-Groups
-Chronology
-Members
-My Hangar
-Files
-Quiz
-Map Creation
-More
-Use tab to navigate through the menu items.
-All Posts
-First War of the Succession
-Second War of Succession
-Exodus
-Search
-Corydon - 19th Mission
-CBH
-Jun 8
-10 min reading
-Updated: Aug 23
-Battletech Campaign Stories
-The Ash Files
-Corydon - 2806, September 5
-Location of the System in the Inner Sphere
-Solar System
-Technical Information
-CORYDON
-|
-​
-|
-CORYDON SYSTEM
-|
-​
-|
-Star Type (cooldown time)
-|
-M3V (204 hours)
-|
-Charging Station
-|
-None
-|
-PLANET CORYDON
-|
-​
-|
-Belonging Faction
-|
-Federated Suns
-|
-Type of Planet
-|
-Terrestrial
-|
-Diameter
-|
-14,400.0 km
-|
-Position in the System
-|
-1 (0.120 AU)
-|
-Time to Jump Point
-|
-2.7 days
-|
-Length of the Year
-|
-0.5 Earth year
-|
-Length of Day
-|
-23 hours
-|
-Surface Gravity
-|
-1.08g
-|
-Atmosphere
-|
-Breathable
-|
-Atmospheric Pressure
-|
-Auta
-|
-Atmospheric Composition
-|
-Nitrogen and Oxygen, plus waste gases
-|
-Equatorial Temperature
-|
-32ºC
-|
-Surface Water
-|
-42%
-|
-Greater Native Life
-|
-Reptiles
-|
-Satellites
-|
-None
-|
-Territories (Capital City)
-|
-Lesse O'Howley
-Capital: Fame
-Greater O'Howley
-New Campbell
-Gentry
-Old Vermilion
-Gardsby
-|
-Population
-|
-1,083,888,289
-|
-Industrial Socio Level
-|
-Technological Sophistication   D :
-Low technology world. Deficient educational system; medical care equivalent to 21st and 22nd century levels; non-existent microelectronics industry (except possible isolated regions run by private companies.
-Industrial Development   C :
-Basic heavy industry. Equivalent to approximate 22nd century technology; fusion technology is possible, but no complex products (including BattleMechs).
-Raw Material Dependence   D :
-Dependent. The System is poor in raw materials and must import most of its material needs.
-Industrial Production D:
-Insignificant output. The global industrial base is insufficient for major exports; dependent on imported products.
-Agricultural Dependence   D :
-Poor agriculture. Minimal agricultural production forces a heavy dependence on imports from outside the world to support the local population.
-|
-HPG Class
-|
-Class HPG type B
-|
-Source: MegaMekHQ
-Attackers [Players]
-Federated Suns
-Defender [AI MegaMek]
-Draconis Combine
-C24M19 Home
-5:31
-2806, September 5th - Corydon
-Corydon didn't feel like a world at war.
-At least not at first glance.
-Seen from above, Lestr O'Howley was a sea of green dotted with shallow rivers, gentle slopes and patches of rainforest that stretched as far as optical sensors could see. The gray highway that ran from the southeast and cut through the vegetation toward the northwest seemed almost out of place in this setting — a scar too straight in the middle of a world that still insisted on seeming alive.
-But the war was there.
-She was in the civilian trains abandoned on the side of the road. It was in the toppled communication poles, in the silent repeater towers, and in the old road markers marked with Kurite ideograms hastily painted over the symbols of the Federated Suns. It was, above all, in silence.
+Source: https://www.campbthist.club/post/corydon-19-mission LIVE FETCH: 20261218090000 UTC FILE: pages/campbtist/campc_post_corydón_19_mission_20261218.html TITLE: Battletech campaign Stories: corydon19-mission top of page Login What is it? Rules Prelude Atmosphere Missions Inner Time Space Missions My Podcast Posts Members Chronology Groups Hangar Archives Quiz Creation of Maps More Use the tab to navigate through the menu Type items All posts of the first session Successful year Searching for Corydon - Exodus 19th Year Mission CBH 8th June  
 
-Corydon was a world of limited technology, basic heavy industry, and constant dependence on imports. It did not have the brilliance of the great research centers of Cholame, nor the orbital grandeur of the moon Albion. Still, in the context of the First AFFS Counteroffensive, small worlds could hide big secrets. And after what the mercenaries had found in Albion, no one within Davion command had the luxury of calling any Kurite installation “irrelevant” anymore.
-The Fama-Norte Data Center appeared at the end of the highway like a low fortress, built between wooded elevations and protected by natural ravines. Officially, before occupation, it was an administrative facility for economic storage and planetary commercial traffic. In practice, after years under the control of Combined Draconis, it had been converted into a communications, logistical screening and military archiving node.
-It was MacAres Solon who found the pattern.
-Fragments captured in Albion, combined with remnants of messages recovered from the lunar Central Hub, indicated that some of the components used in rebuilding the WarShips had not just come from the wreckage of the Battle of Cholame. There was a route. A movement chain. A stream of parts, technicians and authorizations that passed through Corydon before disappearing into systems closer to the Kurita withdrawal line.
-And there was a name.
-Akihiro Sato.
-It appeared in partial records, in incomplete authorizations, in encryption keys broken in half. Not as a field commander, but as someone above them. Someone who ordered, erased, moved and preserved.
-Marshal Thomas Halder-Davion appeared on the encrypted channel just before the mercenaries descended. His image was grainier than usual, distorted by Corydon's atmospheric interference and the Kurite blockades still active in the region.
-— "Albion showed us what the Combine was trying to rebuild. Corydon can show us where they intend to take what's left."
-The transmission shook for a moment. In the background, it was possible to hear officers' voices, radar signals and the dry noise of a command room working at the limit.
-— "AFFS is advancing on several fronts, but we cannot occupy every forest, every city and every archive at the same time. That's why I'm sending you. The Fama-Norte Data Center contains records that the Kuritas haven't managed to destroy yet. Get in, scan it, copy everything you can and get out before the local garrison closes the road."
-He paused, as if measuring the weight of his next sentence.
-— "And mercenaries... if that name appears again, Akihiro Sato, bring everything. Voice, image, command signature, anything. I want to know who is trying to save the Dragon's bones."
-At 08:00, the Company's BattleMechs touched down on wet ground southeast of the sector. The forest shook under the weight of each step. Branches snapped against armor, reptilian birds fled in flocks and the abandoned highway stretched ahead like a dangerous promise.
-On the internal channel, MacAres Solon's voice sounded calm, almost indifferent.
-— “Preliminary terrain analysis completed. Main route: southeast-northwest highway to the complex. After the Data Center, the road continues north. Probability of ambush: high. Probability of defenders waiting for sign of invasion before revealing themselves: ninety-two percent.”
-One of the pilots muttered something about “good news.”
-The AI responded without hesitation:
-— “Correction: I haven’t reported the bad ones yet.”
-Ahead, the Data Center remained motionless among the trees.
-Then, for a brief moment, all channels picked up an automatic Kurita transmission, repeated at low power from the complex.
+Atmospheric Pressure Car Car Car Atmospherics Composition Nitrogen and oxygen, more waste gases Equatorial temperature 32 degrees C Surface water 42% Reptile Life Satellites No Territories (Capital City) Lesse O'Howley Capital: Fame Greater O'Holey New Campbell Gentry Old Vermilion Gardsby Population 1.083 888 289 Industrial Society Level D: Low-technology World Technology D: Poor education system; medical care equivalent to the levels of the 21st and 21st centuries; nonexistent microelectronics industry (except possible isolated regions administered by century: Industrial development: Industrial base: Industrial Base: Agriculture: Industrial basis: Industrial equivalent to technology; Industrial system: Industrial system; Industrial base; Industrial Base; Industrial System: Industrial scale; Industrial scale: Industrial core; Industrial core is not dependent on the most complex materials; but the world's most depending on materials; Industrial and material exports; D.
 
-The voice was masculine, controlled, firm. There was no anger in her. Just order.
-— "The loss of Albion was regrettable, but not decisive. The Davions believe that winning a battle is the same as understanding a war. Burn the secondary archives. Evacuate the navigation technicians. What cannot serve the Dragon will not serve the Suns."
-The transmission has ended.
-MacAres Solon took less than a second to respond.
-— “Vocal signature compatible with Albion fragments. Probable designation: Tai-sa Akihiro Sato.”
-Now there was an invisible face behind the files.
-And the Mercenary Company advanced along the road, knowing that, in that apparently peaceful forest, the Dragon was already waiting for them.
-Situation
-After the victory at Albion, the AFFS identified that some of the components used in the reconstruction of the Kuritas WarShips passed through Corydon before heading to hidden withdrawal routes. MacAres Solon crossed the data recovered on the moon of Cholame with intercepted transmissions and identified the Fama-Norte Data Center as an archiving node for the so-called Karasu Protocol, a Kurita operation aimed at preserving technicians, naval codes, strategic pieces and escape routes.
-The mission takes place in a forested region of Lestr O’Howley. A highway starts from the southeast, advances to the Data Center, and then heads north. The mercenaries enter from the southeast with the objective of reaching the complex, carrying out a complete scan of the archives and leaving the area before the Kurita garrison can block the retreat.
-The Data Center is protected by a Draconis Combined force positioned on silent alert. The defenders were ordered not to reveal themselves until the Company was close enough to be surrounded. The forest, the differences in level and the narrow road favor ambushes, crossfire and advances along mandatory corridors.
-The mercenaries' main objective is to scan the Data Center long enough for MacAres Solon to copy the internal records. The secondary objective is to escape via the retreat route before the Kurites destroy the servers or close the highway. During the operation, fragmented transmissions reveal for the first time the name of Tai-sa Akihiro Sato, the officer responsible for coordinating the preservation of the Dragon's strategic assets after the fall of Albion.
-This battle recreates the events that occurred in history, on September 5, 2806.
-Game Setup
-Use the MegaMek program, https://megamek.org/ to serve as a base for the game.
-For in-person games, place map sheets as similar as possible to the map shown above.
-Place the players in team 1 – Strikers, signed by Sóis Federados.
-The MegaMek GM or administrator must create a 2nd player, being team 2 - Defender, controlled by the AI ​​(Princess), to represent the Combined Draconis, configured as "Striker".
-Map
-Download Map for MegaMek
-35x35 Tigerlands Processing Plant .zip
-Download ZIP • 4KB
-Striker [Players]
-Federated Suns
-Each Battletech Stories Campaign player will be able to use any of their Mechs acquired in previous missions.
-For free games (outside the Battletech Stories Campaign), each player must choose only one Mech from the table below, and there cannot be repeated Mechs between players:
-Master Unit List
-Each player's MechWarrior will start with abilities based on the advancement achieved during previous missions in the Battletech Stories Campaign.
-If the player with their MechWarrior is new to the Campaign, it will start according to the Campaign's “Character Creation” rules. If this mission is played independently of the Campaign, the player will use 4 Artillery and 5 Piloting.
-Defender [AI MegaMek]
-Draconis Combine
+Poor agriculture. Minimum agricultural output requires a strong reliance on imports from outside the world to support the local population. ♬ HPG class ♬ Category HPG type B ♬ Source: MegaMekHQ Attackers [Gamer] Solar Federation Defender [IA MegaMemek] Combined Draconis C24M19 Starting 5:31 2806, September 05 - Corydon Corydons didn't look like a world at war. At least not at first glance.
 
-The MegaMek GM or administrator must choose Draconis Combined Units according to the tables below:
-100% BV of the Attacker (players) for the 2nd Player, being any proportion between BattleMechs and Mechanized Infantry;
-Master Unit List
-The Pilots of the Draconis Combine (Kuritas) have 3 Artillery and 4 Piloting skills, without Special Skills, which can be changed by the GM.
-Disembarkation
-Attacker [Players and 2nd Player]: Team 1, will land within 3 hexes of hex 3532, on the southeast edge of the map (lower right side);
-Defender [3rd Player]: Team 2, will land within 3 hexes of the north edge of the map (top side).
-Objectives
-Striker [Players and 2nd Player]:
-Data collection (+100) Scan any of the hexes 0915, 0916, 1014, 1015, 1016, 1114, 1115, 1116, 1213, 1214, 1215, 1314 and 1315. With each turn scanned, more information is collected (100 achievement points for each turn that scan the installation);
-Defender [3rd Player]:
-Burn the information (+10
+Corydon was a world of limited technology, basic heavy industry and constant dependence on imports. It lacked the brightness of the large research centers of Cholame, nor the orbital imposing moon of Albion. Still, in the context of the First AFFS Counter-Offensive, small worlds could hide big secrets. And after the mercenaries had found in Albion, no one else within the Davion command could afford to call any Kurita facility irrelevant.
+
+Fragments captured at Albion, combined with remnants of messages recovered from the lunar Hub Central, indicated that some of the components used in the reconstruction of the WarShips had not come only from the wreckage of the Battle of Cholame. There was a route. There had been a chain of movement. A flow of parts, technicians and clearance passed through Corydon before disappearing into systems closer to the Kurita retreat line. And there was a name. Akihiro Sato. He appeared in partial records, in incomplete clearance, in cryptographic keys broken in half.
+
+The broadcast trembled for a moment. The background could hear the voices of officers, radar signals and the dry noise of a command room working at the border.   AFFS is advancing on several fronts, but we can't occupy every forest, every city and every file at the same time. That's why I'm sending you. The Data Center Fame-North contains records that the Kurits haven't been able to destroy yet.
+
+ Preliminary ground analysis completed. Main route: Southwest-Northwest Highway to the complex. After the Data Center, the road continues north. Ambush probability: high. Probability of defenders waiting for an invasion signal before revealing themselves: ninety-two percent. One of the pilots muttered something about  good news. AI replied without hesitation:  Correction: I haven't informed Eva of the bad ones yet. Next, the Data Centre remained stationary among the trees.
+
+The AFFS identified that some of the components used in the reconstruction of the Kuritas Warships passed through Corydon before moving on to hidden retreat routes. MacAres Solon crossed the data recovered on Cholame's moon with intercepted transmissions and pointed to the Data Center Fama-Nisar as an archiving node of the so-called ProtoHow Karasu, a Kurita operation aimed at preserving technical, naval codes, strategic parts and escape routes.[citation needed] The retreat occurs in a forest region of L O. A complete blockade of the data center follows the Kurita area and the Kurisa mission to complete the completion of the blockade, with the goal of leaving the area southeast and completing the retreat, before the Kurise mission reaches the southwest, and the goal is to blockade the area with the Kuris.
+
+The main objective of the mercenaries is to scan the Data Center for enough time for MacAres Solon to copy internal records. The secondary objective is to escape the retreat route before the Kuritas destroy the game servers or close the highway. Only the operation, fragmented transmissions for the first time the name of Tai-sa Akih Sato, official responsible for coordinating the strategic game of Dragon Ball Confederation Battle, is set.
+
+The GM or MegaMek administrator must create a 2nd player, with team 2 - Defender, controlled by the AI (Princess) to represent the Combined Draconis, configured as "Striker". Map Download Map for MegaMak 35x35 Tigerlands Processing Plant .zip Download ZIP • 4KB Attacker [Gamer] Federated Solos Each player from the Battletech Campaign Stories can use any of their previous missions. For free games (outside the Battlettech Campanel (Prince) Stories), each player must choose only one Mech from the table below, and there can be no repeated players: Master Unit List The MechWorks of each player will start their skills based on the advances gained during the previous Battletex Campaigns.
+
+100% of the Attacker's BV (players) for the 2nd Player, with any ratio between BattleMechs and Mechanized Infantry; Master Unit List The Pilots of Combined Draconis (Kuritas) have 3 artillery and 4 piloting skills, no Special Abilities, which can be changed by GM. Attacker Landing [Players and 2nd player]: Time 1, will land on up to 3 hexes of hex 3532 at the southeast edge of the map (lower right); Defender [3rd player] Time 2, will land up to three hexes at the north edge (upper left) of the Coane. Objectives Attacker [Player and 2rd player]: 09 Data Collectors (+100) Excluding any of the hex 095, 0914, 1015, 1215, 1216, 1015, 1115, 1116, 1115, 1315, 1114, 1115, 1015, 1316, 1116, 1315, 1314, 1116, 1215, 1111, 1115, 1215); and any information that is available to the installation of each turn that is not extracted from the installation (see section 1015, 1016, 1114, 1315, 1015);
+
+Striker: may exit the map on either side; Defender [2 Players]: may exit a map on any side; Match End condition When one or more of the following options is achieved: When you reach the end of the 15th round. Environmental conditions Gravity: 1.08g; Temperature: 32oC; Period: morning (8 hours); Visibility: normal (natural lighting), cloudy. Special Scanning rules: Any act of scanning a building is to destroy the unit by approaching an adjacent hex and staying completely paralyzed (moving and attacking). If there is any opponent in any hex adjacent to the hex of the Mech that is scanning, the scanning is unchallenged and not completed in that turn. D. Defender (Defender): Any damage that can be sustained by the player being unable to move, but must be unable, but may be unsuccessful, or unable in any situation, such as to escape from the map, must be returned to the centre of the map (in case of any other player, but not necessarily to the side of the player).
+
+Mechwarrior Highlander! (optional) At the beginning of each Chapter, each player must declare whether or not their MechWarrior is using this rule. If they are not using the rule, they will not be able to use this rule again until the end of the chapter. If the player is damaged using this Rule and the MechGarrior suffers a point of death, he will not have been considered dead, but will not complete the mission but may be used again in future battles.
+
+From the outside, the forest silenced the sounds of battle as if the planet itself was trying to hide what had happened there. Broken trees were buried on the highway, craters were smoking between the concrete and melted signposts hung over the road that followed north. The facility, once silent and anonymous, was now pulsing red under emergency alarms. The Mercenary Company had reached the core of servers.
+
+ Completed scan. File integrity: sixty-eight percent. Data sufficient for partial reconstruction of the Karasu Protocol. Note: the enemy started thermal burning of the servers three minutes before our arrival. Conclusion: Sato anticipated this operation. Across the road, the remaining Kuritas were retreating into the forest, not in disorderly flight, but in calculated retreat. They had lost the Data Center, but they had fought to erase some of the records and evacuate key personnel.
+
+While the Company was retreating down the damaged highway, the Data Center collapsed behind them in a contained explosion, expelling dark smoke among the trees. MacAres Solon preserved the last transmission recovered before the servers were completely burned. It was short, emotionless, but carried a threat that would pass through the next battles.   The territory could be lost. The Dragon's Will, as ever. The phrase was suspended in the channel for a few seconds before being archived. Corydon was closer to release. But the Ashes Archives had revealed something more dangerous than a hidden or a base escape route.
+
+Created by: Rosemberg A. F. Suggestions, reviews and praise email to: campbthist@gmail.com Tags: Battletech Campaign MegaMek Battletex Stories First War of Succession Recent Posts See all Cholame - 18th Mission New Wales - 17th Mission campbtthist @gmail

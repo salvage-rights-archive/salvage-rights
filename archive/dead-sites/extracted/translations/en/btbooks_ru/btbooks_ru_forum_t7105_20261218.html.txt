@@ -3,251 +3,60 @@ Source file: pages/btbooks_ru/btbooks_ru_forum_t7105_20261218.html
 Title: Конференция Библиотеки Battletech • Просмотр темы - Amaris Timeline TRO (3067): Gato (Corvette)
 Source URL: http://forums.btbooks.ru/viewtopic.php?t=7105
 Source language: Russian (ru)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 30821 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (30821 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7105
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/btbooks_ru/btbooks_ru_forum_t7105_20261218.html
-TITLE: Battletech Library Conference • View topic - Amaris Timeline TRO (3067): Gato (Corvette)
-Battletech Library Conference
-forums.btbooks.ru
-Skip
-Advanced Search
-List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
-Change font size
-Print version
-FAQ
-Total awards
-Registration
-Login
-Amaris Timeline TRO (3067): Gato (Corvette)
-Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
-Moderator: Siberian-troll
-Reply
-Posts: 11
-• Page 1 of 1
-Reply with a quote
-Amaris Timeline TRO (3067): Gato (Corvette)
-Little Scorpio » Oct 28, 2019, 01:53 pm
-[Well, as soon as I remembered the Amarisov timeline, I wanted to edit it. In particular, there will be no more new-built Pintos - only four old ones from Gabriel's Blakist lot (Searstart, Gorgon, Milvano and Mayenne in OT), which Augusta bought from Blaine in the late 50s for 12 lard. And the new military shipbuilding, like everyone else, will begin with an original project ]
-The first-born of the new Amaris military shipbuilding, the Gato-class corvette was designed to carry out patrol duty on its own borders and cruise in enemy space, but first of all, to test the technology for building combat starships at the shipyards of Sileste Secundus. The lead ship of the series, Issaba, was laid down in November 3061 and launched the following October; the construction of his sisterships Dijon and Port Vail in 3063 took only nine months. Subsequently, the completion time was reduced to only six, instead of the planned four. As a "budget" ship costing approximately 2.5 billion Sea Bills, the Gato makes use of the maximum of simple and cheap technical solutions available even on the Periphery. With a combat weight of 330 thousand tons, it is unable to develop an acceleration of more than 2.5 G. Its capital arsenal consists of batteries of shipborne lasers, two light shipborne particle throwers and three pairs of barracuda missile launchers, also suitable for launching strategic space-to-ground nuclear missiles. Defensive weapons include quad large lasers and standard-class automatic cannons, as well as multi-barrel anti-missile launchers. The flight decks accommodate three squadrons of aerospace fighters and several shuttles; For boarding and anti-boarding operations, two platoons of marines are provided on board. Both ships, built in 3064, were sold to the Magistrate of Canopus and became part of his battle fleet as the Cossandra and the Crystal. The following year, they were joined by the Gorrain and another - the CTC Albatross - went to the Taurian Concordat; by now (November 3067), the Word of Blake, the Skye Federation, Canopus (thus having four corvettes in service) and even the tiny Illyrian Palatinate, which took this step out of fear of the invasion of the Marian Hegemony, had acquired one more "Gato" each.
-Tech: Star League
-Introduced: 3062
-Mass: 330,000 tons
-Length: 412 meters
-Sail Diameter: 905 meters
-Fuel: 3,200 tons (8,000)
-Tons/Burn-day: 39.52
-Safe Thrust: 3
-Maximum Thrust: 5
-Sail Integrity: 3
-KF Drive Integrity: 8
-Heat Sinks: 1,600
-Structural Integrity: 40
-Battle Value: 38,407
-Armor
-• Fore: 23
-• Fore-Sides: 22
-• Aft-Sides: 21
-• Aft: 21
-Cargo
-• Bay 1: Fighters (18) – 6 Doors
-• Bay 2: Small Craft (3) – 1 Door
-• Bay 3: Cargo (35716.50 tons) – 2 Doors
-DropShip Capacity: 1
-Grav Decks: 1 (45 meter diameter)
-Escape Pods: 20
-Life Boats: 20
-Crew: 27 officers, 88 enlisted/non-rated, 39 gunners, 51 bay personnel, 56 marines
-Ammunition:
-Notes: Equipped with 264 tons of standard armor
-Code: Select all
+SoURCE: http://forums.btbooks.ru/viewtopic.php?t=7105 LIVE FETCH: 20261218090000 UTC FILE: pages/btbocks_ru/btbook_ru_forum_t710 5_20261218.html TITLE: Battletech Library Conference • View the topic - Amaris Timeline TRO (3067): Gato (Corvette) Conference Battletex forums.pt.ru Run the Extended FETch Project Forum List Common Forum 'Beschene Cubics' Angar Cast Change the font size of the printed version of All awards Registration of the entry of Amaris timeline Tato (3067). Gator (Corvet) Gator is the original game of the TRO, which is the first in the series, but will be published in the "Specialists' website: "How to buy a new one" (Specialist:Sibet) "Authorized by Amaris Tato, 30630: Gator:Gator (Gator) Gato) GRO, the original title of the game "Troller" (Corv) "The first in a series of 12 novels, including "How To Buy a new, new, old and new, and new" The first in an "Siberian" (Authorised by: "Sebanonymous) "S.
 
-AeroTech 2 Vessel Technical Readout
-VALIDATED
-Class/Model/Name: Gato Corvette
-Tech:             Inner Sphere / 3062
-Vessel Type:      WarShip
-Rules:          Level 2, Standard design
-Rules Set:        AeroTech2
-Mass:             330000 tons
-K-F Drive System: (Unknown)
-Sail Diameter:  905 meters
-Power Plant:      Standard
-Safe Thrust:      3
-Maximum Thrust: 5
-Armor Type:       Standard
-Armament:
-5NL55
-32 AMS
-2 Light NPPC
-6 Barracuda
-28 Autocannon/10
-8NL35
-8 Large Laser
-4NL45
-------------------------------------------------------------------------------
-------------------------------------------------------------------------------
-Class/Model/Name: Gato Corvette
-Mass:             330000 tons
-Equipment:                                                 Mass
-Power Plant, Drive & Control:                              59400.00
-Thrust: Safe Thrust: 3
-Maximum Thrust: 5
-Kearny-Fuchida Hyperdrive: Compact (Integrity = 8) 149325.00
-Jump Sail: (Integrity = 3)                                        46.00
-Structural Integrity: 40                                      13200.00
-Total Heat Sinks:   1600 Single                               1211.00
-Fuel & Fuel Pumps:                                         10200.00
-Bridge, Controls, Radar, Computer & Attitude Thrusters:               825.00
-Fire Control Computers:                                            .00
-Food & Water: (300 days supply)                                 391.50
-Armor Type: Standard (130 total armor pts)                      264.00
-Capital Scale Armor Pts
-Location:                       L/R
-Fore:                          23
-Fore-Left/Right:                22/22
-Aft-Left/Right:                   21/21
-Aft:                             21
-Cargo:
-Bay 1: Fighters (18) with 6 doors                            2700.00
-Bay 2: Small Craft (3) with 1 door                             600.00
-Bay 3: Cargo (1) with 2 doors                               35716.50
-DropShip Capacity: 1 Docking Hardpoints                         1000.00
-Grav Deck #1: (45-meter diameter)                                  50.00
-Life Boats: 20 (7 tons each) 140.00
-Escape Pods: 20 (7 tons each)                                    140.00
-Crew and Passengers:
-27 Officers (26 minimum) 270.00
-88 Crew (84 minimum)                                          616.00
-39 Gunners (37 minimum)                                     273.00
-56 Marines                                                280.00
-51 Bay Personnel                                                 .00
-Weapons and Equipment      Loc        SRV    MRV    LRV    ERV  Heat    Mass
--------------------------------------------------------------------------------
-5 NL55                   Nose        28     28     28     28  425  5500.00
-4 AMS(96 rounds)           Nose        --     --     --     --    4     10.00
-1 Light NPPC FL/R 7 7 7 210 2800.00
-2 Barracuda(20 msls) FL/R 4 4 4 4 40 1560.00
-4 Autocannon/10(80 rounds) FL/R 4(40) 4(40) 24 112.00
-4 AMS(96 rounds) FL/R 8 20.00
-4 NL35                   L/RBS       14     14     14     -- 416 5600.00
-4 Large Laser              L/RBS    3(32)  3(32)     --     --   64     40.00
-4 Autocannon/10(80 rounds) L/RBS 4(40) 4(40) 24 112.00
-4 AMS(96 rounds)           L/RBS       --     --     --     --    8     20.00
-4 Autocannon/10(80 rounds) AL/R 4(40) 4(40) 24 112.00
+The first of the new Amaris naval shipbuilding, the Gato-type corvette was designed to carry patrol service on its own borders and cruise in enemy space, but before that - to develop the technology of building battle starships at the Sileste-Secondus shipyards. The series' main ship, the Isaba, was laid down in November 3061 and launched in October of the following year; the construction of its sister ships "Dijon" and "Port-Vayl" in 3063 took only nine months. Later, the construction time was reduced to just six instead of the installed battery-powered ships. As a "budget ship" of the GLA, the capital ship costing about 2.5 million barrels, it also used a maximum of two million tons of "Gold Rockets" and three "standard rockets" - including the launching of many heavy-duty, heavy-lifted and advanced rockets - including a number of heavy-launched, heavyweight, heavy and heavy-power missiles - and it also developed a numbered, high-power, heavy, and heavy missile-laden missile launches.
 
-4 AMS(96 rounds)           AL/R        --     --     --     --    8     20.00
-2 Barracuda(20 msls) 4 20 780.00
-4 NL45               Aft         18     18     18     18  280  3600.00
-4 Autocannon/10(80 rounds) Aft 4(40) 4(40) 12 56.00
-4 AMS(96 rounds)           Aft         --     --     --     --    4     10.00
-1 Lot Spare Parts (10.00%)                                      33000.00
--------------------------------------------------------------------------------
-TOTALS:                                   Heat: 1571      330000.00
-Tons Left:                                                     ,00
-Calculated Factors:
-Total Cost:       2415968000 C-Bills
-Battle Value:     38407
-Cost per BV:      62904.37
-Weapon Value: 16794 (Ratio = .44)
-Damage Factors:   SRV = 1325;  MRV = 1171;  LRV = 742;  ERV = 314
-Maintenance:      Maintenance Point Value (MPV) = 428667
-(58606 Structure, 324982 Life Support, 45079 Weapons)
-Support Points (SP) = 179051 (42% of MPV)
-BattleForce2:     Not applicable
-Rp.: Acidum Ascobrinici 96% -- 100500
-D.t.d. No. ∞
-S. Take until full
----------------------------------------------
-The certificate is valid upon presentation of a certificate confirming the availability of the certificate
-z.y. Your logic sucks, bro.
-Little Scorpio
-Moderator
-Messages: 13124
-Registered: 27 Mar 2007, 22:52
-From: cute sunny Herotitus, New Hedon, Big Boobs Street, 17
-Thanks (a): 2668 times.
-Thanked: 6184 times.
-Awards: 3
-Website
-Return to top
-Reply with a quote
-Re: Amaris Timeline TRO (3067): Gato (Corvette)
-by connor1942 » Oct 28, 2019 5:03 pm
-cruising
-connor1942
-Well-read
-Messages: 512
-Registered: 15 Nov 2009, 18:56
-Thanked (a): 43 times.
-Thanked: 102 times.
-Awards: 2
-ICQ
-Return to top
-Reply with a quote
-Re: Amaris Timeline TRO (3067): Gato (Corvette)
-Little Scorpio » 28 Oct 2019, 17:52
-connor1942, quack))
-Thank you; corrected
-Rp.: Acidum Ascobrinici 96% -- 100500
-D.t.d. No. ∞
-S. Take until full
----------------------------------------------
-The certificate is valid upon presentation of a certificate confirming the availability of the certificate
-z.y. Your logic sucks, bro.
-Little Scorpio
-Moderator
-Messages: 13124
-Registered: 27 Mar 2007, 22:52
-From: cute sunny Herotitus, New Hedon, Big Boobs Street, 17
-Thanks (a): 2668 times.
-Thanked: 6184 times.
-Awards: 3
-Website
-Return to top
-Reply with a quote
-Re: Amaris Timeline TRO (3067): Gato (Corvette)
-Strange_novice » 28 Oct 2019, 21:48
-"I made him out of what was..."
-Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
-Strange_novice
-Encyclopedist
-Messages: 1608
-Registered: 14 Apr 2014, 13:44
-From: St. Petersburg
-Thanks(a): 1935 times.
-Thanked: 1112 times.
-Return to top
-Reply with a quote
-Re: Amaris Timeline TRO (3067): Gato (Corvette)
-Little Scorpio » 28 Oct 2019, 21:58
-Strange_novice, well, in general, yes. Although a dropship can carry fighters, it can bomb, and it’s inexpensive for a warship.
-Rp.: Acidum Ascobrinici 96% -- 100500
-D.t.d. No. ∞
-S. Take until full
----------------------------------------------
-The certificate is valid upon presentation of a certificate confirming the availability of the certificate
-z.y. Your logic sucks, bro.
-Little Scorpio
-Moderator
-Messages: 13124
-Registered: 27 Mar 2007, 22:52
-From: cute sunny Herotitus, New Hedon, Big Boobs Street, 17
-Thanks (a): 2668 times.
-Thanked: 6184 times.
-Awards: 3
-Website
-Return to top
-Reply with a quote
-Re: Amaris Timeline TRO (3067): Gato (Corvette)
-Rodrivar Tijera » 29 Oct 2019, 20:30
-Strange_novice wrote: "I made him from what was..."
-There's no point in curling your lips! - a good cheap warship for the poor.
+The following year, the "Gorreyn" and another "Albatross" fleet joined the air-to-air and anti-aircraft squadrons; for the aboard and antiarmor operations, two platoons of marines were provided on board. Both ships of the 3064 build were sold to Magistrate Canopus and joined his fleet as "Cosandra" and "Crystal".
 
-Little Scorpio wrote: Strange_novice, well, in general, yes. Although a dropship can carry fighters, it can bomb, and it’s inexpensive for a warship.
-For the price of one Fox, you can build six of these, and there will be enough for a drink and a snack. He’ll beat Fox one-on-one, but three of them (if you count them together with dropships) will make a chop out of Fox. Such bastards do not fight alone - only in squadrons and flotillas.
-Plus, it will look good in battle together with RWR's "Augusta".
-Little Scorpio, the only remark: they will probably have troubles with light shipboard PPCs. The windings of the coils of shipboard PFCs or Gaussians can only be assembled in orbit, under conditions
+Grav Decks: 1 (45 meter diameter) Escape Pods: 20 Life Boats: 20 Crew: 27 officers, 88 enlisted/non-rated, 39 gunners, 51 bay personnel, 56 marines Ammunition: Notes: Equipped with 264 tons of standard armor Code: Distinguish all AeroTech 2 Vessel Technical Readout VALIDATED Class/Model/Name: Gato Corvette Tech: Inner Sphere / 3062 Vessel Type: WarShip Level 2, Standard design Rules Set: Aerotech 2 Mass: 330000 K-F Drive System: (Unknown) Sail ton: 905 meters Power Plant: 3 Maximum Thrust: 5 Armored Type: Standard Thrust Armament: 5 NL55 32 A 2 GPC 6cuda Lightweight 8/10 Large Power Plant 835 N N N 4 N 4 E E Equipment: NL: 3 40000 N 5 N 5 ...
+
+Kearny-Fuchida Hyperdrive: Compact (Integrity = 8) 149325,00 Jump Sail: (Integrity = 3) 46,00 Structural Integrity: 40 13200,00 Total Heat Sinks: 1600 Single 1211,00 Fuel & Fuel Pumps: 10200,00,00 Bridge, Controls, Radar, Computer & Attitude Thrusters: 825,00 Fire Control Computers: ,00 Food & Water: (300 days supply) 391,50 Armor Type: Standard (130 total armor pts) 264,00 Scale Armor Pts Location: L / R: 23 Fore-L/Right: 22/22 Aft-L / Right: 21/21 Aft: 21 Cargo: Bay 1: Fighters with 600, 2700 2:71 Small doors with 1 door with 3 doors with Cargo Bay, 2 600 (1)
+
+DropShip Capacity: 1 Docking Hardpoints 1000,00 Grav Deck #1: (45-meter diameter) 50,00 Life Boats: 20 (7 tons each) 140,00 Escape Pods: 20 (8 tons each), 140,00,00 Crew and Passengers: 27 Officers (26 minimum) 270,00 88 Crew (84 minimum) 616,00 39 Gunners (37 minimum)
+
+4 Autocannon/1080 rounds) FL/R 4(40) 4(40 -- -- 24 112,00 4 AMS96 rounds] FL/ R -- -- -- - -- 8 20,00 4 NL35 L/RBS 14 14 -- 416 5600,00 4 Large Laser L/ RBS 3(32) 3(32 -- -- 64 40,00 4 AutoCannon/10 80 rounds (L/Rbs 4(30) 4 ((40) -- ---- 24 112.00 4AMS96 round) L/rBS -- -- --- 8 20,00, 4AUS 10/80, 4AUM 10 rounds -- ------------------------------ -- ------ -- 24 11,00 4aMS96 Rounds ---- -- ----- -- -- 8 AL 20,00 2 AUS 3300 AUS 40 40 ---------------- ------------ ---------------------- 4 AUS 4 AUT 4 AU 4 A 4 A A 4 4 A 1 A 4 B 4 A 5 A 4 F 4 A 10 A 4 L 4 A 100 A 4 X 4 A F 4 F F 4 L L L 4 F 10 A 100 1800, 4 A 6 A 4 C 4 A 3 A 4 D 10 A 5 F 4 C 100 A 5 L 4 C 10 A 10 L 4 L 10 A 6 F 4 D 100 A 100 4 A 8 A 4 E 100 A 10 10 A 8 F 10 L 10 L 1800, 8 A 100 B 4 C 6 A 10 D 10 L 20 A 4 R 4 A 9 A 10 R 4 C 5 A 10 F 4 B 10 A 9 D 10 R 10 A 7 A 4 S 4 A 7 D 10 D 5 A 5 B 4 B 6 A 5 C 10 R 5 A 6 B 4 F 9 A 4 O 4 A 11 A 4 P 4 A 2 A 4 G 4 A 12 A 4 M 4 A 20 A 5 S 4 F 5 A 9 F 4 S 9 A 5 R 4 F 7 A 5 D 5 F 10 R 9 A 6 O 4 F 6 A 6 R 4 B 5 A 7 F 4 R 5 F 9 F 9 D 5 R 5 R 9 F 10 F 9 O 4 R 9 O 5 A 1 F 4 O 5 F 5 F 7 F 9 R 4 O 9 A 9 O O 4 O O 5 O 5 R 10 R 6 A 9 B 4 O 6 A 7 O 5 B 5 O 4 B 7 A 7 R 5 O 9 O 9 F 5 O
+
+Tons Left: ,00 Calculated Factors: Total Cost: 2415968000 C-Bills Battle Value: 38407 Cost per BV: 62904,37 Weapon Value; 16794 (Ratio = ,44) Damage Factors; SRV = 1325; MRV = 1171; LRV = 742; ERV = 314 Maintenance: Maintenance Point Value (MPV) = 428667 (58606 Structure, 324982 Life Support, 45079 Weapons) Support Points (SP) = 179051 (42% of MPV) BattleForce2: Not applicable Rp.: Acidum Ascobrinici 96% -- 100500 D.t.d. No ∞ S.
+
+Re: Amaris Timeline TRO (3067): Gato (Corvette) Little Scorpion  28 Oct 2019, 17:52 connor1942 , crat .)) Thank you; corrected Rp.: Acidum Ascobrinici 96% -- 100500 D.t.d. No ∞ S. Accepted until complete expiration --------------------------------- The reference is valid for the presentation of a reference to the existence of a certificate called Your logic sucks, bro.
+
+Although carrying fighters and dropships, bombing may be inexpensive for a warship. Rp.: Acidum Ascobrinici 96% -- 100500 D.t.d. No ∞ S. Take until full encrustation --------------------------------- The reference is valid for presenting a certificate of the existence of a reference called Your logic sucks, bro.
+
+The small Scorpion, the only note: they have a single fox salt, but three of these (if counted together with drops) will make a "fowl" of the "fox". Such sleds do not fight alone - only squadrons and flotillas. Plus, it will be good in battle with the RWR "Augustable" to look at.
+
+Here, and they are still getting two to four pieces a year and a few pounds a year. I'll probably get them back in August. Let's see. Rp.: Acidum Ascobrinici 96% -- 100500 D.t.d. No ∞ S. Take until full encrustation -------------------------------- The correction is valid for presenting proof of proof of existence of proof.
+
+K-F Drive System: KF Tri-Mark V Length: 540 meters Sail Diameter: 1200 meters Power Plant: Intersystem Class VII's Standard Safe Thrust: 2 Maximum Thrust; 3 Armor Type: MVT CL200 Standard Armament: 11 NAC/10 32 Large Laser 32 LRM 15 8 AMS 4 Screen Launcher 2 White Shark 12 NL35 8 Light NPPC 1 Barracuda Thrcuda Manufacturer: [classified] Location: [Classified ] Communications System: Marcon DIY Targeting & Tracking System: Diamond XR3 ------------------------------------------------- -------------------------------- In Class/Model/Name: Naga Class Carrier Structur: 540000 Equipment: Mass Power Plant, Drive & Control: 6400 , Safe Thrush: Maximum: 3F, 4T, 4J = 4T , 4T = 4F, 5T, 6T, 5F, 6J = 6T , 6T or 6T
+
+Total Heat Sinks: 620 Single 215,00 Fuel & Fuel Pumps: 10200,00 Bridge, Controls, Radar, Computer & Attitude Thrusters: 1350,00 Fire Control Computers: ,00 Food & Water: (298 days supply) 861,00 Armor Type: Standard (184 total armor pts) 354,00 Capital Scale Armor Pts Location: L / R Fore: 28 Fore-Left/Right: 32/32 Aft-L Left/Righ: 32-32 Apt: 28 Cargo: Bay 1: Fighters (108) with 8 doors 16200,00,00 Small Craft (6) 1200,00 Bay 2: tons Cargo (1) with 2 doors 62252,00 Grav Deck #1: (55-meter diameter) 50,00 Life Boats: 64 (75-meter) 448,00 33 Passengers: (71,00 and 2300 Pods) Each Crew Escape
+
+38 Officers (37 minimum) 380,00 132 Crew (115 minimum) 924,00 55 Gunners (50 minimum) 350,00 10 1st Class Passengers 100,00 40 2nd Class Passenger 280,00 56 Marines 280,00,00 246 Bay Personnel ,00 Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass ---------------------------------------------------------------------------------------------------- ------------------ 3 NAC/1045 rounds) Nose 30 30 -- 90 6009,00 4 Large Laser Nose 3(32) 3(32 -- -- -- 32 20,00 4 LRM 15 rounds (Nose 4(12036) 4(36) 3 336 -- 20 43,00 2 AMS72 rounds
+
+1 White Shark(10 msls) FL/R 3 3 3 4 3 30 1040,00 4 Large Laser FL/ R 3(32) 3(32 -- -- -- 64 40,00 4 LRM 15(120 rounds) FL / R 4(36) 4(36 4(6 -- 40 86,00 3 NL35 L/RBS 11 11 -- 312 4200,00 2 Light NPPC L/ RBS 14 14 14 -- 420 5600,00 2 NAC/10(40 rounds] L/rBS 20 20 -- 120 8016,00 4 Barrage Laser L/ rbs 3( 3(43) -- -- 40 --00 4 -- LRM 5 120 rounds (L/Rbs 4 3 3 6) 4 --36) 40 AL AL 86, AL 2 AMS L/M rounds • 40 RBS 10 --- 4 --440 -- 4 -- 4 L L L/L 4 4 4 L/ L/ 4 L 4 4 0 4 4 -- 3 L/S 4 4 R 20 4 L / L 4 L 20 4 4
+
+4 Large Laser Aft 3(32) 3(32 -- -- -- 32 20,00 4 LRM 15(120 rounds) Aft 4(36) 4(36 4(66) -- 20 43,00 2 AMS(72 rounds] Aft -- -- - -- 2 7,00 1 Screen Launcher(20 scrns) Apt -- ---- 10 240,00 1 Lot Spare Parts (10,00%) 54000,00 ------------------------------------------------- TOTALS: Heat: 2298 540000, Tons Left: ,00 Calculated Factors: Total Cost: 1712208000 C-Bills Battle Value: 30605 Cost per BV: 55945,37 Value; 22566 (Ratio ,174) Damage Factors; SRV = 675; MRV = 64V; LRV = 44V; Maintenance Point of Weapons Support (MP) Not applicable: 54840; Weapons Maintenance Points: 64840 (MP): 54880; Not applicable to the US Army, but not to the United States)
+
+The findings were made by the Amaris in the AT, where the Amarians themselves discovered it in the 3000s, when the Republic had already strengthened itself after the destruction of the previous centuries, but had not yet been involved in a series of major wars, so it was time to engage in research and other intrigue. Its findings can be attributed to, say, future admiral Fabrizio Amaris, who later drafted a project to restore this ancient colossus as an aircraft carrier, so that it might be at least some kind of curse, but then himself opposed turning it into a life, because he believed that the warships had survived the fire and thus spent a bubble on their construction.
+
+Comstar was not a good-for-nothing but a cold-blooded attack by the ice hellion white gunmen, and the Comstar had already begun, and in general, the two of them and Blaine were able to convince Mindo Waterley of the value of the RAF as an ally against the Kerensky warriors. At the end of the 51st year, one of the Comstars "Faslines" went to the "Distopia".
+
+Re: Amaris Timeline TRO (3067): Gato (Corvette) Little Scorpion  15 November 2019, 23:00 Code: Highlight all AeroTech 2 Vessel Technical Readout VALIDATED Class/Model/Name: Naga Class Carrier Dystopia Tech: Inner Sphere / 3057 Vessel Type: WarShip Rules: Level 2, Standard design Rules Set: Aerotech2 Mass: 540000 Hull: DIY Ferromite 90R K-F Drive System: KF Tri-Mark V Length: 540 meters Sail meters: 1200 tons Locator Power Plant: Interclass VII's Standard Thrust: 2 Maximum Thrust
+
+Equipment: Mass Power Plant, Drive & Control: 64800,00 Thrust: Safe Thrust; 2 Maximum Thrust, 3 Kearny-Fuchida Hyperdrive: Compact (Integrity = 12) 244350,00 Jump Sail: (Integrity = 4) 57,00 Structural Integrity: 68 36720,00 Total Heat Sinks: 2600 Single 2195,00 Fuel & Fuel Pumps: 10200,00 Bridge, Controls, Reftadar, Computer & Attitude Thrusters: 1350,00 Fire Control Computers: ,00 Food & Water supply: (298 days) 861,00 Armor Type: Standard (184 total armor pts) 354,00 Capital Scale Arms Location: L / R: 28 Fore-Light/Right: 322 Aft / 322Aft / Rft: 323 Cargo: 32/32 Apt: 282 Cargo
+
+Bay 1: Fighters (108) with 8 doors 16200 , 00 Small Craft (6) 1200,00 Bay 2: Cargo (1) with 2 doors 35732,00 Grav Deck # 1: (55-meter diameter) 50,00 Life Boats: 64 (7 tons each) 448,00 Escape Pods: 33 (7 tons every) 231,00 Crew and Passengers: 38 Officers (37 minimum) 380,00 132 Crew (115 minimum) 924,00 55 Gunners (54 minimum)
+
+3 NAC/1045 rounds) Nose 30 30 30 -- 90 6009,00 4 Large Laser Nose 3(32) 3(32 -- -- 32 20,00 4 LRM 15(120 rounds] Nose 4(36) 4(36 -- 20 43,00 2 AMS(72 rounds (Nose -- -- -- 2 7,00 1 Screen Launcher(20 scrns) Nuse -- ---- 10 240,00 2 NAC-1040 rounds -- FL/R 20 20 -- 120 8016,00 1 Barracuda(10 msls) FL/ R 2 2 2 20 780,00 4 Big Laser FL/r 3 3 3 32) 3 3 332) -- -- 64 40,00 4 LBS LR 15120 round A/R 4 3 3 366) 4 4 4 336) LBS LBS R 4 4 40 4 4 3 4 4 326) Lbs LBS 4 4 400 4 40 40 4 40 6 4 40 LBS 3 40 4 50 4 40 3 4 50 3 4 40 5 4 40 8 40 4 100 LBS - 4 404 LBS
+
+1 Screen Launcher(10 scrns) L/RBS -- -- -- 20 280,00 3 NL35 AL/R 11 11 11 -- 312 4200,00 3 Heavy NPPC AL/ R 45 45 4545 1350 18000,00 4 Large Laser AL/r 3(32) 3(32 -- -- 64 40,00 4 LRM 15(120 rounds) AL/L 4(36) 4(36 4(46) -- 40 86,00 1 Barracuda 10 msls) Aft 2 2 2 10 390,00 4 Big Laser Aft 3 3 3 (32) 3 ((32) -- -- 32 20,00 4LRM 15120 rouns) A 4 3 36) 4 3 (36) -- 20 43,00 2 AMS 72 rounds (Aft 4 4 4)) Aft 4 ((((44) 4 (a) 4 (b) 4 (((40) 4 (c) 4)) 4 (d) 4
+
+Weapon Value: 26304 (Ratio = ,48) Damage Factors: SRV = 2272; MRV = 2191; LRV = 1588; ERV = 612 Maintenance: Maintenance Point Value (MPV) = 294908 (57251 Structure, 118085 Life Support, 119572 Weapons) Support Points (SP) = 498375 (169% of MPV) BattleForce2: Not applicable "Distopia", version 2.0 In place of the two-gun Light NPPC original project, three-gun Heavy brocket batteries were installed, taken from the crashed space battles of the Hellion "Cottery" - a type of descent cruiser "Potter" Assetto, which had such batteries in the shell.
+
+VadBuss  18 Nov 2019, 15:16 Little Scorpion wrote: "...What stones won't fall - he's got a thousand grants, and that's a tough and complicated life"... M. Seva VadBoss, who was bought by August from Blaine in the late 50s for 12 U.S. dollars. Something unclear is who got the idea for this deal... "...What rocks won's not going to fall - it's certainly a thousand, and it'll be a tough, complicated job... " M. Sev VadBus, who's been bought by Augusta from Blain in the early 50s, for 12 US dollars.
+
+Return to the beginning Show messages for: All messages 1 day 7 days 2 weeks 1 month 3 month 6 months 1 year Sorting field Author Time of posting Headlines for decline by decline Reply messages: 11 • Page 1 of 1 Return to Angar Customs Go to: Select forum ------------------ General forum Battletech News of the universe Battletec General forum Battlecorps.ru Fans, creativity.

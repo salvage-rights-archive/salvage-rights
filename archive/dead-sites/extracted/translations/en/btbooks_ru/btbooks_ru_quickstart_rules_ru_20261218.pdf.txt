@@ -3,399 +3,114 @@ Source file: pages/btbooks_ru/btbooks_ru_quickstart_rules_ru_20261218.pdf
 Title: Battletech Quick Start rules (Russian fan translation)
 Source URL: http://1.btfiles.z8.ru/manuals/pravilaQS.pdf
 Source language: Russian (ru)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 21157 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (63253 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: http://1.btfiles.z8.ru/manuals/pravilaQS.pdf
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/btbooks_ru/btbooks_ru_quickstart_rules_ru_20261218.pdf
-TITLE: Battletech Quick Start rules (Russian fan translation)
-31- , , ,
-   .                                , �� ��.
-   -- ,
-    10, ��.
- , :
-    , , ��,
- ,
- .    , .    ��,
-    ,��,
- , ��.
- .                               : �� .
-                                   �� 
- .                               Battletech.
-?        !
-                                    Battletech
-                                 ,
-     . . .
-        31-,
-.    , .
-, .
-, .
-                                    ,
-                                  , ,
-                                    ,
-                                   (. . . 22).
- battletech,
-  .
-    Battletech, 4 Battletech 56 43,
- 5.     , , ,
-     ,
-     www.battlecorps.            .      , , ,
-com.                              ..
-                                        .
-                  12
-   , , ,
-                                  Battletech.
- .                                   ,
-                                  1D6.    , 2D6 ,
-, .
-  : �� (, Battletech -- . ,
- ), �� () �� ().                     �� 
-    , ,
-                                 . , .
-  , .                             �� ��,
-     , , ,
-                                      .   ,
- Battletech, , �� �� 
-    .                                .
-: �� ,
- , � ,
-Battletech�, �� �� .    ,
-                                         .
-, �Battletech Total Warfare�.     ,
-                                   ,
-                ;
- , , �Battletech� 
-   .                                  �Battletech Total Warfare�.
-: Battletech.    (
-   ), :
-.        � RW_Nova .
-  �, , �� Dimond, .    Stan
-( , ), .   DarkSide.
-      Battlecorps
- .
-                                        .
-. . .
-  , .                                            .
-15 3067.
-                                        ,
-             , - -
-                                     .     .
-.      ,
-  , .                                       - ! C
-                                     .
-          - ?    ,
-    .                                              , ;
-          - .  .                     .       ?
-          - , ?                        ,
-   -
-    , .
-   .
-    , , ?                                   -
-            .                        .
-    .                                                 ?
-            , , ,
-   , .
-  .  . . .
-, .
-, , - , .
-.                                         .
-       , .                          ,
-    ?    ?                           ,
-  .                                              ,
-          - , , .                      .
-  ?   .
-              ( , , .
+SOURCE: http://1.btfiles.z8.ru/manuals/pravilaQS.pdf LIVE FETCH: 20261218090000 UTC FILE: pages/btbooks_ru/btbook_ru_quickstart_rules_ru _20261218.pdf TITLE: Battletech Quick Start rules (Russian fan translation) 31st century, time of endless wars raging across populated space.
 
-), , , !
-   . . .
-.                                             ,
-                                       `
-    .                                - -
-                                              .
-   , .                           , .
-      , .  .
-.  .                                   .
-                                      , .
-                               ,
-                                               - , .
-                              , .    ,
-                                        , ,
-                                      . .. -
-                                     , ,
-                                        .
-                                               - , , -
-                                         .    .
-                                             -
-                                              .
-                                     .
-                                               , ,
-                                        ,
-                                             ... ,
-                                     .
-                                                , ,
-                                      , --
-                                        .
-                 ,
-     WVR-8K.
-     , ,
-    .
-                          ,
-          , ,
-, ... .
-  ,
-  .   .
-          - , , ,
-,
-          - .
- , .
-    ." .
-  .        , .
-        ,
-    .
-              .            ,
- ,
-, ,
-,
-  .                        ;
-         .
-           ,
- .        ?
-     ;
- ,
-  .   , ,
-  .
- , .                  .
-   .                                 ,
-          - .    , ,
-       .
-                                .
-                 ,
-    , ,
-      .
-   , , : .
-  .
-                               ,
-.
-     .
-                                  ,
-      .                     , .
-          - .  , ,
-  .  , ? -
-       , , , .
-  .   ,
-                                .
-,
- .                           , ,
-                                ,
-   ...,
- .                            .
-  , .
-     .                      ,
-  - , .
-                           , ,
-          - , -
-  .                          , .
-          - , - ! - ,
-, . ,
-  .   "                     .
-    .
-          - ! !  ?
-.  .      IIC?            , ,
-   ?
-                                .
-             .  '
- , . , ,
-.     .
-                          , .
-              ,
- .   , .
- , , ;   -
-.
-.                             .  : , -
-            , .                 .
-          - ,
-   , - .    , ,
-                          ( ) .
-                             ,
-                           ..
-                             , .
-                                 .   ,
-                            .      .
-                          ..
-                                ,
-                            .      .
-                              .
-                                   .
-                             .  , , ,
-                             , ,
-                               .
-                                       .
-                                .
-                              ...
-           Battletech.                 Battletech,
-                                    .
-   .
-  , .                          , .
-  - , , .
- . , � � 
-  , - , .                               ,
-  : .
+The game features a gameplay, including a map and combat unit figures. All you need is your imagination and two game cube. The gameplay is a great part of Battletech, bringing the fictional universe to life and filling it with characters. To make it easy for players to immerse themselves in the Battletex universe, pages 4 and 5 contain a short story.
 
-, .   ,
-                                      ,
-                                .
-                2D6, . 30,
-                                  1()
-   .                           .       ,
-   .   , � / � .
- .                                 , ,
-                                .
-          , ,
-                               1.
-     .                                 ,
-  , .                            , / .
-    , . ,
- .                                1.
- , .                              , 4
-   , .                     ( 1 + 2 +
-                               1).
-          , Battletech
-    .  , .
-         ().
-   , , ,
- .  . . .
-  :
-  ().
-     ,
-.   , , (,
- .      ,
-   .                              )
-                                  ,
-                                  .
-.
- .
-    .                          ,
-                               .
-                  .
-   ,
-          .
- , 12 .
-, .                        , .
-       .                         ,
-                                ( , .14
-                               ).
-    ,
-   .    ,
-      ().
-       ,
-  .
-                          A B. C,
-                  12 B. ,
-, .                B, ,
-       ( 2. 1.
- ,.14, ).
-                                       D (
-                        ),
-                       , 2.
- ,
-. . .
-, .
- .
- ,
-   (...
- , ).                       ,
-                      ,
-                          .   ,
-  , , ,
-   .                         .
-                (
-                                      ,
-        ) .
-      , +1 .
-  .       , , , .
-     (. , ), ,
-    .                   . 29,
-                       . 15, ��.
-                ,
-  .  Battletech
-        .               , .
-    , .
-.       , +2 ,
-    , .                      .
-                              . 29.
-                           . 15, ��.
- (. ) (. ��,
-), .                                 .
- 1, . ,
-   180, 3.
-                      , .
-                       , ,
-                             .
-                                     ,
-                        .    : ,
-                      ..
-           Battletech,
- .
-   ( ),
-    ,
-      .
-  ,
-  , .
-    ,
-   , ,
-    .
-               , . 12,
-   , .
-     , .                   .
-     , D
- , .
-  , .
- 12-; .     . 15. .      , D,
-    , .                    , .
-                                           E F ,
-                            , ,
-            , .
-  ().      -
-  , , ,
-. . .                     .  ,
-, , , ,
-       .                    : B , C - ,
-                            D - , E - F - .
-                ,
- , .
-   .
-, ,
-    .
-                                         , ,
-                             , .
-                 ( ,
-, ) ,
- .                          , , ,
-  .                         , .
-                               :
-           : .      - ;
-                            - , ;
-   .                        - ;
+Note: the Novich section is an introduction to the rules for fur as presented in the  ??Introduction to the Battletech rulebook, and the  Veteran and Elite sections are an introducition to the rule for the additional combat units presented in Battletech Total Warfare. The icons on the schemes represent abstract fur; don't be embarrassed if you don' t understand the fur as shown in the text of the example.
 
-- , ,
-           : .           ,
-                            ;
-   .                        - ,
-                             ,
-           : .
-.
-                                           ,
-                               .
-  , � ,
-2�.    A, ,
-.       A , , .
-  .                               ,
-                                 .
-                 B C,
-            ,
-. . . 4.
- .
-             , ,
-    .                    , ,
+The Elite: Elite introduces you to the infantry. The Elite training scenario puts all the basic types of Battletech troops into combat. PLAY FISHES The Battletex Quick Start Rules include several game chips that you can cut and use to image infantrymen, combat vehicles and weapons. These game chips are needed to show the position of each combat unit on the map and track its movement during play.
+
+If you want to play a game, you must use two playing cubic. If you need to play one, the rules designate the 1D6 as the 1d6. Unless otherwise indicated, the 2d6 designation indicates that you must throw both cubic and multiply the numbers.
+
+Thanks: Special thanks to Mikhail Lipke aka RW_Nova for the translation frame. Dmitry Petrovaka Dimond for the patience shown in the calculation, the monument will be later. Stanislao Gaevsky for the final calculation. Andrey Stan Stanfor the cover of the Russian version and the final column. The blue-blue honey of Jacob Tortigny, the Kyambab Warship Benjamin, the Dragon. On April 15, 3067 the commander of the Blakely Bay Commander of Nichola Blakov told the Crusaders that they were watching the sky as the sky was breaking.
+
+The cold pierced Beard, though he knew he couldn't break through from the outside, and soon the cabin would be quite hot. He hated everything around him. Hateful of snow, and isolation from the world around him, the narrow nature and the small number of his garrison. Hell, he never changed the Gekata swamp, for this eternal cold. Unlike James, who could always find a job for himself.
+
+Cameron pulled forward by shifting the map of the terrain in front of him a snow-capped landscape. When you are a leader, you must manage and protect. Some are interchanged. If you can't protect them to the extent of your abilities, if you can not cultivate leadership qualities in them themselves  then you are not doing the right thing. Only the business tone in the voice. - Jeff! Cloves echo reflected in the narrow space of the cockpit.
+
+Jeff, almost at the top of the mountain ridge, but more importantly, he came out much closer to the crash point than he thought at first. He nodded his head, feeling the calming weight of a neuroslectomy. Move, or you'll be in a big rush, boss! He said to himself quietly, but so as not to activate his microphone. In flight they were actually incorporated into the third Battalion of the Gussars, and Ozzy's resentment fueled already tense relationships  no matter how closely they had to act  together with the mercenaries on this frozen and barren planet.
+
+"And so the Mountaineers, Jeff continued with a confident voice, " they hit us with a few bad guys. Now it's our turn. We're moving at full speed and acting on our own discretion - that they'll be having fun in front of the very nose of the Gussars he decided to keep quiet. A string of confirmations of orders spilled down the command line. Of course, Cameron liked to run everyone alone, but with the lens of the Old Guard in his hand, decided to help invite the little problems between the parts of the Third Battalion of McLeod and the Third Gussards... great, the best chance for the old man to be ahead of the attack was just a few days he couldn't think of.
+
+Maybe, and most likely, he got one of the Clans cars captured on the Hunters because of his credentials at the Academy, which eventually gave him confidence in his strength. And that's it. - Okay, guys, he opened the channel of internal communication of his lens, - you heard the boss. Bad guys on the mountain ridge and we're going there to undo all this mess. Unless the air boys left us with a nose.
+
+And so, MacFadden, he and his Hatchman, dropped the first blood. Cameron's own spear just couldn't move fast enough, and MacFaden wanted to get out in front of the Hussars. And he always did. - Okay, guys. Let's show them that the young blood can't stay behind the sick old people.
+
+The Clan and the Inner Sphere were still more powerful than the Inland Sphere's Mechs of equal tonnage. Jeff was able to describe the endless circles around any of them, but his own spear in general had no small fire value. Sapphire and ruby flashes lit up the sky along the mountain ridge, along with the echo of heavy explosions.
+
+He suddenly saw that at least one of the Gussars was able to cross the ridge from the plateau and he seemed to understand that too; the identifier was Tai-i Matsu. His Battlemaster's attack would have greatly increased their firepower. His own spear finally pulled. - Good guys, let's go up the ridges and show me everything you've been taught, he said.
+
+The two, terrifying waves of the ripping death stream were sipping at Hitchman, biting and ripping off the pieces of armor like a bear attacking its victim, the fatal wound of an iron giant. - No! - The camera could not scream as it returned to normal flow.
+
+Jeff turned his back on his iron grave seeing such a loss of control. He did what he had to do. He was doing everything he could. He sacrificed himself, keeping his lens. Although Cameron tried to imitate, he gave up too easily and retreated. He too easily got himself in the bars. He forgot his legacy too easily. He smashed the crumbs and the last bits of his loss. His team needed him. They needed to find and find out what was hidden here precious to kill a few black bears, and so the rest of the divisions fell into the black circles elsewhere. He broke his own cage with a thin sheet of paper. He opened his own channel, and the next day, the Lord of the Rings opened his eyes and opened his mouth, and all the people who followed him would be walking up the hill and down the hills.
+
+Each round consists of several short time slots called phases. In each phase, the player can perform some type of action, such as moving or shooting. Note that the term battle unit implies any type of unit, whether it be a mech, a fighting machine or an infantry platoon.
+
+The player who loses the initiative first chooses the weapon and declares a shot for it. When the player declares the shot, he chooses from which weapon he will fire and for what purpose (targets). He then chooses a combat unit and the winning side makes an application for the shot. The player also declares his planned shot: from which gun he will shoot and for which goal (target). The players make an orderly shot until all of them are declared. The shooting for one unit that has not been destroyed must always be immediately announced. Even if the unit does not fire and declare its shooting. Even when the unit is not fired, it must declare a declaration of its attack.
+
+Battletech combat units move around the map using any of the available motions. During the table game, players must choose the mode of movement for each unit they want to move in this round. For a single game, this can be a run or a run. Before the game is over, the player must change the unit to zero. If the PJD can move in a single unit, the PjD will show the way the unit can move within a hundred hectares of the field.
+
+For example, when a unit enters a clean hex, it costs 1PD. If a unit goes into a hex with a dense forest and makes one turn of the front side, it spends 4PD (basic 1Pd for entering a clean hectare + 2PD for enters the dense wood and + 1P D for changing the face side).
+
+The direction of movement of the unit can be moved to the hex located in the front of its face, or backward, to the gex located behind its right. It cannot move to any other hex position until it can change its face (see the LIGHT side), the lower side of the face, the lower face, and the lower sides of the head. The direction in which each side of a square is oriented is called the hexe.
+
+For one turn of the front side the combat unit spends 1Pd, regardless of the type of landscape in the hex. For example, to turn 180 degrees, the unit will need 3Pd. On the diagram below, the player wants to move his or her combatant from hex A to hex B. But the mech is in hex C, and by the rules it cannot move immediately to hexe B. To move to hexes B, the combatants must turn their front side, as shown in Figure 2. This turn will cost 1PD. If the player wishes to move the combatant in hexe D (moving backwards), however, the battle must make two turns of the right side, which will require 2Pd and 2D.
+
+If the player declares that the unit will be standing in place, this unit remains in the same hex in which it was at the beginning of the round, without wasting the PD and without being able to move or even change the front side. Standing in place the unit does not receive any penalty for the shooting, but also allows the attacking unit to shoot without the aim's movement modifier.
+
+The unit cannot cross the hex which is occupied by the enemy unit, and also finish its movement in the occupiing allied unit of the hexe. SCOPLENCE OF BEHEN. When all players finish the front phase, the units enter the battle. They are fired with different weapons: missiles, lazares, automatic arrows, etc. When the weapon is fired at the target of the attack, the target must be the target, which must be located in the center of the target and the target at the point of attack, and the point at which the target is to be shot must be recorded, and when the target hits the target in the target's target, the first point of the strike must be a target, and a target must have a target at its target.
+
+The target, the movement of the target and the attacking unit, the landscape involved and other factors. The shooting range is as described in the game's course section on page 12, shooting is declared by the players before it is made. The firing phase will only involve the attacks that were declared. All the stated attacks must be made even if the target to which the remaining attacks are directed is destroyed. The attack can be cancelled if the modified number of hits exceeds 12; see the modification number of attacks on page 15.
+
+When determining LV, the geeks in which the attacking units or targets are located are not taken into account, and they never serve as an obstacle to LV. A mixing landscape Landshaft on LV between the attacker and the target (not including the gecks in which attacking Units or target are located) is called an interfering landscaping. A mixture of landscapes affects the LV in the following way. A rare forest: three and more geeks with a rare left block LV
+
+The player chooses a rare forest to affect the forest. But this forest does not block the forest because the dense forest in the D-hex, where the fur stands, does not interfere and does not affect the LW. The forest for fur in the E and F-hexes is blocked because at least one hex with a rare and one with a dense wood interfere. Using this scheme, you can practice determining the LV for other falls. Try to determine how many targets each fur can see, and compare your results with the following: the fur in hex B has four targets, in hexe C - three, in Hex D - five, in the hex and in the F-ex. In the case of a PED, the target must be identified by the targeting weapon; the target should be identified as a single target, and the targeted weapon should be used to determine the target; the attack should be taken as a target, but the target will be used as a weapon; if the target is not used, the attack must be used in the same order as the target, the weapon is used to attack the target.
+
+- the player whose combat unit is fired, scraps the number of armor points for each weapon at that location, equal to the damage inflicted; - if the location is destroyed and there are still points of damage from the shot, this damage is transferred to the next location towards the center of the torso. This procedure is repeated until all weapon attacks are carried out. The player makes a shot for each gun unit separately, and can choose which weapon of the unit he will fire from, within the limits described on the following pages. Each weapon can fire only one shot per round, and at each shot only one drop of the weapon is made. If the weapon has a single shot, the LHC must record the target and the target, and if the target is not hit by a single point, the BHASM can record the point of attack. If a weapon is hit by the target in a single line and the LHASC must record a number of points, the RHASLIN must record it if the weapon in the target has a number and the BHAASM must record any of the points of attack, and the RHAASLINE must record if the attacker has a target.
+
+Check the arcs of the weapon to see what it can shoot from as shown in the archery diagram. Note that the arches of the gun run from the firing unit to the edge of the map. The maximum distance for the different weapon is indicated on each record sheet. BALL After the player determines that the target is within the range of the LV and the arrow of the firearm, the unit can fire. The player drops the distance in hecks to the target to determine the base number of hits for the shot. For each weapon he fires, he determines whether the shot is more difficult depending on the distance of success of the shot, the locations and the modifications that are being made, and the number of moves that are made before the shot and the numbers are not specified. If the number is less than 2 and the total number of the moves is not specified, the number for the ball is calculated and the maximum number of points is calclated.
+
+If the modified number of hits is greater than 12, the shot is automatically considered a failure. If the player determines that the stated shot for his unit is automaticly unsuccessful, he may not fire while maintaining ammunition (if used). In this case, he cannot move his shot to another target. If a modified hit number is greater or less, the shot automatically hits the target.
+
+The shooting from the nearest distance does not require a hit modifier. The shooting at the middle distance has a modifier +2, and, accordingly, the shooting from a distant distance has an modifier+4. The weapon cannot hit the target from a distance greater than its hit distance.
+
+The modifier will be based on the number of geeks passed (right) on the map of the Occident where the unit last changed the direction of movement. For example, if the unit went three hecks backwards and then went forward two, the modifier of the movement of the target will be only based on two last hecks passed, and will be equal to zero.
+
+The target is 5 hexagons, which gives the target modifier a +2 distance + 1 movement of the attacker + 0 movement of goal =7). Hanchbek fires from the gun AC/20 through Zikade. Hanchbek ?? in this move moved fast, so he must add to his hit the modifier of the movement of attacker's +2. The target has passed five hexags, which provides the modified movement of a target +2.
+
+Add a landscape modifier +1, if the target occupies a hex with a rare forest. Add a modifier +1 for each hex of rare forest between the attacker and the target (the forest is considered to be interfering if it is on the line of sight, p. 14). Add a landscape modifier+2, if the goal occupied a hexe with a dense forest. Also add a modification +1 for every hex that is between the target and the attacking weapon (it is considered interfering when the modifier is on a line of vision, p.14) If the target is a densifier, add a landscaping modifier (+2, if it occupis a densace forest.
+
+To determine the target's target, the attacker makes a 2D6 shot and compares it to the target location table on any unit's record sheet. Destruction If all the points of the target are destroyed immediately before the right or left corner of the unit, the right hand is the target, but the damage to the unit cannot be fully destroyed. If the unit is destroyed, the unit can be destroyed completely, but no further damage can be done to the center of the field.
+
+Number of points of damage and location of impact, and move to step 1.1. Is the armor left at the location? Yes: delete the armory circles on the armored diagram of the relevant location after each damage received until all the damage points have been accounted for, or the entire armor of the location has been destroyed. Move to step 2. No: go to step 2 2. Are there any further damage points left? Yes, damage is moved to the armoring location in the direction of the torso (see the damage transfer scheme on each sheet of the furnace principle). Move to Step 1 to distribute the unrecognised damage. No: hand.
+
+The damage from the destroyed head or central torso is not carried over. On the left hand Hanchback is hit by AP/10 (number of damage 10), a large laser (numbers of damage 8) and a small laser (Number of injury 3). Before the fireworks were fired, the torso had a full 16-point armour. The AP/10 reduces the number of armours by 10 points. The needle must cut 10 rounds. The large laser only touches the left arm, but the left one is struck by 6 points. If the second and second rounds of the torse are not hit by the second, the remaining two of the three large wounds in the second round of the 20th round of this torso can be completely destroyed.
+
+The destruction of the Mech's head or central torso is considered destroyed and out of the game if his head or center torso are destroyed. The destroyed units are removed from the card at the end of the phase in which they were destroyed and have no effect on the game.
+
+The first player to destroy the opponent wins. SPECIAL RULES If a unit leaves the map for various reasons, it is considered destroyed. In this case, the victory is automatically awarded to the opponents unless they are destroyed during the course. START SETTER BATTLETECH After the training scenario for beginners, players can go to the VETERAN and ELITA sections, where the basic rules for combat vehicles and infantry are presented. The Novice  section of fast start rules is specifically designed to prepare players for more complete rules and set-up requirements. If players are interested in learning the full rules of the battlefield, they can also use the following rules in the battlefront and the battle front, but they can use the same rules as the battle battlefield rules before the battle.
+
+The front of the combat vehicle is considered to be the front of it. For ease of use, the front sides of all the figures available in the fast start rules are marked with an arrow. The front side affects the movement of the unit and the conduct of the battle and can be changed during the movement phase. The modalities of the fighting machines use the same rules as for fur, but with other designations for the types of movement. The machines can walk and run, and the combat machines can run at a speed of  or maximum destruction.
+
+The usual Battletech weapon follows a simple principle: aimed  fired. Such weapons carry the Hunchback and Enforcer saws used in the training scenario of the  ??Novich section. Such a weapon has no other game characteristics other than range and damage. However, many other weapon systems have additional features that improve the characteristics of the combat unit and increase the functionality of the game.
+
+(c-variant with an ultra-automatic rifle). The weapon can fire in different modes, so make sure you are familiar with the specifics of each weapon type. - K: Cluster. To determine the amount of damage to the cluster weapon, a cluster hit table is used, in which damage from each type of weapon is divided into groups of damage. Each group damages a specific target location (see Cluster hits, p.19). - I: Impulse weapon. Everyone uses a modifier -2 to the chip that hits the target from this weapon. - C: Quick fire weapon.
+
+If the result of a hit for two shots is equal to 2 - the weapon is spellbound. - The damage caused by a fast-fire weapon is calculated in the same way as for a cluster using the corresponding column of the cluster hit table (see Cluster hits, p. 19). The grouped damage is equal in value to the damage from a single shot of a fast gun (which is denoted by the abbreviation V under the column for the damage caused on the correspondent record sheet). - The fast-fired weapon is a clustered weapon because the attacker is only one shot, and the target is more than the shot of the next shot; this is used in the shortest possible distance of the game (see p.
+
+Cluster hits If the type of weapon on the record sheet has a K in the column, this means that the weapon is a cluster. In the fast start rules the only cluster weapon is the Ultra AP if it fires in fast-fire mode (two shots per move). In the event of a successful attack with a fast-fired weapon that has fired two shots, the player throws a 2D6 and compares the result with the cluster hits table on page 29. The result indicates the number of individual shots that hit the target: one or two. To determine the target location, the players throw a single shot if one shot hits a target or two shells at the target locations for both target locally and defensively.
+
+Deployment The Defending player (s) is the first to deploy their units anywhere within three hecks of the southern edge of the map. The Attacking Force of the Attacking Forces consists of the CDA-3MA Zikada and the Rommel tank, the records of which can be found in the relevant section. Cut out the relevant chips and records for the game. The Deploying Attacking Player (s), must place their units in any hex along the northern edges of the card.
+
+In addition, the regular infantry can carry different types of infantrymen. The soldiers of the armored infantries wear armor suits equipped with heavy weapons, which makes them even more lethal. The infantren use standard rules of movement, but with the following explanations and exceptions.
+
+The attackers' movement modifiers are not used for infantry units when shooting. When any type of infantrymen attacks an infantriymen unit, the target is the entire unit, although the damage is done to individual infantries. No attack can be made on a specific infantrench unit. The exact infantrinch movement modifier is determined by order. When determining the modified number of hits, use all standard arrows. In addition, as indicated in the arrow tables on page 29, combat units, except for all arrows, must add a modified arrow to the target unit when attacking a single unit. In this case, all units must be used in the same order and for the same distance. All units must use the same arrow as the arrows and arrows for the attack unit.
+
+When an armoured infantry assault is successful, to determine how many infantrymen have been hit, make a 2D6 throw and compare with the column of the cluster hit table on page 29, which corresponds to the number of infantries. A unit with one infantrench is always hit when the hit is successful. Each infant who is hit infantrines inflict standard damage for their weapons. Determine the hit location separately for each successful shot. If the target is a regular infantranch, the player simply folds up the damage infantred.
+
+In the event of a successful attack to determine the damage caused, the player compares the number of combat-capable infantry in a combat unit with the corresponding column of the table of maximum damage to the number in the regular infantrymen record sheet. The player divides the total number of damage into groups of 2 points and makes the correspondent number of throws to determine hitting locations for each such group. If one point of damage has been thrown, throw a separate throw to determine hit location. If the target is a regular infante infantren's platoon, the Player simply makes a single damage to a single result.
+
+If the infantry is destroyed, any remaining damage to one group of injuries is not taken into account. REDUCTION OF THE WARRENING COUNTURE: The protection of each infantrymen in an armored infantren's unit consists of the protection of the entire unit and the protection for the soldier in that unit. In one armored record sheet this is represented by the stripped circles. Even if all the units are destroyed, but only a +1 point is left for the infants, this infantrin will still operate fully. In the case of a casualty, the infante is used to defend the other unit, because the damage to the other units does not depend on the damage of the other artillery units. This means that the maximum damage to each artillary unit is not the same as the attack on the other.
+
+For cluster weapons, instead of throwing through the cluster hits table, use the maximum damage that the weapon can inflict. Anti-infantry weapons: When a conventional infantry platoon is hit by an anti-infantship weapon (marked in the entry list as PP - anti-infantery weapon), the attacking player throws to determine the damage based on the type of weapon used; see table U damage from a conventions infanty rifle, p. 30. For every additional hit from an antiinfantrymen platoon, the infantrymer receives an additional 1D6 points of damage, the results of individual attacks are always stacked.
+
+The platoon is considered destroyed if all the platoon cells in the plato record are marked out. The combat armored unit is destroyed if every unit's platoon circles are marked off. This training scenario recreates one of many advanced simulation programs for training the Inner Sphere's near-complete mechvoys.
+
+If a combat unit for any reason leaves the map, it is considered destroyed. CENTERY STARTINGS Now that you have fully mastered one of the rules of a single fast start, you can change and connect your troops to your own battlefield. For example, if you use two or more of these machines and machines, you may use the same number of units and mechanics. For instance, if a player uses two or two machines and two other machines, it's not important to use the machine and machine to make an additional number of records.
+
+The sheet records for the sheet, the war machine and the infantry are used to display weapons and movement indicators, as well as to record the damage sustained during combat. These fast start rules include special sheet records with the location tables of the hits where required. On pages 29 and 30 are a few important tables you can look at during the game. The top and bottom half of the page  are the same. Each player can get a copy of the complete table. In addition to these rules, which are used by the Starch and the Battle Battle, there are also some interesting rules that can be created in the game, such as the Battletech and Battleteche, and the Battletch and Total War.

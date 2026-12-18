@@ -3,194 +3,62 @@ Source file: pages/conclave_aventura/conclave_aventura_dl_battletech_bgb_regras_
 Title: Battletech+BGB+-+Regras+R%C3%A1pidas++mapas+e+minis.pdf
 Source URL: https://www.mediafire.com/file/9u6wv7vgpnj11dv/Battletech+BGB+-+Regras+R%C3%A1pidas++mapas+e+minis.pdf/file
 Source language: Portuguese (pt)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 31774 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (31774 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://www.mediafire.com/file/9u6wv7vgpnj11dv/Battletech+BGB+-+Regras+R%C3%A1pidas++mapas+e+minis.pdf/file
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/conclave_aventura/conclave_aventura_dl_battletech_bgb_regras_r_c3_a1pidas_mapas_e_minis_20261218.pdf
-TITLE: Battletech+BGB+-+Rules+R%C3%A1pidas++maps+e+minis.pdf
-This is the 31st century after the war that forced humanity to cross space colonizing new
-planets, was the beginning of epic combats in the stars, between galactic empires and their battlemechs, along with
-During these 30 years, humanity has piloted humanoid robots equipped with lethal weapons to decide
-who would have control of the colonies.
- Ahead is his elite force the mechwarriors, piloting their bone titans on the battlefield,
-displaying the flag of your faction to expand your glory. Will you become a legend or will you be
-Easily forgotten?
-                  Only your skills and luck determine your destiny!
-         Playing the Greater Initiative Game can now declare
-                                          which weapons will fire.
-Battletech is divided into game phases,
-each round has four game phases When both have declared
-distinct: weapons and which targets were chosen,
-- initiative now the two must resolve the issue
-                                          of declared weapons, all attacks
-- Movement of a unit's weapons must be
-                                          resolved before another unit starts
-- Weapons shooting.                       the resolution of yours. When they hit the
-                                          attacks, must resolve the location
-- End of Round.                  of the damage, will apply their values to the
-                                          your opponents' chips.
-   Initiative
-                                               Final Phase.
-In the initiative phase each player rolls
-2d6, this roll will determine which The effects of the damage do not come into play
-side starts playing first, if the forces until the end of the shooting phase
-values are equal, roll weapons again in the final phase, this means that
-all data. The initiative rolls all declared weapons shots
-again in every round.            will be resolved even if the weapon
-                                          was destroyed during the addition of
-   Movement damage to unit parts. In the end
-                                          this time the round ends and a new
-The movement phase begins with the starting side. The final phase is the phase where the
-to take the lowest initiative value, players cross out the destroyed weapons in the
-followed by what takes the greatest value, on this sheet of your mechs, and the effects of
-phase all must give a destruction action are applied, wicks
-movement to your units, if destroyed they are removed from the field.
-move is considered an action of
-movement.                                The two players start a new
-                                          round, re-rolling the
- Initiative weapons firing, the phases are repeated until the end
-                                          of the match.
-In the weapons firing phase, the side that
-took the minor initiative declares which conclavedaaventura.blogspot.com/
-weapons will fire at your opponent,
-giving an attack action to your
-unit, he can declare that he will not
-fire weapons if you want, the side with the
-02
-  Reading the Game Sheet 2 Mech Data.
-First let's enumerate and The table on the left side has the
+Source: https://www.mediafire.com/file/9u6wv7vgpnj11dv/Battletech+BGB+-+Rules+R%C3%A1pidas++maps+e+minis.pdf/file LIVE FETCH: 20261218090000 UTC FILE: pages/conclave_adventure/conclve_aventure_dl_battleteche_bgb_regras_r_c3_a1pides_mapas_e_minis_20261218.TITLE: Battletech +BGB +-Rules +R%A1Pidas++Maps+mines.pdf This and 31 s battle that forced humanity to fight by crossing the new worlds was the beginning of the greatest phases of its history, which is the greatest battle between stars and stars, and whose destiny is now to be decided by a deciding elite of human beings, who will be able to shoot their own weapons and destroy their own.pdf
 
-explain the elements of the game sheet Mech main information. (Your
-of Mechs in the BGB rules, the 4 weight values, displacement and
-highlighted are: Weapons.)
-1 Shielding Diagram.                3 Pilot Data.
-The diagram on the top right side of This tab has the value of the Skill of
-The sheet shows the Artillery Armor points. (Gunnery Skill)
-of the Mech parts. Whenever
-receive damage, the player will score 4 Hit Chart
-these points, if you hit an aria that
-has already been destroyed, the damage will be This table shows the locations where
-transferred using the opponent's shots hit table, roll 2d6 and
-damage transfer.                  compare the result with this table
-                                        to define the location that will receive the
-                                        damage points.
-Translator's Note: Throughout this document we will refer to the rules as BGB, which would be
-the abbreviation of the term "Beginner Box", which is where these rules were compiled and translated from.
-                                                                                                                                         03
-Chapter 1 - (Movement Phase) Jump (Jump)
-                                          Units that have points of
-Types of Movements
-the displacement of units during Movement (PM) in SALTO can
-the movement phase, you can choose this option to move, it
-carried out with three types of movement: it will move your unit across the board
-Walking, running and jumping. Do not move by spending Movement Points (MP)
-is also considered an action for each space he jumps, he can
-movement.                               rotate its axis to change the side where
-                                         your frontal arch is pointed after
-Maintain position (do not move) performing the action, the JUMP action
-This action keep the unit in the same ignores "land and enemy units"
-space it occupies, there will be no waste in its path during movement,
-of "movement points" (MP), not and but at the end of the movement the
-possible to rotate on the drive axis so drive cannot occupy a space
-change your frontal arch position.       occupied by another unit. Skip sum
-                                         +3 to attack calculation.
-Walking (slow movement)
-with this action, the player will move (ATTACKER MOVIMENT MODFIER)
-your unit across the board by spending
-movement points (MP) for each Movement Points (MP)
-space he walks, he can each declared movement action
-cost of 1 MP to rotate your axis to
-changing the side where your frontal arc is generates a value in points of
-pointed, in addition to moving around, they are used to
-back. Walking adds +1 to the calculation of movement through the Hexagons of the
-attack.                                  board. (Called in this document
-                                         sometimes from Spaces)
-  (MOVIMENT MODFIER ATTACK)
-                                          The unit spends 1PM to move from
-Run (accelerated movement) one space to an adjacent one, all
- With this action the player will have unused MP in the movement phase
-                                         of this round is lost, not being
-move quickly and in one possible accumulate for use in the next
-greater distance, it will shift your round.
-unit across the board spending Points
-of movement (PM) for each space
-which walk, he can at the cost of 1 MP
-rotate its axis to change the side where
-your frontal arch is pointed, but
-cannot move backwards. Run
+Each round has four game phases When both have declared distinct: weapons and which targets have been chosen, - initiative now both must solve the claimed weapons, all attacks - movement of weapons from one unit must be solved before another unit starts - gunfire. the resolution of theirs. When they have solved the attacks, they must solve for the location of the - Finish the round of damage, apply their values to their opponents' chips.
 
-adds +2 to attack calculation.
-  (MOVIMENT MODFIER ATTACK)
-04
-Positioning (Front Arc) Walk a hexagon.                       1 PM
-                                                             Special shift 2 PM
-See that each space on the board has 3 PM
-six straight sides, each side is a Floor on Light ground. (Light)
-"front". Rotate the unit on its axis Walking on heavy ground. (Heavy) 1 PM
-to change its worn front position
-1PM for each side traveled. Per extra Move Action
-example:
-                                           Rotate a Face around the axis.
- Looking at the example, it costs 3 MP to spin to
-face what was in your
-back.
-                                           Chapter 2 - (ATTACK Phase.)
- To walk is only possible if After all players
-move to the adjacent space when completing the Movement Phase
-side that the Frontal Arc is facing one turn, the units enter into
-of the Unit. Walking is possible combat. Unit players
-retreat, which is the action of entering the fire using weapons such as missiles,
-space that is in the rear arc of lasers, automatic cannons and others.
-unit. A table shows values In Battletech, weapons deal damage
-to move around terrain is the armor that protects each unit.
-specials ahead.
-                                            When an attack or series of
-Special Lands.                        attacks destroy all points of
-                                           shield of a location (circles on the sheet
-Light Forest has some control trees) all remaining damage
-spaced apart, it is difficult to move around are transferred to armor
-in these Arias, which is why 1 MP is spent on the adjacent one closest to the part of
-more to enter the space inside the mecha, as appears in the
-characterized as Light, Damage Transfer diagram
-Heavy Forest has more trees on the Units' control sheets.
-together and is much more difficult to
-moving around, it takes 2 PM more to
-enter the space characterized as
-Heavy.
-                                                                                          05
-    Line of Fire (LDT) if your NA difficulty is higher
-                                             that 12) the player must roll the attack.
-    For one unit to shoot at another, In this way, it is understood that the
-    The attacking unit must have a line of mechs destroyed before rolling
-    of the target's valid vision, the target's attacks will still resolve its
-    be within fire range of rolls normally.
-    arms and the angle of the frontal arc of the
-    unit of the attacking player, after
-    declare all weapons that will be
-    used in the attack, he must calculate the
-    Target Number and in the next phase
-    resolve the hit rolls of each
-    one individually.
-    The attacking player calculates the
-    possibility of a shot hitting the target
-    based on the G.A.T.O.R. formula.
-    Frontal arch
-     The three spaces in front of the Mecha Line of Sight (LDV)
-    are called frontal arch, from
-    from them the line of fire is calculated for the First, check the Line of Sight
-    attacker, units outside the angle of attacking a target, there must be a line
-    firing are unable to have a clear line of sight (LDV) between the target and the target.
-    be attacked.                          attacker. The LDV between two units is
+The final stage is the stage where the lowest value in the initiative is taken, players scratch the weapons of destruction in the next one that takes the highest value, in this sheet of their mecha, and the effects of the stage all must give a to destroy the weapons applied, mecha their units, n the move of the weapons removed from the field. and a considered to move. The two players start a new round, rolling again the stage of the weapon of destruction, if the end of the game is repeated.
 
-a straight line running from the center of the
-    Attack statement.                    hexagon from the attacking unit to the
-                                             center of the target unit's hexagon.
-    As described in Sequence of Any hexagon that intersects the line
-    games, all attacks are part of the LDV, even if the line
-    declared before anyone crosses just one corner of the hexagon.
-    resolved. Only declared attacks If the LDV passes exactly between
-    during the attack declaration with two hexes, the player controlling
-    weapons can be resolved, arm
+The first step is to list and the table on the left side explains the elements of the gamebook and informs the main parts of the Mech. (Mechs's own in the BGB rules, the 4 rias weight, displacement values and the highlight s: Arms) 1 Blinda diagram. 3 Pilot data. The diagram on the top right of this table has the value of the ability to move points showing the points of Blindage Artillery. (Gunner Skerty) This table shows the parts of damage that the player will receive from the game table where the player is transferring the points from the player's hand, and compares the results of the transfer to the player using the table where this table is transferred, and the player takes the points to the table 2 where the result is taken from the table 2, and the dealer will mark the points in the table 6 where the table is taken.
+
+To define the location where the damage points are received. Translator's note: Throughout this document we will refer to the rules as BGB, which would be the abbreviation for the term "Beginner Box", which is where these rules were compiled and translated from. 03 Chapter 1 - (Motion Phase) Jump (Pular) Units that have points of Motion Type Movement Movement Type Movements during Movement (PM) in SALTO can move phase, can be chosen this op or to move, it is performed with tr s types of movement: it will move its unit by the board Walk, run and jump. N the spending Movement Points (PMs) m and one to the spinning side of each of the jump, it can move.
+
+Keeping the (n the move) to perform the a, the a the jump is keeping the unit in the same ignores the "enemy terrain and units" spa what it occupies, n having spent on its way during the movement, of "movement points" (MP), n the e but at the end of the movement to possibly rotate on the axis of the unit to unit n can occupy a spa or change its front arc from position o. occupied by another unit.
+
+(Attack MOVIMENT MODFIER) The unit spends 1PM to move from Run (accelerated displacement) one spa to another adjacent, all with this the player will if MP n is used in the movement phase of this lost round, n being moved quickly and in a buildup potential to use at the greatest distance, he will move his round.
+
+For example, it costs 3 PM to spin to get in front of what was behind them. Chapter 2 - (Attack Phase) To move around if possible. After all the players move to the adjacent space after completing the Movement Phase side that the Front Arc is pointed at one turn, the units enter the Unit.
+
+All remaining damage to spa adas, especially if moving s or transferred to an armor in these Aria, is therefore spent 1 PM on the adjacent most prima part of the over to enter the spa inside the mecha, as shown in characterized as Leve (Light), damage transfer diagram Heavy Forest has more damage to the control sheets of the Units. Together and much more difficult to move s is spent 2PM on entering the spa characterized by Heavy (Heavy).
+
+The attacking player calculates the possibility of a shot hitting the target based on the formula G.A.T.O.R. Front arc The front arc trs spaces the front of the Mecha Line of View (LDVs) the front arc unit, from which if the first unit's shooting line is calculated check the First Line of view For the attacker, units outside the angle of attack on a target, there must be a shooting line between the attacked target and the attacking gVL. A hex A heX A hexe A is a line of attack pointing towards the center of the attack line of the frontal unit.
+
+As described in Sequence of Any Hex Gono crossing the game line, all attacks s the part of the LDV, even if the line declared before any one is crossed only one Hex gono song. solved. Only attacks declared If the LdV passes exactly between during the attack declaration with two hex gonos, the player controlling weapons can be solved, weapons the attacked unit decides which of the declared n may be two heX gonos passes through the L DV. fired, all roles s the solved in the attack phase of weapons. The selected hex Gonos used for All Attacks declared by a unit these two attacks must be solven before the rest of the turn. another unit can solve its attacks, even though the targeted hex unit may never be destroyed and the attacking units of the MDV can never be aborted with the L.D. can determine the purpose of the attack with all the attackers and the attackors of the N DVI.
+
+G.A.T.O.R. Calculation Summing all the values, the resulting number the rolling target number First of all, to get the data set, the roll must reach the target air of a precise attack get a number greater than or equal to the target number for the data rolling, for an attack to be successful. This target number calculated with the formula G. A.T..O. R, this acronym an OBS: A value 12 in the roll of the set of terms in English s, for 2d6 n the automatic strike, one better understand explaining what number we aim for greater than 12 for the acronymy G.a.T .O.r: fix considered automatic failure. G. Gnery Roller Rating - Explaining the pilot's ability to fire. In the G.B.T., the rules of the rocket are defined by using the rules, but let's talk about how the pilot starts shooting using the formula n.B.:
+
+The modifier of the type of movement must be greater than or equal to the NA performed by the attacker who declared it (Target Number). the shot. (0 to stand still, 1 to walk, 2 to run and 3 to jump.) Chapter 3 - (Damage Rules) T Target movement - After the combat phase enters the final phase, this phase occurs a modifier added to the rolling value of the target location and at the end of the goal number according to the damage distribution.
+
+R Range modifiers - Whenever an attack is resolved, with a hit, it causes the value of the weapons to have "Damage" modifiers of the weapon, on its sheet it fires to different distances in represented by a number on each weapon, the distances s the Short, column. m dio and Long. (In English s described as Short, Medium and Long) 07 Here is the marked in green in the Calm Example: image example.
+
+The target remains in its front arc, thus completing the movement phase, the (Tip: The damage of msees grouped in Mech A declare attack with their weapon, the Large Laser. Calculating sets of 5, during rolling of their shot from place by Route 1 of the image.
+
+For example: The weapon of a mech has three types The SRM6 has the acronym DE (LT), indicating that the target is of the attacker, the Type of Mun (Ammo Type) Laser has a short range (+0) to the (The guide is cranked in Blue in the example.) target. So the NA of the Large Laser gets 9, rolling 9 or more it hits the shot.
+
+Within this range the two legs s the dest dest of, n the modifier +2. can do any more to the move, n can turn in the long prio: within this range, the axis to change its line of rolling modifier shooting +4. Out during the rest of the game. However, from this range target N can be voc can fire his weapons hit with the weapon. normally at be completely destroyed of. Destroy the Mecha. If the right or left torso of a Destroying unit loses all its durability points (c rcles), the Mech considered from the arm and the game destroyed if "its head or arm immediately and the n can suffer more central damage" completely.
+
+By destroying an arm or side back, round in which they were destroyed of all the weapons that were equipped in this pe a s the unused to the first round, to identify in the Local column (loc) an acronym representing where the weapon is broken. 09 Dano de Mseis Chapter 4 - (End of Game) Unlike the other weapons, the After the battle phase happens mseis has a peculiarity, a final phase, after solving once the attack is successful, we roll attack and apply the damage roll the individual number of the units' nails, the player msees that hit the target.
+
+The number of rounds indicates the number of mss the weapon has hit, that is also OBS: The machines that have not defined the damage, some weapons have the most chance of continuing the damage of 1 point per mssil, others, because they lose their two fights, have 2 points per m ssil. If 4 mss and two mss legs of 1 points hit the target, it suffers 4 declared defeated.
+
+If the damage is a 5 point, the divider must have a group with the remaining points. 10 Transfer of Damage In a single weapon some weapons hit the target in the Left Bra. When we cause damage to an Elas s the CDP, Laser and part of the target, we apply the points of MLA10, the CPD 10 points, the damage in the rolling river, but what MLA 10 and the laser 8 do if more than apply to the bra. To apply the damage groups of the damage points of the MLA damage that cause the damage to the target exactly two points, we can do the damage point in the right bra.
+
+Although we have applied the remaining 6 points, they've said this in the meal of this to the river Dorso where this document is, it can be allocated a little bit the arm, ent the confused points how this works, ent being the one sent by the transfer of let's see a small example.
+
+11 - Initiative Walking a hex gono. 1 PM - Special Displacement Movement 2 PM - Gunfire. 3 PM - Finish the Round. Walking on Light Ground. (Light) Walking in Heavy Ground (Heavy) 1 PM G Gunnery Skill Rating - Value of the A's shotgun strike of extra Pilot Movement. (In these fixed rules at 4.) Spin on the axis a Face. An Attacker movement - Modifier of the type of Movement of the Attacker. T Target movement - Moderator of how many spaces the target has moved. Other modifiers - Ground Modifiers.
+
+R Range modifiers - .Distinction modifiers. 2 Central Back 3 Bra Right 4 Bra Right 5 Right Leg 6 Right Back Right Pilot (GATOR) Base 4 7 Central Back Movement of the Attacker (Gator) +0 8 Left Back Hold the (Blue Marker) +1 Walking (Green Marker), +2 9 Left Leg Running (Red Marker). +3 Pular (Yellow Marker.) 10 Bra Left
+
++0 Target Movement (GATOR) +1 11 Bra Left +2 Moved from 0 to 2 Hex gonos. +3 12 Head moved from 3 to 4 Hex jahat. +4 Moved 5 to 6 Hex ganas.
+
+5 1 3 3 4 6 9 12 Light Forest (Light) +1 * 6 2 3 3 3 6 912 7 2 3 4 5 8 12 16 Heavy Forest (Heavy) +2 * 8 2 3 5 4 5 12 16 9 2 4 5 6 10 15 20 Ground modifier (GATOR) 10 2 4 6 6 10 20 11 Short Range +0 12 M Range + 1 Long Range +2
+
+Jumping: 5 Invent River of Weapons +0 +2 +4 Curt M d Long Qnt Local Type Dano 1 PPC 10 6 12 18 1 LRM 10 (BD) 7 14 21 (DD) 1/MS Type of Municipalities Load *LRM10 12 2D6 Local 2D 6 Local 2 Central Back 8 Left Back 3 Bra the Right 9 Left Leg 4 Bra the right 10 Bra the Left 5 Right Leg 11 Bra the left 6 Right Leg 12 Cave a 7 Central Back Files for Battletech BGB diagrammed and translated for free use by Erivaldo Diogo. (Erivas) Model: Wolverine WVR-6M Movement PONT TONEGEMIA: 55 MMS Going: 5 CATEGORIA: Inner: 8 TNEC: Corner: 5 TNNEC Local: 5 G G G + 5 M M M2 M2 Inner 3 M2
+
+1 L. Grande (BD) 5 5 10 15 5 1 L M dio (CA) 3 6 9 1 L L. M dio) 3 69 9 Type of Muni the Loads *SRM6 15 2D6 Local 2D 6 Local 2 Central Back 8 Left Back 3 Bra the Right 9 Left Leg 4 Bra the right 10 Bra the Left 5 Right Leg 11 Bra the left 6 Right Back 12 Head to 7 Central Back File for Battletech BGB diagrammed and translated for free use by Valdez Fernandes. (Erivas) Using colored data to mark movements.
+
+number zero, the number "6" stands for a modifier of 0 (n the moved), the motion n the can be changed once a motion data is placed. It is better to use data of a different size and/or color than those used for rolling attacks, to avoid confusion or after all firearms are completed, remove all motion data from the board at the end of the final round.

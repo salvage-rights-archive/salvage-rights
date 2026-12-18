@@ -1,0 +1,28 @@
+# English translation (machine translation)
+Source file: pages/puntonadir/puntonadir_t2940_t2940_sistema_de_campana_20261218.html
+Title: Sistema de campaña
+Source URL: https://puntonadir.foroactivo.com/t2940-sistema-de-campana
+Source language: Spanish (es)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (9364 characters)
+Translation date: 2026-12-18
+---
+Source: https://point-admin.foromoactive.com/t2940-campaign-system LIVE FETCH: 20261218090000 UTC FILE: pages/point-addmin/point_admin_t294_t2840_campaigning_system_20261218.html TITLE: Campaign system Do you want to react to this message? Register in the forum with a few clicks or log in to continue. Lun Lun The meeting point of Battletech fans. Lun. Lun The Battletech fans.
+
+I just finished a few days ago to model a campaign system for classic Battletech. It's basically a translation of the Death From Above wargaming campaign and mission system, which is based on the official Chaos Campaign of Catalyst. I took the opportunity to translate and add a few rules to the BattleMech Manual or the Tactical Operations: Advanced Rules, modifying some of them to fit 100% into the campaign system (like some of the design quirks, for example). I haven't been able to test it yet, although since it's not actually a 95 percent design, I understand that it'll be tested in large part.
+
+I have a file with the missions: basically translated from Death From Above wargaming, but adapted to play in 31 x 34 hexagons, as the original is designed to play at 48 x 48 inches. https://drive.google.com/file/d/1OeETV3Xl99oPCFEOKzAsQ3-EeKAr8_23/view?usp=sharing Then the file with campaign system comprises: -Camp system itself: basally translation of DFA that is based on Chaos Campaign but mainly challenges the point system and adapts it to play with its missions. -Additional rules: I have used the rules to translate Battletech Manual and Tactical Operations: Advanced Rules, mainly thinking about my group of games, which have played with more basic gameplay tables and some of the gameplay features, but I'm looking for a new way to combine these with the game's new features, including: https://www.global.com /bp/browsearch/bills/bulls/billings/bots, etc.
+
+The idea is to add stuff, I've got enough in the room, until it's a possible single source needed (and in Spanish) to play a classic Battletech campaign. ➡️ A Wintermute, frenetic and mitsyssa like this post. ☺️ I like 3 I don't like ➡➡️ ➡🏻 ➡🏼 Wintermude Messages 3530 Location: New Aragon ➡ ➡ Topic: Re: My campaign system Dic 06, 2023 11:50 pm ➡☺️ My system! What a great way you've painted it! And it'll be translated if you don' t even give us a make-up! I have to read it with time and great stickers because it doesn't have a stop (and you'll see that it' s regulation: This is a make up message for my team ➡ ➡✔️ This is the theme ➡
+
+I have to read it carefully and carefully because it looks great (and it's been a pretty epic ending even though I sacrificed a Flashman to get my goal xDDD The rule of thumb we're eaten halfway through and we've stopped using it, I'm almost ready for a new version with some little additions and mostly some other bugs fixed.
+
+So I'm going to try it with my son and if I can say something about it. Thank you very much for sharing. I couldn't keep up the campaign and fine-tuning bugs and so on because I've been out of the house for a lot of reasons, but I plan to get back to it in a few weeks as soon as I get back.
+
+I'm translating Chaos Campaign into Spanish, which is the one I've translated this one on, and it'll have the original pdf template. I hope I have it before the end of the year.
+
+Permissions from this forum: You can't answer topics on this forum.
+
+Changing to: Select a forum, GHP link, Enrollment, BattleTech in general, Wolffnet, ComStar News Bureau, CNB, News and News, Solaris VII, the World of Games, Valhalla, Coliseum, ARENA, Death Duel at the Tritor, ARENNA, My pleasure in an eight-day war, Xolara Arena, Battle-ROM, Academy of MechWorks, Sun Zhang, the City of Solaris, the International Zone, the Color of the World, the Beauty, the Meroidity of the Monarchy, the League of the Blue, the Park of the Imperial Caminoes, the Black Sea, the Museum of the Museum, the Palace of the Arts, the National Museum of War, the Imperial Museum of Natural History, the Wall Street, the Central Park of Warfare, the War Museum, and the Museum.
+
+Banzai, G-Skopel, MechWorks, Glock, Helm's Memory Key, Project Forum, Getting Lost, G G-Form, Glow, Glitch, Gluten, Glycemia, Glucose, Gryphon, Gyron, Glossin, Glossary of terms and conditions, Gross Rules of the Glitches Forum, Flowing Point, Grasshopper, Getty Images, Guts to the Glutes Forum, Create a forum, Create an forum, create a forum for free to attend, Report an abuse, Discuss cookies, Free forum,

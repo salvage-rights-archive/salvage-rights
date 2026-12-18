@@ -1,0 +1,597 @@
+SOURCE: https://puntonadir.foroactivo.com/t1308-posible-proyecto-de-manual-de-fichas-con-siluetas-personalizadas
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/puntonadir/puntonadir_t1308_t1308_posible_proyecto_de_manual_de_fichas_con_siluetas_personalizadas_20261218.html
+TITLE: Posible proyecto de Manual de Fichas con siluetas personalizadas
+
+|
+¿Quieres reaccionar a este mensaje? Regístrate en el foro con unos pocos clics o inicia sesión para continuar. |
+El punto de encuentro de los aficionados a Battletech
+|
+Índice   Últimas imágenes   Buscar
+Buscar |
+|
+Resultados por: Mensajes Temas |
+Búsqueda avanzada |
+Registrarse   Conectarse   |
+|
+|  ::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+Posible proyecto de Manual de Fichas con siluetas personalizadas
+|   |
+|
+5 participantes
+|
+Ir a la página |
+|
+', event.pageX, event.pageY);">Ir a la página : 1 , 2    |
+Autor | Mensaje |
+Rinahe
+Mensajes : 5481
+Localización : Madrid, España, Terra
+|
+Tema: Posible proyecto de Manual de Fichas con siluetas personalizadas    Dom Oct 12, 2014 8:12 pm | |
+|
+Saludos a todos, MechWarriors!
+Tal y como se comentaba en otro hilo, abro éste para sondear la posibilidad de desarrollar un proyecto Punto Nadir de un Manual de Fichas de BattleTech con las siluetas personalizadas de cada modelo.
+Mi idea es sacar un formato vertical lo más parecido posible a las fichas originales del juego de Fasa Corporation (los 14 modelos unseen con los que muchos de nosotros aprendieron a jugar). Sus caracteríticas serían:
+-Fichas completamente en castellano
+-Formato vertical en b/n, con pastillas en blanco (para gastar menos tinta)
+-Siluetas personalizas de cada modelo, tanto en blindaje como en estructura interna
+-La silueta de blindaje frontal del 'Mech está vista de frente (como es lógico) con lo que el lado derecho queda a nuestra izquierda.
+-La silueta de blindaje posterior está vista de espaldas, con lo que la derecha está a la derecha (lógico tb)
+-El diagrama de equipo no tiene ni frontal ni posterior, con lo que cada lateral está en su lugar lógico
+[Nota: de todos es sabido que las fichas actuales en inglés tienen los diagramas de blindaje mal represenados, con todo al mismo lado, no vayan a confundirse... ]
+-Se añadiría información de calor, daños y alcances de las armas (ausentes en las viejas fichas originales)
+-Se podrían añadir algunos otros datos importantes, como un módulo de munición con casillas en cada localización con munición, datos sobre rasgos especiales de cada modelo, información de precio, B.V.1 y B.V.2, fabricantes, etc
+-Cualquier dato que se nos antojase útil e interesante...
+Para llevar a cabo este proyecto, que podría incluir tantos modelos de 'Mechs como considerásemos oportunos, sería necesario contar sobre todo con algún forero voluntario que maneje con soltura algún programa de diseño y vea como algo viable el crear una "plantilla" común con el formato deseado sobre el que se pueda insertar la silueta de cada modelo, las casillas de blindaje, etc.
+Esa plantilla debería poder ser accesible a un equipo de colaboradores que se encargarían de "picar" los datos de cada modelo, revisar toda la información, e ir incorporándola a un archivo PDF que luego se pondría en descarga directa para todos.
+A día de hoy, tengo un archivo de excel con el desglose de información de unos 200 modelos de 'Mechs de Nivel 1 (modelos y variantes conocidas, algunas muy raras o especiales), que podrían servir para facilitar el trabajo de "picado" de datos.
+Pero el mayor problema es el de la elaboración de la plantilla comùn y la implemetación de un sistema cómodo que permita insertar siluetas con la forma de cada modelo.
+Así que yo lanzo el guante... ¿Quién se anima a participar en este proyecto? ¿Algún diseñador con ganas de solucionar los problemas técnicos que implica?
+Muchas gracias a todos,
+Rinahe
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Brian Cameron
+Mensajes : 2840
+Localización : Comunidad Valenciana
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    Dom Oct 12, 2014 9:58 pm | |
+|
+Hombre, casualmente ha llegado a mi poder hace poco un blister de las figuras originales de plástico de la caja original. Como ahora tengo cámara, yo podría hacerles una buenas fotos individuales y de ahi probaría a siluetar las miniaturas a ver que tal. El pasar luego estas imagenes al formato que sea, jpg, pdf o lo que sea no es problema. Como tengo tantos frentes abiertos, no puedo comprometerme a más, aunque en las fichas que está colocando Redjack Ryan comentó que ya tenías algunas siluetas, ¿no es así? lo digo por no repetir si ya hay alguna hecha.
+Por lo de componer las fichas, estaría bien hacerlo con GIMP, que es libre y se puede trabajar con capas, como todos los programas de retoque y creación de imagenes. Si alguién me pasase los componentes de la ficha ya creados, yo podría maquetarlos... A ver que dice también Redjack Ryan que está hecho un fenomeno en este tema.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Contenido patrocinado
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    | |
+|
+|
+|
+|
+|
+|
+Rinahe
+Mensajes : 5481
+Localización : Madrid, España, Terra
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    Dom Oct 12, 2014 10:42 pm | |
+|
+En efecto, las siluetas de los 55 modelos originales del MRT:3025 ya están hechas (y unas cuantas más, como los modelos específicos de los Dragones de Wolf, los de la 4ª Guerra de Sucesión, algunos de los Clanes, etc).
+Lo complicado (o lo que realmente hace falta para sacar adelante el proyecto) es que alguien con conocimientos en el tema de diseño diga, "no hay problema, pasadme los dibujos que yo los vectorizo y les doy un formato estándar que luego se pueda incorporar a la plantilla base de la ficha, y luego ya se repartirá el trabajo para picar los datos y sacar las fichas".
+Luego ya sólo es cuestión de coordinarse.
+Si os parece y la idea cuaja, propongo dar esta semana de margen para que los interesados en participar expresen su opinión. Luego los que quieran me pueden mandar por privado sus direcciones de correo y entonces yo enviaré el material con el que he estado trabajando.
+Con esa lista de correo iríamos avanzando con el tema, y luego se irían publicando en este hilo los logros para que todos los foreros lo vean (es lo que hemos hecho en proyectos anteriores).
+Quisiera aclarar que este proyecto no tiene nada que ver con el gran trabajo que está haciendo nuestro compañero Redjack Ryan con las fichas que va elaborando para su versión modificada de las reglas del juego. Como ya nos ha explicado en el otro hilo, él trabaja de manera autónoma y con el programa Paint, para ajustarlo todo de acuerdo a las necesidades de sus reglas.
+Lo que yo propongo aquí son una alternativa a las fichas "oficiales" en inglés, remaquetadas en castellano y con algunas utilidades añadidas, pero totalmente válidas para que cualquiera pueda jugar a BattleTech con ellas.
+Rinahe
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+moonspell
+Mensajes : 365
+Localización : Xatafi
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    Dom Oct 12, 2014 11:54 pm | |
+|
+Reconozco que no me inmportaría ayudar, pero de diseño vectorial ni cosas raras. Pero si hay alguna cosa facilona que un paquete con poco tiempo como yo pueda hacer
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Brian Cameron
+Mensajes : 2840
+Localización : Comunidad Valenciana
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    Lun Oct 13, 2014 1:12 am | |
+|
+De lo de las siluetas me puedo encargar yo si ya están hechas y es pasarlas a otro formato. Cuando las pase a un formato de imagen, se puede insertar en cualquier documento y escalarla para que cuadre en una hoja. El tema de la estructura interna, siempre que sea con la misma forma que la silueta pero más delgada no hay problema, y lo de la espalda creo que tampoco.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+majere
+Mensajes : 497
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    Lun Oct 13, 2014 7:33 am | |
+|
+Yo a la vectorizacion no le doy, por ahora. Pero trabajando con el SSW y GIMP ya llevo traducidas 66, es decir las clasicas de los unseen+las del introductory box + algunas otras.
+El formato con el que quedan es el que saca el SSW con todos los datos que en el se muestran. Si las siluetas con los circulos de blindaje ya estan solo seria insertarlos trabajando son
+sobredimensionados y capas, como han dicho anteriormente. Por ahora yo las tengo en *.png, pero pasarlas a lote de PDF no es complicado, creo.
+Si os interesa como base de trabajo es vuestro, yo independientemete seguire trabajando en ellas, pero voy con tranquilidad.
+Por lo demas si necesitais algo que este en mi mano contad conmigo.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Brian Cameron
+Mensajes : 2840
+Localización : Comunidad Valenciana
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    Lun Oct 13, 2014 9:29 am | |
+|
+Perdona mi ignorancia Majere, pero ¿qué programa es el SSW?
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+majere
+Mensajes : 497
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    Lun Oct 13, 2014 11:54 am | |
+|
+SSW=Solaris Skunk Werks
+http://www.solarisskunkwerks.com/
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Rinahe
+Mensajes : 5481
+Localización : Madrid, España, Terra
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    Lun Oct 13, 2014 3:00 pm | |
+|
+Bien, dejamos entonces que pase esta semana para que el que esté interesado en participar lo diga (de momento cuento con Brian Cameron, Majere y Moonspell), y el lunes que viene envío a todos un e-mail con muestras de todo lo que comentaba antes. Y entonces vemos si el proyecto es viable o nó.
+Recordar que esto es perfectamente compatible con cualquier proyecto relacionado con fichas.
+Rinahe
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Uriel
+Mensajes : 5539
+Localización : Alpheratz
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    Lun Oct 13, 2014 3:01 pm | |
+|
+Me parece una idea fabulosa.
+Una pregunta, ¿las siluetas vienen con sus circulitos correpondientes?
+Si además tienes lo datos completos de los 'mech en excell puedo intentar hacer un macro con excell para que saque automárticamente la ficha (no es sencillo pero podría hacerse), aunque luego habría que poner a mano todos los diagramas de blindaje. Aunque no será una edición chula como la que planteas.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Rinahe
+Mensajes : 5481
+Localización : Madrid, España, Terra
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    Lun Oct 13, 2014 3:14 pm | |
+|
+Uriel escribió:
+Me parece una idea fabulosa.
+Una pregunta, ¿las siluetas vienen con sus circulitos correpondientes?
+Si además tienes lo datos completos de los 'mech en excell puedo intentar hacer un macro con excell para que saque automárticamente la ficha (no es sencillo pero podría hacerse), aunque luego habría que poner a mano todos los diagramas de blindaje. Aunque no será una edición chula como la que planteas.
+Las siluetas es mejor que vengan sin los circulitos, que habría que añadir luego a mano. Por eso habrá que habilitar una especie de "tutorial" en gimp o el programa que se use para que los voluntarios que se ofrezcan a picar los datos puedan trabajar de un modo cómodo y estandarizado.
+Lo de la macro de excel lo había pensado... De hecho, en mi ignorancia informática absoluta (yo sé pilotar mi 'Mech, pero vaya Blake a saber cómo funcionan sus sitemas) pensaba que se podría hacer un "sencillo" programa que cogiera los datos del archivo excel y los trasplantara directamente a la ficha (con lo que sólo habría que picar a mano el diagrama de blindaje). Por esa razón creé el excel que os mandaré el próximo lunes, con toda la información necesaria para crear una ficha con cada dato en una celda. Por si realmente era posible hacer lo que comento.
+Claro que lo más normal es que alguien con conocimientos informáticos de verdad se lleve las manos a la cabeza y piense "sí, claro, como que es tan fácil..."
+Rinahe
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+majere
+Mensajes : 497
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    Lun Oct 13, 2014 6:34 pm | |
+|
+El proceso que yo estoy siguiendo queda bastante automatizado.
+1º- Usando el GIMP he modificado el archivo RS_TW_BP.png que se encuentra en la carpeta
+~/SSW/Data/Printing. Este archivo sirve de base para todos los demas con lo cual una vez traducido
+ya tienes la base de trabajo.
+La cosa queda asi
+2º- Usar el SSW para imprimir cada una de las hojas he imprimirlas en PDF. Antes de imprimirlas hay que invertir la colocacion
+de los modulos por que el SSW los coloca invertidos izquierda-derecha. De esta forma los datos se imprimen en la ficha que hemos
+modificado previamente automatizando y estandarizando una gran parte del proceso. Aunque estos apareceran en ingles los numeros
+son internacionales.
+3º- He creado con el GIMP una serie de capas que traducen los terminos de los modulos estandar.
+1ª Capa- Que borra las armas que aparecen en el inventario
+2ª Capa- Que borra los modulos y escribe unos estandar en castellano( como si el mech no tubiera modulos,
+solo actuadores, sensores, reactor, tira de nuevo, etc...
+4º- Se crea una capa nueva en la que se borran los modulos que sean necesarios en cada modelo de mech en concreto
+y se reescriben por los que sea precedente traducidos.
+Las capas 1ª y 2ª solo se crean una sola vez y despues se colocan en todas las hojas automatzando y estandarizando el proceso.
+Un ejemplo de como queda es el siguiente
+Me falta hacer una capa que sirva de chuleta para los terminos que aparecen en las armas del inventario que utiliza codigos
+para sus caracteristicas como antipersonal, de energia... Esta se colocara en la parte de abajo.
+Para nuestros propositos, para cambiar la silueta solo habria que crear otra capa para borrar la que aparece de manera estandarizada
+o modificar algua de las anteriores para que lo haga. Y colocar otra con la nueva silueta que igual hay que redimensionar para ajustarla.
+El SSW tiene licencia BSD que permite su uso y modificacion, En referencia a las marcas de battletech informan que son propiedad de sus marcas y estan usadas sin permiso. Pero como pomo pone en la base de la hoja dan permiso para fotocopiarla para uso personal.
+En mi proyecto tenia intencio de hacer una portada en tamaño DINA3 para que al doblarla pudiera quedar como carpeta para las hojas
+y por la parte interior estubieran impresas las tablas de juego. Lo doy como idea.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+majere
+Mensajes : 497
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    Lun Oct 13, 2014 6:44 pm | |
+|
+AH. Se me olvidaba con este sistema una vez creadas las capas tardo aproximadamente una hora en traducir 2 o tres hojas de mechs
+medios y pesados, por logica los ligeros se hacen mas rapido y los de asalto mas lentos todo va un el nº de modulos que haya
+que cambiar, pero tardo eso por que a la vez estoy a otras cosas y me lo tomo con mucha tranquilidad, que si me salgo a echar un cigarro
+que si me preparo un cafe, que si pasa una mosca volando...
+La estructura de la ficha de SSW me parece bien estructurada y los datos son completos y se ven claros.
+Ademas se puede modificar las plantillas para traducir de la misma manera los Quad y los vehiculos.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Rinahe
+Mensajes : 5481
+Localización : Madrid, España, Terra
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    Lun Oct 13, 2014 8:35 pm | |
+|
+Bueno, hay que reconocer que estás haciendo un gran trabajo, y que tus fichas quedan estupendas (y le van a venir bien a mucha gente).
+Por eso decía que en ningún momento pretendo que este posible proyecto pueda parecer que hace de menos a los demás proyectos que hay en marcha relacionados de un modo u otro con las fichas.
+Como todo, esto tb es cuestión de gustos. Y mi idea tiene más que ver con la estética clásica de las fichas (las 14 originales de Fasa), que con esta nueva disposición de cosas del SSW.
+Muchas gracias Majere por compartir tu magnífico trabajo!
+Rinahe
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+majere
+Mensajes : 497
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    Lun Oct 13, 2014 9:07 pm | |
+|
+Aqui nadie hace de menos a nadie.
+Aqui Todo suma.
+A mi la estetica de las ficha nuevas si me gusta, me parece clara y completa, pero principalmente es que el
+SSW me ahorra mucho trabajo siguiendo el anterior sistema de trabajo. Al principio me costo un poco mas,
+pero ahora ya te digo, anoche me traduje 8 del tiron, por que lo voy haciendo de semana en semana cuando
+me da por que no puedo dormir o tengo que hacer tiempo y no puedo hacer otra cosa que sino en dos dias las
+tenia todas terminadas. Por ejemplo estas dos semanas no tengo intencion de tocarlas, si acaso ire preparando
+las plantillas de los Quad, los LAM o de los vehiculos para seguir el mismo sistema.
+Otra de las razones es la estandarizacion, en las nuevas tienen un similar diseño las de mech, vehiculos, estructuras,
+infanteria... En las otras cada cosa parece de su padre y de su madre, pero eso es cuestion de gustos.
+No obstante, e independientemente de que no encajen sigo diciendo lo mismo, contar conmigo si necesitais algo
+que las mias van para uso propio o del que las quiera usar, pero en plan subterfugio y sin prisa. Y quiero que mi nick aparezca en
+algun proyecto P-N.
+Sigo sugiriendo la idea de la portada y contraportada en DINA3 para poderla imprimir en cartulina, doblarla y que sirba de
+carpeta para las propias hojas DINA4 y que por la parte interior lleve las tablas, creo que es algo practico, barato y util.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Brian Cameron
+Mensajes : 2840
+Localización : Comunidad Valenciana
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    Lun Oct 13, 2014 10:02 pm | |
+|
+Majere, tendrás que hacer la portada ligeramente más grande de A3. Ten en cuenta que si metes 50 A4 (o los que sean) envueltos en un A3 se te quedará estrecho. Tendrás que añadirle 1-2cm por cada lado.
+El inconveniente que puede haber con el tema de las siluetas en el SSW es que no está preparado para que la silueta sea un objeto, al contrario que los campos dedicacos a material, que si son cambiantes y tienen un archivo donde se encuentran todos. Es lo que entiendo por los comentarios que has puesto en tu hilo. Para que pudiese hacerse con SSW habría que cambiar la ficha original cada vez que se fuese a imprimir la ficha y revisar que el blindaje coincidiera. Lo bueno es que una vez impresa se pueden hacer todas las copias que se quieran.
+Lo que podriamos ir viendo es cual sería la ficha base sobre la que se harían los cambios.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Rinahe
+Mensajes : 5481
+Localización : Madrid, España, Terra
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    Lun Oct 13, 2014 10:49 pm | |
+|
+Sin problema Majere, cuento contigo.
+majere escribió:
+(...)
+Sigo sugiriendo la idea de la portada y contraportada en DINA3 para poderla imprimir en cartulina, doblarla y que sirba de
+carpeta para las propias hojas DINA4 y que por la parte interior lleve las tablas, creo que es algo practico, barato y util.
+Me parece muy buena idea, es una manera de aprovechar la portada/contraportada y a la vez transportar las fichas (que por lógica será un manual para imprimir pero no para encuadernar, pues las fichas son más operativas si van sueltas).
+Rinahe
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+majere
+Mensajes : 497
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    Mar Oct 14, 2014 5:10 am | |
+|
+Brian, el SSW lo uso solo para que me descargue los datos de cada modelo individual en la hoja base ya traducida.
+Nombre, modelo, inventario de armas, componentes, ademas de la silueta que y los circulitos que imprime el programa
+para cada uno de los mech. Despues aplico las capas para borrar, cambiar y traducir, principalmente los componentes
+no numericos ni graficos, solo texto, pero tambien con capas por lo que el sistema automatiza bastante el trabajo. Despues en el ultimo paso
+modifico el resto de los componentes que no se han podido hacer en los pasos anteriores, pero ya son menos los que quedan
+y por lo tanto suelen ser entre 10 y 20 elementos que escribir y colocar por que el resto ya han sido hechos con las capas.
+de esta forma los primeros pasos de las capas te ahorran trabajo, mucho, pero se tienen que modificar cosas hoja por hoja y
+mech por mech.
+La silueta si estan hechas no dejaria de ser un par de pasos mas, efectivamente mech por mech que consitira en redimensionar
+al tamaño que encaje, combertirla en otra capa y ponerla encima.
+Repito el SSW es solo la base para que coloque los datos, por lo que se podria utilizar un excel tambien,
+si alguien sabe hacerlo y que los deje colocados en unas coordenadas, a mi como eso me lo hacia SSW con una
+buena calidad y las bases de datos ya las tenia, no me he complicado, pero la mayoria del trabajo lo hago con GIMP.
+Y es ahi donde he tratado de automatizar una serie de pasos con las capas, para que al final solo tener que modificar solo unos pocos
+elementos uno por uno y que estos sean los menos posibles.
+A mi el formato de hoja, tipografia, diseño, etc... que hace SSW me encaja y por eso lo uso, pero existen otras opciones que estoy
+dispuesto a provar. Rinahe creo que busca un diseño mas "Old School", pero lavandole la cara para que quede en primer lugar traducido,
+en segundo lugar mas estetico, ordenado y completo de datos que las antiguas fichas de fasa, pero sin perder el espiritu. Me parece un
+planteamiento genial y el proyecto puede quedar muy chulo, sobre todo si varias personas trabajan con ganas de que quede asi. Me da
+igual, yo pienso que ya era hora de que se actualizaran las fichas traducidas de una marnera estandarizada, completa y estetica,
+por que es uno de los problemas que he tenido para introducir gente en el juego, el idioma. Las tablas es el otro elemento.
+En cuanto a la carpeta efectivamente si mentes 50 o 100 hojas tendrias que hacer lomo con lo cual necesitarias mas tamaño, pero
+con la cartulina no quedarian bien protegida esa cantidad y menos sueltas, la idea es que esa cantidad de fichas las tengas en una
+carpeta de las normales, con su fundas. Con todo su peso. Y La carpeta fuera para recoger las 10-20 fichas que fueras a llevar
+a una partida, use mas habitualmente, quieras imprimir en ese momento y para en el mismo elemento tener las tablas de consulta
+por la parte interior. Las tablas son elemento de uso comun y continuo que merece la pena imprimir en cartulina y que a la vez impresos
+en ese formato sirven de carpeta.
+Ya, que al final todos nos llevamos y mostrar, que si la caja basica, las carpetas con todas las fichas, todos los planos y libros...
+realmente para jugar a battletech solo son necesarios un plano, las tablas, un par de fichas, un par de dados, lapiz(ikea), goma un par de figuras
+y ganas. Todo cabria en un bolsillo y en una portada que haria de portafolios. Vamos, menos de 300g.
+Disculpar la parrafada, me aburria y divagaba.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Brian Cameron
+Mensajes : 2840
+Localización : Comunidad Valenciana
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    Dom Oct 19, 2014 1:15 am | |
+|
+Bueno, parece que la cosa está clara. Ya tengo descargado el SSW, Inkscape (programa libre de dibujo vectorial) y Scribus (programa libre de maquetación de documentos) para ir probando a ver cómo funcionan.
+Por cierto Majere, ahora que he descargado el SSW y le he pegado un vistazo, quizas si que se pueda utilizar para hacer las fichas, será cuestión de probarlo.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+majere
+Mensajes : 497
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    Dom Oct 19, 2014 3:10 am | |
+|
+No, el SSW lo he dicho yo como una opcion por que es como yo estoy haciendo las mias,
+pero el proyecto es de Rinahe, por lo que el que nos tiene que concretar que y como lo
+hacemos es el. Yo solo aporto ideas, opciones, experiencias, etc...y me ofrezco a colaborar.
+Pero si le has hechado un vistazo al SSW habras visto que se puede modificar la plantilla base
+con el diseño que se desee, respetando la tipografia (tamaño y tipo) como la localizacion donde
+se coloque, el aporta el resto de los datos, de tal forma que hay que realizar menos trabajo
+a posteriori.
+Usas el mismo lote de herramientas. Inkscape, Scribus, Gimp y Ubuntu. La combinacion perfecta,
+ademas los tres primeros los tengo en un pen autoejecutable para windows con lo que este donde
+este no tengo que cambiar el modo de trabajo.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Brian Cameron
+Mensajes : 2840
+Localización : Comunidad Valenciana
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    Dom Oct 19, 2014 4:57 pm | |
+|
+Gracias por la aclaración Majere. En realidad el SSW me lo descargué para pegarle un vistazo y ver de qué manera se podría utilizar. Supongo que algo se podrá hacer. Ya veremos qué tal.
+PD: Utilizamos los mismo programas... jejeje!! El Ubuntu no, porque sino mi mujer me cuelga, pero en el trabajo lo tenemos a la orden del día.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Rinahe
+Mensajes : 5481
+Localización : Madrid, España, Terra
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    Dom Oct 19, 2014 5:24 pm | |
+|
+Dadme un par de días, y os mando el mail que os comenté.
+Rinahe
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+majere
+Mensajes : 497
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    Dom Oct 19, 2014 10:20 pm | |
+|
+Si en mi casa no esta muy justificado, nada mas encenderse un windows se encienden todas las alarmas,
+de colgarse se encarga el solito.
+A mi mujer le dije que o linux o nada, que desguebe cuando me llega un dia
+y me dice eso de-- no te preocupes cariño que ya no te voy a tocar el ordenador por que con el linux ese no me
+aclaro asi que para lo que lo uso me he comprado un telefono y asi no me lio con el linux ese. -- S.O. Andorid.
+Ahora casi que hasta lo prefiere.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Brian Cameron
+Mensajes : 2840
+Localización : Comunidad Valenciana
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    Lun Oct 20, 2014 12:08 am | |
+|
+Ok Rinahe, ya nos comentas.
+Majere, yo estoy a un paso de pasame a Mac. Como también es Unix, se acabaron los problemas.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Rinahe
+Mensajes : 5481
+Localización : Madrid, España, Terra
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    Jue Oct 23, 2014 3:08 pm | |
+|
+Chicos, estoy metido en otro proyecto para este fin de semana y no encuentro tiempo para revisar como es debido el tema de las fichas.
+Lo vemos la semana que viene, ¿Ok?
+Gracias!
+Rinahe
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Contenido patrocinado
+|
+Tema: Re: Posible proyecto de Manual de Fichas con siluetas personalizadas    | |
+|
+|
+|
+|
+|
+|
+|
+Posible proyecto de Manual de Fichas con siluetas personalizadas
+|   |
+|
+Página 1 de 2 . |
+Ir a la página |
+|
+', event.pageX, event.pageY);">Ir a la página : 1 , 2    |
+|
+Temas similares
+| |
+|
+Temas similares
+| |
+|
+»  Proyecto recopilacion de fichas
+»  Propuesta de un nuevo Manual de Fichas en castellano
+»  Proyecto fan de manual técnico
+»  Proyecto de Manual de Unidad Mercenaria
+»  Calcas personalizadas
+|
+|
+Permisos de este foro: | No puedes responder a temas en este foro.
+|
+::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+|
+::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+|
+| Cambiar a:  Seleccionar un foro | |--Enlace GHP |   |--Alistamiento |   |--BattleTech en general |   |--Wolfnet |    |--ComStar News Bureau -CNB- |   |--Noticias y Novedades |    |--Solaris VII, el Mundo del Juego |   |--Valhalla |   |--El Coliseo |   |   |--ARENA: Duelo a muerte en La Trituradora |   |   |--ARENA: Mi gozo en un ocho |   |    |   |--La Arena de Xolara |   |--Battle-ROM |   |--Academia de MechWarriors de Sun Zhang |   |--Ciudad Solaris-Zona Internacional |       |--UN COLOR, UN DESTINO |       |--LOS MERODEADORES DE MONTGOMERY |       |--BARCELONA BLUES |       |--LOS CABALLEROS DE CAMACHO |    |--Galatea, la Estrella del Mercenario |   |--Biblioteca del ICNA |   |--Parada Militar, Ciudad Imperial, Luthien |   |--Defiance Industries, Hesperus II |   |--Hellespont 'Mechs Works, Planos de Construcción |   |--Parlamento de la Liga, Atreus |   |--Mercado Negro de Partheria, Murchison |   |--Equipo del Doctor B. Banzai |   |--Skobel MechWorks |    |--Núcleo de Memoria de Helm |   |--El Espíritu de la Perditecnia, Foro de Proyectos |    |--Primer Circuito     |--Hilton Head, Planeta Tierra         |--Normas Generales del foro Punto Nadir         |--Solicitudes al Foro Punto Nadir   |
+|
+|
+|
+|
+Crear foro  |  © phpBB  |  Foro gratis de asistencia  |  Denunciar un abuso  |  Cookies  |  ForoActivo.com
+|

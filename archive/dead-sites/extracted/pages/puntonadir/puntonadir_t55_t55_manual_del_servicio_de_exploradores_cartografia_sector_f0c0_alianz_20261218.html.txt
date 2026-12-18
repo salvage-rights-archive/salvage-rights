@@ -1,0 +1,559 @@
+SOURCE: https://puntonadir.foroactivo.com/t55-manual-del-servicio-de-exploradores-cartografia-sector-f0c0-alianza-de-los-mundos-exteriores
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/puntonadir/puntonadir_t55_t55_manual_del_servicio_de_exploradores_cartografia_sector_f0c0_alianz_20261218.html
+TITLE: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores
+
+|
+¿Quieres reaccionar a este mensaje? Regístrate en el foro con unos pocos clics o inicia sesión para continuar. |
+El punto de encuentro de los aficionados a Battletech
+|
+Índice   Últimas imágenes   Buscar
+Buscar |
+|
+Resultados por: Mensajes Temas |
+Búsqueda avanzada |
+Registrarse   Conectarse   |
+|
+|  ::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores
+|   |
+|
++11
+Tauro
+Efesto
+Spider
+ERTYWERT
+Omar-san
+Enforcer
+Wintermute
+MarcosJ
+Hjfran
+Rinahe
+Uriel
+15 participantes
+|
+Ir a la página |
+|
+', event.pageX, event.pageY);">Ir a la página : 1 , 2 , 3 , 4 , 5    |
+Autor | Mensaje |
+Uriel
+Mensajes : 5539
+Localización : Alpheratz
+|
+Tema: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Jue Jun 09, 2011 2:04 pm | |
+|
+Ando liado con un proyectillo personal que consiste en cartografiar con detalle la zona fronteriza de la Alianza de los Mundos Exteriores. Es una manía mía hacer un manual que permita poder jugar partidillas de exploración en la periferia.
+Pienso que tambíen puede resultar muy útil para todos los aficionados que no sepan donde ubicar sus escenarios.
+He estado buscando información sobre los planetas principales de la demarcación con la que ando trabajando (que sería como media Alianza y comprende unos 400 soles, la mayor parte deshabitados).
+Ciñéndome a los planetas oficiales del juego (que los considero como los sistemas principales) he localizado datos de estos planetas:
+Quantraine
+Alpheratz
+Risin
+Cerberus
+Pero no se nada de estos otros:
+Dneiper
+Kazanka
+Milligan's World
+Prinis Prime
+Coraines
+Rushaven
+Morthac
+Calish II
+Calish III
+Quiberas
+Quatre Belle
+Jordan Wais
+Rudolpho
+¿Alguno podría decirme donde encontrar información sobre ellos? (Más allá de sus posiciones y afiliación según los años)
+Última edición por Uriel el Jue Jun 30, 2011 10:44 am, editado 1 vez |
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Rinahe
+Mensajes : 5481
+Localización : Madrid, España, Terra
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Sáb Jun 11, 2011 10:08 pm | |
+|
+Pensé que ya te habría contestado alguien con el enlace de Sarna.net, por eso no lo había mencionado antes... (será lo que has consultado tú)
+http://www.sarna.net/wiki/Kazanka
+Como bien dices, en la mayoría de los planetas no dan demasiada información, apenas las coordenadas, los planetas a los que se puede llegar de un sólo dos saltos (60 años luz), y el historial de estados sucesores que controlan el planeta a lo largo de los años.
+Otra fuente serían los siguientes suplementos:
+El Periphery
+http://www.sarna.net/wiki/The_Periphery_%28sourcebook%29
+El Periphery, 2nd Edition
+http://www.sarna.net/wiki/The_Periphery,_2nd_Edition_%28sourcebook%29
+Y el Field Manual: Periphery
+http://www.sarna.net/wiki/Field_Manual:_Periphery
+Pueden darte algo de información de ayuda para semejante proyecto.
+Ánimo!!!
+Rinahe
+P.D. La Alianza de Mundos Exteriores es uno de mis estados periféricos favoritos, pues mezcla a Davion con Kurita y tienen otros rasgos interesantes... y son los creadores del Merlin !!!!
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Contenido patrocinado
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    | |
+|
+|
+|
+|
+|
+|
+Uriel
+Mensajes : 5539
+Localización : Alpheratz
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Sáb Jun 11, 2011 11:42 pm | |
+|
+Gracias Rinhae, ya había consultado Sarna.net antes de preguntarlo, pero se agradece. Lo que busco es algo de texto que explique su historia y/o características físicas y demográficas. Echare un ojo a esos manuales, que creo tener alguno escondido en lo mas recóndito del disco duro. Si no, mejor para mí, menos trabajo de adaptación y traducción, y mas libertad a la hora de hacer las estadísticas planetarias como mas me gusten.
+No sabía que la Alianza fabricó en Merlin, ahora me gusta aún mas ese mech. Si conocía que tenían fábricas de Locust y que contaban con una mas que respetable fuerza aérea, pero nada del fabuloso Merlin (creía que no tenían la infraestructura necesaria para la construcción de mech de ese tonelaje).
+Ahora mismo ando haciendo planos de cubiertas de "pequeñas" naves de carga y exploración (digo pequeñas por que al meterlas el núcleo K-F que pesa el 95% de la nave salen bichos enormes para una nave de exploración donde a duras penas entran ocho personas). Si, se que las reglas oficiales ponen un límite al tamaño mínimo de los núcleos K-F, pero he decidido inventarme otros mas pequeños que hagan saltos de unos 7 años-luz (en lugar de los 30 estándar), para naves comerciales y de exploración pequeñas y asequibles para los que mantienen las líneas comerciales dentro de la EI, para los servicios de patrulla y exploración, así como para las pequeñas unidades mercenarias.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Uriel
+Mensajes : 5539
+Localización : Alpheratz
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Mar Jun 21, 2011 2:30 pm | |
+|
+Para ir abriendo boca os dejo el diseño de una nave de Exploración (con su núcleo K-F incluido) muy común en la Alianza de los Mundos Exteriores.
+Este bichito de 2.500 tn salta 7 años luz y su delicado núcleo K-F necesita el doble de tiempo en cargarse que uno convencional.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Rinahe
+Mensajes : 5481
+Localización : Madrid, España, Terra
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Mar Jun 21, 2011 4:50 pm | |
+|
+Impresionante!
+De dónde has sacado los planos de cubiertas? Te los has inventado tú?
+Rinahe
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Uriel
+Mensajes : 5539
+Localización : Alpheratz
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Mar Jun 21, 2011 5:32 pm | |
+|
+Rinahe escribió:
+De dónde has sacado los planos de cubiertas? Te los has inventado tú?
+Si, son de cosecha propia.
+Hechos con mucha paciencia y el powerpoint.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Hjfran
+Mensajes : 985
+Localización : Madrid
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Mar Jun 21, 2011 7:53 pm | |
+|
+Se nos llena el foro de artistas, un trabajo estupendo Uriel.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+MarcosJ
+Mensajes : 1032
+Localización : Oviedo/Madrid
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Mar Jun 21, 2011 10:02 pm | |
+|
+En primer lugar, Uriel, eres un crack, expléndido trabajo. La lástima es que no entiendo nada de naves de salto ni de reactores Kearny-Fuchida, así que se agradecería un pequeño tutorial sobre el tema.
+En segundo lugar,.¿servi d io? Jeje.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Wintermute
+Mensajes : 3530
+Localización : New Aragon
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Mar Jun 21, 2011 10:37 pm | |
+|
+marcosj escribió:
+En primer lugar, Uriel, eres un crack, expléndido trabajo.
++1
+Moooooola!. Que pasada de planos!.
+Entran ganas locas de montar una trifulca de Mechwarrior por esos pasillos (claro que me imagino que sin armas de fuego...).
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Uriel
+Mensajes : 5539
+Localización : Alpheratz
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Mar Jun 21, 2011 10:42 pm | |
+|
+¡Gracias a todos!
+Wintermute escribió:
+Entran ganas locas de montar una trifulca de Mechwarrior por esos pasillos (claro que me imagino que sin armas de fuego...).
+Pues si... tendré que pensar en la versión de nave con hexágonos para las partidas de Mechwarrior (está hecha con una trama cuadrada que es mucho mas cómoda para ajustar las proporciones, aunque la he quidado para que el mapa sea mas claro).
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Wintermute
+Mensajes : 3530
+Localización : New Aragon
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Mar Jun 21, 2011 10:56 pm | |
+|
+Uriel escribió:
+(está hecha con una trama cuadrada que es mucho mas cómoda para ajustar las proporciones, aunque la he quidado para que el mapa sea mas claro).
+Jxdxr!. Eres la leche!. ¡Si lo tenias ya pensado y todo!. Nada!, nada!. Deja las casillas cuadradas que son más comodas y mas faciles de adaptar al movimiento luego.
+Como mola!. Cuando finlamente lo cuelgues pienso hacer una mini-batalla en el club por el "control de la nave de exploracion"!.
+Je,je!. No puedo ni imaginarme que mas cosas nos tienes reservadas en tu Manual!!
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Uriel
+Mensajes : 5539
+Localización : Alpheratz
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Mar Jun 21, 2011 11:25 pm | |
+|
+Wintermute escribió:
+Jxdxr!. Eres la leche!. ¡Si lo tenias ya pensado y todo!. Nada!, nada!. Deja las casillas cuadradas que son más comodas y mas faciles de adaptar al movimiento luego.
+Es lo que tenía pensado en un principio, es lo mas sencillo (y lo único que permite cuadrar pasilos y casillas, que los hexágonos son muy bonitos pero para hacer mapas de estructuras son tambíen un asco).
+Wintermute escribió:
+Como mola!. Cuando finlamente lo cuelgues pienso hacer una mini-batalla en el club por el "control de la nave de exploracion"!.
+Me has leído el pensamiento.
+Menudas batallotas por el control de la nave de salto.
+Wintermute escribió:
+Je,je!. No puedo ni imaginarme que mas cosas nos tienes reservadas en tu Manual!!
+Pues es un batiburrillo de ayudas para centrarse una campaña de exloración (ya sea con el Battletech en mente o el Mechwarrior, a gusto del lector). Ya veremos que tal me queda el experimento.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Enforcer
+Mensajes : 683
+Localización : Sevilla
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Miér Jun 22, 2011 10:38 am | |
+|
+Uriel, esta genial.
+Me recuerdan los planos de naves del Traveller (que me encantaban).
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Rinahe
+Mensajes : 5481
+Localización : Madrid, España, Terra
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Miér Jun 22, 2011 11:14 am | |
+|
+Enforcer escribió:
+Uriel, esta genial.
+Me recuerdan los planos de naves del Traveller (que me encantaban).
+Sip, yo tb pensaba que eran de ese juego, con las válvulas iris y las casillas cuadradas...
+Rinahe
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Uriel
+Mensajes : 5539
+Localización : Alpheratz
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Dom Jun 26, 2011 2:28 pm | |
+|
+Me habéis pillado.
+Soy un enamorado del Traveller y este manual bebe mucho de él. De hecho el mapa de las estrellas y, sobre todo, sus estadísticas son una mezcla entre la creación de mundos del Traveller y el manual de Battletech Exlporer Corps.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Uriel
+Mensajes : 5539
+Localización : Alpheratz
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Jue Jun 30, 2011 1:33 am | |
+|
+marcosj escribió:
+La lástima es que no entiendo nada de naves de salto ni de reactores Kearny-Fuchida, así que se agradecería un pequeño tutorial sobre el tema.
+Se me había pasado este comentario
+¿Quieres saber algo en concreto?
+¿O simplemente una explicación general de como funcionan las naves y sus reactores K-F?
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+MarcosJ
+Mensajes : 1032
+Localización : Oviedo/Madrid
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Jue Jun 30, 2011 10:15 am | |
+|
+Más bien una explicación general. Y gracias.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Uriel
+Mensajes : 5539
+Localización : Alpheratz
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Jue Jun 30, 2011 10:38 am | |
+|
+Funcionamiento general de una nave de salto:
+Las naves de salto llevan en su interior un aparatejo llamado núcleo K-F que ocupa la friolera del 95% de la masa de la nave. Este núcleo pliega el espacio alrededor de la nave y, literalmente, teletransporta la nave y lo que hay cerca de ella hasta una distancia máxima de 30 años-luz. Requiere una cantidad energía enorme para funcionar y a la vez el núcleo debe cargarse muy lentamente para que no se estropee, por ello las naves de salto llevan grandes velas solares que emplean para cargar el núcleo con la luz de los soles, un proceso lento que suele requerir unas 160-170 horas.
+El salto debe realizarse en posiciones gravitatoriamente estables del sistema (donde la fuerza de la gravedad no interfiera) de lo contrario la nave podría destruirse. Estos puntos son el cenit y el nadir de la estrella (arriba y abajo del sol en paralelo a disco de acreción del sistema). Tambíen se pueden usar los puntos pirata (o puntos de Lagrange si hablamos en términos físicos) que son posiciones alrededor de los planetas donde el empuje gravitatorio de la estrella y el planeta se compensan, aunque son peligrosos y no se suelen utilizar (un buen ejemplo de estas zonas son las órbitas de los asteroides troyanos que acompañan a Júpiter)
+Este es un esquema del Cenit/Nadir de un objeto celeste (tiene mas cosas pero quédate solo con la posición de estos)
+Esta es la posición de los puntos de Langrange para un planeta que orbita a una estrella.
+Cuando llegan al sistema las naves de salto no suelen moverse muy rápido, su aceleración normal es de 0,2 Gs (0,2 veces la gravedad de la Tierra) lo que les da para posicionarse y poco mas. A escala de Aerotech esto sería como ½ punto de impulsión (a todo trapo necesitarían dos turnos para moverse un hexágono). Con esta capacidad de movimiento rara vez dejan el Cenit o Nadir de la estrella.
+Esta es una imagen de una nave de salto con el panel/vela solar desplegado y nos naves de descenso que se han desacoplado.
+Esto es una estupenda comparativa de tamaños de las naves espaciales del universo de Battletech:
+http://members.shaw.ca/letts/ships1.jpg
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Rinahe
+Mensajes : 5481
+Localización : Madrid, España, Terra
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Jue Jun 30, 2011 11:16 am | |
+|
+BRAVO Uriel!!!!!!
+Rinahe
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Enforcer
+Mensajes : 683
+Localización : Sevilla
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Jue Jun 30, 2011 11:29 am | |
+|
+Ha sido genial la explicación.
+Gracias profesor Uriel.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Uriel
+Mensajes : 5539
+Localización : Alpheratz
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Jue Jun 30, 2011 11:33 am | |
+|
+Ha sido todo un placer
+Las navecitas de battletech me gustan bastante.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Omar-san
+Mensajes : 360
+Localización : Espaciopuerto de Moratalaz
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Jue Jun 30, 2011 11:42 am | |
+|
+Directo y conciso. Me ha molao un cacho.
+Excelente el esquema con los puntos de Lagrange.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Hjfran
+Mensajes : 985
+Localización : Madrid
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Jue Jun 30, 2011 12:19 pm | |
+|
+Una explicación cojonuda, lo he entendido hasta yo...
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Uriel
+Mensajes : 5539
+Localización : Alpheratz
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Jue Jun 30, 2011 12:25 pm | |
+|
+Lo que mas me gusta es que en la explicación de los libros no se han inventado nada que no sea real (salvo la posibilidad de tener un núcleo K-F capaz de plegar el espacio, que por ahora es teorícamente imposible) pero salvo esto el trasfondo de las naves y como funcionan es totalmente factible.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Uriel
+Mensajes : 5539
+Localización : Alpheratz
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    Jue Ago 18, 2011 11:48 am | |
+|
+Bueno, después del dolor de cabeza que me dieron esta noche los puntos de salto piratas, no puedo evitar mostraros el esquema (para la órbita de la Tierra, he sacado los datos de 10 órbitas para las 7 clases de estrellas).
+Espero no haber metido la pata y me diréis si el tiempo de viaje cuadra con el tiempo que ponen en los libros (está calculado para una aceleración de 1,0 Gs o 9,8 m/s2).
+Si analizamos los datos vemos que desde el Cenit o Nadir se tardan ocho días y medio, mientras que desde el punto pirata mas próximo solo 7 horas. Una mejora notable a la hora de atacar un sistema.
+Las pegas, el Cenit y Nadir son muy estables y están siempre en el mismo sitio. Los puntos de salto pirata están en contínuo movimiento alrededor de la órbita del planeta (y sufren distorsiones por parte de los planetas cercanos) por lo que son peligrosos.
+Pues nada, esta es otra muestra del Manual del Servicio de Exploración.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Contenido patrocinado
+|
+Tema: Re: Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores    | |
+|
+|
+|
+|
+|
+|
+|
+Manual del Servicio de Exploradores: Cartografía sector F0C0 – Alianza de los Mundos Exteriores
+|   |
+|
+Página 1 de 5 . |
+Ir a la página |
+|
+', event.pageX, event.pageY);">Ir a la página : 1 , 2 , 3 , 4 , 5    |
+|
+Temas similares
+| |
+|
+Temas similares
+| |
+|
+»  ALIANZA DE MUNDOS EN EL EXILIO
+»  El Manual del Servicio de Exploración... ¡Ya ha salido del horno!
+»  Logotipos facciones del Manual del Servicio de Exploración
+»  Record Sheets: Unidades Terrestres del Manual del Servicio de Exploración
+»  La Lanza Grant de los Exploradores de Illicia
+|
+|
+Permisos de este foro: | No puedes responder a temas en este foro.
+|
+::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+|
+::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+|
+| Cambiar a:  Seleccionar un foro | |--Enlace GHP |   |--Alistamiento |   |--BattleTech en general |   |--Wolfnet |    |--ComStar News Bureau -CNB- |   |--Noticias y Novedades |    |--Solaris VII, el Mundo del Juego |   |--Valhalla |   |--El Coliseo |   |   |--ARENA: Duelo a muerte en La Trituradora |   |   |--ARENA: Mi gozo en un ocho |   |    |   |--La Arena de Xolara |   |--Battle-ROM |   |--Academia de MechWarriors de Sun Zhang |   |--Ciudad Solaris-Zona Internacional |       |--UN COLOR, UN DESTINO |       |--LOS MERODEADORES DE MONTGOMERY |       |--BARCELONA BLUES |       |--LOS CABALLEROS DE CAMACHO |    |--Galatea, la Estrella del Mercenario |   |--Biblioteca del ICNA |   |--Parada Militar, Ciudad Imperial, Luthien |   |--Defiance Industries, Hesperus II |   |--Hellespont 'Mechs Works, Planos de Construcción |   |--Parlamento de la Liga, Atreus |   |--Mercado Negro de Partheria, Murchison |   |--Equipo del Doctor B. Banzai |   |--Skobel MechWorks |    |--Núcleo de Memoria de Helm |   |--El Espíritu de la Perditecnia, Foro de Proyectos |    |--Primer Circuito     |--Hilton Head, Planeta Tierra         |--Normas Generales del foro Punto Nadir         |--Solicitudes al Foro Punto Nadir   |
+|
+|
+|
+|
+Crear foro  |  © phpBB  |  Foro gratis de asistencia  |  Denunciar un abuso  |  Cookies  |  foro gratis
+|

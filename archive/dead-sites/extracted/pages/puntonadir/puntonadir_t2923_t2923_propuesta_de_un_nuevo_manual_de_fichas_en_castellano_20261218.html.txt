@@ -1,0 +1,246 @@
+SOURCE: https://puntonadir.foroactivo.com/t2923-propuesta-de-un-nuevo-manual-de-fichas-en-castellano
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/puntonadir/puntonadir_t2923_t2923_propuesta_de_un_nuevo_manual_de_fichas_en_castellano_20261218.html
+TITLE: Propuesta de un nuevo Manual de Fichas en castellano
+
+|
+¿Quieres reaccionar a este mensaje? Regístrate en el foro con unos pocos clics o inicia sesión para continuar. |
+El punto de encuentro de los aficionados a Battletech
+|
+Índice   Últimas imágenes   Buscar
+Buscar |
+|
+Resultados por: Mensajes Temas |
+Búsqueda avanzada |
+Registrarse   Conectarse   |
+|
+|  ::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+Propuesta de un nuevo Manual de Fichas en castellano
+|   |
+|
++2
+Luisildur
+Rinahe
+6 participantes
+|
+Autor | Mensaje |
+Rinahe
+Mensajes : 5481
+Localización : Madrid, España, Terra
+|
+Tema: Propuesta de un nuevo Manual de Fichas en castellano    Miér Mayo 17, 2023 11:16 pm | |
+|
+Saludos, MechWarriors!
+Esta mañana he visto en Facebook una imagen de una ficha "custom" que me ha parecido magnífica:
+Como veis, integra el módulo de equipo y el diagrama de blindaje exterior en torno y encima de una imagen del 'Mech en concreto.
+Hace mucho tiempo que se han estado probando opciones para hacer fichas chulas más personalizadas, en distintos grupos españoles, con grandes resultados (algunos de ellos realmente originales), pero ésta me convence una barbaridad.
+Comentando el tema con los compis del equipo de Moderadores del Foro, ha surgido la posibilidad de lanzar este proyecto como una iniciativa nueva...
+¿Quién se animaría a colaborar?
+Aparte de trabajar con una base de datos para las primeras fichas, se necesita, obviamente, alguien con los conocimientos como para "replicar" el formato que os hemos mostrado, creando una plantilla genérica y un sistema para añadir las imágenes y las casillas de blindaje, mientras que el resto del equipo se encargaría de ir cargando la información de cada modelo, revisarla, y prepararla para la edición y publicación de un PDF gratuito para los Fans de BattleTech en castellano.
+¿Qué os parece?
+¿Sería viable?
+El guante está lanzado. yo no tengo capacidad para hacerlo solo, pero dispongo de una buena base de datos preparada para un proyecto anterior que se quedó a medias...
+Si alguien está interesado, o quiere simplemente dar su opinión al respecto, tenéis el hilo a vuestra disposición.
+Muchas gracias, nos vemos en el campo de batalla...
+|
+A Wintermute le gusta esta publicaciòn
+Me gusta 1
+No me gusta
+|
+|
+|
+|
+|
+Luisildur
+Mensajes : 74
+Localización : Leganés, Mancomunidad de Lira
+|
+Tema: Re: Propuesta de un nuevo Manual de Fichas en castellano    Jue Mayo 18, 2023 12:03 pm | |
+|
+Pues no es tan vistoso, pero ya está hecho.... En los grupos de Telegram, IsWas y Hunab-Ku han traducido todas las fichas existentes, incluidas las de los industrial mech. Creo que ahora andaban con los vehículos.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Contenido patrocinado
+|
+Tema: Re: Propuesta de un nuevo Manual de Fichas en castellano    | |
+|
+|
+|
+|
+|
+|
+OLDWARRIOR
+Mensajes : 26
+|
+Tema: Re: Propuesta de un nuevo Manual de Fichas en castellano    Jue Mayo 18, 2023 5:48 pm | |
+|
+Esas hojas molan mucho. Habéis probado Google lens para traducir? Yo estoy ahora mismo en proceso de traducción del total Warfare (igual lo hay traducido ya y estoy haciendo el monguer...). Traduce el texto, lo adapta al párrafo, y lo puedes guardar en PDF. Tardas menos de un segundo en traducir una página y guardarla en PDF. Para muestra un botón
+Por si no conocíais el tema. Si alguien no lo conoce, puedo abrir un post explicando el tema. Un saludo a todos.
+|
+A Rinahe, Uriel y a Wintermute les gusta esta publicaciòn
+Me gusta 3
+No me gusta
+|
+|
+|
+|
+|
+Rinahe
+Mensajes : 5481
+Localización : Madrid, España, Terra
+|
+Tema: Re: Propuesta de un nuevo Manual de Fichas en castellano    Mar Mayo 23, 2023 10:56 am | |
+|
+Luisildur escribió:
+Pues no es tan vistoso, pero ya está hecho.... En los grupos de Telegram, IsWas y Hunab-Ku han traducido todas las fichas existentes, incluidas las de los industrial mech. Creo que ahora andaban con los vehículos.
+La vistosidad es cosa del gusto de cada uno, por supuesto... A mí me parecen muy atractivas, y por eso lanzo la propuesta.
+Puedes aportar una imagen de una de esas fichas que dices que ya se han traducido? Han traducido solo el texto? Qué tipo de imágenes/siluetas han usado? Las originales, tipo Loose, o la nueva estética "biselada"?
+Así podemos ver todos aquí ese trabajo que comentas.
+Gracias!
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Rinahe
+Mensajes : 5481
+Localización : Madrid, España, Terra
+|
+Tema: Re: Propuesta de un nuevo Manual de Fichas en castellano    Mar Mayo 23, 2023 11:02 am | |
+|
+OLDWARRIOR escribió:
+Esas hojas molan mucho. Habéis probado Google lens para traducir?... (...)
+Pues es una opción, por supuesto, pero en el caso de las fichas creo que es más una labor de maquetación, de que la imagen quede bien integrada y las casillas de blindaje cuadren con las zonas que representan. Sería, por tanto, en mi opinión, algo más artesanal, de la habilidad para trabajar con un programa de diseño gráfico.
+Ya que lo comentas, sí que me suena que el Total Warfare ya está traducido al castellano.
+Y respecto al ejemplo que nos muestras, lo que me llama la atención es que el programa parece ajustar el tamaño de la fuente al texto traducido, imagino que para que cuadre el espacio. Y entonces, a mi parecer, queda raro.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+OuterSpace
+Mensajes : 13
+|
+Tema: Re: Propuesta de un nuevo Manual de Fichas en castellano    Vie Jun 23, 2023 12:32 pm | |
+|
+Buenos días,
+como ha comentado mi amigo Luisildur, posteamos una imagen para el foro (baja resolución y NO usable para imprimir) y colgamos 4 archivos en pdf (imprimibles).
+Todas las fichas son en pdf, NO png. Plantilla pdf con imagen incrustada en capa, así cada uno puede alterarlas a su gusto.
+Dejamos como ejemplo 1 en el formato ideado por Khyron42 que ha colgado en la red (algunas tienen erratas que hay que revisar/corregir), con añadidos varios, modificación de distribución conforme a plantilla prediseñada y completando zonas de distribución de críticos que no figuran en las originales y que si no sube más ampliaremos nosotros según el tiempo/ganas que tengamos y ponemos otras 3 con diferentes imágenes pero con el nuevo estilo de Catalyst (adaptaremos las que tengamos al nuevo estilo, incluyendo los packs por tonelajes ya liberados en su día incluyendo Industralmech, LAMs... y monotemáticos de módulos antiguos). Consideramos todas ellas obsoletas aunque usables.
+https://mega.nz/file/1wxwCQbK#eZKV5QjRF0iu9N_ex-McZ55C8kIbCnVs-jV5E71AkJI
+https://mega.nz/file/M1gnGCKb#f-FtgqcZIZD_7pR_gSLLR-DSjeHpAUhCZUFB6Npg8Y4
+https://mega.nz/file/V5I0ibha#aduc2qOR73cJayLWcxG-FxKtP0Urmofd_fZ4-u6_-80
+https://mega.nz/file/UwAiyJzK#eTnLCRZV33dilreZELyn8LyqP1Ai6c1EAudPRegqu-k
+Tenemos también algunos Forcepacks actuales traducidos y montados (Eridani Light Horse, Hansen's Roughriders, UrbanMechs); en el futuro el resto además de pruebas en fase alfa en color.
+Un saludo!
+|
+A Rinahe, Luisildur y a Zilus les gusta esta publicaciòn
+Me gusta 3
+No me gusta
+|
+|
+|
+|
+|
+Zilus
+Mensajes : 18
+Localización : Malaga
+|
+Tema: Re: Propuesta de un nuevo Manual de Fichas en castellano    Dom Mar 17, 2024 9:36 am | |
+|
+Este proyecto como va?
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Riego
+Mensajes : 60
+Localización : Zamora / Alcobendas
+|
+Tema: Re: Propuesta de un nuevo Manual de Fichas en castellano    Lun Mar 18, 2024 1:05 pm | |
+|
+Luisildur escribió:
+Pues no es tan vistoso, pero ya está hecho.... En los grupos de Telegram, IsWas y Hunab-Ku han traducido todas las fichas existentes, incluidas las de los industrial mech. Creo que ahora andaban con los vehículos.
+¿podrías indicar qué grupos de Telegram? gracias!
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+OuterSpace
+Mensajes : 13
+|
+Tema: Re: Propuesta de un nuevo Manual de Fichas en castellano    Jue Mar 21, 2024 11:49 am | |
+|
+El proyecto de fichas en español sigue adelante, hemos pasado a la versión 0.4 de las fichas de las que tenemos actualizadas 187 que a medida que se completen sustituirán a los packs antiguos creados; que se eliminarán. Cuando lleguemos a 200 empezaremos a incluir las de Khyron incorporamdo la coletilla Brawler, Scout y d+ y los vehículos. Fichas y vehículos que estaban en v.02 y v.03 se actualizarán. Después habrá pruebas para ver la posibilidad de incorporar a las fichas las siluetas personalizadas y recuperaremos, de nuevo, las versiones en color y las traducidas de la Salvage Box-Quick Start Rules. Pero... poco a poco
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Contenido patrocinado
+|
+Tema: Re: Propuesta de un nuevo Manual de Fichas en castellano    | |
+|
+|
+|
+|
+|
+|
+|
+Propuesta de un nuevo Manual de Fichas en castellano
+|   |
+|
+Página 1 de 1 . |
+|
+Temas similares
+| |
+|
+Temas similares
+| |
+|
+»  Battlemech Manual en castellano
+»  Posible proyecto de Manual de Fichas con siluetas personalizadas
+»  Propuesta nuevo concurso Escenografía.
+»  Nuevo Manual Referenica Tecnica 3150
+»  ¿Tablas de Referencia en castellano?
+|
+|
+Permisos de este foro: | No puedes responder a temas en este foro.
+|
+::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+|
+::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+|
+| Cambiar a:  Seleccionar un foro | |--Enlace GHP |   |--Alistamiento |   |--BattleTech en general |   |--Wolfnet |    |--ComStar News Bureau -CNB- |   |--Noticias y Novedades |    |--Solaris VII, el Mundo del Juego |   |--Valhalla |   |--El Coliseo |   |   |--ARENA: Duelo a muerte en La Trituradora |   |   |--ARENA: Mi gozo en un ocho |   |    |   |--La Arena de Xolara |   |--Battle-ROM |   |--Academia de MechWarriors de Sun Zhang |   |--Ciudad Solaris-Zona Internacional |       |--UN COLOR, UN DESTINO |       |--LOS MERODEADORES DE MONTGOMERY |       |--BARCELONA BLUES |       |--LOS CABALLEROS DE CAMACHO |    |--Galatea, la Estrella del Mercenario |   |--Biblioteca del ICNA |   |--Parada Militar, Ciudad Imperial, Luthien |   |--Defiance Industries, Hesperus II |   |--Hellespont 'Mechs Works, Planos de Construcción |   |--Parlamento de la Liga, Atreus |   |--Mercado Negro de Partheria, Murchison |   |--Equipo del Doctor B. Banzai |   |--Skobel MechWorks |    |--Núcleo de Memoria de Helm |   |--El Espíritu de la Perditecnia, Foro de Proyectos |    |--Primer Circuito     |--Hilton Head, Planeta Tierra         |--Normas Generales del foro Punto Nadir         |--Solicitudes al Foro Punto Nadir   |
+|
+|
+|
+|
+Crear un foro gratis  |  © phpBB  |  Foro gratis de asistencia  |  Denunciar un abuso  |  Cookies  |  foro gratis
+|

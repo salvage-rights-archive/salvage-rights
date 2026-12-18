@@ -1,0 +1,290 @@
+SOURCE: https://puntonadir.foroactivo.com/t2940-sistema-de-campana
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/puntonadir/puntonadir_t2940_t2940_sistema_de_campana_20261218.html
+TITLE: Sistema de campaña
+
+|
+¿Quieres reaccionar a este mensaje? Regístrate en el foro con unos pocos clics o inicia sesión para continuar. |
+El punto de encuentro de los aficionados a Battletech
+|
+Índice   Últimas imágenes   Buscar
+Buscar |
+|
+Resultados por: Mensajes Temas |
+Búsqueda avanzada |
+Registrarse   Conectarse   |
+|
+|  ::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+Sistema de campaña
+|   |
+|
++2
+mitsyssa
+Riego
+6 participantes
+|
+Autor | Mensaje |
+Riego
+Mensajes : 60
+Localización : Zamora / Alcobendas
+|
+Tema: Sistema de campaña    Lun Nov 13, 2023 2:18 am | |
+|
+Buenas!
+He acabado hace unos días de maquetar un sistema de campaña para Battletech clásico. Es básicamente una traducción del sistema de campaña y misiones se Death From Above wargaming, basado a su vez en el oficial de Chaos Campaign de Catalyst. He aprovechado para traducir y añadirle unas cuantas reglas de BattleMech Manual o el Tactical Operations: Advanced Rules, modificando alguna de ellas para que encajara al 100% dentro del sistema de campaña (como alguno de los design quirks, por ejemplo). No lo he podido testear aún, aunque al no ser en sí un diseño mío en el 95% al menos, entiendo que testeado en gran parte está.
+¿Puedo compartirlo en el foro por si alguien quiere echarle un vistazo?
+|
+A frenetico y a mitsyssa les gusta esta publicaciòn
+Me gusta 2
+No me gusta
+|
+|
+|
+|
+|
+mitsyssa
+Mensajes : 127
+|
+Tema: Re: Sistema de campaña    Mar Nov 14, 2023 10:21 am | |
+|
+Yo creo que ya tardas
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Contenido patrocinado
+|
+Tema: Re: Sistema de campaña    | |
+|
+|
+|
+|
+|
+|
+Riego
+Mensajes : 60
+Localización : Zamora / Alcobendas
+|
+Tema: Re: Sistema de campaña    Mar Nov 14, 2023 2:42 pm | |
+|
+Venga, pues lo dejo por aquí
+De momento tengo un archivo con las misiones: básicamente traducidas de Death From Above wargaming, pero adaptadas para jugar en 31 x 34 hexágonos, pues el original está diseñado para jugar en 48 x 48 pulgadas.
+https://drive.google.com/file/d/1OeETV3Xl99oPCFEOKzAsQ3-EeKAr8_23/view?usp=sharing
+Luego el archivo con el sistema de campaña comprende:
+-Sistema de campaña en sí: básicamente traducción de el de DFA que está basado en Chaos Campaign pero retoca principalmente el sistema de puntos y lo adapta para jugar con sus misiones.
+-Reglas adicionales: aproveché para traducir reglas de Battletech Manual y Tactical Operations: Advanced Rules, pensando principalmente en mi grupo de juego, que han jugado solo con reglas básicas y querían añadirl ya cosas más interesantes. De paso modifiqué algunas cosillas para adaptarlas al sistema de campaña (habilidades de comendantes, design quirks, etc).
+-Mapas: a esto ni caso, es una tabla con todas las posibles combinaciones de mapas de neopreno que tengo, es algo muy para mi grupo de juego.
+https://drive.google.com/file/d/1pFMBpsuLppRoFI3Jb2BzemqW-WvZzryq/view?usp=sharing
+La idea es ir añadiendo cositas, tengo ya bastante en la recámara, hasta que sea una posible única fuente necesaria (y en castellano) para jugar una campaña de Battletech clásico.
+|
+A Wintermute, frenetico y a mitsyssa les gusta esta publicaciòn
+Me gusta 3
+No me gusta
+|
+|
+|
+|
+|
+Wintermute
+Mensajes : 3530
+Localización : New Aragon
+|
+Tema: Re: Sistema de campaña    Miér Dic 06, 2023 11:50 pm | |
+|
+Maaaadre mia!.
+Que currada te has pegado!.
+¡Y es que no solo lo has traducido si no que además nos lo das hasta maquetado!.
+Tengo que leérmelo con tiempo y detenimiento porque tiene una pinta estupenda (y ha sido ver que cuenta con reglas hasta de recuperación de equipo después de los combates y para terrenos especiales ("Barrizales") y decirme " ¡Yuuummm!. Esto hay que devorarlo con ganas y un café en la mano!" .
+|
+A Riego le gusta esta publicaciòn
+Me gusta 1
+No me gusta
+|
+|
+|
+|
+|
+Riego
+Mensajes : 60
+Localización : Zamora / Alcobendas
+|
+Tema: Re: Sistema de campaña    Sáb Dic 16, 2023 1:48 am | |
+|
+Wintermute escribió:
+Maaaadre mia!.
+Que currada te has pegado!.
+¡Y es que no solo lo has traducido si no que además nos lo das hasta maquetado!.
+Tengo que leérmelo con tiempo y detenimiento porque tiene una pinta estupenda (y ha sido ver que cuenta con reglas hasta de recuperación de equipo después de los combates y para terrenos especiales ("Barrizales") y decirme " ¡Yuuummm!. Esto hay que devorarlo con ganas y un café en la mano!" .
+Tengo ya casi preparada una versión nueva con pequeños añadidos y sobre todo alguna que otra errata corregida.
+Ayer empezamos una campaña ya con ese manual y la misión de Reconocimiento funcionó bastante bien. Un final bastante épico aunque sacrifiqué un Flashman para conseguir mi objetivo xDDD
+La regla de rasguños nos acordamos a media partida y ya no la utilizamos, me temo que es de esas reglas que estorban más de lo que añaden.
+El intermedio entre misiones parece estar guay, anoche me tiré una hora decidiendo si reparaba mi Crab o directamente compraba otro mech, y pensando qué mechs desplegar para la siguiente misión, que la elegimos tras acabar la de ayer.
+|
+A Wintermute, El Polemarca y a mitsyssa les gusta esta publicaciòn
+Me gusta 3
+No me gusta
+|
+|
+|
+|
+|
+Zilus
+Mensajes : 18
+Localización : Malaga
+|
+Tema: Re: Sistema de campaña    Sáb Mar 16, 2024 11:38 pm | |
+|
+Pues yo lo voy a probar con mi hijo y si puedo digo algo al respecto. Muchas gracias por compartir
+|
+A Riego le gusta esta publicaciòn
+Me gusta 1
+No me gusta
+|
+|
+|
+|
+|
+Riego
+Mensajes : 60
+Localización : Zamora / Alcobendas
+|
+Tema: Re: Sistema de campaña    Lun Mar 18, 2024 1:06 pm | |
+|
+Zilus escribió:
+Pues yo lo voy a probar con mi hijo y si puedo digo algo al respecto. Muchas gracias por compartir
+Gracias! No pude continuar la campaña y continuar afinando erratas y demás porque por temas de curro estoy fuera de casa, pero planeo volver a ponerme a fuego con ello en unas semanas en cuanto vuelva.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Uriel
+Mensajes : 5539
+Localización : Alpheratz
+|
+Tema: Re: Sistema de campaña    Miér Dic 18, 2024 10:39 am | |
+|
+Gracias por el sistema de campaña, tiene una pinta estupenda.
+A ver si me lo leo con detenimiento que le veo muchas posibilidades.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Riego
+Mensajes : 60
+Localización : Zamora / Alcobendas
+|
+Tema: Re: Sistema de campaña    Miér Dic 18, 2024 10:43 am | |
+|
+Uriel escribió:
+Gracias por el sistema de campaña, tiene una pinta estupenda.
+A ver si me lo leo con detenimiento que le veo muchas posibilidades.
+Estoy traduciendo al castellano el Chaos Campaign, que es en el que está basado este que había traducido antes, y tendrá la maquetación del pdf original. Espero tenerlo antes de final de año.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Uriel
+Mensajes : 5539
+Localización : Alpheratz
+|
+Tema: Re: Sistema de campaña    Miér Dic 18, 2024 10:44 am | |
+|
+Todo un regalo de Reyes.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Riego
+Mensajes : 60
+Localización : Zamora / Alcobendas
+|
+Tema: Re: Sistema de campaña    Miér Dic 18, 2024 10:52 am | |
+|
+Está quedando decente creo:
+|
+A Uriel y a ComstarWordOfBlake les gusta esta publicaciòn
+Me gusta 2
+No me gusta
+|
+|
+|
+|
+|
+ComstarWordOfBlake
+Mensajes : 375
+|
+Tema: Re: Sistema de campaña    Miér Dic 18, 2024 7:45 pm | |
+|
+Está quedando muy bien. Me encanta.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Contenido patrocinado
+|
+Tema: Re: Sistema de campaña    | |
+|
+|
+|
+|
+|
+|
+|
+Sistema de campaña
+|   |
+|
+Página 1 de 1 . |
+|
+Temas similares
+| |
+|
+Temas similares
+| |
+|
+»  Sistema de Campaña Narrativo para Alpha Strike
+»  Partidas usando el sistema BV
+»  Apartado CREACION DE PJS Y SISTEMA DE JUEGO
+»  [Barcelona Blues] Sistema de combate de mechs
+»  Como hacer llamas sistema de 9 capas
+|
+|
+Permisos de este foro: | No puedes responder a temas en este foro.
+|
+::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+|
+::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+|
+| Cambiar a:  Seleccionar un foro | |--Enlace GHP |   |--Alistamiento |   |--BattleTech en general |   |--Wolfnet |    |--ComStar News Bureau -CNB- |   |--Noticias y Novedades |    |--Solaris VII, el Mundo del Juego |   |--Valhalla |   |--El Coliseo |   |   |--ARENA: Duelo a muerte en La Trituradora |   |   |--ARENA: Mi gozo en un ocho |   |    |   |--La Arena de Xolara |   |--Battle-ROM |   |--Academia de MechWarriors de Sun Zhang |   |--Ciudad Solaris-Zona Internacional |       |--UN COLOR, UN DESTINO |       |--LOS MERODEADORES DE MONTGOMERY |       |--BARCELONA BLUES |       |--LOS CABALLEROS DE CAMACHO |    |--Galatea, la Estrella del Mercenario |   |--Biblioteca del ICNA |   |--Parada Militar, Ciudad Imperial, Luthien |   |--Defiance Industries, Hesperus II |   |--Hellespont 'Mechs Works, Planos de Construcción |   |--Parlamento de la Liga, Atreus |   |--Mercado Negro de Partheria, Murchison |   |--Equipo del Doctor B. Banzai |   |--Skobel MechWorks |    |--Núcleo de Memoria de Helm |   |--El Espíritu de la Perditecnia, Foro de Proyectos |    |--Primer Circuito     |--Hilton Head, Planeta Tierra         |--Normas Generales del foro Punto Nadir         |--Solicitudes al Foro Punto Nadir   |
+|
+|
+|
+|
+Crear foro  |  © phpBB  |  Foro gratis de asistencia  |  Denunciar un abuso  |  Cookies  |  foro gratis
+|

@@ -3,166 +3,62 @@ Source file: pages/clanwolf_net/clanwolf_net_viewpage_14_20261218.html
 Title: Clan Wolf - ClanWolf Netzwerk
 Source URL: https://www.clanwolf.net/viewpage.php?page_id=14
 Source language: German (de)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 25877 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (25877 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://www.clanwolf.net/viewpage.php?page_id=14
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/clanwolf_net/clanwolf_net_viewpage_14_20261218.html
-TITLE: Clan Wolf - ClanWolf Network
-| |
-01 We are the founder's clan!
-02 We live according to Kerensky's vision!
-03 We exist to return to Terra!
-R8 CW attacks Blair Atholl (CJF).
-R8 CJF attacks Romulus (CW).
-R8 Romulus is now owned by CJF
-|
-|
-| |     |
-|
-|
-|
-|
-|
-|
-0 1 2 3 4 5 6 7 8 (*W6)
-0 1 2 3 (*W10)
-|
-|
-Meldric
-10/22/2026 8:53:19 AM
-2d6(7)+0d10(0)=7
-Litter list
-|
-|
-PhoenixCon
-Recruitment
-Requirements
-Application
-Signatures
-----------------------
-Rituals
-Ritual process
-----------------------
-Memory
-Blood law
-Doctrine
-Touman
-Master Codex
-Codex
-----------------------
-Avatar
-Documents
-History of IS
-The clans
-----------------------
-Clan Wolf
-Clan language
-Clan military
-Ranks
-Plan training
-----------------------
-Training / times
-Combat language
-Training modules
-Tactical maps
-Operation planning
-Online Mechlab
-Forum area
-Do not show forum in menu
-Do not show forum in menu
-Do not show dice results in menu
-|
-|
-|
-|
-Frame on / off (stats)
-Open window
-|
-|
-●   Ulric
-|
-|
-|
-C3
-S1/R8 [~-752h]
--CW | 7.5.53 | > 2d      |
-- CJF | 7.5.53 | > 2d      |
-R8 |   |   CW | >> | Blair Atholl [CJF]     |
-R8 |   |    Romulus    >>   CJF     |
-|
-|
-Status:
-OFFLINE
-7.5.53
-|
-|
-Clan Wolf |
-Inner sphere
-|
-Clans
-|
-Clan Wolf
-|
-language
-|
-military
-|
-Ranks
-|
-|
-Summary (Canon, as of beginning of 3062) |
-Khan: |
-Vladimir Ward |
-saKhan: |
-Marialle Radick |
-Teacher: |
-Katya Kerensky |
-Chief Scientist: |
-Rudi (Sinclair) |
-Head of the merchant caste: |
-Michael |
-Head of technician caste: |
-Nymar |
-Head of worker caste: |
-Bork |
-Exclusive blood names
-General |
-Mechwarrior |
-Elementals |
-Air/space pilots |
-Kerensky |
-Ward |
-Tutuola |
-Rhyde |
-Fetladral |
-Vickers |
-Sradac |
-Mehta |
-Conner's |
-transmitter |
-Shaw |
-Leroux |
-Radick |
-Chin |
-|
-|
-Carns |
-|
-|
-|
-story
-The Wolves have a long and glorious history - and nothing else that makes them unique among the clans. They are preservers and crusaders. They are the oldest clan, and the youngest. After the War of Refusal they were broken, and so they exist as two clans: The Crusaders under Khan Vladimir Ward and saKhan Marialle Radick, and the Keepers under Khan Phelan Kell and saKhan Marco Hall. The two-faced nature of wolves makes the following biography somewhat heavier than the previous ones. The two Wolf Clans share a common history, but are completely different.
+Source: https://www.clanwolf.net/viewpage.php?page_id=14 LIVE FETCH: 20261218090000 UTC FILE: pages/clan wolf_net_viewpage_14_20261218.html TITLE: Clan Wolf - ClanWolf Network 01 We are the Clan of the Founder! We live after the Train Vision! 03 We exist to return to Terra! R8 CW takes Blair Atholl (CJF) to R8 CJF takes Romulus (CW) to the R8 -------- The Clan now belongs to CJF -- ↓↓↓ ↓ ✓ ↓ Kodu ↓ 04 ↓ 0 2 ↓ / 0 ↓ 1 ↓ 2 ✓ 3 ↓ R10.
 
-Founded by Nicolas Kerensky's brother-in-law, Jerome Winson, the Wolves were the first of the twenty clans and always seemed like they were destined for something great. After her performance in Operation Klondike, it's no surprise that Nicolas Kerensky joined the Wolves. The Wolves were Nicolas Kerensky's right-hand men, they destroyed Clan Wolverine at the behest of the Grand Conclave and they avenged the death of Nicolas Kerensky through warriors of Clan Widowmaker. Although the Wolves were weak after the battles against Clan Widowmaker, they were able to restore their strength with the help of Clan Widowmaker's loot and the election of Jerome Winson as ilKhan. As staunch preservers, the Wolves blocked most of the Jade Falcons' attempts to invade the Inner Sphere. They delayed the most serious attempt by the so-called “Dragon Compromise”. out. Khan Kerlin knew that the Clans lacked solid intelligence on the Inner Sphere, so he suggested sending a reconnaissance force to gather information. This force, composed of freeborn wolf warriors, would serve as mercenaries for all Inner Sphere forces, sending data to the Clan homeworlds. This idea gave rise to Wolf's Dragoons, one of the most famous mercenary units in the Inner Sphere. Knowing that the Crusaders could not be held back forever, Khan Ward ordered the Dragoons to remain in the Inner Sphere and prepare the successor states to withstand the Clans' attack machinery. The Wolves were chosen as punishment for the invading force for voting against the Grand Council, and they chose to beat the Crusaders at their own game. They tried to conquer the largest territory without exerting too much influence on the population of those areas. This caused the other clans to accelerate their attack plans; often with dire consequences. The Wolves were the undisputed leaders of the invasion, and after the death of ilKhan Showers, the appointment of their Khan as ilKhan was seen as appropriate. In fact, it was an attempt to slowly draw the Wolves over to the Crusaders' side, which failed extremely. ilKhan Ulric Kerensky agreed to the Battle of Terra on Tukayyid, and this led to the treaty that halted the invasion. The other clans protested against the fifteen-year, enforced peace, but eventually signed the treaty. In 3057, the Falcons attempted to remove Ulric from office and continue the invasion. This attempt plunged the Falcons and the Wolves into war. After the Council accused Ulric of treason and voted him out of office, Clan Wolf stood by him in the refusal test against the decision. They knew their chance of victory was slim, and so Ulric, Natasha Kerensky, and Phelan Kell took precautions to ensure that the Wolves would not be the only Clan to fall. War raged in the Falcon occupation zone as the Wolves' forces repulsed the Falcons. To ensure the Clan's survival, Ulric Kerensky ordered Phelan Kell to take a contingent of warriors, as well as people from all other castes, and flee to the Inner Sphere while he and Natasha Kerensky attempted to defeat the Falcons. They almost reached their destination, but were both ultimately killed by the Falcons.
+- CW, 7.5.53, CW. - 2d, CJF, 7.53, and CW: Blair Atholl, R8 and Romulus, CWF, CF: OFFLINE, 7.5,53, Clans of Wolf, Inner Space, Clans, Clants of Wolf and Language, Military, Ranking, Summary (Canon, early 3062) Khan, Vladimir Ward, Sahan, Marialle Radick, Teacher, Katya Shaw, Chief Scientist, Tutu, Rudi, LeRudi, Chief Air Technician, Michael, Chief of the Air Staff, Chief Medical Technicians, Chief Chief of Staff and Chief of staff, Mr. Bork, Chief Executive Officer, Chief Operating Officer, Mr and Mrs. Conway, Chief Engineer, Chief Technology Officer, Dr. Richard Nixon, Chief Financial Officer, and Chief Operator of the Joint Chiefs of Staffs, Chief Intelligence Officer, President of the United States, and Chairman of the Board of the Council of the Armed Forces, Chief Justice of the Republic of China, Chief Judge, Chief
 
-The deaths of the two marked the end of the War of Refusal, and after it ended, the Falcon Khans took steps to absorb the wolves remaining in the zone of occupation and to expel the wolves that had found refuge in the Inner Sphere. The absorbed wolves eventually regained their freedom, first as Jade Wolves, and later as the "new" ones. Clan Wolf. According to the clan laws, this group, dominated by crusaders, was considered a completely new clan and was therefore free from guilt ? and the story? their ancestors. Meanwhile, Phelan Kell continues to lead the exiled Keeper Wolves.
-Since that time, the two halves of what was once Clan Wolf have lived separate lives. The Crusader Wolves tried to regain their old strength by attacking the Smoke Jaguars and carrying out the so-called "Harvest Tests" in the clan territory. held to rebuild their Touman. In the Inner Sphere, the Keeper Wolves work closely with the forces of the Arc-Royal Defense Ring (ARDC) to strengthen the Lyran Alliance's defenses against the Jade Falcons.
-Over the past three years, while the Keeper Wolves strengthened the ARDC against the Falcons, Khan Vladimir Ward formed a short-term alliance with Falcon Khan Marte Pryde to ensure the survival of both clans. After the Wardens allied with the SBDFs to drive the Smoke Jaguars from the Inner Sphere, the Crusaders fought alongside the Smoke Jaguars in the Great Refusal, reaching a draw against the St. Ives Lancers. The Keeper Wolves' final battle was a test of possession against the Spirit Bears and took place recently. In this battle they were able to capture a considerable amount of manufacturing equipment, but lost several valuable warriors, including Star Captain Ragnar, Prince of Rasalhague and one of Phelan Kell's most important advisors.
-Company
+The wolves have a long and glorious history - and again not what makes them unique among the clans. They are guardians and crusaders. They're the oldest clan, and the youngest. After the war of the refusal they were crushed, and so they exist as two clans: the crusader under Khan Vladimir Ward and saKhan Marialle Radick, and guardians under Khan Phelan Kell and saHhan Marco Hall. The two-sided nature of the wolves makes the following biography a little more difficult than the previous ones. The Two Wolf Clans share a common story, but are totally different.
 
-The Wolves' Schism had a profound impact on their society, but both factions have similarities. Unless otherwise noted, the following facts apply to both factions. Although the warrior caste is naturally dominant, wolf society is more open and egalitarian than that of most clans. Personal freedoms form an important part of the life of a member of the Wolf Clan, both warriors and civilians. For example, every individual has their own political opinion and attitude to religion, and can express themselves in any way they want (artistically or whatever). The 'conformist culture' that many outsiders see as typical of the Clans is weakest among the Wolves; However, all members are of course expected to follow the orders of their superiors and work for the good of the clan. Vladimir Ward has taken an authoritarian position to form the Crusader Wolves, and the massive recruitment of freeborns to expand the Touman is putting a strain on relations between the castes. The Keeper Wolves, on the other hand, adhere to the ancient principles of their clan, treating the civilians who accompanied them to the Inner Sphere as the valuable members of society that they truly are. The support of the ARDK is a great help, as it greatly reduces the pressure regarding the reconstruction of the military. The small size of the Keeper Wolves has also made it possible to build very close relationships between the castes in order to preserve their identity, among other things. However, they still have problems with the citizens of the ARDK, as many still mistrust them as 'Clanners' and 'traitors'. The clash of civilizations has led to some unpleasant incidents that both sides are trying to undo.
+The wolves, founded by Nicolas Kerensky's brother-in-law, Jerome Winson, were the first of twenty clans and always seemed destined for something big. After their performance in Operation Klondike, it is little wonder that Nicolas Kerenskky joined the wolves. The wolfs were Nicolas Kerenskiy's right hand, they destroyed Clan Vielfrace at the behest of the Great Conclave and they avenged the death of Nicolas Kerenskays by warriors of the Widowers' Clan. Although the wolfs had been defeated in the battles against the Witchmen's Clan, they were able to regain their strength with the help of the prey of the Witches' C clan and Jerome Winskin's defeated clans to the ilKers.
 
-The Wolves have always been great politicians and both factions are well versed in the war of words. Vladimir Ward displayed a ruthlessness that allowed him to rebuild his clan while thwarting the ambitions of the Jade Falcons and Glacier Devils. Although this harsh line of politics has won him few friends and cost the Wolves some allies, his strict crusader view allows him to remain in the midst of clan politics despite being the head of the youngest clan. The Wolves have always believed that it is beneficial to allow serfs to prove their worth and thereby earn adoption into the clan. This practice formed the core of the Harvest Trials, which allowed the wolves to take warriors and other military goods from other clans. The Keeper Wolves' position in this regard is somewhat delicate. With only a few exceptions, they are treated as bandits by the other clans, whose members naturally refuse to cooperate with them if they are captured. On the other hand, captured Crusader wolves can expect honorable treatment, while Keeper wolves captured by other clans usually die the death of a bandit. The original traditions of Clan Wolf are what make these two factions so different. Khan Ward has made an effort to destroy as many of the Keeper traditions as possible in order to ensure future Crusader dominance within his clan, while the Keeper Wolves hold firmly to their traditions. These rituals and traditions define the Keepers Wolves. Because they respect the beliefs of others (although most Keeper Wolves view the Crusader Wolves as misguided), they also demand that others respect their beliefs. Both factions strongly support Geshkos and mix bloodlines etc
+This force, made up of free-born warriors of the wolves, was to serve as mercenaries for all the forces of the inner sphere and send the data to the clan's home worlds. From this idea Wolf's Dragoner, one of the most famous intelligence units of the interior sphere, emerged. Knowing that the crusaders could not be held forever, Khan Ward ordered the dragons to remain in the inner space and prepare the successor states to resist the clan attack machine. The wolves were chosen as a weapon for the invasion forces because they had been chosen by the Grand Council and they were chosen to play their own games at their own expense.
+
+In fact, it was an attempt to slowly pull the wolves to the side of the Crusaders, but it was extremely unsuccessful. Ilkhan Ulric Kerensky agreed to the battle of Terra on Tukayyid, and this led to the treaty that brought the invasion to a standstill. The other clans protested against the fifteen-year-long, forced peace, signed the treaties but eventually did. In 3057 the Falcons tried to remove Ulric from office and continue the invention. This attempt plunged the Falcons and the Wolves into war. After the Council accused Ulric of treason and elected him from office, Clanlantic Wolf returned to the Council to fight against the Falklands War, but the decision was made to ensure that the Fallout would not fall on the Ulricans and that the Clancy Falcons would not return to the war, and that, therefore, the Falcones were not able to fight back against the Wickerlan.
+
+To ensure the survival of the clan, Ulric Kerensky ordered Phelan Kell to take a contingent of warriors and people from all other castes and flee to the Inner Sphere while he and Natasha Kerenssky tried to defeat the Falcons. They were close to their goal, but were both killed by the Falks. The death of the two marked the end of the War of Denial, and after that the Khanate of the Falk initiated steps to absorb the wolves remaining in the occupied zone and to defeated the wolfs that had found their way into the Inland Sphere. The free peoples finally regained their independence, first as the Falcons, and later as the Wolves, which was considered to be the newly exiled and independent group of the Clan, while the Celan family continued to dominate the area.
+
+Since that time, the two halves of what was once the Clan Wolf have been living separate lives. The Crusader Wolves have tried to regain their old strength by raiding the Nebulae and held what are known as "recovery tests" in the Clang area to rebuild their Touman.
+
+During the last three years, as the Wraith were strengthening the ARDC against the Falcons, Khan Vladimir Ward entered into a short-term alliance with the Falk Khanin Marte Pryde to ensure the survival of both clans. After the WTF allied with the SBVS to drive the Wolves out of the Inner Sphere, the Crusaders fought the Great Rejection on the side of the Wolverines, and reached a draw against the St. Ives Lancers. The last battle of the Wrath of the Warriors was a possession test against the Ghostbusters and was shortly thereafter.
+
+The wolf schism had a profound influence on their society, but both factions have similarities. Unless otherwise noted, the following facts apply to both faction. Although the warrior caste naturally dominates, the wolf society is more open and egalitarian than most clans. Personal freedoms form an important part of the life of a member of the Wolf clan, both among warriors and civilians. For example, each individual has his own political opinion and attitude towards religion, and can express himself at any time (artistically or otherwise). The 'conformist culture', which is considered by many outsiders to be typical of the clans, is characterized by the widespread belief among the wolves; however, the members of the Warden family have always expected to work in a massive manner to create a free standing among the members, and the legal consequences of the warring families will be the result of the re-establishment of the family's relations with the Wards.
+
+The conservative wolves, on the other hand, adhere to the old principles of their clan by treating the civilians they have accompanied into the inner realm as the valuable members of society who they really are. ARDK support is a great help in this regard as it greatly reduces the pressure on military reconstruction. The small size of the conservative werewolf has also allowed them to build very close relationships between the castes to preserve their identity, among other things. However, they still have problems with the citizens of the ARDK, as many still distrust them as 'clanners' and 'traitors'.
+
+The Wolves have always been great politicians and both factions have been very good at fighting the war of words. Vladimir Ward has shown a recklessness that allowed him to rebuild his clan while at the same time missing out on the ambitions of the Jade Falcons and the Glacier Devil. Although this tough policy line has brought him few friends and cost the Wolves some allies, his strict Crusader view allows him to remain in the middle of the clan politics even though he is the head of the youngest clan. The Wolfs have always believed that it is permissible for the devoted to their own values to prove themselves in order to adopt in practice.
+
+On the other hand, only captured Crusader wolves can expect honorable treatment, while Crusaders wolves captured by other clans usually die the death of a bandit. The original traditions of the Crusade Wolf make the big difference between these two factions. Khan Ward has endeavored to destroy as many Crusading traditions as possible to secure the dominance of Crusades within his clan in the future, while the C Crusadiers wolf hold firmly to their traditions. These rituals and traditions define the Cerusades wolves. Since they respect the beliefs of others (although most Crusadic peoples view the Crucified Wars as a lack of faith), Khan Ward also demanded that other Crusadae be respected to maintain their ties of faith and friendship with the Cuban Warlords. However, the Cucadian Crusads have not been allowed to establish any strong contact between the Cult and the Cushaders, and the Confederate Crusadas have not yet established any kind of connection between the two groups.
+
+However, despite this ban, contact will be maintained through unofficial channels (and some little-known official ones).
+
+The wolves view technology as a tool by which a warrior can reach his full potential. Genetics is probably the most respected branch of technology, as it improves the gene pool of the clan; cybernetics in turn is scorned, as they turn the user into something he is not. Few wolf warriors use cybernetic implants, most prefer adult replacement organs. However, many Crusader wolves use the 'Enhanced imaging' technology. Both factions have complete copies of the gene material of the clans and each program their own eugenics. Both also keep their own blood tests, which naturally leads to blood tests for two adult replaceable organs, which have the right to be used to protect the blood of the prince, the only one who has ever been convicted of being a vampire, the Wolf, and the only other who has been convict of the bloodlessness of the Crusaders, who have taken the name of the Wolf.
+
+But instead of fighting for the Ward name again, he decided to adopt the Kell name, which he was rewarded with shortly before the death of Ilkhan Ulric Kerensky. Military Both Wolf factions place great emphasis on close cooperation between Mechwarriors, Elementals and Air/Space Pilots. The Crusader Wolves were more or less forced by the loss of the Guard troops to admit many members of the civilian caste to the warrior caste, where they serve mainly as vehicle crews and infantrymen, but also as pilots of garrison.
+
+The philosophical shift of the 'official' wolves to the crusader camp has caused the relations with the wolves' allies - most notably the Coyots and the Goliath Scorpions - to cool off a bit. However, it has also allowed for some cooperation with long-standing enemies such as the Jade Falcons. Although it is little more than an alliance of mere convenience, Khan Vladimir Ward of the Wolves and Khan Marthe Pryde of the Jades Falcons have managed to put aside their differences for the purpose of mutual advantage during the crises of the last three years.
+
+Unsurprisingly, the ties between the Keeper and the Crusader wolves remain strong. Unofficial channels have allowed individuals to communicate with each other, and at least one high-ranking member of the Cruiser wolves sympathizes with the Keepers and has led them on many occasions. Presumably Vladimir Ward knows about the actions of this individual person and allows them to continue to grant them in order to maintain a semi-official channel between the two groups, which may allow a reconciliation in the future.
+
+The Crusader Wolves have the largest areas of clans in general, as they occupy much of the Free Republic of Rasalhaag as well as a small strip of the Commonwealth. In addition, their clanship holdings are among the largest of all clans. Although the Crusaders are weak militarily, their territories in the inner sphere seem to be relatively secure. This is mainly because the Jade Falcons are also quite weak and are also strongly allied with their other neighbors, the Lyrian Alliance and the ARDK. The Crumberries, the Crumbers, seem to have their own occupation zone.
+
+The wolves and the hellroots have since each owned 10 percent of the world. The ghost bear clan conquered 3,061 three worlds of the wolf zone? probably a sign that they will no longer be satisfied with the planets of their own occupation zone in the future and perhaps a sign of an upcoming invasion of the occupationzone, but perhaps just a warning to Khan Vladimir Ward. The reaction of Khan Vladimir ward was a little surprising: it allowed the hell roots to take possession of the three world's.
+
+The truce of Tukayyid, and the resulting cessation of the invasion for the next 15 years, made ilKhan Ulric Kerensky many enemies - especially in the Crusader faction. In the summer of 3057 the Cromacher faction of the Wolfsclan made another attempt to get rid of ilKham Ulric Kerensky and, if possible, replace him with a candidate from their ranks. They made a number of accusations against him that he should not have reacted to because of his position as ilKhana. But he responded because he planned to break the power of the Cranes. However, he ran into a careful account: the case of Genovese Grand Duke accused him of having won a full generation of wars, and he knew that the war could have ended and the war was fought by the Wolves - so the latter could have been fought and fought through the war - and so the future generations of the Welfare could have fought it again.
+
+There he was also found guilty by a narrow majority. He then immediately demanded a counter-test against this decision - not with the usual unit sizes but with the entire Wolfsclan. As the representative of the prosecution party, the Crusader, the Jadefalks were chosen. The fighting spread throughout the entire Jade Falk occupation zone as the wolves immediately went on the offensive. So at first the fighting was very good for the wolfs. But Ulric was successful, which would lose the war. He sent many of the Wolfsclans' guards to the exil of the war, the Natelva Ward.
+
+The chief dealer box: ➡️ Jarl ➡➡️ Chief engineer box:➡️ Adam ➡✔️ Chief worker box: ▷ Sylvia ➡🏻 Exclusive blood names The exile wolves are basically using the same bloodline, which of course could mean that there might be two bloodlines for a bloodline: one in the Wolf Clan and one in The Wolf Clen (in exile). However, there is a secret agreement between the two parties on the part of the exile wolf that there will be no bloodline fights over a blood line that was the other party's bloodline. So it doesn't really happen that the exile Wolves are fighting over the blood of a Crusader.
+
+Both wolf factions place a high value on close cooperation between Mechwarriors, Elementals and Air/Space Pilots. The Crusader Wolves were more or less forced by the loss of the Guard troops to take in many members of the civilian caste into the warrior caste, where they serve mainly as vehicle crews and infantrymen, but also as guardsmen of garrison masks. Because of Vladimir Ward's hatred of freeborns, he will most likely find this need very annoying. Under similar pressure, however, the Guard remained loyal to their original organization. Instead of filling the missing troops with civilians, they were supported by the ARDK troops and the war machine, which were most likely to have been taken with the most important of the new technologies, which are the most likely the most effective by the Crusaders, who were taken into custody by the newly formed Crusade forces.
+
+The status of the guardian wolves as expelled makes bidding and testing generally quite difficult. Many units of other clans ignore the traditions when dealing with them, although occasionally a commander offers them the batchall and traditional fighting styles in honor. The tests are therefore treated differently on a case-by-case basis. Allies and enemies The guardian Wolves have been forced to break almost all ties to other clants.
+
+Unsurprisingly, the ties between the Keeper and the Crusader wolves remain strong. Unofficial channels have allowed individuals to communicate with each other, and at least one high-ranking member of the Cruiser wolves sympathizes with the Keepers and has led them on many occasions. Presumably Vladimir Ward knows about the actions of this individual person and allows them to continue to grant them in order to maintain a semi-official channel between the two groups, which may allow a reconciliation in the future.
+
+The Guardian Wolves have very little property they can call their own. The lands they have been assigned to them on Arc-Royal serve as a base for their operations, and they also have the advanced, modular space station Lupus Majoris, which they took to the inner realm. Besides these goods, they live mainly from the goodwill of the people of Arc-royal and the ARDK, although they have recently been able to gain a greater number of factory facilities to produce clan technology through testing with the ghost bears.
+
+[R8] CW is attacking Blair Atholl (CJF) openly. [R8 CW] [R7 CW attacks Blair Athol [CJF] openly [R7] [R9 CW attacks Blair Athall [CJf] openally. [Red CW Attacks] [Red] [red] [CW attacked Blair Atholls [R80 CW attack] open and openly, [R6 CW assaults] [Recall] [recalling] [REcall: [R] [00:08] [R08 CW races] [0] [O] [B] [M] [S] [H] [G] [A] [D] [E] [P] [01 CW [R0] CW hits Blair Athull [R8:0] open-ended [R9] [0], [0]. [0][0]

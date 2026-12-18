@@ -3,187 +3,34 @@ Source file: pages/hpgstation_de/hpgstation_de_neueinsteiger_faq_20261218.html
 Title: HPG Station Neueinsteiger FAQ
 Source URL: https://hpgstation.de/neueinsteiger-faq/
 Source language: German (de)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 15271 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (15271 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://hpgstation.de/neueinsteiger-faq/
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/hpgstation_de/hpgstation_de_neueinsteiger_faq_20261218.html
-TITLE: HPG Station Newcomers FAQ
-Skip to content
-HPG station
-Home page
-Announcements
-Battletech in German
-Literature
-German Battletech books
-German Battletech audio books
-CGL era (EN)
-Novels/Novellas – Chronological (EN) (2772 – 3149)
-Novels/Novellas – Chronological (EN) Page 2 (3150+)
-Anthologies (EN)
-Shrapnel
-Legends
-MechWarrior: Dark Age
-Source books
-Technical readouts
-Era TROs
-Annual TROs
-Battletech (re-)beginner's guide
-Battletech Rules – An Overview
-Alpha Strike beginner's guide
-Newcomers FAQ
-Miniature list
-How is the HPG Station financed?
-Kleiner Babymech / Little Baby Mech
-Archive
-Mech hangar 5
-Mech Warrior at Wallace
-conventions
-NordCon 2014
-BattleCon 2014
-Operation Götterdämmerung 2014
-Kittery 2013
-NordCon 2013
-BattleCon 2013
-NordCon 2012
-RPC 2012
-BattleCon 2012
-Kittery Con 2011
-Toblerone Con 2011
-Legal notice/data protection declaration
-newsletter
-Newcomers FAQ
-Content
-Ads
-1
-Do I need the Beginner Box?
-2
-Can I only play with the Clan Invasion Box?
-3
-The boxes are sold out, are they still being produced?
-4
-Which mechs and other units are in which force packs?
-5
-What are Record Sheets?
-6
-Where do I get record sheets?
-7
-Is there a “How to Play”? Video?
-8
-What about German editions?
-9
-Where do I get Battletech materials?
-10
-Are there more miniatures than those in the boxes?
-11
-Where can I find faction lists?
-12
-What is the Master Unit List (MUL)?
-13
-What is Battle Value (BV)?
-14
-What are Battlemats?
-15
-What are the advantages of Battlemats?
-16
-Does my miniature have to correspond to my record sheet?
-17
-Why do some mechs have a name in parentheses?
-18
-Are there any good entry-level scenarios?
-19
-Can I also play Battletech online?
-20
-Where can I find teammates?
-21
-How can I thank you for your work here?
-Jumping into a new universe and game always comes with a lot of questions. I haven't clarified all of them directly in my (re-)beginner's guide. Some are also much more general. You can find answers to these questions here.
-If you have a question that hasn't been answered yet, just ask it in the comments. I then answer them and add them to the page if necessary.
-Do I need the Beginner Box?
-Conditional. A Game of Armored Combat works completely independently. But the second map and the two additional mechs are quite practical.
-Can I only play with the Clan Invasion Box?
-Nope. If you already know the rules, you don't need anything more than this box. If you don't know them yet, you'll need either the A Game of Armored Combat Box or Total Warfare or BattleMech Manual. It is intended that you have A Game of Armored Combat beforehand in order to be able to put enough mechs on the board. The fact that you then have more maps to play on is also practical, because the Clan Mechs have more range and more movement. You can therefore only use them to a limited extent on a single card.
-The boxes are sold out, are they still being produced?
-Yes! Catalyst is constantly reprinting the Beginner Box, A Game of Armored Combat and the Clan Invasion Box. However, demand is always very high, which is why they sell out relatively quickly.
-But boxes keep coming. No worries.
-Which mechs and other units are in which force packs?
-A complete overview of released and upcoming Force Packs and the miniatures within them can be found here.
-What are Record Sheets?
+Source: https://hpgstation.de/neueinsteiger-faq/ LIVE FETCH: 20261218090000 UTC FILE: pages/hp gstation_de/hbgstation_ de_neueinstiger_faq_20261218.html TITLE: HPG Station Newcomers FAQ About content jump HPG station Home page Announcements Battletech on German Literature German Battleteach books German Battlecustomer CGL Era (EN) Romance/Novels  Chronologically (EN), (2772  3149) Romance / Novel  Chronicle (EN, page 2 (3150) Anthologies (EN)) Shrapnel (EN). Individual Legends (EN,) MeWarrior (EN): Dark Con Con Concerts (EN: Dark Concerter)
 
-Record Sheets contain the data of all your units in the game. They are what character arcs are in a role-playing game. The game doesn't work without it.
-Where do I get record sheets?
-Some are included in the various boxes. If you follow the guide above, you'll get another truckload of Record Sheets from Battle of Tukayyid. Catalyst offers several Record Sheet PDFs for free download on the official site. These are record sheets for the mechs from the force packs.
-As mentioned above, you can get all record sheet PDFs from Drivethru. (The ones with the white background are the ones you want. The colorful ones are PDF versions of printed record sheet packs, which contain much, much fewer sheets. Not recommended!)
-In addition, there are two unofficial programs that allow you to print record sheets from them. For example, MegaMekLab or Solaris Skunk Werks. They are free and are tolerated by Catalyst as far as possible. If you want to support Battletech, then the Record Sheet PDFs are one way to do it.
-Is there a “How to Play”? Video?
-Not just one. You can find a lot on YouTube. For example, this one.
-What about German editions?
-The German license is held by Ulisses Spiele. Ulisses is currently translating individual short stories and releasing them as e-books on Amazon or in her own shop.
-In addition, the beginner's rules and other printed content from the beginner's boxes are available in German as a PDF.
-Where do I get Battletech materials?
-You can easily get novels, short stories and a whole lot of other material from Amazon, including miniature sourcebooks and basically the entire digital catalog.
-Game stores often stock Battletech locally and the trend is increasing here. You can also find what you're looking for online in many places other than Amazon, but listing everything here would be going too far. But of course I would be happy if your focus when shopping is on the local game store, because they are incredibly important for our hobby. If you know local dealers who carry Battletech, please let us know in the comments.
-Are there more miniatures than those in the boxes?
-Yes. Catalyst has just put a truckload of plastic miniature packs into production as part of the Kickstarter. In addition, Iron Wind Metals (IWM) also produces metal miniatures.  IWM has thousands of miniatures to choose from, which you can order from specialist retailers or directly from their website (note: US import!).
-Where can I find faction lists?
-You can find information about which faction leads which units in the official Master Unit List.
-What is the Master Unit List (MUL)?
-The Master Unit List (MUL) is an official list of all units in the Battletech universe. It includes the Battle Value (see below), which factions each unit uses, the year it was first built, and some other information.
-What is Battle Value (BV)?
-Battle Value (BV) is a value that indicates how strong a unit is. BV is made up of the values ​​of the weapons, the armor, the speed and many other factors that influence how a 'Mech behaves in combat. BV is often referred to as BV 2 because there was an old value before Total Warfare that was also called BV. This has no longer been used since then and it does not exist for units that were released later. The Combat Value (CV) is also old and is also completely outdated.
-What are Battlemats?
+The boxes are sold out, are they still being produced? 4 What are the master units and units in which Force Packs? 5 What are record sheets? 6 Where do I get record sheet? 7 What is the How to play? Video? 8 What is it with German editions? 9 Where do you get the Battletech material? 10 What are more miniatures than the ones in the boxes? 11 Where do i find the faction lists? 12 What is a master unit list (MUL 13 What is Battle Value (BV)? 14 What are battle sheets ? 15 What are battlemats? 16 What are my miniatures? 17 Why do some of my games have a name in brackets 18 Is there a good first-person shooter game? 19 battle games online? 20 games online too? 12 Where can i find a new one? 21 questions and answers to all of your questions? 21 Questions and answers I can't find in this universe.
 
-Battlemats are official cards from Catalyst made from neoprene. They are twice the size of most regular paper cards (there are also individual map sets with larger cards, for example the Tukayyid Map Set) and therefore make up a single playing field from two cards that are separate in paper form. The back is printed with a second such card. Just like the paper cards, they can be used on both sides to have different playing fields.
-What are the advantages of Battlemats?
-They are quicker to set up and don't slip as easily on the table. The miniatures are also more stable because there are no folding edges. However, they are also more expensive than paper cards. The decision as to whether you need it is up to each individual.
-Does my miniature have to correspond to my record sheet?
-No. Battletech is not a WYSIWYG (What You See Is What You Get) game. In fact, you can also play Battletech with bottle caps that represent your mechs or other units. The only important thing is that you can clearly see where the front is.
-But with miniatures it's more attractive and more fun.
-Why do some mechs have a name in parentheses?
-When the Clans came to the Inner Sphere, they were unknown. No one in the Inner Sphere knew them or their 'Mechs. Since no one knew what their 'Mechs were called, the first Clan 'Mechs were named by the Inner Sphere. The Timber Wolf, for example, was given the name Mad Cat because it looked like a cross between a Marauder (MAD) and a Catapult (CAT).
-Later 'Mechs also sometimes have such a double designation. These are mechs that are produced by Clan Sea Fox and marketed to the clans and the Inner Sphere under different names. A well-known example would be the Savage Wolf, sold in the Inner Sphere as Mad Cat Mk. IV.
-Are there any good entry-level scenarios?
-The box sets contain entry-level scenarios, so that will get you started.
-First Strike is also good, but doesn't meet modern Chaos Campaign standards.
-The Chaos Campaign: Succession Wars mentioned above is also a good choice.
-If you want simple and crazy fun, then I recommend “Reindeer Down” from Shrapnel 3.
-Can I also play Battletech online?
-Yes. There is the option to play it via Tabletop Simulator, provided you own it and have it set up accordingly.
-There is also MegaMek. MegaMek is a 1:1 implementation of Battletech for the computer. The rules and units are integrated, it rolls the dice for you and is easy to use after a short period of getting used to it, and thanks to a very useful AI you can also play Battletech alone.
-MegaMek is free and runs stable even on weaker computers. You just need to have Java on your computer.
-You can find a Discord server for the German scene to find fellow players here.
-Where can I find teammates?
-I have put together a short article about this, which you can find here.
-How can I thank you for your work here?
-For example, by clicking on my affiliate links to Drivethru or Amazon when you shop there (even if it's not Battletech, just click on it and then buy something else, like my novels) or using my PayPal.Me link.
-share
-donate
-patreon
-share
-share
-Write a comment Cancel reply
-Your email address will not be published. Required fields are marked *
-Comment *
-Name *
-Email address *
-website
-Save my name, email, and website in this browser for the next time I comment.
-German Battletech audio books
+If you have a question that hasn't been answered, just put it in the comments. I'll answer it and then add it to the page if necessary. Do I need the Beginner Box? Conditioned. A Game of Armored Combat works completely autonomously. But the second card and the two additional meches are quite practical. Can I just play with the Clan Invasion Box? Yes. If you already know the rules themselves, you don't need more than this box. If not yet, you need A Game Of Armoring Combat Box or Total War or BattleMech manual first.
 
-Affiliate links
-Silent Assets - Buy now!
-No one is left behind - Listen now!
-Force Manual Mercenaries - Buy now!
-MechWarriors don't age - Buy now!
-MechWarrior, BattleMech, ‘Mech and AeroTech are registered trademarks of The Topps Company, Inc. All Rights Reserved.
-This site uses affiliate links to Amazon and Drivethru. As an Amazon Associate I earn from qualifying sales.
-Mastodon
-Copyright © 2026 HPG Station. All rights reserved.
-Theme: ColorMag by ThemeGrill. Powered by WordPress.
-X
-Links to Amazon, Thalia and Drivethru are so-called affiliate links. If a purchase is made via such a link, I will receive a commission. Create for you
-There are no additional costs. Where, when and how you buy a product is of course up to you.
-|
-D
+Catalyst is constantly printing the Beginner Box, A Game of Armored Combat and the Clan Invasion Box. However, the demand is always very high, which is why they are also sold out relatively quickly. But there are boxes coming in again and again. Don't worry. What machines and other units are in which Force Packs? A complete overview of the released and upcoming Force Pacts and the miniatures in them you can find here. What are Record Sheets? Record Sheet contain the data of all your units in the game.
+
+As mentioned above, you can get all the Record Sheet PDFs from Drivethru. (Those with the white background are the ones you want. The colors are PDF versions of printed Record Sheets Packs that contain much, much fewer sheets. Not recommended!) Additionally, there are two unofficial programs that allow you to print record sheets from them. For example, MegaMekLab or Solaris Skunk Works. They are free and are tolerated by Catalyst. If you want to support Battletech, the Record sheet PDFs are a way to do that.
+
+Novels, short stories and a whole lot of other material get you neatly through Amazon, including miniature ending sourcebooks, and basically supply the entire digital catalog. Battletech games stores often run locally as well, and the trend is increasing here. But you'll also find it online in many places outside of Amazon, so you've been over-listed here.
+
+The Master Unit List (MUL) is an official list of all units in the Battletech universe. It contains the Battle Value (see below), the factions that use the units each, the year in which they were first built, and some additional information. What is Battle Valure (BV)? Battle Valore (Bv) is a value that indicates how strong a unit is.
+
+Battlemats are official Catalyst cards from Neopren. They are twice the size of most regular paper cards (there are also individual map sets with larger cards, such as the Tukayyid Map Set) and therefore put together a single playing field from two cards that are individual in paper form. The back is printed with a second such card. Just like the paper cards, they are therefore double usable to have different playing fields. What are the advantages of Battlemates? They are built up faster and do not slip so easily on the table.
+
+When the clans entered the Inner Sphere, they were unknown. No one in the Inland Sphere knew them or their mechs. As no one knew their mecs' names, the first clan mechs were then named by the Inlands Sphere. The Timber Wolf was given the name Mad Cat because it looked like a combination of Marauder (MAD) and Catapult (CAT).
+
+Can I play Battletech online? Yes. There is the possibility to play it via Tabletop Simulator if you own it and have it set up accordingly. There's also MegaMek. MegaMak is a 1:1 implementation of Battletex for the computer. The rules and units are integrated, it's dicey for you and is quick to handle after a short habit and thanks to a fairly usable AI you can play Battlettech alone. MegaMeek is free and runs on weaker computers as well. You just have to have Java on your computer. A Discord server of the German scene to find matches and matches you can find here. Where can I find matched matches? I've put together an article about this, thank you. If you can just click here for my matches or my matching links, click here. If I can't find my matched match, click on my link or my link, or if you can' t-click here.
+
+Write a comment cancel reply Your email address will not be published. Required fields are marked with * Comment * Name * Email address * Site name, email address and website in this browser for my next comment. German Battletech audiobooks Affiliate Links Silent Assets - Buy now! No one is left behind - Now listen! Force Manual Mercenaries - Buy Now! MechKwarriors do not buy now! MecWarrior, BattleMech, Mech and AeroTech are registered trademarks of The Thaps Company, Inc. All rights reserved. This product is affiliated with Amazon and Deth Fruits. As an Amazon Affiliated Partner I use Mastodon s.G. Now!
+
+This website uses cookies to fully offer its functionality. By clicking Accept All you agree to all cookies. However, you can opt out of all cookies by "Appeal All" or make individual settings via "Cookie Settings". All opt out cookie settings Accept All Manage Consent Close Privacy Overview This website utilizes cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website, and we also use third-party website cookies that help us analyze and understand how you store this option. These cookies will be stored in your browser only with your personal consent. But you have the option to opt out. These basic cookies of opting out of essential cookies may always be necessary to ensure that the functionable features of your website are fully operational.
+
+cookielawinfo-checkbox-analytics. lt's 11 months. lt is set by GDPR Cookie Consent plugin. The cookie cookie is used to store the user consent for the cookies in the category "Analytics". lt' is set to store user consent in the cookie-consent category "Functional". lt is used by GDPR cookie consent to store users consent for cookies in "Other. lt has been set by the user cookie consent.
+
+Functional cookies help to perform certain functionalities such as sharing the content of the website on social media platforms, collect feedback, and other third-party features. Performance performance cookies are used to understand and analyze the key performance indexes of the site which helps in delivering a better user experience for the visitors. Analytics Analytics Analytical cookies are utilized to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc. Advertising advertising advertising cookies are employed to provide visitors with relevant ads and marketing campaigns. These Cookies track visitors across websites and collect information to provide customized ads. Others Others Other uncategorized cookies are those that are being analyzed and have not been classified into a category as yet.

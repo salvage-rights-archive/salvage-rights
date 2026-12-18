@@ -3,263 +3,30 @@ Source file: pages/btbooks_ru/btbooks_ru_forum_t6659_20261218.html
 Title: Конференция Библиотеки Battletech • Просмотр темы - Обновление линейки от Strange Industries!
 Source URL: http://forums.btbooks.ru/viewtopic.php?t=6659
 Source language: Russian (ru)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 13545 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (13545 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: http://forums.btbooks.ru/viewtopic.php?t=6659
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/btbooks_ru/btbooks_ru_forum_t6659_20261218.html
-TITLE: Battletech Library Conference • View topic - Strange Industries Line Update!
-Battletech Library Conference
-forums.btbooks.ru
-Skip
-Advanced Search
-List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
-Change font size
-Print version
-FAQ
-Total awards
-Registration
-Login
-New line from Strange Industries!
-Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
-Moderator: Siberian-troll
-Reply
-Posts: 14
-• Page 1 of 1
-Reply with a quote
-New line from Strange Industries!
-Strange_novice » 08 Feb 2017, 03:19
-Strange Industries thanks everyone involved for the opportunity to be with you! All our projects that have reached the production stage will appear here in the near future. Stay tuned!
-Well, buy our furs - the most interesting in the entire Inner Sphere. Well, buy VTOLs too
-Our furs:
-20 tons:
-Lightning
-Patrolman
-70 tons:
-Fury
-100 tons:
-Polar fox (Polar fox)
-Kitsune (Kitsune)
-Our VTOLs:
-Sparrow (Sparrow)
-Last edited by Strange_novice on Jul 25, 2018 02:48 am, edited 15 times in total.
-Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
-Strange_novice
-Encyclopedist
-Messages: 1608
-Registered: 14 Apr 2014, 13:44
-From: St. Petersburg
-Thanks(a): 1935 times.
-Thanked: 1112 times.
-Return to top
-Reply with a quote
-Re: Strange Industries line update!
-Clavius » 08 Feb 2017, 10:33
-The collective unconscious demands a super-heavy VTOL project!
-Clavius
-Beginner
-Messages: 144
-Registered: 18 Jul 2016, 08:05
-Thanked (a): 102 times.
-Thanked: 28 times.
-Return to top
-Reply with a quote
-Re: Strange Industries line update!
-Strange_novice » 08 Feb 2017, 12:37
-They are only transport Combat up to 30 tons.
-Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
-Strange_novice
-Encyclopedist
-Messages: 1608
-Registered: 14 Apr 2014, 13:44
-From: St. Petersburg
-Thanks(a): 1935 times.
-Thanked: 1112 times.
-Return to top
-Reply with a quote
-Re: Strange Industries line update!
-ToTguard » 08 Feb 2017, 14:11
-overcome!
-ToTguard
-Advanced Reader
-Messages: 875
-Registered: 27 Aug 2010, 13:27
-Thanked(s): 399 times.
-Thanked: 165 times.
-Awards: 4
-Return to top
-Reply with a quote
-Re: Strange Industries line update!
-RDL_python » 08 Feb 2017, 16:40
-Strange_novice wrote: They are only transport combat ones up to 30 tons.
-Take the power line...
-More precisely 2 (two) masts from it...
-Using sledgehammer measurements and piloting, cut off 2 (two) even pieces...
-Using a screwdriver, you connect the obtained openwork cut-off structures 2 (2) VTOL type KARNOV into one structure...
-Here is a working platform for creating a super-heavy vertical and horizontal flight apparatus...
-The real prototype of "Karnov" - V-12 (MI-12)
-If you “glue” two MI-26 (transport helicopter of the Russian Aerospace Forces) and its payload capacity is up to 14 tons... That’s already 28... What if there are four?
-What's there....
-Let's get six at once!
-Follow this link for a few more interesting vertical take-off machines and “others” - to give a boost to your imagination when designing
-https://m.ok.ru/profile/549870084185/statuses/65558332011865;jsessionid=89c887bf63b80f69ee088084bbdf4915d31263177e5891ae.78ecf951
-It makes no sense to ridicule the nickname "Python". Various “intellectuals” have done this more than once. This only shows the level of “intelligence and intelligence”, human decency and intelligence of the person doing it. CRASH & BURN!
-RDL_python
-Advanced Reader
-Messages: 1114
+SoURCE: http://forums.btbooks.ru/viewtopic.php?t=6659 LIVE FETCH: 20261218090000 UTC FILE: pages/btbocks_ru/btbook_ru_forum_t6658_20261218.html TITLE: Battletech Library Conference • View the topic - Lineup Update from Strange Industries! Battletex Library Conference forums.htbooks
 
-Registered: 06 Nov 2007, 15:45
-From: Moscow
-Thanked (a): 470 times.
-Thanked: 413 times.
-Awards: 2
-Website
-ICQ
-Return to top
-Reply with a quote
-Re: Strange Industries line update!
-Clavius » 09 Feb 2017, 09:28
-Strange_novice wrote: They are only transport combat ones up to 30 tons.
-Well, nothing stops you from hanging them with guns!
-For example, Kamakiri Attack VTOL with I-HGR. In addition to the I-HGR itself, it carries 4 tons of ammunition, 7 tons of reflective armor and has a 7/11 speed profile.
-Or its original version with PPC and two T-Bolt 10.
-Clavius
-Beginner
-Messages: 144
-Registered: 18 Jul 2016, 08:05
-Thanked (a): 102 times.
-Thanked: 28 times.
-Return to top
-Reply with a quote
-Re: Strange Industries line update!
-Sam08 » 09 Feb 2017, 23:34
-Such high technologies are simply not available to Strange Industries.
-Sam08
-Academician
-Messages: 2968
-Registered: 30 Nov 2010, 02:59
-From: ask anyone, everyone knows me
-Thanked(s): 466 times.
-Thanked: 1516 times.
-Awards: 2
-Return to top
-Reply with a quote
-Re: Strange Industries line update!
-Strange_novice » 10 Feb 2017, 01:12
-Wow, how thick! The point is a helicopter that will survive until the first fire contact? The spinner must be fast! 20+, or better yet 25+
-Otherwise, this is a flying mass grave, not VTOL!
-Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
-Strange_novice
-Encyclopedist
-Messages: 1608
-Registered: 14 Apr 2014, 13:44
-From: St. Petersburg
-Thanks(a): 1935 times.
-Thanked: 1112 times.
-Return to top
-Reply with a quote
-Re: Strange Industries line update!
-Sam08 » 10 Feb 2017, 16:44
-What's the point of a spinner that can't hit?
-Sam08
-Academician
-Messages: 2968
-Registered: 30 Nov 2010, 02:59
-From: ask anyone, everyone knows me
-Thanked(s): 466 times.
-Thanked: 1516 times.
-Awards: 2
-Return to top
-Reply with a quote
-Re: Strange Industries line update!
-Strange_novice » 10 Feb 2017, 17:01
-The turntable itself receives standard fines for speed - only for moving at full speed. Whether she is 9 or 27 does not matter. It is important that the spinner can spin at least +10 on itself. Then, even taking into account pulses and shotguns, a regular mech warrior will still have little chance of bringing her down.
-Added after 14 minutes 16 seconds:
-The 60 ton super-heavy lift is in progress. After all, nothing prevents you from installing a fire control system (AFCS and also TTS) on a transport VTOL and covering it with normal armor? True, the rotor is still vulnerable. So wait, it's coming soon.
-By the way, Joe will also have to be redesigned - after all, you can’t put double refrigerators on helicopters - we don’t bother with cooling, we may have to remove the stealth armor. Still in development overall.
-Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
-Strange_novice
-Encyclopedist
-Messages: 1608
-Registered: 14 Apr 2014, 13:44
-From: St. Petersburg
-Thanks(a): 1935 times.
-Thanked: 1112 times.
-Return to top
-Reply with a quote
-Re: Strange Industries line update!
-RDL_python » 13 Feb 2017, 17:01
-Strange_novice wrote: Wow, how thick! The point is a helicopter that will survive until the first fire contact? The spinner must be fast! 20+, or better yet 25+
-Otherwise, this is a flying mass grave, not VTOL!
-Any helicopter is a flying mass grave.
-When creating and describing it, read a little more about the “torment” that the designers experienced trying to make it “safe” - in the end there were only compromises.
-For most, the only means of “landing” in case of damage was and is “autorotation”...
-Our designers, on combat vehicles (not Mi-8 of course), for example, for the first time because of this, used “removed capsules” on such machines, and subsequently seats.
-First the propellers were shot off, then the pilots' seats...
+Our VTOL`y: Sparrow (Worobey) Last edited by Strange_novice 25 July 2018, 02:48, all edited 15 times. Luck as a reward will come to you again. And nothing to regret and despair about! Strange _novices Encyclopaedian Messages: 1608 Registered: 14 apr 2014, 13:44 From: St. Petersburg Thanked (a): 1935 times. Thanked: 1112 times.
 
-But alas, this only works when the car has not reached a critically low height and has maintained higher than critical body angles.
-Fast “vehicles” such as the “little bird” and the like have long occupied the niche of reconnaissance and assault vehicles. So it’s no secret that for this class speed, not armor, is protection...
-But no matter how you increase the speed, “in reality” it is not so much the skill of the pilot and competent piloting (tactics) that saves you. With curtain fire (setting up an aerial fire curtain), its density plays a major role - and not the accuracy of aiming.
-This is precisely why most “anti-aircraft” shells and missiles do not carry a “high-explosive charge” or a “blank” - but something similar to a shrapnel shot...
-(as when hunting a duck - few people would shoot a bullet at a flock of ducks - they hit with shot)
-By the way, this concept is also true for anti-satellite defense - the most effective anti-satellite "projectile" - that is, a "big shotgun" ...
-Naturally, design in BT bears little resemblance to the “real” one. But all sorts of “quirks” and other crap appeared precisely when people in home games tried to bring the game and its process at least a little closer to certain “realities”
-It makes no sense to ridicule the nickname "Python". Various “intellectuals” have done this more than once. This only shows the level of “intelligence and intelligence”, human decency and intelligence of the person doing it. CRASH & BURN!
-RDL_python
-Advanced Reader
-Messages: 1114
-Registered: 06 Nov 2007, 15:45
-From: Moscow
-Thanked (a): 470 times.
-Thanked: 413 times.
-Awards: 2
-Website
-ICQ
-Return to top
-Reply with a quote
-Re: Strange Industries line update!
-Strange_novice » 13 Feb 2017, 17:07
-This is why the speed is given so that you can choose where to fly and where not to fly. Well, sensors and reconnaissance equipment are there too.
-Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
-Strange_novice
-Encyclopedist
-Messages: 1608
-Registered: 14 Apr 2014, 13:44
-From: St. Petersburg
-Thanks(a): 1935 times.
-Thanked: 1112 times.
-Return to top
-Reply with a quote
-Re: Strange Industries line update!
-RDL_python » 13 Feb 2017, 17:44
-Strange_novice wrote: This is why the speed is given, so that you can choose where to fly and where not to fly. Well, sensors and reconnaissance equipment are there too.
-Come on...
-If we are so “poor” that we cannot send reconnaissance (that’s what scouts exist for, and not for a beautiful movie where they kill everyone...), much less hang out a satellite and watch it from a dropship...
-We take the Long Tom, load it with an infantryman in reconnaissance armor of the gray legion and Baaaa Bbah...
-- we have intelligence information on a bunch of hexes and no one got into it
-Well, he slowed down with a parachute or a backpack, then he came back on a bike stolen from a peasant...
-"Speed" has a downside - the data obtained is not very accurate. It is also inconvenient to “highlight the target”.
-Of course, we have a “world of fantasy”, but the descriptions of electronic equipment are completely poor.
-Computers that weigh nearly two tons seem to be “still” - “on lamps and on gears”... (The same field communicator (that is, a walkie-talkie) weighs almost a kilo)
-Guidance systems, which are generally strange - even when they were arguing about this... Well... Like that the missile has homing, and in order for the “mech” to aim the gun, it needs to hang as much as a ton of crap that takes up the volume of a truck... This despite the fact that all the control circuits are installed in it along with the weapon...
-I myself am a fan of "VTUL", but usually any "mechanical driver", having heard about the introduction of aerotech into the game, begins to get terribly nervous and figure out why the weather is terribly unflyable until the very end of the game - and there are reasons for this...
+Posted on Aug 27, 2010, 13:27 Thanks (a): 399 times. Thanks: 165 times. Rewards: 4 Return to the beginning Reply with a quote Re: Lineup update from Strange Industries! RDL_python  08 Feb 2017, 16:40 Strange_novice wrote: They are only transport Combat up to 30 tons. Take the power transmission line... Exactly 2 (two) Machts from it... By qualdometry and piloting - cutting a few 2 pieces...
 
-You know, he weaved a cape for himself - such that any clan would hang himself with envy, and we arrived in a couple of troughs - sweated, illuminated and smeared it all over the field in an even layer, only waving our nozzles goodbye...
-It makes no sense to ridicule the nickname "Python". Various “intellectuals” have done this more than once. This only shows the level of “intelligence and intelligence”, human decency and intelligence of the person doing it. CRASH & BURN!
-RDL_python
-Advanced Reader
-Messages: 1114
-Registered: 06 Nov 2007, 15:45
-From: Moscow
-Thanked (a): 470 times.
-Thanked: 413 times.
-Awards: 2
-Website
-ICQ
-Return to top
-Reply with a quote
-Re: Strange Industries line update!
-Strange_novice » 13 Feb 2017, 18:07
-No big deal because running around without anti-aircraft guns! Bring pulses and shotguns. Duck, there, he’s almost got everyone used to it
+Similarly, it only shows the level of "mind and intelligence", human decency and intelligence - who does it. CRASH & BURN ! RDL_python Advanced Reader Messages: 1114 Registered: 06 Nov 2007, 15:45 Source: Moscow Thanks (a): 470 times. Thanked: 413 times. Awards: 2 ICQ Site Return to Answer with a quote Reports: Line updates from Strvius  February 2017, 09:28 Strange_novice wrote: They are only transported by 30 tonnes.
+
+Where: ask anyone, everyone knows me Thank you: 466 times. Thank you 1516 times. Rewards: 2 Return to the beginning Reply with a quote Re: Strange Industries lineup update! Strange_novice  10 Feb 2017, 01:12 Fu how thick! Meaning in the turn that will survive until the first fire contact?
+
+The most common speed punishments are standard - only for driving at full speed. And 9 it or 27 - it doesn't matter. It's important that the helicopter can twist on its own at least +10. Then even with the pulses and detonators in mind, the mechvoin regular will still have little chance of hitting it. Added after 14 minutes 16 seconds: Overweight by 60 tons - in the process.
+
+Strange_novice wrote(a): Fu how thick! Meaning in a helicopter that survives before the first fire contact? The helicopter should be fast! 20+, and better 25+ Or else it's a flying brother's grave, not a WTOL! Any "helicopter" is a flyer brother' s grave. Read a little more about the "pain" that the designers experienced when trying to make it "safe" - resulting in one compromise. For most people the only way to "set" when damaged was to have "automotive" ... Our design, on combat vehicles (not Mi-8s) for example, was for the first time applied to such "shot" machines, which were later dropped into the drop of a hatch.
+
+But as you don't increase the speed, "in reality" it doesn't save as much as pilot skill and skillful piloting tactics. In the case of open fire (set up an air fire shield), the main role is its density - not the precision of targeting. This is why most "anti-aircraft" shells and missiles - do not carry a "flag charge" or "bulbanka" - but something like a shrapnel of fire... (as in hunting for a bullet - few who will fire in a hundred bullets - hit a fragment) In fact, this concept of Moscow is true and for small anti-airship defences - the most effective satellite "natural" process - the "Natural" series - is the "national" series of "Nature" and "Bohemian" series, which is a bit like "Bash!" and "R.D.B.B.: This is a very important game, although it has appeared to some people in the "Bush!" and the "Rebels" series: "Normally strong" in the game, "Nurl" and the R.D.: R.B: November 11, 2007: "B.D".
+
+Thank you: 413 times. Rewards: 2 ICQ Site Return to the beginning Re: Strange_novice Encyclopedia Re: Lineup update from Strange Industries! Strange _novices  13 Feb 2017, 17:07 For the speed given to choose where to fly and where not to fly. Well, sensors and reconnaissance equipment are there. Luck as a reward will come to you again. And there is no need to regret and despair! Strang_novices Encyclopædia Encyclopedias: 1608 Registered: 14 Apr 2014, 13:44 From where: St. Petersburg (a) s.
+
+We have a "world of fantasy", but on electronic equipment it's very poorly described. Computers that weigh under two tons, as if they're "so far" - "on lamps and on six-strokes"... (The same field communicator (the same spotlight) weighs a few pounds) Guidance systems that are strange - when we were still arguing about it... when you're visiting the rocket itself, you've got to start with a gun, but you'll have to start using a gun... but we're not all in the game with the same gun and the same thing...
+
+Likewise, it only shows the level of "mind and intelligence", human decency and intelligence - who does it. CRASH & BURN ! RDL_python Advanced reader Messages: 1114 Registered: 06 Nov 2007, 15:45 Source: Moscow Thanks (a): 470 times. Thanked: 413 times. Awards: 2 ICQ Site Return to Answer with the quote Re: Updating the line from Strovice! Strob_nce  13 Feb 2017, Strange  Always be without a wristband running!
+
+Show messages for: All posts 1 day 7 days 2 weeks 1 month 3 months 6 months 1 year Sorting field Author Time of posting Headlines for age by decline Reply Messages: 14 • Page 1 of 1 Return to Angar Customs Go to: Select forum ------------------ General forum Battletech News of the Universe General forum Battlecorps.ru Fanfiction, fanfiction.

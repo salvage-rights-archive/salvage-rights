@@ -3,338 +3,64 @@ Source file: pages/battletech_atwiki_jp/battletech_atwiki_jp_p9_20261218.html
 Title: よくある誤解
 Source URL: https://w.atwiki.jp/battletech/pages/9.html
 Source language: Japanese (ja)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 16540 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (16540 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://w.atwiki.jp/battletech/pages/9.html
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/battletech_atwiki_jp/battletech_atwiki_jp_p9_20261218.html
-TITLE: Common misconceptions
-Create new
-Create new page
-Creating a new page (other)
-Copy this page and create a new page
-Create a new page by copying another page in this wiki
-Create a child page of this page
-Create new wiki
-Edit
-Edit page
-Edit page (simple version)
-Change page name
-Edit page without displaying menu
-Change page viewing/editing permissions
-Change page edit mode
-Upload file to this page
-edit menu
-Edit right menu
-version control
-Latest version changes (differences)
-Edit history (backup)
-Upload file history
-Operation history of this page
-Page operation history for this wiki
-Page list
-Page list
-List of tags on this wiki
-Tags for this wiki (in order of updates)
-Automatic page movement
-bulletin board
-List of threads on this wiki
-List of threads on this page
-RSS
-Update information RSS for this wiki
-This wiki new page RSS
-help
-User guide
-Wiki Beginner's Guide (Basic Operations)
-Contact this wiki's administrator
-Contact the operating company (defects, failures, etc.)
-bulletin board
-Page search
-menu
-Battletech Japanese Rules @ Wiki
-Operation guide
-Create new
-Edit
-List of all pages
-bulletin board
-Registration/Login
-Page list
-Battletech Japanese Rules @ Wiki
-Operation guide
-Create new
-Edit
-List of all pages
-bulletin board
-Registration/Login
-Page list
-Battletech Japanese Rules @ Wiki
-bulletin board
-Page search
-menu
-Create new
-Edit
-Registration/Login
-Management menu
-Management menu
-Create new
-Create new page
-Creating a new page (other)
-Copy this page and create a new page
-Create a new page by copying another page in this wiki
-Create a child page of this page
-Create new wiki
-Edit
-Edit page
-Edit page (simple version)
-Change page name
-Edit page without displaying menu
-Change page viewing/editing permissions
-Change page edit mode
-Upload file to this page
-edit menu
-Edit right menu
-version control
-Latest version changes (differences)
-Edit history (backup)
-Upload file history
-Operation history of this page
-Page operation history for this wiki
-Page list
-List of all pages on this wiki
-List of tags on this wiki
-List of tags for this wiki (in order of updates)
-List of all comments on this page
-List of all comments on this wiki
-Automatic page movement
-bulletin board
-List of threads on this wiki
-List of threads on this page
-RSS
-Update information RSS for this wiki
-New pages on this wiki RSS
-help
-User guide
-Wiki Beginner's Guide (Basic Operations)
-Contact this wiki's administrator
-Contact the operating company (defects, obstacles, etc.)
-atwiki
-Battletech Japanese Rules @ Wiki
-common misconceptions
-Battletech Japanese Rules @ Wiki
-common misconceptions
-Last updated: October 30, 2023 21:40
-Bot (page name link)
--
-view
-Can only be edited by administrator
-Common Misconceptions
-Battletech has been played for over 30 years, and one of its great strengths is that the rules, especially those regarding BattleMechs, haven't changed all that much (they've expanded, but nothing fundamentally changed).
-Despite this, there are many misperceptions of the rules. Sometimes it's because you've read vague rules written in rulebooks from a long time ago, and sometimes it's because the rules have gone astray throughout the history of any popular game.
-Below are some of the most common misconceptions we have encountered, listed in chapter order. What is written in bold is the misunderstanding.
-General games PLAYING THE GAME
-1. Immobile 'Mechs cannot be given movement orders.
-2. A roll of 12 is always a success, even if the target number is higher than 12, such as an attack or maneuver skill roll. Also, even if the target number is 2 or less, rolling a 2 will result in a failure.
-MOVEMENT
-1. Mechs whose MP reaches 0 for any reason are considered immobile.
-2. Mechs can change levels while moving backwards.
-3. Mechs can drive into underwater hexes.
-4. It costs 2 MP to enter a body of water at depth 1 from a level 0 hex.
-5. When jumping, you must pay an additional 1 MP for each level you cross. So jumping over a level 6 hex costs 7 MP.
-6. You can crawl from one hex to another.
-COMBAT
-1. A 'Mech standing in a forest will be invisible to the enemy if there are two hexes of forest between them, but they can still fire at the enemy 'Mech.
-2. Firing arc is the same as damage arc.
-3. Mechs can rotate their torsos to change where damage from attackers hits them. If Mech A moves into Mech B's rear damage arc, Mech B can rotate its torso and the damage from Mech A will hit Mech B's left or right side (depending on the direction of the twist).
-4. Only those specifically mentioned in the TRO text or other sources can flip their arms (e.g. Rifleman)
-5. Minimum range modifiers do not apply to targets that are exactly at the minimum range. For example, if you fire a PPC (minimum range 3), the minimum range penalty will not apply if the target is 3 hexes away.
-6. Once you have spotted an indirect fire target, you can use TAG-guided rounds against that target.
-7. You declare an attack for each 'Mech and resolve it immediately.
-8. If the Mech has partial cover, when the attacking player hits the Mech, roll on the Punch Hit Locations table.
-9. A prone 'Mech that has lost an arm can fire its body weapon during the weapon attack phase.
-10. Since piloting skill rolls and melee attack hitboxes are the same, a PSR+1 modifier due to a small cockpit, for example, will make mechs' mech attacks more difficult.
-11. Charge attacks must be made in a straight line to the target and must be made using running movement.
-12. When calculating damage for charged attacks, include the target's hex.
-13. A 'Mech can attack with two melee weapons in the same phase.
-14. If a Hatchet attack is successful, always roll on the Punch Hit Area table to determine the area of ​​damage.
-15. Push attacks may be made against enemy 'Mechs within 3 hexes of the forward arc. You can rotate your torso to push enemies in a side arc.
-Damage
-1. The attacking player rolls the part of the critical hit.
-2. Critical hits to empty areas are wasted.
-3. Damage is resolved as it occurs, so if my 'Mech is destroyed during the attack phase before the attack resolves, I cannot attack back.
-4. If you destroy the gyro, the mech will also be destroyed.
-5. When rolling critical damage against a Mech's torso or arms, if the Mech has an item in both blocks of slots (i.e., the first block of six slots labeled "1-3" and the second block of six slots labeled "4-6"), check to see if the second block contains only one item. If so, if the first D6 roll determines that the second block of equipment was damaged, that one and only item automatically takes damage.
-6. All combat is simultaneous, so if Mech A attacks Mech B with two weapons (e.g. two PPCs), it doesn't matter in what order the damage is resolved.
-7. A destroyed 'Mech remains in the destroyed hex, preventing other 'Mechs from entering that hex.
-heat HEAT
-OTHER ACTIONS
-1. Piloting Skill Rolls (PSR) do not stack. If the gyro is hit and the foot actuator is hit in the same turn that you take 20 points or more damage, you get a +5 modifier and do 1 PSR.
-2. No Maneuvering skill roll is required when jumping into a water hex.
-3. A Maneuvering skill roll is required to jump into a forest hex.
-4. Once underwater, a player does not need to make a maneuvering skill roll to enter an adjacent underwater hex.
+Source: https://w.atwiki.jp/battletech/pages/9.html LIVE FETCH: 20261218090000 UTC FILE: pages/bottletech_atwiki_jp/tattleteh_at Wiki_jp_p9_20261218.html TITLE: Common misconception New page creation New page Creation Other) Copy this page and create new page creation This page creation by copying different pages in this wiki This page is created by creating new pages This page child New page creating New wiki Creation Editing Page Editing page Editing Simple version) Change of page name Menu Not displayed Page Editance See/editing Authorities Change of Page Edits Change of the first page This page's edit mode Change of editors Change of headers Upload files to the page to edit new keyword Keyword Keynote Editor Right page of the page To the editor of the RSS feed This page to the editor on the right page of this page This is the list of the most updated keyword changes This page has been updated by the user to the user on the page This list of new page This guide to the new page is the new Wikipedia page This article is the most recent page updated on this page
 
-5. Modifications to maneuvering skill rolls when taking 20 or more points of damage during a phase are cumulative. So if you take 20 points or more of damage, you get +1, if you take 40 points you get +2, and so on.
-6. If a 'Mech tumbles, it tumbles into the adjacent hex indicated by the tumble direction table.
-7. Maneuvering skill rolls made to determine if a MechWarrior is injured after a fall are not modified.
-SPECIAL-CASE RULES
-1. Hidden 'Mechs cannot spot indirect fire.
-WEAPONS & EQUIPMENT
-1. ECM affects streak missiles.
-General games PLAYING THE GAME
-1. Immobile 'Mechs cannot be given movement orders.
-Unless destroyed, the 'Mech can always be selected for movement. Therefore, immobile 'Mechs (see page 18) cannot actually move, but they can choose to move. In other words, by using it as an ``initiative sink'', you can make other mobile 'Mechs take initiative later.
-2. A roll of 12 is always a success, even if the target number is higher than 12, such as an attack or maneuver skill roll. Also, even if the target number is 2 or less, rolling a 2 will result in a failure.
-If the target number is greater than 12, it is impossible to succeed. Similarly, if the target number is less than 2, it cannot fail.
-However, even in the case of automatic success/failure, a roll is required when using a rapid fire weapon or an item with an effect that depends on the result of the roll.
-MOVEMENT
-1. Mechs whose MP reaches 0 for any reason are considered immobile.
-There are some conditions under which a mech will not be considered immobile even if it reaches 0 MP (a hex is 30 meters wide, so even if you can't leave the hex, there's plenty of room for your 'Mech to run amok).
-Immobility, as defined on page 18, is a very special rules status; if the rules don't specifically say that a 'Mech is immobile, it's not immobile.
-2. Mechs can change levels while moving backwards.
-A 'Mech cannot move up or down a hill (change level) while moving backwards (unless the optional rearward level change rule is in effect; see page 15).
-3. Mechs can drive into underwater hexes.
-Mechs cannot drive into underwater hexes that are deeper than 1. Such hexes can only be entered by walking or jumping. However, running movement can be used to change orientation underwater or to move directly from an underwater hex to a land hex.
-4. It costs 2 MP to enter a body of water at depth 1 from a level 0 hex.
-It costs 3 MP to enter a body of water at depth 1 from a level 0 hex.
-It always costs 1 MP to enter any hex. Additionally, it costs 1 MP to change altitude from level 0 to depth 1, and 1 MP to enter an underwater hex at depth 1. Therefore, entering an underwater hex with a depth of 1 requires 3 MP, and that MP must be walking or jumping MP, not running MP, as explained above.
-If a 'Mech attempts to enter an underwater hex at depth 2 from level 0, it will spend 1 MP to enter any hex, 2 MP to go from depth 0 to depth 2 by 2 levels, and 3 MP to enter an underwater hex at depth 2. Total MP consumption is 6MP.
-5. When jumping, you must pay an additional 1 MP for each level you cross. So jumping over a level 6 hex costs 7 MP.
-Jumping costs 1 MP per hex, regardless of the terrain in that hex. As long as the 'Mech has enough MP to legally move through the level of that hex (see Jump Movement, p. 18), it only costs 1 MP to move through/cross that hex, whether it's a clear hex or a level 10 hex.
-6. You can crawl from one hex to another.
-If you become prone for any reason, you can turn around or attempt to stand in that hex, but you cannot crawl into an adjacent hex.
-COMBAT
-1. A 'Mech standing in a forest will be invisible to the enemy if there are two hexes of forest between them, but they can still fire at the enemy 'Mech.
-LOS is only affected by intervening terrain (see page 22), not by the terrain itself where the 'Mech is located (whether attacker or target). Thus, if you stand in one hex of woodland, and there are two hexes of woodland between the 'Mech and its attacker, it will not block LOS in either direction.
-Remember that LOS is always reciprocal. If you can see the target, the target can also see you.
-2. Firing arc is the same as damage arc.
-No two arcs are the same. All published rules have two diagrams explaining the difference on this issue, but we're aware that the diagram illustrating a 'Mech's damage arc leaves a lot to be desired. Below, I have arranged the firing arc diagram and the attack direction diagram, so please check the difference between them.
-Note that the Firing Arc has no blind spots. Every hex belongs to one of four firing arcs.
-3. Mechs can rotate their torsos to change where damage from attackers hits them. If Mech A moves into Mech B's rear damage arc, Mech B can rotate its torso and the damage from Mech A will hit Mech B's left or right side (depending on the direction of the twist).
-Torso rotation only affects the firing arc of a 'Mech's upper body, not the damage arc against that 'Mech. Therefore, you cannot rotate your torso to avoid being shot in the back.
-4. Only those specifically mentioned in the TRO text or other sources can flip their arms (e.g. Rifleman)
-Mechs with designs that lack both hand and lower arm actuators (such as the Urban Mech), as well as OmniMech configurations that lack these actuators, can flip both arms (instead of just one). However, in order to do so, the player must be able to flip both arms. In other words, a Mech whose only arm does not have these actuators cannot flip that arm. It's all or nothing.
-5. Minimum range modifiers do not apply to targets that are exactly at the minimum range. For example, if you fire a PPC (minimum range 3), the minimum range penalty will not apply if the target is 3 hexes away.
-Minimum range always includes the total number of hexes. If the weapon's minimum range is 6 hexes, the minimum range target number modifier is calculated from there. That is, +1 for 6 hexes, +2 for 5 hexes, and so on.
-6. Once you have spotted an indirect fire target, you can use TAG-guided rounds against that target.
-When a TAG (see page 58) hits a target, that target is spotted for indirect fire (see page 30). However, the opposite is not true. Spotting a target for indirect fire does not help with the use of TAG-guided munitions.
-7. You declare an attack for each 'Mech and resolve it immediately.
-Declaration and resolution are separate stages. Only after an attack has been declared by all players does it begin to be resolved.
-8. If the Mech has partial cover, when the attacking player hits the Mech, roll on the Punch Hit Locations table.
-This was the case until 2006, when Total Warfare was released. Now, 'Mechs with partial cover receive a +1 target number modifier, use the standard hit chart, and ignore hits that hit the leg (do not reroll).
-9. A prone 'Mech that has lost an arm can fire its body weapon during the weapon attack phase.
-A prone 'Mech requires both arms to fire torso weapons, but can fire single-armed weapons (unless you use the one-arm prone fire option, see page 30).
-10. Since piloting skill rolls and melee attack hitboxes are the same, a PSR+1 modifier due to a small cockpit, for example, will make mechs' mech attacks more difficult.
-Melee attacks are not maneuver skill rolls. Modifiers that only affect maneuvering skill rolls do not affect melee attacks.
-11. Charge attacks must be made in a straight line to the target and must be made using running movement.
+Contact the operating company (including disabilities, disabilities) message board page search menu bottleneck japanese rules@wiki operation guide new creation edit complete page listing message board registration/login page listings bottlenecks japanese rule@wiki operations guide new generation edit complete pages listing messages board registration /login pages listings botleneck japanic operation rules@wikie message board search menu new generation updates registration/ login management menu new creation new generation page page lists new generation pages etc. copy this page and create new page list and copy the pages within this wiki create new pages and create a new tag this page is created new generation wiki edit edit edit page list editing page list easy edit page changes in the name of the new generation web page list changes in new generation editing this page edit edit this page editing the new changes in this page the right editing of this page this page changes the new edit this new generation of page edit this website edit this one page edit the new page edit right edition of this new page this new edit edit the most recent page edit these changes this page updates this page to this page page edit all the changes this new edition this page make this page change this page
 
-Charging does not have to be done in a straight line or by the shortest route. As long as the charging 'Mech has enough MP, it can bypass terrain or enemy 'Mechs that block your path to your target.
-Charging can be done by walking or running, except by jumping (unless charging underwater, in which case the charging 'Mech can use UMU to charge, see page 35).
-12. When calculating damage for charged attacks, include the target's hex.
-To declare a charged attack, you must be able to pay the required MP to enter the target's hex, but the hex the target is in does not count when determining damage.
-13. A 'Mech can attack with two melee weapons in the same phase.
-Unless you use the Claw (see page 108), you can only make one attack with a melee weapon during the melee attack phase. A 'Mech may punch twice in the same phase, but the punch is not a melee weapon attack (it is a punch attack).
-If using the optional penetration rule (see page 109), you can immediately perform a retractable blade attack after landing a punch with the same arm.
-14. If a Hatchet attack is successful, always roll on the Punch Hit Area table to determine the area of ​​damage.
-Attacks with a hatchet (as well as attacks with maces, swords, and retractable blades) roll on the normal hit table by default. When attacking with one of these four weapons, the attacker can instead choose to roll on the punch or kick hit table, but only if the intent is declared and a +4 target number modifier is applied before the attack roll.
-Only Claw always rolls on the punch hit area table. Flails (and clubs, which are not melee weapons but have their own category) always roll on the normal hit table.
-15. Push attacks may be made against enemy 'Mechs within 3 hexes of the forward arc. You can rotate your torso to push enemies in a side arc.
-Push attacks can only be made against enemy 'Mechs directly in front of the 'Mech attempting the push, and torso rotation does not affect this. If the push attack is successful, the attacker moves into the enemy's hex.
-Damage
-1. The attacking player rolls the part of the critical hit.
-Since the earliest editions of the game, after the attacking player rolls on the critical hit chart, the player whose 'Mech is being damaged must roll to determine the location of the critical hit.
-But as far as we know, no one plays like that. Therefore, the rules have been changed to suit common usage. In other words, the attacker now rolls the critical hit part as well.
-2. Critical hits to empty areas are wasted.
-If a body part receives a critical hit that has nothing available to deal damage at the beginning of the phase (that is, all slots for that body part were inapplicable at the beginning of that phase, see page 46), the critical hit is applied to adjacent body parts as directed by the Damage Transfer Diagram (see page 43).
-3. Damage is resolved as it occurs, so if my 'Mech is destroyed during the attack phase before the attack resolves, I cannot attack back.
-There's a difference between resolving damage and applying the damage's gameplay effects. Always remember that all declared attacks must be resolved. Finally, all players always have a chance to make their declared attack in that phase, even if the attacking 'Mech loses its attacking weapon in that phase or is destroyed in that phase.
-4. If you destroy the gyro, the mech will also be destroyed.
-Although having a gyro destroyed is a huge disadvantage, a Mech without a gyro cannot be destroyed or even considered immobile under standard Battletech rules (see page 18). Even if you use the optional forced retreat rule (see page 81), the 'Mech will not be destroyed if Gyro is destroyed.
-5. When rolling critical damage against a Mech's torso or arms, if the Mech has an item in both blocks of slots (i.e., the first block of six slots labeled "1-3" and the second block of six slots labeled "4-6"), check to see if the second block contains only one item. If so, if the first D6 roll determines that the second block of equipment was damaged, that one and only item automatically takes damage.
-A second D6 roll is always made. If the result is a "roll the die again" result indicating a hit, the entire process for determining which item in which block was damaged starts over.
-6. All combat is simultaneous, so if Mech A attacks Mech B with two weapons (e.g. two PPCs), it doesn't matter in what order the damage is resolved.
-"All combat is simultaneous" is a somewhat misleading statement of the rule that all declared attacks must be resolved. However, the order of resolution is important.
-If a PPC hits Mech B's rear left torso, doing enough damage to destroy any remaining internal structure there (which also destroys the attached left arm), and then a second PPC hits Mech B's left arm, all of that damage is transferred to Mech B's rear midtorso. If the armor and internal structure of the rear center fuselage absorb less than 10 points of damage, Mech B is destroyed.
-However, if the resolution order were reversed (the first PPC hits the left arm, then the second PPC hits the left torso), as long as the left arm still has enough armor or internal structure to absorb 10 points of damage, no damage from these attacks would be dealt to Mech B's midtorso, and Mech B would not be destroyed.
-7. A destroyed 'Mech remains in the destroyed hex, preventing other 'Mechs from entering that hex.
-Destroyed 'Mechs are removed from the map. The wreckage has no effect on the game (unless you use the optional wreckage rule, see page 49).
-heat HEAT
-OTHER ACTIONS
-1. Piloting Skill Rolls (PSR) do not stack. If the gyro is hit and the foot actuator is hit in the same turn that you take 20 points or more damage, you get a +5 modifier and do 1 PSR.
-PSR clearly stacks. A 'Mech that receives a gyro hit, a foot actuator hit, or 20 or more points of damage in the same phase must perform three PSRs, each with a +5 modifier to the PSR (+3 for gyro, +1 for foot actuator, and +1 for 20 or more points of damage).
-The only time a PSR will not get stuck is if a Mech tries to stand without a leg.
-In this case, the 'Mech only needs one PSR, no matter how many PSRs the attempt generates.
-However, any modifiers applied apply to that single roll.
-2. No Maneuvering skill roll is required when jumping into a water hex.
-A PSR is always required each time a water hex is entered.
-3. A Maneuvering skill roll is required to jump into a forest hex.
-There is no PSR required to jump into a forest hex.
-4. Once underwater, a player does not need to make a maneuvering skill roll to enter an adjacent underwater hex.
-A PSR is required each time a 'Mech enters an underwater hex.
-5. Modifications to maneuvering skill rolls when taking 20 or more points of damage during a phase are cumulative. So if you take 20 points or more of damage, you get +1, if you take 40 points you get +2, and so on.
-Under standard rules, whether you take 20 or 200 points of damage in a phase, your modifier is only +1. The above applies only when using the extended damage modification option rule (see page 53).
-6. If a 'Mech tumbles, it tumbles into the adjacent hex indicated by the tumble direction table.
-The 'Mech falls into its own hex. The Fall Direction Table is used only to determine which side the 'Mech has fallen on, so that fall damage can be applied to the correct area.
-7. Maneuvering skill rolls made to determine if a MechWarrior is injured after a fall are not modified.
-All modifiers applied to the PSR that caused the fall are also applied to the PSR to see if the mechwarrior took damage from the fall, with an additional +1 modifier applied for each level or more of the fall.
+This wiki's update RSS This wiki new homepage RSS Help Usage Guide Wiki beginner's guide Basic operation Contact the administrator of this wiki Contact the operating company Contact the operator (non-compliance, disability, etc) atwiki BattleTech Japanese rules@Wiki Common misunderstanding Final update: October 30, 2023 21:40 Bot (page name link) - view Common misconceptions Common miscommunications Common misconduct Common misconsceptions BattleTech has been played for over 30 years, but one of its major flaws is that the rules, especially the rules for BattleMech, have not changed much, but that it has been expanded, not fundamentally changed) Nevertheless, there are many misconception about the impossible rules.
 
-SPECIAL-CASE RULES
-1. Hidden 'Mechs cannot spot indirect fire.
-Hidden 'Mechs can spot indirect fire.
-WEAPONS & EQUIPMENT
-1. ECM affects streak missiles.
-Standard ECM has no effect on Streak Missile Launchers (only Angel ECM does, see page 113). See page 112 for a list of equipment affected by standard ECM.
-Search wiki for "common misconceptions"
-LINE
-share
-Tweet
-Battletech Japanese Rules @ Wiki
-Article menu
-menu
-Top page
-Overview of various rulebooks
-rule level
-rules;
-total warfare
-gameplay
-mech combat
-Examples of unequal moves
-Damage resolution flow
-Part destruction and critical effect
-common misconceptions
-urban warfare
-skidding sideways
-vehicle combat
-infantry combat
-atmospheric combat
-Abstract atmospheric system
-battlefield support
-assets
-air raid
-unit data
-Mech list
-▹Inner sphere (open/close)
-Lightweight
-[] Locust
-[] Stinger
-[] Wasp
-[] Mercury
-[] Commando
-[] Mongoose
-[] Valkyrie
-[] Spider
-[] Urban Mech
-[] panther
-[] Wolfhound
-[] Jenner
-[] Raven
-[]
-Medium weight class
-[] Sentinel
-[] Phoenix Hawk
-[] black jack
-[] Hatchetman
-[] Hunchback
-[] Enforcer
-[] Trebuchet
-[] Century
+2. If the target number, such as attack or pilot skill roll, is higher than 12, it is always successful to give a 12. Also, if the target numbers are less than 2, it will fail if it gives a 2. Move MOVEMENT 1. A mech that has become MP 0 is considered immobile. 2. The mech can make level changes while moving backwards. 3. The mech may run into the hex underwater. 4. From the hexes of level 0 it consumes 2 MP to enter the water depths of 1. If it jumps, it must pay an additional 1 MP each time it exceeds the level. That is, it consumed 7 MP to jump over the hexe of level 6. From the Hex it can move to the other hex.
+
+4. The arm can only be reversed if specifically mentioned in TRO texts and other sources such as Rifleman. 5. The smallest range modification does not apply to targets at exactly the smallest ranges. For example, PPC (minimum range 3) when firing, the minimum range penalty does not applies if the target is 3 hex away. 6. If the target of interim fire is spotted, TAG guided missiles can be used against the target. 7. You can declare an attack for each mech and solve it immediately. 8. If the mech is partially blocked, the attacker will roll in the mid-range when fired on the mech. 9. If the player loses one arm, the mech can fire a stealth weapon in the successful phase of the weapon attack. 10. If the controller and the battlefield can determine the same target, for example, the target must be fixed by the Chess 14.
+
+15. Push attacks can be made against an enemy mech within 3 hex of the front arc. If Jairo is destroyed, the mech is destroyed. 5. When the mech rolls critical damage to the side arc. Damage Damage 1. The player who attacked will roll the critical hit section. 2. Critical hits to nowhere will be wasted. 3. When damage occurs, the damage is resolved, and if my mech is damaged before the attack phase is resolve. 4. If Jairoh is destroyed the mech will also be destroyed.
+
+7. The destroyed mech remains in the destroyed hex, and the other mech prevents it from entering the hex. Heat HEAT and other actions OTHER ACTIONS 1. The pilot skill roll (PSR) does not stack. If the same turn is hit by a jail and a foot actuator hits more than 20 points, the player will perform one PSR with a modification of +5. 2. When jumping into the water hex the pilot skill role is not required. 3. The pilot skills role is required to jump into the forest hex; 4. Once in the water, the pilot skills roll is not necessary to enter the adjacent water hexes. 5. If more than twenty points of damage is received during a phase, the control skills roll correction is cumulative. That is, if more than two hundred points of damages are received, the equipment is not needed. 1. If the equipment in the forest is not received, we need a control skills role. Once in water, control skills are required to enter into the adjacency water hexe. If a controller is not able to control the impact of the missile, the ECSES controls controls the controls and controls if the control controls are not in the correct direction.
+
+The game as a whole PLAYING THE GAME 1. The mobile Mac cannot be given a move command. Unless destroyed, the Mac can always be the object of choice for movement. Therefore, the mobile Mac (see P. 18) can not actually move, but can choose to move. That is, by using it as an "initiative sync", you can reverse and act on the sequence of other mobile Mac initiatives. 2. The target number, such as attack or piloting skills roll, is always successful if it is higher than 12, and the target number is always effective if it's lower than 12. The target numbers are lower than 2, but it will always fail if it gets 2.
+
+The rule of immovability is very specific, as defined on page 18, and is not immovable unless the rule states that the mech is immovaable. 2. The mech can make a level change while moving backwards. It can move backwards and down the hill. It is not possible to make a change of level unless the optional rear-level change rules are in effect. See page 15. 3. The mech may run into a water hex. The mech cannot run into an underwater hex above a water depth. Such a hex can only be entered by walking or jumping. However, it can be used to change direction in the water or to move directly from an undersea hex to a land hex, or to run. 4. The hex at the level of the hex must consume 2 MP to enter a deep water area. The hexes at the depth of water level must be used for entering a deep, and must be converted into a deep hex in order to enter the water level.
+
+If a Meck tries to enter a deep-water hex from level 0, hex consumes 1 MP for each hex to enter, and 2 MP for changing the level from 0 to 2 depths, and 3 MP for entering a deep water hex. The total consumption of the Meck is 6 MP. 5. If you jump, you must pay an additional 1 MP each time you exceed the level. That is, you will need to spend 7 MP to jump over a level 6 hex, regardless of the hex's terrain. The Meck consumes one MP per hex regardless. If you have enough MP to move the hexes level legally, see 18 "jump move", the Mech hex and level 10 hex will only consume 1 MP to overtake the hexe. If the Hex can move in the opposing direction, you can still see the hecks from the other hex 6. If you can't move in any direction, the Mecks can still move in a position that can be seen by the enemy.
+
+LOS is only affected if the terrain between the two is mediated (see P.22), and the terrains with the Meck are not mediated either on the attack side or the target side. So, standing in the forest of one hex and two hex trees between the Mec and the attack party, we recognize that there was a lot of dissatisfaction in the Meccan forest. We must not forget that LOS is always reciprocal. If you can see the goal, you can also see the target. 2. The firing arc is the same as the damage arc. The two arcs are not the same. In this matter, all published rules have two diagrams that explain the difference, but the diagram that explains the damage arch of the Mecs remains much dissatising.
+
+The rotation of the arm can only affect the firing arc of the upper half of the machinery, and does not affect the damage arc to the machine. Therefore, the arm cannot be rotated so that the back cannot be shot. 4. The arm can be rotate only those specifically mentioned in the TRO text and other sources (such as the rifle man) the design of the meck without both the actuators of the arms and lower arms (sucha as the urban meck) and the omnium configuration without these actuators can only be rotating the arm if the arm is not used alone. However, it must be in a state where both arms can be reversed. That is, the mecks of the structures without these activators cannot be reverse the arm. The o-o-o range is the nancing. 5. The maximum range of the PC can be adjusted for the target, i.e. the minimum range of target, the minimum number of targets, including the minimum distance between the target and the target.
+
+If the TAG (see p.58) hits the target, the target is spotted for indirect shooting (see P.30), but the opposite is not true. Spotting the target for indirect fire does not help with using the TAg guided bullet. 7. You declare the attack for each Mac and solve it immediately. Declaration and resolution are separate stages. Once an attack by all players is declared, the first to begin the solution. 8. If the Mac has partial blockage, the attacker will roll in the punch position when the Mac is hit. This was the case until 2006 when Total Warfare was released. Currently, the partial blocking mechanism receives a target number modification, the standard blockage position is used, and the only voltage on the PSPS is not re-rolling. 9. If the machine has lost a weapon, it can use the same weapon, but it is not possible to fire the same weapons, as long as the machine gun has the same firepower.
+
+Combat attacks are not a pilot skill roll. Modifications that only affect the pilot skill role do not affect the combat attack. 11. Charge attacks must be directed to the target, and run movements must be used. Charge must be done in a straight line, and not on the shortest route. As long as the charging mech is equipped with enough MP, it can turn around the terrain or enemy mech that blocks the movement to the goal. Charges can be made on either side of the runway, but only jumps are prohibited except when charged underwater. In this case, the charged mech can be charged using UM. See P.35). See P.35. 12. Charge attack damage is calculated including hex. To declare a charge attack, the target must be charging the MP required to enter the target area.
+
+If the option is to use the penetration rule (see P.109), the attacker can perform a retractable blade attack immediately after hitting a punch with one of these four arms. If the hatch attack is successful, it will always roll in the punch-medium to determine the location of the damage. If a hatch-attack is successful and a target number modification is applied, it always rolls in the mid-point. As with attacks by the Mace, Sord, and the retractability blade, the hatchet attack will roll in a normal midpoint. If an attacker attacks with one or more of these weapons, the attacking player can choose to roll in either the punches or the kicks instead, but this is limited to when the intent is declared before the attack and a four-target number modifier is applied. Only the Crows can roll in midpoint, as well as the maces, the sockets, and not only the battle arms, can roll within the normal range. If players occupy their own weapons, they can always attack within the range of the normal target, and attack from the enemy's front, the enemy can move against the enemy.
+
+From the earliest edition of this game, after the attacking player has rolled through the critical hit determination table, the player of the damaged Mac has been required to roll to verify the critical hits location. However, as far as we know, no one plays such a game. Therefore, the rules have been changed to suit the general usage. That is, the attacker has also rolled the critical hitting portion. 2. The critical hits to no portion will be wasted. Nothing can be damaged at the start of the game. That means, all slots in that portion were not applicable at the beginning of the phase.
+
+If the machine is destroyed, the machine will be destroyed. If the machines are destroyed, it is very unfavorable, but if the machines without the machines were destroyed, they will not be considered to be destroyed or immovable under the standard battletech rules. See p.18). Even if the machine was destroyed, even if the equipment was destroyed. See also p.81.) If the mechanics were to roll critical damage to the body or arm of the machine, if the mechanical machine had items on both blocks of the slot (i.e. the first block of the six slots shown as "1-3" and the second block of all six slots displayed as "4-6") the first blocks would be struck by a second block. If, for example, the first DPC is used to determine which of the first two blocks is not a DPC, the second DPC will be used to decide which equipment is to be strucked, and if the first BPC is given a DAC, the only weapon that will be automatically used to attack the first one, and the first 6D, for instance, will be executed. If all the blocks are struck again, the result will be a second DAC.
+
+"All combat is simultaneous" is a misguided expression of the rule that all declared attacks must be resolved. However, the sequence of resolution is important. If the PPC hits the rear of the left fuselage of the MecB and causes enough damage to destroy all the internal structures remaining there (thus destroying the left arm that is attached), then if the second PPC strikes the left hand of the mecB, the damage is transmitted to the rearmament of the central fuselages of the first Mecb. If a central fitting and the internal structure of the rears of the centre fuselagen can only absorb less than 10 damage, the Mechb is destroyed. However if the sequences of resolution were not reversed, the first PPC is hit the leftarm, and the second Mecba is destroyed the left shoulder arm) and the left is hit by the second mecb, so long as the internal structural damage of the HEATB cannot be absorbed by the left-arm, unless the remaining ACB is removed, and other pieces of the mechanically damaged Mec.
+
+PSR stacks clearly. The same phase requires a jairo hit, a foot actuator hit, and a 20 point or more damaged mechanic to perform three PSRs. Each PSR receives a +5 correction. The PSR is +3 and a 1 and a +20 point damaged by the same turning. The only case where the PSR does not stack is when a legless mechanic stands up. In this case, even if a PSR occurs as the attempt progresses, only one PSR may be required. However, all modifications applied to that PSR are applied to the 1st cycle.
+
+5. If more than 20 points of damage is sustained during a phase, the correction of the control skills roll is cumulative. That is, if more than twenty points of damages are sustaines, +1, +40 points are added if they are sustened. In standard rules, if the damage sustaining a phase is 20 points or 200 points, the adjustment value is only +1. Only when the extension damage correction option rule (see P.53), is used, as above. 6. If the mech is overturned, it overturns adjacent hex indicating the direction of the fall. The mech is also overturning its own hex. The overturn direction is used to determine which side the mech has overturnt and can only be applied to the correct position of the overturner. 7. The control skills performed to determine whether the mechanic is injured by the overture after the overthrow are not modified. The controls performed by the controls are not altered. Each of the underlying weapons can be applied, and the overtaking and overtakes are modified by the underlaying of the SPECS.
+
+1. ECM affects the Strick Missile. Standard ECM does not affect the Stric Missile launcher at all. Only the Angel ECM is affected. See P.113. For a list of equipment affected by the Standard ECMs, see page 112. See "From Common Misconceptions" on Wikipedia.
+
+[] Bushwalker [] Heavyweight [] Rifleman [] Dragon [] Lance-Man [] Kelseider [] Sunderbolt [] Catapult [] Exterminator [] Axman [] Archer [] Warhammer [] Glasshopper [] Gilochin [] Catafract [] Marloader [] Orion [] Black Knight [] Flashman [) Creating Strengthening [] Ousam [] Victor [] Zeus [] Sag [] Battlemaster [] Longbow [] Stoker [] Rocket [] Cyclops [] Hailan [] Bassycloid [] Knight [ ] Atlas [] Club [] Master [] Ranger [] Strike [] Unity Campaign [] Construction of a new type of unmanned artillery weaponry [] Special Forces Operations [] Operation and development of a closed-end crew crew [] Campaigns for the construction of a special forces training and training facility for the United States Army []
+
+[] [] Planetary environment [] Special rules [] Honour of the Clan [] Battlefield support [] Mapping list of specific rules [ ] Opening map pack: Alien World Map Pack: Battle of the Tuskids [] Initial deck Jumpstart [ ] Closing Dragon Fist Jumpback Sword [] Setup Worldview General BattleTech is a term of endearment [ ] Opting list [] Battlemak [] Meckwaria [] Mercenaries [] Clan term of encounter Society/Culture/Technology [ ] Offering Worldview [] Governing Power [] Social and Cultural [ ] Technology [] Water, Food and Resources [ ] Low Star Wars [ ] Star Wars[ ] Openings [ ] Storytelling [ ] The Star Wars League [ [ ] [ [ [ 2003] [ [ 305-02 ] [ 309-02 305-30 ] [ 2005] [ 307-02-30 ] 305-20 [ 306-30 ] (305-30 305 ] [ 505-30] [ 308-30 ] The War of the World War of Independence [ 302-30] 305-40 ] [ 205-302-30 [ 304-30]
+
+Jihad (3068-3080) Dark Age (3081-3150) [] HPG Blackout Ilkran (Hans-Davian) [] Organization/persons, Crowned State of the United States [opened] Draco Union [] Takashi-Krita [] Theodore Krita [) Minob-Tetshala [] Yorinaga-Kreta Free World Alliance [] Yanos-Maric Reira Republic [] Katarina Steiner Federation [] Hans-Davion [] Freedom Justin-Alad Capella Grand Federation [], Romano-Rio Federal Republic (3028-3067) [Hunter Victor Steiner [] Baugh Daukon [], Katharine Steiner[] Davian [] The opening of the Free World Agreement [] Chaim [] Ray [V] Kowalski [] Groundhog [] Greid [] and other members of the Army of the Republic of the South [] Soldier of the Iron and Steel [] Sergeant-General [] Colonel [] Sir Michael [] Garrison [C] and the other members [] of the Royal Armed Forces of the Russian Federation [Special Forces]
+
+In exile, the SLDF [] Alexander Kellensky [] Nicholas Kellenski [] Jerome Winson [] Elizabeth Heisen Clan Wolf [] Ulrich Kellenskie [] Vlad Ward Clan Empire [] Alarik Ward [] Anastasia Kellenskis Wanderwolf [] Ferenc Kellen Clan Jade Falcon [] Martha Pride [] Eden Pride[] Marvina Hesen [] Others Clan Ghost Bear Clan Smoke Shark Clan Novat Clan Stearker [] Kingston Warfare official website [] Other official news: The official website of the Battle of the Line of the Atlantic is the official website for the official Battle of Capernaum and the official page of the official flagship of the American Battle of Cornwall.
+
+Black Jack Dragon Nightstar View most recently updated page 620 days ago Battlefield support: air raid 620 day ago Menu 625 day ago Chaos Campaign: mercenaries 634 day ago Hotspot: esteros 635 day ago hotspot: mukranga 635 days ago Hot spot: torland 635day ago Mac List 675 day ago Weapons and equipment 689 day ago Glasshopper 720 day ago Battlefront support: asset View most recent updated thread + new thread creating popular articles Ranking Mac List Longbow Outsam Commander Kelsey Cyclops Anastasia Hokrensky Black Jack Dragons Nightstar See most recent update of the three pages of King Kong 620 Day ago Battle Battlefield Support: 620days ago News 625 Day ago Newsweekly Newsweekline 625 weekly Newsletter 635 weekly
+
+About the personal name thread - First Sound Mickiwiki Bulletin Boardwiki - First Voice Mickiyekebokaro - First Word Wiki - First Voices Mickiekebokalo - First World Wiki - first voice Mickiwikebokallo - first person Mickiwi - first-name micrkiwiki bulletin boardwiki - first sound Micki wiki bulletin Boardwikebrokalo - first word Micki Wiki bulletinboardwiki - Orylowa - Oriowa - OLYLOWA @wikiwiki Low cost Polish bowler game - first language rules - first hand in how to edit the Polish Bowler Wiki! - first alphabet - Go! first question group @wiki The strongest group - fifth generation MickiMuniety unofficial ranking - Wiki topical ranking and ranking in the Wiki. Now we are collecting topics to check the official database of the newly launched game - Best game in the world - Best Game in the World - Best Playing Game in English - Best of the World at the latest: Playing game @WikiWikiFundMe
+
+VCRSTORY is a recent access ranking for Wiki. Not only do we see it, but we'll add it! VCRSTORY in short, Arcadia RPG @wiki 活傳 Japanese language abstractwiki Slime Ranch unofficial abstract wiki SURGE Town abstractwikicurtybetters, retired knights and daughters, and the pioneering colony abstract Wiki original sound micwiki billboardwiki hyperflip description Wiki Auto Drill: Galaxy @wiki ReLife (relive) @wiki more popular Wiki ranking at wiki.
+
+PUKEY GODDESS SHOT TRICK - AnonymousWiki (formerly known as PUKEy GODDES SHO TRICK) - AnonimWiki - AnonymGang - VCRSTORY Summarywiki Participants list - VCRSTORY summary wiki Tatta rating list - Monster survival@wiki MOZU - The following is a summary of @wiki Foxy Tempest - VCCRSTory summaries: SHENRIR - VCSTORy and VCRSTORTY Summing up the entire list of participants at this wiki's TOP full page at the wiki at the use of the terms of privacy policy 2019 at AtWiki, Inc.

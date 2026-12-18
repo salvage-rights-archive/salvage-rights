@@ -3,272 +3,32 @@ Source file: pages/btbooks_ru/btbooks_ru_forum_t7343_20261218.html
 Title: Конференция Библиотеки Battletech • Просмотр темы - Порхай как бабочка, жаль как пчела!
 Source URL: http://forums.btbooks.ru/viewtopic.php?t=7343
 Source language: Russian (ru)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 12810 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (12810 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7343
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/btbooks_ru/btbooks_ru_forum_t7343_20261218.html
-TITLE: Battletech Library Conference • View topic - Float like a butterfly, sting like a bee!
-Battletech Library Conference
-forums.btbooks.ru
-Skip
-Advanced Search
-List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
-Change font size
-Print version
-FAQ
-Total awards
-Registration
-Login
-Float like a butterfly, sting like a bee!
-Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
-Moderator: Siberian-troll
-Reply
-Posts: 5
-• Page 1 of 1
-Reply with a quote
-Float like a butterfly, sting like a bee!
-Strange_novice » 29 Oct 2022, 02:47
-Instead of a preface: “Drozd” is dedicated to the development of PAL. Know, bro, your business is not forgotten!
-Good afternoon, ladies and gentlemen! Today the advanced development department of Strange Industries is with you again. And we want to propose to your strict judgment a new concept of a light combat mech. The highlight of the design is the increased attention to the rationality of the armor space and super-maneuverability during jumping maneuvers! We all know very well that light fur on the battlefield is fed by the legs. If you're slow, you're dead. We suggest looking at things more broadly and adding a third dimension to the ability to maneuver. Yes, ladies and gentlemen, you heard right, the preferred method of movement on the battlefield of our design is jumping. And we will tell you how it works!
-Let’s make a reservation right away: modern solutions require the use of high technology. Our promising development is no exception. Although our 'Mech is not traditionally an Omnis, all its models have the same design, even the tonnage for armament is the same. This allows refits to be carried out without significant costs. Standard armor is also traditionally used to reduce logistics costs. As they say, it is better to see once than to read an advertising brochure a hundred times. Let's take a closer look at our promising development!
-At the heart of our combat vehicle is a 35-ton endosteal humanoid chassis. There is a complete set of actuators in hand. Obviously, this is light class fur. An extra-light 245-rated engine allows us to move at a maximum speed of 118.8 km/h, 7 jump engines allow us to make short flights. Maneuverability is complemented by an experimental partial wing, which increases the jump distance in standard atmosphere and promotes more efficient heat dissipation from the combat vehicle. The extra-light gyroscope allows you to maintain a vertical position and saves a lot of weight. 6.5 tons of standard armor are responsible for protection against incoming damage. All front locations except the head will withstand intra-sphere PII, and the legs and center torso will withstand a projectile from a Gauss cannon. The cooling system includes 10 double coolers, taking into account the additional heat removal from the partial wing, this is quite enough. Jump engines are located in the legs and right torso, and the left one contains the 10th double cooler.
-As you can see, our combat mech is well protected and very mobile. (7/11/9) There are 10 tons and 7 free crits left for weapons and equipment. At the same time, we plan to spend most of the time jumping around the battlefield. The reasons for being in the air lie in the features of the combat vehicle, which will be indicated a little later. So, with such introductory information, the choice is quite obvious - the weapons will consist of pulsating lasers. So, let's move on to the review of our models:
-Bumblebee BBB-01
-Base Tech Level: Experimental (IS)
-Level Era
-Experimental-
-Advanced -
-Standard 3145+
-Tech Rating: F/X-X-X-D
-Weight: 35 tons
-BV: 1.062
-Cost: 6,430,410 C-bills
-Movement: 7/11/9
-Engine: 245 XL
-Double Heat Sinks: 10 [23]
-Gyro: XL Gyro
-Internal: 58 (Endo-Steel)
+SoURCE: http://forums.btbooks.ru/viewtopic.php?t=7343 LIVE FETCH: 20261218090000 UTC FILE: pages/btbocks_ru/btbook_ru_forum_t7342_20261218.html TITLE: Battletech Library Conference • View the topic - Porhai as a butterfly, sorry as a bee!
 
-Armor: 104/119
-Internal Armor
-Head 3 8
-Center Torso 11 15
-Center Torso (rear) 5
-Right Torso 8 10
-Right Torso (rear) 3
-Left Torso 8 10
-Left Torso (rear) 3
-Right Arm 6 10
-Left Arm 6 10
-Right Leg 8 15
-Left Leg 8 15
-Weapons Loc Heat
-Small Pulse Laser RA 2
-Small Pulse Laser LA 2
-Medium Pulse Laser LT 4
-Medium Pulse Laser RT 4
-Medium Pulse Laser LT 4
-Medium Pulse Laser RT 4
-Equipment Location
-Partial Wing LT
-The first model of the "bumblebee" uses as its main weapon a quartet of medium pulsating lasers, located in pairs in the left and right torso. One could argue about the firing arcs, but for a mech that makes constant jumps this should not be a problem. The weaponry is complemented by a pair of small pulsating lasers, one in each hand. The cooling is enough to jump at full range and fire medium pulsating lasers. Small ones are connected as needed.
-The second model of the "bumblebee" reduces the number of barrels and damage in order to increase accuracy. The basis of the weapon circuit is 2 medium pulsating lasers of variable frequency. On the one hand, we only make four hit rolls versus the first model's six. On the other hand, the chances of hitting a target and damage to one location at close range increase. A good choice for sharp shooters. (at a noticeably lower BV)
-Bumblebee BBB-02
-Base Tech Level: Experimental (IS)
-Level Era
-Experimental-
-Advanced -
-Standard 3145+
-Tech Rating: F/X-X-X-D
-Weight: 35 tons
-BV: 867
-Cost: 6,646,410 C-bills
-Movement: 7/11/9
-Engine: 245 XL
-Double Heat Sinks: 10 [23]
-Gyro: XL Gyro
-Internal: 58 (Endo-Steel)
-Armor: 104/119
-Internal Armor
-Head 3 8
-Center Torso 11 15
-Center Torso (rear) 5
-Right Torso 8 10
-Right Torso (rear) 3
-Left Torso 8 10
-Left Torso (rear) 3
-Right Arm 6 10
-Left Arm 6 10
-Right Leg 8 15
-Left Leg 8 15
-Weapons Loc Heat
-Small Pulse Laser RA 2
-Small Pulse Laser LA 2
-Medium VSP Laser RT 7
-Medium VSP Laser LT 7
-Equipment Location
-Partial Wing LT
-The third model takes a step to the side. Towards electronic warfare. We are reducing the number of medium pulse lasers to 3. To slightly increase the chances of hitting, we use X-pulse lasers. Two in the right torso and one in the head location. The place in the left torso is occupied by the electronic warfare system "angel". The auxiliary weapons in the hands remain unchanged.
-Bumblebee BBB-03
-Base Tech Level: Experimental (IS)
-Level Era
-Experimental-
-Advanced -
-Standard 3145+
-Tech Rating: F/X-X-X-E
-Weight: 35 tons
-BV: 1.253
-Cost: 7,564,410 C-bills
-Movement: 7/11/9
-Engine: 245 XL
-Double Heat Sinks: 10 [23]
-Gyro: XL Gyro
-Internal: 58 (Endo-Steel)
-Armor: 104/119
-Internal Armor
-Head 3 8
-Center Torso 11 15
-Center Torso (rear) 5
-Right Torso 8 10
-Right Torso (rear) 3
-Left Torso 8 10
-Left Torso (rear) 3
-Right Arm 6 10
-Left Arm 6 10
-Right Leg 8 15
-Left Leg 8 15
-Weapons Loc Heat
-Small Pulse Laser RA 2
-Small Pulse Laser LA 2
-Medium X-Pulse Laser HD 6
-Medium X-Pulse Laser RT 6
-Medium X-Pulse Laser RT 6
-Equipment Location
-Partial Wing LT
-Angel ECM Suite LT
-This model has the greatest combat value of the three, because we can now disrupt the enemy's C3 network. At the same time, the electronic warfare "angel" can impede the operation of enemy sensors and thereby reduce the chance of hitting our combat vehicle.
+Good morning, ladies and gentlemen! Today we are again with the forward-looking development department of Strange Industries. And we want to offer you a new concept of light combat fur to your strict court. The highlight of the design is the increased attention to the rationality of the barbed space and super-manifestity during the jump maneuvers. We all know perfectly well that light combat furs are fed by the feet. If you're slow, you've died. We suggest you take a closer look at things and make a third-dimensional maneuver possible.
 
-Ladies and gentlemen, now that you have an idea of ​​the capabilities of our promising development, I would like to separately mention some design features that make our fur stand out from its fellow craftsmen. So. Firstly, the ideological inspirer of our fur was old Urbi. And although the grateful descendant ran far away (or even jumped) from his ancestor, he still inherited one trait without any reservations. A rational approach to placing equipment in the armored space allowed us to radically reduce the silhouette of our fur. Which makes it significantly more difficult to hit it in combat conditions. The thrust vector control system during jumps has also been significantly improved. This allows you to seriously deviate from the original trajectory, which also makes it difficult for the enemy to hit the fur. The development also has minor drawbacks, mainly related to auxiliary weapons. Nevertheless, you will not regret ordering this promising sample from us.
-P.S.
-Quirks: Low profile, Nimble jumper, Non-standard parts, Poor life support, Poor cooling jacket*2 (small pulse lasers), Innacurate weapon*2 (small pulse lasers).
-Thus, from a jump we apply a self-hit modifier of +6 for the first and second models
-(+3 for jump distance, +1 for jump, +1 for low silhouette, +1 for maneuvers during a jump (nimble jumper))
-and +7 for the third model if it is possible to interfere with enemy sensors using an electronic warfare system.
-(+3 for jump distance, +1 for jumping, +1 for low silhouette, +1 for maneuvers during a jump (nimble jumper) and +1 for ghost targets on a successful EW alt mode "angel" check)
-Our mech is quite a difficult target for the enemy! Buy our furs and stay with us!
-Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
-Strange_novice
-Encyclopedist
-Messages: 1608
-Registered: 14 Apr 2014, 13:44
-From: St. Petersburg
-Thanks(a): 1935 times.
-Thanked: 1112 times.
-Return to top
-Reply with a quote
-alex56 » Oct 29, 2022 2:15 pm
-Strange_novice
-Does “Low profile” give +1 in “classic” too?
-It’s just on Sarn that it’s indicated that this is a rule for an Alpha strike.
-“What can you offer a generation that grew up learning that rain is poisonous and sex is deadly?”
-alex56
-Encyclopedist
-Messages: 1512
-Registered: 13 Aug 2010, 09:30
-Thanks (a): 1393 times.
-Thanked: 265 times.
-Awards: 1
-Return to top
-Reply with a quote
-Little Scorpio » 29 Oct 2022, 16:42
-alex56, gives
-Rp.: Acidum Ascobrinici 96% -- 100500
-D.t.d. No. ∞
-S. Take until full
----------------------------------------------
-The certificate is valid upon presentation of a certificate confirming the availability of the certificate
-z.y. Your logic sucks, bro.
-Little Scorpio
-Moderator
-Messages: 13124
-Registered: 27 Mar 2007, 22:52
-From: cute sunny Herotitus, New Hedon, Big Boobs Street, 17
-Thanks (a): 2668 times.
-Thanked: 6184 times.
-Awards: 3
-Website
-Return to top
-Reply with a quote
-DoubleGreen » 02 Nov 2022, 09:38
-On a 35 ton chassis you can assemble a better mech, 8/12/10 jumping at +5 without quirks, or 7/11/7 without a wing on a light engine.
-DoubleGreen
-Advanced Reader
-Messages: 1068
-Registered: 25 Jun 2009, 19:09
-From: Terra
-Thanked(s): 274 times.
-Thanked: 225 times.
-Awards: 2
-Website
-Return to top
-Reply with a quote
-Strange_novice » 02 Nov 2022, 14:55
-If you collect 8/12/10, then 7.5 tons will remain for service. This is only if you score with small pulses.
-Added after 14 minutes 44 seconds:
-Well, in principle, of course, you can leave two medium pulsating ones and put three small x-pulses. In terms of heating, it fits in quite well, and in terms of weapon ranges it’s also almost identical. You can apply for piloting. Plus half a ton of armor can be added at the same time.
+We'll talk about it right away, modern solutions require the use of high technology. Our promising development is no exception. Although our fur is not traditionally an omnis, all its models have the same design, even the same weapon tonnage. This allows for re-refining without significant costs. It's also traditionally used standard armor to reduce logistics costs. As they say, it's better to see once than to read a hundred times a promotional brochure. Let's take a closer look at our promising design!
 
-And you can jump +7 to hit yourself with all the quirks. Interesting idea, thanks!
-Bumblebee BBB-X
-Base Tech Level: Advanced (IS)
-Level Era
-Experimental 3070-3079
-Advanced 3080+
-Standard -
-Tech Rating: F/X-X-E-D
-Weight: 35 tons
-BV: 1.012
-Cost: 6,940,260 C-bills
-Movement: 8/12/10
-Engine: 280 XL
-Double Heat Sinks: 10 [23]
-Gyro: XL Gyro
-Internal: 58 (Endo-Steel)
-Armor: 112/119
-Internal Armor
-Head 3 8
-Center Torso 11 15
-Center Torso (rear) 5
-Right Torso 8 12
-Right Torso (rear) 3
-Left Torso 8 12
-Left Torso (rear) 3
-Right Arm 6 12
-Left Arm 6 12
-Right Leg 8 15
-Left Leg 8 15
-Weapons Loc Heat
-Medium Pulse Laser LT 4
-Medium Pulse Laser RT 4
-Small X-Pulse Laser LA 3
-Small X-Pulse Laser RA 3
-Small X-Pulse Laser HD 3
-Equipment Location
-Partial Wing RT/LT
-Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
-Strange_novice
-Encyclopedist
-Messages: 1608
-Registered: 14 Apr 2014, 13:44
-From: St. Petersburg
-Thanks(a): 1935 times.
-Thanked: 1112 times.
-Return to top
-Show messages for: All messages 1 day 7 days 2 weeks 1 month 3 months 6 months 1 year
-Sort field Author Posting time Title ascending descending
-Reply
-Posts: 5
-• Page 1 of 1
-Ve
+The main feature of our combat engine is a 35-ton endostal humanoid chassis. It has a full set of actuators in its hands. It is obviously a lightweight fur. The 245-inch extralogical engine allows us to move at a maximum speed of 118.8 km/h, 7 jump engines allow us to make short flights. The maneuverability is complemented by an experimental partial wing that increases the jump distance in the standard atmosphere and facilitates more efficient heat dissipation from the combat engine.
+
+As you can see, our fighter jets are well protected and very mobile. (7/11/9) We have 10 tons and 7 free crystals left on the weapon and equipment. We plan to jump on the battlefield for most of the time. The reasons for being in the air are the features of the fighter that will be specified later. So, with this kind of introduction, the choice is quite obvious - the weapon will be pulsed lasers. So let's move on to our models: Bumblebee RA BBB-01 Tech Base: Right Location Experimental (IS) Era Experimentary Level - RT Standard 3145 Rating: F/X-X-D Weight: RT X-X Weight of the machine: RTX-Torso: 1,043 6, LTX-Left Left-Last-Steam 15/11 Pulse Pulse Engine: Pulse Height: 2 Height, Height of Light: 10 Height (Light: 108, Height 108, Weight 109, Height 58, Heights: 109, Weight 59, Heights of Light) 3 Height 2 Heights, Heights 108, Light: 5 Height 4 Height 8 Height 3 Heights 4 Heights 5 Heights 8 Heights 6 Height 6 Heights 7 Height 7 Heights 11 Height 11 Heights 15 Height 15 Heights 20 Height 20 Heights
+
+The first "shell" model uses a quartet of medium pulsating lasers paired in the left and right half-torse as the main weapon. The second "shel" model reduces the number of shells and the damage to increase the accuracy of the experimental weapon. A base of the scheme is made up of two medium pulsing lasers of one in each hand. The cooling is enough to jump at full range and shoot from the medium pulsating lasers. The small are connected as needed. The other "shells" model decreases the number and damage to improve the accurate level of the weapon.
+
+Internal Armor Head 3 8 Center Torso 11 15 Center Torse (rear) 5 Right Torso 8 10 Right Torse 3 Left Torso (real) 3 Left torso 8 11 Left Torse 6 10 Right Arm 6 10 Left Arm 6 11 Right Leg 8 15 Weapons Loc Heat Small Pulse Laser RA 2 Small Pulce Laser LA 2 Medium VSP Laser RT 7 Medium vSP Laser LT 7 Equipment Loc Partial Wing LT Third model takes a step to the side. To the side of the REB. We reduce the number of average pulsating lasers to 3 to the rear. To slightly increase the chances of hitting, we use X-pulse lasers. Two in the right torse and one in the head location. The left-hand seat is occupied by the RB systems "Left Torso Left Tortoise" In the use of the Left Torsa Laser Engine, the REDT Torso Center (REDTOR) REDTO 1010 (REBTOR), the RRTO 1025 (R) RRTOR, REDTER, RR, REBT, REMTOR: REDATR, TON, RIGHTOR, TOR, BTROR, TRON, TRO, RX, RATR: RR: 510810 (TORTORR: 810), RR) 3R: 10/58 (R: 20/104 (RR) 5/5 (RIBTOR; REDTEX) REM: REMR: 3/5 (T: REBR: 11), REDR: 4/5 (r: RIBT: 5/5R: 6/1), REMER, RIB: RETR: 15), REBt: REC: RAT: REL: Rated by REDIT: RTE: RIT: 5 to the right Torso, RET: RIGH: R RED, Rated to the REM, RITR:
+
+Small Pulse Laser LA 2 Medium X-Pulse Laser HD 6 Medium x-Purse Laser RT 6 Mediam X-pulse laser RT 6 Equipment Loc Partial Wing LT Angel ECM Suite LT This model has the greatest combat value of the three because we can now interfere with the enemy's C3 network.
+
+Ladies and gentlemen, now that you have an idea of the potential of our future development, I would like to mention in particular some of the design features that make our fur stand out in the lightweight coworking environment. So, first of all, our fur was inspired by old Urbi. And while the grateful stream has largely escaped (or even leapt) from its ancestor, it still has one trait that it has inherited without any reservations.
+
+So we jump on the +6 for the first and second models (+3 for the jump distance, +1 for the jumping distance, +1 for the low silhouette, +1 to the jump time maneuvers) and +7 for the third model if we can interfere with the opponent's sensors using the REB system. (+3 to the jump time, +1 in the jumptime, +1 out of the low-silhouette and +1 in ghost targets in the alternative REB "angel" mode check) Our fur is a pretty difficult target for the opponents! Buy our fur and stay with us! The challenge is how to succeed again.
+
+Thanked (a): 1393 times Thanked: 265 times. Awards: 1 Return to the beginning Reply with a quote Little Scorpio  29 oct 2022, 16:42 alex56 , gives Rp.: Acidum Ascobrinici 96% -- 100500 D.t.d. No ∞ S. Accepted until full envelopment --------------------------------- Reference is valid on presentation of a reference on the existence of the reference called Your logic sucks, bro. Little Scorpion Moderator Message: 13124 Registered: 27 march 2007, 22:52 Oda: bearer of the sun Herotitis, New-Ged, Great Silk Road, without envelopes (n): 0217 minutes: 02:12:58 to 02:12:28, 25/12: 25:58 Towards the end of the day, it is easy to move to the site, please read: 08/108 / 07/07/08/2022, 08/08 / 08/08/02/08/02: 02/02/02: 00:58 + 08/05: 005: 008: 009: 007: 002: 004: 006: 003: 001: 008: 008 to the website, please note: 00: 0010: 0058: 0068: 0000: 0055: 0050: 0054: 0085: 0048: 0088: 0080: 0057: 0086: 0087: 0082: 0078: 0084: 0077: 0089: 0065: 0067: 0028: 0081: 0011: 0075: 0038: 0059: 0012: 0099: 0079: 0070: 00 to the start of the site to the next day, please join the site and please joined by the site
+
+In principle, you can of course leave two medium pulsers and put in three small x-pulses. By heating it fits perfectly, by the range of the weapon almost one at a time. For piloting you can also throw in. Plus half a ton of armor can be added at the same time. And you can press +7 to get to it by yourself with all the quirks.
+
+Thank you: 1935 times Thank you 1112 times. Return to the beginning Show messages for: All messages 1 day 7 days 2 weeks 1 month 3 months 6 months 1 year Sorting field Author Time of posting Headlines for decline increase Reply messages: 5 • Page 1 of 1 Return to Angar Customs Go to: Select forum -------------------------- General forum News of the universe Battletech General forum Battlecorps.ru Funfiction, fanfiction.

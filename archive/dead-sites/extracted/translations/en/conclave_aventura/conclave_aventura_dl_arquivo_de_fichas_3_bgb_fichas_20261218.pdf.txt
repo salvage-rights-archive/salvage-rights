@@ -3,51 +3,10 @@ Source file: pages/conclave_aventura/conclave_aventura_dl_arquivo_de_fichas_3_bg
 Title: Arquivo+de+fichas+3+-+BGB+fichas.pdf
 Source URL: http://www.mediafire.com/file/5nuc2lm7pj2o982/Arquivo+de+fichas+3+-+BGB+fichas.pdf/file
 Source language: Portuguese (pt)
-Method: Google Translate public endpoint (gtx), machine translation.
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
 Coverage: full extracted text (1737 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: http://www.mediafire.com/file/5nuc2lm7pj2o982/Arquivo+de+fichas+3+-+BGB+fichas.pdf/file
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/conclave_aventura/conclave_aventura_dl_arquivo_de_fichas_3_bgb_fichas_20261218.pdf
-TITLE: File+file+3+-+BGB+fichas.pdf
-Qty type Loc Dmg Sht Med Lng
-1 HD Medium Laser 5 3 6 9
-1 SMR 6 PE 2/ml 3 6 9
-1 Large Laser RA 8 5 10 15
-Ammo Type Shots
-          SEM 6 15
-Qty type Loc Dmg Sht Med Lng
-1 Large Laser RA 8 5 10 15
-1 Medium Laser LA 5 3 6 9
-1 Medium Laser RA 5 3 6 9
-2 Small Laser RT 3 1 2 3
-2 Machine Gun CT 2 1 2 3
-Qty type Loc Dmg Sht Med Lng
-1 Large Laser RA 8 5 10 15
-1 Medium Laser LA 5 3 6 9
-1 Medium Laser RA 5 3 6 9
-2 Small Laser RT 3 1 2 3
-2 Machine Gun CT 2 1 2 3
-Qty type Loc Dmg Sht Med Lng
-1 Large Laser RA 8 5 10 15
-1 Medium Laser LA 5 3 6 9
-1 Medium Laser RA 5 3 6 9
-2 Small Laser RT 3 1 2 3
-2 Machine Gun CT 2 1 2 3
-Qty type Loc Dmg Sht Med Lng
-1 Medium Laser RA 5 3 6 9
-1 Medium Laser LA 5 3 6 9
-2 Medium Laser RT 5 3 6 9
-1 Small Laser HT 3 1 2 3
-1 Autocannon RT 10 5 10 15
-Qty type Loc Dmg Sht Med Lng
-1 Medium Laser RA 5 3 6 9
-1 Medium Laser LA 5 3 6 9
-2 Medium Laser RT 5 3 6 9
-1 Small Laser HT 3 1 2 3
-1 Autocannon RT 10 5 10 15
- This supplement was created and illustrated by Erivaldo Fernandes da Silva for
-free use with Images Based on artwork from the Battletech Book, can be
-reproduced and shared but cannot be commercialized, this
-Material is governed by the terms of the CC BY-NC-ND 4.0 license.
+The Commission has decided to adopt a decision on the conclusion of the Agreement on the European Economic Area, which is the basis of the European Convention on Contracts for the Protection of Human Rights and Fundamental Freedoms, and to adopt the following measures:
+
+2 Laser M dio RT 5 3 6 9 1 Small Laser HT 3 1 2 3 1 Autocannon RT 10 10 15 Qty type Loc Dmg Sht Med Lng 1 Laser M Dio RA 5 3 3 69 1 Laser m dio LA 5 3 6, 9 2 Laser m Dio RT 5 6 9 2 Small Laser RT 3 1 2, 3 1 Autocannon RT 10, 5 10 15 This supplement was created and illustrated by Erivaldo Fernandes da Silva for free use with Art Based Images from the Battletech Book, it can be reproduced and shared but not marketed, This material is subject to the terms of the CC BY-NC-ND 4.0 license.

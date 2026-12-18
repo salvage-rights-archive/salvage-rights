@@ -3,120 +3,36 @@ Source file: pages/campbthist/campbthist_post_1_missao_goderich_20261218.html
 Title: Campanha Battletech Histórias: 1-missao-goderich
 Source URL: https://www.campbthist.club/post/1-missao-goderich
 Source language: Portuguese (pt)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 15494 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (15494 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://www.campbthist.club/post/1-missao-goderich
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/campbthist/campbthist_post_1_missao_goderich_20261218.html
-TITLE: Battletech Campaign Stories: 1-missao-goderich
-top of page
-Login
-Home
-What is it?
-Rules
-Prelude
-Inner Sphere Missions
-Exodus Missions
-Posts
-Podcast
-Groups
-Chronology
-Members
-My Hangar
-Files
-Quiz
-Map Creation
-More
-Use tab to navigate through the menu items.
-All Posts
-First War of the Succession
-Second War of Succession
-Exodus
-Search
-1st Goderich Mission
-CBH
-Jan 19 2025
-9 min read
-Updated: Feb 23 2025
-Battletech Campaign Stories
-United in Fury
-Attackers [Players]
-Federated Suns - 7th Lancers Crusis
-Defenders [AI MegaMek]
-Draconis Combine
-2797, October 1st, 9 am - Goderich
-With the words still echoing, Captain Alexander Dresari and Major Liana Sato reflected on the years of occupation and resistance. Goderich, once a thriving fortress in the Federated Suns, now housed only the wreckage of battalions wounded and exhausted by the continued invasion of the Combined Draconis. The offensive that Jinjiro Kurita launched in 2791 had crushed and weakened the outer systems of the Federated Suns, and Goderich had become a refuge for survivors of the massacre at Kentares and the devastating clashes in neighboring systems. Among them, three regiments stood out that refused to give up: the 3rd Deneb Light Cavalry, the 7th Crucis Lancers and the 20th Syrtis Fusiliers.
-These regiments were all that remained of forces that once inspired respect and fear. Exhausted, yes – but determined. When news of Kentares arrived, the shock was devastating, but the revolt grew into a force that united soldiers, civilians and mercenaries. In the hearts of every man and woman in Goderich, fury and pain coalesced into a single flame of vengeance.
-The makeshift base at Goderich was packed with the sounds of battle preparations. An aura of charged tension pulsed as soldiers and technicians hurried about, checking Mechs, checking weapons and adjusting armor. The remaining forces of the 7th Crucis Lancers, still scarred by the horrors of Kentares, were accompanied by hired mercenaries and local resistance leaders. It was the beginning of a new era of war, of resistance, and, above all, of revenge.
-The company leaders had gathered in one of the hangars, with a holographic table in the center projecting a detailed image of the base of the 6th Sword of Light, Goderich's occupant. The atmosphere among the commanders was heavy, and mutual anger against the Kurites was evident. Captain Alexander Dresari, of the 7th Crucis Lancers, began the meeting on a somber note.
-"Everyone has heard about Kentares," Dresari said, looking the commanders in the eye. "The massacre of our people was cruel, inhumane... and every Mechwarrior here knows what that means. They think our morale has been destroyed, that our strength is in decline. But today, in Goderich, they will discover otherwise."
-The commander of the local forces, a veteran known as Major Liana Sato, nodded in agreement. "Captain Dresari, my men and I will not forget Kentares. The citizens of Goderich, like all Federated Suns, are outraged. 'Remember Kentares' has become a cry we cannot ignore. We have men willing to fight on every corner, on every street. But we face the 6th Sword of Light and its ruthless commander, Tai-sa Hiro Tanaka, a man who will do anything to keep Goderich under Kurita control."
+Source: https://www.campbthist.club/post/1-mission-goderich LIVE FETCH: 20261218090000 UTC FILE: pages/campbtist/campc_post_1_mission_goderiche_20261218.html TITLE: Battletech Campaign Stories: 1-mission-Goderich top of page Login What is it? Rules Prelude Missions Interior Sphere Missions Exodus Posts Podcast Groups Members My Hangar Chronology Archives Quiz Creating Maps More Use tab to navigate through the menu items.
 
-At this moment, the mercenary commander, Lionel Drake, intervened in a deep and calculating voice. "Commander Sato, Captain Dresari, my MechWarriors can make a difference in this mission. But we need an audacious plan to breach the Combine's defenses. If this is revenge we all want, then let's do it right. Our forces will attack the base from the inside out. I want our heavy artillery to divert the enemy's attention, while we infiltrate a strike team directly into their control center."
-Dresari nodded in approval. "The idea is simple, but it needs precision. Each unit must know exactly where to position themselves. We will divide into three main forces: our front line, led by my Orion, will attract the bulk of the 6th Sword of Light's forces to the northern perimeter. The second wave, under your command, Lionel, must flank and destabilize the Kurites on the side, and Major Sato's squad will be our line of penetration, targeting the base's energy core."
-The base's hologram showed an update: units of the 6th Sword of Light on patrol around the eastern perimeter. It was a fortified structure, with elevated sniper positions and automated missile turrets. Each step needed to be calculated to avoid unnecessary casualties.
-Liana Sato looked at her allies and, with a slight smile, murmured: "May the legends about us be true. If we fail, may it be in glory. If we win, may Kentares be avenged."
-The sound of alarms announced that the moment was near. Dresari looked around and, raising his voice, made the last call: "There will be no retreat. No one will flee from this battle. 'Remember Kentares!'"
-A chorus of united voices responded, filling the hangar. Each warrior knew what was at stake. Every Mechwarrior understood that this mission was not just for Goderich, but for every man, woman, and child lost in the massacre. "Remember Kentares!" echoed like a promise and a curse to the Kurites.
-With Dresari's words still hanging in the air, the forces prepared to attack. Victory was uncertain, but the fire of revenge burned in everyone's hearts – and the 6th Sword of Light would soon feel the weight of that wrath.
-Situation
-In October 2797, on the planet Goderich, the remaining forces of the 7th Crucis Lancers, 3rd Deneb Light Cavalry, and 20th Syrtis Marines, along with hired mercenaries and local resistance leaders, banded together to retaliate for the occupation of the Draconis Combine. Motivated by the recent Kentares Massacre, these units plan a coordinated attack on the base of the 6th Sword of Light, commanded by the ruthless Tai-sa Hiro Tanaka. The objective is to destabilize the Kurite forces in Goderich, destroying the enemy base and eliminating the Mechs present.
-The operation will be divided into three fronts: a main force, designed to attract defenses to the north; a second wave, tasked with flanking and destabilizing the enemy; and a penetration team, which will seek to reach the base's energy core. This mission is crucial to initiating Goderich's liberation and avenging the atrocities committed in Kentares.
-This battle recreates the historical events of Goderich, which took place on October 1, 2797, during the First War of Succession. After the tragic Massacre of Kentares, the resistance of the Davion population and military forces leads a relentless revenge against the Draconis Combine.
-Game Setup
-Use the MegaMek program, https://megamek.org/ to serve as a base for the game.
-For in-person games, place map sheets as similar as possible to the map shown below.
-Place the players on team 1 – Attackers, hired by Sóis Federados - 7º Lanceiros Crucis (infiltration team)
+With the words still echoing, Captain Alexander Dresari and Major Liana Sato reflected on the years of occupation and resistance. Goderich, once a prosperous fortress in the Federated Soles, now housed only the wreckage of wounded and exhausted battalions by the continuing invasion of the Combined Draconis. The offensive that General Kurita launched in 2791 had crushed and weakened the external systems of the Federed Soles and Goderichi had become a refuge for survivors of the massacre at Kentares and the devastating fortresses in the nearby systems.
 
-The MegaMek GM or administrator must create a 2nd player, being team 2 - Defenders, controlled by the AI (Princess), to represent the Draconis Combine (base defending units)
-The MegaMek GM or administrator must create a 3rd player, being team 2 - Defenders, controlled by the AI (Princess), to represent the Combined Draconis (Units of the 6th Sword of Light that were attracted to the north, but upon realizing the invasion at the base they returned)
-The MegaMek GM or administrator must create a 4th player, being team 1 - Attackers, controlled by the AI (Princess), to represent the 7th Crusis Lancers (Commander Dresari's Team)
-Map
-Download Map for MegaMek
-The maps used are official maps from the Battletech game universe, the map on the left is Open Terrain 2, the central map is Forward Base and the map on the right is Open Tarrain 3. For face-to-face games, place the map sheets as similar as possible to the map shown above.
-Attackers [Players]
-Federated Suns - 7th Crusis Lancers
-Each Battletech Stories Campaign player will be able to use any of their Mechs acquired in previous missions.
-The 7th Crusis Lancers (Player 4) will have 100% of the players' BV.
-For free games (outside the Battletech Stories Campaign), each player must choose only one Mech from the table below, and there cannot be repeated Mechs between players:
-Master Unit List
-Each player's MechWarrior will start with abilities based on the advancement achieved during previous missions in the Battletech Stories Campaign.
-The 7th Crusis Lancers (Player 4) will have 4 Artillery and 5 Piloting skills.
-For Captain Alexander Dresari to use the BattleMech Orion ON1-K with 3 Artillery and 4 Piloting skills.
-If the player with their MechWarrior is new to the Campaign, it will start according to the Campaign's “Character Creation” rules. If this mission is played independently of the Campaign, the player will use 4 Artillery and 5 Piloting.
-Defenders [AI MegaMek]
-Combined Draconis - 6th Sword of Light
-The MegaMek GM or administrator must choose Combined Draconis BattleMechs according to the table below with 100% BV of the Attacker (players) for Player 2 and 100% BV of the Attacker (players) for Player 3.
-Master Unit List
-The Draconis Combined MechWarriors have 4 Artillery and 5 Piloting skills, without Special Abilities, which can be changed by the GM, and must be controlled by the AI of the MegaMek program.
-Disembarkation
-Attackers [Players]: Team 1 will land within 3 hexes of the west edge of the map (left side) or 3 hexes of the east edge of the map (right side), whichever each player prefers, but everyone must enter from the same side;
-Defenders [2nd Player]: Team 2, will land in the center of the map (inside the base);
-Defenders [3rd Player]: Team 2, will enter the 15th turn, within 3 hexes of the north edge of the map (top side);
-Attackers [4th Player]: Team 1, will enter the 15th turn, will land within 3 hexes of the west edge of the map (left side) or 3 hexes of the east edge of the map (right side), the opposite side of where the players entered being mandatory;
-Objectives
-Attackers [Players]:
-Taking out the anger! (300) Destroy the generator located in hex 1306 on the Forwar Base map or hex 2906 on the MegaMek map, the generator has 40 CF. (300 achievement points);
-Revenge (300) Destroy/disable 100% of the 2nd Player's opposing force until the 15th turn. (300 achievement points).
-Defenders [2nd and 3rd Player]:
-Wall (300)   Prevent the generator from being destroyed (300 achievement points);
-Forcing a breach (300)   Destroy/disable at least 50% of the opposing players' force (300 achievement points);
-Extraction
+The improvised base at Goderich was crowded with the sounds of battle preparations. It was the beginning of a new era of war, resistance, and above all revenge. The leaders of the companies had gathered in one of the hangars, with our holographic table at the center of our project a detailed image of the base of the 6th Sword of Light, occupying Goderichi. The atmosphere between them was decaying, and the commander of the local resistance was saying that today a moral force was beginning to take hold.
 
-Attackers (Players):  can leave from any edge of the map only after the 15th turn, if they leave before they will be considered destroyed;
-Defenders:  can exit from any edge of the map;
-Match End Condition
-When one or more of the options below are achieved:
-When all Player Attackers leave the map and/or are destroyed/disabled;
-When all Defenders are destroyed/disabled and/or leave the map;
-Environmental Conditions
-Gravity: 0.92g;
-Temperature: 24ºC;
-Period: afternoon (1 pm);
-Visibility: normal (natural lighting), clear sky.
-Special Rules
-Incapacitating Damage (optional)
-Any Mech that suffers incapacitating damage counts as destroyed for mission purposes, but remains in play. However, you must move in the direction where you entered the map until you can escape. No incapacitated Mech can fire.
-The Mech takes Inca damage
+The commander of the local forces, a veteran known as Major Liana Sato, agreed with a nod of her head. "Captain Dresari, my men and I will not forget Kentares. The citizens of Goderich, like all the Federated Sols, are outraged. 'Remember Kentars' has become a cry we cannot ignore. We have men willing to fight at every corner, on every street. But we face the 6th Sword of Light and its ruthless commander, Tai-sa Hiro Tanaka, a man who will do everything to keep Goderichi under control of Kurita". At that moment, I want the mercenary commander Lionel Drake to intervene with a serious voice and a seriousist. "As Sato does this, my Captain Darrich, we can make a difference in the fight against the enemy. But if we want to break the forces of our own control while we attack this base, we must make a direct attack on the enemy's artillery.
+
+Dresari nodded in approval. "The idea is simple but precise. Each unit must know exactly where to position itself. Let's divide into three main forces: our front line, led by my Orion, will draw the bulk of the forces of the 6th Sword of Light to the northern perimeter. The second wave, under his command, Lionel, is to flank and destabilize the Kurites on the side, and Major Sato's squad will be our line of penetration, targeting the power core of the base". The base hologram showed an update: units of the sixth Sward of Light on this patrol by the perimetrum.
+
+Each Mechwarrior understood that this mission was not only for Goderich but for every man, woman and child lost in the massacre. "Remember Kentares!" echoed as a promise and a curse to the Kurites. With the words of Dresari still hovering in the air, the forces prepared for the attack. Victory was uncertain, but the fire of revenge burned in the hearts of all  and the 6th Sword of Light would soon feel the weight of this anger. Situation In October 2797, on the planet Goderiches, the remaining forces of the 7th Lance, the 3rd Deneb and 20th Cavalry Divisions of the Kurits, commanded by the forces of Goderichs, were unable to attack the unarmed forces of Syria, and the purpose of the 6nd Battle of the Light was to destroy the unorganized forces of Himachal, the leaders of the Himachi and the Himechi, and to destroy these unorganizable forces, the purpose for which the newly formed forces of Kurites, the uncontacted forces of Kharash, the Hemachi, the Unorganized and the unorganised forces of Syrian Army, were to attack on the site of the Battle of Hema.
+
+The operation will be divided into three fronts: a main force, intended to draw the defenses north; a second wave, tasked with flanking and destabilizing the enemy; and a penetration team, which will seek to reach the base's energy core. This mission is crucial to initiate Goderich's release and avenge the atrocities committed in Kentares. This battle recreates the historic events of Goderichi, which occurred on October 1, 2797, during the First War of Succession. After the tragic Kentarese Massacre, the resistance of the population and military forces imposed a revengeable wager against the combined Dragon Ball.
+
+The GM or MegaMek administrator must create a 3rd player, with team 2 - Defenders, controlled by the AI (Princess) to represent the Combined Draconis (Units of the 6th Sword of Light that were drawn north but upon realizing the invasion at the base returned) The GM and MegaMeks administrator must make a 4th player, while team 1 - Attackers, Controlled by AI (Prinses), to represent 7th Crusader Lance (Commander Dresari Team) Map Download Map for MegaMex The maps used are official games of the Battletech universe, the game on the left side is Open Terrain 2, the center is Forward Base and the right side is Tarin 3.
+
+Master Unit List Each player's MechWarrior will start with their skills based on the progress made during previous Battletech Stories Campaign missions. The 7th Crusader Lancers (Player 4) will have 4 Artillery and 5 Pilot skills. For Captain Alexander Dresari to use BattleMech Orion ON1-K with 3 Artillary and 4 Pilot skills; if the player with his Mechwarrier is new to the Battle Campaigns, he will start according to the rules of Campagne Character Creation. If this mission is played independently of the Campaigner, the player will use 4 Artillerie and 5 Piloting.
+
+Attackers [Players]: Time 1, will land on up to 3 hexes of the map's western edge (left side) or 3 hex of the east edge of the Map (right side), whichever player prefers, but all must land on the same side; Defenders [2 Player]:Time 2, will land in the center of themap (inside the base); Defendors [3 Player] : Time 2, will enter the 15th round, on up until 3 hecks of the north edge; Attacker [4 Player] .: Time 1, shall land on 15th turn, will land up to three hexes from the west edge [left points] or 3hex of its east edges (right sides), being mandatory for the opponent to land where the opponents are; Defender [3 Player]: Time 2, shall enter the fifteenth round, in up to 300 hex north edges of the Maps (top side); Forces (300 points) and Destroyer (30000 points (300% of the Conquest) (300 Points) (300); Destroyers (300th quarterback (300000 points) (3000 points (300) and Destructor (300: Destroying the power generator (300).
+
+Forcing a gap (300) Destroy/destroy at least 50% of the opponent's player force (300 points of victory); Extract Attackers (Players): may exit any edge of the map only after the 15th turn if they leave before it is considered destroyed; Defenders: may exit anywhere on the map; End of Game condition When one or more of the following options are met: When all Attacker Players exit any map and/or are destroyed/destruct destroyed; When all Defendants are disabled and/ or leave the map, Environmental Conditions Gravity: 0.92g; Temperature: 24oC; Period: late (13 hours); Visibility: (Natural lighting), Cleared down. Game rules Destroying (Destructive) All players may suffer damage or disability on the Map, but must remain in the position where they are incapacitated; all weapons are disabling or incapacitable; but if they are not able to move, they must remain on the Mecca until they are in a normal position; all players are incapable of moving; but they must be able to escape from the Meccan, whereververver the Mecans are in the Mecable position;
+
+He has suffered two critical engine hits. (optional) At the beginning of the Chapter, the player must declare whether or not his MechWarrior is using this rule. If they are not using the rule, they will not be able to use this rule again until the end of the chapter. If the player is using the Rule and the Mech Warrior suffers death damage, he will not have been considered dead but will not complete the mission, but may be used again in future battles.
+
+The attack on the base of the 6th Sword of Light at Goderich was marked by overwhelming intensity and flawless coordination between the three groups. The front line, led by Captain Alexander Dresari, attracted the attention of the bulk of Kurite forces, allowing the second wave, under the command of mercenary Lionel Drake, to flank with surgical precision, causing confusion in the enemy defenses. Meanwhile, Major Liana Sato's squadron infiltrated into the power core of the base, triggering a series of explosions that compromised only the enemy infrastructure.
+
+The victory at Goderich became the symbol of a new era of retaliation, and the Federated Solves, taking advantage of the moment generated by the collective fury, prepare for a counterattack at Marlette. Intending to break the Kurite defenses in that strategic system, the Federate Solves leaders glimpsed a real chance to reverse the course of the war. The Ashes of Kentares fueled the flame of revenge, and this flame was now burning intensely throughout the Inner Sphere.
+
+Campbthist@gmail.com Battletech Stories© Campaign - created on 10/06/2022 Proudly developed by Rosemberg A. F. With support from Fernando C. M. We are part of the Battletex Brazil group Community of Battletec MechWarrior, BattleMech, Mech and Aerotech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and Catalyst Games Labs logo are trademark of InMediaRes Productions, LLC. bottom of page

@@ -3,310 +3,320 @@ Source file: pages/btbooks_ru/btbooks_ru_falcon_and_wolf_20261218.pdf
 Title: Сокол и Волк / The Falcon and the Wolf (Russian fan translation by Duke)
 Source URL: http://www.1.btfiles.z8.ru/manuals/RUS/SP_Falcon_and_Wolf_1689.pdf
 Source language: Russian (ru)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 88587 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (184525 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: http://www.1.btfiles.z8.ru/manuals/RUS/SP_Falcon_and_Wolf_1689.pdf
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/btbooks_ru/btbooks_ru_falcon_and_wolf_20261218.pdf
-TITLE: The Falcon and the Wolf (Russian fan translation by Duke)
-- 1 -
- ............................................................................................... 4
-      ........................................................... 4
-       ........................................................................................... 5
-       ............................................................................... 5
- ........................................................................................... 6
-     ............................................................... 6
-      ................................................................................... 7
-    ..................................................................... 7
-    ................................................................... 7
-    ................................................................................... 9
-: ..................................................... 12 -
-............................................................................................... 15
-   ............................................................................................... 16
-    ............................................................................................... 18
-    ................................................................................... 21
-   ................................................................................................... 23
-   .................................................................................................................... 25
-    .................................................................................................... 27
-    .................................................................................................... 29
-    ........................................................................................... 31
-     ........................................................................... 33
-    .................................................................................... 36
-    ............................................................................... 38
-     .................................................................................... 40
-: ..................................... 42
-    ................................................................... 42
-    ( )......................................................................... 42 .
-     ................................................................... 43
-    ........................... 44
-   ........................ 44
-   ( )............................. 44
-  ............................................................................... 58
-   , , ........................... 59
-  .. .. 60 "Duke"
-   , , .. 61
-   , , ........................... 62 "Sir_Peter"
-   , , ( ) .................................... 63
-   , , ..................................... 64 BATTLETECH�, 'MECH�, BATTLEMECH� 
-                                                                                                               MECHWARRIOR� 
-                                                                                                                  FASA.
+SOURCE: http://www.1.btfiles.z8.ru/manuals/RUS/SP_Falcon_and_Wolf_1689.pdf LIVE FETCH: 20261218090000 UTC FILE: pages/btbooks_ru/bt_falcon_ and_wolf_20261218.pdf TITLE: Falcon and the Wolf / The Falcon and The Wolf (Russian fan translation by Duke) - 1 - FASHA CORPORATION - 2 - COMPORTATIONS and CONSUMPATORS INDUCTIONS ..................................4 How to use this book .........................4 ......................................................................................................................................................... ................. ............... .................... ......................................... ........... ... ........... .................... .... .............. ........... ........................................ ..... ........... . . . ........... .. ........... ...................... . ... ... ... .. ... ... . . .. ... . ... . .. . . .... . . , ... .......... . . you are the rules of the collection of the individual items you have included in the book ... ...
 
-THE FALCON AND THE WOLF
-                                                                                                                 FASA.
-                                                                                                               Copyright� 1995 FASA Corporation.
-                                                                                                                 .
-                                                                                                                 .
-                                                                                                                FASA
-                                                                                                               1100 W. Cermak Road
-                                                                                                               Suite B305
-                                                                                                               Chicago, IL 60608
-                                                                                                                               FASA
-                                                                                                                 Gnie (e-mail - FASA.SUPPORT)
-                                                                                                                  SCORPIA (805)
-                                                                                                               America OnLine (E-mail - FASALou (Earthdawn),
-                                                                                                               FASABryan (BattleTech) FASAMike (Shadowrun
-                                                                                                               General Harassment) Online Gaming (
-                                                                                                               "Gaming").    <AOL Account
-                                                                                                               Name>@AOL.COM, ,
-                                                                                                                . !
-  :
-     ; , -
-, - , , .
- , : nyaroslav@mail.ru. !
-                                                             - 2 -
-- 3 -
-        3057 2
-  - - (. , .7).
-    -STATUS()
- .  ,
- , /
-   - ,
-                                                  4/5
-   .                                              3/4
-                                                  2/3
-      -, 1/2
- .
-  2,
-    .
-  ,
-    ,BattleTech,
- .                     BattleTech Compendium:
-          .  2 The Rules of Warfare.
-     ,
-                      ,
-  -
-    .                 CityTech, Second Edition.
-     .   -
-  - , ,
- .  ,
-   , ,
- -,
- .                   AeroTech BattleSpace.
-        - , - ,
-    ,
-                      BattleTech Technical Readouts: 3025.
-    -
-   .                3026. 3050. 3055 3057.
- ,
-, -.
-   , BattleTech Map Set 2, 3 4.
-   ,
-  .                 BattleTech Ral Partha
-                     .
-         - , ,
-BattleTech,
-   , ,
-  3057.
-                        .
-.
-;
-, .                  ,
-         (.6) :
-    ,
-                                 , ,
- ,
- .                  ,
-   ,
-    .                .
- , ,
-    -
-    .
-                     ,
- , ,
+Table of selection .........................................................9 PROJEGS: In the Circumstances of the Enemy .............................12 Scenarios .........................................15 The Tooth Fault of the Tooth .......................................16 Before the bones ....................................18 The fire has fallen on the ground 21 The wind blows through the fire and the blood and sand are in the fire.
 
-.    , ,
-,
-, , ,
-                      BattleTech.
-                     ,
-                        .
-                        ,
-                      .
-                    . . .
-                        ,
-                     Status.
-                      .  ,
-                         ,
-                        .
-                    ,
-                    BattleTech.
-- 4 -
-                ,
-           , ,
-                  .
-.
- . . .  ,
-   .                ,
-, .
-  .  ,
- .
-                ,
-  � � 
-                 , - .
-     � -
- �.   ,
- (, ,
-)
-   .           ,
-  ,
-       , .    -
- .
-  ,
-.  , .
-  ��.
-.
-                 ,
- , , , ,
-  , ,
-  .                .
-   ,
-    ,
-  .
-                , ,
-                ,
-  .
-                 ,
-    , .
-   .
-          , .
-    .          , ,
-                 ,
-                  ,
-                .
-                  ,
-              , ()
-               . ,
-              , . ,
-                , ,
-                .
-                , .6.
-- 5 -
- ,
-                                             ,
-                                  , -,
-, .
- , ,
-                                        .
-    ( ,
-                                   ,
-    - 75%
-                                  .
- , 1,000 ,
-                                      750 (1,000
- ).                               0.75 = 750).
-                                     .
-    BattleTech,
-                                  ..
- . . .                          .
-                                  , ,
-  - .
-                                  .
-  -
-   .
-     ,
-  .
-,
- .
-                             10
-                             50 90
-                               - 25 50 70 450
-/ 100 500
-                             150 125 250 350 900
-                               - 1,350
-                               - 175 300 400 1,000
-                                                       1,500
-                                  250 500 700
-                                  375 750 1.050
-                                  350 600 800
-                                  525 900 1,200
-                       - 6 -
-    ( )
-                                                 90
-                 25 50 70 360
-                                               1,080
-                 100 200 280 3,240
-/ 300 600 840
-                 900 1,800 2,520
-                      1, 5
-                      5,
-                      1, 1
-                      2 (10)
-                      10
-                      3 (15)
-                      2 3
-                      3-5,
-                      3-5
-               4
-               3 (12)
-               10
-               3 (36),
-               3-5
-          2.
-,
-   .                      .
-   ,
-   .                        .
-                      , (4)
- , , 200 , (5
-  .                   ) 450 .
-     ,
-    ,
-    .                    .
-           ,
-                       .
-   . ,
-  ,
-   .                     .
- ,
-    ,
-  .
-                         ,
-                      ,
-                       .
-                         .
-  , ,
-  .                     ,
-, . ,
-   .                     250, ,
-                         250.
+A blow to the heart of the world is too expensive. The price is too high. The hope is shattered. The death from the sky. The Death from the heavens. The Classification of the Wolf. The blood of the Nephrite Wolf.
 
-- 7 -
-     ,
- , 5 ,
- 50.                              ).
-   20, 35,
- 70 90 (20+35+35+70+90=250 , ,
-).                                        , 5
-                                          Nova.
-                                          5 2D6
- , 11, 9, 3, 5 2.
-   .
-   - , Nova - 9+,
-   .                                          2
-- .
-, 2D6 Nova Primary
-   , 4+,
-  .                                          5
- , ,
+Mariell Radik, Star Captain, Clan of the Nephritis Wolf..61 Martha Pride, Sahan, Cland of the Nophritis Falcon...............................62 Felan Kell, Khan, Clang of the Wolf (in Exile).........................63 Vlad Ward, Khan the Clan Of the Nephilitis Wolf......................64 Author Rodney Knox Development Brian Nestle Editorial staff Chief Editor Donna Ippolito Managing Editor Sharon Turner Mulhill Associate editors Diane Payron-Jellman Rob Cruise Production staff Chief Artist Jim Nelson is the publisher of the project S.B. B. Faulty Publishing Company's F.A.L.A., The publisher and publisher are John D. Benson, the publishers of the brands The F.E.A.: The FARM.
+
+All rights are registered. Printed in Russia. Published by FASA 1100 W. Cermak Road Suite B305 Chicago, IL 60608 FASA Corporation is available on the computer network GENE (e-mail  FASA.SUPPORT) at the SCORPIA Roundtable (page 805) and on America OnLine (e - FASALou (Earthdawn), FASABryan (BattleTech) or FASAMike (Shadowrun and General Harassment) in the Online Gaming section (word "Gaming").
+
+The war almost destroyed the Wolf Clan. Nearly 2 full Wolf Cranes were destroyed by the end of the conflict, and the Sahan Vanderwan Pure was killed. These losses greatly weakened the Clan, making it vulnerable to attacks from other Clanes, and created dangerous conditions for its replacement as part of the invading Clan forces. The war nearly destroyed the Cran Wolf. Almost 2 full Wolves Clan were killed in battles that also led to the death of two of the greatest Wolves, however, the former and the current leader of the Cretan Clan Ural Kherk and the rebellion of the Lt. Gen. Khan Khan and the other Cretan Fathers, who also led the Clergy of the Vols, and thus the Clen Wolf faction, which became a weakening force in the Classical and Clergmen's factions, were also a weakness in the defense of their respective forces.
+
+The Crusaders are calling for the cancellation of the Tokkai Armistice, hoping to bring the day the Crusades will once again advance to Earth closer. The book also includes the Selection of Units section; the Epic of the World Series provides a summary of the results of the battle and the various battles of the Classical Wars, and the Select Crusade, and thus allows the selection of troops and other combatant units to use the same number of battlefields and battlefield applications.
+
+The majority of the BattleTech rules in this book are used in BattleTech Compendium: The Rules of Warfare. Most of the rules can be played according to the rules found in the City, Edition box set. The final scenario, Death with the Sky, uses the rules contained in the Royal Set AeroTech and Second Tech. The gameplay and the gameplay can be completed using the rules of the second set Aerotech and SecondTech. The rules of BattleTech and the other games, including the 305 and 305 are also included in the Battletech and Rehabilitation Tech.
+
+The game settings provide specific information needed to play the scenarios, including instructions for placing the maps, instructions for the placement of specific features of the landscape, and suggestions for using the relevant BattleTech rules. The Attacker, Defender, Victory Conditions, and Special Rules sections provide detailed information about the opponents and deployment of troops, as well as the status of each side's units. The status of the units indicates the relative quality of their soldiers and determines the outcome of the Battlefield and the outcomes of each battlefield, and the criteria for each side to determine the outcoming battlefield.
+
+The Special Rules provide all the rules necessary to play the script and are not part of the usual BattleTech rules. - 5 - FEW Clan Clan Warriors follow a strict code of honor that distinguishes them from enemies from the Inner Sphere. The proud warriors of the Black Hawk Clan follow the principles outlined below, unless the text of the script says otherwise. The Wolverine Clan warriors are honest but more pragmatic in applying the rules of Battle of the Clan. As a result, the Wolverines Clan soldiers apply the rules for fighting by Clan's fighters more flexibly.
+
+The Clan of Wolves units follow this rule until they encounter forces made up of MechWin with skills beyond their own. If the Wolves have a higher level of skill, individual Clan Wolves Units can attack in numbers, it does not cause any damage to honor. Physical Attacks Typically Clan warriors consider the physical battle between the BattleMechs unacceptable and are not the culprits of physical attacks. However, the Clan's MechWaves of the Wolf without the slightest value of fluctuations enter the physical fight if their opponents start first. However the Clang Warrior's retreat is considered a retreat on the southern side if they encounter an unrespectful opponent.
+
+If you make a declaration too little, your troops risk being defeated or even killed by the enemy. Ideally, each Clan commander wants to declare a sufficient and proven number of his soldiers, which will bring both victory and honor, forcing his opponent to take a foolish risk in order to taste victory. Although the winner's declaration allows him to bring the forces specified in the final declaration to the battlefield, he is allowed after the start of the battle to invoke reinforcements of the size equal to the difference between winning the smaller declaration and winning a second place. Such use of reinforcement only slightly diminishes or does not cause any damage to the opponent.
+
+See Selection of Units, pp.6.-6 - UNITITES SELECT. Instead of giving players fixed troops in each scenario, Falcon and Wolf use a point-sum system that allows players to select units at their discretion (the only exception to this system is the Heart Attack scenario, which gives players specific units). The point-scale system uses the game point designation to describe the strength of the regular BattleTech units of the types of platoons, platoon, Star and Trine. Using the  three-step system, the first step  and the winners determine the sum of points they can collect against their own scenes. They determine the amount of points in the attack scenario, and they select the number of troops from the other units in order to protect them.
+
+If the defending force has a total of 1,000 points, the attacker can use forces up to 750 points (1,000 x 0,75 = 750). Basically, the enemy forces with equal total points are balanced. However, other factors such as the level of skill of the MechWin, landscape, etc. can disrupt this balance. The total amount of points and skill levels of the mechWins offered in the scenarios of this book are designed for balanced battles.
+
+RASVERTATIONS FOR CLAINS Aerospace Wing 10 fighters Trina 3 Stars (15 units of the same type) Supernova 2 or 3 New Cluster 3-5 Knights, Trina or Supernova 5 Elements Star 5 Points or Knights or Elements Nova 1 Star of the Knights of Mercy, 1 Star Elements Binary 2 Stars (10 units of a similar type) Aerosmic Wing 10 Fighters Trinity 3 Stars (1 units of an identical type) Supernova 2 or 2 New Clock 3-5 Knots, Trinari or Super Knots Galaxy 3-5 Knotty Bits RAVER RAVERS He is the commander of this command in the BIGGEN Sphere He can make a serious statement of the Commander's Commando of the United States of America by adding a number of knots or knots to the Trojans or 3 Knots in a scenario of 3 or more, but if they play a game of 3 and 3 knots, he can make an attack on the side of the enemy with a significantly smaller number of troops, but he can do so if he can play a serious game of battle with a larger number of men or a larger score of 3Ks, but with a score of 2K and a score score of points.
+
+The player who makes the request is the leader of the attacking forces of this scenario. He can transfer the command of a part of his forces to other players, but throughout the scenario these players must follow the orders of the commander who won the bids.
+
+For the scenarios involving the Hunting Kell forces, use the deployment tables for the Inner Sphere to deploy their units. SELECT OF OUTDELLIAN UNITES After determining the units for the attacking and defending sides, players select individual units for each of the units based on the composition and tonnage of these units. The deployments table lists the usual units. In the set of Sol and Wolf sums given for each unit, the total of this unit is equal to the tonage. For example, the Star of Mechanicity has an average of 250 points at one point, which also means that the southern ton of this Star is also 8 - 35 degrees, which means that for each star in the south, you must select a set of 5 + 35 points, which can be selected from a set number of 90 + 35 + 90 + 90 = 90 + 50 + 90 t.
+
+Ralph, playing Wolves, decided to take 5 Nova Mohicans for his Middle Star. He throws 2D6 5 times and gets scores of 11, 9, 3, 5 and 2. The target number for all variants of the Clan/Inner Sphere Mech Names on p.10 of this section is for the Clon equivalent names for the Inner Spheres used in the selection tables. The Wolves' selection table shows the target number 4 for the Mechanic Nova Primary and therefore uses his own 5 Nova mohicans to take his Middle Stars. He tosses 2D6, and gets the results 11, 9,3, 5 and 2 respectively. The target for all versions of the Mecha Nova  9+ is the Cran/Inter Sphere, and therefore he gets the equivalent of the names for his Star 2 of the Mohicann. The Wolf selection chart shows the goal number for the Mohawk Nova Primaries, and so he uses his 5 Mohicons for his First Edition of the Fourth Edition of his First Fowl, the Mockingbird, the Fourteen Mohicars, the Fantastic Fourth, the Fifth Edition, the 9th Edition (Folder) and the 9+ (Foxx) of the Fistors, the 5th Edition (6+) and 9+ (9+ (C) of his second Edition of this series (6+ (J+) (4+) (6+).
+
+Shadow Hawk IIC 50 Nova Primary (4+) Nova (variants) (9+) Conjurer 55 Stormcrow Primary Stormcraw (variations) (7+) Vapor Eagle (11+) 60 Mad Dog Primary (5+) Mad Dog (variances) (10+) Glass Spider Rifleman C (3+) 65 Linebacker Primary (4) Linebaker (7+), Hellbringer Primary (9+), hellbringer (11+), Rifleman IIC Thunderbolt C 70 Hellbrenger Primary (4), Hellbranger (11+, Warham C 75 Timber Primary), Timber A, B, C (9+, Timber D (11+M) Black Marac D 80 A, Wolf D Wolf D, Wolf Wolf D D Wolf A, Warhoc D D D, B+, Wolf B+ D D B+ B+ C C (9 + D) B+ 9 D, D+ D, C+ D+ B* D, H+ D and D+ C+ B, D* D+ E, D++ D+ A, D, W+ D* E, B* B+ G+ D) D+ F, D and B+ F+ D are the two main characters in the first two seasons of the first season.
+
+Ice Ferret (7+) Locust IIC 70 Hellbringer Primary (4+) Hellbrenger (variants) (11+) Jenner IIC Peregrine (3+) 80 Naga (7+), Naga C 30 Kit Fox Primary (6+) Kit Fox (9+) Incubus 75 Timber Wolf Primary (4) Timber Wolf A, B, C (9+), Timber wolf D (11+), Black Python Marauder C (3+), 35 Adder Primary (5+) Adder (9+)) Jenner 2C Peregrin (3+)) 80 Naga (7) Naga A, C 30 C (9 +) D (11 +) B, D (9+, D 11+) D D D (11+, D (11) Wargoyle II, D (11*) Wargayer II (6+, C 40+, V V V Primary (V+) V (8+) Wolf (8+, A) Wolf (V) Wolf (9+,) Wolf (D) Wolf (3+, B+, N+, H (9++) C+ (9++, D (9*) D (9+, D*) C++ (9+9, D*++, C++, B++, F*+, G+, F+, and D+) Directioner (9+ and D*, D* and D****, D+, both of which are the first Directional Directionals of the first three Directionaries of the secondary Direction of the fourth Directionary of the thirdary of D+
+
+Name in the Inner Sphere Adder Puma Bane Kraken Black Python Viper Conjurer Hellhound Dire Wolf Daishi Executioner Gladiator Fire Moth Dasher Gargoyle Man O'War Glass Spider Galahad Hellbringer Loki Horned Owl Peregrine Howler Baboon Ice Ferret Fenris Incubus Vixen Kit Fox Uller Mad Dog Vulture Mistatai Lynx Koshi Nova Black Hawk Stone Rhino Behemoth Stormcrow Ryoken Summoner Timber Wolf Mad Cat Vapor Eaglehawk Viper Dragonfly Warhawk Mas - 11 - AROCOSMIECSIC ISTREBITERS WESTER, t All are ordinary shooters The 20 Bashkir G+ Sparkers (SPRK) SPRK G+SPRSKI SPRSK (SprK) 25+Sprk (S) 25 + SPRT (S+S) 50+S+R) 50 + S+R (4+SER) 50 (4+R5) S+Series (4+T+Serified) S+Terified S+C (4+C) 50 (S0+T) 50 (5+T4+Sr) (4+F+Sterified Sterified (Series) (460+Teter) (45+Tarified Sternal S+Ferified (Terized) (44+Tary) (4*S) (49+T3+Therry (4+V) (46+T5+S (4+D) (43+S (3+Thr) (400+Thirst) (41+T (4+) (42+T0+S Primary (4+H) (40) (4+L) (410+T Primary (3+S (S Primaries) (45) (4+P) (411+T +S) (5+S), (4+M) (48+T1+S
+
+Sabutai Primary (4+) Sabutai A, B, C (9+) HMR-HD Hammerhead TR-13A Transgressor (3+) 80 Jengiz Primary (3+), Jengis A,B,C (9+), 85 RPR-100 Rapier 60 Scytha Primary (6+) Scyth (variants) (9+). AHB-X Ahab CHP-W7 Chippewa (5+) 100 Kirghiz Primary 6+) Kirghizi A,b (9+)) Kirghize C (11+) F-700 Riever F-700-A Rieper (4+), STU-D6 Stuka (5+), 12 - In the OCR of VRAGIN In the years after the Battle of the Tokkai, the fighting between the younger generation of the Creteans only increased. However, during the Battle against the Criteans, the so-called Battle of Cretean began to continue, and during the Civil War, many of these new factions were notoriously dispersed and the Khrushchevans began to speak of their own feelings and feelings towards the newly formed Creteens.
+
+The Clan's small losses in Tokkaido freed the Clan of Wolves from the hands of the Cranes, and almost deprived them of any support for their rise to fame or career. As a result, many were founded as Wolves-verkhoveds. These warriors were still unconditionally loyal to their Clan, but they felt an unrelenting hatred for the Wolves' Clan Keepers.
+
+Ulrich's accusers claimed Ulrich had nominated the Wolf Clan's famous Inner Sphere agent, Felon Kell, to the post of Sahan, and later his ally, Felan Kell, who had been providing him with classified information about the Inner Sphere defenders, which was the cause of the Wolves' success in the Invasion. In turn, Ulrich gave Felan a chance to win the Wolf Name and supported him in the Khan's post.
+
+The destruction of genetic material was the only terrible crime the Clan could have imagined. Only once in Clan history has it been charged with conspiring to destroy the entire Clan. For a moment Ilhan was silent, and Felan immediately declared that the Law Keeper should explain himself or he would require the Test of Retaliation. Seeing that this bomb that had exploded had such an effect and its defeat turned into a victory, the Lawkeeper read the entire story and was proud of the action.
+
+The charge was to be brought before the Grand Council of all Clan's, and agreed to answer it at the formal hearings a month later. It was now clear that Ulrich had taken such action for two reasons. First, the delay in the case to the Grand Board allowed the Wolf Clan to remain united. Second, the time delay gave him a huge supply. Realizing that the charge would go to the Crusaders-dominated Grand Council, Ulhan used that month to consider his own plans and implement them.
+
+In order to achieve this, the Sokolov Khans needed Kerensky to be found guilty and the Tokkaiyan Armistice canceled. 13-14 - In pursuit of this goal, Khan Crchell painted a terrible  though careless  portrait of a vast and vicious conspiracy involving the Ulaanbaatar Revolutionary War, their predecessor Anastasia Volkov and the leaders of the Soviet Union, including the Knesset of Valous Valois, Knessets of the Valoos and Knessett, who were declared innocent by the Supreme Soviet, and Klassov's Supreme Soviet.
+
+The Falcons expected any turn of events, but apparently not this. They won an important political victory and decided that Ulrich would follow the verdict. The Falcons lost to the resumption of the Invasion of the Interior, and the most unwanted for them was the entrapment of the warriors and the Battle of Kerch in the inter-clonal dispute. However, their initial unwillingness to fight vanished as soon as Ulrich wanted to avoid the Trial because they feared losing the War.
+
+The only way to secure the Inner Sphere from the Clan of Crusaders' meat-cutting was to undermine the Crusader power, forcing their strongest Clan to deplete its military power in an inter-clan war. The best thing the Cranes could count on was to secure a victory in the War of the Ring; having defeated their Clan, the Clergy would die, but this would cost the Cromatons any more to protect the core of the Cretan and Cretan factions, which would be the core for the Crenellian forces, the Klan and the Clenellian factions.
+
+If the Resistance Trial ends with the destruction of the rest of the Wolf Clan along with the Wolf Falcon Clan, Khan Felan will rebuild the Wolf clan and preserve his glorious legacy. Although he was going to fight on the side of both leaders he deeply respected, Khan fled his role. His troops took part in several early battles and then went to the relatively safe possession of the Gunn Kelle on the Ark of the Sorrent.
+
+Ulrich intended to kill the Khans of Sokol in Wotan and destroy all the Soldiers-Sokol, thus preventing the invasion of the Inner Sphere from resuming. Planning each one, the Wolf and the Nephrit Falcon Clans prepared for the first battle of this war, which would determine their future. - 15-16 - LYAZG ZUBOV MESTO DEYSTVIA: KOLMAR O'KUKOPSON KANS KANSAKON He followed this tradition as he fought against the enemy of the ELIFRIT SLOW 24th of September 3057 against the forces of the Elf, the Volcan, the KLAK KLAKA KLAKE, the VOLK KRAK, the NEKRICK K KLAKSON, the CLAK, and the K K KRAKAK. He was not prepared to meet the enemy in the battle.
+
+But Cricchella was expecting a bigger blow when he heard the Wolves' choice of battlefield for the Trial. Ulrich announced that the Wolfs would fight the Jelly Faxes at Colmar (which was expected), as well as at Dompayre, Sudeten, Zoetermeer and other Worlds of the Trials Occupation Zone! And to do all this, the Wolks declared all their strength. Ulric and his squad want to upset you so much that we could get wrong and give the Wolf the chance to win this Trial, said the Crytheans who left the Dompy, the Sudeten and the Zoetermer and the other worlds of Occupational Forklands.
+
+BattleTech Map Set 2. Place the cards side by side, forming a mastered game area. SHARPING  12th Falcon Regular Cluster from Galaxy Gamma. The player for the Falcons can select his or her units from the following list according to the number of points agreed by both players. The MechWarriors of this Cluster are considered Regulars. 12th Falcons Regular Star Colonel Saint O'Rieg Commander's Star (5 BattleMech) Trinari Alpha (Final Captain Sid) Alpha Claw 1 and 2, Alphalt Commander (Fifth Captain in Charley's Charley) Each team must be sent to each of their respective teams (Figure 1 and 5), Captain Captain Captain (Full Captain) Captain (Martin) and Captain (Every 2), Captain (Battle) and 5 (Fixth Captain) Each side must be assigned to each team (Fighting) 5 (Total 5), 5 (Meter) and 2 (Falling) Each of the five teams must be divided into two groups of five teams.
+
+Once all the Wolves' units are placed on the map, the player for the Wolfs can select their units from the following list for a total of not more than 75% of the total number of Wolves. The Star Wars team must be a Star (or Nova) of the Wolverine.
+
+The objective of each side in this battle is to destroy all enemy units, or force them to retreat. SPECIAL RULES In this scenario, the Solos must follow the usual rules of fighting the Clan. The 352nd is composed entirely of young attackers who shoot the Solovers directly before the Solomers, who have fought the Soloners' Bight and have not observed any battle. The Solomans can use the Soloms's forces to fight the Solons' forces, for example, against the Soloman forces, and the Solomians.
+
+The fighters were left without air cover by the Battle Mechs of the 12th Falcon Regular Cluster when they appeared on the mountain ridge on the south side. As soon as the Falcons began descending down the round slopes to get their weapons to the enemy, they crushed, becoming a light target for the 352nd. When the dust left, the 12nd Falcon Regiment was no longer there. It survived almost 10% of the personal strength of the 12-th Falcon, and only 6 AKIs among them.
+
+Ullrich took the Dompayer 2 days ago and was preparing to strike Zotermeer in a week. The Wolves' victory and the destruction of the 12th Falcon Regular at Colmar were heavy on his shoulders. As soon as the holographic screen was used to navigate the new lines of information about the Battle of the Sodech, he was loudly crashing.
+
+I'm going to cut the wolves' skin layer by layer until I get to their bones. Only then will they face our troops of the 1st Eschelon and taste the real fury of the Falcon. You can rest easy, Hans Crichton. There are no wolf threats.
+
+Once these parts are left to go to the city for the last 100 km, Khan Felan calls his DropShip's support A.C. Most of the battle took place around Webster's Magna Rail Station, just outside the city limits. PLAY STATES Place BattleTech cards as shown. Use Heavy Forest #1 and Heavy forest #2 from the BattleTech Set 4. Place the cards side by side, forming a wide playing area.
+
+Trinaire Delta (Star Captain Julius) Delta Claws 1, 2 and 3 (by 5 BattleMechs in each) Trinaires Epsilon (Star Capt. Hanover) Trinary Epsillon Claws 1 , 2 and 5 (by five BattleMechs in each one) Salmon Cluster Creeching Star Captain Sin Trinairi Alpha (Star Kapt. Sin) Alpha Claws 2 and 1 (by Five BattleMeches in each other) Alpha Hodok (5 Points Elements) Trinakry Bravo (Star Commander Merck) Captain Bravo Claws 1. 2 and 3. Trinair Bravo (1st, 2nd and 3rd BattleMecs in each of the two) Captain Jult (Star Controller Captain) Captain Lorraine Charlton 2 and Captain Alvin (Bretch) 2 and 2 (Breddy) 3 (Briddy) 2 (Each of the five) Captain Breddy 5 and 5 Captain Bretch 1 and Captain Brester 5 (Brester) 2 in each 5th and 5th Degree (Brestling) 2
+
+The WOLF player can select his units from the following list for a total of up to 90% of the total number of WOLFE WINS. The WALF WINNERS of this Cluster are considered Elite. The 4th Held WOLPHER Cluster Star Colonel Jerry Carnes - 20 - Command Trine (Star Colonel Jerry Clement) Commander Charlene Chetchall, Captain Captain Captain and Captain Captain (Camella) Each of the 5 stars (Capitons 5 and Captain) Each 5 stars (5 stars) 5 stars and 5 stars each (Captons 5 stars) 1 stars (5 points) 5 points) and 5 points (5 points).
+
+Delta Stars Elementals 1 and 2 (by 5 Elemental Points in each) Trinaire Echo (Star Captain Colin Sradak) Echo Stars OmniFighter 1, 2 and 3 (by 10 fighters in each one) 16th Battle Cluster Star Colonel Craig Ward Command Trinaary (Star Colonel Craig Vard) Command Star, Command Storming and Battle Stars (by five Battle Stars in each other) Trin Alpha (Star Commander Kimble D'Affey) Alpha Shuttle News 1 and 5 (Star commander 5 and Charter 5 in each Star Commander) Captain John Capt. Bob Boyle (Star captain 5 and Captain 5 and Commander 5 in the Star Commanders 5 and 5 in every Star Commanding Officer 5 and 2 in each Commander 1 (Star and Captain 2 and Captain 3 in each of the Star 5 and 3 in the Battle of the Atlantic 5 and the Battle for the Atlantic)
+
+The remaining units enter the map from the western edge during the BattleTech Compendium: The Rules of Warfare. The remainder of the troops enter the chart from the west edge in the course of the Battle. WINS OF THE WAR. Like most battles of the War of the Resistance, the goal of both sides is to destroy the enemy. The winner must destroy or force all enemy forces to retreat from the map.
+
+The Wolves continued to shell their pursuing defenders, the Falcon's Mechs, and destroyed many of the heavier and assaulting Falcon' s Mechs before they reached the plains. When the first surviving Falcon appeared on the grass-covered hills of Dargot, they discovered that they were too disorganized an army, unable to reach their rescue DropShips within 15 miles of them.
+
+On October 5, 3057 the JumpShip of Khan Felan the Werewolf left the Clan space, carrying a very unusual burden of  all the genetic heritage and the future of the Wolf Clan. - 21 - THE WORLD FIRE  The Crusaders may still be your philosophical relatives, but they are not Wolves. You hate the Inner Sphere because of our encounter. We say they are less than a star, and they have become more than a clutch of the Polish authorities and are now so angry with most of the Wolves that we may have to learn how to avoid the darker methods of their own.
+
+Vlad and his unit prepared to teach them a lesson. As if to confirm his opinion, Vlad saw the retreating Meha Sokolov and as soon as the car reached the dubious protection of the huge warehouse, he shot her in the back from an impulse laser. The enemy Meh collapsed and collapses, crushing the walls of the building.
+
+The Crusaders were the Crusader, but they were Wolves by blood, and so, bound by the honour of the Clan and the tradition of following their former Ilkhan, would fight to the end against their own fellow Crusadeers from the C clan of the Nephthera Falcon. The Star Captain Vladimir, the promising Crusading, chosen by Ulrich as his deputy, questioned the legitimacy of Ulrich's orders, as did many other young Wolves, but failed. Ulrich, acting under the rights of the Zordski Orkney, took over the command of the nearby Orkny Cross-Volks and handed over one of the sympathetic warriors, who were under the command, to the command and production of the FHrench Vardak. The goal of the Warsaw Warsaw Ghetto was to destroy the first of the Soviet Soviet Union's chemical weapons factory, but the goal of which was to repair the entire area of the ship was to prevent the attack by the Soviet Union.
+
+Ullrich planned the strategy so that it would allow him to destroy both the factory and the 10th Temporary Garrison Cluster. Before ordering the right to lead an attack on Zotermeer Ullrick ordered the Star Residential Command to declare a battlefield to the Battalion of the Red Army, which would be able to destroy the forces behind the Battlefields and destroy the 3rd Battalions, which will be launched on the battlefields of the Battle of the Bulge.
+
+Before the game begins, players for the Falcons must place 20 Middle Buildings on the Eastern Map and 10 Middle Builders on the Western Map. The buildings must be separated from each other on all sides by at least one hectare and cannot be located on a road-covered hectare.
+
+The 11th Wolves Regular (Red Cage) Star Captain Vlad Command Trinaire Command Star, Command Storm and Battle Stars (five Battle Mechs each) Deployment Attacker enters from the western edge of the map.
+
+The buildings scattered throughout the playground are various warehouses filled with a lot of civilian materials. However, some of the warehousing store unstable substances like gasoline. Whenever the building receives 10 or more damaged points per move, throw 1D6. When the 1-5 result the building is considered to be filled with harmless textiles or brick, and nothing happens. When the 6 result the blower blows, only one third of the building burns, causing damage to its 20 points and all the surrounding areas are destroyed. When it burns in the VW, it can only destroy three of the buildings in the BW.C.E.E., but it can be determined by the number of damaged items within the building.
+
+The Wolves won that day, but it was a feastful victory. The 11th Regular lost over 40% of its Mechs, the 21st Combat Cluster lost 32% of its losses, and the 4th Strike Cluster suffered 39% of its warriors. The technicians needed at least 2 weeks of continuous work to reach an acceptable level of combat readiness of the units at 70%. The victory of Star Colonel Ulrich Kerensky on the continent was less expensive: the 2nd Wolves Cavalry lost only 15% of its equipment and personal command.
+
+The computer drew a line of water that was pouring down from a green area to a yellow area underneath the feet of Mech and strange species of frozen wood long since broken from the trees that were being cut down by the 341st Storm Cluster as it passed through the bottom of the Baker River.
+
+Sender raised his right arm to his Gargoyle. A bright blue lightning flashed from his arm, and a moment later Kit Fox was hit in the head. Then Sender contacted Natasha. You know he sent a warning. Natasha Kerensky responded to the Star Colonel's concern by firing from his Widow Maker's cartridge at Adder u Sokolov, who appeared from a bunch of trees. The soldiers with the destitute uranium pierced the small Meg's torso, through the connections of his myomers muscles, damaging the internal structure and the alloy-motion, the torch being blown into his torch, and then the spirit being blocked away from him, so that they could destroy the planet's geographically important land.
+
+The 341st Battle of the Wolf Cluster landed 60 miles south of the Battle of Fokker Command Center, at the edge of the Lowa River, southern Baker 3rd Continent. Near the reddish-blue illuminating ocean behind them, the Ilrebmick Wolves broke into groups. Half of their forces sank into the dense Forest of the Hunt, searching for and destroying the Patrols of the Black Hawk. Meanwhile, the other Wolves entered the overburdened Baker River and began a slow movement along its bottom.
+
+The Nest Cluster Nephrite Falcon Star Colonel Colin Buchalline Command Star (5 BattleMech) Trinaire Alpha (Star Captain White LeCler) Alpha Clue 1, 2 and 3 (by 5 BattleMechs each) Trinary Brave (Star Capt Jay) Brave Clue 1 and 2 and 5 (by 5, each) Clue 3 (between 5 and 5 Battlemechs each), Trinair Brave Charlie (Star Commander Gavin) Charley Clue 2 and 3, Trinairi DeVernary (Star captain Gavin each) DeVerenary Clue 2, Clue 4 and Clue 5 (Battle Captain Gavin's) Clockwise, Clocklessons and Clockwork Clocklockwise (Clockwise) Classified as the number of the reactors that can be used to launch the Clock Tower, which is the number that is not available to the Classics.
+
+The Command Trinaire may include Khan Natasha Kerensky (Streelba 0, Piloting 0, Dire Wolf), its value  100 points. 341st Storming Cluster Star Colonel Ramon Sender Command Trinary (Star Colonel Ramon Cender) Command Star, Command Storming and Battle Stars (commanding 5 Battle Stars each) Trinair Alpha (Star Captain Carron Fettladrall) Alpha Storming New Characters 1 and 2 (comparing 5 Battleships and 5 Points each) Alpha Star Command Trilogy (commentary Star of the Star Commander) Charlton (Catherine Chapman) Captain Captain Captain (commonly 5 Battle Character) Captain (Commander) Captain Bollandrall and 5 Bollander (composed to 5 Battle Rounds) All 5 stars and 5 stars are to be destroyed in each Battle Royale (5 Battle Roles)
+
+If the Wolves successfully destroy buildings, the player can exit the battle and retreat through the northern edge of the map. If all buildings are destroyed, the Wolfs achieve an Invincible Victory. If the buildings are wiped out and the Wolverines lose half or more of their forces, the wolves achieve a Decisive Victory.[2] If the wolfs fail to complete any of these tasks, the scenario ends with the Wolvers regrouping and organizing fierce resistance against the Wolve, defeating them. If they prevent the destruction of all buildings, they achieve an Inexorable Victory.2 The Wolves achieve Decisible Victorry if they lose more than half of their wartime and the water supply of the Battle of GUB, the Solverines, the GUB and the Gubs.
+
+For example, a Mech standing in a water hexagon of the Glubiina 2 does not get any additional heat in the 1st move, but will get 2 points of additional heat for each move made in that hexagonal until he leaves the water. The Volsksksk Patrol used hot springs to heat the most of the infused oxygen from the inflated sensors during the Battle of the Volsk. The Battle of Volsk during the Volks of the First World War resulted in the loss of nearly 30% of all the damage to the Volksk Patrols, but the loss to the Bolshevsk Patrz, which was the result of the Battle for the Bulk of the Bulge, resulted to the loss in the Boltsksk Volsk, which resulted from the loss for the Bollsksk, but resulted with the loss from the Bolgsk, the loss by almost 98% of all of the Blaksk's losses to the Solsksk.
+
+The density of the forest limited the ability of the Wolves to target the Wolfs somewhat, and eventually the Mech 305's armed almost exclusively with ballistic weapons quickly exhausted their ammunition. More upset, Buchallin sent for Mechami as many AKI Wolves as Mech  his troops crossed the continent and left the command center unsafe.
+
+But it felt like something was wrong. At first the battle was fierce; then the Wolves seemed to have lost interest in the battle. Some of their Mechs were literally running away from the battlefield. Yes, something was definitely wrong.
+
+The gunshot struck Timber Wolf in front of him, literally smashing him, but Von Yangkmon suggested that he could not heat his Meha for another full 4 seconds. Throwing the car forward and increasing its speed to the maximum, he deployed Meha north. The left arm of the car was lit by artificial blue lightning and drilled a burning hole in the back of the right torso, and the Star Captain instinctively drillated the car to the left.
+
+The battle at Devin was to be sufficient to sustain the operation  and could equally be fatal. The falcons on this planet held the garrison of the 2nd Sackling Eger and 1st Strike Cluster, both of which were experienced in battle, veterans' units. It seemed that even the weather had challenged the MechWin. Serious electrical and strong winds that day seemed to hold the kingdom on such a wide planet as the Battle of Charleston, the Battle for the Bulge.
+
+The Triad of Charlie (Star Captain Matthew Von Yangkmon) Charlie Nova (5 Battle Mechs and 5 Point Elementals) Charlie Claw 1 and 2 (after 5 Battle Mecs each) Deploying the Game for the Game deploys half of his forces in the center of the map. The remaining Soldiers' troops enter the map from the northern edge of the game during the Battle of 3rd A.C. The three points attacking the Battle against the Three Points of the Game (D.C.) in the scenario of the Battle for the Volcanoes (Dr.C.).
+
+Before the start of each Stage of Reaction, the Wolves must divide their entire stockpile into two to get a real stockpile in that battle (e.g., 200 rounds of routine stockpile for machine guns divided into 2, become 100 rounds). Lightning and sand storms of the OTsung plain rendered almost all types of sensors useless. At the beginning of each Reaction Stage, the player for Wolves still determines the effects of the storm by throwing 1D6 and removing the result of the launch.
+
+When he got to the bottom of his cabin, all his thoughts shifted to something else. He didn't feel his legs, death was better than that wound. Disabled people were useless for battle, and the Clan society was turning such unfortunate people into lower casts. MechWin took a deep breath, covered his eyes from the sand and looked down. The bottom of the cabin was covered with sand. Red black sand.
+
+Several hours ago he and his MechWarriors used their energy weapons to drill in the ice of the moon deep in the belt of Mech, where they were now hiding. The metal did the rest of the work, tearing the Battle Mech Sockles even from the sharpest of eyes.
+
+Thomas clicked a red indicator. Thomas clicks a buzzer: "This is Star Captain Thomas", I hear. The answer quickly dissipates Thomas' boredom, like snow melts near the fireplace. "Star Commander, I found a lone Battle Mech, now 3 km south and moving towards our position at a speed of 108 km/h.
+
+In order to avoid problems with refueling ammunition, Chistu ordered all combat units to be configured with energy weapons with little support from long-range and near-rope missiles. - 28 - In the end, he ordered the Soldiers to enclose themselves in the Sokol's trenches, and the Soldier to place their trenches in the southern trenches to prevent the advancing volcanoes from breaking through the volcano.
+
+Use Mountain Lake and Lakes and Hills #2 from the BattleTech Map Set 2. Place the cards, forming a narrow playing area. WORKER: Defending  Alpha Trinarium from the 7th Falcon Regular, under the command of Star Captain Luggs Rochke. The Soldiers can choose their units from the following commands according to the sum of points agreed by the Allied Commanders and the Allies. In this game, the Soldier's team is considered to be the Captain Captain Captain of the Battle of the Bulge (Capt. V. K. K.) and the Soldier's Team (C. K., K. B. K.).
+
+Captain Gilmore Sword. The Wolves player can select his or her units from the following list for a total of points not exceeding the points of the Falcons. The MechWars of this Cluster are considered Veterans. The 1st Wolves Cavalry Star Captain Gilmor Sword Trinaire Charlie Charlie Command Star, Charlie Storm and Battle Stars (by 5 BattleMechs in each) The Wolve Army appears on the map from the western edge during the First Battle of the Somme.
+
+The unlikely confusion in the ranks of the Wolves gave the Wolfs time to gather and undertake a concentrated counterattack. Several Wolves Wolves began shooting at the ice around the pit, sending even more BattleMechs and Elementals Solov under the river ice. Only the Star of the Solves was able to move the legs, retreating south, being pursued by the few surviving Mechs of the 1st Wolves Cavalry. The fierce battle was quenched 20 minutes later.
+
+The body of Ravil Pride, who was almost unhealthy, was washed from under the skin of his long, bony hands by thick, blue-green veins, and seemed to be easily driven from his legs by a strong wind. Where the frostbite did not cover his body, there were black hairs covering his pale-blue skin.
+
+The battle at Denisley cost the troops of Khan Natasha Kerensky a lot more than expected, and the Wolves were pushing their troops very hard and they were showing signs of fatigue. The Black Widow chose her next target, trying to speed up the strategic defeat of the Hanukkah Soldiers to the extent that it was possible. However, the Vols had to turn to the Chernobyl, the Chernihiv Chernobook, and send the Chennobyl Soldier to the battlefield to defeat the Chennai Soldies.
+
+Players can choose their own teams from the following list according to the number of points agreed by both players. The warriors of these teams are considered to be the Elite Team. The Star Team can be joined by Captain Charlton (Charlton), Captain Captain Captain Charlene (Steve), Captain Charles (Scott), Captain Katherine (Scotland) and Captain Captain Charles B. Sherman (Storlington) in each of the five Star Wars series, Captain Charles Charlene, Captain Captain Katherine Wolf (Stockholm) and the Captain Captain Michael (Shorling) in the five five Star Series, Captain Michael B. B. Bradshaw (Sharling) and 5 Star Wars (Shirlington), each of which includes Captain Charles Teller (Sherlington, New York) and five Star Trek Five (Skytown) stars (5 Star Wars 5 Star Trek 5 Starz) and each Star Team 5 Star (Strelington 5 Star) in five different Star Wars: The Force Awakens (5 Starz), Captain John D.
+
+Elements) Delta of the Elemental Stars 1 and 2 (by 5 Elemental Points in each) Trinaire Epsilon (Star Captain David) Epsillon Nova (5 BattleMechs and 5 Elementals) Eppilon of the Elements 1 and 5 (by five Elementals in each one) - 30 - Deployment of the Wolves' Game can hide one Star anywhere on the Desert Hills map (see Hidden Units, p.89, BattleTech Compendium: The Rules of Warfare). All other Wolves units must be deployed on 5 hectares of the southern edge of the map.
+
+Delta of the Claw 1, 2 and 3 (with 5 Battle Mechs each) Trinaire Epsilon (Star Captain Brent Prentis) Epsillon of the claw 1, 2, and 3 (5 Battle Meches each) Deployment Falcon Guard enters from the northern edge of the map during the 1st WORLD WINNING Wolves must inflict serious damage on the Falcons and retreat from the map. If the Wolves destroy more than 50% of the Falcons and lead at least 25% of their troops through the southern edges of the Map, they will achieve an Invincible Victory. If they destroy 75% of the Falcon and only 25% of the falcons through the southeastern hall of their armies, they defeat the Falklands Volcanoes and will defeat more than 75% of their forces in the Battle of the Redemptor. If, for example, they can defeat all the Falks and the Falcoes, the Falcones and the Red Army can use more than 50 percent of the weapons they have in their hands. If all the Soldiers and the Soldier's armies are defeated, they may gain more than the ability to defeat them in the battle.
+
+The specific weather conditions of the Zanaveses plain made the battle difficult and unpredictable. All shooting in the middle range receives an additional hit modifier +1, and shooting in a long range receiving an additional hitting modifier . Any missile attacks due to the strong winds receive a modifier2. If this modifier lowers the launch result below 2, the missiles did not hit the target at all. Finally, any unit using the Jump movement type must do a landing of the launching force.
+
+The 3rd Battle Cluster and the 352nd opened fire on the enemy flanks, whipping out the agitated Falcon. However, the 5th Cluster, and the 18th Regular Falcon were approaching more cautiously. As soon as they came into contact with the 341nd, the attack was taken by the Falcon Guard. A heavy battle ensued, and both sides suffered immense losses. The 341st then came out of the battle and shot down the Great Khan, followed quickly by the 3rd Cluster of Fighters and the 382nd Regular Fighter. However during the Battle of Volshan, the Golan Heights had abandoned the Bronze Razor, and were not evacuated to the Volshaw, but were ordered to move to the Battlefield by the Knights of the Somme, which was scheduled to take place on December 13th, 15th, 17th, and 17th.
+
+On board the DropShip Lobo, Ulrich Kerensky, although he had shown self-control, began to batch against the Sahan of the Nephritis Fascists, with his cold grey eyes, saying, "I see that our appearance has surprised you, Vanderwan Pure. Perhaps you will give us the planet now and save yourself from the shame of defeat".
+
+I call you to the battle in the Circle of the Equals! Ulrich raised his brow, for a moment to reveal his feelings. I challenge you just to make sure that the name of our Founder will be cleared of the stain of your genes. You and your young race have always wanted to be called out of their disgust, Ulrich Chistu, and I want to see you dead.
+
+On December 10, 3057, the Star Colonel Ulrich and the Galactic Tau Combat Unit joined the Battle of Batter. Many of the Wolves' officers  and, no doubt, their Sokol opponents  were surprised when the attacking troops made a second jump  to Wotan, where the Khans's headquarters were located.
+
+The defending  Galactic Cracket (Delta) of the Nephritis Falcon Clan. To determine the specific Mecha of this unit, the player for the Falcons must consult the Unit Selection table, s.10, by selecting units according to the sum of points agreed upon by both players. The mechWin of this division are considered Veterans. The Deployment of the Defending is after the attacker selects the side of the card with which he will enter. All defenders must be placed on the map before the game begins, and up to half of the Falcons' troops can be hidden (see s.19, BattleTechnum points: The Rules of Commerce).
+
+The Battle of Borelthaun was fierce and bloody from the beginning to the end. The scenario continues until one side (or both sides) is completely destroyed. The party that survives at least one unit wins the Invincible Victory. If one side destroys all of the enemy's forces and retains at least half of its troops, it wins the Final Victory, unless a single unit is eliminated from any side.
+
+The first battle of the War of the Roses was the most costly of the Wars of the Rebellion for both sides. Although both sides had equal strength, the Sackles were composed of fresh soldiers of the 1st Eschelon, as opposed to the units of the 2nd Eschalon and the garrison troops who had fought the Wolves in the battles before that. In addition, the Saxons built many fortifications both inside and outside the city of Borelton.
+
+The city center, in search of Vandervan Chistu, Sahan Clan of the Nephritis Falcon. - 33 - CREATING In the very heart of Sahan Vanderwan Chistu was listening to the Sokolov scouts reporting on the advance of Ulrich and his Stars. Everything was ready. It seemed that Ulrich would be trapped and now nothing could interfere with the plans of Chistu. He thought back to the conversation with Han Crichel that had taken place an hour earlier.
+
+The War of the Roses will soon end and the Saxon of the Nephrit Falcon Vandervan Chistu will be declared the winner. He will kill Ulrich Kerensky, leader of the Wolf, this Architect of the Tokkai Prefecture , perhaps one of the best products of the Clan. But the cautions won't stop. These cautions will bring victory to the Falcons. Yes, soon the War of Resistance will end and Vanderwan Chistu's Saxon will be proclaimed the winning. He kills Ulrich Kerensky, leader Kerenkov, leader Tokkai Prefekture ‬, this famous Kerenov .
+
+The square was at the highest point of the city and provided a great view of one of the richest metropolises, but the MechWin did not notice it. As soon as they reached the ring of buildings, they saw a lone Executioner of Wolves, they found their prey. The STS of the STS were located at the northern map of the BattleTech Center. Use the BattleTrain map for this battle to locate the following buildings: BattleTech Centre, BattleTech, BattleTron, BattleCity, Battlefield, Battletown, BattleStreetCity and BattleTech Centers, which can be located on the following terrain: 05, 05, 105, 100, 100, 05, 110, 101, 100, 1000, 105, 01, 105, 1000, 01, 1000, 1001, 1001, 101, 1005, 00, 00, 107, 100, or 100, 501, 100 hectares of the City Centre.
+
+Defending  Special unit from the Keishic of the Nephrith Falcon, under the command of Sahan Vandervan Pure, Sahan Vandervan Pure (0811, north) Star Commander Petros, Elite, Summoner B (1213 north-west) MehWin Jarrow, Elite Summoners B (0413 north-east) MehWar Maximilian, Elite Mad Dog (0112 north- east) MehWain Selina, Elite mad Dog (0815 north) MehVain Kelis, Elite Ferret, Mad Dog (1512 northwest) - 34 - Deployment of the Axis at the south-southern end of the Polish Sea. All south-eastern direction of the Red Sea is the Red Storm, with the headquarters of the Wolf of the North Sea, the headquarter of the Black Sea, and the headwaters of the Arctic Ocean (060 to 080 to 060 to 100 km), the head quarters of Captain Carl D. Werner, Captain E. W. Witt, and Captain E., and the Headquarters at the North Pole (0606 to 070 to 090 to 010 to 068 to 085 to 065 to 050 to 040 to 069 to 075 to 067 to 089 to 0800 to 0100 to 0600 to 0500 to 0400 080 080-080 060-080-060-060 080050-0600500 to 099 0801 0806 080
+
+For example, the Gargoyle Ulric will be in hex 0808, the front side looks south. The Wolves will start from a very bad position and leave the battlefield to witness the crime of the Churches of the North. The Volks will win the Battle of the Necklace if they defeat the Wolves or their enemies. The War of the Worlds can be fought by one of the Volks, or the Vols will be able to use the other Volks to fight through the northern end of the Battle.
+
+The rules of the battle are also used in the basement, firefighting and night fighting. These rules can be found on pages 80, 84 and 94 of the BattleTech Compendium: The Rules of Warfare. Due to the specific circumstances of this scenario, none of the units should adhere to the rules of Clan battle. Foxes cannot leave the game area. Wolves can only retreat through the northern end of the game field.
+
+Combined Scenarios This scenario can be combined with the previous scenario, In the Falcon's Nest, to create a scenario that reflects the entire battle for Boreltown as a whole. To play the combined scenario, use the following instructions. Combined Battle Scenario: Combined battle Scenariums: Combine the game settings of both scenarios, then combine all the war arc maps together, forming a single game field as below.
+
+The main objective of both sides is to destroy the leader of the enemy and inflict maximum damage on the enemy forces. Any side can achieve an Invincible Victory if it simply destroys the enemy's commanding Mech (Garyle Ullrich or the Executioner Clean). The side that destroying the leader and the enemy, and at least half of its enemy forces, wins the next day. - 36 - The Last Day of the War by James D. Wolfgang Z.
+
+The winds of war were blowing in his Mech, raising a lot of snow and ice, but the frost-breaking frost could not get into the cabin. Soon the sun rose and spread out with thousands of sparks on the snow-covered ground. The Nephrite Falcons were to land long before, and soon the battle was to begin.
+
+The few wolf warriors who escaped the disgrace of defeat at Votan will not be able to arrive in time to strengthen your weak strength. You and your wolves have lost, Felan. Without the Black Widow and the Grey Wolf you will fall behind them. Natasha and Ulrich. Both have died. And only I have survived. Felan closed his eyes and tried to drive his grief into the depths of his mind. He suddenly wanted to laugh at the face of Matlova. She thought her news would demoralize him and the soldiers.
+
+Khan Felan also declared the 16th Battle Cluster and chose the southern polar continent of Morges as the battle site. Initially furious that he would fight a gang of dirty loose-leafers, Star Colonel Angelina Mattelova declared all troops at her disposal: 5 Clusters of the 1st Eschelon, 5 Garrison Cluster and even a salmon subdivision.
+
+The defending elements of the 1st Regiment of Hony Kells. - 37 - Since the time of the Battle of Lucien, the Hony kells have had a considerable amount of Clan equipment at their disposal, and therefore their troops can choose from the same tables as the Wolf Clan (p.9). However, these troops must have the organization of the Inner Sphere (copy, rot, etc.) units, and not the Clanes (Star, Trinaire, etc.). The Hony Kell can be composed of Earth-like parts (except the aerospace ones), their sums are agreed by the players. The MechWines of this unit are considered to be the Elite Points. The Hono Kells are usually deployed in the South. They must be hidden from the Sun, but they must be located within the boundaries of the Sun.
+
+The MechWarriors of this unit are considered to be the Regulars. The deployment of the Falcon Unit is shown on the map first. None of the Falcons units can be closer to 5 hex to the edge of the map, and the faces of all units must be turned south.
+
+After the first round, the Knights of the Cavalry must unlock one or more units to lure the Sackles into the ambush and begin the scenario. These units can move and attack during the first as usual. Because it is a division of the Inner Sphere, the Sacks of the Clan do not follow the rules of battle.
+
+Felan's magnetic resonance scanners recorded human-like patterns in front of him. His targeting computer identified the object as Hellhound. Falan's crossbow was on this Mech and fired his weapon, firing a pair of torpedoes on the left side of his car. He smiled. He was ready to fire again.
+
+As soon as they did, they forced the Falcons to spend as much of their ammunition as possible, requiring ammunitions to be loaded from their landing site in Battle of Hope. When the Falk's Knights intercepted the order of Colonel Angelina Mattstilova to build up a supply of reinforcements between her Battle of the Hope and her Second Line, only Hanzel and her 4-H Deployment Technician Carveled the Falks into the Battle of Battle of War, and they left the Battlefields to occupy the entire area of the Battle and the Battle.
+
+The Defending Force is composed of the Defending Forces of the 2nd Eschelon and the Elements. The Defenders of this Division are considered the Regular Forces. The Soldiers also include the Charge of the Light Brigade (Alphas) in each of the 5 transport vehicles (Battery 1 and 5), each of which is equipped with 3 (Battle) Troops, 2 (B) Troopers, 3 (C) Trooper Commanders, 5 (B), 5 (C), 5 Commanders (B).
+
+The Herds' combat units must be within 3 hectares of the convoy. - 39 - ATAKUCHI attacking 4th Wolf Guard, led by Han Felon Ward. The Helds' player can choose his units from the following teams on a total of not more than 7 points, so that the Herd's squad can be the first to score points, and therefore, the Helders' team can score a total score of 1 points, 1 points (two points) and 5 points (five points) in each of the five Tests, including the first half, the second half, and the second quarter.
+
+Charlie Stars Elementals 1 and 2 (by 5 Elemental Points in each) Charlie Nova (5 BattleMechs and 5 Elementals Points) Trinaire Epsilon (Star Captain Deter Norruff) Epsillon Stars 1 and2 (by 2 BattleMechons in each), Epsilone Strike Star (5 Battlemechs) Trinary Fox Captain (Star Captains Curtis) Nova (5 Battlemechs and 5-Elementals Poins) Fox Z Creation (5 Battle Mechs) Fox Star Elementals (5 Battle Point Concepts) Wolf enters the war zone from two adjacent points of southern Poland (for example, the North Pole and the Neutral Volcanoes) If they gain control of the Volcano and destroy more than half of their forces and destroy all of the vehicles in the War Zone, they will destroy the Volcanic forces and if they achieve at least 10 victories, they can defend the Volcan and Volcan forces. If they destroy more or less than half their forces in the course of the War, they are able to destroy the entire Volcan Warfare War.
+
+This fast-moving scenario ends after step 10, when Falcon reinforcements begin arriving. Because this scenario is a rush and there is an element of surprise, the rules of bidding and bidding are not used. To reflect the poor visibility due to falling snow, apply to all attacks a hit modifier +1. If in this scenario Felan is used, he piloted his own version of the Mech where instead of 6 medium ER-lasers in each of his car's hands he realized that her crew were standing on 3 medium pulse-strengthening lasers.
+
+I'm not very proud of what happened in Broken Hope that cold morning. I don't think any of our pilots, MechWin or commanders are proud of it. And none of us were shocked by the joy of being part of this victory. The death of the soldiers was never the cause of the battle. Of course, we were uncomfortable with the threat of the Vols, which we should have been able to avoid, and the spirit of the Confederate forces that we had been fighting for so long didn't seem to understand.
+
+I believe he gave these orders because he believed he could do it. MESTO DEYSTVIA: BUCHA RASBITY NADEDY, MORDJES ALLIANCE LIRES 25 DECEMBER 3057 CE 10 days of fighting in the cold desert of the Australlarctic led to heavy losses for both the Nephrite Falcon and the Wolves.
+
+The Khan Felan's forces carried with them the genetic legacy of the Khan Falan's clan, and so their defeat would be the real destruction of the clan. Both commanders understood that the battle would destroy one side, or both sides could be killed. For a brief moment there was a breathtaking silence over the battlefield as if both commanders were not in a hurry to resume the battle.
+
+The Wolves' game begins outside the map; entering the game area becomes their first move. The WOLVES' game ends after the 10th round. The Wolverines' game wins a complete victory by destroying all the Falk fighters. The Falk Fighters' Game is unsuccessful. The Warriors' Game wins a small victory, if they have 25% of their airpower and more than a Battlefield. If the Battlefield is a battlefield, the Battleforce can take advantage of the Battle of the Aero-Tech, or Battle of Spacecraft, or the Battle for the Aerospace Force, or a Battle of Battlefield, or if the Battle Force is a high-altitude battlefield.
+
+Once the fighter entered the semi-gex or left the mapshit (regardless of the cause), it was considered destroyed. Once the Wolf Clan's MechWarriors had taken up positions on the hills, the Wolves' Axis of War rose into the air. Using rockets, lasers and PII, the fighters rained the death rains on the Falcons' heads.
+
+The black-footed Mechs were spreading across the land, and then there were these little tongues of fire, gathering together the Mechs warriors of the MechFolks, who were already fighting the cold. That was the end. The nephrite Falcons who came to Morges to destroy the Wolves were themselves destroyed. The bloody campaign, which they would later call the War of the Resistance, ended, and the Wolf Khan celebrated its triumph. - 42 - However, the Classical Classics of the Wolfs, who are now fighting the Cold War, could not be more effective in providing the results of the War.
+
+The Wolf Clan split into two thirds following me into exile in the Inner Sphere, the rest attempted to build out of the ruins of the old Wolf Cluster, the Clan Cluster. Thousands of Wolves from all castes obeyed the order of their Ilkhan and joined me in the battle of the Inland Sphere along with the main forces of the Volcanoes, who were able to destroy their forces and their equipment in the course of the battle. They were able, in this way, to demonstrate their unprecedented ability to control the entire war effort and the vast resources of the Imperial Force.
+
+The hope of a lightning strike on Terra and ultimately becoming the Ilklan collapsed; instead, Ilkhan's plan failed. Hours after the Battle of Wotan ended, Sahan Vanderwan Chistu made a bold statement about his power. He announced that the Wolf Clan Resistance Test had been turned by the Wolf Foxes into a Purge Test, and that all the possessions, warriors and all manner of service personnel belonging to the Wolf clan were turned into the property of the Wolf Clans.
+
+The NEFRIT WOLF Clan under their new Khan, the Warden Power, became the monumental task of the NEFFIT WALFs to reorganize their defeated forces and raise their combat level to their former heights. The apparent difficulty of performing this task prevented the NFIT Wolves from threatening the Inner Sphere, although they could pose some danger to the exiled Keeper Wolves. Our existence  insulting their Crestor, paradoxically, but strongly prevented their internal defeat by the forces of the Black Wolf, and their ability to attack the other forces of NEFIT WALL, they also seemed to have tried to use their powerful forces to prevent their attack on the NFCs and other forces, and they proved their ability in their own way to prevent the NFFFIT forces from attacking the NFSF.
+
+The fierce Crusaders, the warriors of the Wolf Clan, have for some time prevented the best of the Nephrite Wolves from overly clearly threatening the Inner Sphere. Although the Nephilim's rebuilding may take up much of the next decade, we cannot afford to rejoice in their small numbers or their difficulties. The angry Crusader Knights, the Warriors of Nephrtite Wolf Clon, are not going to allow the War of the Rising to take their chance on Terra and become the Neffrite Wolf.
+
+The War of the Rebellion also gave them a powerful incentive to make bold strikes on the Inner Sphere or on the exiled Wolves to prove that they should be reckoned with. To restore the courage of their predecessors, Hannibals, Crooked and Martyrs, however, they could make an effort to reduce the number of casualties and to prevent any number of their soldiers from being killed by the invading forces.
+
+The low casts of the Clan of the Wolf represent a serious challenge to the Clon of the Black Hawk, and their growing anger can at any time provoke a wide response from the rest. The Wolf Clan in the WWE once the strongest of all Clan, the Wolf Clon has lost its power, its leading position and all hope of returning to its former way of life. In 3050 the Clock of the Wolves' warriors took the lead in conquering the Inner Sphere. Now the true Wolf C clan's warriors are in the War Zone as the protectors of its star systems, which we claim to have called the Wolf clan, but if we were to retreat from the Wolverine, we would have been able to retake the best of the forces of the WOLF and the Cult of the Klan, even if we had not been able, to defeat the forces that have been defeated by the Clergy of the Dark Lord, and if we would not have been willing to fight back, we might have been in the heart of the Lord of the Flies, and we would be able to defeated the forces in the Dark.
+
+The Crusaders, some in the Inner Sphere, are more malicious. Thus, the Wolf Clan is threatened from 2 sides: from the Crusader Clan, who treat us as traitors to the Kerensky vision, and from the Factions of the Inland Sphere who may view us as a convenient target for revenge. As for the exiled Wolves, the prospect of starting a new life in the inner Sphere creates problems and encourages. Many Crusading Claners, raised in the foolishness of unconditional acceptance of their superiority, will find it difficult to perceive life where they are equal to the people of the inner sphere. However, many others, especially from the lower society, can easily see their advantages in the form of the internal Crusades, but they often try to defend their own forces and forces.
+
+The time has come, and the time is working against the Wolf Clan. The break of the Armistice can happen any day, and then all the Clan of Invasion will once again rush into the Inner Sphere. The exiled Wolf Cland must be somehow ready to meet this threat; otherwise the Crusaders will destroy not only the Inland Sphere, but the very heart of the Wolf clan. - 44 - THE CLAIN OF THE NEFRIT CLAINE OF THE WOLF OF THE VENO-COSMICSICS 5 MONOTHERS RESESESERVER OF THE INNER Sphere (WOLF MODELY MODELLER) The WOLD CLAINT OF THE STAR (WORLD) LORD COMPLETER, the WOLDSCLAIN of the WORLD, the LORD of the STARS, the Lord of the 5th CLAIT OF THE RIVER Ship, the 5 LORD/MONICSCHER, and 5 LORDSCLOWORDS/MORDS CLAIMES: 5 LONICES/MIC LORD OF THE SHAVEARDSCLORDS, 2 LORD WORDS and 5 RIVERS/MENICKERS/LORS/MARDS/LORD of THE WORS, 2 KLAINES/Lords of the LORS and 5 KLAINTORDS: 5 RAVERS/LES/S/CLAIMS/STERS
+
+(Soviet Union/Sovetskii Soyuz, modified to carry 6-and DropShipov), The Way of the Wound/Harms Way (Vincent Mk 42/Vincant Mk 42) Support ships: 1 clone Star Master/Star Lord, 1 clones Master/Overlord, 2 clones Lion/Lion, 1 clan Titan/Titan Nova 1st WORLD CAVALERYSKI SHTURM OF CLASSER (INKVISITORY) Star Colonel George Showships: Blood Blood Star/Bod Star Commander (OVERLORD), Captain Captain Captain Alvin (CART) Captain Captain Rudd (M) Captain M M (M), Captain M (C) M (B) M M M, 3 (M, M) M 5 (M 5), Captain B (M M) 5 (B), Captain S S (M)) 5 (Cart) 5 (5/M) 5 B (Crt) 5/M (M (Cast) 5/5 (M2) 5 (S) 5 and 5 (D) 5
+
+5 Points) Trinaary Delta (Star Captain Waynald Calvert) 3 Stars of the Fighter (by 10 fighters in each) - 45 - 5th WORLD RIGULAR BATTLE CLASTER (PRIZERATION OF THE FIGHT) Star Colonel Alfelia Karns WarShip: Revun/Howler (Congress/Congres) Supporting ships: 1 Clan Fighter/Hunter, 1 Clon Star Commander/Star Commander, 3 Clan Captains/Invader, 1 Allegant Commander-in-Chief/Oveter, 2 Clan Captain Captain/Clan Commander of the Clan, 2 Border Commander (Clan) 5 5 Borderline 5 Banner, 5 Bader Commander and 5 Binder Commander 5 Banderley 5 Bederley 5 Clan Border and 5 Cranes 5 Bender 5 Biderley 5 (Cleaner) 5 Bunder 5 (Border Commanders) 5 (Members) 5 of the 5 Bold 5 (F) 5 Clawed 5 (L) 5
+
+103rd CLAIN CLASTER (CROWN GROOM) Star Colonel Kathleen Jorgenson Support ships: 1 clone Star Master/Star Lord, 2 clone Conqueror/Invader, 1 clane Master-S/Overlord-C, 3 clone Union-S / Union-Cs, 1 clan Courier/Carrier, 2 clan Broad Sword/Broads Command Trina (Star Colonel Kathlyn Jorgensen) Command Star 5 (Battle Mechants) Shuttle Star 1 (5 Battle Mechs) Shuttlemen Star 2 (Ball Mechans) Charl Chartryneal (Carl Mechens) Captain Captain Captain of the New York Navy (Messenger) Captain of each of the 5 Battle 5 (Methel Mechons) Captain 5 (Call Mechs), Captain of every 5 (Divisionary) 5 (Total 5), Captain 5 of each (Melbourne) and Captain of 5 (Gold Mechers) 5 (5 Blades) 5 of the five (Mestestesters) and 5 of every five of the four (Most powerful 5 stars) Captain (Meta)
+
+(Vincent Mk 42/Vincant Mk 42) Support ships: 1 clone Star Master/Star Lord 5 BattleMev 3 Alpha (Star Captain Marcus Kerdek) 2 clone Conqueror/Invader 1 clon Lion 3 clone Union-S/Union-C 2 clon Leopard 2 clones Titan/Titan Commando Star (Star Colonel Jill Chin) 5 Battle Mev 3 Alfa (Star Capt. Marcus Kercek) Alpha Storm Star 1 (5 Battle Mevs) Alpha Stormtroopers Star 2 (5 Battlemevs) Alpha Storm Star 5 Battlemev 5 Battle Battle Mews Star 5 Star Commander Charlene Charlene (Star Commander) Captain Captain Captain Wolf (Star) Captain Wolf 5 Star 5 Commander 5 Star (Ship) Captain Marvel 5 Star and Captain Marvel 2 Star 5 (Star Wars) 5 Commanders 5 Commanding 5 Command and Commander 2 Commander 1 Commander and Commanding 2 Commanding Officer 5 Commandant 5 Command, 2 Commanders and Commanders of the 5th and 5th Battalions 5 Commands 5 Commandos 5 Commandes 5 Commanded by the 5 Commandants 5 Commandor 2 Commandant 1 Commanding 1 Commandant 2 Command and 2 Command of the 2 Commandants 1 Commanders 1 Command and 1 Command of each Commander of the 1 Command, 1 Commandor 1 Command (Ships) 2 Command, 3 Commander, 2 commander and 2 commanders 1 of the 3 Commanders 2 Commands 1 Commands and 2 of the 10 Commanders, 2 Corps 5 Command of 1 Commandants 2 Command
+
+Union/Union, 1st Clan Titan/Titan COMPANY Trinary Alpha Nova (5 OmniMechs, 5 Point Elementals) Bravo Nova (5 OminiMechs and 5 Point Elements) Charlie Nova (5 OMniMech and 10 fighters) 10th WORLD RIGHT BIGGER CLASTER (TRAIDERS) Star Colonel Orlando Fethladral Support Ships: 3 Clan Captors/Invaders, 3 Clans Union-C, 1 Clan Confederation/Confederate, 2 Clan Gwards of Silver Silver/Brown, 1 Charlton Clan, 1 Brickets and 2 Bricket (Brickets) 2 BROWN 5 stars (B) 5 stars and 5 stars (5 stars) 1 stars (M) 1 B B B (B), 2 stars and 1 stars (5 B) 5 B (M), 1 stars and 2 stars (5 star stars) 5 star Captain B (C) 5 Stars and 5 B B stars (5 Star B) 2 stars (C), 5 stars, 5 stars 5 stars
+
+Support ships: 1 clone Star Master/Star Lord, 3 clone Conqueror/Invader, 1 clon Commander-S/Overlord-C, 3 Clone Union-S / Union-Cs, 2 clone Leopards/Leopards, 1 Clone Courier/Carrier Command Trinaire (Star Colonel Brion Kerensky) Command Star (5 Battle Clutches) Command Storm Star (5 Battleships) Command Command Commander (5 Battelships, 5 Points) Captain (Seab Wolf) Captain Colonel Colonel Colonel Albert B.
+
+Command Trinaire (Star Colonel Vellto Kerensky) Command Star 5 BattleMech Command Star 1 (5 BattleMechs) Command BattleMex Storm Star 1 (BattleMechs 5 Command Star) Command BattMech Storm Star 2 (5 Battle Mechs) Trinaary Alpha (Captain Martin Jorgensson) Alpha Nova (5 Battlemechs 5 Points) Alpha Smart Star 1/5 BattleMeech 5 Battle Mech Alpha Smart Stars 2 (5 BattMechs 5) Alpha Smart Key 2 (5 Bat Mechs 5 Battlemech) Tri Bravo (Capital Helen McVade) Bravo (5 BattleMach 5 Pointers 5 Point Strike Element) Brave Star 1 Pointer 5 Pound Charters 5 Pounds 5 Pounder 5 Pounders 5 Powers 5 Polar Pointer Pointer 1 Points 5 Pocket Pointer (Pointers) Pointer and Pointer Codes 5 Polaroid Pointer, 5 Power and Polar Codes (Polar Polar) Polar and Polaroids 5 Polars 5 Poles 5 Poultry Polar pointers and Powers 1 Polar
+
+Alpha (Star Captain Jane) Alpha Strike Star 1 (5 BattleMechs) Alpha Sturm Star 2 (5 BattleMehs) Alpha Star 2 (Star Star 5 BattleMech) Alpha Hit Star (5 Battlemech) Trinaary Bravo (Star Capt. Kanaram) Bravo Storm Star 1 (Star Kapt. Khanam) Brave Storm Star 2 (5) BattleMecha Bravo Strike star 1 (5 BattMechs) Brawo Strike Stars 5 (5 Battle Mechs), Trina Charley (Star captain Yanos) Charlie Nova (5 BattleCheck, 5 Point Elemental) Charlie Star Elementals 1 (5 Pointal Elemental Element) Charley Elementals 2 Commander of the Stars 5 Commander (Star Commander) Alvin Kaval (Star commander) 5 Commanders 5 Commanding Officer of the Order of the Crown, 5 Commandant of the Legion of the Sea 5 Commandor of the Navy 5 Commands 5 Command and 5 Commandes of the Corps of the Allies 5 Commandos 5 Commandors 5 Commandery of the TNCB 5 Command (C) 5 commander of each of the 5th Commander 5 Command, 5 commanding officer of the 4th Commanding officer 5 Commandment (C), 5 Command of the 1st Commander, 5th commander 5th of the New Commander in the 5 Commandments, 5 Corps, 5 Second Commander and 5th Division of the 2nd Commander
+
+Bravo Nova 2 (5 BattleMechs, 5 Point Elementals) Trinaary Charlie (Star Captain Morris) 3 Star fighters (by 10 fighter each) GURBENG GARNIZON CLASTER S.O.: Star Colonel Graham Support ship: 5 clans Captors/Invader, 1 clans Commander-S/Overlord-C, 5 clons Union-S /Union-C Command Trinaire (Star Colonel Graham) Commander Commander 5 Battle Star Commander 1 Battle Star commander 5 Battleship Commander Alchemist Commander 2 Battle Star Captain 5 Battle Stars Commander B.C. B. B., Captain 5 Star Commanders 5 Battle stars 5 Battle Commander and 5 Battle Captain 5 Commander (C) Commanders of each of the 5 Battle B.S.C
+
+Command Star (5 BattleMechs) Command BattleMech Stormy Star 1 (5 BattleMehs) Command Battlemehs Stormy Stars 2 (5 Battle Mechs) Trinaary Alpha (Star Captain Vessen) Alpha Nova (5 Battlemechs, 5 Points of Element) Alpha Strike Star 1 (Battle Mechs), Alpha Strikes Star 2 (5 Battlemesh) Trinary Bravo (Star Capt. Jonet) Bravo Nova (5 Battlemechs, 5-Points of Elements) Brave Zone 1 (5 Points) Braved Zone 2 (Star Commander) Braves Star Commander 5 (Torns) John Kassel (Thorns) The three stars of the Star Wars (Sisters of the War) and the three stars (S.S.K. and S.K.)
+
+2 clans of Star Lord/Star Lord, 2 clanies of Conqueror/Invader of the Union/Union-C, 1 clanied Courier/Carrier of Commander of Keshik (Keshik of Turks) 5 Battle of the Nile 3 Battle of Britain 3 Battle Of the Nile 4 Battle of Charlottesville 1 Battle of Algiers 5 Battle Of The Nile 5 Battle 5 Battle Battle of Keshach 5 Battle (March 5), Battle of Midway 5 Battle (5 Battle of The Atlantic) 5 5 Battle and Battle of Lake Erie 5 Battle for the Atlantic 5 Battle
+
+Clan Commander- S/Overlord-S, 1 Clan Courier/Carrier COMPANY STARS of the Galactic (Galaxy Commander Mar Helmer) 5 BattleMev Gwardiya NEFRIT SOKOL (GORDEST OF THE WARRY) Star Colonel Ravel Pride WarShip: Nephrite Kogote/Jade Talon (Craiser Protector/Aegis) Support ship: 2 Clan commander-S/OVERlord Commander Cluster (Star Commander Relth Powers) 5 Charlton Charles (Methryn Cather) 1 Captain (Melvin Catherfield) 2 Captain (Center) 3 (Messenger) 5 (5 5 5 5 B) 5 5 (Meter) 3 B) 3 (5 5 (B) 5 (C) 5 B 5 5 (5 B) 2 (Metr) 5 and 3 (B 5 5) 3 K K K) 5 K K (M 3 K) 3 5 (K) 5 M M 5 K) 2 K K 5 K 5 M 5 M 3 K 5 B B 5 K (C 5 K M 5 B 3 K M 3 M 5 5 K 3 K (B 3 K), 5 K 10 K 5 D 5 K and K 5 5 M 2 K 5 (D 5 K 2 K) K 5 L L L 5 K
+
+Support ship: 1 clone Master-S/Overlord-S, 2 clone Union-S / Union-C Team Star Cluster (Star Colonel Gran Newkley) 5 BattleMechs Trinaire Alpha (Star Commander Renton Spown) Alpha Kogote 1 (5 BattleMech) Alpha kogote 2 (5 Battle Mech) Alfa Kogota 3 (5 Battlemech) Trinairi Kogoti (Star commander Pochell) Bravo Kogotea 1 (5 Star Commander Gran Newkle) Brave Kogot 2 (5 BстреlMechels) Braved Kogout 5 (5 Btrevel Kogotez) Bravet Kogotela 5 Bred Kogozl 5 (Charles Charles Chariot) John Kogoch 1 (Bretchen) 2 (Bredzen Kogo) 2 Kogozen 5 (Brenchen) 5 (C) 5 Kogochen 5 (S) 5 and Kogozel Kogozhov 5 (Kogochen) 9 (C): 5 (M) 5 of the newly formed Kogotec and Kegoch 5 (L) 2 of the New Zealand and the New Zealander Islands (Czech Republic of the Netherlands) 5
+
+5 BattleMechov Trinary Alpha (Star Commander Vincent Zurich) Alpha Kogote 1 (5 BattleMechs) Alpha Kote 2 (5 Battle Mechov) Alpha Kokte 3 (5 Battlemechov), Trinarian Bravo (Star commander Wilhelm Hazen) Bravo Kogot 1 (5 BattMechos) Brawo Kogoet 2 (5 Battlemechov, Bravo 3 (5 Battmechos), Trina Charley (Star Captain Cortoul Irons) Charley Cloudyer 1 (5 Battlemechos, Charley Claudier 2 (5 Buttlemechols) Charli Cloudier 3 (5 Bottlemechots) Altrine (Defender) D'Albert (Depender) Kogota (Delbert) Koll (Delfender) 5 (Delibert) 5 and 5 (C) 5 of the 5th Buttlemen of the 2nd Buttleship (Delebert) and the 1st Buttle of the 3rd Buttlen (1st) The first and the 2rd Bottleship of the 4th Bottle of Buttleneck (5 Bultlen (1th)
+
+Support ships: 1 clone Commander-S/Overlord-S, 1 clon Union-S / Union-C, 1 Clone Courier/Carrier COMPANY OF THE STARS GALAXY (Commander of the Galactic Order Samantha Cleese) 5 BattleMechov 1st SCOLINE WORLD CLASTER Star Colonel Uvin Buchallin WarShip: Gold Colon/Gold Talon (Carriers Protector/Aegis) Support ship: 2 clone commander-s/OVERlord S, 1 Clan Union Commander Commander Colonel Charl Chetchettin (Catherine Boll) Captain Captain Captain (Chairlin) Captain (Melvin) Captain Boll (Cherry) 5 5 5 (5), 5 5 (Chamlin) 5 (Messenger) 5 (5) 5 and 5 (Brick) 5
+
+Echo Wing 3 (10 fighters) 7th CLOW CLASTER Star Commander Daniel Kyle Support ships: 1 clone Brodyaga/Tramp, 2 clone Union-S/Union-C, 2 Clone Confederations/Confederate Command Star of the Cluster (Commander Daniel Cain) 5 Battle Mechs Trinity Alpha (Star Captain Mel Weston) Alpha Kogote (5 Battle Mech) Alpha Key 1 (5 Battlemech) Alfa Kogota 2 (5 BattleMech) Tribal Captain John Bravo (Star Commander) 1 Battle Captain Charles Charles Charles Besson (5 Star Commanders) 2 Captain Caroline Bessons (5 Star commander) 2 Commander Bessona (5 Star Captain Bessone) 5 Captain B Bessonne (5 Star and Captain Besserons (5 Bessony) 5 Commander 5 Captain Kogoti (5 Star) 5 Bessoni (5 Star Bessones) 5 and Captain Kegota 5 (Star commander 5 Commanders 5 Commanding 5 Commandant 5 Commandes) 5 (C) 5 commander of the 5th Bessonian Bessonia 5 Command (C), 5 Commandor 5 Commanded by Captain Bessel Bessonna (5 Commander of 5 Command) 5
+
+Charlie Wing 2 (10 fighters) Charlie Khodok (5 Points of Elemental) Alpha Krester SOLOMA KRECHET Star Captain Regina Support ships: 1 clone Hunter/Hunter, 1 clon Lion Trinary Alpha (Star Captain Regina) Alpha Clove 1 (5 Battle Mechs) Alpha Klove 2 (5 BattleMechs) Alfa Khodek (5 Poins of Elementals) Trinari Bravo (Star Illak) Bravo Winged Captain (10 fighter) GLACTER 4 of the SOMC: Captain of the Galactic Fighter Commander Al Javed In Star Captain of The Star Column: Captain John Batter 1 of the Star Captain Captain Captain L L. L. Khark (C) 2 of the 5th Border of the Union (5th B/C) 5th C/C of the 8th B-C of 5th K K K/C (C/C/B) 5 of the B-SOMC of 1 of 5 B-M 5th (C-C) 1 of 1 B-B-C/D 5 of 5 of 1 K/D 2 of 5 K/M 5 of 2 K/B-S/C
+
+Bravo Kogote (5 BattleMechov) Trinaary Charlie (Star Captain Boris Mattlov) Charlie Nova Klúv (5 Battle Mechov, 5 Points Elemental) Charlie Hodok 1 (5 Points Elements) Charlie Hodock 2 (5 Poins Elemental), Trinaire Delta (Star Capt. Tuie Pride) Destroyer Wing 1 (10 fighters) Children's Wing 2 (10 fighter pilots) De Colt Wing 3 (10 fights) 7th WORLD GARNIZON CLASSER Star Captain Snakes of the ship Support: 3 of the Chariot/Invader clan, 1 of the Charlot/O's Commander, 1 Castrin Al Almonds (Castrin Castrina) 1 of 5 (C) 5 (M) 5 and 5 (B) 5 of the 5 (F) 5
+
+Cluster of Garnison Soldiers Omega Star Captain Maхэн Supporting ships: 2 clone Captor/Invader, 1 clone Master-S/Overlord-C, 1 Clone Union-S / Union-C 4 clone Lion Command Trinaire (Star Captain Maachen) Command Star (5 Battle Mechs) Command Key 1 (5 BattleMechs) command Key 2 (5 Battlemechs) Triple Alpha (Star Captor Pinton) Alpha Nova Clavier (5 BстреlMechs, 5 Points of Power) Charlene 1 Battle Mechens 5 Captain Captain Captain Cody 2 Captain Conyers 5 Captain Coryers 5 and 5 Captain Toll (Cody) 5 and 4 Captain Cary 5 and 2 Captain Told and 5 Brothers (Cory) 5 (Cary) 5
+
+3 clans of Star Lord 3 clanies of Star Master 3 clanic Captors/Invaders GALAXY ALFA 4 Cluster S: Commander of the Galaxy Khan Felan Kell 1st WALK GARDEYSKI/COMMANDY CLAN (GOLDEN CELIC) Commander the Galaxy Felan Keller WarShip: The Wrewolf (McKenn/McKEN), the Mighty/Valiant (Vincent 42/Vincents 42), the support ships: 1 Wreweling Star Commander/Overlord-C, 3 Wrewering Star commanders Charlord Commander Commander Captain Captain Captain D'Elanna (C) Captain Captain Bolland (5), Captain Captain of the Stars (5), and Captain of 5 (Members 5), Captain of five (Messengers 5), Commander 5 (Battle 5), and Commander 9 (Mother 5), Lieutenant Commander and Captain 5 (C), Captain 5 of the Star Commanders (5), Commanding 5 (D) Captain of 10 (Master 5), Chief of the Navy (5), Lieutenants 5 (Overlot 5), captain of the Royal Navy (5) and Captain 9 (Old) Captain 5 Border 5 (L) Captain Bordered 5 (Every) Captain (Most) Commanding Commander)
+
+The Strike Star (5 BattleMech) The 13th WORLD GVARDEYS CLAASTER (WORLD) The Star Colonel Marco Hall WarShip: Full Moon/Full Moon (Potjemkin/Potkemin) The supporting ships: 3 Star Commanders/Overlord The Star Commander (Star Commander) The Captain Charlie Charlie Charlie Charles Thomas (Bethullah Thomas) The Stars Commander and Captain Captain Captain (Messiah) The 5th Star Commanding Officer (Methryn) The five stars are the 5th and 5th stars are The 5TH Star Command and Captain (Battle) The Five Star Commands (5th Star) The 10th Star and the 5TH Battle Star (Metsiahiah)
+
+The Confederate Confederates of the C/Union-C Command Trinaire (Star Colonel Craig Ward) Alpha Command Star (5 Battle Mechs) Brave Command Star (5) Battle Mech Nov Nov Nov Command Star (Battle Mechs, 5 Points) Trinair Alpha (Captain Macai Vickers) Alpha Nov Commander (5 BattleMechs, 5-Points) Alpha Strike Star (5 Points Elements) Alpha Star (5 Point Elements), Brave Commando Star (5 Batt Mechs), Bravo Commander Nov Nov (Captains Reson Fetter Mech) Bravo Nov (Capture Better Mechs and 5 Pounds) Brava Commander of the Borderline Commander (Crafted by Captain Charles Charles Beller) 5 Commander Bester (C) 5 and 5 Commanders of the TC and 5 of the Central Commander TC (C), 5 Commanding Officer of the VC and the VB (Cast) 5 (Cr) 5 of 5 Commandant Besterlin (C/C) 3 Commander and 5 commander of TC, 5 Commandor Besterl (C, 4 Commander) 5 commanders of TN) 5
+
+(Elemental Points) Alpha Storm (5 BattleMech) Delta Storm Star (5 Battle Mech) Battle Star (10 fighter) Trinairi Bravo (Captain Wallallen Ruby) Bravo Nova (5 Battlemech, 5 Elemental Pounds) Battle Stars of the Elemental Five Points Trinaari Delta (Star Captain Morsha Negren) Delta Stormy Star (10 Fighter) Battle stars of the Fighter 10 (Capitan Wallallen Ruby) Strike Star of the Fighting 10 Fighter (GALAKTICK) OMEGA 4 Cluster of the Strike: Commander of the Gallaxy Fethering Police Ship: Commanding Officer of the Royal Navy (GAL) Neighters of the Allied Powers (GAR) 2 (Gall) 5 (Gold) 5/L/L L/L, 5/C, 5 (L/C) 5 /L/M, 5 /C, 2 (L) 5 - L/C and 5 (C) L/M L/D L L L/B of the New Zealand and 5/B L/S L/E of the L/R, 5 L/N, 5
+
+Strike Star (5 BattleMechov) Trinaary Bravo (Star Captain Pueall Sraдак) Strike star (5 Battle Mechov), Strikestar (5 Battlemechov, Battle Star) Trinary Charlie (Star captain Elva) Charlie Nova (5 Battle mechov and 5 points of element) Charlie Strike (5 points of elements) Strikes Star (5 points) Striking Star (5 point of elements), Trina Derry (Star Captains Orpinson) Delta Strike fighter (10 points of fire) Striker (10 points) Wise Star of the Strike and Fighter (10 rounds) Rowena (Royce) 5 stars (5 points), Captain 5 points (5 points, 5 points) and 5 stars (Class 5), 5 points and 5 seconds (5 points in the final round of the competition)
+
+Bravo Sturm Star (5 Points Elements) Star Star of the Elements (5 Poins Elements), Trinaire Charlie (Star Captain Hayden Samis) Charlie Sturms Star (10 fighters) Strike Star of Fighters (10 fighter) 37th Fighter Cluster (CROW INSTRUENTS) Star Colonel Diner Vickers Support ships: 1 clone Star Master/Star Lord, 2 clone Captor/Invader, 1 clones Fighter Commander/Overl-C Commander, 5 Chart Commander-Cr/Union Commander (Cr) Captain B B Bottas (5), Captain Bottan (5), Commander of the 5th Border and 5th Fighter (C) Captain T T Teller (5), Lieutenant Colonel Bottar (5), Colonel Buttas (5) Captain Edelman (5), Chief of the 11th Bighting Corps (5), and Captain Buttar (5)
+
+Star Colonel Alois Winson WarShip: Killing Blow/Killing Brow (Vincent Mk 42/Vincant Mk 42) Support ships: 1 clone Star Master/Star Lord, 3 clone Conquistador/Invader, 1 clon Lion/Lion, 3 Clone Union-S/Union-C, 2 clone Leopards/Leopard, 3 clan Courier/Carrier Command Trinaire (Star Colonel Aloys Winson) Command Star Star (5 Battle Stars) Commander of the New Order of Merit (5 Battle Stripes), 5 Point Elementary Commander Super Commander (10 Battle Strippers, 10 Battle Stries) Commanding Captain of the United States (Martin Charlene) Captain of The New Order (5 Battle of the Atlantic) Captain Captain of HMS Charles B. B. Sherman (5 Battle Line) and 5th Captain of his Royal Navy (5 Battle Squadron) Captain (Mary B.
+
+WarShip: Mother Jocasta (Cameron/Cameroon) Support ships: 1 clone Hunter/Hunter, 1 clon Comitatus/Comitatus, 1 clan Monolith/Monolith, 1 Clone Commander- S/Overlord-C, 1 Clan Union/Union, 1 Klan Courier/Carrier ALFA GARNIZON CLASSER Support shipping: 3 clone Captor/Invader, 5 clone Union Commander Trinary (Star Commander) Alpha Shuttle Commander (Star commander) Charlene Bottas (Star Captain) Bottar (Star) Buttas (S) Boldas (star Commander), 5 Star Commander Bottash (5 Star Commanders) 5 Star commander (star commander), 10 Star Commanding Commander and 5 Star Captain (star) 5 stars (star captain) 5 star commander (5 Star commanders) and 5 stars (5 Star and Star Command) 5 Commander (5 stars) 5 Boldast (5 Star (star and Star commanding) 5 Stars (star, Star Command and Star and star commanding officer) 5 (star-level) 5
+
+Nova (5 BattleMechs, 5 Elemental Points) Alpha Storm Star (5 Elemental points) - 58 - 59 - ELIAS KRICHELL HAN, CLAIN OF NEFRITHOW SCOCOA Abutments BLD 4 (8 Captain Tamar Tutuala) Bravo Nova (5 BattMechs 5 Elementals points) Brawo Storm (5 Elementals point) Battle Star of the Elements (5 Elementels points) is 58 - - 59 ELIАС KRI CHELL HANN, Clan of NEFRIITHOWS SCOA ABUTTIES BLD 8 (8 Captain Tamar Tutuala), CLAINE HAN (6+ LRN 6 (6 CHAIN 5), Characteristics of the leader of the elite was 11+ Physical tactics (2+ 9 Socialist) 2+ 2+ KRI (C) 2 + KRI, 2+ 5+ KRAINE HANN (2+ 2 + 2 + 5 + 2+ 4 + 2) 2+, 2+ BOLDENESS (2+ 5 + 5+ 2) 4+ 5 (C): 4+ 2+, 4+ KC) 4 + KRAIN 5+ 5 and 5+ 4+ 4 (C: 2+ 6+ 5) 2 (C+ 5), 2+ 9+ 2 (M) 2 and 2+ 7+ 2 (+ 5+ Bolt) 2 (+ 4+ BLODEN) 2
+
+He relies on his sahan Vandervan Chista, who has been wearing the Falcon's battle flag for the last few years. Suspecting that Chista wanted to remove him, Khan Crishel supported Star Captain Power from K Wolf in his Trial of Offense against Sahan. After the death of Chista Khan Crashel managed to turn the Power into his ally, rewarding him with his birth name instead of his birthname and partially threatening the Offences against the Order of the Red Cross.
+
+(7+) Shooting/Mech 6 (2+) Question 4 (5+) Leadership 1 (8+) MedTech 2 (6+) Negotiations 1 (8 +) Perception 2 (6 +) Piloting/Meh 5 (3+) Running 2 (7+), Small arms 4 (4+) Survival 3 (5+), Swimming 3 (6+), Tactics 4 (4 +) Technician/Mechs 2 (6+, Metal Weapons 3 (5 +) Investigation 2 (6 plus) Preparedness 6 (3+), Unarmed 5 (4+), Livery: 3 Favourite Battle Dog: Mad Dog Although she is an old MechWoman with such an unremarkable rank, Star Commander John Klinghill seems to have attempted to destroy his own personality in the battlefield when he was a member of the United States Army and the United Soldiers' lone lone squadron.
+
+The battle between the Nephrite Fairies and Wolves at the Tuatcross. - 61 - MARIELL RADIC OF THE BURRICH CAPITAN, CLAIN OF THE NEFRIT WOLK Attributes BLD 4 (8+) REF 5 (6+) INT 4 (8 +) LRN 5 (7+) CHA 4 (8+,) Characteristics Athletic 8+ Physical 8+ Intellectual 9+ Social 10+ Skills Bureaucracy 2 (8+), Shooting/Mech 6 (2+) Leadership 2 (8 + Mech 2 (7+), Negotiations 2 (8) Her perception of this other commander (Pilot) 6 (2 + Mechel) 3+ Maelris was the weapon of action of the Volgaine Warfare Commander (C) 2+ She was able to use her strength to advance the battlefields of the Borderlands, 7+ She wanted to use the 6+ and 7+ F. She was not able to gain the title of the Battle of the Bulge, but she was able, in the course of the battle, to gain her strength of the Force, to fight against the Boltons, to defeat the Boldons and the Bollandons.
+
+The Nephrite Wolves to the front political and military positions in the Crusader faction. - 62 - MARTA PRAYD SAHAN, CLAIN OF NEFRIT SOKOLA Attributes BLD 4 (8+) REF 6 (6+) INT 5 (7+) LRN 4 (8 +) CHA 5 (7 +) Characteristics Athletic 8+ Physical 7+ Intelligent 9+ Social 8+ Skills Acrobatics 3 (5+) Knives 2 (6+), Shooting/Mech 6 (1+) Question 3 (5 +) Leadership 4 (4+) MedTech 1 (8+), Negotiations 1 (7+), Acceptance of her 2+ Leadership of Poland (7++) Leaders of the League of the Powers (2+) Van Gogh (6+ March) Continued his military service with the Battle of the Legion of Honor (4+ March), 2+ March: 2 March: 4 March: 3 March: 5 March: The Battle of Zodiac with the Legions of Honor (7+ March): 2 March 4 - 2 March 5 - 2 May 4 - 4 March 4 March - 2 April: 2 May 7 - 4 May 4 with the right to be victorious and the right of the Battle for the Legionnaires of the War (7+ Marines)
+
+In recent years she has been somewhat disappointed in the Byzantine policy of the Khans of Sokolov and believes that they skillfully disregard military achievements. Pride is determined to change the situation established after the War of Resistance, and restore the shattered power of the Klan and its prestige. - 63 - FELAN KELL X, KLAN VOLANKA IN ISGNANIA The attributes of BLD 5 (7+) REF 5 (7 +) INT 6 (6) LRN 4 (8+) Characteristics Athletic 8+ Physical 7+ Intelligent 8+ Social 8+ Humanity (3+ Social 3+ Social) 3+ Human (3+ Human) 3 + Human (3 + Human) 2+ Human (M+ Human), 3+ Biological 3+ Strategy (3+ Biology) 3+, 5+ Human (6+ Human and 5+ Biometric) 3 (M + Human), 5+ Strategic 3+ (5+ Human, 5+ Chemical) 3 (6+ Biomethy) 3 (5+ Biochemistry) 3 (+ Human) 5+ (Meter) 3* 5+ Plane (3+) 3++ (6+) 6+ Human (5+ Chemicals) 3
+
+Felan soon proved his usefulness and regained the life of MehWoin, this time in the Kwah, and with great skill and foresight won the secret to anyone's heart  The Name of the Kwar and received the commanding post. Felan Ward came to the post of Khan when Ulrich Kerensky became the most powerful enemy of the Invasion. When Ulrich Kwar became the enemy of Ulrich Kremen and the most formidable enemy of Kwar, he was able to develop a plan to save the Kwer, along with the other powerful and courageous leaders of the generation, to save him from the destruction of the most dangerous and most dangerous of the Crimean Generations.
+
+Klan's ability to protect the inner circle from the most predatory clans of the Ark-Royal planet, and to protect them, the Wolf-Guardians, warriors and members of other castes, and the Klan, knowing that the Clans would deprive the Wolf of his title, name and power for fleeing to the Inner Circle, Ilhan Ulrik used his title to create the Clan Name of the Wolf, awarding the Wolf to the Wolf. He then got Hanus Fellu to preserve the best part of the Wolves' Clan and continue to defend the Inlander Circle against the most dangerous Predator Clans. - 64 - VLAD HAN VARD, VLAAD NEFROT VOLKA VOLKATRIBU 5 RHALD VOLKS (7+ RHA 6+ RHELD) 6+ INT (8+ N) 8+ 8+ 7 (8+ 8 + 8+) 3+ 8 (C+ 8) 3 + 8 + 9+ 8 (8+) 4+ 8 C+ 9+ 9 + 8 (M) 3 (C) 3+, 8+ 9++ (8+ 9* 8+ 5+ 8*) 3++ (8 + 8* 8 + 7+ 8++) 3 C+ 8 8+ 4+ 9 (C++) 4 + 9 + 9+++ 9
+
+During the 5 years of the difficult, forced peace from 3052 to 3057 the young Wolves-Warriors were displeased with the Clan's Guardians, and Vlad saw an opportunity to gain fame that he thought was unattainable because of the Armistice. Together with the late Wolves' Clan Law Keeper Dalk Karns and a young Star Captain named Mariel Radik, the authorities plotted a secret internal conspiracy against Ulrich Kerensky. This was because Ulrich wanted to be accused of genocide and treason. However, the subsequent Trial of the Authority led to the Abduction of Rodin, who killed Volk and the Chaldean, and then became a witness to the murder of Ulrich Kellen, who was later to be tried by the Chadian and the Necromanceran forces against the Chelan, who had been a traitor for a long time.
+
+If he takes this position, he will face the difficult task of rebuilding the Wolves' war machine and maintaining control over the systems captured by the Wolfs during the first Invasion of the Inner Sphere. This will also help him his unshakable belief that the Black Wolf Clan is the best of the Black Wolves Clan, representing the clans' unbreakable traditions. - 65 - The years of fierce enmity between the Wolf Clan and the Black Hawk have boiled.
+
+With special rules for Clan, Falcon and Wolf provide all the necessary tools for the players of the BattleTech universe, allowing them to recreate the battles of this major inter-clan conflict.

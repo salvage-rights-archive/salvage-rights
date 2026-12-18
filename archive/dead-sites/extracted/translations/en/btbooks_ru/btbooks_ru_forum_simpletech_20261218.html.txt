@@ -3,144 +3,72 @@ Source file: pages/btbooks_ru/btbooks_ru_forum_simpletech_20261218.html
 Title: SimpleTech v3 - упрощённые фанатские правила (Russian fan rules)
 Source URL: http://forums.btbooks.ru/viewtopic.php?p=132332
 Source language: Russian (ru)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 35806 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (35806 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: http://forums.btbooks.ru/viewtopic.php?p=132332
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/btbooks_ru/btbooks_ru_forum_simpletech_20261218.html
-TITLE: SimpleTech v3 - simplified fan rules (Russian fan rules)
-Battletech Library Conference
-forums.btbooks.ru
-Skip
-Advanced Search
-List of forums ‹ General forum ‹ Crazy cubes
-Change font size
-Print version
-FAQ
-Medals
-Registration
-Login
-Simplified rules for tabletop Battletech
-A forum for all tabletop lovers. You are welcome to both experienced fur handlers and beginners. Everyone is welcome!!!
-Moderators: Siberian-troll, Torx
-Reply
-Posts: 35
-• Page 1 of 2 • 1 , 2
-Reply with a quote
-Simplified rules for tabletop Battletech
-Motormaster » June 30, 2015, 01:05
-Hello everyone
-Like many, I became acquainted with the Battletech universe in the 90s, through the famous series of books.
-The mention on the last pages of the existence of a tabletop version of the battle of Combat Robots (mechs) was not a little intriguing. But in those days there was no way to find out more about it, but with the advent of the Internet, the restrictions subsided.
-I became seriously interested in the universe tabletop about 3 years ago. During this time, I downloaded and re-read all the available rulebooks (mostly in English), and also acquired the latest editions of maps from the Catalysts, and a large lead army (including, in addition to mechs, also tanks, infantry, elementals and aerospace fighters).
-Threats, pleas and blackmail managed to force a couple of acquaintances to play several games. And although the exotic nature of the rules aroused some interest in them, in general what was happening on the field seemed rather boring to them.
-In a sense, I agree with them, because... The game is definitely overloaded. Such scrupulousness in describing the process of destroying a unit is more suitable for the format of a 1v1 duel than for playing an interesting tactical battle.
-Ideas arose regularly to speed up the battle process. But even the use of all the auxiliary gadgets invented by the community over 30 years could not get rid of the abundance of “roll2d6” and bureaucratic fuss with record sheets.
-Salvation was seen in a global simplification of the rules, but with the preservation of all the main features of Battletech.
-This option soon appeared, and was called Alpha Strike. However, in my opinion, the game has lost too much in this format. In particular, weapons and heating management. And battles in the field are still closer to Vakha; hexes are more familiar to Battletech.
-There was still a need for an intermediate version of the rules - something simpler than Total Warfare, but more complex than Alpha Strike.
-The result of careful deliberation was SimpleTech - a system for simplified calculation of mech battles, while preserving their individual configurations.
-The battle in SimpleTech is fought on one hex map, and only with mechs. You cannot break into buildings (but you can destroy them). Arson is not allowed. Only first level technologies are used (Level 1, according to the old classification).
-The phases of the game correspond to the original ones. Mechs can turn their torsos and lie down on the ground. All original movement modifiers remain the same.
-The basis of the system is a simplified Record Sheet:
-Values:
-Battlemech - Name of the mech, its model, and available MP in walk/run/jump modes. The indicators correspond to the original ones.
-Pilot – The name of the pilot, his Skill, and cockpit armor. Skill is the average value of accuracy and piloting, as in Alpha Strike.
-Weapon/Ammo – Weapon systems, ammo, and available firing arcs. Each type of weapon, including melee weapons, is registered separately, as is each ton of ammunition.
-Size – A number indicating the size of the mech: 1 – light, 2 – medium, 3 – heavy, 4 – assault.
-H.Sinks – A number indicating cooling power. The original power is divided by 2.5, rounded up.
+SOURCE: http://forums.btbooks.ru/viewtopic.php?p=132332 LIVE FETCH: 20261218090000 UTC FILE: pages/btbocks_ru/btbook_ru_forum_simpletech_20261218.html TITLE: SimpleTech v3 - simplified fan rules (Russian fan rules) Conference of the Battletech Library forums.ptbooks
 
-Armor/Inner Structure – The total number of points of armor and internal structure. The original number of armor points is divided by 10, rounded up. The same goes for the internal structure.
-Crits – Designation of critical hits to the Engine, Sensors, Chassis.
-Heat – Current fur heating.
-Filling example:
-Falls and stability roll.
-After a ramming, after a DFA, when taking severe one-time damage, and when entering a water hex, a rough hex, or a ruin hex, the pilot must make a 2d6 stability roll to avoid falling.
-After a missed ram attack, you need to roll more than 2+Skill +the class number of the attacking mech. After making a ram attack, you need to roll more than 2+Skill +the number of your own fur's class.
-After a missed DFA, you need to roll more than 4+Skill +class number of the attacking mech. After a successful DFA attack, you need to roll more than 4+Skill +the class number of your own fur. After a failed DFA attack, an automatic crash follows.
-After receiving 5+ points of damage in one attack, you need to roll more than 2+Skill.
-When entering a water, rough, or ruin hex, you must roll more than 2+Skill
-If the throw is unsuccessful, the fur falls and remains in a prone position for the entire current and next turn. The mech gets up automatically, but costs 2MP to do so. Lying fur takes one and a half times more damage from attacks. Modifiers when attacking downed fur correspond to the original ones.
-For falling, the mech receives damage equal to the number of its class +1 for each height level. If the mech falls onto a water hex, it receives +1 damage for every two levels of depth.
-After falling, as in the original, you need to roll 1d6 to determine the position of the fur on the ground. You also need to roll an additional 2d6 to determine the chance of critical damage.
-The rules for firing from a prone position correspond to the original ones.
-Critical damage.
-Critical Damage Roll:
-Critical damage table:
-Cockpit - the pilot dies.
-Ammo – one ton of ammunition is destroyed, at the choice of the attacked. The internal structure is damaged as much as there was in the destroyed ton of ammunition.
-Weapon – one weapon of the attacker’s choice is destroyed.
-Heat Sink – fur cooling efficiency is reduced by 1.
-Jump Jet – the number of Jumping Points of the fur is reduced by 1.
-A critical hit roll is made either if the internal structure is damaged, or if the hit roll is a 12, or if it is fired at a stationary target, or if the 'Mech falls.
-Heating and cooling.
-There is no heating when walking or standing up. For moving while running, heating is 1 point. For a jump to any distance, heating is 2 points. When standing in water depth 1, the 'Mech gains one point of additional cooling. When standing in water depth 2 or more, the 'Mech receives two points of additional cooling.
-The heating scale is reduced to ten points, with four zones:
-Heating results table:
-When ammunition detonates due to high temperature, the same rules apply as during a critical hit in the ammunition load.
-If the reactor stalls, the mech becomes a stationary target until the next Heat phase.
-Armament.
-Fire is fired by each type in turn, as in standard rules.
-The 'Mech retains its original firing arcs. Next to each type of weapon, you must indicate its sector of fire: torso or legs - central arch (C), arms - left or right arches (R) or (L), back - rear arch (Rear). Weapons in the back can only be used in the rear arch. Weapons in the hands can be used both in the side arches and in the central one. Weapons in the torso or legs can only be used in the central arch.
+Threats, pleas and blackmail have led to a couple of familiar players playing a few games. Although the exoticity of the rules has caused some interest, they have been rather bored with what is happening on the field. In some ways I agree with them, because the game is definitely overloaded. Similar to the process of destroying the game's main gameplay, the use of the game of thrones has been a bit more interesting than the original game.
 
-There are three attack ranges: 1-5 hexes - close, 6-10 hexes - medium, 11-15 hexes - long. Each weapon deals damage at a certain distance. Mid-range attacks add a +1 modifier to the hit roll. When attacking at long range, the modifier will be +2.
-The flamethrower and machine gun damage 1 internal structure only. But can be used to attempt to score a critical hit on an armored target. In addition, the flamethrower additionally increases the heat of the attacked mech by 1.
-Damage inflicted on the 'Mech from its rear arch is increased by one and a half times (damage from each hit is multiplied by 1.5, rounded up).
-As in the original rules, LRMs can attack not directly, but using a spotter.
-The rules for shooting at multiple targets, stationary targets and prone targets correspond to the original ones.
-Heat, damage and ammo table:
-Physical attack.
-Physical attacks can only be used instead of weapon attacks. Physical attacks do not heat the fur (except for heat from movement). SimpleTech's physical attack is the Proto-Mech's equivalent of Frenzy.
-There are three types of physical attacks: standard, ramming, and DFA.
-The damage from a standard attack is equal to the mech's class number. No additional modifiers are required for the hit roll. The ax increases the damage from a normal physical attack by 2. The ax can be destroyed in the event of a critical hit on the Weapon.
-Damage from the ram is equal to the mech class number + 1 for every two hexes traveled. An additional modifier for an attack is the difference between the Attacker's Skill and the Attacked's Skill. In this case, the attacking mech receives damage equal to the class of the attacked mech. If hit, the attacked mech moves one hex in the direction opposite to the attack and must make a stability roll, and the attacking mech takes its place and must also make a stability roll. If the hex is lower in level, the attacked 'Mech receives an additional +2 modifier to its resilience roll. If a hex is two or more levels higher, the 'Mech moves in any other direction. If there is nowhere to move, then the attacked remains in his place, and the attacker stands in front of him. On a miss, the attacking 'Mech moves away from the attacker's hex and does not have to make a stability roll.
-The damage from DFA is equal to the mech class number multiplied by 3. The additional modifier for the attack is the difference between the attacker's Skill and the attacker's Skill. The displacement of the bellows occurs according to the same rules as during ramming. Also, in case of a hit, the attacking mech receives damage equal to its mech class number divided by 2 (rounded up), and in case of a miss, it receives damage equal to its mech class number multiplied by 3, not counting damage from a possible fall.
-You can interrupt physical attacks in the same way as in the original rules.
-Bottom line.
-I would be glad to receive any feedback from experienced strategists
-In my opinion, the game length is reduced by about half, bringing BattleTech closer to the standards of games like Vaha or X-Wing. And unlike Alpha Strike, here in miniature you feel more life and more Battletech.
-P.S.
-In the attached file, in addition to the above text, you can also find the rules for the small addition “Specializations and Orders”
-Attachments
-Record Sheet.rar
-RS template in Excel
-(11.78 KB) Downloads: 312
-Record Sheets.rar
-A4 for four empty RecordShita
-(17.43 KB) Downloads: 288
-Simplified rules for tabletop Battletech Ver.3.rar
-Rules in Word
-(47.65 KB) Downloads: 321
-Last edited by Motormaster on Sep 28, 2015 7:40 pm, edited 2 times in total.
-Motormaster
-Newbie
-Messages: 6
-Registered: 29 Jun 2015, 23:48
-Has thanked: 0 time
-Been thanked: 2 times
-Return to top
-Reply with a quote
+The game was developed in a way that was more complex than Alpha Strike, but was more simple than Total Warfare, and was designed to be more complex. SimpleTech was a system of simplified calculation of the skins, with the individual configurations of the weapons and heat. Simple Tech was based on a single hexagonal map, and the battle was only mechanical.
 
-Re: Simplified rules for tabletop Battletech
-VadBus » June 30, 2015, 09:21
-Oh, okay, why simplify it, everything is so simple.
-For those who like simplicity and speed, there is Megamek.
-Some managed to play with its help without reading the rule book at all, they were shown how - and they played.
-Where is it even simpler?
-“...Whatever pebble you pick up, it will certainly turn out that it has a thousand sides, and it is this complexity that makes life difficult...” M. Semenova
-WadBus
-Advanced Reader
-Messages: 870
-Registered: 31 Jul 2009, 23:41
-From: Voronezh
-Has thanked: 272 times
-Been thanked: 123 times
-Medals: 2
-Return to top
-Reply with a quote
-Re: Simplified rules for tabletop Battletech
-Nexrist » June 30, 2015, 10:40 am
-Alpha Strike is an attempt to lower BT to a tabletop Warhamer, with all that it entails.
-Problem
+Weapon/Ammo  Weapon, ammunition, and available archery systems. Each type of weapon, including a near-battle weapon, is written separately, as is each ton of ammunitions. Size  Number indicating the size of the fur: 1  light, 2  medium, 3  heavy, 4  assault. H.Sinks  Numbers indicating cooling power. The original power is divided by 2.5 with rounding upwards. Armor/Inner Structure  Total number of archer and archer points.
+
+After a DFA failure, you must throw out more than 4+Skill + number of the attacking fur. After a successful DFA attack, you need to throw out over 4+ Skill + class of the attackers. After an unsuccessful DFA strike, you have to throw away more than 2+Skil. When you enter a water, uneven, or hex with ruins, you should throw out above 2+ Skil. If a throw is unsuitable, the fur falls and remains dormant in its current and next move. The fur stands up automatically, but it spends 2MP. After the attack, the firing of the fire receives one and a half times more damage than the original firing.
+
+Heat Sink  The efficiency of the heat treatment decreases by 1. Jump Jet  the number of Jumping Points decreased by 1. The heat treatment is done either in the event of damage to the internal structure or in the case of a drop of 12 after a drop or in case of one shot at a stationary target or a drop. The heat and pressure of the water are reduced by a high temperature, and the heat is heated at a temperature of 2 °C. The temperature of the hot water is not increased by one point.
+
+The firearm is operated in turn by each type as in the standard rules. The firearms in the hand can be used in both the side arrows and the center arrows. The weapons in the torse or legs can only be used at the center arc. There are three types of weapons: the torso or legs  central arc (C), the arms  left or right arc (R) or (L), the back  rear arc (Rear).
+
+The damage to the furnace from its rear arch is increased by 1.5 times (damage from each impact is multiplied by 1.5 with rounding up). As with the original rules, LRM can attack not directly, but using a spotter. The rules of shooting for multiple targets, stationary targets and lying targets are the original. Heat, damage and ammunition table: Physical attack. Physiical attack can only be used instead of a gun. Physically attack does not heat the fur (except for movement heat). Physician attack in SimpleTech is an analogue of Frenzy Pro-Mechs. There are three types of physical attack: standard, DFA, and standard modification from the FLA.
+
+The attack modifier is the difference between the attacker's Skill and the attacked's Skilled. The attacking fleece receives damage equal to the attacking fur class. If the attainable fleeze is hit, it moves one hex in the opposite direction and must throw to the stability, while the atta attacking hex takes its place and must also throw to stability. If this hex is below the stabilité, the attackable fleeces receives an additional modifier +2 to the resistance. If you are hit at two or more levels, the fleecing fleec moves in any direction.
+
+The additional modifier for attack is the difference between the attacker's Skill and the attacked's Skille. The move of the fur occurs according to the same rules as the tavern. Likewise, in the case of an attacking fur gets damage equal to its fur class number divided by 2 (rounded up), and in the event of a failure gets damage equivalent to itsfur class number multiplied by 3.
+
+Motormaster News: 6 Registered: 29 June 2015, 23:48 Has thanked: 0 time Been thanked; 2 times Return to the beginning Reply with the quote Re: Simplified rules of the Battletech WaddBuss  30 June 2015, 09:21 Oh, okay, what there is to simplify, everything is so simple. For lovers of simplicity and speed there is Megamek. Some managed to play with it without reading the rules at all, showed them how - and they played.
+
+The problem of complexity and duration is certainly there, but it is just relevant for mixed battles with various units. Nexrist Advanced reader: 964 Signed message: 17 February 2015, 15:56 Message: St. Petersburg thanked: 45 times thanked; 71 times thanking: 71 times Thanked message Return to the beginning of the first round of the battle: Ace of my hands: 24 times have been defeated: 24 hours, 24 hours have been lost: 24 minutes, 24 seconds have been saved: 4 minutes have been released: 4 hours, 25 minutes have passed: 4 seconds have passed, and 4 minutes has been lost.
+
+The most depressing thing is throwing away a bunch of cluster hits. Who's going to solve this problem? It's a table party, not a game on a computer. "Cube glass" is the thing. You buy for the same penny a bag of cubes, for example, for the very same urgent wahi. There's enough for both the game and the counters. They're still colorful there so you don't get confused. "...What camera doesn't change will definitely turn out to be the same as a thousand pounds, and from this little weight and life is complicated... "M.B.T.
+
+After reading only a few tips on TW acceleration: from the piece about the accuracy of the weapon you can see that the greatest nausea caused the definition to hit. By accelerating in the form of defining the modifiers and marking them with a color dash around the folding fur you used? By the way speaking for a certain weight the physical damage can also be accelerated, it usually does not change, except the tarn, these plates need to be read once, laminated and thrown into the record sheet folder. Or even to write on the record sheets. Clusters can be thrown easily with this.
+
+Some people used it to play without even reading the rules book, and they were shown how to play. Where else is it easier. Minki on the hecks is harder than Nexrist wrote: Alpha Strike is an attempt to lower BT to the Warhammer table, with all the resulting problems. The difficulty and duration of the problem is certainly there, but it is just as relevant for mixed fights with different units.
+
+In addition, in SimpleTech, without rolling on the ground, the damage from the fall would be essentially just a bonus to the standard attack injury of the attacker. 2. Also considered this a TW problem. It was very boring to count the modifiers and geeks for each type of weapon. But in Simple Tech this simplification looks better than in AlphaStrike. Here the individual shells (and the mineral) are preserved and the balance is also partially improved (buffnet S.Laser, the a priori-energy M.Lasser, etc.)
+
+In fact, in SimpleTech, physical attack is a weapon that cannot be destroyed without heating, with endless ammunition, and the potential for cumulative damage. In my opinion, this requires a certain limitation. Otherwise, everyone catches the axe and establishes a medieval unrest. Andos wrote: Falling must be worked out.
+
+The main difference: in TW, due to the huge number of range/cluster/location/crit calculations, you play more in Record Sheet, and in SimpleTech (a stupid name, but better not to come up with) you play in miniatures. Andos wrote: After reading just a few tips on TW acceleration: from the piece about gun accuracy it is clear that the greatest hassle caused the definition of hit.
+
+The same thing used. Wildly noisy Motormaster Newsletter: 6 Registered: 29 June 2015, 23:48 Has thanked: 0 time Been thanked; 2 times Return to the beginning Reply with a quote Re: Simplified rules of the Battletech acefalcon  30 June 2015, 15:15 Minki on the hecks is harder to play the "Tallinn-Vladivostok" party so difficult) Drops to pilot is basically one of the original drops.
+
+In my opinion, this requires a certain limitation. It is treated with limitations on physics at Motive critical. On the IS1 pinks are the weapon of victory))) As can be seen from the figures, the entire armor of the fur is reduced by ten times, and the power of the weapon is about five times. That is. the weapon has been doubled in size, compared to the original.
+
+Been thanked: 3662 times Medals: 6 Return to the beginning Answer with a quote Re: Simplified rules of the table Battletech Lima Zulu  30 June 2015, 16:19 Motormaster wrote(a): The lens on the lens at the first level at TW gets somewhere 3-5 hours, and here you can lay down in 1.5-3... ...The main difference: in TW, due to the huge number of distance/cluster/location/crites calculations you play more in Record Sheet, and in SimpleTech (the name is silly, but you didn't think of it better) you play in theatres.
+
+Josif  30 June 2015, 19:26 Nuclear Onenism is somehow working. Download Mega Mechanic and don't get in the brain. And answer the question. Here you are writing with one hand - why do you have two? Disconnect one - simplify yourself and experience happiness. Josif Encyclopaedian Messages: 1247 Registered: 13 July 2009, 03:53 Has thanked: 944 times Been thanked:. 652 times Medals: 6 Return to the beginning Reply with the quote Re: Simplified rules of the desktop Battletech Rogue_koenig  June 30, 2015, 20:01 Well in AlphaStreet and by hectares you can play as you said.
+
+The game "Tallinn-Vladivostok" was a difficult one to play) Such epics are not exactly for the evening sit-downs in the acefalcon room wrote: "Pilot pitches are basically one of the original pitfalls. I wanted to get rid of them at all.
+
+We are talking about the same game in general? baff energy weapons in BT? usually baff needs ballistics))) acefalcon wrote(a): Rockets due to the floating damag, and not too comfortable defeat zones had worse performance in the original rules. We are speaking exactly of a different game Baff needed energy in the terms of the SimpleTech edition If you look at the table, you can see that the best guns are ballistic.
+
+The physical attack in SimpleTech can be compared to the Frenzy Attack prototypes. The acefalcon is a relatively weak weapon against a strong armor. It is a good game for acceleration and very good gameplay. Although in the last few games, the TW used a single home rule for general arcade: for example, when the acefalon is used to shoot one shot at a PPC, the game is written in a single shot, but the game itself is not a gameplay gameplay strategy.
+
+It's more like an alternative to the original TW, but rather an AS. To not scare people off with the huge amount of paperwork, but at the same time to show the features of BattleTech. Lima Zulu wrote: Motormaster wrote: "The lens on the lens at the first level at TW gets somewhere 3-5 hours, and here you can bet on 1.5-3... ...The main difference is: in TW because of the huge number of distance/cluster/location/crites calculations you play more in Record Sheet, and in SimpleTech (the name is silly, but she didn't think better) you play in miniatures.
+
+Been thanked: 2 times Return to the beginning Reply with a quote Re: 466 times Been thanking: 1516 times Medals: 2 Return to a quote Reply with the quote Re; Simplified rules of the desktop Battletech Sam08  01 July 2015, 00:20 I wonder why to garden when there are simplified rules for quick start. Sam08 Academy Messages: 2968 Registered: 30 November 2010, 02:59 Where: Ask anyone, everyone knows me Has thanked; 466 time Been thankes: 1517 times Medal: 2 Back to the start Reply with an expression Re: Simplifying rules of a desktop Battletach Little Scorpion 01 July 2015, 0:31 Motormaster wrote: Exactly such episodes are not for evening parties in the same room ((((Motormaster is not usually busy drinking, but when one of the guys in Moscow is drinking, and there is a lot of noise in the room): In fact, the three-man motormaster is in the car and the four-man is in a room with a lot more than one man in the house.
+
+The table will be either beautiful tactical at the expense of a bunch of options, or simple. Rp.: Acidum Ascobrinici 96% -- 100500 D.t.d. No ∞ S. Take until full enclosure ------------------------------------------------- The reference is valid for presenting a reference to the existence of a reference from Your logic sucks, bro.
+
+The more threats to hit the fur, the more dangerous the fur. Beyond the fur with one throw to hit I can walk around peacefully. But past the "laser sails" or past the" rocket boats" I'll think again. Alas, to whom this mechanics may seem boring, so start learning and learning from a light class of fur, they end up faster, not having the time to catch the opponent in the jacket. On the fur on the former first level there are enough fur with a type or two of weapons. Take them. If you get under the minohok, each model has enough options to experiment with the game from the first time.
+
+All these tables, modifiers and so on are learned involuntarily in a large number of games. Copy to spear can be played easily in 1.5-2 hours, trust my experience. In AS spear to spears, IMHO, the minimum format for the nubases, is played in 25-30 minutes. 5. Alpha strike on the map is normal. Again, playing the spear is boring. Try the mouth on the mouth and you will start the same 2 hours with the original P.S. You will be able to play the ace at the ball, run the modified times in a high-speed game, and you can play the game in a few seconds.
+
+Although in the last games TW used the home rule for general jump: this is when for example for three PPCs only one shot is made per hit, but if successful the entire damage goes to one location Hunchback II under this rule can kill ANY fur in one round. 80 damage to one site So basically SimpleTech is a practically new rule with a strong influence from X-Wing The secret of the speed of the game in X-wing is the movement of units according to predetermined patterns. This drastically simplifies the calculation of the phase of the movement.
+
+Snyker Academic Messages: 2334 Registered: 20 February 2009, 00:04 Has thanked: 173 times Been thanked; 309 times Return to the beginning of the investigation. Show messages for: All messages 1 day 7 days 2 weeks 1 month 3 months 6 months 1 year Sorting field Author Time of posting Headlines by age Reply Messages are: 35 • Page 1 of 2 • 1 , 2 Return to Battletech Cubes Go: Select forum ------------------ General forum of the Battleteche universe General forum Battletecher.ru Team Battlecorps.ru Meet the fanfiction, this is the work of the team.
+
+Russian support for phpBB

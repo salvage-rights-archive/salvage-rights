@@ -3,435 +3,64 @@ Source file: pages/battletech_atwiki_jp/battletech_atwiki_jp_p165_20261218.html
 Title: 特殊パイロット能力
 Source URL: https://w.atwiki.jp/battletech/pages/165.html
 Source language: Japanese (ja)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 15116 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (15116 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://w.atwiki.jp/battletech/pages/165.html
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/battletech_atwiki_jp/battletech_atwiki_jp_p165_20261218.html
-TITLE: Special pilot abilities
-Create new
-Create new page
-Creating a new page (other)
-Copy this page and create a new page
-Create a new page by copying another page in this wiki
-Create a child page of this page
-Create new wiki
-Edit
-Edit page
-Edit page (simple version)
-Change page name
-Edit page without displaying menu
-Change page viewing/editing permissions
-Change page edit mode
-Upload file to this page
-edit menu
-Edit right menu
-version control
-Latest version changes (differences)
-Edit history (backup)
-Upload file history
-Operation history of this page
-Page operation history for this wiki
-Page list
-Page list
-List of tags on this wiki
-Tags for this wiki (in order of updates)
-Automatic page movement
-bulletin board
-List of threads on this wiki
-List of threads on this page
-RSS
-Update information RSS for this wiki
-This wiki new page RSS
-help
-User guide
-Wiki Beginner's Guide (Basic Operations)
-Contact this wiki's administrator
-Contact the operating company (defects, failures, etc.)
-bulletin board
-Page search
-menu
-Battletech Japanese Rules @ Wiki
-Operation guide
-Create new
-Edit
-List of all pages
-bulletin board
-Registration/Login
-Page list
-Battletech Japanese Rules @ Wiki
-Operation guide
-Create new
-Edit
-List of all pages
-bulletin board
-Registration/Login
-Page list
-Battletech Japanese Rules @ Wiki
-bulletin board
-Page search
-menu
-Create new
-Edit
-Registration/Login
-Management menu
-Management menu
-Create new
-Create new page
-Creating a new page (other)
-Copy this page and create a new page
-Create a new page by copying another page in this wiki
-Create a child page of this page
-Create new wiki
-Edit
-Edit page
-Edit page (simple version)
-Change page name
-Edit page without displaying menu
-Change page viewing/editing permissions
-Change page edit mode
-Upload file to this page
-edit menu
-Edit right menu
-version control
-Latest version changes (differences)
-Edit history (backup)
-Upload file history
-Operation history of this page
-Page operation history for this wiki
-Page list
-List of all pages on this wiki
-List of tags on this wiki
-List of tags for this wiki (in order of updates)
-List of all comments on this page
-List of all comments on this wiki
-Automatic page movement
-bulletin board
-List of threads on this wiki
-List of threads on this page
-RSS
-Update information RSS for this wiki
-New pages on this wiki RSS
-help
-User guide
-Wiki Beginner's Guide (Basic Operations)
-Contact this wiki's administrator
-Contact the operating company (defects, obstacles, etc.)
-atwiki
-Battletech Japanese Rules @ Wiki
-special pilot abilities
-Battletech Japanese Rules @ Wiki
-special pilot abilities
-Last updated: October 17, 2023 10:32
-Bot (page name link)
--
-view
-Can only be edited by administrator
-In the world of Battletech, opposing factions can clash on an army scale, and units often share the same combat experience. However, there are times when a super-class warrior emerges and stands out from the crowd. The abilities of these special warriors are a unique combination of experience, talent, and personal characteristics, and can vary from person to person.
-Therefore, Special Pilot Abilities (SPA) shall apply to a single fighter, vehicle crew, or infantry unit, as appropriate, and not to an entire force unless otherwise specified. These abilities augment the warrior or crew unit and allow it to "move" together between machines, making it especially useful if you're participating in a campaign where players often salvage or swap units.
-Granting special pilot abilities
-Antagonizer
-Blood Stalker Blood Stalker
-Cluster Hitter Cluster Hitter
-Combat Intuition
-Demoralizer
-Good luck Lucky
-Marksman Marksman
-Multi-Tasker
-Oblique Attacker
-Sandblaster Sandblaster
-Sniper
-Swordsman
-Tactical Genius
-Weapon Specialist Weapon Specialist
-Zweihander Zweihander
-Granting special pilot abilities
-If a player is interested in a BattleTech game that includes special pilot abilities, but the unit does not have any notable warriors as in published sources, the player can purchase such abilities from the list below, based on individual unit skill ratings and unit type.
-However, since not all SPAs are created equal, these abilities are also assigned point values ​​to reflect their complexity and effectiveness in combat. Lower level warriors and crews (Green, Very Green, or Wet Behind the Ears) do not receive special pilot abilities. Intermediate units (units with regular skill scores) can only receive one special pilot ability worth 2 points or less. Experienced units (those rated Veteran or Elite) may be granted up to two special pilot abilities with a total of 4 or fewer points. Truly superior units (those with Heroic or Legendary skill scores) are granted up to three special pilot abilities with a total point value of 6 or less.
-Finally, unless players are using the formation type rules and their associated bonus special pilot abilities (see pages 60-68), you should also limit the total number of fighters or crew members that receive special pilot abilities to avoid overcomplicating the game. When not using formation type rules, a good rule of thumb is that a player's forces should avoid placing more than one SPA for every four units placed during the scenario. It is up to the player to decide whether these special pilots belong to the same formation or are distributed among several formations.
-When using formation type rules, limit the total number of warriors or crew members with special pilot abilities to 1 for every 12 units fought in the scenario.
-All SPAs listed below are designed to modify the existing capabilities of the unit being operated by the pilot or crew, but do not fundamentally alter the normal capabilities of the unit unless otherwise noted. Therefore, it cannot be applied to pilots or crews other than the unit types listed in the description.
-This means that a SPA that modifies damage for a particular type of attack, such as a Swordsman SPA that targets a unit that owns a melee weapon, requires that unit to actually own that type of weapon in order to utilize the pilot's talents. If the unit would normally not meet that requirement, such as a swordsman operating a 'Mech without a melee weapon, the SPA does not apply.
-This same principle applies to special pilot abilities that modify movement and to special pilot abilities of units that are not listed in the unit type to which they apply. Therefore, special pilot abilities that specify only Mech units cannot be used on vehicle units.
-Furthermore, even if the special pilot ability is appropriate for that unit, it cannot give a movement modifier that does not apply to that unit, such as a vehicle unit with a tracked movement type that modifies wheeled ground movement. All terrain restrictions that affect the unit type itself remain in effect unless specified by special abilities.
-Antagonizer
-Unit type: Any
-SPA cost: 3 points
+SOURCE: https://w.atwiki.jp/battletech/pages/165.html LIVE FETCH: 20261218090000 UTC FILE: pages/bottletech_atwiki_jp/tattleteh_at Wiki_jp_p165_20261218.html TITLE: Special pilot capability New page creation New page Creation Other) Copy this page and create new page creation Basic page creation This page creation by copying other pages in this wiki Create this page subpage New page for Wiki creation Editing page editing Page editing Simple version) Change of page name in the page display Edit page view/editing permissions Change of the page Edit mode Change of editing This page uploads the first page of the cookie cookie to this page Edit the new page Edit Edit the RSS feed Edit the version Edit the latest version Edit edit the cookie to the user update the cookie's user information on this page This page is the newest page in the cookie history This page will be the first to update the user's information on the cookie edit This page has been updated This page can be updated by updating the user to the new one This page page is a new page on this wiki
 
-The adversary is a mechwarrior, pilot, or vehicle commander who has the uncanny ability to soothe his opponents that they forget everything else and focus solely on defeating the adversary. To use this ability, your opponent must choose an opponent's unit within 10 hexes of his or her unit and have line of sight to that unit. Instead of a normal weapon attack, the adversary must then make a special ``psychological'' attack against the target in the form of a Maneuvering skill roll with a +4 modifier to the target value. If the enemy unit you are controlling succeeds in this roll, the target unit rages against him for the number of turns equal to the roll's success width. Enraged enemy units must move toward the adversary using the shortest possible path. Enraged units cannot target other units with attacks during this time, and all weapons and melee attacks made must be directed only at the adversary. If an enraged unit is harmed by another unit with a weapon or melee attack, or if an adversary moves more than 10 hexes away from the enraged unit, the enrage is "broken" and the enraged unit can resume normal activities.
-Adversaries can only attempt to enrage one unit per turn, but multiple units can be enraged this way. When attempting to re-enrage a unit that has already been enraged in the current scenario, grant a +2 objective modifier to the adversary's maneuvering skill roll for each previous success. This reflected the realization on the part of the opposing warriors that they were being played with.
-Blood Stalker Blood Stalker
-Unit type: Any
-SPA cost: 2 points
-The Bloodstalker SPA reflects a character's ability to focus single-mindedly on a single enemy target, whether for personal honor, rage, or simply to focus on a single tactical objective. This ability does not need to be used in every scenario in which the character participates, but if used, it can be focused on only one enemy unit per combat scenario.
-When used, Bloodstalker's ability applies a -1 to hit modifier to all shooting attacks the warrior makes against the specified target. However, in exchange, attacks made against targets other than Bloodstalker's designated target receive a +2 hit rate modifier. This modifier lasts until the end phase of the first turn after the target retreats, is defeated, or destroyed. The ability is then disabled and Bloodstalker's modifier no longer applies.
-Cluster Hitter Cluster Hitter
-Unit type: Any
-SPA cost: 2 points
-Warriors with cluster-hitter abilities have spent long hours mastering the focus of cluster weapon firepower, including missile launchers, rocket launchers, ultra autocannons, rotary autocannons, and LB-X style weapons. Cluster hitters, now able to group more precisely, can use all the rules of the Marksman SPA (see page 77) to make an aimed shot attack with any one of their cluster-type weapons. If successful, this barrage will cause all cluster munitions of the shot to hit the targeted location. When not attempting this barrage, the cluster hitter receives a +1 roll modifier on all applicable weapon cluster hit tables.
-The Cluster Hitter SPA cannot be used in conjunction with the Curved Attacker SPA (see page 78) or the Sandblaster SPA (see page 79).
-Combat Intuition
-Unit type: Any
-SPA cost: 3 points
-Mechwarriors, pilots, or vehicle crew commanders with the War Intuition SPA can focus on their opponents and accurately predict their actions. To use this special ability, the player must declare during the end phase that the pilot with this SPA is concentrated in the surrounding environment. This action is very costly and deals 1 point of pilot damage to the pilot. (Vehicle occupants are stunned on their next turn.) No consciousness roll is required to receive this damage. War Intuition can be used every turn, but this damaging effect can be dangerous for warriors if used too much.
-On the next turn, the unit whose pilot activated War Sense can take all actions after all other units have acted (as if the unit with War Sense had taken initiative over all other units in play).
-Alternatively, a unit with that war instinct can "pre-empt" the actions of other units that turn, taking all of its movement and combat actions before the chosen target does. Therefore, the target's position (range objective) and movement modifiers are applied from its last turn. The effects of damage caused by attacks made with War Intuition resolve immediately.
-Demoralizer
-Unit type: Any
-SPA cost: 3 points
-A mechwarrior, pilot, or vehicle crew commander with the Demoralization ability can use his menacing presence to make his machines appear to be mocking their enemies (with or without communications equipment), making his units the embodiment of holy terror on the battlefield.
-The demoralizing ability can be used against one enemy unit within line of sight (10 hexes or less).
-In that case, instead of making a normal weapon attack, the unit using the Demoralization ability must make a Maneuvering skill roll with a +4 target modifier and make a special ``psychological'' attack. If a unit succeeds in this roll, the opposing unit becomes Demoralized. During that turn, a Demoralized unit cannot use movement speeds faster than Walking/Cruise/Safe Thrust, and cannot intentionally approach a Demoralized unit (although some form of inertia or the Demoralized unit's own movement may reduce the distance between the two units). In addition, Demoralized units receive a +1 Accuracy modifier on all attack rolls made against Demoralized units. These effects only last for one turn, during which time units with reduced morale can operate and attack normally. If a morale-degrading unit's psychological attack fails, both units act normally on the next turn, but the morale-degrading unit can attempt to use its ability again the next turn.
-Good luck Lucky
-Unit type: Any
-SPA cost: 1-4 points
-It's not real skill that makes this pilot successful at shooting, but no one cares as long as it gets the job done.
-In each scenario, for each point of this SPA spent, a unit can reroll one failed attack roll or one failed maneuvering skill roll. The result of the second roll applies even if it fails or is worse than the first; the Luck SPA cannot be used on that roll again. This ability cannot be used to change the results of other types of rolls, such as critical hit checks, aircraft destruction checks, initiative, or morale rolls.
-Marksman Marksman
-Unit type: Any
-SPA cost: 2 points
-Marksman abilities allow a MechWarrior, ProtoMech Pilot, Fighter Pilot, or Vehicle Crew Gunner to hit a target anywhere they like.
-A pilot or gunner with the Marksman SPA can perform special aim shot attacks using the aiming computer (see page 143, TW). This pilot's units must remain stationary and cannot make melee attacks during the round they use this ability. Additionally, that unit can only use one weapon and cannot fire another weapon in the same turn.
-Marksman abilities can be combined with aiming computers and image enhancement technology; if the warrior's unit is equipped with such items and they are activated when this ability is used, aim shot attacks receive a -2 accuracy modifier.
-Multi-Tasker
-Unit type: Any
-SPA cost: 2 points
+Contact the operating company (including disabilities, disabilities) message board page search menu bottleneck japanese rules@wiki operation guide new creation edit complete page listing message board registration/login page listings bottlenecks japanese rule@wiki operations guide new generation edit complete pages listing messages board registration /login pages listings botleneck japanic operation rules@wikie message board search menu new generation updates registration/ login management menu new creation new generation page page lists new generation pages etc. copy this page and create new page list and copy the pages within this wiki create new pages and create a new tag this page is created new generation wiki edit edit edit page list editing page list easy edit page changes in the name of the new generation web page list changes in new generation editing this page edit edit this page editing the new changes in this page the right editing of this page this page changes the new edit this new generation of page edit this website edit this one page edit the new page edit right edition of this new page this new edit edit the most recent page edit these changes this page updates this page to this page page edit all the changes this new edition this page make this page change this page
 
-Well-trained pilots and crews can multi-task, but accurately targeting multiple enemies is not something many gunners can do easily. As a result, modifiers are typically applied to secondary targets within the unit's firing arc. Multitasker's ability reduces the penalty modifier for attacks against multiple targets (see pages 109-110, TW) by 1. Attacks against secondary targets in the unit's forward arc receive a +0 modifier, and attacks against secondary targets in the unit's rear and flank arcs receive a +1 modifier.
-In addition, crewed vehicles carrying multiple weapons can have their recommended number of gunners reduced by 1 for every 2 ratings (or fraction thereof) of the multitasker's gunner's gunnery skill. However, this method cannot reduce the number of gunners to less than one.
-Oblique Attacker
-Unit type: Any
-SPA cost: 1 point
-Mechwarriors and gunners with the Artillery ability are well versed in indirect fire attacks from LRMs and artillery (see TW, P111 and TO:AR, P147-154). When firing indirect fire, in addition to receiving -1 to hit, the warrior can locate the target without the aid of a spotter.
-Sandblaster Sandblaster
-Unit type: Any
-SPA cost: 2 points
-Similar to cluster hitters, gunners with sandblaster abilities spend time mastering the unique characteristics of a single cluster weapon selected at the start of the scenario, such as missiles, rocket launchers, ultra autocannons, rotary autocannons, or LB-X style weapons. While cluster hitters aim for more concentrated shots, sandblasters prioritize quantity over quality. When using this ability with a favored weapon, the sandblaster receives a +2 roll modifier on the cluster hit table for attacks that hit at long range or maximum range, a +3 roll modifier for hits at medium range, and a +4 modifier for hits at close range.
-Sniper
-Unit type: Any
-SPA cost: 3 points
-Sniper SPA halves medium and long range attack modifiers, so medium, long, and maximum range attacks now have +1 to hit modifiers at medium ranges instead of +2, and +2 to hit modifiers at long ranges instead of +4.
-Swordsman
-Unit type: Mech, ProtoMech
-SPA cost: 2 points
-Swordsman SPA pilots combine advanced knowledge of melee weapons outside the cockpit with mastery of BattleMech and ProtoMech combat capabilities. Swordsmen can unleash ultra-precise attacks using any melee weapon aboard their machine, including hatchets, swords, retractable blades, or a variety of ProtoMech-scale melee weapons. If the 'Mech or ProtoMech does not have such a weapon, the swordsman cannot use this ability in combat.
-Swordsmen can use their melee weapons to make aimed shots or armor-piercing attacks. These two special attacks cannot be combined in the same action.
-Aim Shot: When making an aim shot attack with a melee weapon, a swordsman uses the aiming computer rules (see page 143, TW) as if the melee weapon were a standard direct energy weapon. Modifiers related to melee weapons (such as -1 to hit for BattleMech swords and +1 to hit for maces) also apply to this attack. Special maneuvering skill rolls and other conditions for attack misses also apply.
-Piercing Attack: When making a piercing attack with a melee weapon, the swordsman applies a +2 to hit modifier to the attack roll. If the attack hits, the swordsman applies the weapon's normal damage and then makes an additional critical hit check in the area hit. Apply a -1 roll modifier to this bonus critical hit check.
-Tactical Genius
-Unit type: Any
-SPA cost: 4 points
-Tactical geniuses with SPA commands have superior battlefield situational awareness beyond their natural combat sense, and can use this ability to maintain control even in the most chaotic firefights. However, this ability has no effect unless the character is the field commander of the unit they belong to.
-A commander with the Tactical Genius ability can reroll initiative for his army. However, this second roll is valid even if the result is worse than the first roll.
-Weapon Specialist Weapon Specialist
-Unit type: Any
-SPA cost: 3 points
-Mechwarriors, ProtoMech pilots, fighter pilots, and gunners with the Weapon Specialist ability have extraordinary proficiency with a single weapon system. When learning this ability, a warrior must designate a particular weapon as his ultimate "weapon of choice" in combat. For example, a MechWarrior might choose a Medium Laser, while a Vehicle Gunner might choose an LRM10. When making an attack with the chosen weapon, the Weapon Specialist applies a -2 accuracy modifier.
-Zweihander Zweihander
-Unit type: Mech
-SPA cost: 2 points
-Mechwarriors with Zweihander abilities have mastered the ability to take full advantage of a 'Mech's musculature, melee weapons, and mass in close combat. Rather than focusing on speed like melee masters, Zweihanders focus on power attacks, especially when using melee weapons such as clubs, swords, and axes. A brute force attack can damage your own weapon, but its power is such that it can easily immobilize your opponent with a single blow.
-Zweihander's ability grants a BattleMech the ability to punch or use one-handed melee weapons with both arms, as long as both arms are equipped with hand actuators. Two-handed attacks can only be made against targets within the Zweihander's forward arc, and apply all hit modifiers for damage to the two-arm actuators in addition to the normal movement and terrain modifiers. If this attack is successful, it deals an additional point of damage for every 10 tons of attacker's weight (2 points if the attacking 'Mech has Triple Strength Myamar active). However, the attacking 'Mech must then immediately make a critical hit check against the arm the melee attack weapon is attached to (or both arms if the two-handed attack was unarmed).
-The effect of a critical hit is applied at the end of the turn, and does not affect the damage dealt by two-handed attacks.
-If a Zweihander attack fails, the mechwarrior must immediately make a maneuvering skill roll to avoid falling, just as if the kick attack fails.
-This ability can also be used with improvised clubs (see TW, pages 145-146), but such clubs are automatically destroyed upon a successful attack, regardless of their construction.
-Search for "special pilot ability" in Wiki
-LINE
-share
-Tweet
-Battletech Japanese Rules @ Wiki
-Article menu
-menu
-Top page
-Overview of various rulebooks
-rule level
-rules;
-total warfare
-gameplay
-mech combat
-Examples of unequal moves
-Damage resolution flow
-Part destruction and critical effect
-common misconceptions
-urban warfare
-skidding sideways
-vehicle combat
-infantry combat
-atmospheric combat
-Abstract atmospheric system
-battlefield support
-assets
-air raid
-unit data
-Mech list
-▹Inner sphere (open/close)
-Lightweight
-[] Locust
-[] Stinger
-[] Wasp
-[] Mercury
-[] Commando
-[] Mongoose
-[] Valkyrie
-[] Spider
-[] Urban Mech
-[] panther
-[] Wolfhound
-[] Jenner
-[] Raven
-[]
-Medium weight class
-[] Sentinel
-[] Phoenix Hawk
-[] black jack
-[] Hatchetman
-[] Hunchback
-[] Enforcer
-[] Trebuchet
-[] Centurion
-[] Club
-[] Griffin
-[] Shadow Hawk
-[] Wolverine
-[] Bushwacker
-[]
-heavyweight
-[] Rifleman
-[] Dragon
-[] Lancelot
-[] Crusader
-[] Thunderbolt
-[] Catapult
-[] Exterminator
-[] Axman
-[] Archer
-[] Warhammer
-[] Grasshopper
-[] Guillotine
-[] Cataphract
-[] Marauder
-[] Orion
-[] Black Knight
-[] Flashman
-[]
-Assault class
-[] Awesome
-[] Victor
-[] Zeus
-[] Sag
-[] Battle Master
-[] Longbow
-[] Stalker
-[] Crockett
-[] Cyclops
-[] Highlander
-[] Banshee
-[] Night Star
-[] Atlas
-[] King Crab
-[] Marauder II
-[] Annihilator
-[]
+This wiki's update RSS This wiki new homepage RSS Help Usage Guide Wiki beginner's guide Basic operation Contact this wiki' s administrator Contact the operating company Contact the company (non-competence, disability, etc) atwiki BattleTech Japanese rules@Wiki Special pilot capabilities BattleTech Japan rules@wiki Special pilot ability Final update: October 17, 2023 10:32 Bot (page name) - view Administrator only Edit: In the world of BattleTech, opposing forces may often collide at army level, and units often share the same combat experience, but in which super-class fighters appear and draw a line with the crowd. Such special combat capabilities are a unique combination of experience, talent, and personal characteristics, and are different from each other.
 
-▹Unit roll (open/close)
-emboucher
-brawler
-juggernaut
-missile boat
-scout
-Skirmisher
-sniper
-striker
-[]
-weapons and equipment
-▹Building the unit (opening/closing)
-battle mech
-regular infantry
-Organization/Scenario
-Building a formation
-formation
-special pilot abilities
-special command abilities
-▹Chaos Campaign (open/close)
-succession war
-Battle of Tukayid
-[] New clan formation type
-Shattered Fortress
-Irkran
-mercenary
-Create a custom campaign
-[] Purpose
-[] option
-[] [] Planetary environment
-[] Special rules
-[] [] Clan Honor
-[] [] Battlefield support
-Map list
-▹Unique rules (opening/closing)
-Map Pack: Alien World
-Map Pack: Battle of Tukayid
-[]
-initiative deck
-▹Suit (opening and closing)
-dragon
-eagle
-fist
-sun wheel
-sword
-[]
-settings
-General worldview
-What is Battletech?
-▹Terms (opening/closing)
-Handbook
-[] BattleMech
-[] Mechwarrior
-[] Mercenary
-[] Clan terminology
-▹Society/Culture/Technology (open/close)
-worldview
-[] governing power
-[] Society and Culture
-[] Technology
-[] Water, food and resources
-[] Interstellar travel
-[] Intra-system navigation
-[]
-▹History (opening/closing)
-Star League (2005-2780)
-[] Interstellar Colonial Era (2005-2397)
-[] Age of War (2398-2570)
-[] Golden Age (2571-2780)
-Succession War (2781-3049)
-[] → Story starting point (3025)
-[] Fourth Succession War (3028-3030)
-[] Ronin War (3034-3035)
-[] 3039 War (3039-3040)
-Clan Invasion (3050-3061)
-[] Founding of the Clan (2807-)
-[] Operation Revival (3049-3052)
-[] Battle of Tukayid (3052)
-[] War of Rejection
-[] Operation Bulldog
-[] Great rejection
-Civil War (3062-3067)
-Jihad (3068-3080)
-Dark Age (3081-3150)
-[] HPG Blackout
-Irkran(3151-)
-[]
-organization/person
-▹ Successor nation (open/close)
-draco alliance
-[] Takashi Kurita
-[] Theodore Kurita
-[] Minobu Tetsuhara
-[] Yorinaga Kurita
-free world alliance
-[] Janos Marik
-republic of lyra
-[] Katrina Steiner
-Federation of Suns
-[] Ha
+Blood Stalker Blood Stelker Cluster Hitter Combat Intuition Warfare Insight Combat Intent Reduced Demoralizer Lucky Marksman Marksman Multi-Tasker Tracking Attacker Oblique Attacker Sandblaster Sandblazer Sniper Swordsman Tactical Genius Weapon Specialist Weapon Expert Zweihander Weapon Speciality Supplier Special Pilot Abilities If a player is interested in a battletech game that includes special pilot abilities but does not have a prominent fighter unit, such as those in a published source, the player can purchase such abilities from the following list based on the skill assessment of individual units and the type of units:
+
+However, not all SPAs are built the same, so these capabilities are assigned points values to reflect the complexity and effectiveness of combat. Low-level fighters and crews (Green, Berry Green, or Wet Behind the Ears) do not receive special pilot capabilities. Middle-level units (skill-value units of the regular) can only receive one special pilot ability with two points or less. Experienced units (veteran or elite rated units) are given up to two special pilot abilities with a total of four points or fewer. Truly excellent units (a unit with a hero or legend grade) are awarded up to three special pilot skills with a combined point value of six or less.[citation needed]
+
+Finally, unless the player uses the formation type rules and the associated bonus special pilot capabilities (see p.60-68), the game should be too complicated to limit the total number of fighters or crews receiving special pilot abilities. If the formation types rules are not used, based on experience, the player's unit should avoid placing one or more SPAs per four units deployed during the scenario. Whether these special pilots belong to the same formation or are distributed into several formations is at the player s discretion. If a formation type rule is used, the total of fighter or crew that gives special pilot ability will be limited to one person for each of the 12 units in the scenario played. All SPA's listed below are designed to modify the existing functions of the unit operated by the pilot or crew, but are not specifically intended to change the normal capabilities of the units, unless they are disbanded.
+
+This is to say, that a SPA that corrects damage to a specific type of attack, such as a swordsman SPA targeting units that own combat weapons, must actually own that type of weapon in order to use the talent of the pilot. If that unit does not normally meet that condition, such a swordman operating a mech without combat weapons for example, the SPA does not apply. This same principle applies to the special pilot's ability to modify movement and the special pilots' ability to specify the unit type to which its capabilities are applied, which do not fall within the description of the unit types. Therefore, it cannot be used by a special pilot to specifying only the mech unit's capabilities. Furthermore, the special driver may not be able to modified, such that a modified trajectory type of vehicle is not applied to that unit, such an SPA cannot be given the ability to correct wheel-based movement: Antagonizer, which is the type of unit itself, is not affected by any specific type, unless the special power of the special unit is specified.
+
+The opponent is a MacWorlie, pilot, or Birkman who has the marvelous ability to reverse the enemy's nerves to the point where he can only focus on defeating the opponent and forget everything else. To use this ability, the opponents must select one of the oppressor units within 10 hex of the aircraft and have a visual view of that unit. The opponent must then, instead of attacking with ordinary weapons, perform a "special psychological attack" on the target in the form of a control roles with a modification of +4 on the goal value. If the oppressive unit that the player is operating is successful in this role, the unit role will only anger him by the number of turns of its successes. The angry opponent unit must use the shortest possible distance to cross the oppression path and move toward the opperor. This unit can only be attacked by the other units, and if the enemy units are attacked, can be attacking, disarmed, or disarming all the enemy forces, if the unit is attacking the enemy unit is moving away from the normal attack.
+
+The enemy cannot attempt to anger only one unit per turn, but it can anger multiple units in this way. If the current scenario tries to anger units already angry again, it will give a +2 target correction to the enemy's piloting skills role for each past success. This reflects the fact that the opposing fighter recognizes that they are being toyed with. Blood Stalker Blood Stelker Unit Type: Any SPA Cost: 2 Points Blood Staler SPA reflects a character's ability to focus on one enemy target only, whether for personal honor, anger, or simply for one tactical goal. This ability does not require that the character be used in all the scenarios in which he participates, but if used, it can only focus on a single enemy in each battle scenario.
+
+If used, the ability of the Bloodstocker applies a 1-hit correction to all firing attacks by the fighter against a specified target. However, in return, attacks against a target other than the specified target are subject to a hit rate of +2. This correction will continue until the end-phase of the first turn after the specified object is retreated, defeated or destroyed. After that, the capability is disabled and the Bloodstorker correction is no longer applicable. Clusterhitter Cluster Hitter Unit: Any SPA cost: 2 points Cluster hitter fighters with a Cluster hitster capability will be able to shoot missile launchers, rocket launchers and ultra-auto-canners, non-rotational LB-X-style weapons, and cluster weapons, for example, for longer periods of time. Clusters that have successfully spent more time focusing on fire training, can be classified, and can no longer be used to attack any target, can use any type of Cluster attackers, and all Cluster-type Cluster attacks can be successfully targeted.
+
+Cluster hitter spa cannot be combined with the cursor attackers spa (see p.78) or sandblaster spa (refer p.79). Combat intuition unit type: any spa cost: 3 point battle experience. The meckwaller, pilot, or bickle cruiser commander with spa can accurately predict their actions by focusing on them. To use this special ability, the player must declare to the endface that the pilot with spa is focused on the surrounding environment. This action is very burdensome and will cause pilot damage by one point.
+
+Or, a unit with battle intelligence can "preempt" the actions of other units of its turn, and can perform all its movements and combat actions before the selected target takes action. Therefore, the location of the target (range objective) and the movement modification are applied from its final turn state. The resolution of the effects of the damage by the attack carried out by battle intelligence is immediately performed.
+
+In that case, the tactical impairment use unit will perform a pilot skill role instead of a normal weapon attack, with a modification of +4 to the target value, and must perform a special "psychological" attack. If the unit succeeds in this role, the opposing unit will be in a tactical depreciation state. During that turn, the unit with a tactic impairments cannot use a moving speed beyond the walking/cruising/safety thrust state, nor can it intentionally approach the tactic depreciability exercise unit (although, with some inertia or the movement of the tactics deprecability unit itself, the gap between the units is narrowed). In addition, the combat impairance unit receives a mid-life correction of 1 for all rolls of attack against the tac tactical capability unit. These effects are: one-turn continuation, and in the mean time the tactional impairement unit can operate the attack operation normally without the use of the unit, but no one can attempt to achieve the actual tactical and tactical efficiency of the two units unless the unit fails to fire the next point, but the unit has the ability to fire at the point of failure to fire again.
+
+In each scenario, each time the unit consumes one point, the SPA can either re-roll a failed attack role once or a failed piloting skill role once. The second roll result, even if it fails, is applied to worse than the first; the Lucky SPA cannot be re-used in that role. This ability cannot be used to change the results of other types of roles, such as critical life checks, air-destroy checks and initiatives or air-rolls. Marksman: Marksman unit type: Any SPA cost: 2 points Maxman's Warrior, prototype pilot, fighter pilot, or Birkel Crew Gunner can hit the target at any location.
+
+Maxman's capabilities can be combined with control computers and image enhancement technology; as a result, many gunners can not easily target multiple enemies accurately; if a fighter unit is equipped with such items and activated when these capabilities are used, the AM shot attack is corrected to hit rate-2. Multitasker Multi-Tasker Unit Type Any SPA Cost:2 Points: Well-trained pilots and crew can perform multiple tasks simultaneously, but accurate targeting of multiple enemies is not easy for many gunner. As a result the correction is usually applied to secondary targets within the unit's shooting arc.
+
+MacWarriors and artillery with curve-shooting capabilities are familiar with indirect shooting attacks by LRM and artillerymen (see TW, P111 and TO:AR, P147-154). In addition to receiving a target modification-1 in an attack when conducting indirect fire, the fighter can identify the target location without the help of a spotter. Sandblasters: Unit type: Any SPA cost points, like cluster hitters, sandblaster-capable artillers, missiles, rocket launchers, ultra-autocannons, rotary autocannon, LB-X-style weapons, etc., master the unique characteristics of a type of cluster weapon selected at the start of the scenario.
+
+Sniper SPAs reduce the mid-range and long-rope attack corrections by half. Because mid- and longrange attacks are not +2 at mid-distance, +1 at long range, +4 at long distance, +2 target corrections are applied. Swordsman Swordsmen Unit Type: Mech, Protomech SPA Cost:2 Points Swordsperson SPA pilots combine advanced knowledge of close-ride weapons outside the cockpit with battle tactics of Battle Mech and Protomex. Swordmen can perform a super-precise attack using any of the close-ranging weapons on the prototype machine, such as axes, swords, storage blades, or various close-ranking weapons. If the prototypes are not equipped with such weapons, the MECSHOW may not be used in combat. This ability can also be applied to standard weapons, weapons, and other special weapons, such a.
+
+Perforation attack: When conducting a perforation assault with close-range weapons, the swordsman applies a hit-determination +2 correction to the attack role. If the attack is hit, the Swordsman performs additional critical hit checks on the attacked portion after applying the normal damage to the weapon. This bonus critical hit check applies 1 roll correction. The tactical genius Tactical Genius Unit Type Any SPA Cost 4: Points A unit commander with a tactical Genium SPA is better at understanding the situation on the battlefield than the normal combat sense, and can maintain control even in the most chaotic gunfighting battle using this ability. However, this ability, which is not effective if the character is not the commander of the unit to which it belongs. The commander who has the ability to fly a battlefield, a commander in the army with the ability of battlefield skills, can play any of his own initiatives. However this second, even, even as a result of the second, Weapon Specialist Points Points were less effective than the second.
+
+McWarrior, prototype pilot, fighter pilot, and gunner with weapons specialist capabilities have unusual proficiency in one type of weapon system. To acquire this ability, a fighter must designate a specific weapon as the ultimate "selection weapon" in combat. For example, a McWarrie can choose a medium laser, and a Birkel gunner can choose an LRM10. If the weapon is selected, the weapons specialist applies Amendment-2 for life. Twihan Zweihander: Unit Type: Mech SPA Cost: 2 points.
+
+The ability of the two-handed assault only applies to targets within the front arc of the battle. In addition to the normal modifications by movement and terrain, the two handed assaults apply all life-cycle corrections to the damage to the two arm actuators. If this attack is successful, the attacker receives an additional damage of one point per ten tons of weight of the attackers. The attackers receive two points if the attacker activates the triple-strength myamar. However, the attack team must then perform a rocket check on the two arms, as well as the rocket-shaped check on both arms, if the two armed assault weapons are unarmed. "If such a rocking stick occurs, the rocking force must be automatically used to avoid the attack, and if the rocker is not able to attack the attack itself, the ability to use the routine attack is automatically given to the attack staffs, as if the new rocket is not used to attack".
+
+Toppage Overview of various rulebooks, rule levels, rules, total warfare gameplay, gameplay and gameplay. Make-up combat, unmatched hand-held gameplay examples of damage resolution, flow destruction, location destruction, critical effects Common misunderstandings, city warfare, skirmishes, infantry fighting, atmospheric combat, abstract atmospherics systems, battlefield support, asset air attack, unit data, make list, shell, innesphere, open, lightweight, lowcast, stinger, wasp, mercury, command, volley, spider, arbor, wolf, wolfo, gener, whale, glass, medium, high-powered, fire, fire and fire, and fire.
+
+[] Black Knight [] Flashman [] Strike Class [] Owsum [] Victor [] Zeus [] Sag [] Battlemaster [] Longbow [] Stoker [] Rocket [] Cyclops [] Highlander [] Buncy [] Nightstar [] Atlas [] King Club [] Marloader II [] Aniarator [] Fighter Unit Roll [] Opening day Ambassador Browler Jaggernote Missile Boat Scout Skirmisher Sniper Striker [] Weapons and equipment Construction of fighter units Usually Battle Pack Pack Pack Planning/Scenario Formation Construction For Special Pilot Command Special Package Card Campaign [] World Warfare Closed Endurance Campaigns [] Closed endurance Campeancy [ ] World War II [ ] Closed battlefield [ ] Opening of the World War I [ ] The Opening Day [ ] Battlefield [] The Open and Closed Battle of the Dragon Ball [ ]
+
+[] McWhorry [] Mercenaries [] Clan terms  Social/Cultural/Technology  Opening  Worldview  Governance power  Society and culture  Technology  Water, food and resources  Interstellar navigation  Star League  History  opening ♂️ 2007  2007 ♂ ♂🏻 Star League ()  The Interstellars Colonial Era  2005 ♂︎ ♂♂️ 397 ♂ Egeois War (2398-2570)  Golden Age  Age ♂🏼 ♂♀️ 571-2780) ♂✍ War of Independence ♂⠀ ♂♦ Story starting point ♂🔥 3025 ♂★ Fourth War of Succession ♂ 3028-3030 ♂ 50 ♂ 0334 ♂ 4050 ♂3040 ♂ 3150 ♀️ 3039 ♂ 3939 ♀ ♂ (306-301 ♂) ♂ [ ♂ 20 ♂ 28 ♂ 32 ♂ 38 ♂ 341 ♀ 308 ♂ 36 ♂ 331  ♂ 431  ♂ 371 ✍ ♂ @ ♂
+
+[] Katharina Steiner Star Federation [] Hans Davignon [] Justin Arald Capella Grand Federation [ ] Romerno Riao Federal Republic (3028-3067) [] Victor Steiner = Davignons [] Catherine Steiner - Davignone [] Pontela [ ] Opened Comstar [ ] Anastasius Foht Word of Blake [ ] Cameron San-Jame Free Sphere Republic [ ] Devlin Moon Terran Heckney [ ] Charles Keenid [ ] Mercenary Opened Woolf Woolf Woodrick [ ] James Woolf [ ] Nather Sheckler of the Kerkel Hound [ ] Morgan Greggesmen [ ] Greggersmen [ [ ] Grohlson [ ] Key [ ] Gerry Greggerson [ ] Keenkeen [ ] Fohr [ ] Helene [ ] Hercules [ ] and other members of the Imperial Imperial Imperial Army [ ]
+
+Cran Jade Falcon [] Martha Pride [] Aidan Pride[] Marvina Haysen Other Cran Cran Ghost Bear Cran Smoke Jagger Cran Diamond Shark Cran Novacat Cran Steel Piper [] Rule; McWhorter: Destiny Other Total War House Rules Custom House before the Campaign Conversation Closed Front Front Front Confrontation Stand-up Fight Flag captured The Flag Major General Hold the Line Hold the line Reconnaissance Reconnaissant Reconnaissance [] Gun format Flow Corner Link official website here edit article 2 updated history here edit post here is updated on the following article in the previous campaign before the Cram Campaigns Opening: 635 days ago
+
+Weapons and equipment 689 days ago Glasshopper 720 days ago Battlefield support: Asset View More Recently updated thread + new thread creating popular articles Ranking Mec list Longbow Outsam Commander Krsayder Cyclops Anastasia Kerensky BlackJack Dragon Knight View More Latest updated page 620 days ago Battleground support: Air Raid 620 day ago Menu 625 day ago Chaos Campaign: Mercenaries 634 day ago Hotspot: Esteros 635 day ago hotspot: Mccranga 635 days ago Hot spot: Owland 635 Day ago Mec List 675 day ago Weapons & equipment display 689 day ago Glassbox display 720 day ago Battlefront Support: View more Full disclosure of the battlefields 620 Day ago Today's menu 625 Day ago Chao campaign: Mercantile Campaigns 634 days ago hot spot: Estellas 635day ago Hotspots: Mclanga 6 35 day ago Hottest spot: Oakland 635 Days ago Cookbook first disclosures 675 days ago Showcase and weapons displayed 689 Day ago Showcases and video game 720 day before battlefield support View more about the battlefront Full discovery of the entire board Yesterday's Access to the first round of the first half of the world's first round on the first weekly list of all-wiki the first-wiki first-wikipedia-wiki-wiki hotspot-related questions on the second-wiki: first-list-listed list of the list of first-named people-for-forward-listing-list - first-on-only-online-onlined lists-on lists - first week-on first-of-on.com-on
+
+Orylowa NO BENSLE - Oryłowa NO @wiki Let's make Polish bowler cheap! - Polish Bowlerwiki edit rules and how to edit them! - Go in kanji! Problems group @wiki The strongest group - 5th generation prosemuniety unofficial unofficially upcoming Wiki ranking is a rising Wiki rank. Let' s check the topics that are gaining attention right now!
+
+hyperflip description Wiki Auto Drill: Galaxy @wiki Re:Life (rilife) @wiki Most viewed popular wiki rankings atwiki are the most commonly viewed wiki ranking. Let's find out more! AniseWiki (temporary) Original Mic Wiki Catalogue@wiki From popular game titles to Xoshoge to Concrete Struggle @wiki VCRSTORY Summary @wiki Monster Chronicles Orka Battle 2 @wiki Role logic exclusive words not to be searched Wiki One-engineer Warrior Gandam Battle Operation 2 Summaries @wiki Third Season Motor Warrior Gundam EXTREME VS 2 InfiniteBOST Wiki More viewed overall ranking is the most recent accessed page ranking of the wiki. See the topic page here: Followers of the 20,000,000 supernovae in the world by the authorized authorized user, authorized by the publisher, author, author and publisher of the magazine, and the authorised authorized copy of the book.
+
+MOZU - Struggle summary @wiki Foxy Tempest - VCRSTORY summarywiki SHENRIR - V CRSTory summary wiki Capella - V cRSTorY summarieswiki See more at the top of this wiki

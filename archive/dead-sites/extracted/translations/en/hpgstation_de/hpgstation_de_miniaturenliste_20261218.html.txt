@@ -3,191 +3,88 @@ Source file: pages/hpgstation_de/hpgstation_de_miniaturenliste_20261218.html
 Title: Miniaturenliste: Welcher Mech ist in welchem Force Pack?
 Source URL: https://hpgstation.de/2022/10/16/welcher-mech-ist-in-welchem-force-pack-boxed-set/
 Source language: German (de)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 46343 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (46343 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://hpgstation.de/2022/10/16/welcher-mech-ist-in-welchem-force-pack-boxed-set/
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/hpgstation_de/hpgstation_de_miniaturenliste_20261218.html
-TITLE: Miniature List: Which Mech is in which Force Pack?
-Skip to content
-HPG station
-Home page
-Announcements
-Battletech in German
-Literature
-German Battletech books
-German Battletech audio books
-CGL era (EN)
-Novels/Novellas – Chronological (EN) (2772 – 3149)
-Novels/Novellas – Chronological (EN) Page 2 (3150+)
-Anthologies (EN)
-Shrapnel
-Legends
-MechWarrior: Dark Age
-Source books
-Technical readouts
-Era TROs
-Annual TROs
-Battletech (re-)beginner's guide
-Battletech Rules – An Overview
-Alpha Strike beginner's guide
-Newcomers FAQ
-Miniature list
-How is the HPG Station financed?
-Kleiner Babymech / Little Baby Mech
-Archive
-Mech hangar 5
-Mech Warrior at Wallace
-conventions
-NordCon 2014
-BattleCon 2014
-Operation Götterdämmerung 2014
-Kittery 2013
-NordCon 2013
-BattleCon 2013
-NordCon 2012
-RPC 2012
-BattleCon 2012
-Kittery Con 2011
-Toblerone Con 2011
-Legal notice/data protection declaration
-newsletter
-Miniatures for beginners
-Which Mech is in which Force Pack/Boxed Set? [Update 11 – Aces & Kurita Force Packs]
-October 16, 2022
-DarkISI
-Last updated on October 26, 2025 by DarkISI
-I took the trouble to collect all the mechs from the various force packs and boxed sets and put them together in a thick Excel list.
-The list contains all available data and I update it again and again in the DropBox when someone reports errors to me or new information is added. These could be new force packs, new boxed sets or other ways in which Catalyst releases the regular miniatures. I explicitly do not cover the premium miniatures in this list.
-So that you have an overview of the extent of what we are talking about here, here is the complete list simply as a copy & paste drop (the Excel list in the link is much more convenient and, in contrast to the list here on the page, is also maintained).
-Update 11: At the SPIEL in Essen, Catalyst had Aces: Scouring Sands and the two Kurita Force Packs Ranger Lance and Command Lance. Thanks to Tibbs, I have now also stored the variants and the base numbers in Excel. At the same time, I found a better way to maintain the table here on the site, so it is now up to date. Although a little less convenient than the Excel file, it will remain with you.
-Unit | Base # | Variant | pose | Boxed Set/Force Pack | Exclusive | Available |
-Awesome  | 3 | AWS-8Q / AWS-11H | Default | A Game Of Armored Combat Boxed Set | N | Y |
-Battlemaster  | 7 | BLR-1G/C3 | Default | A Game Of Armored Combat Boxed Set | N | Y |
-Catapult  | 4 | CPLT-C1 | Default | A Game Of Armored Combat Boxed Set | N | Y |
-Commando | 6 | COM-2D / CM-9S | Default | A Game Of Armored Combat Boxed Set | N | Y |
-Locust  | 9 | LCT-1V | Default | A Game Of Armored Combat Boxed Set | N | Y |
-Shadow Hawk  | 8 | SHD-2H   | Default | A Game Of Armored Combat Boxed Set | N | Y |
-Thunderbolt  | 5 | TDR-5S   | Default | A Game Of Armored Combat Boxed Set | N | Y |
-Wolverine | 2 | WVR-6R | Default | A Game Of Armored Combat Boxed Set | N | Y |
-Griffin | 1 / 1A-1 / 1A-2 | GRF-3N/C | Default | Beginner Box | N | Y |
-Vindicator | 10 | VND-1R | Default | Beginner Box | N | Y |
-Fire Falcon | 94 | Prime / T | Default | Clan Ad Hoc Star | N | Y |
-Hellion | 95 | Prime / T | Default | Clan Ad Hoc Star | N | Y |
-Howler (Baboon) | 78 | Default | Default | Clan Ad Hoc Star | N | Y |
-Kodiak | 96 | Default | Default | Clan Ad Hoc Star | N | Y |
+The following is the list of the main events in the series: the Battlefields of the Battle of the Bulge, the Battle for the Bulger, the War in the Bulgar and the Battle For the Bulker, the World War II-era Battlefield, the WWII-era War in Afghanistan, the war in Afghanistan and the war on terror.
 
-Pack Hunter | 97 | Default / 5 | Default | Clan Ad Hoc Star | N | Y |
-Elemental | 16 | Small Laser | Default | Clan Elemental Star | N | Y |
-Elemental | 16 | Small Laser | Default | Clan Elemental Star | N | Y |
-Elemental | 16 | Small Laser | Default | Clan Elemental Star | N | Y |
-Elemental | 16 | Small Laser | Default | Clan Elemental Star | N | Y |
-Elemental | 16 | Small Laser | Default | Clan Elemental Star | N | Y |
-Dire Wolf (Daishi) | 1 | Prime / T | Default | Clan Command Star | N | Y |
-Mist Lynx (Koshi) | 2 | Prime / T | Default | Clan Command Star | N | Y |
-Shadow Cat | 3 | Prime / T | Default | Clan Command Star | N | Y |
-Stormcrow (Ryoken) | 4 | Prime / T | Default | Clan Command Star | N | Y |
-Summoner (Thor) | 5 | Prime / T | Default | Clan Command Star | N | Y |
-Cougar  | 30 | Prime / T | Default | Clan Fire Star | N | Y |
-Fire Moth (Dasher) | 31 | Prime / T | Default | Clan Fire Star | N | Y |
-Kit Fox (Uller) | 32 | Prime / T | Default | Clan Fire Star | N | Y |
-NovaCat | 33 | Prime / T | Default | Clan Fire Star | N | Y |
-Warhawk (Masakari) | 34 | Prime / T | Default | Clan Fire Star | N | Y |
-Crossbow | 86 | Prime / T | Default | Clan Heavy Battle Star | N | Y |
-Ebon Jaguar (Cauldron
-Born) | 87 | Prime / T | Default | Clan Heavy Battle Star | N | Y |
-Huntsman (Nobori-nin) | 88 | Prime / T | Default | Clan Heavy Battle Star | N | Y |
-Kingfisher | 89 | Prime / T | Default | Clan Heavy Battle Star | N | Y |
-Turkina | 72 | Prime / T | Default | Clan Heavy Battle Star | N | Y |
-Hunchback IIC | 48 | Default | Default | Clan Heavy Star | N | Y |
-Marauder IIC  | 49 | Default | Default | Clan Heavy Star | N | Y |
-Stone Rhino  (Behemoth) | 50 | Default | Default | Clan Heavy Star | N | Y |
-Supernova | 51 | Default | Default | Clan Heavy Star | N | Y |
-Warhammer IIC | 52 | Default | Default | Clan Heavy Star | N | Y |
-Gargoyle (Man O' War) | 6 | Prime / T | Default | Clan Heavy Strike Star | N | Y |
-Hellbringer (Loki) | 7 | Prime / T | Default | Clan Heavy Strike Star | N | Y |
-Ice Ferret (Fenris) | 8 | Prime / T | Default | Clan Heavy Strike Star | N | Y |
-Mad Dog (Vulture) | 9 | Prime / T | Default | Clan Heavy Strike Star | N | Y |
-Viper (Dragonfly) | 10 | Prime / T | Default | Clan Heavy Strike Star | N | Y |
-2 x Elementals | 16 | Small Laser | Default | Clan Invasion Boxed Set | N | Y |
-Adder (cougar) | 11 | Prime / T | Default | Clan Invasion Boxed Set | N | Y |
-Executioner (Gladiator) | 15 | Prime / T | Default | Clan Invasion Boxed Set | N | Y |
-Mongrel (Grendel) | 12 | Prime / T | Default | Clan Invasion Boxed Set | N | Y |
-Nova (Black Hawk) | 13 | Prime / T | Default | Clan Invasion Boxed Set | N | Y |
-Timber Wolf (Mad Cat) | 14 | Prime / T | Default | Clan Invasion Boxed Set | N | Y |
-Vapor Eagle
-(Goshawk)   | 77 | Default | Default | Clan Striker Star | N | Y |
-Conjurer (Hellhound) | 73 | Default | Default | Clan Striker Star | N | Y |
-Horned Owl (Peregerine) | 74 | Default | Default | Clan Striker Star | N | Y |
-Incubus  (Vixen) | 75 | Default | Default | Clan Striker Star | N | Y |
-Piranha | 76 | Default | Default | Clan Striker Star | N | Y |
-Arctic Cheetah (Hankyu) | 39 | Prime / T | Default | Clan Support Star | N | Y |
-Battle Cobra  | 40 | Prime / T | Default | Clan Support Star | N | Y |
-Black Lanner  | 41 | Prime / T | Default | Clan Support Star | N | Y |
-Linebacker  | 42 | Prime / T | Default | Clan Support Star | N | Y |
-Night Gyr | 43 | Prime / T | Default | Clan Support Star | N | Y |
-Crab  | 80 | CRB-27 | Default | Comstar Battle Level II    | N | Y |
-Crockett | 81 | CRK-5003-1 | Default | Comstar Battle Level II    | N | Y |
-Flashman | 82 | FLS-8K | Default | Comstar Battle Level II    | N | Y |
+Which mech is in which Force Pack/Boxed Set? [Update 11  Aces & Kurita Force Packs] 16 October 2022 DarkISI Last updated on 26 October 2025 by DarkISI I once made the effort and collected all mechs from the different Force Pacts and Boxed Sets and put them together into a thick Excelliste. The list contains all the available data and is updated by me in the DropBox every time someone reports me with an error or adds new information. These can be new Force Pacs, new Boxed sets or other ways Catalyst releases the regular miniatures.
 
-Guillotine   | 83 | GLT-3N | Default | Comstar Battle Level II    | N | Y |
-Lancelot  | 84 | LNC25-01 | Default | Comstar Battle Level II    | N | Y |
-Mongoose | 85 | MON-66 | Default | Comstar Battle Level II    | N | Y |
-Black Knight  | 57 | BL-6-KNT | Default | ComStar Command Level II | N | Y |
-Exterminator | 60 | EXT-4D | Default | ComStar Command Level II | N | Y |
-Highlander | 61 | HGN-732 | Default | ComStar Command Level II | N | Y |
-King Crab  | 64 | KGC-000 | Default | ComStar Command Level II | N | Y |
-Mercury | 65 | MCY-99 | Default | ComStar Command Level II | N | Y |
-Sentinel  | 68 | STN-3L | Default | ComStar Command Level II | N | Y |
-Phoenix Hawk | 17 | PXH-3K / PXH-4M | Default | Inner Sphere Battle Lance | N | Y |
-Rifleman  | 18 | RFL-3N/C3 | Default | Inner Sphere Battle Lance | N | Y |
-Warhammer   | 19 | WHM-6R / WHM-8R | Default | Inner Sphere Battle Lance | N | Y |
-Wasp  | 20 | WSP-1A/C | Default | Inner Sphere Battle Lance | N | Y |
-Archer  | 21 | ARC-2R | Default | Inner Sphere Command Lance | N | Y |
-Marauder  | 22 | MAD-3R | Default | Inner Sphere Command Lance | N | Y |
-Stingers | 23 | STG-3R | Default | Inner Sphere Command Lance | N | Y |
-Valkyrie | 24 | VLK-QA | Default | Inner Sphere Command Lance | N | Y |
-Atlas | 35 | AS7-D | Default | Inner Sphere Direct Fire Lance | N | Y |
-Crusader | 36 | CRD-3R | Default | Inner Sphere Direct Fire Lance | N | Y |
-Marauder II   | 37 | MAD-5A | Default | Inner Sphere Direct Fire Lance | N | Y |
-Orion | 38 | ON1-K | Default | Inner Sphere Direct Fire Lance | N | Y |
-Longbow  | 53 | LGB-7Q | Default | Inner Sphere Fire Lance | N | Y |
-Stalkers  | 54 | STK-3F | Default | Inner Sphere Fire Lance | N | Y |
-Trebuchet  | 55 | TBT-5N | Default | Inner Sphere Fire Lance | N | Y |
-Zeus | 56 | ZEU-6S | Default | Inner Sphere Fire Lance | N | Y |
-Axman | 90 | AXM-1N | Default | Inner Sphere Heavy Battle Lance | N | Y |
-Bushwacker | 91 | BSW-X1 / BSW-X4 | Default | Inner Sphere Heavy Battle Lance | N | Y |
-Cataphract  | 92 | CTF-3D | Default | Inner Sphere Heavy Battle Lance | N | Y |
-Nightstar | 93 | NSR-9J | Default | Inner Sphere Heavy Battle Lance | N | Y |
-Banshee | 44 | BNC-3S | Default | Inner Sphere Heavy Lance | N | Y |
-Centurion  | 45 | CN9-A | Default | Inner Sphere Heavy Lance | N | Y |
-Grasshopper  | 46 | GHR-5H / GHR-8K | Default | Inner Sphere Heavy Lance | N | Y |
-Hatchetman  | 47 | HCT-3F | Default | Inner Sphere Heavy Lance | N | Y |
-Blackjack | 58 | BJ-1 | Default | Inner Sphere Striker Lance | N | Y |
-Jenner  | 63 | JR7-D | Default | Inner Sphere Striker Lance | N | Y |
-Panthers  | 66 | PNT-9R | Default | Inner Sphere Striker Lance | N | Y |
-Wolfhound  | 70 | WLF-2 | Default | Inner Sphere Striker Lance | N | Y |
-Cyclops | 98 | CP-10-Z | Default | Inner Sphere Support Lance | N | Y |
-Dragon  | 99 | DRG-1N | Default | Inner Sphere Support Lance | N | Y |
-Spider | 100 | SDR-5V | Default | Inner Sphere Support Lance | N | Y |
-Thug | 79 | THG-11E | Default | Inner Sphere Support Lance | N | Y |
-Enforcers | 59 | ENF-4R / ENF-5D | Default | Inner Sphere Urban Lance | N | Y |
-Hunchback  | 62 | HBK-4G | Default | Inner Sphere Urban Lance | N | Y |
-Raven | 67 | RVN-3L | Default | Inner Sphere Urban Lance | N | Y |
-Victor  | 69 | VTR-9B | Default | Inner Sphere Urban Lance | N | Y |
-Archer | 25 | ARC-2R | Alternate | Legendary MechWarriors Lance | Catalyst Game Labs Web Store | Y |
-Dire Wolf (Daishi) | 26 | Widowmaker | Default | Legendary MechWarriors Lance | Catalyst Game Labs Web Store | Y |
-Marauder | 27 | MAD-3R | Alternate | Legendary MechWarriors Lance | Catalyst Game Labs Web Store | Y |
+Update 11: At the game in Essen, Catalyst Aces: Scouring Sands and the two Kurita Force Packs had Ranger Lance and Command Lance with them. Thanks to Tibbs, I also saved the variants and base numbers in Excel. I also found a better way to maintain the table on this page, so it's on standby. If it'll be a little less comfortable than the Excel file, you'll get the unit set.
 
-Timber Wolf (Mad Cat) | 28 | Pryde | Default | Legendary MechWarriors Lance | Catalyst Game Labs Web Store | Y |
-Urbanmech  | 29 | UM-R60 / UM-R93 | Default | UrbanMech Salvage Box/UrbanMech Company Box | N | Y |
-Annihilator  | 3-1 | ANH-2A / ANH-5W | Default | Wolf's Dragoons Assault Star | N | Y |
-Archer | 3-2 | ARC-2W/C2 | Default | Wolf's Dragoons Assault Star | N | Y |
-Blackjack | 3-3 | BJ-2/C | Default | Wolf's Dragoons Assault Star | N | Y |
-Rifleman | 3-4 | RFL-3N/C3 | Alternate | Wolf's Dragoons Assault Star | N | Y |
-Timber Wolf (Mad Cat) | 3-5 | Prime / T | Alternate | Wolf's Dragoons Assault Star | N | Y |
-Archer | a2 | ARC-5R / ARC-7R | Alternate | Alpha Strike Boxed Set | N | Y |
-Atlas | a1 | AS7-S / AS7-S4 | Alternate | Alpha Strike Boxed Set | N | Y |
-Blackjack
+Wolverine 2 WVR-6R Standard A game of armoured combat boxed set N Y Griffin 1 / 1A-1 / 1a-2 GRF-3N / C Standard Beginner Box N Y VND-1R Standard Beginning Box N and Fire Falcon 94 Prime / T Standard Clan Ad-Hoc Star N and Hellion 95 Prime / t Standard Cran Ad-Hoc Star N Y Y Howler (Baboon) 78 Standard Calan Ad-Yoc Y Y Y Clan N N N and Y Y N N Kodak 96 Standard Clán N and N N / N / D / N N 97 Standard Clank 5th Clan Clan Star T T T Clan T Clank 16 Standard Clane T Clane Clan
+
+Stormcrow, four, Prime, T, and T, three, three and four, four and four and five, five, four. Summoner, five. Prime, Y, Cougar, thirty, three.
+
+Warhammer IIC 52 Standard Clan Heavy Star N Y Gargoyle 6 Prime / T Standard Cran Heavy Strike Star N / T Hellbringer 7 Prime / t Standard Calan Heavy Stake Star N and Ice Ferret 8 Prime /T Standard Clank Heavy Street Star N & T Mad Dog (Vulture) 9 Prime T Eagle Clan Hard Star N N / Y Viper Y Y Y 10 Y Y T Clan High Strike Y Y 2 X Clan Strike N N N & H 16 N / N / L L L Inv / N N Inv/ N / R Inv Inv T T T Mad T T and T T V V V T T C Clan Inv Clan Clan D D D Clan H H H Clan N / Clan inv T Clawed Inv
+
+The first is the Horned Owl, 74th, Standard, Standard Clan Striker Star, N. Y. Incubus, 75th, Standard, Standard. The second is the Clan Stiker Star. The fourth is the Northern Cheetah, 39th, Prime/T, and the fourth is Battle Cobra, and Battle Battle T, and 40th is the Battle T.
+
+Highlander 61 HGN-732 Standard ComStar Command Level II N Y Y King Crab 64 KGC-000 Standard Comstar Command Level 2 N Y Mercury 65 MCY-99 Standard Com Star Command Level Two N Y Sentinel 68 STN-3L Standard Com star Command Level two N Y Phoenix Hawk 17 PXH-3K / PXh-4M Standard PXK-3K/PXH-4M Inner Sphere Battle Lance Lance Lance Fire and Fire and RPG 18 RFL-3N / C3N Standard Commercial Command N Yuder Yuder N N N Yader N N Vader N Yder N N 19 N N WAMER N N M M M 8R N N S S N N D N N R N N G R N R R N M R N G G R R R M R R L L L R R S S S R N S R R D N R L S R S R L R N D S S D N S D R N L L S S F R N C R N T S R D S R M M R L N N L S D S D D N D R R W R N F S S L S F S R W N D D S F F R R Y R N Y N D F R S D F S D L S N D M R S F D N F R L C N N F D S N R S N F F S F N D L L N D Y R R F R D F N N C N D C N F N F L S M F R W L S L N F G F R n D F D F F N S F G N N E R N E N F W N N T N F M F S N S N C F N C C N S M M F N E F N R W F N G F N M F F F D L N S
+
+Orion 38 on1k standard inner sphere direct fire lance n n and longbow 53 lgb-7q standard in inner sphere fire lances n and stalker 54 stk-3f standard inern spherefire lance N and trebuchet 55 TBT-5n standard inerer sphere Fire lance lance and zeus 56 zEU-6s standard iner sphere fir lance y blackjack axman 90 axm-1n standard sphere heavy heavy lance sphere inner n n nft nft y y yf yf nft h h hc yf hc hc nft 9 yf 9 yj hc wf yj yf wf hf yfl yf r r r yf x1 yf bx4 yf inner yf sphere yf jr yf lz yf g hc r yj r yff yf
+
+Wolfhound 70 WLF-2 Standard WLf-2 Standard Inner Sphere Striker Lance N Y Cyclops 98 CP-10Z Standard Inser Sphere Support Lance NY Dragon 99 DRG-1N Standard Inheritance Support Lance Y Y Spider 100 SDR-5V Standard Inferitance support Lance Y Thug 79 THG-11E Standard Ineritance Sphere Lance Y Labs Legendary Enforcer 59 ENF-4R ENFD-5 Web Web Web UM UM UM Urban Web UM Urban UM Urban Urban Web Web Um Um Umm UM UMM UMMUM UMMUR Web UMMum Web UMUM Web UMmUM Web UmmUM UMUM UM UMUMUM Web WebUM UMmUR Web UmMUMUM UM MUMUMUM Game UMMUN Game UMUM Game UmmUR Game UmMUR Game UM
+
+The standard version of the game is called the "Wolf's Dragon Assault Star" and the standard version is called "Wolves Dragon As assault Star". The standard variant is "Wulves Dragon Attack Star" (Wolf) and the new version is "Fox Dragon Assassin Star" ("Wolf Dragon Asasault Star") and the "Folves Dragons Assaults Star" "Wold Dragon AsassaultStar" ("Fox Star") is called as "WOLves Dragon Asssault Stars" ("Archer") and "C2" ("C2") is "Archer Dragon Asassault Star", "BJ-2" ("BJ-3") and as "C2" ("Arch Dragon Assalault Star"), "Bj-2" and "R" ("A" ("R") and" ("N" ("G") respectively.
+
+Warhammer 19  WHM-6R / WHM-8R  Hawk Standard  Alpha Strike Boxed Set  N  Y  Warhawk (Masakari)  C  Alternate  WSP-3W / WSP-5A  Alternate ♂ Alpha Strikes Boxed set   TR1 / TR5  Standard ♂ Alpha Strike boxed set N ♂ Banshee ♂ BNC-3S Battle Battle Battle ♂ Death 12S ♂ Alternate Eridani Light Horse Hunter Lance Lance Lance and Lance Lance Hunter ♂ 4 ♂ C C Ct ♂ 5 ♂ 7 ♂ ♂ 6 ♂ / Lance Lance ♂ 17 ♂️ Lance ♀ ♂ Lance  Lance ✍ 4 ♀️ Lance and Lance ♂ and Lance ⭐ ♂
+
+Atlas 4-1 AS7-D Alternative Hansen's Roughriders Battle Lance Alliance Game Distributors Y Y Enforcer 4-2 Hansen Rough Riders Battle Lance Alliance Game Distributors Y Y Crusader Web Y Y Y H H H / Kellunds Struds Lance Games Distribution Y Y Hatchetman 4-4 HCT-6D Jumping H H Ct-6D H HJ Jumping h h h H H Rough riders Battle lance Alliance game Distributor Y Pentrator 4-3 PTR-4D Distribution PTR-6T H HH H HG HG Distribution HG D Distribution and distribution H H G H H W W W H H L H H 5 H Hg H H h h G H h H h G h H G h h L H G G H G K H H 4 H H N H H F H H Y H G L H L L H h L L L h H L h G G G h G K K H GH H G X H H X H G C H H T H H S H H K H L X H L C H G S H G Q H H Q H G Y H L S H L N H G D H H M H H V H H D H G N H L G H L Y H X X H X L H X Y H N X H N G H X N H X G H Y X H Y L H N C Y H Y N H N T X L X N X N T Q H X C Y X N C K H X K H A L H A N X L A L X C K A L A N A L N X C T X N A N C T Z A N F Y M A N Z A L Q A N Y H A R P P
+
+You can see the whole world, and you can see that the world is changing. You can't see the world, but you can' t see the universe. You have to see the Universe.
+
+Urban Mech 4-22 UMR68 UMR60 UMR93 Alternative UMR90, Urban Mecha Lance N, Y, Urban Mechan 4-21 UMR60, Standard UMR70, UrbanMecha Lance, N, and Y, 23 UMR27 UMR27, UrbanMech Lance N and Y. Urbanmech 4-24 UMR 68 UMR69 UMR88, Standard Urban Mechs Lance N & Y, Centurion Set 4-25 CNYLW Standard Battle Essentials Multi Multi Multi Multiplayer Multi Multimlayer Multi Rifleman 4-26 RFL-3 Multi Multibase RFL-4-3R Alternative Umr 27 UMR 27 UMr27 UrbanMechan N, N and RFL-28, and Y Y, Y and Y and y, Y.
+
+Firefly 3-07 FFL-4C / FFL-5A   The Standard  Mercenaries Boxed Set  N Y Chameleon  3-08 CLN-7V / CLN-7Z  Standard ♂ Mercenary Boxed set  Y ?? Y Starslayer  309 STY-3C / STY-4C  Standard Mercenarios Boxedset  EAST  OTL-4D / OTL-8E  STANDAR  MERcenaries boxed set N Quick draw  QKD-4G / QK D-9G  FSX  Spectator  X-X-X N N-X ♂ N-XX N- N N-x-X / CES / H-3R-X X-R 
+
+Dervish 3-23 DV-6M / DV-7D / JM-6S / SCP-331 JM6-DGR / Jm-6S - Internal Sphere Security Lance N N Y Scorpion 3-30 N N- 1 / CDA-4A / C- 3-4 C- Standard N- 3-4 N- 3-2-4 C- 3-22 Hermes II 3-22 HER-2S / II HER-7A / HER-7a / Standard Sphere Pursuit Lance N- Y Hunter 3-31 JM6DGR/ JM 6-Sphere SCP-321 Internal Security Lance Sphere East N Y Sphere Scorpion Gun N- 30 SOP-3-30 N- 1-3 C- 1 N- 4 C- 4 N- 34 C- 1-3 N- 2-4 C- Standard N- Sphere Sphere Lance Y Y Y N- N- O- 3-4 Sphere SHR N- A N- H-3-3-4 C-3-4 N- 24 N- 29 Y Y- Y- HTH / H-2 N- 2 S S Sphere / H-3 S / H-28 / H- 2 H-2 S / Y- R / H H-2 G- R/ H-2 L- R- R R / L- L- T- R - L- S - L L- G- T - L - L Sphere R / Sphere - L C- R or L- O - L R - R - Sphere N- R and L- N - L N- T Sphere Inner Sphere
+
+Charger, 3-48 CGR-1A1 / C, and Standard, Inner Sphere Heavy Recon Lance, N, Y, Bane, N. 3-57 and 7 and Standard Clan Direct Fire Star, N and Y, Phoenix Hawk, IIC, N 3-55 and IIC 9, and Clan direct fire Star, Y and Rifleman, IIc, N 3 3 C, II C, 2 and Y.
+
+Helicopter x2 3-25 Standard Battlefield Support: Recon & Hunter N. Y. Y., Destroyer Heavy Tank x2 3, 39 N. Standard Battle Field Support: Assault & Cavalry N.Y. Y, Shrek PPC Carrier x2 , 3-40 N.y. Standard Support: Battlefield Assaul & Cavalier N. y. Pegasus Scout Hover Tank x2.
+
+LRM Carrier x2 (with turrets to make them SRM) 3-50 √ Standard √ Battlefield Support: Battle & Fire Lance √ N √ Y √ Inner Sphere Battle Armor √ 3-58 √ √ Sphere Inner Battle Armour √ 3-58 ✓ Y ̊ InnerSphere Battle armour 3-57 √ X X X √ 76- √ Held as a Tank √ x X X- √ RPG √ LENCE √ G- ✓ X- RPG 3-77 ✓ LENC √ BALF √ 5-87  LENce √ 4-57
+
+Tank x2 and 3-82 and standard battlefield support: heavy battle & sweep lance n. y. y y. drillson heavy hover tank x2 & swep lance y. 83 and standard. battlefield assistance: heavy battles & sweps lance. n. Y. 68 and other games.
+
+Axman (Adam Steiner) -- 3-84 -- AXM-2N -- Standard -- Sommerset Strikers -- N -- Y -- Mauler (Hawk Hawkins) -- 3-85 -- Standard-- Sommersets Striker -- N-- Y -- Bushwacker (Ryder) -- 3:86 -- Alternate -- Somersets Striker -- N-D-K -- Y-- Hatamoto-Chi -- Franklin Sakamoto -- 3:87 -- Standard Summersets -- N -K -- Wolfhound -- 3:88 -- Alternative -- Maulersets Stricker -- N‐D-Hawks -- N------ Blood Asp -- N--------- Prime Minister -- N-89 -- Blood Aspection Box -- N − Y-- Savan Master -- N= 75 -- L-- L---- L -- L -- -- L L-- -- L--- L L -- R -- L - L-- R -- R-- L- L-- T -- L--- L-- D -- L---- L-- N-- L--- R-- R-- N -- L
+
+Argus 4-19 AgS-4D/AGS-5D DATA STANDARD DATASTANDARD 2nd Star League Assault Lance N DATAS 4-18 Helios DATATANDARD 3D/HEL-7L DATAStandard DATAstandard 4-17 DATA135K Liver/Hover DATA Standard 2ndStar League As assault Lance DATAESTANDARD 4-42 DATALament 4-42. DATAPTAND 3rd Star League Strike Team Battle Battle Jackalope DATA 4-40 DATAISTAND 3nd Star league Strike team Truck DATAN DATANT 3rd N ATASTAND 4-41 DATA TAND 3D N √ N ̊ N ̋ N ̨ N ̆ N ̇ N  ̋ ̋ 4 ̋ 2 ̋ 3 ̋ H ̋ M ̋ G ̋ D ̋ R ̋ B ̋ C ̋ A ̋ L ̋ E ̋ S ̋ T ̋ P ̋ K ̋ W ̋ J ̋ V ̋ X ̋ Y ̋
+
+You know, I'm in the middle of a big city, and I've got a big, big, small town, and a big big, huge city, big city and a lot of people.
+
+The first time I saw the video was in the video, and I was able to see the video. The first video was from the video and I'm not sure if it's true.
+
+Grand Dragon 4-72 DRG-10K / DRG-5K Standard House Kurita Command Lance Unknown Y Y Y Grenadier (x4) Battle Armor Standard Battlefield Support Grenadier & Kanazuchi Battle Ar mor Platoons Unknown Q1 2025 Kanazuci Armor Standardized Battlefield support Grenadiers & Kanazochi Battle ar mor Platoon Spider Unknown q1 2025 2025 Cephalus Prime and War of Reaving UnknownQ1 2025 Ceffalus Prime & War of Raving Unknownq1 2025 Seplancia Glass Unknown ENF-5R Standard Wars of Reving Q1 and Bogotá Osteon Prime and Prime and Protome Wars of Raising Q1 & # # # 2 Unknown Protome & # 2 Protome and Protom & # 3 Protome, Protome , Protome / # 2 , Protom and Protoma & # 4 Unknown & # 5 Unknown Proof War Unknown
+
+The first is the first, the second, the third, the fourth, the fifth, the sixth, and the fourth. The first, and so on, the first and so forth. The second, and third, and fourth, and fifth are the four. The third, four.
+
+Gyrfalcon, Standard, Clan Jade Falcon, Unknown, Q2 2025 Eyrie, Standard and Standard, Standard Clan Yade Falcon unknown, Qu2 2025 Jupiter, Standard. Standard and standard Clan jade Falcon Unknown Q2 2025. Shirike, Standard & Standard, Common Jade Falcon Unknown q2 2025 Cougar, Undecided Clan, Common jade falcon unknown q2, 2025 Shadow cat, Uncredited Battle, Battle, Standard 21 Centauri Lancers, Barnes & Nobles, YZ Shockwave Support, Yz N N N 5 S S S, YF N 5 N N, Yf N N.
+
+The standard is the standard is a standard is an unknown is a unknown Q3 2025 L8 2025 Thunder Fox Raw 2025 L 8 2025 The standard house is an Unknown is an unaccounted for Q3 2025. The standard was a standard house 2 is an unexpected is a Q320 X X X ZEU-X X X4 X X7 House is an unspecified is a q3205 X X Blitz war is an undiscovered standard is unknown, it is a new standard is not known, it's a unidentified standard is Q4205 L8 X X 2025 X X 2025 X X Q325 X L8 Max X X 2025, it' s a standard House is a 2 unknown Is a uncertain is a qub205 Z ZX X 20 X X x X X Lanes X Xlanes Xlan X XX X ZE X Xl X X 2 Xlan Hlanes Hlan Hlans Xlanz Xlan Z Z Z Xlan S Xlan House is uncer X X L Xlan Clan Xlanx X X Clanx Hlanx x Xlan x X Lanx XlanX Xlanc X X and X X
+
+Ostrog, SR-3M, Luciana Araya Morales, Standard, Illician Lancers, Barnes & Nobles, Q4 2025, Sunshine, OTL-9R, Standard Illican Lancers and Barnes & Nobles, Q4, 2025, Eastwar, Standard ILlician lancers, Barney & Noble, Q4. 2025, Donar, X2 and X2
+
+This is the first time that the world has ever seen a man who has been killed by a monster. This is what I'm talking about. This was the first game in the series.
+
+The Clan Ghost Bear Unknown Q2 2026 Karhu Prime Standard Rasalhague Dominion UnknownQ2 2025 Mastodon Prime Standard Rosalhage Dominion unknownQ 2 2026 Contio Standard Rosalie Dominion UNknownQ 2026 Bear Cubs Standard Rosalage Dominions Unknownq 2 20 26 Mongoose Mon 8 6 Alternate Rosalhege Dominios Unknown q 2 206 Rogue Bear Unlimited Yuder Yuder Rogue Bears Battlefield Armor Support Roge Bear & # 2 / 2 / 3 / 2 & # 3 / 4 / 2 and 2 / 4 & # 4 / 4 and 4 / 5 / 4
+
+Howler (Baboon) -- 4-57 -- Standard / 6 -- Standard Aces: Scouring Sands -- No. Y. Bane (Cracken) -- No! Y. 4-55 -- 3 -- Standard Ace: Scouting Sands, No. y. Rifleman -- No.460 -- C2 / C3 -- Standard ace: Scooring Sands No.
+
+You can either follow one of the links on the page to Amazon.de, Amazon (COM, CA, FR, IT, UK...) or Drivethru or you can also use PayPal Me and leave a thank you. You can also support the HPG station via Patreon. Little Baby Mech / Little Baby mech is available as a free catch story. The perfect book for all small Battletech fans. Share Patreons share Patreone share Technical Readout: Dark Age Battletex Swifting You might also like Black Remnant Command Lance on PAX December 6, 2024 DarkISI Third Star League Strike Team  Preview November 27, 2024 DarkMech LAM March 9, 2024 DarkMISI 12 Comments on  What is in the Dark Mech?  DarkMechs Box  Paxbox  Update  Power  Pump  October 17, 2022  No Comments  I have no answers to the post because the answer to the question is 0  Oct 17, 2022
+
+Thanks for the lot of work! as a newcomer again you are easily slaughtered at the mass of many new products 🙈😅 Reply DarkISI Contributor October 18, 2022 at 8:29 pm Permalink This sometimes applies to us veterans too. It was so quiet that we had to get used to Battletech getting such a lot of publications in all areas. 😉 Reply Andreas February 12, 2023 at 11:56 pm Permalink See here: https://bg.battletech.com/forums/general-discussion/Blackjack-mechs-in-plastic/ Directed Wolf (2) bus, WC Timber (2)  ?? Prime, TChamber (2) Prime, BSP, TUSHC (2) ♂️ GHR, CHR, Prime, DHR, THR, DDR, TDR, LC, CCR, CTR, Ctrl, CTM, C3 - 2  - 2 2 ♂ - 2 - 2
+
+Permalink Thank you so much for your efforts! Many greetings from the Wolf! Replies Nanander 4 November 2024 at 10:44 pm Permalinks Thank you for this fantastic tool. Mega helpful! Replied Erik 25 December 2024 at 18:18 pm Permelink supplements for 1st Somerset Strikers: Source: Video of The Armed Painter on YouTube Axman AXM-2N Standard 1st Someret Striker CAT35779 Adam Steiner Mauler-1R Standard 1th Somersets Striker CAT35779 Zachary Miles Hawk Hawkins Bushwacker BSW-X1 Alternate 1st Sumerset Stricker Valten Ryder-ChiTM-27T 1st somerset Ryder HTM-27 T first somersetset Strippers Thank you Daniel Catman 255 Franklin S.L. Wolfhook Rathered in the Dark Clock  What are the answers to your post on the Internet today?
+
+Because they are different on SarnaNet, you can call the Individual Force Packs and they have a completely different variation. Answers DarkISI contributor 27 November 2026 at 7:42 pm Permalink That's something I can't say out of my head. Many of these values have been there for a long time. In themselves they should all be based on the adjacent Alpha Strike cards Answers Write a comment Cancel a comment Reply Your email address will not be published. Required fields are marked with * Comment * Name * Email address * Website, email address and website in this browser for my next comment.
+
+Theme: ColorMag by ThemeGrill. Presented by WordPress. X Links to Amazon, Thalia and Drivethru are so-called affiliate links. If you make a purchase through such a link, I'll be involved with a commission. There's no extra cost for you. It's up to you, of course, where, when and how you buy a product. This website uses cookies to offer its full functionality. By clicking Accept All you agree to all cookies. However, you can opt out of all cookies by "Act All" or pre-set individual cookies by using "Cookie Settings". All cookie settings opt out from Accept All Manage Privacy Consent Overview
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website . We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookie may affect your browsing experience.
+
+cookielawinfo-checkbox-necessary. ∙ 11 months ∙ This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Necessary". ∙ cookielaw Info-check box-others ∙ 10 months  This cookie was set by the GDPR Cookie consent plugin.
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc. Advertising Advertisement Advertisements cookies are employed to provide visitors with relevant ads and marketing campaigns. These Cookies track visitors across websites and collect information to provide customized ads. Others Others Other uncategorized cookies are those that are being analyzed and have not been classified into a category yet.

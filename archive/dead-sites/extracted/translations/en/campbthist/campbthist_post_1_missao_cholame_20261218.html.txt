@@ -3,128 +3,44 @@ Source file: pages/campbthist/campbthist_post_1_missao_cholame_20261218.html
 Title: Campanha Battletech Histórias: 1-missao-cholame
 Source URL: https://www.campbthist.club/post/1-missao-cholame
 Source language: Portuguese (pt)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 20360 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (20360 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://www.campbthist.club/post/1-missao-cholame
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/campbthist/campbthist_post_1_missao_cholame_20261218.html
-TITLE: Battletech Campaign Stories: 1-missao-cholame
-top of page
-Login
-Home
-What is it?
-Rules
-Prelude
-Inner Sphere Missions
-Exodus Missions
-Posts
-Podcast
-Groups
-Chronology
-Members
-My Hangar
-Files
-Quiz
-Map Creation
-More
-Use tab to navigate through the menu items.
-All Posts
-First War of the Succession
-Second War of Succession
-Exodus
-Search
-1st Cholame Mission
-CBH
-Jul 23 2023
-12 min read
-Updated: Feb 4 2024
-Battletech Campaign Stories
-Shooting everywhere - 1st Phase
-Defender [Players]
-Federated Suns
-Attacker [AI MegaMek]
-Draconis Combine
-2790, March 9th, 11am – Cholame
-The Mercenary Company hired by the Federated Suns was an elite unit made up of veterans from various wars and conflicts. They specialized in sabotage, reconnaissance and assault operations, using a mix of battlemechs of all types. They also had a good relationship with Sóis Federados, who had employed them a few times in the past.
-The Mercenary Company was growing in concept and reputation within the Inner Sphere, they knew how to get the best out of their men and machines.
-This was why Jones chose the Mercenary Company to accompany him in his naval campaign against the Draconis Combine. He knew he could trust the mercenaries to carry out any mission he gave them, no matter how difficult or dangerous it was, as long as he paid them well.
-The Mercenary Company joined Admiral Jones's first battle group. They boarded the Union-class DropShip carrying their sixteen battlemechs and their crews. The DropShip was attached to the FSS Golden Lion, the Defender-class battlecruiser that served as Jones' flagship.
-It was there that the mercenaries met Jones for the first time since accepting the contract. They greeted each other warmly on the Golden Lion Bridge, exchanging a few jokes before getting down to business.
-So, mercenaries,” Jones said, with a smile. - Are you ready to punch the Kuritas?
-You know so, Admiral Jones - replied the mercenary commander, returning the smile. - We are looking forward to getting into action.
-Good,” said Jones. - Because we're going to need you. These Combined bastards are moving too fast for my liking. They have already taken over half the sector and are approaching New Avalon.
-I know – said the mercenary commander. - That's why we're here. To give them a lesson they will never forget.
-Exactly,” said Jones. - We will attack their supply and communication lines, destroy their transport and warships and cause as much chaos as possible. We will make them regret the day they invaded the Federated Suns.
-I like the sound of that – said the mercenary commander. - What's our first target?
-Cholame - said Jones. - A smaller, unimportant system deep in Davion space. We will use it as a resting and meeting point before heading to the more important systems.
-Cholame? - repeated the mercenary commander, frowning. - I've never heard of this place.
-Neither do I,” Jones said. - But DMI assured that it is empty. No Kurita presence there.
-Good - said the mercenary commander. - Then it should be easy.
-Yes - agreed Jones. - But don't let your guard down. You never know when the Kuritas might surprise us.
-Don't worry, Admiral, - said the mercenary commander. - We are always ready for anything.
+SOURCE: https://www.campbthist.club/post/1-mission-cholame LIVE FETCH: 20261218090000 UTC FILE: pages/campbtist/campc_post_1_mission_cholate_20261218.html TITLE: Battletech Campaign Stories: 1-mission-Cholatech top of page Login What is it? Rules Prelude Missions Inner Sphere Exodus Missions Posts Podcast Groups Chronology Members Hangar Unit Some Special Archives Map Creation Quiz More Use to navigate through the Solo items. All posts in the First Succession War Seeking 1st Mission Exodus Aholame 09H 23 July They had 12 min of action: 4 July 2024 Defence of the Campaigns of the Confederate Army Combined with the Combined Combined Forces of the Combatants, a number of combatants, including a numbered Combat Team, a Combat team of veterans of the First Battle of the Federal Army, and a numbering of former Confederates, who were also employed by the Combated Forces, Combat Forces and Combat forces of the Battle of Mercenaries of the United States Army, a combined force of 279 battles, including the Combatted Forces.
 
-I know they are,” Jones said. - And that's why I trust you. Now, let's go over the details of the operation.
-Jones then explained to the mercenaries the plan for the naval campaign, including the objectives, routes, and timelines. He also reported on expected enemy forces, terrain conditions, and rules of engagement. The mercenaries listened carefully and asked some questions and suggestions. They spent about an hour discussing the plan until they reached an agreement.
-Well, mercenaries, - said Jones, concluding the meeting. - I think we're ready to go.
-Yes, Admiral Jones - said the mercenary commander. - We are.
-So, good luck and good hunting,” Jones said, extending his hand to the mercenary commander.
-Thank you, Admiral, - said the mercenary commander, shaking Jones' hand. - And the same for you.
-They then said goodbye and returned to their respective ships. The Mercenary Company prepared for the interstellar jump, checking their battlemechs and equipment. They did not know what awaited them at Cholame, but they were confident in their abilities and in their commander.
-They had no idea they were walking into a trap.
----------------------------------------------------
-The story continues with the following dialogue between the Mercenary Commander and Jones:
-Mercenary commander, this is Admiral Jones. Do you copy me? - said Jones' voice over the radio from the Mercenary Commander's cockpit.
-Admiral Jones, this is the Mercenary Commander. I copy you. What is happening? - he replied, looking out the window of his battlemech.
-We have a problem. A big problem - said Jones, with a serious tone. - We just jumped to Cholame and found an entire Kurita fleet waiting for us.
-What? - exclaimed the mercenary commander in disbelief. - How is this possible?
-I don't know, Commander. But they are here. And they are attacking - said Jones. - They have at least a hundred warships and transports, as well as hundreds of fighters and DropShips. They took us by surprise.
-Damn it - cursed the mercenary commander. - This is an ambush.
-Yes, it is,” Jones agreed. - And we are outnumbered and in an unfavorable position. We need to get out of here as quickly as possible.
-And how are we going to do this? - asked the mercenary commander.
-I have already ordered all of our transports to jump to the system's nadir jump point instead of the zenith. I hope they manage to escape enemy fire - said Jones. - As for our warships and fighters, we will try to hold off the Kurites as long as we can and provide cover for our transports.
-What about our DropShips? - asked the mercenary commander.
-I released all of our DropShips at the start of the battle. They're coming down to the planet right now,” Jones said.
-For the planet? Why? - asked the mercenary commander.
-Because it's the only chance they have to survive - said Jones. - If they stay in space, they will be slaughtered by the Kuritas without mercy. But if they reach the planet's surface, they can hide and wait for reinforcements or rescue.
-I understand, - said the mercenary commander. - But that means we're going to have to fight the Kurites on the surface too.
-Yes, it does,” said Jones. - And that's why I need you.
-What do you want us to do? - asked the mercenary commander.
-I want you to take action with your battlemechs on the surface of the planet and help contain the Kurite forces - said Jones. - The objective is to prevent them from advancing on our DropShips and causing more casualties to our men.
-You can count on us, Admiral - said the mercenary commander. - We will give the Kuritas a warm welcome.
+The Mercenary Company was growing in concept and reputation within the Inner Sphere, they knew how to make the most of their men and machines. That's why Jones chose the Mercenaries Company to accompany him in his naval campaign against the Combined Draconis. He knew that he could trust the mercenaries to fulfill any mission he gave them, no matter how difficult or dangerous, as long as he paid them well. The Mercery Company joined Admiral Jones' first battle group. They boarded the Union-class Drop Ship which carried his sixteen battlemans and his crews. The ship was attached to the FSS Golden Lion Cross, the Battle Ship of the Golden Lion class who was a ship captain of Jones's ship.
 
-I know they will,” Jones said. - And I thank you for that. You are the best.
-Thank you, Admiral - said the mercenary commander. - We'll talk soon.
-Yes, let's go,” said Jones. - Good luck. And may God be with you.
-The Mercenary Commander then ended communication with Jones and turned to his mercenaries.
-Attention, Mercenary Company - he said over the internal radio channel. - We have a critical situation here. We are in the middle of a space battle between the Federated Suns and the Combined Draconis. And we will participate in it.
-What? Like this? - asked one of the pilots, confused.
-There is no time for explanations now - said the mercenary commander. - Just know that the Kuritas set us up and are trying to destroy us. We need to get down to the planet and fight them down there.
-But what planet is this? - asked another pilot.
-Cholame - replied the mercenary commander. - An unimportant world in the depths of Davion space. But now it's our battlefield.
-And what are we going to do there? - asked another pilot.
-We're going to do what we always do - said the mercenary commander. - We will fight with intelligence, courage and determination. We will fight like an iron fist.
-That's right, commander - said another pilot, excitedly. - We're going to show the Kuritas who's boss.
-Exactly - said the mercenary commander. - Now, prepare for landing. It's going to be turbulent.
-The mercenary commander then looked out of his cockpit window again and saw the planet Cholame quickly approaching. He also saw the explosions and fire trails in space, indicating the intensity of the battle between the ships of the Federated Suns and the Combined Draconis. He had to focus on his own mission.
-He then activated his battlemech's systems, checking the weapons and systems. He also checked the status of the Mercenary Company's other battlemechs, which were in their DropShip compartments. Everyone was ready for combat.
-He then communicated with the DropShip pilot, a man named Sulivan.
-Sulivan, this is the mercenary commander, - he said over the radio. - How is the situation?
-Not very good, commander - Sulivan replied, in a tense voice. - The Kuritas are attacking us with everything they have. They have fighters, bombers and DropShips chasing us. They also have some warships targeting us with their cannons.
-Damn it - cursed the mercenary commander. - Do you think you can take us to the planet?
-I'll try, commander - said Sulivan. - But it will be difficult. The planet has a dense atmosphere and low gravity. It's going to be hell to get in and out of.
-I trust you, Sulivan, - said the mercenary commander.
-Thank you, commander - said Sulivan. - I'll do my best.
-Sulivan then maneuvered the DropShip skillfully, avoiding enemy fire and approaching the planet Cholame. He chose a landing site near a mountain range, where he hoped to find some natural cover against Kurite attacks.
-He then warned the Mercenary Company mercenaries to prepare for the crash landing.
-Attention, Mercenary Company,” he said over the radio. - We'll enter the atmosphere soon. Fasten your seatbelts and hold on tight. It's going to be a difficult descent.
-Understood, Sulivan - said the mercenary commander. - We're ready.
-Okay, guys - said Sulivan. - Here we go.
-He then fired the DropShip's thrusters and began re-entry into Cholame's atmosphere. The DropShip began to shake and shake violently as air friction created a plasma shield around it. Temperatures and pressures rose rapidly, causing alarms to sound and lights to flicker.
+You know that, Admiral Jones, the mercenary commander replied, with a smile back. - We are eager to get into action. - Well, Jones said. - Because we will need you. - These combined bastards are advancing too fast for my liking. They have already taken half the sector and are approaching New Avalon. - I know. - said the mercer commander. - That's why we are here. - To give them a lesson they'll never forget. - Exactly - said Jones. - we're going to attack their supply lines and communication, destroy their ships and war and cause as much chaos as possible. -
 
-Sulivan tried to maintain control of the DropShip, adjusting angles and speeds. He also tried to avoid the projectiles and missiles that the Kurites continued to throw at him. He knew it was a matter of time before one of them hit him.
-He then looked at the instrument panel and saw that he was almost reaching the ground. He prepared to fire the retrorockets, hoping to reduce the DropShip's speed and impact.
-Then he heard a loud bang and felt an explosion on his left side. He looked out the window and saw that a Kurita missile had hit his engine, causing a fire and a loss of power.
-Damn it - he cursed. - We lost an engine.
-He then tried to compensate for the loss of balance, but it was too late to
+Well, then, it must be easy, said the mercenary commander. Yes, then. Jones agreed. But do not lower the guard. You never know when the Kurites may surprise us. Don't worry, Admiral, said a mercenaries commander, we are always ready for anything. I know you are, said Jones. And that is why I trust you. Now, let us pass on the details of the operation. Jones then explained to the mercans the plan of the naval campaign, including the objectives, routes and timetables. He also informed about the expected enemy forces, the conditions of the terrain and the rules of engagement. The mercenars listened carefully and made some questions and suggestions. They spent about an hour discussing the plan, until an agreement was reached. Then the merceres said, "I think we are going to the Mercenary Commander, sir, and I think we're going to meet with the mercian".
+
+They then said goodbye and went back to their respective ships. The Mercenary Company prepared for the interstellar jump, checking their battlemechs and equipment. They didn't know what was waiting for them at Cholame, but they were confident in their abilities and their commander. They had no idea that they were going to a trap. -------------------------------- The story continues with the following dialogue between the Mercenarian Commander and Jones: Mercenaries Commander, here is Admiral Jones. Can you copy me? -- he said what Jones's voice on the radio from the cockpit of the Mercer Commander.
+
+I don't know, Commander. But they are here. And they are attacking here. - Jones said. - They have at least a hundred warships and transport ships, plus hundreds of fighters and dropships. They caught us by surprise. - Drugs - the mercenary commander cursed. - That's an ambush. - Yes, it is - agreed Jones. - And we are in numerical disadvantage and in an unfavorable position. We need to get out of here as soon as possible. - How are we going to do that? - asked the mercery commander. - I have already ordered that all our transports jump what to the nadir jump point of the system, instead of the zene. - Hope they can escape the enemy - said Jones.
+
+Because it's the only chance they have of surviving, said Jones. - If they stay in space, they'll be shot down by the merciless Kurites. But if they reach the surface of the planet, they can hide and wait for reinforcements or rescue. - I understand, said the mercenary commander. - But it means we're going to have to fight the Kurites on the surface too. - Yes, it means that. - That's why I need you. - What do you want us to do? - asked the mercery commander, - I want you to go into action with your battlemechs on the planet's surface and help contain the Kurite forces. - said Jones, - God is stopping them from advancing over our ships and causing more casualties to our men. - You can count on us, we'll have them, - said the commander-in-chief, - We'll give you a better chance. - Thank you, Captain. - We will be with the Kurits. - Yeah, we will give you good luck. - And I said to the Mercenary Commander- in-chamber. - - Yes. - Thanks, we know. - Let's talk to the mercian. - Well, we are going to the better. - yes.
+
+The Mercenary Commander then stopped communicating with Jones and turned to his mercenaries. Attention, Mercenaries Company - he said on the internal radio channel - We have a critical situation here. We are in the middle of a space battle between the Federated Suns and the Combined Draconis. And we will participate in it. What? How? - asked one of the pilots, confused. There is no time for explanations now - said the mercenary commander. - Just know that the Kurites have set a trap for us and are trying to destroy us. We need to go down to the planet and fight them down there. But what planet is that? - another pilot. - Chola - replied the mercerer.
+
+He also saw the explosions and the traces of fire in space, indicating the intensity of the battle between the ships of the Confederated Sols and the Combined Draconis. He had to focus on his own mission. He then activated the systems of his battlemech, checking the weapons and systems. He also checked the status of the other battlemechs of the Mercenary Company, who were in his DropShip compartments. They were all ready for combat. He was then communicating to the pilot of the DropShips, a man called Sulih. Here, Sulich said, he is the commander of the mercenary - he said, the commanding officer - he is a war commander - - they are also carrying a good gun with the air. - How can they attack the planet with a good voice? - They are also targeting the Kurvan, and some of the shipping companies have a good sound. - They have a gun with a gun, and they are attacking the planet.
+
+I will try, Commander, said Sulivan. But it will be difficult. The planet has a dense atmosphere and a low gravity. It will be a hell to go in and out of it. I trust you, Suliban. The mercenary commander said. Thank you, Commanders. I will do my best. Sulifan then maneuvered the DropShip skillfully, avoiding enemy fire and approaching the planet Cholame. He chose a landing site near a mountain range, where he expected to find some natural cover against Kurite attacks. He then warned the Mercenary Company's mercenaries to prepare for forced landing. Attention, Mercenaries Company - he said by radio. - We will enter the atmosphere soon. We will be ready and secure. We are going down a hard belt. Commander Suliva said. - Here we are, Sullivan. - Let's go down a mercenarian.
+
+He then activated the DropShip's propulsion and began reentry into the Cholame atmosphere. The DropShop began to tremble and shake violently as friction with the air created a plasma shield around it. Temperatures and pressures increased rapidly, causing the alarms to sound and the lights to flash. Sulivan tried to maintain control of the Drop Ship, adjusting angles and speeds. He also tried to avoid the projectiles and missiles that the Kurites were continuing to launch against him. He knew it was only a matter of time until any of them hit him.
+
+Attention, Mercenary Company, he said on the radio, in a trembling voice. - We have been hit. We will fall. What? - the mercenary commander cried out, afraid. - Sulivan, are you well? - No, Colonel, said Suliban, with difficulty. - I can't stabilize the DropShip. We're going to strike. We are going to hit. Merda - the Mercenaries commander sneered. - Sullivan, try to make an emergency landing. We shall get out of our battlemechs and help you. It won't take time, Commander, - said Sullivan, resigned.
+
+The DropShip then hit the ground with tremendous force, creating a ball of fire and a cloud of dust. The explosion was so strong that it shook the Battlemechs of the Mercenary Company, who had managed to get out of the DropShop before the crash. The mercenary commander turned his BattleMech, looking at the Smoking wreckage of the DropboxShip and felt a strong concern that the battle would not be easy. Then he heard the sound of gunfire and explosions in the distance.
+
+Admiral Jones, in a defensive action, released the DropShips to try to escape enemy fire, descending to the planet Cholame. The Mercenary Company's DropShip was pursued by Kurita fighters and bombers, who tried to prevent its landing. The Federated Soldiers' DropShop in which the Mercenaries Company was located was hit by a missile and fell out of control. Battlemech pilots manage to escape from the Drop Ship before the final impact, but lose the pilot, who sacrificed himself to take them there. Players must destroy only the maximum of the Combined Dragon forces, only the Combine Soldier's BattleMechs are attacked while they react on the planet below.
+
+The GM or administrator of MegaMek must create a 2nd player, with team 2 - Attacker, controlled by the AI (Princess), to represent the Combined Draconis. Map Download Map for MegaMemek Attackers [Gamers] Federated Soles Each player of the Battletech Stories Campaign can use any of their BattleMechs acquired on previous missions. For free-to-play games (outside the Battlettech Stories campaign), each player must choose only one BattleMech from the table below, as there can be no repeated Mehs between players: Unit The MechWarrior of each player will start with their skills based on the advancement gained during the previous Battletec History Campaigns. In case the player with the new BattleMechanism in the BattleMechanics Campaigner, he must start the game according to the rules of BattleMecha, and the player must use the total amount of Battle MechMechanisms, which is 100% independent of the Battlemechanism of the GameCrafted on the table, and BattleMechases of the Crimson, which will be used by the player who is the BattleMessenger and the Battle Mechanism.
+
+Master Unit List The Combined Draconis MechWarriors have Artillery Abilities 3 and Pilot Abilities 4 without Special Abilities, which can be modified by GM, and should be controlled by the AI of the MegaMek program. Disembark Defender [Players] : Time 1, will land at the west edge of the map (left side); Attacker [2 Player] :Time 2, will land on the east edge (right side). Battle Player Objectives: Battle Defender: Walking Barrier! (25+) Destroy/Destroy enemy units (25 points of conquest per unit); Attack [2 Arrest! (50+) Drive/Destruct enemy units (50 points of achievement per unit) Extract Attack and Defender 2: The Defender of the Environment, not to be used in the normal area (right) Battle Player: All units of the Map: Destroyed (meaning: Destruction of the environment: Democratically Unability to attack: Damaged: Diminished: Dimension: Detoxication: D.C.
+
+Any Mech who suffers disabling damage counts as destroyed for mission purposes but remains in play. However, he must move in the direction where he entered the map until he can escape (in the case of the defender he must return to base). No disabled Mech can shoot. The Mech suffers impaired damage when he is in one or more of the following situations: One or both legs are destroyed; all his weapons are destroyed. His gyroscope is destroyed; he has suffered critical injuries to the engine. Mechwarriorhl Higander! (optional) Each player must declare whether his MechWarrior is a rule or not. If they are not using this rule, they cannot return to this rule until the final chapter of the battle.
+
+After the battle, experience points and C-Bills must be accounted for and distributed among players and their MechWarriors, according to the rules of the Battletech Stories Campaign. Players can now upgrade their MecWarrior but cannot repair their Mechs, which will be used in the 2nd Battleground Mission as they are. Battle of the Company S.E.R.A.S.Arias Created by: Rosemberg A. F. Fernando C. M. Stones, a group of critics and developers send e-mail to Campaigns: Campaigab.com but cannot fix their Mecs, which are to be used on the 2d Battlegrounds Mission as are they. Battle by the Company of the S.e.R..Arias created by: F. F F. Fernandez M.
+
+MechWarrior, BattleMech, Mech and Aerotech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the Catalyst Games Labs logo are trademark of InMediaRes Productions, LLC. bottom of page

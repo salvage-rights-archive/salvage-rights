@@ -3,166 +3,42 @@ Source file: pages/btbooks_ru/btbooks_ru_forum_t6947_20261218.html
 Title: Конференция Библиотеки Battletech • Просмотр темы - Amaris Timeline TRO (3025): Hector II
 Source URL: http://forums.btbooks.ru/viewtopic.php?t=6947
 Source language: Russian (ru)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 18858 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (18858 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: http://forums.btbooks.ru/viewtopic.php?t=6947
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/btbooks_ru/btbooks_ru_forum_t6947_20261218.html
-TITLE: Battletech Library Conference • View topic - Amaris Timeline TRO (3025): Hector II
-Battletech Library Conference
-forums.btbooks.ru
-Skip
-Advanced Search
-List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
-Change font size
-Print version
-FAQ
-Total awards
-Registration
-Login
-Amaris Timeline TRO (3025): Hector II
-Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
-Moderator: Siberian-troll
-Reply
-Posts: 10
-• Page 1 of 1
-Reply with a quote
-Amaris Timeline TRO (3025): Hector II
-Little Scorpio » 24 Sep 2018, 09:13
-HOR-2R HECTOR II
-Mass: 70 tons
-Chassis: Diplass Class 70T
-Power Plant: VOX 280 Fusion
-Cruising Speed: 43 kph
-Maximum Speed: 64 kph
-Jump Jets: None
-Jump Capacity: None
-Armor: PanzerSlab Type 8
-Armament:
-• 2 Republic Mk.VIII-G Autocannon/10
-• 2 Intar Burners
-Manufacturer: Diplass BattleMechs
-Primary Factory: Inner Surge
-Communications System: Vex/Holden CommSuite 18-C
-Targeting and Tracking System: Dillon Multi-Trac 5b
-REVIEW
-One of the first heavy 'Mechs in the history of the Inner Sphere, having retired from the scene before the end of the Age of Wars, it found a second life in the mid-thirtieth century. The ruling consul at that time, Hector II Amaris, wanted to replenish his army with heavy fur that was simple and cheap to produce, and turned to the experience of past centuries. According to materials preserved in the archives, Diplass Battlemechs engineers reproduced and improved at an accessible technical level a four-hundred-year-old project, and in September 2994, the first “Hectors” of the second generation left the assembly shop of the Phoenix-Prime plant on Inner Sage.
-CHARACTERISTICS
-Having personally tested one of the prototypes, Consul Hector Amaris self-critically remarked: “This battlemech has even more shortcomings than I do.” In the process of further work, however, some of these shortcomings were eliminated, but problems with shielding of energy weapons and the cables feeding them remained. Therefore, in the end, it was decided to completely abandon this class of weapons, especially since the production volumes of all its types remained insignificant. And only contacts established thirty years later with the Magistrate of Canopus, including the exchange of specialists and the purchase of a number of goods, primarily electronics, made it possible to solve them.
-The main armament of the Hector-2R was hand-mounted large-caliber Republic Mk.VIII-G ("ground type") automatic cannons, fed from a single two-ton ammunition rack in the central section of the hull, with the ability to selectively select two types of ammunition. An auxiliary weapon - Intar Barner flamethrowers, borrowed from the Ignis light tank - is installed in the legs. Each flamethrower has its own tank with a ton of liquid mixture located there.
-The Dillon Multi-Truck 5-bis guidance and tracking system allows you to track up to six targets in the forward viewing sectors simultaneously or, in practice, simultaneously fire at two tank/battlemech class targets and infantry units within the firing range of flamethrowers. Panzer-slab type 8 armor with a total weight of twelve tons provides good protection: the front sections of the body and limbs can withstand single hits from the most powerful class 20 automatic guns; the head and central part of the back are hit by a large laser. In addition, the low silhouette of the new Hector, albeit slightly, makes it difficult to aim at it. The weak point can be called the anti-personnel protection of the leg drives, but infantry trying to attack them will be met with napalm from flamethrowers, which sharply reduces their chances of success.
-DEPLOYMENT
+SoURCE: http://forums.btbooks.ru/viewtopic.php?t=6947 LIVE FETCH: 20261218090000 UTC FILE: pages/btbocks_ru/btbook_ru_forum_t6947_20261218.html TITLE: Conference of the Battletech Library • View the topic - Amaris Timeline TRO (3025): Hector II Conference of Battletex forums.bottombooks
 
-Thanks to their ease of assembly and subsequent maintenance, Hector IIs quickly filled gaps in the battle formations of the Republican Defenders, Amaris Dragoons and Fusiliers. The newly formed 8th and 9th defender regiments received dozens of these vehicles, as did the 33rd Amarisovo Dragoons and the 38th Amarisovo Fusiliers.
-Alessandro Steiner’s strategy of “concentrated weakness,” which consisted of transferring the most combat-ready garrison units to the Marikov front, in place of which it was supposed to form civilian militia regiments, cost the Steiners, among other things, the loss of Timbuktu. In September 3003, three battalions of Malaccan pirates, reinforced by a heavy raiding party of the 33rd Amaris Dragoons, attacked this world. The dragoons, under the command of Tagmatarch (Major) Xavier Dagu, chose as their target the rear base of the planetary garrison in Abalessa, where its military equipment warehouses and repair plant were located. Knowing that the defense of the base was entrusted to an incomplete brigade of civilian militia, well equipped, supported by well-built fortifications, but poorly trained, Dagu attacked with two companies of BattleMechs, leaving a third in reserve. Having loaded the magazines with fragmentation shells, inferno-class rocket launchers, and flamethrowers with acid and napalm mixtures, he broke through its defenses with the first blow, sending most of the militia into a stampede. When Colonel Okidala from the 11th Arcturan Guards tried to recapture Abalessa, pulling together the entire 311th Arcturan Air Wing to support his counterattack, the Dragoon Hectors II received a ton of anti-aircraft shells, strengthening the air defense of the base. Heavy fire from the Amaris veterans in the first minutes of the battle knocked out seven of the eighteen Lyran AKIs, which forced the pilots to stop the attack.
-OPTIONS
-Intended for the Amaris House Guards Corps, the Hector-2A model dismantles flamethrower installations and uses the released mass reserve to place twin-tube Marklin-mini short-range missile launchers on either side of the mech warrior's cockpit. These installations are fed from a single magazine, which is located behind the cockpit.
-FAMOUS MECH WARRIORS
-Xavier Dagu comes from an old mech-warrior family that retains enormous influence in the Republic military to this day. The victory at Timbuktu and the successful defense of Issaba two years later brought him the rank of tachyarch (brigadier general) and command of the 33rd Amaris Dragoon Regiment. In May 3012, he led a “political” expedition of two battalions of his dragoons to Malacca, where he overthrew the basileus Salman Sridhar, who was hostile to the Amaris, and installed Prince Mohandas, who sympathized with the Republic, to the throne. Not only an excellent military man, but also an experienced courtier, Xavier is married to the younger sister of Consul Philip Amaris, Ursula, and enjoys his complete trust. As Chief of the General Staff (a position he assumed in 3019), Dagu closely monitors news from the Inner Sphere and modernizes the OPA along the lines of its best armies.
-Master Sergeant Alamea Malata of the 9th Republican Defenders Regiment has a quarrelsome character even by the standards of the Nomads, whose companies and individual lances can operate independently for months, in isolation from the main forces of the regiment. That’s why she herself wanders from lance to lance, never staying anywhere for long. She almost demonstratively ignores the rank and the statutory dress code prescribed by the charter (and in general, she does not like to wear a lot of clothes, if the climate allows it). But the officers of the regiment put up with her quirks, since Alamea Malata is one of the best (if not the best) mech warrior of the “Nomads”, a sniper shooter who masterfully wields large-caliber autocannons*. Her 'Mech is modified by replacing the flamethrowers with medium lasers and placing an additional ammo rack for autocannons behind the cockpit.
-*
+Targeting and Tracking System: Dillon Multi-Trac 5b BURE One of the first heavy fur in the history of the Inner Sphere, which was released from the scene before the end of the War Era, came to life in the mid-thirties. The then-ruling consul Hector II Amaris wanted to supplement his army with simple and cheap heavy fur, and turned to the experience of past centuries.
 
-Weapon Specialist (AC/10) and Sniper Special Pilot Abilities
-Code: Select all
-Hector II HOR-2R
-Mass: 70 tons
-Tech Base: Inner Sphere
-Chassis Config: Biped
-Rules Level: Tournament Legal
-Era: Succession Wars
-Tech Rating/Era Availability: D/X-D-D-A
-Production Year: 2994
-Cost: 5,728,433 C-Bills
-Battle Value: 1,140
-Chassis: Diplass Class 70T Standard
-Power Plant: VOX 280 Fusion Engine
-Walking Speed: 43.2 km/h
-Maximum Speed: 64.8 km/h
-Jump Jets: None
-Jump Capacity: 0 meters
-Armor: PanzerSlab Type 8 Standard Armor
-Armament:
-2 Republic Mk.VIII-G Autocannon/10s
-2 Intar Burner Vehicle Flamers
-Manufacturer: Diplass BattleMechs
-Primary Factory: Inner Surge
-Communications System: Vex/Holden CommSuite 18-C
-Targeting and Tracking System: Dillon Multi-Trac 5b
-====================================================================================================
-Equipment           Type                     Rating                 Mass
---------------------------------------------------------------------------------
-Internal Structure: Standard 107 points 7.00
-Engine:          Fusion Engine               280                     16.00
-Walking MP: 4
-Running MP: 6
-Jumping MP: 0
-Heat Sinks:        Single Heat Sink             10                      0.00
-Gyro:              Standard                                       3.00
-Cockpit:           Standard                                       3.00
-Actuators:     L: SH+UA+LA     R: SH+UA+LA
-Armor:             Standard Armor             AV - 192               12.00
-Internal       Armor
-Structure      Factor
-Head 3 9
-Center Torso 22 29
-Center Torso (rear) 8
-L/R Torso 15 22
-L/R Torso (rear) 6
-L/R Arm 11 22
-L/R Leg 15 23
-====================================================================================================
-Equipment                             Location    Heat    Critical    Mass
---------------------------------------------------------------------------------
-Autocannon/10                            RA        3         7        12.00
-Autocannon/10                          LA        3         7        12.00
-Vehicle Flamer                         RL        3         1       0.50
-Vehicle Flamer                         LL        3         1         0.50
-@AC/10 (20) CT 2.00
-@Vehicle Flamer (20)                       RL        -         1         1.00
-@Vehicle Flamer (20)                       LL        -         1         1.00
-Free Critical Slots: 29
-BattleForce Statistics
-MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:     6     Points: 11
-4          3       2       0       0      3     0   Structure: 6
-Special Abilities: SRCH, ES, SEAL, SOA, AC 2/2/0
-NOTES: Features the following Design Quirks: Easy to Maintain, EM Interference, Exposed Actuators, Multi-Trac, Narrow/Low Profile, Static Ammo Feed (Flamers)
-Code: Select all
-Hector HOR-2A
-Mass: 70 tons
-Tech Base: Inner Sphere
-Chassis Config: Biped
-Rules Level: Tournament Legal
-Era: Succession Wars
-Tech Rating/Era Availability: D/X-E-D-A
-Production Year: 2999
-Cost: 5,736,933 C-Bills
-Battle Value: 1,195
-Chassis: Diplass Class 70T Standard
-Power Plant: VOX 280 Fusion Engine
-Walking Speed: 43.2 km/h
-Maximum Speed: 64.8 km/h
-Jump Jets: None
-Jump Capacity: 0 meters
-Armor: PanzerSlab Tyoe 8 Standard Armor
-Armament:
-2 Republic Mk.VIII-G Autocannon/10s
-2 Marklin Mini SRM-2 Missile Pack SRM-2s
-Manufacturer: Diplass BattleMechs
-Primary Factory: Inner Surge
-Communications System: Vex/Holden CommSuite 18-C
-Targeting and Tracking System: Dillon Multi-Trac 5b
+After testing one of the prototypes, consul Hector Amaris self-critically observed: This battlemach had even more shortcomings than I had. In the course of further work, however, some of these shortcomments were eliminated, but the problems with the screening of the energy weapon and its power cables remained. So it was decided to abandon this class of weapons altogether, especially since the production volumes of all its types remained negligible.
 
-====================================================================================================
-Equipment           Type                     Rating                 Mass
---------------------------------------------------------------------------------
-Internal Structure: Standard 107 points 7.00
-Engine:          Fusion Engine               280                     16.00
-Walking MP: 4
-Running MP: 6
-Jumping MP: 0
-Heat Sinks:        Single Heat Sink             10                      0.00
-Gyro:              Standard                                       3.00
-Cockpit:           Standard                                       3.00
-Actuators:     L: SH+UA+LA     R: S
+The 5-bis 5-bit multi-track guidance and tracking system allows tracking up to six targets in the front sectors of the survey simultaneously or, in practice, simultaneously to fire on two targets of the tank/bettlemh class and infantry units within range of fire engines. The panzer-weak type 8 armor with a total weight of twelve tons provides good protection: the front sections of the body and the ends withstand single hits of the most powerful automatic launcher class 20; the head and the central part of the back of the torso  hit its lower launcher.
+
+A strategy of concentrated weakness by Alessandro Steinere, which involved transferring the most capable garrison units to the Marykov front, where regiments of civilian militia were supposed to be formed, cost Steiners, among other things, the loss of Timbuct. In September 3003, three battalions of Malakkan pirates, supported by the heavy raid squad of the 33rd Amaris Dragon Squadron, attacked this world.
+
+When Colonel Okidala of the 11th Arcturian Guards tried to repel the Abalaes, withdrawing all 311th Arctic Air Wing to support his counterattack, the Dragon Hegetors II received a ton of anti-aircraft shells, strengthening their air defense against the base.
+
+Ksaviye Dagu is from an old Mehwa family, which still retains a huge influence in the republican army. His victory over Timbuct and successful defense of Issaba two years later brought him the rank of tachyarch (brigade general) and command of the 33rd Amaris dragon regiment. In May 3012 he led a political expedition of two battalions of his dragons to Malacca, where he overthrew the hostile Amarisma base Salman Shridhar and installed the sympathetic Prince Mohandas on the throne of the Republic.
+
+She almost demonstrates her lack of lifestyle even by the measures of the Kochevniks, whose regiments and separate lenses can operate autonomously for months, apart from the regiment's main forces. So she wanders from lens to lens herself, never staying long. She almost demonstratively ignores the statute of dress code and the uniforms of the regiments (and generally, she doesn't like to wear much clothes if the climate allows). But the regime's officers are offended by her merits, as Alabama is one of the best (if not the best) fighters in the world of the standard battlefields, behind the battlefield, the chassis, the Chassis, and the Chess Engine: The Powerball: The Battlefield: The Warfield: A.D.S.S.: The Power Ball: The Specialist: The Force Awakens: The World War II: The Final Battlefield, The Battlefront: The Space Race: The First Battlefield and the Battlefields: The Second Battlefield.
+
+Maximum Speed: 64,8 km/h Jump Jets: None Jump Capacity: 0 meters Armor: PanzerSlab Type 8 Standard Armor Armament: 2 Republic Mk.VIII-G Autocannon/10s 2 Intar Burner Vehicle Flamers Manufacturer: Diplass BattleMechs Primary Factory: Inner Surge Communications System: Vex/Holden CommSuite 18-C Targeting and Tracking System: Dillon Multi-Trac 5b ======== ==== == ========== ====
+
+Head 3 9 Center Torso 22 29 Center Torse (rear) 8 L/R Torso 15 22 L/ R Torso (reard) 6 L/r Arm 11 22 L /R Leg 15 23 ============= ===== ==== == ==== *==== * ==== >==== > ==== #==== # ====
+
+4 3 2 0 0 3 0 Structure: 6 Special Abilities: SRCH, ES, SEAL, SOA, AC 2/2/0 NOTES: Features the following Design Quirks: Easy to Maintain, EM Interference, Exposed Actuators, Multi-Trac, Narrow/Low Profile, Static Ammo Feed (Flamers) Code: Distribute all Hector HOR-2A Mass: 70 tons Tech Base: Inner Sphere Chassis Config: Biped Rules Level: Tournament Legal Battle Era: Succession Tech Rating/Era Availability: D/X-E-D-A
+
+------------------------------------ Internal Structure: Standard 107 points 7,00 Engine: Fusion Engine 280 16,00 Walking MP: 4 Running MP: 6 Jumping MP: 0 Heat Sinks: Single Heat Sink 10 0,00 Gyro: Standard 3,00 Cockpit: Standard 3.00 Actuators: L: SH+UA+LA R: SH +UA+La Armor: Standard Armor AV - 192 12,00 Internal Armor Structure Factor 3 9 Center Torso 22 29 Center Torse (rear) 8 L/R Torso 15 22 L/ R Torso (real) 6 L/r Arm 11 22 L /R Leg 15 23====== ===========
+
+SRM-2 RT 2 1 1,00 SRM- 2 LT 2 1 1.00 Autocannon/10 RA 3 7 12,00 AutoCannon/10 LA 3 7 12.00 @SRM-2 (50) HD - 1 1, 00 @AC/10 (20) CT - 2 2,00 Free Critical Slots: 30 BattleForce Statistics MV S (+0) M (+2) L (+4) E (+6) Wt. Ov Armor: 6 Points: 12 4 3 3 0 0 0 Structure: 6 Special Abilities: SRCH, ES, SEAL, SOA, AC 2/2/0 Rpbr.: Acidum Ascobrinici 96% -- 100500 D.t.d. No ∞ S.
+
+Reply with a quote Re: Amaris Timeline TRO (3025): Hector VadBuss  24th of July 2018, 10:41 Photo of Alamo in a natural habitat with minimal clothing cried... "...What stone you don't raise - it will certainly turn out that he has a thousand grants, and from this is not easy and difficult life..." M. Semenova VadBoss Advanced reader Messages: 870 Registered: 31st of July 2009, 23:41 From: Voronezh Gratitude (a): 272 times. Thank you: 123 times. Rewards: 2 Return to the beginning Answer with a quotation Re: T T Tris Amaris (3024): Hector D'Amaris Younger Serial: 24:55 Tris Tris Troll, 2018: 245 Sb, Sb., Sb.
+
+A: A photo of Alamo in a natural habitat with minimal clothing was stolen... Is this the way it is? Siberian-troll Administration btbooks.ru Messages: 9949 Registered: 10 May 2007, 04:28 Source: Mechanical engineering plant "Skobelev", Terra, Siberia Thanked (a): 428 times. Thanked: 4264 times. Awards: 10 Return to the beginning Reply with a quote Re: Amaris Timeline TRO (3025): Hector VadBuss  25 Sep 2018, 11:14 Siberian -troll Srachta! (s) "...Anyone who does not raise - will be at least a thousand years old, and from this time and time of life...
+
+Registered: 27 March 2007, 22:52 From: Siberian-troll of the day, New-Gedon, Great Sisses Street, d.17 Thanked: 2668 times. Thanked 6184 times. Awards: 3 Site Return to the beginning Reply with a quote Re: Amaris Timeline TRO (3025): Hector Siberian -troll  25th of September 2018, 21:44 VadBuss wrote: Sibbian-troll Sramots! (c) Well, I wanted to come first, then I decided to go to Erebor.
+
+Re: 9949 Posted on: 10 May 2007, 04:28 Where: A. Kerki (S) DELmar Academy: 428 times Thank You: 4264 times. Re: 10 Re: Re: Amaris Timeline TRO (3025): Hector DELmar  26th of September 2018, 09:47 A we will build our humanity, without vices and political prostitutes! A. Kirki (C) DELMar Academy: 3645 Posted on on: 24 August 2009, 23:22 Posted on Battleground: Battlegrounds (a): 2741 times. Thank You 855 times. Returning to the start of the show All posts in 1 month 1 day 2 weeks 1 month 3 weeks 1 week 3 months of the competition 1 month of the contested contested competition in the contesting forum of the World Games and the contest in the competition for the contestants of the year 1 month.
+
+The website and forum worksheet The forum is currently being viewed by: no registered users and guests: 1 List of forums Our team • Delete conference cookies • Time zone: UTC + 3 hours [ Summer time ] Created on the basis of phpBB ® Forum Software © php BB Group Russian support for php

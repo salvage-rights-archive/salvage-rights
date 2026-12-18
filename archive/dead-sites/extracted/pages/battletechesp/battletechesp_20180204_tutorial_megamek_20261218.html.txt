@@ -1,0 +1,134 @@
+SOURCE: https://battletechesp.blogspot.com/2018/02/tutorial-megamek.html
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/battletechesp/battletechesp_20180204_tutorial_megamek_20261218.html
+TITLE: Tutorial MegaMek
+
+Ir al contenido principal
+Buscar este blog
+Tutorial MegaMek
+Obtener enlace
+Facebook
+X
+Pinterest
+Correo electrónico
+Otras aplicaciones
+febrero 04, 2018
+-
+Tutorial
+1) Descarga
+Nos dirigiremos al enlace desde el cual podremos descargar MegaMek :
+Página de descargas de MegaMek
+De todas las opciones disponibles para descargar, elegiremos aquella que dice "Stable Branch" debajo de "MegaMek". Elegiremos el tipo de archivo que queremos descargar dependiendo del sistema operativo que empleemos. En este tutorial, explicaremos como hacerlo para Windows.
+Versión 0.42.2
+2) Instalación
+Una vez descargado, procederemos a la instalación. Para ello será necesario tener un programa de descompresión de archivos tipo "WinRar, 7Zip, etc." dado que el archivo que se nos descargará desde la página tendrá un formato .zip
+Es recomendable crear una carpeta donde descomprimir todos los archivos del .zip.
+Una vez descomprimidos los archivos podremos crear un acceso directo al archivo MegaMek.exe
+3) Uso por primera vez
+Ya tenemos todo preparado para jugar y nuestro acceso directo creado en el escritorio, ejecutamos el acceso directo y tendremos frente a nosotros el menú de inicio del programa:
+Como podemos observar tenemos las siguientes opciones:
+Start a New Game - Comenzar una nueva partida.
+Start a Saved Game - Comenzar una partida guardada.
+Star a Scenario - Comenzar un escenario.
+Connect to a Game - Conectarse a una partida.
+Connect as a Bot - Conectarse como un bot.
+Map Editor - Editor de mapa.
+Skin Editor - Editor de interfaz.
+Quit - Salir.
+En principio nosotros solo querremos jugar una partida contra el bot para ver como va el programa y aprender un poco a jugar con la máquina. Entonces seleccionaremos "Start a New Game".
+Nos aparecerá esta ventana:
+En principio en esta ventana solo cambiaremos la casilla donde deja poner el nombre del jugador en la partida (Your Name), en este recuadro pondremos el nombre que queramos. Una vez hecho esto, le daremos a "Okay".
+4) Partida contra el bot
+Seguidos los pasos del punto anterior, inmediatamente se nos abrirá la siguiente ventana:
+Lo primero que haremos será añadir el bot para poder jugar contra este. Para hacerlo, deberemos hacer clic en el botón "Add Bot".
+Pulsado el botón, la siguiente ventana nos aparecerá:
+En esta ventana están todas las opciones para configurar el comportamiento del bot. En principio no haremos nada y dejaremos todos sus valores por defecto. En sucesivas partidas conforme vayáis adquiriendo más experiencia con la aplicación id cambiando los valores del bot.
+Sin haber cambiado nada, pulsamos "Okay".
+Inmediatamente el programa añade al bot en la zona de jugadores y nos da un aviso:
+Como dice: "El bot no funciona con todas las unidades y opciones del juego. Por favor, lee el archivo ai-readme.txt antes de usar el bot. ¿Desea leer la documentación de la AI ahora?".
+Si deseais leer esta información (en inglés) sobre el bot, pulsad "Yes". En nuestro tutorial pulsad "No".
+Llegados a este punto ya tenemos a nuestro jugador IA listo, ahora toca asignar unidades a cada jugador, para ello emplearemos el botón "Add A Combar Unit...".
+Esta ventana se abrirá con todas las unidades de BT que existen y están añadidas en el programa. Dado que estamos en un tutorial, solamente emplearemos unidades de la caja básica de BT. Para ello seleccionamos la opción "IS Introductory Box Set" (Set de unidades Inner Sphere de la caja introductoria). Como veréis, las unidades disponibles cambiarán; llegados a este punto, solo deberemos seleecionar el 'Mech que más nos guste o el que se ajuste a los parámetros de la partida que queramos recrear.
+En el recuadro "Filtrer", podremos buscar la unidad que queramos:
+En este caso prático, hemos buscado el "urbanmech". Como podréis ver, el programa automáticamente nos ha buscado que unidades "urbanmech" tiene disponibles para jugar. En este caso los modelos:
+UM-R60
+UM-R60L
+Seleccionamos el modelo "UM-R60" para este ejemplo:
+Como podemos ver de inmediato nos aparece toda la información de la unidad y su vista de planta en la parte derecha de la ventana. De esta manera si estamos buscando unidades que se ajusten a un perfil de juego, podremos ir viendo sus características de forma sencilla.
+Añadiremos esta unidad para nosotros, pulsaremos el botón "Select". Ahora ya tenemos una unidad bajo nuestro mando, haremos lo mismo para el bot cambiando en jugador de la casilla "Player".
+Una vez que hemos añadido ambas unidades, cerraremos la ventana de selección de unidades.
+Deberíamos tener en la ventana principal algo así:
+Como podemos observar tenemos en dos colores diferenciados las unidades bajo nuestro mando y las del bot. Además del nombre, características y BV de cada una de ellas.
+A continuación pulsaremos "I'm done" y ¡comenzaremos a jugar a MegaMek!
+Aquí os dejare algunos videos sobre partidas de MegaMek y tutoriales:
+https://www.youtube.com/watch?v=4E7uri-yg1A
+https://www.youtube.com/watch?v=ybGoyQIRKAI
+https://www.youtube.com/watch?v=DDmufML1a2U
+https://www.youtube.com/watch?v=AaBNwsJTd1c
+Obtener enlace
+Facebook
+X
+Pinterest
+Correo electrónico
+Otras aplicaciones
+Comentarios
+Ronin 24 de febrero de 2019 a las 12:13
+Hola, acabo de descubrir tu Blog y me parece muy interesante. Soy jugador de Battletech desde hace muchos años y me gustaría invitarte al grupo de Battletech España de Facebook.
+Responder Eliminar
+Respuestas
+Responder
+Añadir comentario
+Cargar más...
+Publicar un comentario
+Entradas populares de este blog
+Impresiones con: Black Knight BL-9-KNT
+enero 13, 2017
+Black Knight BL-9-KNT / Caballero Oscuro BL-9-KNT IS TW non-box set 75 toneladas BV: 1,678 Precio: 15,438,500 C-bills Fuente: TRO 3050 - Clan Invasion (Invasión del Clan)
+Leer más
+Battletech: BattleMech Manual
+octubre 06, 2017
+¡Hola fanáticos del "heavy metal mayhem"! Con la entrada de hoy (tardía), os vengo a enseñar y comentar un poco uno de los nuevos libros de reglas que Catalyst publicó el 24 de Julio. Os hablo del nuevo "BattleTech: BattleMech Manual". Desde la web de BattleTech se nos ofrece la siguiente información sobre este nuevo libro: Your Avatar Awaits! Standing from seven to sixteen meters tall, and weighing from twenty to one hundred tons Powered by an armored and shielded fusion reactor Skeleton of honeycombed, foamed aluminum core wrapped with stressed silicon carbide monofilament and sheathed by a rigid, titanium-steel shell Locomotion generated via bundles of polyacetylene-fiber myomer muscles Protected by aligned-crystal steel over a layer of boron nitride impregnated with diamond monofilaments Mounting a swath of powerful weapons from charged particle beams to lasers, missiles to rapid-fire autocannons All at the command of the noble elite, the ...
+Leer más
+Con la tecnología de Blogger
+MechWarrior, BattleMech, ‘Mech and AeroTech are registered trademarks of The Topps Company, Inc
+Lord Draikus
+Visitar perfil
+Datos del Sistema
+febrero 2
+enero 2
+octubre 1
+enero 2
+marzo 1
+noviembre 1
+octubre 2
+Etiquetas
+3050
+3146
+ABS-5Y
+Anubis
+as7
+as7-k
+asalto
+atlas
+BattleTech
+bl-9-knt
+Catalyst
+era oscura
+ficha tecnica experimental
+IWM
+liao
+mech
+mech de asalto
+New
+nueva entrega
+nuevo
+republica
+Sourcebook
+the fall of terra
+tro3050
+tro3145
+Uziel
+UZL-2S
+Mostrar más
+Mostrar menos
+Denunciar abuso

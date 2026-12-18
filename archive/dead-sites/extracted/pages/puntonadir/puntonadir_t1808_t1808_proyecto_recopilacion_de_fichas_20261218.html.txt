@@ -1,0 +1,227 @@
+SOURCE: https://puntonadir.foroactivo.com/t1808-proyecto-recopilacion-de-fichas
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/puntonadir/puntonadir_t1808_t1808_proyecto_recopilacion_de_fichas_20261218.html
+TITLE: Proyecto recopilacion de fichas
+
+|
+¿Quieres reaccionar a este mensaje? Regístrate en el foro con unos pocos clics o inicia sesión para continuar. |
+El punto de encuentro de los aficionados a Battletech
+|
+Índice   Últimas imágenes   Buscar
+Buscar |
+|
+Resultados por: Mensajes Temas |
+Búsqueda avanzada |
+Registrarse   Conectarse   |
+|
+|  ::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+Proyecto recopilacion de fichas
+|   |
+|
+3 participantes
+|
+Autor | Mensaje |
+majere
+Mensajes : 497
+|
+Tema: Proyecto recopilacion de fichas    Jue Dic 29, 2016 10:34 pm | |
+|
+Como comente en un post anterior ya tenia las fichas de casi todos los mech de nivel tecnologico 1 traducidas y en un formato estandarizado hechas. Ha sido un trabajo de casi dos años que a veces se paraba durante unos cuantos meses y a veces avanzaba de golpe.
+El caso es que un fallo en el ordenador ha corrompido un gran numero de los archivos y gran parte del trabajo se ha perdido y la ley de murfi ha querido que no tubiera copia de seguridad de gran parte de el.
+Por lo cual y en vista a que no me vuelva a ocurrir he decidido compartir diho material e ir reaciendo el que se ha perdio. Pero he pensado que a parte se podria hacer varias recopilaciones agrupandolas en varios pdf y darle un formato especial a los documentos.
+Mi idea es agrupar las fichas en varios lotes:
+1º- Las fichas de la caja de BT de FASA. 16-mech+portada+trasera+indice
+Habia pensado el que se añadiera una pagina entre ficha y ficha con
+informacion sobre las particularidades de dicho mech y de sus uso y
+manejo ( algo del estilo a los textos tacticos de rinahe en este mismo
+foro) escritos por los miembros de este foro en base a su conocimiento
+y experiencia. Es algo que daria personalidad propia al documento. En
+total el ducumento tendria aprox. 35 pag. entre todo.
+2º- Idem formato, pero recopilando los mech de la caja de Citytech de FASA
+cambiando la ficha de los mech que aparecen en el anterior documento por
+alguna de sus variantes para no repetirlos.
+3º- Con los mechs de la caja de Catalyst realizando el mismo tratamiento para
+los mech repetidos que se aplica en el documento anterior.
+4º- Los mech de las lancepacks.
+5º- Los mech y variantes restantes agrupandolos en lotes segun su tonelage
+para agruparlos en documentos de entre 25-50 pag. aprox.
+Por desgracia para este proyecto no dispongo ni de los conocimientos, ni la habilidad, ni la experiencia, ni el tiempo mientras voy reaciendo las fichas perdidas.
+Es por ello que solicito a los miembros de la comunidad por si alguno quiere colaborar, organizarlo y coordinarlo. Yo me comprometo a mandarle las fichas
+que dispongo ( por ahora creo que con ellas se pueden completar los 3 primeros lotes), a corregirlas si se detecta algun fallo en las mismas y a ir
+realizando las que quedan para los siguiente lotes.
+Algunos ya conoceis mis fichas, pero para los que no informo que se trata de las fichas sacadas del programa SSW ( libre y gratuito) parte traducido a traves de una plantilla y otra parte de forma manual una por una, pero respetando un formato estandarizado entre todas ellas. El programa usado para su edicion ha sido GIMP y el formato en el que estan los archivos es *.png. El tamaño del archivo de cada ficha en este formato es de entre 1-3 Mb por ser necesaria una resolucion media alta en el documento para que este no pierda calidad en los textos e imagenes.
+Si hay alguien que quiera organizar y coordinar el proyecto que me mande un mensaje y buscamos la manera de mandarle las fichas. Si hay gente que quiera colaborar en el proyecto para los textos, correccion, maquetacion, portada, conversion de formato, etc... que se pongan en contacto con el organizador o coordinador del proyecto de existir ya o que me manden un mensaje para ponerlos en contacto de hacerse cargo del mismo alguien a posteriori.
+En caso de no aparecer nadie con la voluntad de hacerse cargo de la organizacion y/o coordinacion del proyecto antes de finales del mes que viene y si la administracion del foro no tiene problema ire colgando las fichas de manera progresiva en distintos post del foro para que esten a libre disposicion de la comunidad hasta el momento en que alguien quiera o pueda hacerse cargo del proyecto.
+Que por que este proyecto?
+Por que desde hace 25 años ninguna casa comercial se ha dignado o producir, comercializar y traducir nada de battletech, y por lo tanto se sigue jugando ( por que se sigue jugando) ya sea con fotocopias de fichas de hace 25 años ( en distintos formatos segun el mech) o con fichas en ingles.
+Por que es dificil convencer a un conocido, amigo o falimiar para que juegue una partida y explicarle las reglas cuando ven las fotocopias ( y la calidad de las mismas) de los modelos de ficha antiguos o las actuales con todos los terminos en ingles, por muy pintonas que queden las miniaturas sobre el tablero o muchas explicaciones que les des de que el juego es sencillo.
+PD:
+Hay varios modelos de ficha con los que no me he puesto todabia y de primeras no tengo intencio a no ser que el proyecto se ponga en marcha. Estos son los mech de cuatro patas por que aunque el SSW si los trae, modifica la plantilla de criticos considerablemente por lo que tendria que crear una exproceso para ellos y tratandose de dos modelos unicamente por ahora no me son una prioridad, por el trabajo que supone con respecto a la cantidad. Aunque son facibles de hacer.
+Otro tanto se puede decir de los MAT que aunque el SSW no los trae he encontrado alguna plantilla para ellos y se podria tratar de usar para hacerlo, pero me pasa lo mismo que con los de cuatro patas. Por ahora mientras el proyecto no avance con los otros no contemplo a corto plazo el ponerme a trabajar en ellos a corto plazo y mira que me gustaria.
+En cuanto a los vehiculos, el SSW si hace fichas de ellos y creo que por ahi conservo alguna plantilla en la que estube trabajando, pero me atasque en la traduccion de algunos terminos y como no uso normalmente vehiculos en mis partidas no me he puesto con ellos, pero si el proyecto va para alante y terminamos con los mech me lo puedo plantear.
+En cuanto a las armaduras y los soldados de a pie. Me pasa los mismo que con los vehiculos, creo recordar que el SSW no hace fichas de ellos pero hacer una plantilla de traduccion sobre una he ir cambiando los terminos no me parece complicado con algo de colaboracion, pero por ahora hasta que no esten los mech no lo comtemplo.
+Otro proyecto que me parece interesante y con el que tambien estoy es el traducir las tablas de la caja de Catalyst. Es otro de los recursos que todo el mundo utiliza y tira de el y seguimos funcionando con ellas en ingles o con las fotocopias ilegibles de hace 25 años con una resolucion pesima. Aunque por ahora voy muy poquito a poco, solamente las ha pasado a .png y borrado los datos en ingles, ahora queda buscar los tipos de letra y tamaño que encajen, traducir los terminos e ir poniendo etiquetas en una capa superior, pero es un coñazo por que he tenido que borrar tambien todos los numeros para que la tipografia del documento guarde una coherencia y son muchas etiquetas.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Brian Cameron
+Mensajes : 2840
+Localización : Comunidad Valenciana
+|
+Tema: Re: Proyecto recopilacion de fichas    Vie Dic 30, 2016 2:23 am | |
+|
+No soy ningún portento del diseño gráfico (creo que por aquí hay alguno que se le da bastante bien), pero el proyecto nº1 creo que podría hacerlo. Pero lo de los informes personalizados de cada mech no podría hacerlo. No me veo con los conocimientos adecuados ni suficientes para hacer un analisis tan en profundidad como los que hace Rinahe. Pero por ejemplo, añadir los textos traducidos del TRO 3025 si que podría sin problemas...
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Contenido patrocinado
+|
+Tema: Re: Proyecto recopilacion de fichas    | |
+|
+|
+|
+|
+|
+|
+majere
+Mensajes : 497
+|
+Tema: Re: Proyecto recopilacion de fichas    Vie Dic 30, 2016 3:37 am | |
+|
+Que te ofreces como colaborador para el proyecto nº1 ( recopilacion de fichas de la caja de BT de Fasa) o como coordinador/organizador? Lo digo para mandarte el material disponible.
+Creo que hay poca gente con la experiencia y conocimiento como para hacer los textos de analisis de uso tactico sobre el tablero como los que hace Rinahe de una gran variedad de modelos, dando pros y contras de cada modelos y consejos de uso. Aunque he visto algun que otro analisis de varios modelos por varios ususarios del foro. No obstante apelamos a la maxima autoridad en la materia por si quiere colaborar.
+En cuanto a lo de los textos del TRO-3025 si eres el organizador tu decides, pero en mi opinion eso ya existe y ya esta traducido, por lo que no aporta nada nuevo al proyecto, en todo caso la traduccion del material del fanTRO-3028 el cual aunque es similar al TRO-3028 no es igual, no esta traducido y aporta nuevos datos como las coorporaciones construtoras de los mech, su lugar de fabricacion, las caracteristicas ("Quirks" creo que es en ingles) particulares ( como que es de perfil bajo, necesita alto mantenimiento, tiene la cabina incomoda, tiene mala fama, es inestable, etc...), asi como sus caracteristicas para alfa-strike. Pero lo dicho si eres el coordinador/organizador del esta primera recopilacion tienes manga ancha para elegir que quieres incluir y de que forma.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Uriel
+Mensajes : 5539
+Localización : Alpheratz
+|
+Tema: Re: Proyecto recopilacion de fichas    Sáb Dic 31, 2016 4:06 pm | |
+|
+Me parece muy buena idea.
+Aunque ya ando liado en demasiados proyectos como para unirme. No obstante ánimo.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Brian Cameron
+Mensajes : 2840
+Localización : Comunidad Valenciana
+|
+Tema: Re: Proyecto recopilacion de fichas    Sáb Dic 31, 2016 6:39 pm | |
+|
+Solo para el 1º Proyecto. Lo del manual FanTRO 3028 me parece fenomenal. Cuando quieras me mandas las fichas y voy mirando.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+majere
+Mensajes : 497
+|
+Tema: Re: Proyecto recopilacion de fichas    Sáb Dic 31, 2016 9:05 pm | |
+|
+Aclaro.
+El Proyecto 1 serian solamente los 16 modelos standar de la caja de la 2ª ed. de FASA o de
+la 3ª ed. de Zinco. Vamos los famosos modelos unseen.
+Para todos los modelos del fanTRO-3028 harian falta muchos mas modelos con lo cual la extension
+aumentaria considerablemente y teniendo en cuenta el peso de los archivos de las fichas para
+que esten en una resolucion aceptable creo que quedaria un archivo muy pesado e incomodo.
+Eso no quiere decir que puedas usar la informacion del fanTRO-3028 de dichos 16 modelos por que
+de echo vienen recogidos en el mismo.
+Asi pues te nombro director/coordinador/organizador del proyecto.
+Cualquiera que quiera participar en el proyecto que se ponga en contacto contigo.
+Mandame un privado con tu correo electronico y te mando los archivos de las fichas en un par
+de dias.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Brian Cameron
+Mensajes : 2840
+Localización : Comunidad Valenciana
+|
+Tema: Re: Proyecto recopilacion de fichas    Dom Ene 01, 2017 11:02 am | |
+|
+Si, te había entendido. Cogeré y traduciré lo que ponga en el FanTRO 3028 para las 16 fichas de la edición original. Te mando el MP.
+y ¡¡FELIZ AÑO NUEVO!!
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Contenido patrocinado
+|
+Tema: Re: Proyecto recopilacion de fichas    | |
+|
+|
+|
+|
+|
+|
+|
+Proyecto recopilacion de fichas
+|   |
+|
+Página 1 de 1 . |
+|
+Temas similares
+| |
+|
+Temas similares
+| |
+|
+»  Proyecto - Homenaje a Solaris7.net (Recopilación Solaris Times)
+»  Posible proyecto de Manual de Fichas con siluetas personalizadas
+»  MRT 3005 : Recopilación hojas de control
+»  Las Reglas de la Guerra: recopilación para descarga
+»  Propuesta de un nuevo Manual de Fichas en castellano
+|
+|
+Permisos de este foro: | No puedes responder a temas en este foro.
+|
+::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+|
+::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+|
+| Cambiar a:  Seleccionar un foro | |--Enlace GHP |   |--Alistamiento |   |--BattleTech en general |   |--Wolfnet |    |--ComStar News Bureau -CNB- |   |--Noticias y Novedades |    |--Solaris VII, el Mundo del Juego |   |--Valhalla |   |--El Coliseo |   |   |--ARENA: Duelo a muerte en La Trituradora |   |   |--ARENA: Mi gozo en un ocho |   |    |   |--La Arena de Xolara |   |--Battle-ROM |   |--Academia de MechWarriors de Sun Zhang |   |--Ciudad Solaris-Zona Internacional |       |--UN COLOR, UN DESTINO |       |--LOS MERODEADORES DE MONTGOMERY |       |--BARCELONA BLUES |       |--LOS CABALLEROS DE CAMACHO |    |--Galatea, la Estrella del Mercenario |   |--Biblioteca del ICNA |   |--Parada Militar, Ciudad Imperial, Luthien |   |--Defiance Industries, Hesperus II |   |--Hellespont 'Mechs Works, Planos de Construcción |   |--Parlamento de la Liga, Atreus |   |--Mercado Negro de Partheria, Murchison |   |--Equipo del Doctor B. Banzai |   |--Skobel MechWorks |    |--Núcleo de Memoria de Helm |   |--El Espíritu de la Perditecnia, Foro de Proyectos |    |--Primer Circuito     |--Hilton Head, Planeta Tierra         |--Normas Generales del foro Punto Nadir         |--Solicitudes al Foro Punto Nadir   |
+|
+|
+|
+|
+Crear foro  |  © phpBB  |  Foro gratis de asistencia  |  Denunciar un abuso  |  Cookies  |  ForoActivo.com
+|

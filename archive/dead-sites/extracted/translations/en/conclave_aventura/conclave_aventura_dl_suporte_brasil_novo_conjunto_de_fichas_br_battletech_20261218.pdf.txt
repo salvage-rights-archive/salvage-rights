@@ -3,92 +3,144 @@ Source file: pages/conclave_aventura/conclave_aventura_dl_suporte_brasil_novo_co
 Title: Suporte_Brasil_-_novo_Conjunto_de_Fichas_BR_-_Battletech.pdf
 Source URL: https://www.mediafire.com/file/u0uf0m2fiuvezyu/Suporte_Brasil_-_novo_Conjunto_de_Fichas_BR_-_Battletech.pdf/file
 Source language: Portuguese (pt)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 76783 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (76783 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://www.mediafire.com/file/u0uf0m2fiuvezyu/Suporte_Brasil_-_novo_Conjunto_de_Fichas_BR_-_Battletech.pdf/file
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/conclave_aventura/conclave_aventura_dl_suporte_brasil_novo_conjunto_de_fichas_br_battletech_20261218.pdf
-TITLE: Support_Brasil_-_novo_Conjunto_de_Fichas_BR_-_Battletech.pdf
-Movement Points TONNNAGE: _____ Artillery:_____ Piloting: ____ OOOO OOOOO OOOOO OOOOO OOOO
-Walking: ______________ TECHNOLOGY: OOOO OOOOO OOOOO OOOOO OOOO
-Running: ______________ Inner Sphere ( ) Clans ( ) Damage received: 1 2 3 4 5 6 OOOOO OOOOO OOOOO OOOOO OOOOO
-Jumping: ______________ Awareness: 3 5 7 10 11
-                                                                                                                            OOOOO OOOOO OOOOO OOOOO OOOOO
-                                                                                                                            OOOOO OOOOO OOO OOOOO
-                                                                                                                            OOOO OOO OOOO OO
-                                                                                                                            OOOO OO OOOO OO OOOO
-                                                                                                                            OOOO OO OOOO OO OOOO
-                                                                                                                            OOOO OO OOOO OO OOOO
-                                                                                                                           OOOO OO OOOO OOO OOOO
-                                                                                                                           OOOO OOOO OOO OOOO
-                                                                                                                           OOOO OOO OOOO
-                                                                                                                           OOOO OOO OOOO
-                                                                                                                                                                          OOOO
-Qnt Type Location Heat Damage Min Curt M�d Long OOOOOOO 0OOOOOO
-__ __________ ( __) ____ ____ __ __ ___ ___ OOOOOO OOOOOOO
-__ __________ ( __) ____ ____ __ __ ___ ___ OOOOOOOO OOOOOOO
-__ __________ ( __) ____ ____ __ __ ___ ___ OOOOOOO OOOOOOO
-__ __________ ( __) ____ ____ __ __ ___ ___ OOOOOO
+The Commission has decided to extend the period of validity of the agreement to the Member States and to the European Union, and to provide for the extension of the periodicity of implementation of the Agreement.
 
-__ __________ ( __) ____ ____ __ __ ___ ___ OOOOOOOO OOOOOOO
-__ __________ ( __) ____ ____ __ __ ___ ___ OOOOOOO OOOOOOO
-                                                                                                                            OOOOOOOO OOOOOOO
-                                                                                                                            OOOOOO OOOOOOO
-                                                                                                                            OOOOOO
-                                                                                                                           OOOOO OOOOOOO
-                                                                                                                           OOOOO OOOOOO
-                                                                                                                              OO
-                                                                                                                                                             OOOOOO
-                                                                                                                                                             OOOOOO
-Weapon Ammunition Available / Used OOO
-                                                                                                                                                 OOO
-____________________________________ OOOOO OOOOO OOOOO
-                                                                                                                                    OOOOO OOOOO OOOOO
-____________________________________ OOOOO OOOOO OOOOO
-                                                                                                                                    OOOOO OOOOO OOOOO
-____________________________________ OOOOO OOOOO OOOOO
-                                                                                                                                                OOOO
-____________________________________ OOOO
-                                                                                                                                                OOOO
-____________________________________
-          1 Shoulder 1 Life Support 1 Shoulder 30
-1-3 2 Arm Actuator 2 Sensors 2 Arm Actuator
-                                       3 Cokpit 1-3 3 Forearm Actuator 29
-          3 Forearm Actuator 4 ______________________ 4 Hand Actuator
+Ooh Ooh ooh Ooooh OOoh OOOOOO OOOoh oOOoooh ooooh
 
-4 Hand Actuator 5 Sensors 5 __________________ 28
-          5 ______________________ 6 Life Support 6 _________________
-          6 _____________________ 1 _________________ 27
-          1 _____________________ 1 Reactor 2 _________________
-          2 _____________________ 2 Reactor 26
-                                    1-3 3 Reactor 4-6 3 __________________
-4-6 3 ____________________ 4 Gyroscope 25
-                                              5 Gyroscope 4 __________________
-          4 ____________________ 6 Gyroscope 5 ___________________ 24
-          5 ____________________ 1 Gyroscope 6 ___________________
-          6 ____________________ 2 Reactor 23
-                                                                              1 _________________
-          1 __________________ 4-6 3 Reactor 2 _________________ 22
-          2 __________________ 1-3 3 ______________
-1-3 3 __________________ 4 Reactor 4 _________________ 21
-          4 __________________ 5 __________________ 5 ________________
-          5 ___________________ 6 __________________ 6 ________________ 20
-          6 ___________________ 1 __________________
-          1 ___________________ Reactor: 2 _________________ 19
-          2 ___________________ Gyroscope:
-                                                                    4-6 3 _______________ 18
-4-6 3 __________________ Sensors:
-                                    Life Support: 4 ______________ 17
-          4 __________________ 5 _______________
-          5 __________________ 6 ________________ 16
-          6 __________________
-                                                                                                                                                                           15
-                                                                                                                                                                           14
+The following is the list of the categories of the products and services listed in Annex I to Regulation (EC) No 1907/2006:
 
-30 Shutdown.                       13
-                                                                                                                                    28 Ammunition explosion (suspension 8+) 12
-                                                                                                                                    26 Shutdown (sleep 10+)
-                                                                                                                                    25 -5 movement points 11
-                                                                                                                                    24 +4 modifier on shots. 10
+The following is the list of the names of the members of the Board of Directors of the Company:
+
+Oooooooooooh oh oh oh my gun
+
+The name of the person who is the person or persons who is responsible for the operation of the vehicle or the vehicle is the name of that person or person who has the right to use the vehicle.
+
+1 Shadow 1 Life Support 1 Shade 30 1-3 2 Bra actuator the 2 Sensors 2 Bra Actuator the 3 Cockpit 1-3 3 Front actuator 29 3 Front Actuator 4 ______________________ 4 M actuator 4 M Actuator 5 __________________ 28 5 ______________ 6 Life support 6 _________________ 6 _____________ 1 _________________ 27 1 ____________ 1 Rector 2 _________________
+
+The following is the list of the types of reactors that are used in the manufacture of the product:
+
+The following is the list of the types of reactors that are used in the manufacture of the product: 1 __________________ 4 _________________ _ 4 _ ___________________ 5 ____________________ 5 _ _ __________ 6 _________________ __ 6 _ ________ 20 6 ___________ 1 _ ____ _ 1 _________ _ 1
+
+The following information is provided by the manufacturer of the product:
+
+30 Disconnection. 13 28 Explosions of mun (suspended 8+) 12 26 Disconnections (suspension 10+) 25 -5 points of motion 11 24 Modifier of +4 in firing. 10 23 Explosiones of mun
+
+22 Disconnect (suspended the 8+) 20 -4 points of motion 8 19 Muni explosion the (suspensed the 4+) 7 18 Disconnection (suspened the 6+) 1 Squad 1 Squid 6 2 Upper actuator 2 Uper actuator 17 Modifier of +3 in firing. 3 Lower actuator 3 Lower Actuator
+
+4 P actuator 4 P activator 15 -3 movement points 5 5 _____________ 5 _________ 5 6 ______________ 6 _______ 6 _ _____________________ 14 Disconnection (suspended the 4+) 4 13 Modifier of +2 in shots. 3 Diagram of 10 -2 movement points Transfer ncia 8 Modifier +1 in shuts. 2 of Dano.
+
+5 -1 movement point 1 Battletech file translated, file n the official, for personal use by Erivaldo Fernandes. (Erivas) OOOOOOOO OOOOO OOOOO
+
+Running: 6 Inner Sphere (x) Clans ( ) Damage received: 1 2 3 4 5 6 OOOOO Current: 9 Consciousness: 3 5 7 10 11 X Jumping: 6 The Qnt Local Heat Type Damage Min Curt M d Long 1 Large Laser 1 Laser M dio (BD) 8 -- 5 10 15 OOO OOO 1 Laser m dio (BE) 3 5 --3 6 9 OOO 0 1 Small Laser (Bd) 3 --3
+
+1 Small Laser (DD) 1 3 - - --1 2 3 OOO 1 Machine Gun (DD), 1 3-1 2 2 3 1 Machine gun (DC) 0 2 --1 3 2 - - 1 2 3 Gun Gun Mun The Velous Display / Used OOO * Machine gun 200 OO OO 1 Shade 1 Life Support 1 Shadow 30 1-3 2 Bra actuator the 2 Sensors 2 Bra Actuator the 3 Cockpit 1-3 3 Front actuator 29 3 Front Actuator 4 Re-role. 4 M actuator
+
+4 M actuator 5 Sensors 5 Large laser 28 5 Laser M dio 6 Life support 6 Large Laser 6 Role Again 1 Laser M Dio 27 1 Role again 1 Reator 2 Role Back 2 Roles Back 2 Reator 26 1-3 3 Reator 4-6 3 Role back 4 3 Roles back 4 Giroscope pio 25 5 Giroscpe pio 4 Roleback
+
+4 Role Again. 6 Giroscope Pio 5 Role again. 24 5 Roles again. 1 Giroscape Pio 6 Role back. 6 Roles back. 2 Reactors 23 1 Jets Jump 1 Juts Jump 4-6 3 Reactor 2 Small Laser 22 2 Small laser 1-3 3 Small Laser 1-3 3 Little Laser 4 Reacting 4 Roles Back. 21 4 Fire the machine gun. 5 Machine gun 5 Roled again.
+
+5 Role Again. 6 Machine Gun 6 Role again. 20 6 Roles again. 1 Role Back. 1 Rector: 2 Role back. 19 2 Roles back. Giroscope pio: 4-6 3 Roleback. 18 4-6 3 Re Role. Sensors: Life support: 4 Role for the first time. 17 4 Roles for the second time. 5 Roles.
+
+5 Role Again. 6 Role again. 16 6 Roles Again. 15 1 Squadron 2 Upper actuator 14 3 Lower actuator 4 P 30 Off actuator. 13 5 Jump jet 6 Jumpjet 28 Explosives the muni o (suspended the 8+) 12 26 Off (suspened the 10+)
+
+25 -5 movement points 11 24 Modifier of +4 in firing. 10 23 Muni blasts (Suspended 6+) 9 22 Disconnection (Ssuspended 8+) 20 -4 movement points 8 19 Muni blitz (S Suspended 4+) 7
+
+18 Off switch (suspended the 6+) 1 Squad 6 2 Upper actuator 17 +3 in-shot modifier 3 Lower actuator 4 P actuator 15 -3 points of motion 5 5 Jump jet 6 Jumpjet 14 Off switch
+
+13 +2 modifier in shots. 3 Diagram of 10 -2 movement points Transfer to 8 +1 modifier on shots 2. from Denmark. 5 -1 movement point 1 Translated Battletech file, file n the official, for personal use by Erivaldo Fernandes. (Erivas) Moving points OOOOOOO OOOO OOO
+
+The following is the list of the Member States that have the right to adopt the measures in force in respect of the implementation of this Regulation:
+
+Consciousness: 3 5 7 10 11 X Qnt Local Heat Dano Min Curt M d Long 1 Pulse Large Laser (BE) 10 9 -- 3 7 10 10 OOOOOOO OOOO OOO O O OO O O 0 O O 1 LRM 15 (DD) 5 1/m 6 7 14 21 OOO 0 OOO 1 LRm 15 (DB) 5 1 m 6 714 21 OOO 1 Laser M dio (BD) 3 5 - 3 6 9 1 Laser m dio (D)
+
+1 Shadow 1 Life Support 1 Shade 30 1-3 2 Bra actuator the 2 Sensors 2 Bra Actuator the 3 Cockpit 1-3 3 Front actuator 29 3 Front Actuator 4 Re-role 4 M actuator 4 M Actuator 5 Sensors 5 Laser M dio 28 5 Laser Pulse 6 Life Support 6 Laser M Dio
+
+6 Laser Pulse Large 1 Laser M dio 27 1 Role Again. 1 Reator 2 Machado 2 Role again. 2 Reator 26 1-3 3 Reator 4-6 3 Machado 4-6 3 Role Back. 4 Giroscope Pio 25 5 Giroscpe Pio 4 Machado 4 Role back. 6 Giroscape Pio 5 Machado 24 5 Roleback. 1 Giroscop Pio 6 Machado
+
+6 Reaction Reaction 2 Reaction 23 1 Reaction xl 1 React xl 4-6 3 Reaction two React Xl 22 2 React 1 1-3 3 Reactxl 1-3 3 Reactor xl 4 React 4 LRM 15 21 4 LRm 15 5 Reaction 5 LRM15 5 LRm15 6 React 6 LRM-15 20 6 LRm-15 1 Reject
+
+1 Modify the LRM 15 Reator: 2 Role Again. 19 2 Modify LRM 15. Giroscope Pio: 4-6 3 Role again. 18 4-6 3 Re-role. Sensors: Life support: 4 Role back. 17 4 Roles back. 5 Roleback. 5 Re-Role back . 6 Role Back. 16 6 Roles again. 15 1 Squad
+
+2 Upper actuator 14 3 Lower actuator 4 P actuator 30 Off. 13 5 Jump jet 6 Jumpjet 28 Explosives of munis the (suspended the 8+) 12 26 Off (suspened the 10+) 25 -5 movement points 11 24 Modifier of +4 in firing. 10
+
+23 Explosions of Muni the (Suspended the 6+) 9 22 Disconnection (Ssuspended 8+) 20 -4 points of motion 8 19 Explosiones of Muni The (S Suspended 4+) 7 18 Disconnections (Susspended The 6+). 1 Squadron 6
+
+2 Upper actuator 17 +3 in-shot modifier 3 Lower actuator 4 P actuator 15 -3 movement points 5 5 Jump jet 6 Jumpjet 14 Disconnect (suspend the 4+) 4 13 +2 in-fire modifier. 3 Diagram of 10 -2 movement points Transfer
+
+8 +1 in shooting modifier. 2 in Denmark. 5 -1 movement point 1 Battletech file translated, file n the official, for personal use by Erivaldo Fernandes. (Erivas) Movement points OOOOOOOO OOOOOOOO OOOooOOO
+
+Jumping: 0 OOO Artillery:_____ Pilot: ____ OOO TONING: 50 TECHNOLOGY: Damage received: 1 2 3 4 5 6 Inner Sphere (x) Clans () Consciousness: 3 5 7 10 11 X Qnt Local Heat Type Damage Min Curt M d Long 1 Large Laser 1 Larger Laser (BE) 8 8 -- 5 10 15 OOO OOO 1 Laser M dio (BD) 8
+
+OOO OOOO OOO OOO 1 Shadow 1 Life Support 1 Shade 30 1-3 2 Bra actuator the 2 Sensors 2 Bra Actuator the 3 Cockpit 1-3 3 Large Laser 29 3 Larger Laser 4 Role Again 4 Large laser
+
+4 Large Laser 5 Sensors 5 Laser M dio 28 5 Laser m dio 6 Life support 6 Role Again. 6 Roles Again. 1 Role again. 27 1 Roles again. 1 Reator 2 Role Back. 2 Reator 26 1-3 3 Reator 4-6 3 Role back. 4-6 3 Reature 4 Giroscope pio 25 5 Giroscpe pio 4 Roleback.
+
+4 Role Again. 6 Giroc Pio 5 Role again. 24 5 Roles again. 1 Giroco Pio 6 Role back. 6 Roles back. 2 Reator 23 1 Dispersors 1 Disperseors 4-6 3 Reator 2 Role Back. 22 2 Roles Back. 1-3 3 Roleback. 1-3
+
+5 Role Again. 6 Role again 6 Roles again. 20 6 Robe again. 1 Role back. 1 Rector: 2 Role Back. 19 2 Robe back. Giroscope pio: 4-6 3 Roleback. 18 4-6 3 Ropeback. Sensors: Life support: 4 Role forward. 17 4 Robe forward. 5 Robe front. 5 Rope forward. 16 6 Rope back.
+
+15 1 Squad 2 Upper actuator 14 3 Lower actuator 4 P actuator 30 Off. 13 5 Role Again. 6 Role again. 28 Explosives the munition the (suspended the 8+) 12 26 Off (suspened the 10+) 25 -5 points of motion 11
+
+24 Modifier of +4 in firing. 10 23 Explosion of Muni the (Suspended 6+) 9 22 Disconnection (Ssuspended 8+) 20 -4 points of motion 8 19 Exploding of Muni (S Suspended 4+) 7 18 Disconnect (SUSpended 5+)
+
+1 Squad 6 2 Upper actuator 17 +3 in-shot modifier 3 Lower actuator 4 P actuator 15 -3 movement points 5 5 Re-role 6 Re-roll 14 Disconnect (suspended the 4+) 4 13 +2 in-fire modifier 3.
+
+The following is a list of the main features of the newly developed technology: the use of the first-generation TONELY MOVEMENT POINT: 100 Artillery:_____ Pilot: ____ OOOOOOOO OOOOO OOO TECHNOLOGY: OOO OOO
+
+Running: 3 Inner Sphere (x) Clans ( ) Damages received: 1 2 3 4 5 6 OOOOOOOO OOOOOOOO OOOooOO Running:: 5 Consciousness: 3 5 7 10 11 X OOO OOOOOO OOOOO OooO OooooO Jumping: 0 OOOo OOO
+
+Qnt Local Type Heat Dano Min Curt M d Long OO 1 Auto Canh the 20 1 LRM 20 (DD) 7 20 -- 3 6 9 OOOO OOO 1 Laser M dio (DE) 6 1/m 6 7 14 21 OOO O O OO O OOO
+
+(DE) 4 5 - 3 6 9 OOOO 2/m -- 3 OOO O OOOOO OOO
+
+OOOO *SRM 6 15 *Auto Canh the 20 10 1 Shadow 1 Life Support 1 Shade 30 1-3 2 Bra actuator the 2 Sensors 2 Bra Actuator the 3 Cockpit 1-3 3 Front actuator 29 3 Front Actuator 4 Dispersors 4 M actuator 4 M Actuator 5 Sensors 5 Dispersers 28 5 Dispercers 6 Life Support 6 Laser M dio
+
+6 Laser M dio 1 Role Again. 27 1 Roles Again. 1 Reator 2 Role again. 2 Roles again. 1 Reactor 26 1-3 3 Reator 4-6 3 Role Back. 4-6 3 roles again . 4 Giroscope Pio 25 5 Giroscpe Pio 4 Role back. 4 Roles back. 6 Giroscape Pio 5 Roleback. 24 5 Roles Back. 1 Giroscop Pio 6 Role forward.
+
+6 Role Again. 2 Rector 23 1 Auto Canh the 20 1 Dispersors 4-6 3 Rector 2 Auto CanH the 20 22 2 LRM 20 1-3 3 Auto Canch the 20 1-33 LRM20 4 Rector 4 Auto Canha the 20 21 4 LRM
+
+1 SRM 6. Rector: 2 Auto Canh the 20 19 2 SRM 6 Giroscope: 4-6 3 Auto Canch the 20 18 4-6 3 Muni the (LRM20) 6 Sensors: Life support: 4 Auto Canc the 20 17 4 Muni the
+
+2 Upper actuator 14 3 Lower actuator 4 P actuator 30 Disconnect. 13 5 Dispersors 6 Dispersers 28 Explosions of fire (suspended 8+) 12 26 Disconnection (suspened 10+) 25 -5 movement points 11 24 Modifier of +4 in firing. 10
+
+23 Explosions of Muni the (Suspended the 6+) 9 22 Disconnection (Ssuspended 8+) 20 -4 points of motion 8 19 Explosiones of Muni The (S Suspended 4+) 7 18 Disconnections (Susspended The 6+). 1 Squadron 6
+
+2 Upper actuator 17 +3 in-shot modifier 3 Lower actuator 4 P actuator 15 -3 points of motion 5 5 Dispersors 6 Dispersers 14 Disconnect (suspended the 4+) 4 13 +2 in-fire modifier. 3 Diagram of 10 -2 points of movement Transfer ncia
+
+8 +1 in shooting modifier. 2 from Denmark. 5 -1 movement point 1 Battletech file translated, file n the official, for personal use by Erivaldo Fernandes. (Erivas) Movement points OOOOOOOO OOOOO OOOOOO OOOooO Running: 5 OOO OOOOOOO Run: 8 OO O OO
+
+Jumping: 0 The TONELING: 60 Artillery:_____ Pilot: ____ OOOOO TECHNOLOGY: OOOO Interior Sphere (x) Clans (x)) Damage received: 1 2 3 4 5 6 OOOoo Consciousness: 3 5 7 10 11 X OOO OOO 0 Qnt Local Heat Dano Min Curt M d Long 1 Auto Canh the 5
+
+1 LRM 10 (DD) 1 5 33 6 9 OOOO OOO OOO 1 Laser M dio (DE) 4 1/m 6 7 14 21 OOO 0 OOO
+
+OO *Auto Canh the 5 40 1 Shadow 1 Life Support 1 Shade 30 1-3 2 Bra actuator 2 Sensors 2 Bra Actuator 3 Cockpit 1-3 3 Front actuator 29 3 Front Actuator 4 Role Again 4 Auto Canh 5 4 Laser M dio 5 Sensors 5 Auto Canch 5 28 5 Role again 6 Life Support 6 Auto Canc 5 6 Role Once again 1 Auto Canz 5 27
+
+1 Role Again. 1 Rector 2 Role again. 2 Roles Again. 2 Rector 26 1-3 3 Rector 4-6 3 Role Back. 4-6 3 Re Role back. 4 Giroscope pio 25 5 Giroscpe pio 4 Roleback. 4 Roles back. 6 Giroscape pio 5 Role forward. 24 5 Roles forward. 1 Giroscphe pio 6 Role front. 6 Roles front. 2
+
+1 Reaction of the (LRM20) 1 1 Reacting the (AC5) 20 1 Laser M dio (R) 4-6 3 Reactors 2 Reactor 2 Reaction the (AR) 20 22 2 Reject the (FRM20) 6 1-3 3 Rejecting the
+
+4 - 6 Re-role. 16 - 6 - Re-roll. 15 1 Squad 2 upper actuator 14 3 lower actuator
+
+4 P 30 Activator Off. 13 5 Role Again. 6 Role again. 28 Explosives of munis (suspended the 8+) 12 26 Off (suspened the 10+) 25 -5 points of motion 11 24 Modifier of +4 in shots. 10 23 Explossions of munins (suspensed the 6+)
+
+9 22 Disconnect (suspended the 8+) 20 -4 movement points 8 19 Muni explosion the (suspension the 4+) 7 18 Disconnection (suspensation the 6+) 1 Squadron 6 2 Upper actuator 17 Modifier of +3 in firing.
+
+3 Lower actuator 4 P actuator 15 -3 movement points 5 5 Role Again. 6 Role again. 14 Disconnect (suspended the 4+) 4 13 Modifier of +2 in shots. 3 Diagram of 10 -2 movement points Transfer ncia 8 Modifier +1 in shuts. 2
+
+The following is the list of the official languages of the European Union: (i) the official language of the Republic of Moldova, (ii) the language of its Member States, (iii) the national language of Ukraine, (iv) the country of origin, (v) the European Community, (vi) the international language of Turkey, (vii) the French language, (i), the European language of Azerbaijan, (VI) the Russian language, and (iv), the French and the Portuguese language of Romania.
+
+6 Right-handed 12 Cab to 7 Central Right-headed Model: Axman AXM-2M TONELEGEM PUNTS: 65 M dio Walking: 4 CATEGORY: Interior Sphere Running: 6 TECHNOLOGY: Jumping: 4 Inventory River of Arms +0 +2 +4 Qnt Local Type Dano Min Curt M d Long 1 P L L Grande (BE) 9 -- 3 7 10 1 LRM 15 (DD) 1/m 6 7 14 21 1 LR M 15 (DB) 1/M 6 714 21 1 L. dio M (BD) 5 -- 3 6 9 1 L L. Dio MELA (Bd) 5 - 3 6 10 1 L M. M. (B D) 5-- 3 6 6 9 * Bd) 13 -- 1 2 D D D Bra 2 D Bra Bra 2 Right Dor Dor Dormo 8 Dormo 3 D D Right- Right Dormo 4 D Right Dorma 3 D Right Right- right Dormo: 4 D D right- Right D Right D D
+
+Current: 6 TECHNOLOGY: Jumping: 0 Inventory river of arms +0 +2 +4 Qnt Local Type Dano Min Curt M d Long 1 L. Grande (BD) 9 -- 3 7 10 1 L L. Gran (BE) 9 - 3 7 11 1 L M dio (Bd) 5 -- 3 6 9 1 LM dio (BE), 5 -- 4 6 9 2D6 Local 2D 6 Local 2 Dorso Central 8 Dorso Left 3 Bra Right 9 Legs Left 4 Bra Right 10 Bra Left 5 Legs Right 11 Bra Left 6 Dorso Right 12 Cab 7 Dorso Type: Rifleman RFL- 1N Movement TONGEM: 50 M DIAGEM and Es: 4 CAT: Inner: Corn: TECN: 6 Corn 3 M M M L L L D D L L 9 L L M M Inner 3 M L M L D L M Inter 3 M 10 L L
+
+2D6 Local 2D 6 Local 2 Central Back 8 Left Back 3 Bra Right 9 Left Leg 4 Bra Right 10 Bra Left 5 Right Leg 11 Bra Left 6 Right Back 12 Head to 7 Central Back Model: Atlas AS7-D TONELAGEM: 100 Movement Points Category: Assault Walking: 3 TECHNOLOGY: Inner Sphere Running: 5 Jumping: 0 Inventory of Weapons River +0 +2 +4 Qnt Local Type Dano Min M M d Brah 1 Dio 20 (DD) 20 -- 3 6 9 1 LRM 20 (DE) 6 7 14 21 L. (BD) 5 Right 3 6 6 9 L. L. M. M (DED) 6 6 L. D 3 L. 3 M (D) 3 Right 3 L L. T T T 6 L L L 6 L 6 D 3 M M M 6 L 9 L L 9 D 3 D 3 S S S D D D 3 E M 6 D D 5 L L 5 L 6 M 6 M 5 L 9 M 6 S D 3 O M 6 6 D 5 D 6 L 5 D 5 M 6 E M 5 D 9 D 6 D 6 M 9 D 9 L 9 S D 9 M 5 M 5 S D 6 E D 6 S S
+
+The following is the list of the main types of vehicles and vehicles used in the construction of the motor vehicle: the motor vehicles and the motorcycles and the trailers, the trains and the vehicles and all the vehicles, the motorcycle and the vehicle and the other vehicles, and the transport of the vehicles.
+
+1 L.RM10 (DE) 1/MS 6 7 14 21 1 L M dio (BD) 5 -- 3 6 9 1 L L M Dio (BE) 5 - 3 6 10 2D6 Local 2D 6 Local 2 Dorsal Central 8 Dorsals Left 3 Bra the Right 9 Legs Left 4 Bra the right 10 Bra the Left 5 Legs Right 11 Bra the left 6 Dorsas Right 12 Cables to 7 Dorses Central Model: Dragon DRG-1N Points of movement TONELEGEM: 60 M dio Walking: 5 Category: Inner Sphere Running: 8 TECNGIA Type: 0 Inventory of river Armas0 +2 +4 Q Local Dano M M M D 1 Can Brah the Right 5 Brah 5 D D 1 L D 1 R 12 D 12 D Right 6 D D D 6 D 6 L L L R 10 D 6 M 2 D 6 9 D 6 2 D 10 L L D 6 3 D 10 D 10 M 2 L L 9 D 10 R 0 L L 5 D 10 0 L 5 L L 6 D 10 S S S D 6 B 6 D 9 D 9 L 5 M 2 M 5 L 5 S D 10 B 6 L 5 B 6 M 5 D 5 L 6 L 9 L 9 M 5 M 5 S S L 5 P 5 L 10 L 5 R 10 L 10 D 5 D 6 S D 5 M 6 D 5 S L 10 S D 9 S D 8 D 10 P 9 D 5 P 9 L 10 M 5 P 10 L 9 S 9 D 11 D 10
+
+6 Right back 12 Head to 7 center back

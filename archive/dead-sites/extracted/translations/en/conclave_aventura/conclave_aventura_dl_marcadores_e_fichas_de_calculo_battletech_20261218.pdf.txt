@@ -3,17 +3,10 @@ Source file: pages/conclave_aventura/conclave_aventura_dl_marcadores_e_fichas_de
 Title: Marcadores_e_Fichas_de_calculo_Battletech.pdf
 Source URL: http://www.mediafire.com/file/oxcl1idbnt9n25x/Marcadores_e_Fichas_de_calculo_Battletech.pdf/file
 Source language: Portuguese (pt)
-Method: Google Translate public endpoint (gtx), machine translation.
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
 Coverage: full extracted text (1326 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: http://www.mediafire.com/file/oxcl1idbnt9n25x/Marcadors_e_Fichas_de_calculo_Battletech.pdf/file
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/conclave_aventura/conclave_aventura_dl_marcadores_e_fichas_de_calculo_battletech_20261218.pdf
-TITLE: Marcadores_e_Fichas_de_calculo_Battletech.pdf
-Weapons Fired Gunnery Atacant Target Optical Randon TOTAL Weapons Fired Gunnery Atacant Target Optical Randon TOTAL
-                                                                     Line Mod Line Mod
-                                          Skills Movement movement Skills Movement movement
-Weapons Fired Gunnery Atacant Target Optical Randon TOTAL Weapons Fired Gunnery Atacant Target Optical Randon TOTAL
-                                                                     Line Mod Line Mod
-                                          Skills Movement movement Skills Movement movement
+The Commission has decided to adopt a decision on the conclusion of the Agreement on the European Economic Area (ECA) and the European Union (EC) on the basis of Article 21 of the Treaty on European Union.
+
+Skills Movement movement Skills movement movement

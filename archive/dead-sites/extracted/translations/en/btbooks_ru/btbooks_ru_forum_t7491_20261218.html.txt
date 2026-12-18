@@ -3,191 +3,54 @@ Source file: pages/btbooks_ru/btbooks_ru_forum_t7491_20261218.html
 Title: Конференция Библиотеки Battletech • Просмотр темы - Бронепехота от Стрендж Индастриз серийные варианты 3070 год.
 Source URL: http://forums.btbooks.ru/viewtopic.php?t=7491
 Source language: Russian (ru)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 22257 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (22257 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7491
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/btbooks_ru/btbooks_ru_forum_t7491_20261218.html
-TITLE: Battletech Library Conference • View topic - Armored infantry from Strange Industries serial variants 3070.
-Battletech Library Conference
-forums.btbooks.ru
-Skip
-Advanced Search
-List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
-Change font size
-Print version
-FAQ
-Total awards
-Registration
-Login
-Armored infantry from Strange Industries serial versions 3070.
-Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
-Moderator: Siberian-troll
-Reply
-Posts: 2
-• Page 1 of 1
-Reply with a quote
-Armored infantry from Strange Industries serial versions 3070.
-Strange_novice » 16 Oct 2024, 21:48
-Good afternoon, ladies and gentlemen! The advanced development department of Strange Industries is pleased to inform you about the completion of field tests and the deployment of mass production of promising models of armored infantry! Of course, not everything went smoothly and most of the samples required serious modifications. Some models had to be abandoned altogether. Alas, not everything that looked good on paper turned out to be in demand in a real combat situation. Without going into boring technical details, we focused our efforts on maximizing damage when conducting swarm attacks, since the main purpose of armored suits is, after all, to fight enemy mechs and armored vehicles. But you can drive the infantry in more traditional ways. However, it cannot be said that time was wasted. The beginning of the 70s brought us a whole scattering of promising new technologies, so that our development engineers embodied in metal many shelved projects that seemed unthinkable just two decades ago. As a result, in addition to the usual models, two more ultra-light low-visibility armored suits went into production, and the combined-arms reconnaissance model underwent significant modification. Surprisingly, the only thing that did not require effort were combat armored suits for urban battles. The scheme was considered successful and approved for mass production without the need for further modifications. After all the tests and improvements, the production line has grown slightly and now includes 9 models. Conventionally, they can be divided into 5 categories: two combined arms, one reconnaissance type, a pair for space boarding and counter-boarding operations, two more mentioned above for urban assaults and a pair of ultra-light sabotage armored suits. So let's look at them in the order listed above!
-"Bully" of the first model:
-Rooster STR-01
-Base Tech Level: Standard (IS)
-Level Era
-Experimental-
-Advanced -
-Standard 3070+ (Jihad -)
-Tech Rating: E/X-X-F-E
-BV: 264
-Cost: 2,530,000 C-bills
-Source: (Unknown)
-Movement: 1/1/3
-Internal: 4
-Armor: 40 BA Advanced
-Internal Armor
-Trooper 1 1 10
-Trooper 2 1 10
-Trooper 3 1 10
-Trooper 4 1 10
-Weapons Loc Heat
-Swarm Mek Squad 0
-Attack Swarmed Mek Squad 0
-Stop Swarm Attack Squad 0
-Leg Attack Squad 0
-Machine Gun (Heavy) (Right arm) Squad 0
-Machine Gun (Medium) (Left arm) Squad 0
-Equipment Location
-BA Manipulators [Manipulator (Basic)] (Left arm) Squad
-BA Manipulators [Manipulator (Basic)] (Right arm) Squad
-Extended Life Support (Body) Squad
+SoURCE: http://forums.btbooks.ru/viewtopic.php?t=7491 LIVE FETCH: 20261218090000 UTC FILE: pages/btbocks_ru/btbook_ru_forum_t7492_20261218.html TITLE: Battletech Library Conference • View the topic - The Battle of the Bulge from Strange Industries Series 3070 Conference Battletex forums.ptbooks
 
-It has standard mobility for a medium armored suit and maximum possible armor. Thanks to the new advanced armor, a kind of analogue of ferrofibre for armored infantry. Designed for close combat and causing maximum damage when performing swarm attacks. To do good to others, he is equipped with a heavy machine gun in his right hand and a standard machine gun in his left limb. Equally good against mechs and armored vehicles, and when fighting enemy infantry. And the ammunition supply of 50 bursts per barrel guarantees that no one will leave unoffended! The remaining weight and volume was spent on strengthening the life support system. Thus, the autonomy of armored infantry increases to almost a full day. Which is pretty good - after all, no one knows under what conditions they will have to work. And the atmosphere may be deliberately contaminated or simply unsuitable for breathing.
-Despite identical mobility and protection, the second model's "Zabiyaka" is practically the conceptual opposite of the previous model. It's all in the weapon design of the armored suit!
-Rooster RTR-02
-Base Tech Level: Standard (IS)
-Level Era
-Experimental-
-Advanced -
-Standard 3070+ (Jihad -)
-Tech Rating: E/X-X-F-E
-BV: 336
-Cost: 2,542,000 C-bills
-Source: (Unknown)
-Movement: 1/1/3
-Internal: 4
-Armor: 40 BA Advanced
-Internal Armor
-Trooper 1 1 10
-Trooper 2 1 10
-Trooper 3 1 10
-Trooper 4 1 10
-Weapons Loc Heat
-Swarm Mek Squad 0
-Attack Swarmed Mek Squad 0
-Stop Swarm Attack Squad 0
-Leg Attack Squad 0
-Gauss Rifle [Magshot] (Right arm) Squad 0
-Machine Gun (Light) (Left arm) Squad 0
-Nestled in Ruffnut's right hand is a relatively new weapon system. Yes, we are talking about the exclusive “suns” of the year 3059. Gauss mugshot adapted for the needs of armored infantry! Of course, firing metal ingots accelerated to crazy speeds at infantry is only possible out of grief, and the standard ammunition is very small. But you can surprise enemy armored vehicles by shooting from an incredible 270 meters! As an additional and, at the same time, anti-personnel weapon, a light machine gun is installed in the left hand. So from 180 meters you can shoot with all available weapons. Thanks to the skill of the engineers, it was possible to maintain an enhanced life support system. Thus, in terms of operating autonomy, both bully models are completely identical, which makes it possible to combine their use without any problems. On the one hand, the second model is much inferior in firepower, on the other hand, there is no need to approach pistol range. We hope that both samples provided will find their buyers and their niche on the battlefield. Meanwhile, we move on!
-The combined arms reconnaissance armored suit "Ghost Rider" is more of an auxiliary combat unit. As befits a real intelligence officer:
-Ghost rider GST-01
-Base Tech Level: Standard (IS)
-Level Era
-Experimental-
-Advanced -
-Standard 3070+ (Jihad -)
-Tech Rating: E/X-X-F-E
-BV: 218
-Cost: 2,846,000 C-bills
-Source: (Unknown)
-Movement: 1/1/3
-Internal: 4
-Armor: 28 BA Stealth (Improved)
-Internal Armor
-Trooper 1 1 7
-Trooper 2 1 7
-Trooper 3 1 7
-Trooper 4 1 7
-Weapons Loc Heat
-Swarm Mek Squad 0
-Attack Swarmed Mek Squad 0
-Stop Swarm Attack Squad 0
-Leg Attack Squad 0
-TAG (Light) (Body) Squad 0
-Machine Gun (Light) (Right arm) Squad 0
-Needler (Firedrake) (Left arm) Squad 0
-Equipment Location
-Improved Sensors (Body) Squad
-BA Manipulator Adaptation [Mine Clearance Equipment] (Right arm) Squad
-BA Manipulator Adaptation [Mine Clearance Equipment] (Left arm) Squad
+Good day, ladies and gentlemen! The forward-looking development department of Strange Industries is pleased to inform you that the field tests have been completed and the mass production of forward-thinking armored vehicles has begun. Of course, things have not gone smoothly and most of the models have been seriously refined. Some models have had to be abandoned altogether. Unfortunately, not everything that looked good on paper has been demanded in a real combat setting. Unless we get into the boring technical details, we are still focused on maximizing the damage in rocket attacks, because the main task of rocket launchers is to use small tanks to fight mechanical and mechanical missiles.
 
-While maintaining the mobility standard for a medium armored suit, it sacrifices some armor protection for improved stealth armor. In addition to radically reducing visibility, this significantly increases the difficulty of defeating a given combat unit. Even at close range. Just what a scout needs! But still, the main thing for reconnaissance is the opportunity to see something. And for this, our armored suit is equipped with improved sensors. Of course, this is a little worse than a real active probe, but firstly, it allows you to save space and volume for other useful equipment, rather than being a Beagle probe on legs, and secondly, it is not so noticeable to enemy sensors. A logical addition to the sensors and low-visibility armor is a laser target illumination module adapted for armored infantry, to work in conjunction with allied artillery. Swarm attacks have never been a priority for reconnaissance, so instead of standard manipulators, the Phantom Rider is equipped with much more useful mine-clearing equipment. This allows you to make passages in minefields detected using sensors if necessary. "What about the weapons?" - You ask. Taking into account the tasks performed, it must be relatively long-range, anti-personnel if possible, and meet very stringent requirements for weight and dimensions. Still, direct combat is not the main thing in reconnaissance missions. We installed a light machine gun in the right hand of the armored suit, which allows you to both fire from a distance and fight enemy infantry. A fire dragon is installed in the left hand as a self-defense weapon. Thus, our “Ghost Rider” can perform several important tasks at once, is inconspicuous, mobile, well protected and sufficiently armed. We consider this example of a medium armored infantry suit a great success for our engineers!
-Well, in the meantime, we move on to models for actions in outer space. Here we should make a digression and talk in more detail about the specifics of battles in space. As you probably all guess, all the efforts of the armored suits will one way or another be concentrated around combat (and not so much) space stations and military and civilian spaceships. Since all military armored suits are sealed, standard samples can be taken for one-time promotions. Specialized models are useful only for constant operations in space and near-zero gravity. Of course, the need for such samples will always be immeasurably less, but in not the poorest regions of the frontier, our serial products will always find their buyer. Well, now let's move on directly to our new development.
-"Walking in the Void" first:
-Void Walker VWL-01
-Base Tech Level: Standard (IS)
-Level Era
-Experimental-
-Advanced -
-Standard 3070+ (Jihad -)
-Tech Rating: E/X-X-F-E
-BV: 216
-Cost: 2,702,000 C-bills
-Source: (Unknown)
-Movement: 1/1/3
-Internal: 4
-Armor: 40 BA Advanced
-Internal Armor
-Trooper 1 1 10
-Trooper 2 1 10
-Trooper 3 1 10
-Trooper 4 1 10
-Weapons Loc Heat
-Swarm Mek Squad 0
-Attack Swarmed Mek Squad 0
-Stop Swarm Attack Squad 0
-Leg Attack Squad 0
-Machine Gun (Medium) (Right arm) Squad 0
-Equipment Location
-BA Manipulators [Manipulator (Basic)] (Left arm) Squad
-BA Manipulators [Manipulator (Basic)] (Right arm) Squad
-Extended Life Support (Body) Squad
-Fuel Tank (Body) Squad
-Space Operations Adaptation (Body) Squad
-And the second model:
-Void Walker VWL-02
-Base Tech Level: Standard (IS)
-Level Era
-Experimental-
-Advanced -
-Standard 3070+ (Jihad -)
-Tech Rating: E/X-X-F-E
-BV: 208
-Cost: 2,694,000 C-bills
-Source: (Unknown)
-Movement: 1/1/3
-Internal: 4
-Armor: 40 BA Advanced
-Internal Armor
-Trooper 1 1 10
-Trooper 2 1 10
-Trooper 3 1 10
-Trooper 4 1 10
-Weapons Loc Heat
-Swarm Mek Squad 0
-Attack Swarmed Mek Squad 0
-Stop Swarm Attack Squad 0
-Leg Attack Squad 0
+The design was considered successful and approved for mass production without further refinement. After all the tests and improvements, the production line has grown somewhat to 9 models. They can be categorized into 5 categories: two general forces, one reconnaissance character, a pair for spaceborne and counter-board operations, two more above mentioned for urban assaults and a pair of super-light diversion armor. So let's look at them in the above order! "Zaki" is the first model: Rooper Squad Troop Squad, Standard Squad Squad Ship (SMS) 1 (SIS) 1SMS (Systems: Advanced Strike Squad) 1RSS (SOL) 1M, Advanced Striking Squad (SCS) 1B: Advanced Ship Squadron (STS) 1E: Advanced Squadrooperation (SSS) 1A: Advanced (SDR) 1L: Advanced M4S: Advanced 10M) 2S: Equipment: 10 (STOP: 10M): 10E: 10E 10E) 2 (Stock: 0M) 3S: 10e: Advanced Armoral Shipment (SLOCK) 1
 
-Needler (Firedrake) (Left arm) Squad 0
-Needler (Firedrake) (Right arm) Squad 0
-Equipment Location
-BA Manipulators [Manipulator (Basic)] (Left arm) Squad
-BA Manipulators [Manipulator (Basic)] (Right arm) Squad
-Extended Life Support (Body) Squad
-Fuel Tank (Body) Squad
-Space Operations Adaptation (Body) Squad
-almost identical to each other. So we'll look at them together.
-Still the same maximum armor protection thanks to advanced armor and mobility standard for medium armored suits. The first major difference is the adaptation system for space operations. Allows you not to experience problems in space conditions. A logical addition looks like the reinforced life support system tested on the Zabiyaki, which increases our autonomy up to a day. In space conditions, this can be a matter of life and death in the event of prolonged combat operations. An additional fuel tank for the jump drive system would also be quite useful. In zero gravity, this may suddenly turn out to be the main way to move from point A to point B. The difference between the 1st and 2nd models is only in the armament. One “Walker in the Void” is equipped with a standard machine gun in the right hand (cheap and cheerful, and will work well against infantry), and the second carries one fire dragon in each hand. (not so angrily, but there is a greater chance of hitting something if the personnel are not too highly trained, and it is easier to deal with recoil). Although swarm attacks will be rare in space
+BA Manipulators [Manipulator (Basic) ] (Left arm) Squad BA Manipulators [M Manipulator (Basik) ] Squad Extended Life Support (Body) Squid It has standard mobility and maximum armor for the middle armor suit. Thanks to the new advanced armor, it is an analogue of ferrofiber for armor. It is designed for close combat and maximum damage in the execution of royalty attacks.
+
+Base Tech Level: Standard (IS) Level Era Experimental - Advanced - Standard 3070+ (Jihad -) Tech Rating: E/X-X-F-E BV: 336 Cost: 2,542,000 C-bills Source: (Unknown) Movement: 1/1/3 Internal: 4 Armor: 40 BA Advanced Internal Armor Trooper 1 1 10 Trooper 2 1 10 trooper 3 1 10 Weapons Loc Heat Swarm Mek Squad 0 Attack Swarmed Squad0 Stop Swar m Attack Squad
+
+The "Zabiyaki" is a relatively new weapon system in its right hand. We are talking about the exclusive "sunshine" of 3059 years. The armored car is a light bullet adapted to the needs of the armoured car. Of course, you can fire at crazy speeds with metal bolvans on foot only with grief, and the standard ammunition is not so great. But you can surprise the enemy's armourist with an incredible 270 meters of fire! As an additional and, at the same time, anti-infantry weapon in the left hand, a light gun is installed. So that you can shoot at 180 meters with all your weapons. Thanks to the skill of the engineers, you will be able to save your life without increasing the distance.
+
+Ghost rider GST-01 Base Tech Level: Standard (IS) Level Era Experimental - Advanced - Standard 3070+ (Jihad -) Tech Rating: E/X-X-F-E BV: 218 Cost: 2,846,000 C-bills Source: (Unknown) Movement: 1/1/3 Internal: 4 Armor: 28 BA Stealth (Improved) Internal Armor Trooper 1 1 7 Trooper 2 1 7 trooper 3 1 7 Weapons Swarm Squad 0 Attack Squad Squad S Mekad 0 Stopwarm Swarming Squad Team 0 Attacked Squad (Light) Squad Equipment (Left) 0 Equipement (Lighter) 0 Manipulation (Layer) 0
+
+While maintaining the standard mobility for the average armor suit, it sacrifices some of the armor protection for improved stealth armor. In addition to the radical reduction in visibility, this significantly increases the difficulty of defeating this combat unit. Even at close range. What is needed for the reconnaissance! But still the main thing for reconnaissance is the ability to see something. And for this our armor is equipped with improved sensors.
+
+The armor must be relatively long range, and as far as possible, it must be anti-infantry and must meet very strict requirements in terms of mass and size. However, direct combat is not the main focus of reconnaissance missions. In the right hand of the armor we have installed a light bullet that allows both shooting from a distance and fighting the enemy's infantry. As a weapon of self-defense, a fire dragon is installed in the left hand. Thus our "Ghost Rider" can perform several important tasks at once, with little notice, motion, good protection and a sufficiently well-armed image. We consider this success of the medium armor as a great success of our engineers!
+
+As you may have guessed, all the armor efforts will be concentrated around combat (and not very) space stations and military and civilian spacecraft. Since all military armor is sealed, one-off combat can be done by standardised samples. Specialized models will only be suitable for permanent space combat and near zero gravity.
+
+Stop Swarm Attack Squad 0 Leg Attack squad 0 Machine Gun (Medium) (Right arm) Squad0 Equipment Loc BA Manipulators [Manipulator (Basic)] (Left arm) squad BA Manipulators [M Manipulator (Basis)] Squad Extended Life Support (Body) Squid Fuel Tank (Bodi) Squod Space Operations Adaptation (Bodies) Squd And second model: Void Walker VWL-02 Base Tech Level: Standard (IS) Level Era Experimental - Advanced - Standard 3070+ (Jihad -) Tech Rating: E/X-X-F-E: 208 Cost: 2,694,000 C-bills Squad Squad (Unknown) Squads Squad Movement: 0 0 Squad Internal Squad: 4 Squad Team Team: 40 Advanced Armoral Squads 1 Squad 1 Squads 2 Squad Ship Squad 3 Squad 2 Squads 3 Squads (Light Squad) We need to examine their own weapons and weapons as they are practically identical to the Squad Troop Squad Attack Team (Make Squad 1) Squad 4 Squads 0 Squads 4 Squod 3 Squod 4 Squadrons 1 Squadrone Squad
+
+The same maximum armor protection thanks to advanced armor and standard mobility for medium armor. The first serious difference is the adaptation system for space operations. It allows you to avoid problems in space conditions. The logical addition is the reinforced SZO wrapped on the "Zabiyacs", which increases our autonomy to the next day. In space conditions it can be a matter of life and death in the event of prolonged combat. Also, it will be unnecessary to have an additional fuel tank for the jump engines system. In weightlessness, this may suddenly be the main way to move from one point to the other at a point in the B arm. The difference between the 1st and 2nd models is in the armament.
+
+Although rocket attacks are rare in space combat, the presence of standard manipulators may be important in unlocking blocked sections where rough myomers will be more important than accuracy. So the final decision of the developers is to leave the standard brushes unmodified. Of course, specialized space brothers-armoured combatants lose out on the firepower of conventional frontal models, but win in terms of service life and maneuverability in open space. So we are confident that these models will find their grateful buyer as well.
+
+Trooper 2 1 10 Trooper 3 1 10 trooper 4 1 10 Weapons Loc Heat Swarm Mek Squad 0 Attack Swarmed Mek Squat 0 Stop Swar m Attack Squad0 Leg Attack squad 0 TAG (Light) (Body) Squad 10 Flamer [BA] (Right arm) Squat 3 Flamer (BA) (Left arm) squad 3 Equipment Loc BA Manipulators [Manipulator (Basic) (Left arm)
+
+The speed of the 32 km/h is not only surprising the opponent with quick flank by-runs, but also without any particular problems to carry out enemy equipment's roy attacks in a dense urban development. The ability to run fast in city conditions is more important than the ability to jump far. So after serious debate it was decided to abandon the jump engines and radically increase the firepower. Let's see what we got. The main weapon of "Flame Dragon" is two standard firearms .
+
+And this impressive set of laser-lighting equipment in the torso of the suit completes this impressively. The artillery will thank you for the precise tip. The second Dragon Fury model, as you may remember, changes the accents a little: Dragon Fure DRF-02 Base Tech Level: Standard (IS) Level Era Experimental - Advanced - Standard 3070+ (Jihad -) Tech Rating: E/X-X-F-E BV: 258 Cost: 1.96 C-bills: (Unknown) Source Movement: 3/3 Internal: 4 Armor: 40 Advanced Internal Armor 1 1 10 Trooper 1 10 Squad Squad 2 Trooper 3 1 10 trooper 1 Squad 3 Squad 1 Trooper 4 1 10 Weapons Heat Squad Sighters (Left) Squad (Light) Squads (Last) Squadrons (L Left) Squar 0 Weight (List) Squader 0 Weigh (Lost) Squid (Lest) Squard (Lefth) Squadier 0 Weapons (L) Squading Squad) Squadra (Leave) Squat Squader (Ligh) Squadd (Lighter) Squared (Leg) Squade) Squador 0 (Legality) Squadir 0 (M (L
+
+The other equipment is identical to the Dragon Flame. Thus the Fury is not so deadly to enemy infantry, but much more universal. The enemy's armor technology, as well as the mehams, should be feared for so many impressive roy attacks. Yes, the standard 50 rounds of ammunition implies greater autonomy. The situation on the battlefield is rarely fully predictable and it is difficult to say which of the two models is better.
+
+Now the super-lightweight diversion armor is coming to the scene! Although the idea itself has long been stirring the minds of our prospective development department, it is only through recent research that we have been able to bring raw prototype samples to mass production. Strictly speaking, the market for super- lightweight armor... is depressed. It seems that developers and customers from the military industry don't really know what they want to get.
+
+Base Tech Level: Standard (IS) Level Era Experimental - Advanced - Standard 3070+ (Jihad -) Tech Rating: E/X-X-F-E BV: 90 Cost: 1,800,000 C-bills Source: (Unknown) Movement: 3/3/3 Internal: 4 Armor: 8 BA Stealth (Improved) Internal Armor Trooper 1 1 2 Trooper 2 1 2 trooper 3 1 2 Troper 4 1 2 Weapons Loc Heat Swarm Mek Squad 0 Attack Swarmed Mek Squat 0 Stop Swar m Attack Squad0 Leg Attack squad 0 Machine Gun (Light arm) Squad
+
+The "shadow" of the first model combines low visibility, maneuverability and mobility. All this is complemented by fairly long range weaponry. The improved stealth armor will help to remain unnoticed and survive the bulletline if something goes wrong. The maximum speed of 32 km/h and the ability to jump to 90 meters gives the fastest movement without losing speed on the relay. The built-in right-hand light bullet for carrying a weapon at a distance of up to 180 meters including the standard level. Of course, it would not be possible to jump faster than the model with the presence of the jump engines.
+
+Advanced 3070-3078 (Jihad) Standard 3079+ (Jihat -) Tech Rating: E/X-X-F-E BV: 93 Cost: 1,400,000 C-bills Source: (Unknown) Movement: 4/4/1 Internal: 4 Armor: 8 BA Stealth (Improved) Internal Armor Trooper 1 1 2 Trooper 2 1 2 trooper 3 1 2 Weapons Loc Heat Swarm Mekad 0 Attack Swarmed Squad 0 Stop Swar m Attack Squad0 Leg Mekad Attack squad 0 Equipment Location Manipulators [Armored Gloves] (Left arm) Squad BA Manipulaters [Armoured Glovs] (Right arm) squad Mechanical Jump (Bump) Squader
+
+In the form of an armored infantry, this does not allow for roy attacks from the jump, although the possibility of jumping by 30 meters still remains. However, thanks to this innovation, the maximum speed of the run has increased to an unprecedented 43 km/h. Now not every ground technique can catch up with our divers across the crossed terrain. As a weapon, a standard rifle was chosen. The maneuver of the first model "Teni" and the superior cavalry on the second hooks.
+
+I've learned that the armor picks have an enlarged version of the needle, which also has charges that burn when in contact with the air! A we will build our humanity, without vices and political prostitutes! A. Kereneski (S) DELmar Academician Messages: 3645 Registered: 07 Aug 2009, 23:22 Source: Bryansk Thank you (a): 2741 times. Thank you: 855 divided. Return to the beginning to Show messages for: All messages 1 day 7 days 2 week 1 month 3 month 6 months 1 year By sorting the time of posting Headlines for age loss of posts: 2 Striking the Web site: 1 Strikers from the World War II World War I Battlefields World War III Battlefield and World War IV Battlefield Battlefield Forums World War War II Battlefield Conference and World Battlefield Games World War One Battlefield Forum.
+
+Currently, this forum is being viewed: no registered users and guests: 1 List of forums Our team • Delete conference cookies • Time zone: UTC + 3 hours [ Summer time ] Created on the basis of phpBB ® Forum Software © php BB Group Russian support for php

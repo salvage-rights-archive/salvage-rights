@@ -3,105 +3,30 @@ Source file: pages/conclave_aventura/conclave_aventura_dl_panfleto_alpha_strike_
 Title: Panfleto_Alpha_Strike_-Regras%252BTabela%252Btrena.pdf
 Source URL: https://www.mediafire.com/file/1fe3a0o78670wjb/Panfleto_Alpha_Strike_-Regras%252BTabela%252Btrena.pdf/file
 Source language: Portuguese (pt)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 13346 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (13346 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://www.mediafire.com/file/1fe3a0o78670wjb/Panfleto_Alpha_Strike_-Regras%252BTable%252Btrena.pdf/file
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/conclave_aventura/conclave_aventura_dl_panfleto_alpha_strike_regras_252btabela_252btrena_20261218.pdf
-TITLE: Pamphlet_Alpha_Strike_-Regras%252BTable%252Btrena.pdf
-Card Reading (Combat Card) Overheating Translated by Erivaldo Fernandes and Erik Israel Salcedo Silva.
-                                                                    Many `mechs have an Overheat value
-       Unit type. Code that defines mech type.             (OV) in your letter. This number reflects the fact that many
-                                                                    `mechs only fire in safe mode. A pilot
-         Unit size. (each number represents one can push your machine to its limits to cause damage
-category. For example 2 is medium.) extra, however this will overheat it, interfering with
-                                                                    weapons systems.
-            "Target Motion Mod" Speed Modifier Using Superheat Value
-of movement, this value is what defines the target number of The player must announce overheating before the
-attack to hit a mech.                                        attack be made. A unit can use from 0 points
-                                                                    to the maximum value described in Overheating (value
-           Movement, defines how many inches the mech can move after the letters OV). In the case of a good attack
-move on your turn. The number followed represents success, causes extra damage at short and medium range
-how many inches the mech can move. For example: 6" equal to the superheat points used. For
-                                                                    For each point used, a heating point is
-            When a "J is behind the number or there is an added on the heat scale, if the unit is on the
-number with j below the movement, this indicates that water, reduces the heat scale by 1.
-unit can perform the jump move action.                    Marking the Heat.
-                                                                    The numbered boxes with the letter "S" to the right of the
-                  Defines whether the target is Short, Medium or Long Overheating (OV) represent the heat scale
-distance from the shooter, each distance has a unit modifier. The value marked on superheating is
-of different shooting difficulty, value in parentheses.              added to attacks and subtracted from the total
-(S= Short / M= Medium / L=Long.) inches of unit movement. Remember everyone
-                                                                    effects are only considered in the Final Phase,
-           Each distance has a damage value, the number of which is therefore any penalty will only be applied on the turn
-below the distance, when hitting the shot, apply this value.          following.
-                                                                    Shutdown
-      "Over heat" this value defines that the mech can expend The maximum heat level on the scale is 4, represented
-a value equal to your OV to increase your current damage on the token with the letter "S", a unit with this level
-at +1. adding the value to your heat scale.                       on the heat scale will not be able to move or attack in
+Source: https://www.mediafire.com/file/1fe3a0o78670wjb/Panfleto_Alpha_Strike_18pdf TITLE: Panfleto/Alpha _Strike_-Rules%252BTable%251Btrena.pdf/file LIVE FETCH: 20261218090000 UTC FILE: pages/conclave_adventure/concluse_advance_dl_panfleto _alpha_strike_regras_252Table_251btrena_202612pdf TIGLE:Panflete_Alfa_Strake_18Table %252bTable percent252 Btrena .pdf File type Read (Cart of Combat) Submission by Devaldo Fernandes and Erik Israel Salcedo . However, this is a type of firearm damage that can cause a number of firearms in the category of firepowered vehicles.
 
-next turn. It will be turned off suddenly,
-                  The heat scale goes from 1 to 4. Each time you attack a powered-down unit, you receive a
-heat increases, the value is adding to the Hit difficulty modifier of -4 and ignores any hit modifier.
-in the Mech's shots. (Add 4 heat points, turns off the mech.) movement. (target TMM)
-                                                                    Cooling
-   Armor, all damage is subtracted from this value.                     Heat levels will only decrease in the following
-                                                                    cases:
-    Structure, at the end of the Armor value, the damage becomes *A unit that starts and ends a turn
-be subtracted from this value.                                          switched off, in the Final Phase it reduces its heat level
-                                                                    to 0.(ZERO)
-        Pilotage Value of the unit.                              *A unit that does not make any attacks with
-                                                                    weapons reduces its heat level to 0.
-                                                                     Battletech is a brand of publisher Catalyt Game Labs,
-                                                                     with all rights reserved. This is a translation
-                                                                     unofficial by Erivaldo Fernandes and
-                                                                     Erik Israel Salcedo Silva For use
-                                                                     personal and non-commercial.
- Initiative Phase The 3 standard movement types are: Step3: Checking range
-Each player rolls 2d6, highest result wins Stand still.                                                  To check the range simply check the value in
-the initiative for that turn. Due to inch movement on the ruler or the amount of inches indicated
-If combat is considered simultaneous, the Do Not Move mech sets its attack by -1. (makes it easier to keep in mind.
-The winner of the initiative executes the movement and the one hit also at -1.) Step4: Determining attack value
-attack after the player with the most initiative. The attack value will depend on the sum:
-low, this reflects knowledge of the Move situation on the ground.
-tactic.                                                                                                             Piloting (Skill) + Distance Mod. + target's MMR + Variables.
-                                                  Moving your mech on the ground does not affect its attack, but
-Movement Phase depending on your speed (TMM), this affects the Check the table to check the modifiers.
-The player with the least initiative moves one ability to be hit. (Adds the MMR value Step5: Playing to attack
-its units first and alternates with the in the calculation.) After checking the previous step and determining the
-player with the highest initiative, the player with the number of hits, roll 2d6, if the result is equal or
+"Target Movement Mod" Speed Modifier Using the Movement Overheating Value, this value which defines the player's target number must announce overheating before the attack to hit a mech. An attack is to be made. A unit can use 0 points to the value m xm described in Overheat (Motion Value defines how many inches the mech can move after the letters OV). In the case of a good attack moving in its turn. The number followed represents damage done, causes extra in short and medium distance how many inch the mech may move. For example: 6" equal to the overheat points used. For each point used, a heating point When a "J" is drawn from the heat scale or h is added to the heat ladder, if the unit number of movement is below this, this indicates the heat grid scale, which is 1.
 
-The highest initiative must move the last unit.   Jump.                                                        greater than the target number, the attack was a success, if
-                                                                                                                 otherwise it will be a failure. A value of 12 in the result of 2
-Combat Phase Moving your mech with a jump is only possible if your data is always considered a hit.
-Likewise, the player with the smallest chip has marked a `J on the card. The value of Step6: Determining and applying damage
-initiative attacks first, but no longer jumping is marked with the J, jumping ignores all The amount of damage applied varies depending on the range
-It is necessary to alternate, you can attack with all obstacles, after the jump the mech can position itself for the attack, in the units record it is possible to check the damage
-units, followed by the player facing either side, jumping makes it difficult for a unit to cause damage depending on the distance.
-greater initiative. All attacks and damage are hit with a +2 modifier to the roll. Skip Attacks that hit a unit's rear arc always
-resolved, but penalties and consequences affect the ability to be hit in MMT+1.                   deal +1 more damage in total.
-damage from this turn will only be applied in Step7: Play to determine critical (if applicable)
-Final Phase, therefore units that could, Face (Front) Front Whenever the damage is sufficient to damage the structure
-this turn, they will still be considered destroyed. After executing the movement inside a mech or vehicle, roll 2d6 and consult the table
-can attack normally.                       unit can change its face to critical. If the critical is applied, mark the rolled effect
-                                                  direction you want, this sets it to on the token and it will be active on the next turn.
-Final Phase which side will be your shooting arc.
-Now apply all the reducers and remove the ____________________________________
-action markers, also remove the Mechs Resolving Back Attacks
-destroyed from the field. After this phase, restart
-sequence through the initiative phase.              The sequence for resolving an attack is as follows:
-       Below are details of the rules: Step 1: Checking LDT (Firing Line) Calculation Example:
-                                                  To check the Line of Fire simply draw a Chameleon jumps and shoots an Atlas, which is
-                                                  straight line between the attacking unit and the target unit. If the average distance. The Atlas standing behind a
-                                                  Less than a third of a unit is visible to the rubble line and will fire in return.
-                                                  Shot is considered blocked if more than 6" of forest
-                                                  are interposing, it will also be considered as Charmeleon (PV24) / Atlas (PV19)
+The numbered boxes and the letter "S" to the right of the Define if the target is the Short, m Day or Long Overheating (OV) represent the heat scale distance from the shooter, each distance has a unit modifier. The value marked on the overheating of different shooting difficulty, value in pairs among them. Added to the attacks and subtracted from the total of (S=Short / M=M=M dio / L=Longo.) inches of the unit movement.
 
-blocked, adjacent units will always be considered
-                                                  with LDT valid for each other, mechs at water level 1 Skill 4 (Fixed base for both.)
-                                                  will be considered in partial coverage, mechs at level 2
-                                                  of water will be considered fully submerged (so Movement Jump +2 / standing still -1
-                                                  LDT blocked). In the case of using obstacles, elevations of
-                                                  value 1 between target and attacker provides partial cover, TMM Atlas 1 / Chameleon 2 (+1jump)
+"Over heat" this value defines that the mech can spend the maximum of n heat on scale 4, representing a value equal to its OV to increase its current damage on the S-shaped chip, a unit with this n value in +1. by adding the value to its heat scale. on the heat scale n it can move or attack in the next turn. It is suddenly turned off, the heat range goes from 1 to 4. Whenever attacks on an off unit, it receives a heat increase, the value adding up the difficulty of the Acerto unit of -4 and ignores any modifier of the Mech's shots. (Adding up 4 heat points, turn off the mech.) movement. (TMM of the target) Cooling Armour, subtracting all of this damage.
+
+The unit's piloting value. *A unit that does not make any weapons attack reduces its heat value to 0. Battletech a trademark of Catalyt Game Labs, with all rights reserved. This is a translation by Erivaldo Fernandes and Erik Israel Salcedo Silva for personal and commercial use.
+
+Each player plays 2d6, the highest score is won by Stay Still. To check the range simply check the value in the initiative of that turn. Because the movement of inches in r gua or the number of inces indicated and the fight is considered simultaneous, the mech N the move adjusts its attack at -1. (easy to be on the chip.
+
+Step 5: Sum the value of TMM Step5: Playing to attack your units first and alternating with the one in the calculation.) After checking the previous step and determining the player with the largest move, the player having the most moves, play 2d6, if the result is equal or the largest moves must move the last move. Jump. A move above the target number was a success, if not a failure.
+
+Similarly the player with the smallest chip has scored a `J in the cart o. The value of Step6: Determining and applying the damage initiative attacks first, but n the most jump this is marked with the J, jump ignores all A The amount of damage applied varies according to the range needed to alternate river, can attack with all hindrances, aps the jump the mech can position itself from the attack, on the chip of the old damage units check the units, followed by the player forward to any side, jumps difficult its total that a unit causes according to distance. major initiative. All attacks and damage s tack with a +2 modifier in the roll.
+
+When the damage is sufficient to damage the structure in this turn, it is considered destructive of the still After the internal movement of a mech or vehicle is performed, play 2d6 and check the table to be able to attack it normally. unit can change its face to critic. If the critic is applied, mark the scrolling effect to say what you want, this sets for the chip and it will be active in the next turn.
+
+The sequence to resolve an attack is as follows: Step1: Verifying LDT (Shot Line) Example of Calculation: To verify the Shot Line simply draw a One Chameleon jump and shoot on an Atlas, which is a straight line between the attacking unit and the target unit. If the distance is m day. The Atlas standing detr s of one less than one has that of a unit is close to the rubble line and would have shot in response. Shooting is considered blocked if more than 6" of forest are intersecting, it is also considered as Charmeleon (PV24) / Atlas (Pv19) blocked, adjacent units are always considered to be the blocked
+
+With LDT v dealing with each other, mechs in nvel 1 of the Skill 4 (Fixed Base for both.) be considered to be partially covered, meches in n vel 2 of the Guess be considered fully submerged (hence Jump +2/Stand motion -1 LDt blocked). In case of using obstacles, raise es of a value 1 between the target and the attacker provide partial cover, TMM Atlas 1 / Chameleon 2 (+1 jump) raise es by 2 or greater completely block the LD T. Step2: Checking ground arc +2 Cover / +2 cover Check the front line to see if the mech can shoot or n according to the type of game medium (r or n M2 +2 M2 / M2 Damage Distance +2.
+
+Target number: NA 11 / NA 10 The Chameleon can hit the shot, rolling 11 or more, and cause 1 point of damage, j the Atlas hits 10 or more and causes 2 points of damage. * Measured in inches. With a r gua calculates as 2.5 cm for every 1" (polygraph).

@@ -1,0 +1,249 @@
+SOURCE: https://puntonadir.foroactivo.com/t2094-hitos-battletech-jdr-desarrollo-y-autobombo
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/puntonadir/puntonadir_t2094_t2094_hitos_battletech_jdr_desarrollo_y_autobombo_20261218.html
+TITLE: Hitos-battletech JdR, desarrollo y autobombo
+
+|
+¿Quieres reaccionar a este mensaje? Regístrate en el foro con unos pocos clics o inicia sesión para continuar. |
+El punto de encuentro de los aficionados a Battletech
+|
+Índice   Últimas imágenes   Buscar
+Buscar |
+|
+Resultados por: Mensajes Temas |
+Búsqueda avanzada |
+Registrarse   Conectarse   |
+|
+|  ::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+Hitos-battletech JdR, desarrollo y autobombo
+|   |
+|
+4 participantes
+|
+Autor | Mensaje |
+Britait
+Mensajes : 537
+|
+Tema: Hitos-battletech JdR, desarrollo y autobombo    Sáb Jun 02, 2018 12:44 pm | |
+|
+El sistema de hitos-battetech esta quedando genial. Tras dos sesiones "de verdad" y un par de meses de pruebas. Tengo un sistema versátil con mas peso narrativo que mecánico.
+El Hitos trae de fábrica unos huecos enormes, y no es cosa mia, mas de uno me ha dicho lo mismo. Sin embargo estoy supliendo esos huecos con mecánicas del interlock (CP2020) que es muy compatible con la mecánicas 1-10 del Hitos.
+Hitos adolece de un uso intensivo y a mi parecer abusivo de los Aspectos, teniendo en cuenta que en realidad llevo dos fichas (una para el personaje y otra para el mech) me junto con 30-50 Aspectos, y pierden la gracia, los jugadores quedan saturados con tanta frasecita ambigua.
+He eliminado los Aspectos de atributos y sustituido los de habilidades por Especialidades, que son situaciones o campos dentro de la habilidad donde el personaje tiene mas vicio y por ello tirará pillando el dado máximo en los 3D10.
+Una habilidad ejemplo es Atléticas, que puede tener de especialidad "correr de la pasma" y "cachas" que crea algo como rasgos de personaje que cumplen la función que antes hacían los Aspectos.
+No he eliminado los Aspectos del todo, pues me gustan pero sin abusar de ellos. Existen puntos para comprar Aspectos y un personaje como máximo tendrá unos 4-6 Aspectos en su personaje y tal vez la mitad en el mech.
+El sistema de combate de mechs es increible, me hypeo a mi mismo de como funciona. He eliminado las localizaciones clásicas de battletech y los puntos de blindaje van por 4 "barras de vida" que tiene cada mech y que se van vaciando conforme recibe daños. Todas las armas tiran de uno a cinco D6s para hacer daño, se descuenta una RD intrinseca que depende del estado del mech, y lo que entre va mellando armadura y bajando su RD. Con este sistema las armas pequeñas apenas hacen daño a menos que se lancen a puñados, y las grandes en una buena tirada pueden pulirse una barra de vida o dos.
+Los mechs además se cubren, convirtiendo el sistema en algo mucho mas parecido al X-COM que al clásico battletech. Por ahora no he usado tablero y solo he jugado combates de uno contra varios, falta ver como se porta en una refriega de varios contra varios donde seguramente si tenga que usar un sistema de mapeo elemental, sin llegar a ser tactico.
+El sistema de críticos aun no está terminado, pero tengo claro que cada 6 en el D6 de daño aumenta en uno la gravedad del crítico. Para los críticos si se tira localización y consultar que tiene el mech allí que pueda explotar.
+Todo funciona bien en partida y explicandole a los jugadores, pero tengo que escribir todo esto, y ese es el principal problema: el primero que no se fia de que el impresentable del autor termine la obra, soy yo xD
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Cris-Kell
+Mensajes : 191
+|
+Tema: Re: Hitos-battletech JdR, desarrollo y autobombo    Sáb Jun 02, 2018 1:53 pm | |
+|
+Como experto en CP2020, si otro me llega a decir que Interlock y hitos son "compatibles" lo escamocho aplastándolo con mi Thunderbolt con retrorreactores.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Contenido patrocinado
+|
+Tema: Re: Hitos-battletech JdR, desarrollo y autobombo    | |
+|
+|
+|
+|
+|
+|
+Wintermute
+Mensajes : 3530
+Localización : New Aragon
+|
+Tema: Re: Hitos-battletech JdR, desarrollo y autobombo    Sáb Jun 02, 2018 2:07 pm | |
+|
+Aborrezco Hitos con todo mi ser (bueno... y FATE). No puedo evitarlo.
+Me acaba de bajar el Hype a los pies.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Wintermute
+Mensajes : 3530
+Localización : New Aragon
+|
+Tema: Re: Hitos-battletech JdR, desarrollo y autobombo    Sáb Jun 02, 2018 2:22 pm | |
+|
+Rectificando lo ultimo puesto. Y ya mas centrado y analizado en profundidad lo publicado, añado...
+Efectivamente al menos has "apañado" alguno de los principales inconvenientes de ese sistema. Lo de reducir los Aspectos a Especialidades me parece un acierto, eliminas de eso modo la capacidad super-humana de los Pjs de Hitos de sacar siempre las tiradas rascando Aspectos de donde se pueda.
+Aun así...  Sigue siendo un sistema tan "etereo" que me veo a tus jugadores abusando de su Especialidad en "Cachas" para todo lo que requiera fuerza fisica. Y ni me quiero imaginar como haya especialidades similares reelacionadas con el BattleMech (la Habilidad "Fantasma" de los Kell puede quedar en mantillas comparado con las capacidades de algun Pj de los que se creen de base). Y eso con los de 4 a 6 aspectos (¿hasta 6?!!!. Por el amor de Diox!. Si con tres "bien puestos" todos los demas les van a sobrar!!).
+Eso sí: el sistema de combate que presentas me parece innovador, rapido, y chulo (me recuerda un poco al Diagrama de Daños d elos Pjs de MechWarrior 2). ¿Como afecta los diferentes "niveles de herida" al Mech?. ¿Solo reduce su RD?. Lo pregunto por si tambien afecta al daño que causa o a su movimiento.
+Britait escribió:
+Todo funciona bien en partida y explicándole a los jugadores, pero tengo que escribir todo esto, y ese es el principal problema: el primero que no se fia de que el impresentable del autor termine la obra, soy yo xD
+...Oño!. una vez que has empezado, echa el resto y acábalo!.
+Críticas vas a tener siempre (con los sistemas de rol a gustos colores ), pero... ¡Demonios!. Tener una gran idea y dejarla a medias, eso si que es de delito.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Britait
+Mensajes : 537
+|
+Tema: Re: Hitos-battletech JdR, desarrollo y autobombo    Sáb Jun 02, 2018 4:56 pm | |
+|
+Los puntos de drama los he reducido al mínimo. Una reserva común para todos los jugadores, empezando con un punto por cada jugador, y no se recuperan de escena a escena o de sesion a sesion.
+Tengo tres jugadores, asi que empezaron con tres puntos de drama. En dos sesiones solo usaron uno y les condeci otro cuando hice que un firestarter se despeñara al fallarle los retros (tiene un aspecto llamado "retros defectuosos"), así que tienen 3 puntos de drama para todos, no los gastan a lo loco y los guardan para los momentos decisivos.
+Las especialidades de momento no les prestan mucha atención pero es porque jugamos online y no he terminado aun la ficha de personaje, asi que no tienen claro aun que pueden hacer y que no. Al no repetir tirada sino simplemente hacerlas tirando a dado máximo, se reduce mucho el overpower que dan los Aspectos en el hitos.
+Se tienen unos 18 puntos para atributos y 26 para habilidades, muchas menos de los 20/35 del juego original, eso reduce muchisimo los valores de las habilidades haciendo que lo normal sea tener un 3 o un 4 y que los valores superiores a 5 sean raros.
+Hay mucho hater del hitos y me estoy dando cuenta cuanto mas lo pregono, yo pensaba que seria moderno e indie y de moda xD
+El sistema original me parece chetadisimo, pero he ido capandolo hasta hacerlo mas mundano, tal vez demasiado.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Uriel
+Mensajes : 5539
+Localización : Alpheratz
+|
+Tema: Re: Hitos-battletech JdR, desarrollo y autobombo    Sáb Jun 02, 2018 6:34 pm | |
+|
+Me pasa como a Wintermute, no soy el mayor fan de los sistemas de juego moderillos (eso de los aspectos y demás me horroriza). Pero me parece una iniciativa la mar de interesante, en especial con hitos que es un sistema multiambiental y realmente puede quedar bastante resultón.
+No dejes de comentarnos como va la cosa y, sobre todo, como has hecho la adaptación. Me atrae especialmente saber como resuelves los combates de 'Mechs.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Wintermute
+Mensajes : 3530
+Localización : New Aragon
+|
+Tema: Re: Hitos-battletech JdR, desarrollo y autobombo    Sáb Jun 02, 2018 8:11 pm | |
+|
+Britait escribió:
+Tengo tres jugadores, asi que empezaron con tres puntos de drama. En dos sesiones solo usaron uno y les condeci otro cuando hice que un firestarter se despeñara al fallarle los retros (tiene un aspecto llamado "retros defectuosos"), así que tienen 3 puntos de drama para todos, no los gastan a lo loco y los guardan para los momentos decisivos.
+Hombreeee. Eso ya suena a otra cosica.
+Ahí se nota que tienes el sistema bien controlado, aunque sea capando el uso de los punto de Drama. Que yo he estado en partidas en las que teniamos mas puntos de dramas que fichas en una partida de poker y eso era un "tira y sigue" insoportable. Aqui incluso veo un uso mas que adecuado de los Aspectos negativos (lo de los "retros defectuosos" suena genial!). Aunque entiendo que son Aspectos asociados al Mech y no al Pj.
+Uriel escribió:
+Me pasa como a Wintermute, no soy el mayor fan de los sistemas de juego moderillos (eso de los aspectos y demás me horroriza).
+¡¡Ooooostras!!. Menos mal!. ¡Que alegria me acabas de dar!.
+Pensaba que el "raro" era solo yo. En mi club de rol es como navegar contra-corriente...
+Britait escribió:
+Hay mucho hater del hitos y me estoy dando cuenta cuanto mas lo pregono, yo pensaba que seria moderno e indie y de moda xD
+Yo soy Hater de todo por naturaleza. Pero lo de las modas en el rol es un no parar. Y ya no se como deir que "nuevo" no significa siempre mejor. Ultimamente, si no juegas a sistemas nuevos no estas "a la moda". Hasta los juegos de rol antiguos se tienen que poner ahora el titulillo de "OldSchool" para estar a la moda.
+Britait escribió:
+El sistema original me parece chetadisimo, pero he ido capandolo hasta hacerlo mas mundano, tal vez demasiado.
+Pues mira no. Creo que has acertado y de lleno al limitarlo tanto que los personajes han dejado de llevar "superheroes" volviendolo un sistema util pero sin llegar a perder la agilidad y sencillez que caracteriza al sistema. El problema es -precisamente ese abuso que se hace normalmente de los puntos de Drama reponiendose en cada sesion y los numerosos e interpretables Aspectos- con el unico fin de que no se fallen las tiradas y la aventura progrese en una direccion. Cuando se esta olvidando que la aventura se disfruta jugándola, acabe bien o acabe mal. O se acabe yendo el argumento por donde sea.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Britait
+Mensajes : 537
+|
+Tema: Re: Hitos-battletech JdR, desarrollo y autobombo    Sáb Jun 02, 2018 11:24 pm | |
+|
+Wintermute escribió:
+Creo que has acertado y de lleno al limitarlo tanto que los personajes han dejado de llevar "superheroes" volviendolo un sistema util pero sin llegar a perder la agilidad y sencillez que caracteriza al sistema. El problema es -precisamente ese abuso que se hace normalmente de los puntos de Drama reponiendose en cada sesion y los numerosos e interpretables Aspectos- con el unico fin de que no se fallen las tiradas y la aventura progrese en una direccion. Cuando se esta olvidando que la aventura se disfruta jugándola, acabe bien o acabe mal. O se acabe yendo el argumento por donde sea.
+Totalmente de acuerdo! El sistema mola y es rapido y sencillo y te deja rolear sin usar una mecanica pesada, pero tiene una sobredosis de herramientas para que los jugadores hagan lo que quieran sin posibilidad de fallo que rompe todo el espiritu de juego.
+Estoy montando un blog donde ir colgando entradas, me parece la mejor forma de organizarme, escribir las reglas y ademas airearlas a los demas.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Britait
+Mensajes : 537
+|
+Tema: Re: Hitos-battletech JdR, desarrollo y autobombo    Dom Jun 03, 2018 11:49 am | |
+|
+Se pueden tener aspectos asociados al pj, al mech e incluso a objetos de equipo. Puedes tener un CPP con un aspecto "lo mismo explota" colgando xDD
+Esos aspectos negativos se llaman complicaciones en el hitos original, aunque yo estoy por llamarlos "limitaciones" que me suena mas claro.
+Para no volverme loco contando puntos de drama ni repitiendo tiradas, lo que hago es que meto tambien rasgos en el sistema, que son aspectos pasivos que no tiran drama y estan siempre activos. Suena raro no? pues son los rasgos de to la vida "forrao" "cachas" o "cojo de una pata"
+He creado un blog para ir soltando el rollo a plazos, porque el dia que escriba esto entero inventaron el K-F y todo, asi puedo ir liberandolo a trozos. Estáis invitados a pasaros por el y leer lo que vaya poniendo poco a poco. Tengo material ahora mismo para unas 15 entradas pero las tengo que ir escribiendo.
+https://hitos-battletech.blogspot.com/
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Contenido patrocinado
+|
+Tema: Re: Hitos-battletech JdR, desarrollo y autobombo    | |
+|
+|
+|
+|
+|
+|
+|
+Hitos-battletech JdR, desarrollo y autobombo
+|   |
+|
+Página 1 de 1 . |
+|
+Temas similares
+| |
+|
+Temas similares
+| |
+|
+»  Campaña de Hitos-battletech en facebook
+»  Mapa 3D en desarrollo
+»  Battletech HQ
+»  BattleTech, de HBS
+»  Fauna de Battletech
+|
+|
+Permisos de este foro: | No puedes responder a temas en este foro.
+|
+::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+|
+::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+|
+| Cambiar a:  Seleccionar un foro | |--Enlace GHP |   |--Alistamiento |   |--BattleTech en general |   |--Wolfnet |    |--ComStar News Bureau -CNB- |   |--Noticias y Novedades |    |--Solaris VII, el Mundo del Juego |   |--Valhalla |   |--El Coliseo |   |   |--ARENA: Duelo a muerte en La Trituradora |   |   |--ARENA: Mi gozo en un ocho |   |    |   |--La Arena de Xolara |   |--Battle-ROM |   |--Academia de MechWarriors de Sun Zhang |   |--Ciudad Solaris-Zona Internacional |       |--UN COLOR, UN DESTINO |       |--LOS MERODEADORES DE MONTGOMERY |       |--BARCELONA BLUES |       |--LOS CABALLEROS DE CAMACHO |    |--Galatea, la Estrella del Mercenario |   |--Biblioteca del ICNA |   |--Parada Militar, Ciudad Imperial, Luthien |   |--Defiance Industries, Hesperus II |   |--Hellespont 'Mechs Works, Planos de Construcción |   |--Parlamento de la Liga, Atreus |   |--Mercado Negro de Partheria, Murchison |   |--Equipo del Doctor B. Banzai |   |--Skobel MechWorks |    |--Núcleo de Memoria de Helm |   |--El Espíritu de la Perditecnia, Foro de Proyectos |    |--Primer Circuito     |--Hilton Head, Planeta Tierra         |--Normas Generales del foro Punto Nadir         |--Solicitudes al Foro Punto Nadir   |
+|
+|
+|
+|
+Crear foro  |  © phpBB  |  Foro gratis de asistencia  |  Denunciar un abuso  |  Cookies  |  ForoActivo.com
+|

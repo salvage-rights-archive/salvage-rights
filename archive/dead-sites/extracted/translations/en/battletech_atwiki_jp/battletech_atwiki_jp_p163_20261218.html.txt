@@ -3,304 +3,76 @@ Source file: pages/battletech_atwiki_jp/battletech_atwiki_jp_p163_20261218.html
 Title: 気圏戦闘
 Source URL: https://w.atwiki.jp/battletech/pages/163.html
 Source language: Japanese (ja)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 18641 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (18641 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://w.atwiki.jp/battletech/pages/163.html
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/battletech_atwiki_jp/battletech_atwiki_jp_p163_20261218.html
-TITLE: Air Sphere Combat
-Create new
-Create new page
-Creating a new page (other)
-Copy this page and create a new page
-Create a new page by copying another page in this wiki
-Create a child page of this page
-Create new wiki
-Edit
-Edit page
-Edit page (simple version)
-Change page name
-Edit page without displaying menu
-Change page viewing/editing permissions
-Change page edit mode
-Upload file to this page
-edit menu
-Edit right menu
-version control
-Latest version changes (differences)
-Edit history (backup)
-Upload file history
-Operation history of this page
-Page operation history for this wiki
-Page list
-Page list
-List of tags on this wiki
-Tags for this wiki (in order of updates)
-Automatic page movement
-bulletin board
-List of threads on this wiki
-List of threads on this page
-RSS
-Update information RSS for this wiki
-This wiki new page RSS
-help
-User guide
-Wiki Beginner's Guide (Basic Operations)
-Contact this wiki's administrator
-Contact the operating company (defects, failures, etc.)
-bulletin board
-Page search
-menu
-Battletech Japanese Rules @ Wiki
-Operation guide
-Create new
-Edit
-List of all pages
-bulletin board
-Registration/Login
-Page list
-Battletech Japanese Rules @ Wiki
-Operation guide
-Create new
-Edit
-List of all pages
-bulletin board
-Registration/Login
-Page list
-Battletech Japanese Rules @ Wiki
-bulletin board
-Page search
-menu
-Create new
-Edit
-Registration/Login
-Management menu
-Management menu
-Create new
-Create new page
-Creating a new page (other)
-Copy this page and create a new page
-Create a new page by copying another page in this wiki
-Create a child page of this page
-Create new wiki
-Edit
-Edit page
-Edit page (simple version)
-Change page name
-Edit page without displaying menu
-Change page viewing/editing permissions
-Change page edit mode
-Upload file to this page
-edit menu
-Edit right menu
-version control
-Latest version changes (differences)
-Edit history (backup)
-Upload file history
-Operation history of this page
-Page operation history for this wiki
-Page list
-List of all pages on this wiki
-List of tags on this wiki
-List of tags for this wiki (in order of updates)
-List of all comments on this page
-List of all comments on this wiki
-Automatic page movement
-bulletin board
-List of threads on this wiki
-List of threads on this page
-RSS
-Update information RSS for this wiki
-New pages on this wiki RSS
-help
-User guide
-Wiki Beginner's Guide (Basic Operations)
-Contact this wiki's administrator
-Contact the operating company (defects, obstacles, etc.)
-atwiki
-Battletech Japanese Rules @ Wiki
-atmospheric combat
-Battletech Japanese Rules @ Wiki
-atmospheric combat
-Last updated: February 4, 2024 10:36
-Bot (page name link)
--
-view
-Can only be edited by administrator
-*This item is not completed.
-Movement of air units is more complex than that of ground units. Different movement systems apply depending on whether the unit is operating in space, the upper atmosphere, or the lower atmosphere. Movement of aerospace units within the atmosphere is part of standard movement in microgravity (space); the following rules apply to movement in outer space and are the basis for all other aerospace movement.
-Battletech aerospace units (usually including fighters, airships, and fixed-wing support aircraft) change their position and location on the map sheet by applying thrust and controlling their speed. During the air movement phase of each turn, each player must choose how to apply thrust to manipulate the position of his units. As with ground units, players must declare which movement mode they will use when it is their turn to use air units. Unlike ground units, air units move in a specific order during the air movement phase. All dropship movements complete before other air unit movements. Small aircraft, fixed-wing aircraft, and airship support aircraft move next. Aerosphere fighters and regular fighters move last. Conventional fighters, airships, and fixed-wing support aircraft can only operate in the atmosphere (see Intraatmospheric Travel, p. 78).
-movement in space
-thrust point
-Direction
-Special movement mode
-High G maneuver
-stack limit
-Movement within the atmosphere
-high altitude movement
-low altitude movement
-movement in space
-Unlike ground units, air units do not spend movement points (MP) to enter a hex. Instead, it has a speed value that indicates the number of hexes it must move.
-In the frictionless vacuum of space, a moving unit moves in a straight line at a constant speed unless affected by external forces. This force can change speed and direction. It may be a natural force, such as gravity, or a generated force, such as the thrust of an engine. A similar principle applies in the atmosphere, where momentum passes from one turn to the next. However, atmospheric frictional drag will ensure that the unit slows down unless engine thrust is applied.
-direction of movement
-Air units advance into the hex they are facing. It cannot move backwards or into another hex without first turning around (see below).
-movement subphase
-During the Air Movement Phase, each type of unit moves in its own subphase. Units of a single type (fighters, dropships, etc.) only move within their subphase, regardless of player initiative. In each subphase, the rule of uneven number of units is applied. The list below shows the subphases of movement in order (all players start at 1, resolve all moves and move to 2, etc.).
-Turns 1-5
-initiative phase
-movement phase
-Atmospheric movement phase
-1.Dropship subphase
-2.Small ship subphase
-3.Fighter subphase
-weapon attack phase
-melee attack phase
-heat phase
-end phase
-Turn 6
-initiative phase
-movement phase
-Atmospheric movement phase (atmosphere)
-1.Dropship subphase
-2.Small ship subphase
-3.Fighter subphase
-Atmospheric movement phase (space)
-weapon attack phase
-melee attack phase
-heat phase
-end phase
-Repeat this every 6 turns thereafter.
-thrust point
-Each mobile unit has two thrusts. Safe Thrust is the number of Thrust Points a unit can expend during a turn without suffering any adverse effects. Maximum thrust is the maximum number of thrust points that a unit can expend in one turn, and is 1.5 times the safe thrust value (rounded up). Spending more thrust points than the safe thrust value reduces the maneuverability of the unit, making it more difficult to maneuver and increasing the difficulty of targeting enemy units (see Air Attack Power Modifier Table, p. 237).
-Airship support aircraft: Airship support aircraft also use low thrust. See P.204 Airship.
-Using thrust points
-In space, each unit moves at a constant speed and orientation unless engine thrust is used or affected by planetary gravity (see page 80). Thrust points can be spent at the beginning or end of a unit's movement to change its speed or heading. For simplicity, expending thrust does not consume the unit's fuel.
-speed change
-Each thrust point spent increases or decreases the unit's speed by 1. Air units do not have a maximum speed, but the size of the play area imposes a practical limit. Air units cannot move backwards, so their speed cannot be reduced below 0.
-Speed ​​changes made at the beginning of movement affect movement for the current turn. Speed ​​changes made at the end of a move apply to the next turn. Units that change their speed at the end of a turn cannot change their speed again at the beginning of the next turn.
-Direction
-Similar to ground units on the ground map sheet, air units in space use a hex map to control their movement, and all units must face one of the six sides of the hex in which they are placed. A unit's orientation (the direction its nose is facing) determines where it can fire and where attacks can be made against it. Under standard air unit movement rules, the nose direction and the unit's orientation (direction of movement) are the same.
-change of direction
+Source: https://w.atwiki.jp/battletech/pages/163.html LIVE FETCH: 20261218090000 UTC FILE: pages/bottletech_atwiki_jp/tattleteh_at Wiki_jp_p163_20261218.html TITLE: Atmospheric combat New page creation New page Creation New page designation Other) This page is created by copying new page creation This page was created by copy of other pages in this wiki This page has been created by subpage creation New Wikipedia creation Editing page editing Page editing Simple version) Page name changes Menu changes are not shown New page edits See/editing permissions This page's edit mode changes This page changes the first page of this wiki to the edit mode Upload files to the editor of the new page The right page shows the editor editing of the RSS Menu Editing version Controls This page updates the editor to the most updated edits This page allows the user to update the information on the user's profile This page will be the first link to the user page of the WikiRSSR This page moves to the page of Wikipedia This page
 
-Thrust points are used to reorient a moving unit by 60 degrees (1 hexside). The cost of thrust points required to change direction varies depending on the unit's current speed, as shown in the Turn Costs table. This cost increases if the unit is dealt critical damage. When speed increases above 10 points, the cost to turn increases by 1 thrust. If a unit does not have enough thrust to turn at its current speed, it cannot turn. Aerospace fighters and other units with a speed of 0 can turn as much thrust as is available within a hexside. When moving, dropships and small ships can change direction up to two hex sides before advancing at least one hex.
-Advance: Each unit must move through a number of hexes equal to its speed. Unless its speed is 0, an air unit must advance at least one hex before turning.
-Turnover cost table
-Current speed |
-Thrust cost |
-0-2 |
-1 |
-3-5 |
-2 |
-6-7 |
-3 |
-8-9 |
-4 |
-10 |
-5 |
-10+ |
-Increment by 1 |
-Special movement mode
-Air units can use certain optional special movement modes. Unlike ground units, air units can combine normal movement with special movements.
-Avoidance behavior
-Air sphere units listed in the evasive action modification table can spend 2 propulsion points to perform evasive actions, making it difficult for the opponent to target them. Increases the hit rate of attacks against units taking evasive action as shown in the table below.
-Airship: Airships cannot perform evasive maneuvers.
-Capital Missile: Capital missiles (standard and remote controlled versions) do not incur a hit penalty when fired by a unit performing evasive maneuvers.
-Fighters and Small Ships: If a fighter or small ship performs an evasive maneuver, it cannot fire any weapons (defensive systems not included) during that turn.
-Large Ships: If a large ship is taking evasive action, it can still fire at the opponent, but it takes a +2 hit penalty.
-rolling
-Air units can spend one thrust point to roll. This is an action that flips the left and right sides of the unit. This operation can be performed at the beginning or end of the air movement phase. Only one roll can be safely performed during each air movement phase. If a player makes a second rolling maneuver in the same phase, he must make a control roll (see page 92). Units may not roll during any other phase of the turn.
-Rolling maneuver is roughly equivalent to the rotation of a ground unit's torso/turret, and is useful in that it increases the unit's flexibility, especially when taking damage. In combat, this means that weapons equipped in the left arc will fire into the right arc, and vice versa. If it hits the left side armor, it will hit the right side armor. Similarly, critical damage that limits turns in one direction will limit turns in the opposite direction after the unit rolls.
-Atmospheric Flight: Units cannot roll in the atmosphere, but can perform half-roll special maneuvers (see Special Manoeuvres, p. 84).
-High G maneuver
-Air units and their pilots can only withstand a certain amount of G-forces before they are adversely affected. If the cost of a single thrust point (in a hex) to turn or change speed exceeds the unit's current Structural Integrity (SI), the maneuver may damage the unit. If the thrust points spent on a single maneuver are more than twice the number of uncrossed pilot/crew squares, that maneuver can cause damage to the pilot/crew. If the thrust used exceeds both values, the player must roll a die to determine whether both the unit and the pilot/crew have taken damage.
-If the thrust used exceeds the structural integrity, the controlling player must make a control roll (see page 92) and add the thrust points in excess of the unit's SI to the target number. If the roll is successful, the maneuver completes normally. If it fails, the maneuver is completed, but the unit takes 1 point of SI damage. For example, if a fighter with SI of 6 attempts a maneuver using thrust points of 8, which is 2 points higher than the fighter's SI, the pilot must succeed on the control roll with a +2 modifier (target number 7) or take 1 point of damage to the unit's SI.
-If the thrust is more than twice the number of uncrossed pilot/crew squares, the player must roll 2D6 against a number of targets equal to 2 + (2 x number of crossed pilot/crew squares) + excess thrust points.
-If successful, the pilot/crew is unharmed. If it fails, the pilot/crew is dealt 1 space of damage and the pilot must make an awareness roll (see page 41).
-stack limit
-Any number of units can be stacked in the same hex on the Space, High Altitude, and Low Altitude maps, regardless of which player they belong to. A collision may occur if one or more units in the same hex become uncontrollable (see Control Rolls, page 92).
-Landed Air Sphere Units: When an Air Sphere unit lands or crashes on a ground map, it follows specific ground stacking rules (see Ground Movement p.57 Stacking).
-Movement within the atmosphere
-Combat fought in planetary orbit almost inevitably spills over into the atmosphere. The following rules reflect this phenomenon.
-Intraatmospheric transport occurs at both high and low altitudes. High-altitude movement is more abstract, as there is virtually no interaction with ground units. Movement at low altitudes requires more complicated rules, as it brings air units into contact with ground units.
-When engaging in a battle near a planet, make the following changes to the space map (create a high altitude map) and rules. Designate one side of the space map as the surface of the planet. The four hexes above ground level are treated as the planet's high-altitude atmosphere, and the ground line is treated as low-altitude atmosphere (see Low-Altitude Travel, page 80). The fifth line is the boundary between space and the atmosphere.
-turn order
-A space turn represents one minute, so six atmospheric turns (normal Battletech turns, representing 10 seconds) are taken per space turn. During play, there are six atmospheric turns followed by one space turn, and units moving between the space map and the low-altitude map exit the current map at the end of that turn and enter the new map at the beginning of the next appropriate movement phase.
-For example, if a unit on a low-altitude map moves to altitude 11 during the air movement phase of turn 3, that unit is removed from that map at the end of that turn. The unit enters the first row of the atmospheric layer on the space map during the next space movement phase after the 6th atmospheric turn.
-space/atmosphere boundary
-The space/atmosphere boundary marks the watershed between the vacuum of space and the increasingly dense planetary atmosphere on high-altitude maps. Because it acts as a barrier, the boundary surface can damage or destroy players who enter the boundary hex. When entering an interface hex from a space hex, a unit must make a control roll applying the appropriate modifiers from the Reentry Table (up to 6) in addition to any other modifiers that may be applied.
-If the result is equal to or higher than the target value, the reentry is successful. The unit enters the destination hex and continues moving. If the result is less than the target value, the reentry will be a failure. The unit's speed becomes 0, it remains in the hex it entered the interface, and its movement turn ends. The movement turn ends. In addition, each point of failure width deals 5 points of damage to the nose (see Damage, p. 238).
-Currently, only vehicles that can expend 4 or more thrust points can move from an interface hex to a space hex. Uncontrollable units (including fighters) that enter the interface take 250 points of damage to the nose for each point of speed. The specific location is determined by the 2D6 dice on the hit location table.
-This damage is applied as a single hit to the affected area (and transferred to structural integrity, if appropriate). If an out-of-control unit enters the interface at zero speed, it takes 50 points of damage to the nose (or forward direction); its exact location is determined by the 2D6 roll on the Hit Area table.
-Bomb Critical Hits: Apply a +1 modifier to control rolls for each bomb critical hit taken by an aerosphere fighter (see Critical Hit Effects on Aerospace Units, page 239).
+Contact the operating company (including disabilities, disabilities) message board page search menu bottleneck japanese rules@wiki operation guide new creation edit complete page listing message board registration/login page listings bottlenecks japanese rule@wiki operations guide new generation edit complete pages listing messages board registration /login pages listings botleneck japanic operation rules@wikie message board search menu new generation updates registration/ login management menu new creation new generation page page lists new generation pages etc. copy this page and create new page list and copy the pages within this wiki create new pages and create a new tag this page is created new generation wiki edit edit edit page list editing page list easy edit page changes in the name of the new generation web page list changes in new generation editing this page edit edit this page editing the new changes in this page the right editing of this page this page changes the new edit this new generation of page edit this website edit this one page edit the new page edit right edition of this new page this new edit edit the most recent page edit these changes this page updates this page to this page page edit all the changes this new edition this page make this page change this page
 
-Door Critical: Whenever a small ship or dropship receives a door critical, it applies a +1 modifier to control rolls (see Critical Hit Effects for Air Sphere Units, page 239).
-Gravity: Gravity (see page 80) affects units within 10 hexes of the space/atmosphere boundary.
-Reentry table
-Situation |
-Modification (up to 6) |
-Engine damage |
-+1 for each square crossed |
-Thruster damage |
-+1 for each square crossed |
-No thrust |
-+6 |
-high altitude movement
-In atmospheric hexes of the space map, lift and drag significantly change flight dynamics, giving spherical dropships and spherical small ships a distinct advantage over fighters, aerodynamic dropships, and small aerodynamic ships. The rules below reflect this reality and apply only to atmospheric hexes 1 through 4 on the space map.
-All units operating in an atmospheric hex lose 2 Thrust points to increase their Speed ​​by 1. All units in an atmospheric hex automatically have their speed reduced by 1 at the end of each turn. If you want to reduce speed by more than 1 point during a turn, use standard rules.
-If a unit exceeds the safe speed for its altitude (see High Altitude Table, page 80), its speed deals 5 points of damage to its nose armor for each time it exceeds the safe speed.
-Restricted Units: Airships are prohibited from entering high-altitude maps, VTOLs are prohibited from entering low-altitude maps or high-altitude maps. Such prohibited movement automatically fails and the unit's player must immediately make a control roll.
-Conventional fighters and fixed-wing support aircraft can enter high-altitude maps, but only in the first row of ground hexes and the first row of atmospheric hexes. Propeller-driven fixed-wing support aircraft can only move one hex per turn when on a high-altitude map.
-High altitude table
-hex row |
-Altitude (km) |
-Maximum safe speed |
-Ground |
-0-17 |
-2 |
-1st row |
-18-35 |
-3 |
-2nd row |
-36-53 |
-6 |
-3rd row |
-54-71 |
-9 |
-4th row |
-72-89 |
-12 |
-Boundary |
-90-107 |
-15 |
-aerodynamics unit
-Aerodynamic Dropships, small ships, and fighter aircraft can operate at higher speeds than spherical ships by using their wings and other lifting surfaces to fly and maneuvering using ailerons, flaps, and rudders. Because atmospheric density and friction increase closer to the surface, a vehicle's maximum speed in an atmospheric hex on the space map decreases as shown in the altitude table.
-If the speed of a fighter, aerodynamic small ship, or aerodynamic dropship is 0, it will be affected by gravity (see below).
-Airship Support Aircraft: Airships maneuver like aerodynamic dropships, but may also hover like small spherical ships (see below).
-Spherical unit
-Spherical dropships and small ships rely on thrusters to provide lift, control, and speed, making them impractical for atmospheric combat. A spherical unit in an atmospheric hex on the space map must direct its movement away from the planet, with its nose facing one of the two hex sides facing away from the map edge of the planet's surface, or it must immediately make a control roll. However, spherical units can hover by pointing their nose toward one of two hexsides away from the planet and reducing their speed to 0.
-This unit must spend 2 Thrust points each turn to offset gravity. This thrust does not increase the unit's speed while the sphere is hovering. A hovering sphere can move to an adjacent hex without turning by expending 3 thrust points per hex (without needing to expend gravity offsets).
-gravity
-Gravity affects the position of units within 10 hexes of the space/atmosphere interface on the same high-altitude map sheet as the planet's surface. This game mechanic represents the "standard" world, and the scope of this influence may be expanded or contracted depending on the particular scenario.
-During the end phase, move units in areas affected by gravity one hex closer to the planet's surface. If a unit can move into two hexes, the player chooses which hex it wants to move into. Units that move into an interface hex must make a control roll for reentry.
-Gravity has no effect on an interface, air, or ground (low altitude) hex unless the unit's velocity is 0.
-A unit in a ground hex with a speed of 0 must either hover, land, or fall (if allowed) at a cost of 2 MP at the end of the air movement phase. Crashed units can damage ground targets (see Crashed p.81).
-low altitude movement
-The following rules apply to movement on low-altitude maps, modifying the standard rules as necessary. Units that enter a ground hex on a high-altitude map move to a low-altitude map. Each turn, a unit must move a number of hexes equal to its speed, but special maneuvers (see page 85) can reduce this number.
-Terrain and altitude
-Low-altitude atmospheric rules operations use BattleTech's hex-based map (terrain side or blank side). Each hex on the low-altitude map roughly corresponds to one Battletech ground map sheet.
-In the operation of atmospheric rules, the map sheet is divided into 10 horizontal layers (altitudes) from very low altitude (NOE, near the ground) to very high altitude. Each atmospheric unit operates at one of these altitudes. As noted in "Notes on Scale and Rules" on page 36, the "real world" heights cited in these altitude bands should not reduce the player's enjoyment. Information is provided for your information only.
-When a player uses the printed side of a BattleTech map sheet for low-altitude flight (as opposed to using air units on a ground map sheet; see p. 91), the terrain determines where the unit flies. (Unlike terrestrial map sheets, which represent human-scale hills, scrub, etc., when airborne units use such map sheets for low-altitude travel, the various landforms represent continent-scale features.)
-Each level of the ground map sheet hex corresponds to an atmospheric altitude. For example, a hill marked level 2 corresponds to altitude 2. A unit may only enter a hex if it is flying at an altitude of 3 or higher (2 if it lands, see p. 87). The forested hex is 1 altitude higher than the terrain below it. For convenience, building hexes are never higher than the terrain below them, and are ignored by air units (unless the unit is about to land, see p. 87).
-Units with damaged sensors cannot fly at altitude 1 (NOE). A unit that descends from altitude 1 (NOE) to altitude 0 or enters a hex at the same level as the unit's altitude must land or crash (see p. 87 and p. 81, respectively). Units that enter a hex with a higher level than their own altitude automatically crash. A unit that moves from altitude 10 to altitude 11 will have ascended into space (atmosphere 1 row on the space map). Units prohibited from operating in space remain at altitude 10 and must immediately make a control roll.
-crash
-If a unit's altitude matches the level of the hex it is in and it does not land (see Landing, p. 87), it crashes. If the unit is out of control at the time of the crash and is a dropship or larger, it will be destroyed. Otherwise, that unit's player rolls 2D6, multiplies the result by 10, and then multiplies that unit's current speed. If the unit had no speed when it crashed, use 2 for speed when calculating damage. The final result is the amount of damage the unit takes.
-Deals damage in increments of 10 points to a randomly determined location. If the unit is a fighter, aerodynamic dropship, or small aerodynamic ship, use the nose hit chart for the appropriate unit class. If the unit is a spherical dropship or small ship, use the rear hit chart instead.
-If an aerospace unit crashes into a low-altitude hex, it may attack units or buildings listed on the BattleTech map sheet. If an aerospace unit crashes into a hex with other units or buildings, those targets also take damage. The type of damage and number of hexes affected depends on the type of unit that crashed, as described below.
+This wiki's update RSS This wiki new homepage RSS Help Usage Guide Wiki beginner's guide Basic operation Contact this wiki' s administrator Contact the operating company Contact the operator (non-compliance, disability, etc) atwiki BattleTech Japanese rules@Wiki Atmospheric combat BattleTech Japan rules@wiki Atmospherics Battle Final update: 2024-02-04 10:36 Bot (page name link) - view Only administrator edit This item is incomplete. The movement of the atmosphere unit is more complex than the ground unit.
 
-Players must roll several dice to determine the crash hex on the BattleTech map sheet. First roll 2D6: The result is the number of random movement rolls the player must make to determine the crash hex (see Random Movement p. 93). Starting from the current hex and heading, move the vehicle according to the Random Movement Table until all random movement dice have been rolled; multiply all results by 8 since the unit is active on the ground map sheet. The end result of this movement is a crash hex. If a fallen unit is moved out of the play area due to random movement, it is automatically destroyed. Non-aerospheric units near the crash site (or aerospace units that landed) are unaffected unless they are in the crash hex, or 6 adjacent hexes if the crashed unit is a dropship.
-Airship Support Vehicles: Airship support vehicles do less damage to other units and buildings when they crash. Damage is calculated normally and then reduced by half.
-Fighters, small ships, fixed-wing support aircraft: These unit types only affect crash hexes. For building hexes, apply the same amount of damage taken to the aerospace unit to the structure's CF; for reinforced building hexes, the damage applied to the aerospace unit is twice the standard fall damage.
-Dropship: A dropship affects the hex it crashed into and the six adjacent hexes surrounding it. Building hexes hit by units are automatically destroyed; reinforced building hexes double the standard crash damage applied to dropships. This is not cumulative; for example, if a dropship crashes into three reinforced building hexes, the damage will still be 2x the standard crash damage instead of 6x. Units in the crashed hex automatically take damage as described below. Non-Mech units in the crash hex are automatically destroyed.
-A crashed dropship also changes the level of the affected hex; the crashed hex and the surrounding area.
+The atmospheric units of BattleTech (usually including fighter jets, flying ships, fixed wing support aircraft) change positions and locations on the map by applying thrust and controlling their speed. In each turn's atmospherics shift phase, each player must choose how to apply thrust to manipulate the position of their unit. Like the ground units, the player must declare which mode of movement to use when the atmospherical unit's hand is turned. Unlike the ground unit, the atmosphere unit moves in a specific sequence in the atmospheres shift phase. All dropship movements are completed ahead of the movement of other atmospherically shift units. Next, small fixed wing aircraft, and flying ship support aircraft usually move in the air. Fighter and combat aircraft usually enter the airspace at the last moment. Fighters, flyerships, and fixed wing units usually have to make operations in the main airsphere.
+
+In frictionless vacuum space, the moving unit moves at a fixed speed and in a straight line unless it is affected by an external force. This force can change speed or direction. It may be a natural force such as gravity or a force generated like the engine's thrust. A similar principle is applied in the atmosphere, and the amount of motion goes from turn to turn. But the friction resistance of the atmospheric force, unless engine thrust is added, will ensure that the unit's speed is reduced. The moving direction the moving atmospherical unit moved to the hex towards which it is moving. Unless the first direction can be changed (see below), it cannot move backwards or to other hexes. In the moving subphase, each type of unit moving within each subphases.
+
+Initiative phase, moving phase, atmospheric phase, airborne phase, dropship subphase, small ship subphases, fighter phase, spacecraft subphased, airplane phase, weapon attack phase, combat phase, heat phase, end phase, repeat this every six turns afterwards. Push point. Each unit that can be moved has two thrust values. Safety force is the value of the thrust points that units can consume without adverse impact during the turn. Maximum thrust is the maximum value of power points that a unit can consumable per turn, and the safety thrust value is 1.5 times the initial thrust rate.
+
+The speed of the unit increases with each consumption of one thrust point. The atmospheric unit has no maximum speed, but the size of the pre-area creates a real limit. The speed cannot be lowered below zero because the atmospherics unit cannot move backwards. The change in speed at the start of the movement affects the movement of the current turn. The changes in speed made at the end of the move are applied to the next turn.
+
+The thrust points are used to change the direction of a moving unit by 60 degrees to one hex side. The cost of the thrust point needed to change direction varies with the current speed of the unit, as shown in the directional shifts cost chart. The costs increase if the unit is given critical damage. When the speed exceeds 10 points, the cost of changing direction increases with one thrust. If the unit does not have enough thrust to change its direction at the current rate, the speed cannot be changed.
+
+The atmospheric units listed in the avoidance action avoidance correction table can take two points of propulsion and avoidance actions, and can be difficult to target. It increases the rate of hit against the units that are taking the avoidation action as shown in the following table. The aircraft: the aircraft cannot take the avoidant action. The capital missile: the capital missions: standard and remote control versions: if the unit is taking the evasive action, the unit will not receive a life penalty.
+
+Rolling motion is almost equivalent to the rotation of the ground unit's hull/tank, and is particularly effective when the unit is damaged, in that it increases the flexibility of the rotating unit. In combat, this means that weapons equipped with a left-arrow are fired at the right-arrows, and vice versa. If they hit the left-side armor, they hit right-side armour. Similarly, critical damage that limits the turn in one direction, limits the turning in the other direction after the unit rolls. In-space flight units can not both roll within the atmosphere, but can do both, but they can do semi-roll special aircraft (see Special Engine p.84).
+
+If the thrust used exceeds structural completeness, the operator must perform a control role (see P.92), adding the thrusting point beyond the SI of the unit to the target number. If this roll succeeds, the movement will be completed as usual. If it fails, the motion is completed, and the unit will suffer one point SI damage. For example, if SI attempts a movement in which six fighter aircraft use thrust point 8, which is two points higher than the SI, the pilot will not succeed in the control role with the addition of a modification goal of +2 (see p.92). If the unit fails to achieve the same control role, the SI will also suffer one points damage. If the force exceeds twice the force of the uncrossed pilot/crew mass, the player can push two times the number of crew members of the pilot/croupier to a point greater than the force equal to the force (see D+41), the pilot may be given the same force, and if the pilot has failed to control the same high-level helicopter crashes, the control unit must be given a controlled position, regardless of the size of the pilots.
+
+The following rules reflect this phenomenon: the movement within the atmosphere occurs at high altitude or low altitude. High altitude movement is more abstract because there is virtually no interaction with the ground unit. Movement at low altitudes becomes a more complex rule to move the atmospheric unit to the ground units. When a planet is in close contact with a planet, the space map (creating a high altitudes map) and the rules are changed by the following matter turners. The matter that moves one side of the planet as the planet's surface is specified. The four hexagonal rows of the matter are performed on the planet and the planet are treated as high altitudinal rows, and the high altness is treated as low, and, as the current high altity, the low altitudinous, the current space unit, the average air movement at the time of the next planet' s contact, the matters are used to represent the next one, the high-altitude movement of the atmospheres.
+
+For example, if a unit in a low-altitude map moves to altitude 11 in the atmospheric movement phase of the third turn, at the end of that turn the unit is removed from that map. In the next space movement phase, which takes place after the sixth turn, the unit enters the first row of the space map atmosphere. The space/atmosphere boundary, the space/air boundary in the high-altitudes map, shows the watershed between the space empty space and the atmosphere of a planet that is becoming increasingly darker. Because it acts as a wall, the boundary barrier can damage or destroy the player that entered the boundaries hex. When entering the space hex from the bounders hex, the Unit must successfully control by applying the appropriate adjustments to the space chart (see also space/aerial boundary) to the control. If the result is above the target number, the result of each penetration is the same. The unit's goal, if the end point, is less than the target, is to move to the boundars hex (see below the limit number of points, if it fails to move further into the bounding hex), the unit will fail to move at the target point, and the number of point, if they fail to enter the point, to move back into the limit of the point.
+
+Only aircraft that can consume more than four points of thrust can now move from the boundary hex to the space hex. Uncontrolled units that enter the boundaries (including fighter jets) will receive 250 points of damage to the head at one point of speed. The specific locations are determined by the 2D6 dice of the mid-orbit table. This damage is applied as a single hit to the affected part (if appropriate, and transmitted to structural integrity). If uncontrolled unit enters the bounding at zero speed, the head (or the front) will get 50 points of harmless damage; the specific location is determined by a 2D6-roll of the target table.
+
+In the space map atmosphere hex, lift and resistance greatly alter the flight dynamics, giving a clear advantage over fighter jets, aerodynamic dropships, and aerodynamics small craft, spherical dropshipping, and spherically small crafts. The following rules reflect this reality, and apply only to columns 1 to 4 of the space mapping atmosphere. All units operating in the space hex will lose one thrust point to increase speed. All of the units in the high hex automatically reduce speed to the end phase of each turn. If they reduce speed by more than one point during the turn, the standard rule is used. If the unit is to reduce speed, the turning point usually refers to the high speed of the propeller P.80 above the height of the turret. If that speed exceeds the safe speed, it can give the player a view of the hex five points of the head.
+
+Maximum safety speed -- 0-17 on the ground -- 2nd row -- 18-35 on the floor -- 3rd row -- 36-53 on the sixth row -- 6th row, 54-71 on the nineth row-- 4th row - 72-89 on the 12th row. 90-107 on the 15th row; air mechanics units -- aerodynamic dropships, small craft, fighter aircraft -- can fly faster than balloon ships by using their wings and other lifting surfaces, and by using floppy, flapper, radar -- and the density and friction of the atmosphere increases as they approach the surface, so the maximum speed of the aircraft on the space map in the atmospheric hex decreases as shown at altitude.
+
+Spherical dropships and small craft must provide lift, control and speed in the atmosphere, which is not practical in battle because the slasher is required. Spheric units on the atmospheric hex on the space map must move in the direction of departure from the planet, i.e. the head must be directed to either of the two hexagons opposite the map edge of the planet's surface, or must immediately perform control roles. However, a spherical unit can hover its head to the same speed as one of the other two hexes away from the planets. This unit must use two thrust points per turn to counter gravity. While the ball is hovering, this force does not increase the thrust speed of the unit.
+
+In an end phase, a unit in an area affected by gravity can approach a hexagonal planetary surface by one hex column. If a unit can be moved to two hexes, the player must choose either of those units. The unit moved to a boundary hex must perform a control role for re-entry. The speed of the unit in the boundary, atmosphere, or ground (low altitude) hex is not zero, and gravity does not affect the hex. The units in the ground hex with a speed of zero must hover, land, or crash at a cost of 2 MP at the end of the atmospheric movement phase, if permitted. The crashed unit can cause damage to the ground target. See crash.81). The following rules can be applied to low altitude movements, and can be modified according to each standard rule. The high altitude hexage unit must be used to reduce the number of helicopters moving at a high altitudes, and the number must be reduced by the high altitudinal speed of these helicopts, and in particular, the low altitudes of helicopter units moving at the lowest altitudes.
+
+The use of atmospheric rules divides the map sheet into 10 horizontal layers (from above-low air altitude 1 (NOE, near the surface) to above-high air altitudes. Each unit in the atmosphere operates at one of these altitudes, as in P.36 "Notes on scale and rules", cited in these altitude zones: "The height of the real world" should not be a distraction to the player. Information is provided merely as a reference. If the player uses the printing of a battletech map sheet for low altitude flight, as opposed to using a map sheet to a mapboard to use an atmospherical unit; see p.91 only) the geography determines where the unit flies. Unlike the ground map sheet that represents the hills of the cuck scale and the weeds, the atmospherics can only be moved at low altitudes when such a map is used, and the units below the heights are designed to represent a high-level, high-altitude, high level, high height, or high-height (p.87), and the surface of the earth are not considered to be considered to have a surface area of the same size.
+
+The unit that is damaged by the sensor cannot fly at altitude 1 (NOE). The unit which is forbidden to operate in space must descend to altitude 10 and perform control roles immediately. The unit's final height must be in line with the hex level of the unit and the unit' s final hex is not landed. See p.87 landing. The units that entered the hexes at a higher level than their own height will automatically crash. The Unit that moved from altitude 11 to altitudes 10 will have risen to space (Space Map atmosphere column 1). The unit forbidder to operate must immediately perform control control rows. The crash.
+
+The unit is a randomly assigned location, with 10 points of damage. If the unit is an aircraft, aerodynamic dropship, or aerodynamics small craft, the unit class's aircraft headquarters are used. If a unit is spherical dropship or small crafter, the rear headquarter is used instead. If an atmospheric unit crashes into a low altitude hex, it may attack a unit or building on the battletech map sheet. If airborne units crash into a hex where other units or buildings exist, those targets are also damaged. The type of damage and the number of affected hexes vary according to the type of crashed unit, as stated below.
+
+The player must fill in several dice to determine the crash hex on the battlefield map sheet. First, play 2D6: The result is a hex. The result, which is the number of random movement rolls the player must make to determine a crash hexe. See Random Movement p. 93. Starting with the current hex and moving direction, all random movement dice are performed, and the aircraft moves according to a random movement table; the unit is operating on the ground map sheet, so that all results are eight. The final result of this move is a crashhex. Random movements will result in the player having to move out of the crash area, but the unit will be automatically destroyed.
+
+Dropships: Dropshipping affects the crashed hex and its surrounding adjacent six hexes. The building hex hit by the unit is automatically destroyed; the reinforced building hexes are double the standard crash damage applied to the dropships. This is not cumulative, for example if the dropship crashes into three reinforcing building hecks, the damage remains twice as much as the standard accident damage, not six times. Units in the crash hex are automatically damaged as described below. Units other than the mecs in the hex in the fall are automaticly destroyed.
+
+Defeating or applying damage: all units in the affected hex have the opportunity to avoid damage. If the unit is a large fixed wing support aircraft, the damage to the object is doubled. In case of 1-2, the non-infantry unit is not damaged. In cases of 3-6, the noninfantrymen unit is damaged; for each such unit, the atmospheric unit is divided into two, and the result is applied to each target unit in five-point damage values. If a crashed unit is large fixed-wing support aircraft the damage is double. When applying the damage, the machinery uses a punch car mid-range, front row. Regardless of whether the unit in the target hex is damaging, the result of the crash is automatically applied to the unit that is not in the opposite direction. If each unit is pushed in the same direction as the unit which was falling, the results are two-to-one, three-to four-four-point, or if the unit has no surviving points. If there are no marksmen, the effect is double-to the result.
+
+If there are six hex adjacent to the dropship, all units can avoid damage. However, all other units except the mecs in the dropships' target hex are automatically destroyed. If the player is operating the drop ship, they fill 1D6 with each unit. In case 1-2, the non-infantry unit is not damaged. In cases 3-6, the unit is damaged; the atmospheric unit applies the amount of damage received to other units in groups of five. The mecs use the punch-life center position, the vehicle in front/back rows. In the case 1-3-3rd, the infantry units are not damaging from the dropped ship. In 4-6rd, infantrymen are damaged as much as non-infanterry units. However in cases where those combat armour units are limited to soldiers, they can be assigned to combat points, and the unit values of 5 points, are applied to the two units, but in the case of the two-step units, they are automaticly pushed into the same field. In those cases, the helicopter is in the same position as the helicopters.
+
+This means that units can be pushed out two hexes; if units are pushed back two hex, the unit must double the dice to avoid damage. The pushed units must move to hexes other than the crashed hex or the six hex around it, as far as possible, but this means that they can move to a restricted terrain; the pushed two hecks from the crash hex to one of the hex surrounding it, and then they cannot return to the crashhex; and the pushing units must also move from one of those hexes surrounding the crash ship to the other hex adjacent to the hexes that crashed.
+
+Car-based combat infantry combat atmospheric combat abstract atmospherics systems battlefield support set air attack unit data make lists fox inner sphere open and close lightweight [] locusts [] stingers [] wasps [] mercury [] commandos [] mangos [) varkily [] spider [] arbanmek [] pansar [] wolfhound [] jenner [] raven [] medium size [] centimeter [] phoenix hook [] black jack [] hatchback [] hunchback[] enforce [] treble [] sensation [] shell [] club [] griffin [] hook[] [lin] [walker] [l] [r] [w] [man] [] [strong] [long] [lower] [b] [full] [black] [whistle] [flamed] [flur] [shell] [cl] [gl] [small] [s] [m] [clear] [c] [th] [gr] [great] [g] [h] [ble] [t] [br] [dr] [sl] [st] [bl] [cr] [[]
+
+[] Highlanders [] Banshee [] Nightstar [] Atlas [] King Club [] Marrakech II [] Aniarater [] Rowing Unitroll [] Opening Anschützer Browler Jaggernote Missile Boat Scout Scarmischer Sniper Striker [] Arms and Equipment Buildings of Rowing Units [ ] Opening Battle Mecs Regular Infantry Organization / Scenario Formation Building Formation Formation Special Pilot Ability Special Command Abilities KKKOS Campaign Opening View Right to War Tuskade Battle [ ] New Clan Formation Type Shutterless KKKKKKKK Mercenary Campaigns [ ] Purpose and Options [ ] Social [ ] Planetary Environment [ ] [ ] Special terms [ ] Rules [ ] Rural [ ] Technology [ ] World Warfare [ ] Closing of the World War: World War I [ ] Power and Security [ ] Security [ [ ] The World War II [ ] and the World Trade Center [ ]
+
+Star League (2005-2780) [] Star Wars (2005-2397) [] Eigeoebwar (2398-2570) [) Golden Age (2571-2780) War of Succession (2781-3049) [] → Story Beginning 3025) [] Fourth War of the Succession (3028-3030) [] The Rowan War (3034-3035) [) 3039 War (3039-3040) Cranes invasion (3050-3061) [] Craning Freedom Creation (2807-) [] Operation Revival (3049-3052) [] the Battle of Tsukayid (3052) Rejection War [] Bulldog Building Operation [] Great Rejections [] Seward (3062-3067) Jihad (3068-3080) Dark Alliance (3081-310) [H] Black Hawkes Union [] [15-31] [G] J. H. R. R., [] J J. R.] [] John Tyler [] United States of America [301-30] The Republic of the United States [] and the United Kingdom [306-30]
+
+[] Catherine Steiner-Davian [] Theta Kellensky-Kelshund [] Comstar [] Anastasius Focht Ward of Blake [] Cameron San-Jame Sphere Republic [] Devlin Stone Terran Hegemony [] Charles Kincaid [] Mercenary [] Opened Wolf Dragon Aircraft Corps [] James Wolf [] Natarsha Kelshensk Kelshund[] Morgan Kershund Grades Corps[] Grayson Carlyle Unattached [] The Bounty Hunter Quaker Quaker [] Wood Wood Quaker and other areas [] Closed Soldier [V] Gray Norton Marshall Freedom Republic Agreement [] Saint Vincent [] Lawrence [] Karl Keynes [] and other members of the Royal Navy [] Gerhard and other key players [] J. L. K. Kelley [] Elton [] E. L., [] L. L.]
+
+Clan Steel Viper [] Rule; McWorley: Destiny Other Total War House Rules Custom Chaos Campaign ASConversion Hot Track (open) Frontline Confrontation Stand-up Fight Flag Capture the Flag Mountain General King of the Hill Keep the Line Hold the Line Reconnaissance Reconnaissant Reconnaissance [] Gun format Welcome Corner Link Official Site Edit here Edit article menu 2 Update History is in progress Edit here Popular article rankings Maybowl Longbow Ossom Commander Kelseider Cyclops Anastasia Holensky Black Jack Dragon Knight Star See more Recently updated page 620 days of King and Glass Support Battlefield: 620 Days Before the Battle 625 May News 625 New posts created News 635+635+565 News 675+5 News 634+5 days ago News 645+5+535 News 665+5
+
+Cyclops Anastasia Kerensky BlackJack Dragon Knightstar See more Recently updated page 620 days ago Battlefield Support: Air Raid 620 day ago Menu 625 day ago Chaos Campaign: Mercenaries 634 day ago Hotspot: Esteros 635 day ago Hottest Spot: Mukranga 635 days ago Hot Spot: Torland 635 Day ago Make list 675 day ago Weapons and equipment 689 day ago Glass Hooper 720 day ago Battlefront Support: Asset See more Full message board thread ranking Yesterday is the most accessible message board Thread ranking See the thread on the topic board See the threads on the subject board See also the thread!
+
+The top group - 5th generation pro-seminity, unofficial, up-and-coming Wiki rankings are the up- and-coming wiki rankings. Let's check out the topics that are currently gaining attention! Cat and Dragon Unofficial database wiki/Fate/Grand Order @wiki FGOF beatmania IIDX SP tactics @wiki Mobile Warriors Gundam Battle Operation 2 tactics Wiki 3rd Season Nikonikomugenwiki Original Micrology Wiki Dashboard Strawiki and WikiMedia @wiki Gran TurismoWiki All-only music 100 best music games summarywiki Millennial ghost Renchan Subycaraoke database See more New Wiki ranking This is a recent access ranking for Wiki.
+
+This is a list of the most popular wiki rankings on atwiki. Let's find out more! AnonymousWiki: Original Mic Wiki: Catalogue of games: From popular to popular. Wiki: From the best-known to the best of the best. Struggle summary: @wiki:VCRSTORY: Overview: @wikie: Monster biography: Orc combat 2: wiki: Role logic: exclusive wiki: Words: No search: @Wiki:: Mobile Warrior: Gundam: Battle Operation 2: Strategy: Wiki: Season 3: Mobile Warriors: Gondam: Recently EXTREME VS.
+
+Capella - VCRSTORY Summary wiki See more at the top of this wiki Full page list AtWikiTOP Terms of Use Privacy Policy 2019 AtWIKI, Inc.

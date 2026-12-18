@@ -3,463 +3,62 @@ Source file: pages/battletech_atwiki_jp/battletech_atwiki_jp_p146_20261218.html
 Title: 星間航行
 Source URL: https://w.atwiki.jp/battletech/pages/146.html
 Source language: Japanese (ja)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 14113 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (14113 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://w.atwiki.jp/battletech/pages/146.html
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/battletech_atwiki_jp/battletech_atwiki_jp_p146_20261218.html
-TITLE: Interstellar travel
-Create new
-Create new page
-Creating a new page (other)
-Copy this page and create a new page
-Create a new page by copying another page in this wiki
-Create a child page of this page
-Create new wiki
-Edit
-Edit page
-Edit page (simple version)
-Change page name
-Edit page without displaying menu
-Change page viewing/editing permissions
-Change page edit mode
-Upload file to this page
-edit menu
-Edit right menu
-version control
-Latest version changes (differences)
-Edit history (backup)
-Upload file history
-Operation history of this page
-Page operation history for this wiki
-Page list
-Page list
-List of tags on this wiki
-Tags for this wiki (in order of updates)
-Automatic page movement
-bulletin board
-List of threads on this wiki
-List of threads on this page
-RSS
-Update information RSS for this wiki
-This wiki new page RSS
-help
-User guide
-Wiki Beginner's Guide (Basic Operations)
-Contact this wiki's administrator
-Contact the operating company (defects, failures, etc.)
-bulletin board
-Page search
-menu
-Battletech Japanese Rules @ Wiki
-Operation guide
-Create new
-Edit
-List of all pages
-bulletin board
-Registration/Login
-Page list
-Battletech Japanese Rules @ Wiki
-Operation guide
-Create new
-Edit
-List of all pages
-bulletin board
-Registration/Login
-Page list
-Battletech Japanese Rules @ Wiki
-bulletin board
-Page search
-menu
-Create new
-Edit
-Registration/Login
-Management menu
-Management menu
-Create new
-Create new page
-Creating a new page (other)
-Copy this page and create a new page
-Create a new page by copying another page in this wiki
-Create a child page of this page
-Create new wiki
-Edit
-Edit page
-Edit page (simple version)
-Change page name
-Edit page without displaying menu
-Change page viewing/editing permissions
-Change page edit mode
-Upload file to this page
-edit menu
-Edit right menu
-version control
-Latest version changes (differences)
-Edit history (backup)
-Upload file history
-Operation history of this page
-Page operation history for this wiki
-Page list
-List of all pages on this wiki
-List of tags on this wiki
-List of tags for this wiki (in order of updates)
-List of all comments on this page
-List of all comments on this wiki
-Automatic page movement
-bulletin board
-List of threads on this wiki
-List of threads on this page
-RSS
-Update information RSS for this wiki
-New pages on this wiki RSS
-help
-User guide
-Wiki Beginner's Guide (Basic Operations)
-Contact this wiki's administrator
-Contact the operating company (defects, obstacles, etc.)
-atwiki
-Battletech Japanese Rules @ Wiki
-interstellar travel
-Battletech Japanese Rules @ Wiki
-interstellar travel
-Last updated: September 1, 2023 17:31
-battletech
--
-view
-Can only be edited by administrator
-hyperspace
-jump point
-Damage to surrounding objects caused by K-F Drive
-double jump
-hyperspace
-Here's a common background between jumpships and warships: hyperspace.
-We wouldn't be here today if Dr. Carney and Dr. Fuchida hadn't come up with the basic idea of ​​moving matter into and back from hyperspace. Jump travel does not involve passing through a hole between two points in space, such as a wormhole, or traveling faster than the speed of light through another dimension, such as a parallel universe in sci-fi terms. Jump travel involves the transformation of a ship through hyperspace, and by hyperspace I mean hyperspace in the classical, mathematical and geographical sense.
-Let's take a classic "plane" example: Imagine a two-dimensional creature flying around in a flat world and colliding with a wall. The only way for planar creatures to pass through this wall is to break through or bypass it. But Plane Carney and Plane Fuchida come along and say, ``I have a better idea. Get up and go into hyperspace, which we call the third dimension.'' That way, you can get over the wall much faster than going around or through it. When you get there, you can lie down back in the two-dimensional world.''
-Afterwards, Planar Carney and Planar Fuchida were laughed out of the planar research profession and forgotten until 80 years later, when other planar scientists realized they had been right all along, until humans finally took advantage of this third dimension, ``hyperspace,'' to create flying machines that could travel vertically and circumvent the wall.
-That is Kearney-Fuchida Drive. The jumpship can rotate into a hyperspace structure, choose a new location, and "rotate" back to the usual three space and one time-like dimensions. A hyperspace field encompasses the space and mass formed by the drive core and K-F boom, reaching the attached dropship. It then transforms into a new location almost instantly.
-Of course, it's much easier to call this a ``jump'' or to imagine that we are somehow ``tunneling'' through space than to deal with the interesting aspects of hyperspace mathematics such as hypersurfaces and hypervolumes.
-The first jumpships were limited to "jumps" of 18 to 20 light years, but exponential increases in energy consumption quickly reached the modern 30 light-year limit. During the jump, the ship performs a number of feats that go beyond "mere" travel between kilometers or light years apart.
-jump point
-Where can Jump Drive actually be used? Everyone has heard that jump ships must jump from "jump point" to "jump point".
-Let's start with the K-F drive. As mentioned earlier, the K-F Drive generates a hyperspace field, but the hyperspace field dislikes spaces that are out of place or extremely curved. In other words, hyperspace fields hate gravity. There is a certain tolerance range, beyond which distortion due to gravity cannot be corrected. So, where is the place with the least gravity?
-Naturally, the location is quite far away from massive celestial bodies such as stars and planets.
-Because stars typically account for more than 99.9% of the mass in a star system, they alone define the boundaries around the system that jumpships can safely reach. The shortest distance a ship can approach a star is called the neighborhood limit, forming a sphere around the star. However, the jump can start anywhere inside or outside the star's neighborhood limit. Since the neighborhood limit is expressed in astronomical units (AU) rather than light-years, and often does not cover all the planets in a star system, this should help us understand that deep space and interstellar space are all one big, useful jump point. All jump points on the neighborhood limit sphere are called neighborhood points.
-If you want to know what kind of jump point motion your jumpship will match in deep space, it will generally be the motion of the nearest star, or the average motion of several closest stars. In other words, the average rotation of the galaxy becomes the default for jumps in deep space. Planets have much smaller neighborhood limits than stars, and even the largest gas planets rarely exceed a few million kilometers. This means that the planets won't block much of the outer system, and you can jump anywhere you want, unless you have terrible luck, such as landing directly on top of an unknown deep space comet. However, planets cannot be completely ignored and cause enough problems in calculations that astronauts look for locations where the planet's influence is more or less canceled out. It is the point on the star system's neighborhood limit where the poles of the ecliptic plane, the plane on which most planets sit, meet. Generally, the least problematic jumping point is ``above the star's poles.'' This is because stars tend to have equators close to the ecliptic plane, as a result of the initial motion of the proto-nebula that gave rise to the system.
-Deimos project scientists also confirmed that these "standard jump points" greatly facilitated jump calculations, and made the first test jumps from these locations. Today we call these Zenith Points and Nadir Points. Jump calculations made at these points generally remain valid for several months before planetary movements require recalculation. In fact, both Zenith and Nadir jump points are so preferred that all other points are called "non-standard jump points" even if they are in the same neighborhood.
+SOURCE: https://w.atwiki.jp/battletech/pages/146.html LIVE FETCH: 20261218090000 UTC FILE: pages/bottletech_atwiki_jp/tattleteh_at Wiki_jp_p146_20261218.html TITLE: Star Trek New Creation New Creation Page New Creation) This page is being copied and created by creating a new operating page This page has been created by copying a separate page in this wiki This page was created by making a new subpage New Creation Wiki Editing Page Editing page Editing Simple Edition Page Edits Page Name Change in the new display Page Edit Page Viewing/Editing Authorization Change Page Edition Modification Change This page uploads a new file to this page Edit News Feedback Editor Editor Editor Editing version Edit Edit Edit the latest changes to this wiki Edit the new page Edit the current information for the user to the new user to this website This page will be the first page to be updated This page changes the user's profile This page to this new page This is the new version of this page This will be a new page for the users of this wiki
 
-In addition to deep space jumps and nearby points, there are several other valid jump points. These two types of jump points are classified as "pirate points", as they are rarely used by pirates or other invaders other than clandestinely. Because these points are very difficult to navigate. Without precise timing and a top-notch map of the system, you'll miss moving jump points.
-There are two types of pirate points: transient points and Lagrangian points, which occur within the neighborhood limits of a system. A Lagrangian point (not a Lagrangian jump point) is a region in space where the gravitational and centripetal forces of two objects cancel each other out. Please do your own research regarding Lagrange points. This is not a class on orbital mechanics. One Lagrangian point, the so-called "L1 point", is formed by the effective cancellation of the gravitational forces between two objects.
-Near the location is an area where the gravity of the contributing celestial body cancels out, often to a level safe enough to use the K-F drive. Subtracting the effects of centripetal forces, we find that the point of stability is closer to the larger of the two objects by a distance that depends on their relative sizes and the influence of other objects in the system. The L1 points of planets and moons often fluctuate greatly due to the influence of stars. But if you can imagine how the planet and moon forming the L1 point orbit together around the star, and imagine how small the effective jump area formed in this way is, you can imagine how much more complicated it is to reach such a Lagrangian point than to reach a standard jump point.
-In other words, standard jump points can be seen from another planet. Modern shipboard astronomical instruments can usually roughly determine a star's mass and look at the Doppler shift in the star's light, which indicates rotation, giving astronauts a rough idea of ​​the location of neighborhood limits and standard jump points. If astronauts are unsure, they can always aim farther from the star. The same cannot be done with Lagrange jump points.
-Anyway... Another type of pirate point is a transient point. The transient point is often at or near a Lagrangian point, but is not a continuously valid jump point because the gravity of another celestial body (usually the Moon) periodically exceeds the gravity level allowed for the jump. Planets with several moons often have transient points, as do planets with large neighbors.
-One last item regarding this Pirate Point: There has been a lot of discussion in the media recently about the need to monitor all of the hundreds of Lagrangian Points around the Kaumberg system. To be clear, a Lagrangian point is a point where the gravity of two celestial bodies (usually a planet and a moon, or a planet and a star) cancel each other out, creating a more or less stable spot for a spacecraft to berth. The easiest thing to explain is the L1 point between two celestial bodies. To make it easier to imagine, let's call these two celestial bodies a planet and a moon. The planet's gravity pulls it to one side, and the moon's gravity pulls it to the other. Therefore, the gravity is almost canceled out at the L1 point. The actual L1 point is a little closer to the planet than where the gravity cancels out. That's because a little more gravitational force from the planet is needed to counteract the outward slinging effect of the centripetal force.
-The role of centripetal force becomes even more apparent at point L2, which in this example is on the far side of the smaller object (the moon). At point L2, the two gravitational fields of the planet and the moon are pulling in one direction. Since both the moon and the planet are on the opposite side of the L2 point, why does the object find stability there instead of falling toward the moon? This is because centripetal force is so high that it rivals gravity.
-No, I may not be using the words "centripetal force" and "centrifugal force" correctly, but you should get the idea. If you want to know more, take a lecture on physics or orbital mechanics.
-Anyway, to put it simply, among the set of Lagrangian points, only the L1 point (well, a place close to it) is a valid jump point. The actual jump point will oscillate around the actual L1 point due to the influence of nearby stars and planets. This is why monitoring all satellites is foolish. All that is required is the monitoring of the L1 point.
-Moreover, in the outer space system...well, the entire Kaumberg outer space system is one big jump point, so there is no need to monitor even the L1 point there. If we wanted to do that, we would need to really monitor everything in the outer star system, right down to the nearest star. That's not realistic with current sensor technology.
-Damage to surrounding objects caused by K-F Drive
-The first feature of this drive is that a hyperspace field is formed at the destination, performing an imperfect "transformation" on any matter within the destination field. This conversion takes place in the process of converting matter into energy, and the extracted energy is converted into a distinct infrared glow around the arriving jumpship. This happens because the space is nearly empty, but not completely empty. Without this extinction, ships and crews would be covered in space dust. However, this will not cause a major explosion. This is because space is almost devoid of matter, so there is plenty of room for two objects to overlap in a short amount of time. Electrostatic repulsion quickly pushes the "overlapping" atoms back into proper spacing, but this effect is not in itself a serious problem.
-The problem is that human cells, K-F drive cores, and computers could be destroyed by sudden introduction of cosmic dust or solar wind particles. The explosion caused by the jumpship landing on top of another mass is strictly the result of the hyperspace field's annihilation process.
-Since the K-F Drive does not have infinite power to convert matter into energy, there is a "choke limit" to this annihilation process.
-This is actually only a few kilograms, but it is more than enough to clear out any stray atoms like dust at the jump point, and the destruction occurs over many seconds, so there is no huge explosion. The SLDF corvette Mississippi Queen famously arrived on top of the transport ship Richardson during the liberation of Terra, causing a dramatic explosion, demonstrating the limits of the choke. The Mississippi Queen arrived with its nose inside the stern of the Richardson. If matter annihilation were unlimited, the entire SLDF fleet would have been wiped out by thousands of tons of matter being converted into energy. The actual explosion occurred because Richardson's stern machinery (including the autocannon magazine and fusion reactor) did not like sharing space with the corvette's structures. Mississippi Queen's side survived the explosion and were able to leave the jump point under their own power.
-When a jumpship arrives or departs, the actual damage is done to objects caught in the hyperspace field's "space warping" effects. The ship is attempting to "rotate" a portion of space through hyperspace, but this can only be done accurately relative to the ship's perceived mass. This is achieved with the K-F core. The K-F Core has the ability to "map" the mass within a ship, extending to docking collars and dropships. Masses that the K-F Drive does not recognize, such as nearby aeroplane fighters, are generally treated as empty space and not as complex aeroplane frames or human pilots. Sometimes the nearby material is carried by the jump, sometimes it is not. Also, being only partially carried by a jump can cause significant, but sometimes survivable, damage.
-Dropships, fighters, or suit-clad spacers may survive a nearby jump, but other K-F Drive vessels are in dire straits. As I said, hyperspace fields are formed in anticipation of the mass they are aware of. Additionally, the drive's K-F core is for forming, shaping, and manipulating hyperspace fields. So when a hyperspace field forms and contains an "alien" K-F core, both ships become confused. It is absolutely miraculous that Mississippi Queen was able to operate despite the interaction with Richardson's core and drive that destroyed her core. Queen certainly never jumped again.
+Contact the operating company (including disabilities, disabilities) message board page search menu bottleneck japanese rules@wiki operation guide new creation edit complete page listing message board registration/login page listings bottlenecks japanese rule@wiki operations guide new generation edit complete pages listing messages board registration /login pages listings botleneck japanic operation rules@wikie message board search menu new generation updates registration/ login management menu new creation new generation page page lists new generation pages etc. copy this page and create new page list and copy the pages within this wiki create new pages and create a new tag this page is created new generation wiki edit edit edit page list editing page list easy edit page changes in the name of the new generation web page list changes in new generation editing this page edit edit this page editing the new changes in this page the right editing of this page this page changes the new edit this new generation of page edit this website edit this one page edit the new page edit right edition of this new page this new edit edit the most recent page edit these changes this page updates this page to this page page edit all the changes this new edition this page make this page change this page
 
-This brings us to the story of the Ryan Ice Cartel's "Ice Ship Fleet." This was a fleet of 16 jumpships, arranged to surround several cubic kilometers and over 5 billion tons of ice, and jump together. The key to the success of this operation was that the ships' K-F drives "talked" to each other (usually via laser links), allowing them to anticipate and adjust nearby hyperspace fields and K-F Cores. Although they did not have a complete "map" of the iceberg they were carrying, the frozen water was so homogeneous that it was safe to use an approximation of its structure as the field formed. The iceberg remained wrapped in netting and awnings. This was because the ice was often broken by jumps, but in this way almost all water bodies managed to travel as semi-intact chunks. Naturally, this isn't a stunt that just any jumpship can pull off, as the iceship fleet uses a modified K-F drive controller and its own highly complex navigational calculations.
-Because of the risk of drive interaction, most civilian jumpships work slightly inside the star's neighborhood limits before starting to charge, even at vast standard jump points. This is also usually where the jump point station is located.
-Similarly, a K-F drive hull that fails due to drive interaction must be repaired on the spot. It is not possible to "jump" a broken jumpship with another K-F drive ship. Both will be destroyed in the process. Ships that cannot be repaired in the field are generally abandoned or dropped on the nearest planet.
-double jump
-K-F drive ships equipped with lithium fusion batteries are capable of "rapid" rejumping, but not instantly. Various issues delay the "immediate" jump. The first problem is restoring the ship's navigation sensors, which takes at least 30 seconds. Even if the second jump is already plotted, you won't know where the ship is if you don't do it. And the plot of that second jump is what causes the next delay. If you're on top of things and know exactly where you are and where you're going, your navigation system will have a pre-planned jump waiting for you. But if your jump doesn't land you in the right place, or you change your mind about your destination, you'll have to recalculate your next jump from scratch. Jumping between standard jump points can take several minutes, while jumping between non-standard jump points can take several hours.
-Another physical delay is the hyperspace field contraction process. Sure, the hyperspace journey is instantaneous for you, but it may take several minutes for the field to form and contract. You cannot jump until the field completely collapses. A secondary problem is the phenomenon underlying the rapid double jump itself. Jumps tend to create static electricity within the ship, which can take time to dissipate. To solve this problem, jumpships are often destaticized at a recharging station. However, double jumping increases the build-up of static electricity to levels that cannot be handled by shields, disrupting sensor inputs and computer operation, and interfering with electrical systems. Furthermore, all the energy pumped into the jump core necessarily involves heating, which the fragile core dislikes. Micro-ruptures can also occur, ultimately interfering with the core's ability to function as an electrical capacitor and impacting its ability to properly form hyperspace fields. The most dramatic adverse effect of heating is helium evaporation and subsequent rupture of the core's helium tank seal. This causes the drive to malfunction immediately.
-For this reason, it is standard procedure to use lithium fusion batteries at intervals of several days after the initial jump. Near-instantaneous jumps are performed only during transition to or escape from situations of military importance.
-Search for "interstellar travel" in Wiki
-LINE
-share
-Tweet
-Battletech Japanese Rules @ Wiki
-Article menu
-menu
-Top page
-Overview of various rulebooks
-rule level
-rules;
-total warfare
-gameplay
-mech combat
-Examples of unequal moves
-Damage resolution flow
-Part destruction and critical effect
-common misconceptions
-urban warfare
-skidding sideways
-vehicle combat
-infantry combat
-atmospheric combat
-Abstract atmospheric system
-battlefield support
-assets
-air raid
-unit data
-Mech list
-▹Inner sphere (open/close)
-Lightweight
-[] Locust
-[] Stinger
-[] Wasp
-[] Mercury
-[] Commando
-[] Mongoose
-[] Valkyrie
-[] Spider
-[] Urban Mech
-[] panther
-[] Wolfhound
-[] Jenner
-[] Raven
-[]
-Medium weight class
-[] Sentinel
-[] Phoenix Hawk
-[] black jack
-[] Hatchetman
-[] Hunchback
-[] Enforcer
-[] Trebuchet
-[] Centurion
-[] Club
-[] Griffin
-[] Shadow Hawk
-[] Wolverine
-[] Bushwacker
-[]
-heavyweight
-[] Rifleman
-[] Dragon
-[] Lancelot
-[] Crusader
-[] Thunderbolt
-[] Catapult
-[] Exterminator
-[] Axman
-[] Archer
-[] Warhammer
-[] Grasshopper
-[] Guillotine
-[] Cataphract
-[] Marauder
-[] Orion
-[] Black Knight
-[] Flashman
-[]
-Assault class
-[] Awesome
-[] Victor
-[] Zeus
-[] Sag
-[] Battle Master
-[] Longbow
-[] Stalker
-[] Crockett
-[] Cyclops
-[] Highlander
-[] Banshee
-[] Night Star
-[] Atlas
-[] King Crab
-[] Marauder II
-[] Annihilator
-[]
-▹Unit roll (open/close)
-emboucher
-brawler
-juggernaut
-missile boat
-scout
-Skirmisher
-sniper
-striker
-[]
-weapons and equipment
-▹Building the unit (opening/closing)
-battle mech
-regular infantry
-Organization/Scenario
-Building a formation
-formation
-special pilot abilities
-special command abilities
-▹Chaos Campaign (open/close)
-succession war
-Battle of Tukayid
-[] New clan formation type
-Shattered Fortress
-Irkran
-mercenary
-Create a custom campaign
-[] Purpose
-[] option
-[] [] Planetary environment
-[] Special rules
-[] [] Clan Honor
-[] [] Battlefield support
-Map list
-▹Unique rules (opening/closing)
-Map Pack: Alien World
-Map Pack: Battle of Tukayid
-[]
-initiative deck
-▹Suit (opening and closing)
-dragon
-eagle
-fist
-sun wheel
-sword
-[]
-settings
-General worldview
-What is Battletech?
-▹Terms (opening/closing)
-Handbook
-[] BattleMech
-[] Mechwarrior
-[] Mercenary
-[] Clan terminology
-▹Society/Culture/Technology (open/close)
-worldview
-[] governing power
-[] Society and Culture
-[] Technology
-[] Water, food and resources
-[] Interstellar travel
-[] Intra-system navigation
-[]
-▹History (opening/closing)
-Star League (2005-2780)
-[] Interstellar Colonial Era (2005-2397)
-[] Age of War (2398-2570)
-[] Golden Age (2571-2780)
-Succession War (2781-3049)
-[] → Story starting point (3025)
-[] Fourth Succession War (3028-3030)
-[] Ronin War (3034-3035)
-[] 3039 War (3039-3040)
-Clan Invasion (3050-3061)
-[] Founding of the Clan (2807-)
-[] Operation Revival (3049-3052)
-[] Battle of Tukayid (3052)
-[] War of Rejection
-[] Operation Bulldog
-[] Great rejection
-Civil War (3062-3067)
-Jihad (3068-3080)
-Dark Age (3081-3150)
-[] HPG Blackout
-Irkran(3151-)
-[]
-organization/person
-▹ Successor nation (open/close)
-draco alliance
-[] Takashi Kurita
-[] Theodore Kurita
-[] Minobu Tetsuhara
-[] Yorinaga Kurita
-free world alliance
-[] Janos Marik
-republic of lyra
-[] Katrina Steiner
-Federation of Suns
-[] Hans Davion
-[] Justin Allard
-Capella Confederation
-[] Romano Liao
-Federal Republic (3028-3067)
-[] Victor Steiner-Davion
-[] Katherine Steiner-Davion
-[]
-▹Terra (open/close)
-comstar
-[] Anastasius Focht
-word of break
-[] Cameron Saint-Jamet
-Sphere Republic
-[] Devlin Stone
-Terran Hegemony
-[] Charles Kincaid
+This wiki's update RSS This wiki new homepage RSS Help Usage Guide Wiki beginner's guide Basic operation Contact this wiki' s administrator Contact the operating company Contact the administrator of this wiki Contact the company Contact us atwiki BattleTech Japanese rules @ Wiki Interstellar navigation BattleTech Japan rules @ wiki Interstellary navigation Final update: 2023-09-01 17:31 BattleTech - view We would not be here today if we had not found the basic idea of moving material back to hyperspatial space, and other high-speed ships, such as the Jumpspace, Jump points K-F Drive, to damage the surrounding objects.
 
-[]
-▹Mercenary (open/close)
-wolf dragoons
-[] James Wolfe
-[] Natasha Kerensky
-kell hound
-[] Morgan Kell
-Gray Death Corps
-[] Grayson Carlyle
-Independent
-[] The Bounty Hunter
-Other mercenaries
-[]
-▹Other areas (open/close)
-Solaris VII
-[] Gray Norton
-free lasalhug republic
-St Ives Agreement
-[] Kai Allard-Liao
-[]
-▹Clan (open/close)
-Exile SLDF
-[] Alexander Kerensky
-[] Nicholas Kerensky
-[] Jerome Winson
-[] Elizabeth Hazen
-clan wolf
-[] Ulrik Kerensky
-[] Vlad Ward
-wolf empire
-[] Alaric Ward
-[] Anastasia Kerensky
-wandering wolf
-[] Ferran Kell
-clan jade falcon
-[] Martha Pryde
-[] Aidan Pride
-[] Malvina Hazen
-Other clans
-clan ghost bear
-clan smoke jaguar
-clan diamond shark
-clan novacat
-Clan Steel Viper
-[]
-rules;
-Mechwarrior: Destiny
-Others
-total warfare house rules
-Custom Chaos Campaign
-AS conversion
-▹Track (open/close)
-Stand-up Fight
-Capture the Flag
-King of the Hill
-Hold the Line
-Reconnaissance
-[]
-goon format
-Contact corner
-link
-Official website
-edit here
-Article menu 2
-Update history
-Currently being acquired.
-edit here
-Popular article ranking
-Mech list
-longbow
-Awesome
-Commando
-Crusader
-Cyclops
-Anastasia Kerens
+Let's take a classic example of the "plane": a two-dimensional creature that's flying around the flat world, and it's like it'll hit a wall. The only way to get through this wall is to break through or get around it. But when the flat carnival and the flat fiddle come along, they say, "There's a better idea". They get up and enter the hyperspace we call the "three-dimension". So they can go through the wall much faster than they can, and when they get over it, they can fall asleep in the original two- dimensional world". Then, the flatcarnivals and the Fuddha laugh out loud from their flat research jobs, and 80 years later, other flat scientists forget they were right, and finally, the human race returns to the three-dimensions, this "hyperspace" and the flying machine that can move vertically, and then, when they reach the wall, they're able to go over the wall and then they can just as quickly as they get there, and they can get to the new space.
+
+Of course, it's much easier to call it a jump or to imagine that space is somehow a tunnel than to deal with the fun of hyperspace mathematics, such as supercurvature and supermasses. The first jump was limited to a jump from 18 light to 20 light years, but the energy consumption index functionally increased, and it quickly reached the modern 30-light-year limit. During the jump, ships can accomplish a number of feats beyond just moving between kilometers and light years away.
+
+Because stars generally account for more than 99.9% of the mass in a galaxy, stars specify boundaries around the galaxy where jumpships can safely reach, all alone. The shortest distance a ship can approach a star is called the proximity limit, forming a ball centered on the star. However, the start of the jump can be anywhere within or outside the star's proximity boundary. The proximity limits are often expressed in light-years astronomical units (AU), and do not cover all planets in the star system, so it should be understood that all deep space and interstellar space are one giant and effective jump point. All jump points on the nearby limit sphere are called nearby points.
+
+If you want to know what jumpships match the jump point motion in the deep universe, it is generally the motion of the nearest star, or the average motion of some of the closest stars. That is, the average rotation of the galaxy system is the default jump in the Deep Universe. Planets have much smaller proximity limits than stars, and even the largest gas planets rarely exceed millions of kilometers. That means that planets can jump to their desired location unless they have a great deal of luck, such as not closing the outer edges of the system, or landing on a terrible unknown deep space comet. However, they cannot completely ignore the planets and cause enough problems to calculate, so the spacecraft finds a place where the planetary influence is almost coincident. It is near the boundary where most planets intersect the two poles of the original planet, the equator.
+
+Scientists at the Demos project also confirmed that these "standard jump points" made the calculation of jumps much easier, and made the first test jump from that location. Today, we call them the Zenis points (skypeak) and Nadil points (downright points). The jump calculations at these points are generally valid for several months until the planetary motion requires a recalculation. In fact, both Zenis and Nadils jump points are so popular that all other points, even nearby, are called "nonstandard jumps". In addition to deep space jumps and nearby points, there are several other effective jump points. These two types of jump points can be classified as "pirate points", but this is rarely used except for those used by pirates and other invaders in secret.
+
+Pirate points have two types of transgent points and lagranji points, which occur within the nearby boundaries of the star system. Lagranji point (not a lagranj jump point) is the area of space where the gravity and centrifugal forces of two objects collide. Check out the lagranje points individually. This is not an orbiting mechanics class. A lagranju point, the so-called "L1 point", is where the mass of the two bodies is formed by the effective collision of gravity. Near that location, the gravitational mass of a planet is cancelled, often to a level safe enough to use a K-F drive. If you consider the impact of the centrifuge, you can imagine how close such a jump is to the distance between the two planets, the relative size of the pair of planets and the relative spheres that depend on the influence of other planets in the galaxy.
+
+This means that the standard jumping point can be viewed from another star. Modern shipboard astronomical instruments can usually measure the mass of the star in a large way and examine the dopplershift of the light of the stars showing rotation, so that the navigator can know the position of the nearby limit and the standard jump point in a big way. If the navigation is uncertain, he can aim at any time away from the star. Large jump points cannot do the same. Anyway... another type of pirate point is a transgent point.
+
+The last item on this pirate point, however, was recently a major debate in the media about the need to monitor all the hundreds of raggedy points around the planetarium. Not to be misunderstood, ragggy points are places where the gravity of two bodies -- usually planets and moons, planets, and stars -- becomes ineffective and spaceships can more or less stop at a stable point. It's easy to explain, L1 between two moons. It is easy to imagine, because these two bodies are planets.
+
+No, you may not be using the words "focus force" and "focal force" correctly, but you know what I mean. If you want to know more, take a class in physics or orbital mechanics. Anyway, in short, in the set of ragged points, L1 -- well, near it -- is the only effective jumping point.
+
+The first characteristic of this drive is that a hyperspace field is formed at the destination and performs an incomplete "conversion" to all the matter in the destination field. This conversion is done in the process of converting matter into energy, and the energy drawn is converted into clear infrared radiation around the arrival jumpship. This happens because space is almost empty, but not completely empty. Without this disappearance, the ship and crew will be filled with cosmic dust. But this will not cause a big explosion. There is little space for matter, because two objects have enough space to overcome in a short time.
+
+This is actually only a few kilograms, but it's enough to wipe out floating atoms like dust at the jump point, and because destruction takes several seconds, there won't be a huge explosion. A famous example is when SLDF's Corvette, Mississippi Queen, arrived on the Richardson transport ship during the tele-release and exploded dramatically, which shows the choking limit. Mississippi Queen placed a helicopter head inside the Richardsen ship's hull. If the material disappearance was unlimited, the entire SLDF fleet would have been completely destroyed by converting thousands of tons of material into energy.
+
+The object that actually gets damaged when a jumpship arrives or leaves is the object that is involved in the "space warping" effect of the hyperspace field. The ship tries to "spin" a portion of space through hypersphere, but it can only be accurate to the mass that the ship perceives. This is achieved with the K-F core. The K-f core has the ability to "mapp" the mass of the ship, extending to docking colors and dropships. K- F drives do not recognize mass, such as nearby atmospheric fighters, and are generally not treated as space, and complex atmospherics are not treated like space frames or human pilots. Nearby materials may or may not be transported by jump, and may only be transportated partially by jumps, but sometimes cause considerable, survival-efficient damage.
+
+And the spacers that are swimming, or are wrapped in dropships or suits, may survive the next jump, but the other K-F-drive ships are in dire straits. As I said, the hyperspace field is formed by predicting the mass they perceive. And the K-f-core of the drive is designed to form, shape, and manipulate the hypspace field.
+
+This leads to the Ryan Ice Cartel's "Ice Ship Carrier" story. It was a fleet of 16 jumping ships, which were positioned to surround several cubic kilometers of ice and jumped together to over five billion tons. The key to the success of this operation was that these ships' K-F drives could "talk to each other" - usually via laser links - and predict nearby hyperspace fields and K-f-core to adjust the field. They did not have a complete "map" of the icebergs they were carrying, but the frozen water was very uniform, so they could use the structure's approximation when the field was formed. The iceberges remained enclosed in the jumping nets and sunships. This was because icebergings were so large that they could "break" each other, so that almost all bodies of water could normally remain in a fragile, semi-invasive orbit. This, of course, could be done by anyone, even if they had a "full map" of iceberries, but even the froze water was so uniform that they were able to use their own structures when the iceberg was formed, and the iceboards were still had a large number of jumping spots. This is because of ice sheets could be used to jump, and most of them could be built, and of them can be used for a small number of private, but of them, and they can be built to jump stations, and, of which are of course are very complex, and many other, and are still have their own, and some other, but they can still have a very complex and they are, and their own.
+
+Similarly, the K-F drive body that is damaged by the interaction of the drive must be repaired on the spot. The faulty jumpship cannot be "jumped" by other K-f drive ships because both are destroyed in the process. The ship that cannot be rebuilt on the site is generally abandoned or falls to the nearest star. The K- F drive ship with a dual-jump lithium-fusion battery can "jumping" quickly, but not immediately. Various problems delay "instant" jumps. The first problem is that it takes at least 30 seconds to restore the ship's navigation sensor. Even if the second jump was already planned, the ship that was not already doing so would not know where it is. And the plot of the second jump would be the next delay. If you know the current and the current, you know exactly how many points to jump, you need to calculate the standard flight plan, but if you have not jumped, you should have to wait for the next point to be moved to the right place. If the jump is not started, you must calculate several minutes, but the standard time to jump points must be moved.
+
+Another physical delay is the contraction process of the hyperspace field. Sure, hyperspaces may take a moment for you to travel, but it may take minutes for the field to form and contract. You can't jump until the field completely collapses. As a secondary problem, there are also phenomena of rapid double jumps lurking in the very body. Jumps tend to generate static electricity on board ships, and it takes time to remove that static power. Jumping, or disconnecting from the charging station, is often used to solve this problem. However, double jump increases the static energy accumulation to a level that the shield cannot handle, drives sensor inputs and computer operation crazy, and interferes with the electrical system. Furthermore, all the energy sent to the jump core is always the heat and heat. These are the only possible reasons for the failure of the micro-disruption, which can eventually cause the use of the standard electrical conductor, which is the most important function of the solar system, and can adversely affect the ability of the battery to break down.
+
+"Star Trek" in Wiki search LINE Share Tweet Battleteck Japanese rules@wiki article menu Top page Menu Overview of various rulebooks, rule levels, rules, Total Warfare gameplay, gameplay and mechanical combat, examples of unmatched hand-to-hand combat, damage resolution, lockout destruction and critical effects Common misunderstanding, city warfare, slide car racing, infantry fighting, air combat, abstract atmospheric warfare system, battlefield support, asset air attack, unit data, Meck list, shadow nine-foot, open-class, lightweight, low-cost, stinger, hook, mercury, cocoon, mongoose, valley, spider, archer, packer, woolman, firehouse, firearm, firearcher, firefly, firefighter, fire-fighter and firearmer, fire fighter, fighter and fighter.
+
+[] Warhammer [] Glasshopper [] Gilotin [] Catafract [] Maroder [] Orion [] Black Knight [] Flashman [] Strike Class [] Outsum [] Victor [] Zeus [] Sag [] Battlemaster [] Longbow [] Stoker [] Rocket [] Cyclops [] Highlander [] Buncy [] Nightstar [] Atlas [] King Club [] Maloder [I] Anierator [] Uni-roll [] Shutter blower blower Jacknut Midship Scout Skunkshake Skunk Shake Shake Machine Machine Machine Car [] List of weapons and equipment to build units [] Backpack [] Closed pack [] World War II [ ] Campaign of the Day [ ] Strike Force [ ] Special Operations [ ] Operation Operation Operation Command and Control [ ] Strategic Air Command [ ] Operations and Control of the World War I [ ]
+
+The worldview is a battlefield of the worldview, the worldviews, the battlefields, the war between the stars, the military, the army, the navy, the air force, the armed forces, the police, the security forces, and the military. The battlefield is a military battlefield, the battleship, the combatant, the warrior, the soldier, the mercenary, the gunman, the fighter, the enemy, the attacker, the hero, the destroyer, the alien, the human, the man, the ship, the weapon, the ships, the crew, the aircraft, the spacecraft, the machine, the car, the plane, the shuttle, the helicopter, the main battlefield.
+
+[] Theodore Kryta [] Minob-Tetshara [] Yorinaga Kryt Free World Alliance [] Janos Marrick Lyra Republic [] Katarina Steiner Star Federation [] Hans Davian [] Justin Allard Kapella Grand Confederation [] Romerno Riao Federal Republic (3028-3067) [] Victor Steiner = Davian[] Catherine Steiner= Davian (freedom) Theater (open) Comstar [] Anastasia Fohm of Blake [] Cameron Sanchez Scyffurgurg Republic [) Devon Heymont Terrigan [] Charles Dickens [] Wray Vayne [] Mercenary [] The United States [] Greensman [] Grayson [] and other key soldiers [] Gerhard-lined [] Sir Leon Brennan [] Gryerson [] Glenn Key [] George Orrson [l] Gerry L.
+
+Wolf Empire [] Alaric Ward [] Anastasia Kerensky Wander Wolf [] Ferran Kerl Clan Jade Falcon [] Martha Pride [] Eden Pride[] Marvina Haysen Other Clan Clan Ghost Bear Clan Smoke Jagger Clan Diamond Shark Clan Novate Clan Steel Viper [] Rules; Mechanic Warfare: Destiny Other Total Warfare House Rules Custom Cause Campaign ASConversion Track Opening Front-Front Fight Capture the Flag Capture The Flag Major General of the Hill Keep the Line Reconnaissance Reconnaissance [] Ground linking The official website of the campaign was updated 6 days ago by the New York Times, and the following article was upgraded 6 days earlier by the newly created website: The New York Post: The Daily Mail: The Last News of the week by the Daily Mail.
+
+635 days ago Hotspot: Mukranga 635 day ago Hot spot: Torland 635 Day ago Dragon Knightstar 675 Day ago Meck List of weapons and equipment 689 Day ago Glasshopper 720 Day ago Battlefield support: Asset View more Recently updated thread + new thread creating popular article ranking Meck list Longbow Ousam Commander Crossed Cyclops Anastasia Kellensky BlackJack Dragon Knightster View more Latest updated page 620 Day ago Battleground support: 620 day ago New 625 Day ago Chaos campaign: Mercenaries 634 Day ago Hot Spot: Hokkien 635 Days ago Hot Hot spot display: Hoke Garden 635day ago King Kong 635
+
+Ask the admin questions and opinions, and tell me in detail how to edit the Polish Borrarawiki wiki, and the rules for how to do so! - Go in Chinese! Question book @wiki The best group - Fifth Generation Prosemoniousness Unofficial Unofficially - Rising Wiki Ranking is a rising Wiki ranking. Let's check out the topics that are attracting our attention right now! Cat and Dragon Unofficient database Fate/Grand Order @wiki FGFGO Unofficeable IIDX attack wiki Fighter Gundam Battle Operation and Strike Action 2 Season 3 Nikon Gorgon VWG is not only the official RPG, but also the most recent RPGs, including the best RPG and the best new video game, RPG.
+
+SURGE Town organizerwiki Caltivator, retired knight and daughter, pioneer, from the title of the game to the title, Struggle, the first-person Microversionwiki, the hyperflip descriptionwiki Auto Drill: Galaxy @wiki Re:Life (life) @wiki See more Popular Wiki Ranking atwiki is a ranking of the wiki. Let's find new information! AnimaliaWiki: AnimalityWiki:: AnimacyWiki
+
+VCRSTORY Summarywiki Tatta rating list - Monster Survival@wiki MOZU - Struggle Summaries @wiki Foxy Tempest - VCNSTORy Summarswiki SHENRIR - V CRSTory Summationswiki Capella - VcRSTorY Summswiki See more at the top of this wiki Full list at Wikipedia Terms of use Privacy policy 2019 at Wiki, Inc.

@@ -3,33 +3,10 @@ Source file: pages/conclave_aventura/conclave_aventura_dl_cartas_de_piloto_pt_br
 Title: Cartas+de+Piloto+-+PT+BR.pdf
 Source URL: https://www.mediafire.com/file/utfxagbbis6wxzg/Cartas+de+Piloto+-+PT+BR.pdf/file
 Source language: Portuguese (pt)
-Method: Google Translate public endpoint (gtx), machine translation.
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
 Coverage: full extracted text (2386 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://www.mediafire.com/file/utfxagbbis6wxzg/Cartas+de+Piloto+-+PT+BR.pdf/file
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/conclave_aventura/conclave_aventura_dl_cartas_de_piloto_pt_br_20261218.pdf
-TITLE: Pilot+Letters+-+PT+BR.pdf
-Ranking: MechWarrior Ranking: MechWarrior Ranking: MechWarrior
-                                                    Battlemech: BattleMaster
-Battlemech: Rifleman Battlemech: Commander Affiliation: Mercenary.
-Affiliation: Federation Affiliation: Mercenary.
-Ranking: MechWarrior Ranking: Captain Ranking: Captain
-                        Battlemech: Wolverine Battlemech: Catapult
-Battlemech: Rifleman Affiliation: House Davion.  Affiliation: House Davion.
-Affiliation: Mercenary.
-Ranking: MechWarrior Ranking: MechWarrior Ranking: MechWarrior
-Battlemech: Istinger Battlemech: Wasp Battlemech: Phoenix Hawk
-Affiliation: Mercenary.  Affiliation: Mercenary.      Affiliation: Mercenary.
-Piloting cards for Battletech edited by Erivaldo Fernandes, this file is for printing and personal use.
-Ranking: MechWarrior Ranking: MechWarrior Ranking: MechWarrior
-Battlemech: Atlas Battlemech: Battlemaster Battlemech: Tunderbolt
-Affiliation: Casa Arano Affiliation: Casa Arano Affiliation: Casa Arano
-Ranking: MechWarrior Ranking: MechWarrior Ranking: MechWarrior
-Battlemech: Archer Battlemech: Shadowhawk Battlemech: Locust
-Affiliation: Casa Lial Affiliation: Casa Lial Affiliation: Casa Lial
-Ranking: MechWarrior Ranking: MechWarrior Ranking: MechWarrior
-Battlemech: Rifleman Battlemech: Griffin Battlemech: Crusader
-Affiliation: Casa Kurita Affiliation: Casa Kurita Affiliation: Casa Kurita
-Piloting cards for Battletech edited by Erivaldo Fernandes, this file is for printing and personal use.
+The following is the list of the official languages of the European Union: the Union, the Republic of Moldova, the United Kingdom, the European Community, the Czech Republic, the Slovak Republic, Slovakia, the Soviet Union, Slovak and Slovak republics.
+
+Battlemech: Istinger Battlemeh: Wasp Battlemec: Phoenix Hawk Afilia the: Mercen river. Afilia o: Mercer river. afilia the:: Mercen River. Afilie the: House Arano Afilia O: HouseArano Afiliing: MechWarrior Ranking: M.W. Afilich: Archer Battlemex: Shadow Location: Afiliach: Liar Liar Battlemez: House Liar Batlemech

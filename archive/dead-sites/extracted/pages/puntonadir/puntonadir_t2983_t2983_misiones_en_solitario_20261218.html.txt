@@ -1,0 +1,254 @@
+SOURCE: https://puntonadir.foroactivo.com/t2983-misiones-en-solitario
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/puntonadir/puntonadir_t2983_t2983_misiones_en_solitario_20261218.html
+TITLE: Misiones en Solitario
+
+|
+¿Quieres reaccionar a este mensaje? Regístrate en el foro con unos pocos clics o inicia sesión para continuar. |
+El punto de encuentro de los aficionados a Battletech
+|
+Índice   Últimas imágenes   Buscar
+Buscar |
+|
+Resultados por: Mensajes Temas |
+Búsqueda avanzada |
+Registrarse   Conectarse   |
+|
+|  ::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+Misiones en Solitario
+|   |
+|
+2 participantes
+|
+Autor | Mensaje |
+Mostrok
+Mensajes : 82
+Localización : Lima, Perú
+|
+Tema: Misiones en Solitario    Dom Ene 12, 2025 4:42 am | |
+|
+Bueno, que algunos conoces ya las minis que he diseñado en estilo Chibi del Urbanmech y el Jagermech... y ando dándole vueltas a la idea de crear un juego para estas piezas. así no se aburren de estar en la repisa todo el tiempo.
+El punto es que ando pensando en elementos que definan una misión, es decir una partida, como para poder agregar suficientes incidentes y encuentros para hacer una partida entretenida, repetible y con cierto desafio.
+Por ahora creo que el mapa se va a ir armando a medida que juegas, colocando cartas de sectores donde hay terreno, y posibles objetivos. y otro mazo con eventos que pueden incluir encuentros o misiones.
+de manera que a medida que juegas tengas que tomar decisiones.
+En fin, que recién empiezo, pero si tienen sugerencias o referencias se los voy a agradecer.
+|
+A Wintermute y a Riego les gusta esta publicaciòn
+Me gusta 2
+No me gusta
+|
+|
+|
+|
+|
+Wintermute
+Mensajes : 3530
+Localización : New Aragon
+|
+Tema: Re: Misiones en Solitario    Lun Ene 13, 2025 10:02 pm | |
+|
+Mostrok escribió:
+El punto es que ando pensando en elementos que definan una misión, es decir una partida, como para poder agregar suficientes incidentes y encuentros para hacer una partida entretenida, repetible y con cierto desafio.
+¡Oye, oye!. Esto promete!.
+Mostrok escribió:
+Por ahora creo que el mapa se va a ir armando a medida que juegas, colocando cartas de sectores donde hay terreno, y posibles objetivos. y otro mazo con eventos que pueden incluir encuentros o misiones.
+de manera que a medida que juegas tengas que tomar decisiones.
+Mantennos informados con cada nuevo avance que hagas. Puede resultar un proyecto muy interesante.
+|
+A Mostrok le gusta esta publicaciòn
+Me gusta 1
+No me gusta
+|
+|
+|
+|
+|
+Contenido patrocinado
+|
+Tema: Re: Misiones en Solitario    | |
+|
+|
+|
+|
+|
+|
+Mostrok
+Mensajes : 82
+Localización : Lima, Perú
+|
+Tema: Re: Misiones en Solitario    Vie Abr 25, 2025 11:13 pm | |
+|
+Bueno, aqui vamos!
+estuve mirando varias opciones y me topé con dos cosas:
+1.- un set de mapas de entorno urbano, algo reducidos, pero variados (12 mapas en total)
+2.- el sistema Override de DFA Wargaming... y juntando esas dos cosas armé un set que te permite montarte una batalla tensa dentro de un espacio urbano.
+Ahora tengo que ver como hago para compartirles los archivos del "juego" para que los curiosos le puedan dar una probada.
+Una vista de uno de los tableros con el Urbie en acción y los blindados a los que se enfrentará.
+el trío de Urbies que tengo para no ir repitiendo siempre el mismo...
+Y otra vista de otro mapa antes de iniciar la partida...
+Al ser mapas de 12 x 7, hago que cada casilla cuente por 2 y así tengo la posibilidad de utilizar las diferentes distancias
+Y aqui les dejo una imagen de las piezas ya pintadas...
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Mostrok
+Mensajes : 82
+Localización : Lima, Perú
+|
+Tema: Re: Misiones en Solitario    Vie Abr 25, 2025 11:27 pm | |
+|
+Ahora les dejo el manualito que he creado para el juego:
+The Last Trashcan
+El último basurero
+Introducción:
+La campaña se ha prolongado muchísimo, estás agotado luego de semanas de combate en las calles y tienes la última patrulla antes de que llegue tu relevo. Tu cabina apesta a sudor, aceite, plástico recalentado y quién sabe qué otras cosas; las pantallas indican que todo está en orden (por ahora), pero la telemetría indica alrededor de 10 vehículos acercándose.
+Mantienes silencio de radio para no delatarte y esperas que lleguen. Sabes que eres su objetivo; esta semana ya has destruido varias de sus unidades y esta vez parece que han enviado todo lo que tienen.
+Tu UrbanMech espera con el reactor al mínimo mientras piensas cómo vas a salir de esta.
+Este sistema está diseñado para representar un enfrentamiento entre un UrbanMech (Urbie) y un destacamento mecanizado que lo está cazando. Tu Urbie iniciará en una esquina del tablero (elegida por tí) y los enemigos irán apareciendo por la esquina diagonalmente opuesta. Tu Urbie solitario debe enfrentarse a 10 enemigos y sobrevivir 20 turnos.
+Preparación:
+Selecciona el mapa del sector que defenderás. Puedes elegir el de tu preferencia o lanzar 2D6 para determinar el que te toca.
+Coloca tu Urbie en una de las cuatro esquinas del mapa y ten las fichas de registro y la tabla de referencia a mano.
+Necesitarás unos cuantos D6, un lápiz y los contadores o miniaturas que representen las unidades:
+• 1 UrbanMech
+• 5 Vehículos ligeros
+• 3 Tanques medios
+• 2 Tanques pesados
+El sistema:
+Usamos las fichas de registro del sistema Override para las unidades en el juego.
+Rangos de Disparo:
+PB – Adyacente
+Corto – 1 a 3 casillas
+Medio – 4 a 12 casillas
+Largo – 13 a 21 casillas
+Extremo - 22 a 30 casillas
+Habilidades de los pilotos:
+• Tu piloto: Habilidad de disparo 3, pilotaje 4
+• Atacantes: Habilidad de disparo 5, pilotaje 4
+Turno de Juego:
+1. Movimiento:
+• Enemigos: Al inicio del turno, mueve todas las unidades enemigas tratando de acercarse hacia tu mech.
+o Primero se mueven los vehículos ligeros, luego los tanques medios y, finalmente, los tanques pesados.
+o Mientras no tengan línea de visión, usarán su velocidad de sprint.
+o Si tienen línea de visión, usarán su velocidad normal.
+o Las unidades enemigas siempre tomarán la ruta más directa hacia el mech, evitando obstáculos si es posible. Si hay dos rutas de igual distancia, se elige al azar.
+• Refuerzos enemigos: Luego de mover todas las unidades enemigas en el campo, lanza 2 veces 1D6 y consulta la tabla:
+o 1  – Tienes un respiro, no aparece ninguna unidad.
+o 2  a 4 – Aparece un vehículo ligero.
+o 5 – Aparece un tanque medio.
+o 6 – Aparece un tanque pesado.
+Reglas especiales para refuerzos:
+o Los enemigos ingresan por la esquina diagonalmente opuesta a la de inicio del Urbie y avanzarán su distancia máxima.
+o Si todas las unidades de un tipo ya están en el tablero o han sido eliminadas, y obtienes un resultado mayor, puedes ingresar una unidad de menor categoría.
+o Si todas las unidades están en juego y el resultado indica que debería aparecer una más, no aparece ninguna unidad nueva ese turno.
+• Tu movimiento: Una vez que hayas completado los movimientos enemigos, mueve tu mech.
+2. Combate:
+• Los atacantes disparan primero.
+• Las unidades con LRM pueden utilizar tiro indirecto.
+• Resuelve todos los ataques enemigos antes de iniciar los tuyos.
+• Luego, resuelve tus ataques.
+3. Cierre de turno:
+• Chequeos finales:
+o Calentamiento (según las reglas de Override).
+o Daño crítico (según las reglas de Override).
+o Moral (según las reglas de Override).
+• Cuenta los turnos jugados.
+Fin del Juego:
+La partida dura un máximo de 20 turnos.
+• Si logras sobrevivir hasta el final, ¡has ganado!
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Mostrok
+Mensajes : 82
+Localización : Lima, Perú
+|
+Tema: Re: Misiones en Solitario    Vie Abr 25, 2025 11:33 pm | |
+|
+Aqui les dejo las fichas para los tres tipos de vehículos.
+Y aquí las fichas para los urbies
+Pues con seo, sólo es hacerse de un mapa urbano... tengo que encontrar la forma de poder subir un PDF aqui para poder compartirlo.
+Estaré atento a sus comentarios y sugerencias
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Mostrok
+Mensajes : 82
+Localización : Lima, Perú
+|
+Tema: Re: Misiones en Solitario    Vie Abr 25, 2025 11:54 pm | |
+|
+Vamos poniendo enlaces:
+https://www.facebook.com/share/p/1HVJ6kVxzA/
+el manualito
+https://www.facebook.com/share/p/1AbGm8D5Ee/
+Hojas de registro
+https://www.facebook.com/share/p/19ABxfrgaq/
+Hoja de referencia
+Para los mapas usé Cityways 2199 A.D. que encontré en DrivetroughRPG... el archivo es enorme, así que no puedo subirlo. pero cualquier mapa urbano denso servirá
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Contenido patrocinado
+|
+Tema: Re: Misiones en Solitario    | |
+|
+|
+|
+|
+|
+|
+|
+Misiones en Solitario
+|   |
+|
+Página 1 de 1 . |
+|
+Temas similares
+| |
+|
+Temas similares
+| |
+|
+»  ¿Ideas para partidas de Battletech en solitario?
+»  Busco misiones
+»  Misiones / Escenarios
+»  Las misiones "Chain-Gang" de la Casa Kurita
+»  Ficha resumen Mechwarrior Destiny entre misiones usando TW/AS
+|
+|
+Permisos de este foro: | No puedes responder a temas en este foro.
+|
+::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+|
+::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+|
+| Cambiar a:  Seleccionar un foro | |--Enlace GHP |   |--Alistamiento |   |--BattleTech en general |   |--Wolfnet |    |--ComStar News Bureau -CNB- |   |--Noticias y Novedades |    |--Solaris VII, el Mundo del Juego |   |--Valhalla |   |--El Coliseo |   |   |--ARENA: Duelo a muerte en La Trituradora |   |   |--ARENA: Mi gozo en un ocho |   |    |   |--La Arena de Xolara |   |--Battle-ROM |   |--Academia de MechWarriors de Sun Zhang |   |--Ciudad Solaris-Zona Internacional |       |--UN COLOR, UN DESTINO |       |--LOS MERODEADORES DE MONTGOMERY |       |--BARCELONA BLUES |       |--LOS CABALLEROS DE CAMACHO |    |--Galatea, la Estrella del Mercenario |   |--Biblioteca del ICNA |   |--Parada Militar, Ciudad Imperial, Luthien |   |--Defiance Industries, Hesperus II |   |--Hellespont 'Mechs Works, Planos de Construcción |   |--Parlamento de la Liga, Atreus |   |--Mercado Negro de Partheria, Murchison |   |--Equipo del Doctor B. Banzai |   |--Skobel MechWorks |    |--Núcleo de Memoria de Helm |   |--El Espíritu de la Perditecnia, Foro de Proyectos |    |--Primer Circuito     |--Hilton Head, Planeta Tierra         |--Normas Generales del foro Punto Nadir         |--Solicitudes al Foro Punto Nadir   |
+|
+|
+|
+|
+Crear foro  |  Videojuegos | Multijugadores, MMO  |  © phpBB  |  Foro gratis de asistencia  |  Denunciar un abuso  |  Cookies  |  ForoActivo.com
+|

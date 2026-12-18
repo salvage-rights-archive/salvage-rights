@@ -3,175 +3,352 @@ Source file: pages/clanwolf_net/clanwolf_net_rpg_tukayyid_2016_20261218.pdf
 Title: CWG RPG Tukayyid 2016.pdf
 Source URL: https://www.clanwolf.net/Dokumente/Szenarien/Tukayyid/CWG%20RPG%20Tukayyid%202016.pdf
 Source language: German (de)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 198513 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (198513 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://www.clanwolf.net/Documents/Szenarien/Tukayyid/CWG%20RPG%20Tukayyid%202016.pdf
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/clanwolf_net/clanwolf_net_rpg_tukayyid_2016_20261218.pdf
-TITLE: CWG RPG Tukayyid 2016.pdf
-T U K A Y Y I D
-             CLAN WOLF
-                            Gamma Galaxy
-                         7th Battle Clusters
-                                     vs.
-               C O M S T A R
-                               ComGuards
-                                10th Army
-                                   Alphastrike scenario
-                                2nd clan meeting, Clan Wolf Germany / Gamma (CWG)
-                                                             February 2016
-                    We thank you
-              with our partners
-          for the patience and consideration,
-that they spend on us and our hobby.
-GID_00001__#874532984657832-AP43 GID_00004__#567335675421132-AP43
-          Meldric Nimrod
-MechWarrior, BattleMech, `Mech and AeroTech are registered
-                 trademarks of The Topps Company, Inc.
-                                 All Rights Reserved.
-                                                                                                                                    2
-                     www.clanwolf.net
-T U K A Y Y I D
-             CLAN WOLF
-                             Gamma Galaxy
-                          7th Battle Clusters
-                                      vs.
-               C O M S T A R
-                                ComGuards
-                                 10th Army
-                                    Alphastrike scenario
-                                  2nd clan meeting, Clan Wolf Germany / Gamma (CWG)
-                                                               February 2016
-                                                                                                                                                             3
-Content
-  1. Background p. 5
- 2. Roster Clan Wolf p. 10
- 3. Roster ComStar p. 17
- 4. CWG act. Members p. 26
- 5. Campaign p. 27
- 6. Additional rules p. 41
- 7. Round sequence p. 47
- 8. Victory points p. 51
- 9. AS unit cards p. 53
-10. AS Mission Cards p. 127
-11. Stencils p. 131
-                                 4
-             Background
-The Clans have returned to the Inner Sphere. The superior one
-They had a war machine and bred elite warriors
-For a long time, the defenders' armed forces had little to counter.
-In February 3052, ComStar's Precentor Martialum Anastasius succeeded
-Fought to bring the invasion to a halt by...
-Proxy battle for Terra with the Clans' ilKhan, Ulrik
-Kerensky, agreed. This fight should take place on Tukayyid,
-an agricultural world in the formerly free Republic of Rasalhague.
-If the clans won, they would gain direct control
-Terra. However, if the ComGuards' defenders manage to...
-To prevent clans from achieving their set goals, they would
-Clans commit to a 15 year ceasefire.
-Clan Wolf has been given the task of conquering the cities of Skupo and Brzo
-to take. The first contact between ComGuards and Clan Wolf
-takes place as the Clan Wolf units pass Forest's End.
-                                                                                                                                                                      5
-        Clan Wolf
-                         "Here, with the Strana Mechty wolf,
-                  we see what may be the epitome of a warrior,
-                    cunning matched with instinct and stealth,
+Source: https://www.clanwolf.net/documents/scenarios/Tukayyid/CWG%20RPG%20Tukyyid%202016.pdf LIVE FETCH: 20261218090000 UTC FILE: pages/clan wolf_net/cranwolf_ net_rpg_tukayyid_2016_20261218.pdf TITLE: CWG RPG Armyayyid 2016.pdf T U K A Y I D CLAN WOLF Gamma Galaxy 7th Battle Cluster vs. C O M S T A R ComGuards 10th February 2016 Alphike Scenario 2.
 
-joined with a final, terrifying attack.
-                        For this mighty creature, I name you.
-                                     You are Clan Wolf."
-                                  Nicholas Kerensky, 2810
-After the founding of the clan by Nicholas Kerensky, he became a clan
-Wolf selected the clan he wanted to belong to. This one
-The wolves have always had a decision in the history of the clans
-Given special status. The wolves stand, crusaders and keepers alike
-Symbol for the clan society. The pride in the tradition of the clans is
-burned deep into every wolf warrior's soul.
-Nevertheless, Clan Wolf refrained from responding
-on the fighting style of the forces within
-Sphere, during the fighting on Tukayyid
-from the beginning on Zellbrigen.
-                                                      The Timber Wolf, a
-                                                     75t Omnimech applies as
-                                                   no other BattleMech
-                                                      as an icon of wolves.
-                                                                                                                                                                      6
- ComStar
-                ComStar has been around for many centuries
-                all internal communication
-                Sphere under his control. The
-                Organization has been for many
-                generations the only power that the
-                technical functionality of the
-                HPG stations can control and
-                has mystified her. The incredible one
-                Power ComStars was about a very
-                apparently for a long time
-                political influence and follow-up
-                direction control limited. At the
-                Battle of Tukayyid is coming
-                ComGuards are used, with
-                Star League technology equipped,
-                are actually ComStar's insurance,
-                would become one of the successor states
-                seriously question their power.
-                Now they are perfectly equipped
-                equipped and excellently equipped
-                ComGuards formed to counter the clans
-                thrown to hold Terra.
-“Blake’s peace to you!”
-                                                                                                                              7
-   More historical
-Battle course
-Clan Wolf against ComStar
-           Tukayyid, May 3052
-        (Clan Wolf Sourcebook)
-"The Clan Wolf DropShips landed 40 kilometers southeast of The Corn Guards deployed scouts and fighters to find the
-   their objectives, the cities of Skupo and Brzo, five days after Wolves, but the recon fighters were harassed by Clan Wolf
-   the rest of Clans landed. Once down and secure, the Clan fighters, and so Koivu's scouts found nothing but trees and
-   Wolf Galaxies lined up as if they expected to fight from the first hills. As the Corn Guards begin to fall back, Alpha Galaxy's
-   step instead of forming the loose traveling columns they Thirteenth Wolf Guards slipped behind the 166th Division. The
-   favorited. Arrayed against Clan Wolf was the Tenth Army, Precentor immediately ordered her reserve divisions forward,
-   composed of some of the best divisions and regiments sending the veteran 282nd Division to take on the Thirteenth
-   Com Guards had to offer.                                            Wolf Guards and force them away from the 166th and Skupo.
+2 www.clanwolf.net T U K A Y Y I D CLAN WOLF Gamma Galaxy 7th Battle Cluster vs. C O M S T A R ComGuards 10th Army Alphastrike Scenario 2. Clantreffen, Clan Wolf Germany / Gamma (CWG) February 2016 3 Content 1. Background S. 5 2. Roster Clan Wolf S. 10 3. Roster ComStar S. 17 4. CWG act. Members S. 26 5. Campaign S. 27 6. Additional rules S. 41 nz 7. Roundup S. 47 8. Victory points S. 51 9. AS- One card S. 53 10. AS- Mission cards S. 11. Templates S. 131 127
 
-Having pinpointed the exact position of the Clan landing, the next two hours would be crucial. The Corn Guards began
-   Precentor V Margo Koivu deployed her forces among the trees to pull back from their position, only to be attacked by the rest
-   covering the foothills of the Porozistu Mountains. Contact of Clan Wolf. They couldn't stop their withdrawal without
-   came as Clan Wolf passed the little hamlet of Forest's End.         stretching their forces dangerously thin in order to prevent
-   The ComStar forces engaged the Third Battle Cluster of Beta Clan Wolf from slipping through their lines. The Precentor
-   Galaxy and the Seventh Battle Cluster of Gamma Galaxy, ordered their reserve divisions to stand firm in the face of the
-   holding the 283rd Division to fend off the Fourth Wolf Guards Wolf juggernaut to cover the retreat. The 282nd Division made
-   of Alpha Galaxy. The 283rd, although inexperienced, fought contact with the Thirteenth Wolf Guards, and the ensuing fight,
-   better than expected, and prevented Clan Wolf closing a loop though far more costly for the 282nd, forced the Wolf Spiders
-   that would have trapped the divisions involved in the primary to abandon their drive. By the time the Wolf Spiders pulled
-   commitment. While the 283rd held off the Fourth Wolf Guards, back, most of the Tenth Army stood on the crest of a series of
-   elements of the Clan's right flank were harried by members of hill steeps overlooking the two cities and the road that
-   the elite Sixty-sixth Division. The Wolf Khans, seeing no easily connected them, less than five kilometers away. Before the
-   way around the attackers, hit them in the center of their Corn Guard forces could dig in, Clan Wolf launched another
-   offensive line. The concerted pressure weakened the Corn offensive. Again they engaged the Corn Guards up and down
-   Guards' formation and forced the 278th from their hilltop the line. When the defenders weakened, they hit the center of
-   position. Hard-pressed, the Corn Guards started to fall back the line with a vengeance, straining the defensive perimeter
-   under cover of artillery support. Aerospace elements on either the breaking point. Having successfully broken through, the
-   side were of little help to those on the ground, as they were warriors of Clan Wolf stood on the road between the two cities.
-   fighting a running battle of their own. The retreat was It was beginning to look as lf Clan Wolfwould encircle Brzo,
-   accomplished in good order, and the Tenth Army regrouped 20 trapping most of the Tenth Army.
-   kilometers from Brzo and Skupo, establishing a new defense The WolfSpiders were in for a shock, however. As they closed
-   line. Precentor Koivu was concerned when her forces withdrew on what appeared to be an open hilltop, 'Mechs, tanks, and
-   from Forest's End without pursuit. She had expected to be squads of infantry rose out of a system of trenches to fire on
-   re-lentlessly harried, especially since Clan Wolf had blooded the stunned Wolf warriors. The fighting in the trenches was
-   several divisions. Yet, as she positioned her forces outside fierce and unforgiving.
-   Skupo and Brzo, the enemy was not in sight. The Precentor's Only sheer stubbornness and an unwillingness to retreat
-   concern was validated when the Clan at-tempted to skirt the saved the Wolf Spiders. After an hour of short-range firefights,
-   Tenth in an attempt to take the enemy's rear or to bypass them the Com Guard division pulled back, with the Wolf Spiders on
+The Clan's internal sphere is back. The war machine and the elite warriors were to be held in Tukayyid, an armoured city in the formerly free Rasalha. In February 3052 ComStars Pr Centoralum Martial Anastasius Fought succeeded in halting the invasion by agreeing a replacement battle for Terra with the clan's Khan Ulrik Kerensky. This battle was to take place on Tukayyids, an Armoured State in the once free Rasalaha.
 
-entirely in a drive for Skupo.                                      their heels.
-                                                                                                                                          8
-They reached the road, ready to continue the push northward The Ninth's assault, instead of helping to hold the Clan forces,
-and threatening to encircle Skupo. But elements of the Ninth allowed Clan Wolf to breach the defensive ring where the two
-Army appeared from the northwest, supported by aerospace armies should have met. This split the Corn Guard forces into
-fighters and artillery. The fresh troops barreled into the bulge two groups, a dangerous situation. In response to these new ones
-that Clan Wolf had created between the two citi
+Clan Wolf "Here, with the Strana Mechty wolf, we see what may be the epitome of a warrior, cunning matched with instinct and stealth, joined with a final, terrifying attack. For this mighty creature, I name you. You are Clan Wolf". Nicholas Kerensky, 2810 After the creation of the Clan by Nicholas Kerenskyi, he identified Clan wolf as the clan he wanted to address. This decision has always given the Wlf a special place in the history of the Clans.
+
+ComStar has controlled all communications within the inner realm for many centuries. The organization has been the only power for many generations to control and mystify the technical functioning of the HPG stations. ComStars' incredible power has apparently been for a very long time based on political influence and direct control.
+
+"The Clan Wolf DropShips landed 40 kilometers southeast of The Corn Guards deployed scouts and fighters to find their objectives, the cities of Skupo and Brzo, five days after Wolves, but the recon fighter was harassed by Clan Wolves the rest of the clans landed. Once down and secure, the Clan Kofters, and so as the Cran Wolf's scouts found nothing but trees and galaxies lined up as they expected to fight from the Corn, the towns of Skupa and Brza, five weeks after Wolve, but they began to slip back from the columns of the Thirteenth Division of the Wolf, the first of the 16th Division of Guards, they started to fall back.
+
+Having pinpointed the exact position of the Clan landing, the next two hours would be crucial. The Corn Guards began Precentor V Margo Koivu deployed her Beta forces among the trees to pull back from their position, only to be attacked by the rest covering the foothills of the Porozistu Mountains. Contact of Clan. They could not withdraw without Clan Gamma passing the small hamlet of Forest's End.
+
+The 283rd, though inexperienced, fought contact with the Thirteenth Wolf Guards, and the ensuing fight, better than expected, and prevented Clan Wolf from closing a loop although much more costly for the 282nd, forcing the Wolf Spiders that would have trapped the divisions involved in the primary to drive their drive. By the time the Wolf Spider pulled engagement. While the 283th, though unexperienced, was in contact with The Fourth Wolf Guars, back, most of the Tenth Army stood on the crest of a series of elements of the Clan's right flank were harassed by members of steep hills overlooking the two roads and the Sixty-six Cornfields that could easily have tracked the divitions involved in their drive down.
+
+When the defenders weakened, they hit the center of position. Hard-pressed, the Corn Guards began to fall back into the line with a revenge, straining the defensive perimeter to under cover of artillery support. Aerospace elements on either of the breaking point. Having successfully broken through, the side were of little help to those on the ground, as they were warriors of Clan Wolf standing on the road between the two cities.
+
+The Clan Wolf had blooded the stunned Wolf Warriors. The fighting in the trenches was several divisions. Yet, as she positioned her forces outside fierce and unforgiving. Skupo and Brzo, the enemy was not in sight. The Precentor's only sheer stubbornness and an unwillingness to retreat concern was validated when the Clan at-tempted to skirt the saved Wolf Spiders. After an hour of short-range firefights, Tenth in an attempt to take the enemy's rear or to by them the Compass Guard division pulled back, with the Wolf Spade on entirely in a drive for Skupo. their heels.
+
+This split the Corn Guard forces into fighters and artillery. The fresh troops barred into the bulge two groups, a dangerous situation. In response to these new ones that Clan Wolf had created between the two cities. Elements of attacks, the Eleventh Army was dispatched to reinforce the Ninth Army were also diverted to reinforce the reeling 138th. By failing defense of Brzo.
+
+Clan Wolf gradually broke off their OmniMechs with a heavy bias energy individual battles to regroup for the final engagement in the weapons. In addition, most of the Elementals fought without mountains. The fighting began amid a raging thunderstorm. the usual SRM pack, and supply trains were thrust forward slowly, fruiting and smashing to the second line. This was one thing behind what could be their advantage: The Wolves continued to fight with the Wolves, and even few communities were able to maintain their supply lines, and the Compound continued to disrupt the fighting with these small numbers of community lines.
+
+It was centered on the Wolf Spiders, who were taken was won at a heavy price. Khan Garth Radick was killed renewed their efforts against the 138th Division. Under heavy commanding Beta Galaxy. Clan Wolf inflicted heavy enough fire from the Clan, the demoralized and inexperienced warriors damage on the ComStar forces that the Thirteenth Army had broken and ran. Despite the reassignment of reserves from the committed to the mountains.
+
+The Fourth Wolf Guard and the Third Battle Cluster reappeared in the bulge. Both had been conspicuous by their absence during the past two days, and their arrival was feared, with good reason. The main axis of attack was directed at Brzo. The force of so many OmniMechans and assault forces immediately attempted to break the two axes of defense under the Wolf Tent, and it was not their own offensive to launch a tenth army, as they were hoping to launch their own attack when they were trying to break a tent tenth tenth.
+
+9 Roster Clan Wolf Gamma Galaxy "The Wolf Hussars" Galaxy Gamma Command 7th Battle Cluster "The Bronze Keshik" "The Hungry Wolves" GCom Meldric Ward SCol Michael "Riot" Ward Gamma is a frontline galaxy of the Wlfe and as such is extremely well trained and advanced. The vast number of MechWarriors is realized and is thus the result of the Clan's eugenics program, which is pursuing ever better warriors through targeted selection.
+
+11 Touman Clan Wolf (2/6) Binary Galaxy Command Gamma Galaxy Command Binary Command Binory Fighter Star # Mech V Ton. Pilot / Skill PV # Fighter Var. Ton. pilot / Skil PV 81 Dire Wolf Prime 100 Meldric WARD 0 99 L9 Jagatai Prime 70 Willom MEHTA 1 62 92 Gladiator Prime 95 Murguia CARNS 1 80 L10 Jagatai Premier 70 Mardia LEROUX P1 3 46 84 Mad Cat Pryde 75 Palitrice RADICK 2 77 L11 Jagatai prime 70 Rollow 3 46 18 Dasher Prime 20 Livengood 2 23 L12 Jagatai premier 70 Oston Prime 2 3 46 102 Warhawk Prime 85 Galen 2 71 L13 Batu Prime 40 Kaspar 3 40 Summary: 350 L14 Batu Prime 70 Karla P3 3 40 L17 Prime 60 E 3 40 Visigoth
+
+For the attack campaign on L18 Visigoth Prime 60 Fredasa P4 3 40 Tukayyid, in this scenario the Gamma Galaxy uses only xxx* xxx - Xan* 3- a Command Bin rstars of the Bronze Keshik, under the xxx* xx - Oyton* P5 3- direct field command of GCom Meldric WARD, as HQ sum: 360 units. The 7th Battle Cluster is under the command of SCol Michael "Riot" WARD. * Xan and Oyton Batch were sent to the drop zone at the time of the call 710 PV 12 Touman Clan Wolf (3/6) Trinary Command Commandary Commandary: Trinary commandary: Alpha Star Bravo # Mech Var. Ton. Pilot / PV Skill # Meach Var. Pilot/Trinary Star.
+
+42 Linebacker Prime 65 Michael WARD 1 64 43 Fenris Prime 45 Mike 2 47 16 Phantom Prime 40 Cynth 2 41 26 Gladiator Prime 95 Bainbridge 3 60 19 Puma Prime 35 Galatea 2 37 100 ManO'War Prime 80 K'orl 3 42 107 Puma prime 35 Moston 2 37 95 Fenris prime 45 Secriz 3 40 45 Linebaker Prime 65 Rammee 2 56 109 Koshi Prime 25 Red 3 25 Summary: 235 Summaries: 214 Trinary Command: "The Ravenous" Command Starwani # Mech Var.
+
+13 Touman Clan Wolf (4/6) Trinary Battle Trinary battle: Trinary fight: Battle Star Alpha Battle Star Bravo # Mech Var. Ton. Pilot / Skill PV # Mec Var. Tone. Pilot/ Skill PK 101 ManO'War Prime 80 Thomas 1 56 29 Uller W 30 Andreas 2 33 36 Dire Wolf Prime 100 Excelsis 3 66 13 Uller Prime 30 Zennus 3 28 88 Mad Cat Prime 75 Andreas Wolf 3 59 46 Koshi Prime 25 Redassa 3 25 89 Mad Cat prime 75 Eva 3 59 108 Uller prime 30 Taya 3 28 93 Gladiator Prime 95 Moder 3 60 41 Shadowcat Prime 45 Skylar 3 38 Summary: 300 Summaries: 152 Trinary combat: "The Bronze Lopers" Charlie Star
+
+The following is the list of the most commonly used methods for calculating the number of times the number is calculated as follows:
+
+3 Highlander IIC 90 Heston 3 73 31 Vulture Prime 60 Quig 3 50 4 Marauder IIC 85 Jevanord 3 61 67 Gl. Spider Prime 60 Dena 3 43 1 Jenner IIC 35 Lustra 3 25 53 Gl. Spider Prime 60 Grendel 3 43 Summary: 286 Summaries: 259 Trinary Striker: "The Thunder Wolves" Striker Star Charlie # Mech Var. Ton. Pilot / Skill PV 111 Guillotine IIC 70 Tamera RADICK 2 58 78 Hunchb. IIC 50 Porfirio 3 32 38 Wolfhound IIC 30 Stims 3 35 49 Ph. Hawk IIC / 1 80ill 3 48 50 Vixen (In) 1 30h 3 34 Summations: 207 752 PV 15 Touman Clan Wolf (6/6) Magary Elemental Trinary
+
+Trinary Elemental: Trinary elemental: Elemental Star Alpha Elemental star Bravo # Beam Commander Elemental / Skill PV # Beams Commander elemental / skill PV 8 Mario SRADAC 1 22 13 Bashar SHAW 2 19 9 Faldo 3 16 14 Dena 3 16 10 Agon 3 16 15 Kellin 3 16 11 Hindemith 3 16 16 Zita 3 16 12 Anona 3 16 17 Cronce 3 16 Summary: 86 Summaries: 83 Trinary
+
+20 Melby 3 16 31 Ingeborg 3 16 32 Vaun 3 16 Summary: 83 252 PV 16 Roster ComStar Com Guards 10th Army V-nu "The Red Legion" 283th Division IV-pi "The Wolf Lords" Precentor XXII Christine Reardon The 283rd Division which was classified as "unexperienced" stood on Tukayyid, along with the other units of the 10th army, against the forces of Clan Wolf.
+
+17 units ComStar (1/8) Elements 10th Army Lvl IV LvL III Lv LvI II IV III II Troupes Lv I Lv 6 Mechs Alpha Lv6 Mechs Beta Lv7 Mechs Gamma Lv5 Mechs Delta Lv4 / Beta Lp7 Mecs Delta Lt5 Mecs Command Zeta Lp5 Mech Lp6 Mecs Lp4 Lv3 Lv2 Lv1 Lv8 Mechs Lv9 Lv0 Lvc Lvm Lvb Lvv4 Lw3 Lw4 Ll2 Lw5 Lvp Lvq Lvf Lvx Lvw Lvz Lvg Lvk Lvj Lvh Lvd Lvs Lvn Lvth Lv 4 Lv lvl Lv 3 Lv 2 LvJ Lv 5 Lv
+
+The first is the first of the three, the second is the second, the third, the fourth, the fifth, the sixth, and the third.
+
+3 4 Thunderbolt 5SB Summary: 350 5 Marauder 2R 6 Phoenixhawk 1K Level IV Beta Command MHQ # Armor V Ton. Commander PV - Mobile - Precentor Marcel 3 24 Headquarter Glaubenstein Summaries: 24 374 PV 19 units ComStar (3/8) Level III Alpha - Fighting Chance Level III alpha - Level II Alpha Level III Alfa - Level 2 Beta # Mech V Ton Pilot PV # Mec V Ton pilot PV 7 Rifleman 3N 60 DPVI Thoss Poy 2 36 13 Orion core. 75 Demi-Precentor 3 47 8 Enforcer 4R 50 Adept 3 32 14 Warham. 7A 70 Adept
+
+9 Crusader 2R 65 Adept 3 46 15 Hunchb. 4G 50 Adept3 34 10 Mongoose 66B 25 Adept-3 28 16 Thunderb. 5SB 65 Adect 3 49 11 Orion cores. 75 Adept 34 47 17 Mercury 99 20 Adept 2 12 Catapult C1B 65 Adapt 3 47 18 Ostscout 7J 35 Adept 3, 19 Summary: 236 Summaries: 216 Level III Alpha - Level II Gamma # Mech V Ton. Pilot PV 19 Rifleman 3N 60 Demi-Precentor 2 36 20 Orion core. 75
+
+Level III Alpha - Level II Delta Level III alpha - Level III Epsilon # Mech V Tone Pilot PV # Mec V Tones Pilot PV 25 Atlas D-H2 100 DPI Chris Gard 2 78 31 Hermes 1SB 30 Demi-Precentor 3 30 26 Longbow 7Q 85 Adept 3 54 32 Clint 2-3T 40 Adept 2 23 27 Awesome 8Q 85 Adapt 3 47 33 Javelin 10N 30 Adept 3, 22 28 Blackkn. 6B 75 Adept 4 50 34 Shadowh. 2HB 55 Adept 5 3 38 29 Marauder 2R 75 Adect 3 48 35 Locust 1VB 20 Adept 1 Locust 3 19 36 Locust 2VB 30 Ocout 7J Adept 7 22 3 19 Summary: 299 Summaries: 151 Level III - Alpha Level II Zetach Mech 3 V 37 Prec Pilot 3 38 38 38 3 3 3 5 5 5 3 3 Advert 3 3
+
+39 Griffin 2N 55 Adept 3 44 40 Panther 9R 35 Adept3 24 41 Javelin 10N 30 Adept 3: 22 42 Fault: Technical failure! Summary: 172 622 PV 21 units ComStar (5/8) Level III Beta - The Commitatus Level III - Level II Alpha Level III beta - Level 2 Beta # Mech V Ton. Pilot PV # Meach V Ton
+
+47 Highlander 732B 90 Adept 3 67 53 Trebuchet 3C 50 Adept3 41 48 Fault: Technical defect! 54 Cyclops 10Z 90 Adect 3 41 Summary: 286 Summaries: 259 Level III Beta - Level II Gamma # Mech V Ton. Pilot PV 55 Battlem. 1GB 85 Demi-Precentor 2 62 56 Lynx 9Q 55 Adept 2 42 57 Crab 27B 50 Adect3 36 58 Javelin 10N 30 Adept
+
+The following is the list of the three main types of aircraft in the list: aircraft, aircraft, airplanes, aircraft and aircraft, and aircraft and airplaning services.
+
+312 PV 23 units ComStar (7/8) Level III Gamma - The Stouthearts (Artillery) Level III - Level II Alpha Level III
+
+Summary: 128 Summaries: 128 Level III Gamma - Level II Gamma # Unit V Tone Pilot PV T14 Sav.Mast. - 5 Demi-Precentor 3 12 T15 Sav.mast.
+
+The following is the list of the main types of tanks and artillery units of the United States Army, including the United Nations, the United Kingdom, the European Union, the Soviet Union, and the United Arab Emirates.
+
+Keshik Coregn GCom SCol SCom SCpt SCom Meldric Michael "Riot" "Nimrod" "Xfirestorm" "Maddog" Aurelius Andreas Ward Thomas SCom SCom "Strongwind" "Praetor" "Arzangel" Andreas Wolf Kiara Excelsis LE LE Beltran Liam MW MW "Renegade" Steve "Rabatzbaer" Lars Domenik Welpe Welpe Puppy Welpe puppy "Arntz" Corviness Kossi User Rocco Worf 26 Campaign Introduction Mission - Scouts main missions
+
+- The cannons of Brzo - decapitation - Scorpion 27 Matchmaking Mission ComGuards Clan Wolf 360 PV Pre-level III Gamma - Level II Alpha 128 PV G-Gal. Com Fighter Star* preparing Level III Gamm - Level 2 Beta 128 PV 152 PV Level IIIGamma - level II Gamma 72 PV 86 PV Scouts Level III Alpha - Level I Epsilon** 151 PV Battle Star Bravo 273 PV 286 PV Br headed Level III alpha - Level Two Gamma Elemental Star Alpha 259 Beta Beta Level III Beta - Level two Alpha** 269 PV Command Star 235 PV parts and Level three - Level three Beta Command 286
+
+350 PV Command Star Alpha 83 PV Extension 207 PV of the Revier Elemental Star Bravo 299 PV Command star Bravo 201 PV Front Level III Alpha - Level II Delta to victory Elemental star Charlie 350 PV 206 PV Striker Star Charlie Convoy Level III Beta - Level 2 Gamma 2789 PV 172 PV Battle Star Charlie J-27 Transporter + Carriage (166 PV) The cannons Level III Alfa - Level 2, Zeta 113 PV G-Galaxy Command Star of Brzo Level III Gamma - Level III Delta*** 24 Decapitation Level III
+
+2683 PV Level III Gamma - Level II Zeta** (2839) Scorpion ... Total * only in artillery use, per artillary shot tz 1 J ger ** covered as radarbleach *** as radarblind, mission alternative 28 Player leader Reserve Reserve ComStar Reserve Clan Wolf Level III Alpha - Level 2 Alpha 236 PV Alpha Battle Star 300 PV 386 PV Level 3 Alpha - level II Beta 216 PV Level 3, Beta - Level 2, Delta 127 PV Level 2, Beta - level 2, PV 72 PV Level 4, Gamma, Level 2, delta 166 PV Level 5, Gamma- Level 2, Epsilon 164 PV Total 981 PV * One unit of the "Cannon of Brzo" Mission 29 Preview Clan Wolves:
+
+Clan Wolf can decide when the Star Gamma Galaxy Command enters the battlefield after the "Scouts" mission. GG-CMD enters a battlefield. G GG CMD entering the game is required to postpone the decision and throw a W6. In the first round of the announcement, a 6+ is required in order to place the star on the field. This throw decreases with the progress of the game course -1 per round until GG -CMD reaches the battle field. Gg-CMd enters gameplay on the C4-D cards.
+
+ComStar has artillery units in use. These units are used at all times according to the rules. Once the order has been issued for use, the Clan Wolf can suspend its airspace from ground attacks from the next round. Depending on the situation.
+
+2.8 m A1 B1 C1 D1 E1 F1 A2 B2 C2 D2 E2 F2 2 .0 m A3 B3 C3 D3 E3 F3 A4 B4 C4 D4 E4 F4 Before the start of the game, ComStar distributes all the units listed below in the fields A1-A3 and F1-F3. However, the artillery is housed in F2. Sectors A1-a3, F1-f3 are the centers of St Te Brzo and Skupo. Each beta unit is assigned as a backup. These enters the game field through the gammas specified in the briefing. At the beginning of the scenario, each sector is held by ComStar units. Which sector is shown by a marker.
+
+Setup: You get 4 landmarks, 2 empty markers and 6 unit markers. These k's are distributed in sectors C3-C4 and D3-D4 in coverage (Wlder, Geb ude). The neutral side is at the top. Exit: If a mechanized Scout unit is discovered by Clan Wolf, the goal is to stay in the above-mentioned squares until the end of the 5 sects round. The units are basically "digged", if they move, they will be uncovered. Victory points: live and stay in all of the above sectors, there are 2 points, live units are lower.
+
+Scanning: Explore the landing area. In sectors C3-C4 and D3-D4 there are similarly opposing units. These are represented by markers. Scanning the hiding places and destroying all unseen opponents! Victory points: Detecting all opposing entities 1 Victory point. Destroying all opponent 1 Victorry point. Weather: fog, visibility 6"; EMI effects +1 to hit, PRB range 8" scanning: One wolf unit (1 beam) is located in the N-height of a marker. To successfully find a marker, in view, PRb branches need a "S-attack" (S-section) on the "Smile" sectors! Units: G-Star, V-Star and C-Star (B) are used to target the sectors of the battlefields (B), and the first three sectors are: the battle zone, the battle area of the B and C.E.E.: the battle of the Star, the Battle of the Stars, and the Battlefields: the Battle for the Stars and the B, and at the beginning of the Battle: the B.E: the C.B.E.3 and the battle for the B3 and the C-E.C.E3 and C: the first five-E: The Battle of V-E.: The Battle for Warring of the V-in-E3
+
+If they dare to enter, they will still be shot by the Clan Wolf landing craft and receive 1 point damage per unit and round on a W rf with 1W6 and a score of 4-6. This applies to the rest of the game! Victory points: At the end of the scenario (5 rounds) each sector held 1 victory point. A sector is considered to be conquered if 50% and less of the enemy units (after PV) are held as their own in this nz. See "Erobers and holds" supplementary rule. Units: Level III Alpha - Level II Gamma (269 PV) -------------------------------------------------
+
+Victory points: At the end of the scenario (5 rounds), each sector held has 1 victory point (C3 and D3). A sector is considered to be conquered if 50% and fewer opposing units (after PV) are in the same sector. See "Ereasure and Hold" supplementary rules. Units: Command Star Charlie (273 PV) Main Mission 33 5 rounds - TEILE AND HERRESCHE - Defender: ComommStar Position: Du has 6 mine markers, 6 empty markers and 6 units. These knen are laid out in lines (after V) in the sectors C1-C2 and D1-D2. The secondary R is located above. All units remaining in the field of Sarios are located above each other. Wolf Wolf: Wolf: Wolves: Wolf in the Field of the C2 and F1 (C1 and C2): If you are able to draw more than one, you can always find the c2 and C1 (c1 and R1): if you are unable to draw the c1 and c2 (c2 and c1): If all units are hidden in the electronic field of the c3 and c3 (c1):
+
+Level III Beta - Level II Alpha (286 PV) disguised as radar-stable; Level III beta - Level 2 Beta (259 PV) ------------------------------------------------------------------------------------ Attackers: Clan Wolf Position: A Wlfe star is being positioned on the dividing line of sectors C3-D3 and C4-D4. Line West to East. All units from its previous scenarios remain in the field. Exit: Clon Wolf is breaking out of the construction zone and wants to control a second one.
+
+A1-A4 and F1-F4 positioned at any time, but at least 7 inches away from the nearest opponents of Clan Wolf units in Sectors A and F. Process: ComStar attempts to prevent Clan Wolfe from accessing the st st std.
+
+Special: announcement of the scenario 1 round before! units: Command Star Alpha (235 PV), Elemental Star Bravo (83 PV) main mission 35 5 rounds - VORW RTS ZUM SIEG - Defender: ComStar position: the first position can be placed in any sector occupied by ComStar but not with a view to the R of an opponent. If ComStar does not have a sector, the units of A2-A3 or F2-F3 enter the map.
+
+The final score is: Conquer and hold the sectors F2-F3 and A2-A3! Each sector 4 wins. Destroy all ComStar units on the battlefield 3 wins. Timeline: 5 rounds Special: Conclusion of the scenario 1 round in advance! Units: Command Star Bravo (214 PV), Elemental Star Charlie (83 PV) Main 36 5 rows - CONVOY - Transport Defender: ComStar Position: In the middle of the sectors B1-B3 4 "J-27" and the CS Level II transporters mentioned below.
+
+If at least 1 transporter reaches the artillery units in E2, the Comguards can continue to use them every round. If all transporters are destroyed, the artillerie units can only be used every two rounds. Munition transporters: When a J-27 is destroyed, an explosion with a radius of damage of 2 inches and 1W6 damage occurs. Units: Level III - Level II Gamma (206 PV); 4 x J-27 Beta (+Carriage) ----------------------------------------------------------------------------------- --------------------------------
+
+In preparation for an expected attack, all Comstar units - except artillery and their supporting forces - have deployed F1-F4 and are in E1-E4. The artillary guard units are stationed in the middle of the F-sectors. The Comguards are looking forward to the expected Wolf units. In the city only a few units are patrolling. However, if Clan Wolf units are discovered in the F sector, the Commando Guards are ready to establish the units. Victory points: 2 SP r the detection of the WII is located in the center of the Gamma III.
+
+- - - The Clan Wolf will advance undetected to the artillery stage and destroy them. - - If new radar shells appear in the field, they should be alternately uncovered and destroyed as well. - Victory points: 1 victory point per destroyed artillary unit; - - 2 when SPIE Clan can attack the artillerie until then undetect. - Special: J-27 explore as in scenario 5, double blind see below. - Additional units: Charlie PV: Radholdians 38 - ENT - ENTSOURE - Composition: - - Star Division: - Light Epsilon II: - The Battle of the Red Sea: - A.D.
+
+Jerome Blakes leads humanity to victory over barbarism! T tet GCom Ward and secures the rule of ComStars ber Terra! Victory points: 3 victories for the destruction of GCom Meldric Ward, 2 victories to the further destruction of the command structure by the death of SCol Michael Ward! Specifically: Skupo contains unit markers that are exposed by visual contact or in PRB. Units: Level III Beta - Level II Epsilon (113 PV); Level III Gamma - Level 2 Zeta (226 PV); Mobile Headquarters (24 PV) ----------------------------------------------------------------
+
+Special: It is not clear where the mobile headquarters in Skupo is located, so it is well disguised on the ground. In Skupo there are unit markers that are detected by visual contact or in PRB range. One of them is the mobile mainquarters.
+
+If the target is within the range of the enemy ECM, the scan fails automatically. The target is revealed after a successful scan. ------------------------------------------------------------------- Attacker: Clan Wolf List: All Wlfs are bound. Use the previous one. Run: Clán Wolf has an encrypted data burst on which it is to be scanned based on its signature on the ComStar units, but it is not a source of the unmanned object.
+
+The target is revealed after successful scan. In addition to mission 40 5 rounds 1 artillery (AS page 73) on-board - attack < 34 ", attack < 34, attack < 3 ", attack > 34 ", fights with transit time hit 2W6 + modifiers; failure of templates 1W6 f r direction, 1W62 f r r r d r d d r r: all rounds of artillary are also in the area of ART ART ART 1 (AS Page 73) On-board attack < 3, attack < 4 ", attack in the same round off-board > 34 " , f f f r d l l l e f r e f f g r d e f g t t t a r e n t a t a s s s t a l a t t " , but in the case of ART 1 2 a r r a t " but in a t e r a s t "
+
+ART-AIS 272 5/2 Arrow IV (IS) ART-AC 306" 3(2) 2" (NA) Arrow 4 (Clan) 3(2 2" ( NA) Artillery To-Hit Modifiers table Artiltery Flight Time Homing Rounds Direct-Fire Artillary +4 34" 0 Arrival round Homing Round: Target in 34" to Indirect-FIRE Artilery +7 90" 1 POI, Spotter mu target by TAG, LTAG Each successive shot at -1 170" 2 mark; the same target POI* Spotter hit is determined as a normal 240" 3 hit; Homing round: 2W6 at Friendly unit acting as -1 300" 4 4 hitter, otherwise when fired unlabeled attack
+
+(without modifiers) Spotter has LPRB, PRB, BH -2 340" 5 Spotter had RCN** -1 Spotter made an attack +1 *Applies only if a spotter has LOS to the target POI in the during spotting turn turn turn in which the attack is resolved. **Do not apply this mod.
+
+According to the current density of the minefield modifiers: -1 trigger throw f r infantry -2 trigger throat f r hover -3 trigger drop f r jumping units. damage to minefields occurs during the movement phase and is recorded therein in the unit cards. Hidden units (AS page 102) Condition: units he mind. (tolerance 1") as high as environment in max 1" distance Do not hide: sky, flat ground (Stra e), empty unit where the water is hidden until they move or attack, an enemy unit moves in a base action, or to the level of the LPRB or PRB. If the unit has a critical velocity, or has a high velocity within the LBBB, or is located within the PRBB. Then the unit cannot be hidden in a critical area of the field of attack immediately if the pilot does not respond to a response to a h h hover attack (R) (Radium 2) if the unit is located in a remote area of a critical distance within the RBB or a critical range of the RC. If a critical unit does not reach a critical depth of the area of attack, the RRB cannot be detected immediately.
+
+The value of 0* f hrt, w rfle 1W6. If the Wffelth 4+ gives the target 1 a damage point. H fullbreach is to be w rfl if the unit is hit underwater or in vacuum. 42 Additional rules 3 Aerospace/Aerial Ground Attack LOS always exists unless the ground unit is underwater, underground or in a building. J ger always with a linear flight ber the ground map (minimum 24") targets max 1" is vertical from the target, attacks always in the "short" range.
+
+Dive Bombing: L-Rumj ger with specialised bombs attack a POI with one, several, or all bombs, per bomb a hit, unsuccessful -> deviation protocol, damage depending on the bomb type, attack modification +2. Bomb drop (only them) ignore: Target Movement Modifier, terrain. Deviation bombs: 1W6 f r direction using AoE templates, with the 1 marking the attacker's flight direction. The numbers in the clamp show the 3 m glide directions of altitude bombing and the air heating of the clutches of the dive bombing. The air heater is determined from a further 1W6. The value of the 2 nz. HE: 2 nz: 2nd: 2 h h h: 2 m: 2 x 2 h: 3 h: 4 h: 1 h: 6 h: in all targets in the radioscopy cluster: 2 "* in all cluster bombs in the air.
+
+Standard weapon attack according to AS rules, always against the front of the L-R J gers LOS always present Determining Critical Hits table 2W6 unless the ground unit is underwater, underground or aerospace* DropShip** in a given area. 02 Fuel Hit KF Boom Hit Attack on L- R J ger: As long as the 03 Fire Control Hit Docking Collar Hit flight route through the front engine Hit No Critical Hit Weapon Hit Fire Control hit Fire area of the ground Unit Hit No critical Hit Weapons Hit 04 No critical hit Thruster Hit goes, measuring the lowest hit No critical Weapon hit Hit Door
+
+Distance from the base edge (front) 05 Engine Hit No Critical Hit Fire Control Hit Engine Hit to the airline. +12" as soon as unit 06 is within 2" to the flight line. Distance < 2" is considered short range. 07 In L-R J like IMMER +2 To-Hit instead of Target Movement 08 Modifiers. 09 Damage to J ger: (AS S61) Any shedding of tanks and 10 structural points leads to a hit on the DCH table. 11 Also thrown at the top 12 Killed Crew Hit of the "Armor Tresholds" by an artillery strike. *Including fixed-wing support vehicles, airships and conventional fters. Armored Crew on the ASK f. **Includes small craft within the "Reffort Control" sector, the J-R f f f.
+
+44 Additional rules 5 Shielding At the end of the movement phase the shielding unit must still have moving points and come into contact with the unit to be charged. It must not have made any jump deflection and must be at the same or h higher level as the shielder unit.
+
+If the target is hit, the target has been hit, it is below the value of the NO shield unit has been shot next to it. If several shield units are affected, the result of the accident determines which is the density. Conquer and hold A sector is considered conquered if at the point of time the opponent's total PVs in the sector are less than the Hlft of the own PVs present there gt. The same applies if the defensive unit should remain equal to or more than the hlft in the opposing PVs. PV = Point value of a sector is empty, r r r the group that last placed a unit there or the relevant conditions llt. Additional regulation of the player has lost a number of 6 (equal) of the players, which is then taken away from the player's position and the player is now assisted by the SL.
+
+The team's units are put back on the field of play and the movement stage takes place. Once the group has made its moves, the unit's orientation and position are marked on the map and the units are taken off the field again. This is repeated for the other group that won the initiative. The leader of the game has to decide on the basis of his prepared card whether the teams can see or locate themselves. If this is the case, all units will be placed back on a field of action and the battle stage will be as shown. The units will not be detected, the units will continue to be uncovered in the next round, and the teams will be redrawn on the marked card.
+
+Round 1 Leader- Events 8 2 Leader- Initiative Consulting 2W6 New round starts 7 moves 3 F O T O 1 lowest initiation.
+
+Total damage Heat 47 Shutdown excluding round log (1/3) round events Losses CW Loss CS photo 1 O 2 O 3 O 4 O 5 O 6 O 7 O 8 O 9 O 10 O 11 O 12 O 13 O 14 O 15 O 16 O
+
+17 O 18 O 19 O 20 O 21 O 48 rounds minutes (2/3) rounds Events Losses CW Loss CS photo 22 O 23 O 24 O 25 O 26 O 27 O 28 O 29 O 30 O 31 O 32 O 33 O 34 O 35 O 36 O
+
+37 O 38 O 39 O 40 O 41 O 42 O 49 Round minutes (3/3) Round events Losses CW Loss CS photo 43 O 44 O 45 O 46 O 47 O 48 O 49 O 50 O 51 O 52 O 53 O 54 O 55 O 56 O
+
+57 O 58 O 59 O 60 O 61 O 62 O 63 O 50 Victory points Scene Clan Wolf Comstar Scouts Br ckenhead parts and dominant extension of the front of the river to the convoy victory The cannons of Brzo behead Scorpion victor: ................................ 51 52 Gamma Galaxy Command Cmd Binary Alpha Star
+
+81 92 84 18 102 53 Special Cmd Binary Alpha Star CASE CASE Units with this ability can minimize the catastrophic effects of an ammunition explosion and thus can survive Ammo Hit critical hits but will suffer additional damage. Omni OMNI Ammo Hit: If the unit has CASE, it suffers 1 additional point of damage (roll again on the Overheat Long OVL Determining Critical Hits Table if this damages structure). Indirect Fire IF# Omni-unit; 'Mech and vehicle omnis can carry 1 unit with MEC or XMEC specials. Long Range LRM #/#/#
+
+In standard Alpha Strike play, ground-based omni units ('mechs or vehicles') may transport a single battle armor unit using the mechanized battle armors rules. Short range SRM #/# Missiles unit can use overheat ability at long range bracket. The Indirect Fire special ability allows a unit to attack a target without having a valid LOS to it via arcing missiles over the intervening obstacles. This attack requires a friendly unit with a valid Los to act as a spotter. The numerical rating for this ability indicates the amount of damage an indirect attack will deliver. Because they can't attack when other weapons, damage from an indirect assault applies in place of the unit's normal weapon attack. Attacks use the range modifier of the attacking unit, the movement modifiers of the target, and terrain modifiers based on the target's spot hitter. An additional LOS to +1 to
+
+Spotter for an indirect fire attack may be used to spot for more than one IF attack in a turn, but cannot choose more than a target to spot in that same turn. Unit delivers # damage with its LRM weapons; can use alternate LRM ammo. May fire LRMs as an alternative weapon attack instead of a standard weapon attack. Unit Delivers # harm with its SRM weapons. can use alternative SRM ammo
+
+L09 L10 L11 L12 1 / 2 55 Special heights Cmd Binary Fighter Star Bomb BOMB# Unit can carry bombs. The number of bombs these units can carry are equal to the number in the ability's notation Energy ENE (so a unit with BOMM4 carries up to 4 bombs).
+
+Long REAR #/#/# Each bomb a unit carries reduces its thrust value by 1. A bomb carrier unit's card should list how many bombs the unit is carrying in the scenario, rear which must be equal to or less than the number this ability enables it to carry. Weapons A unit with this ability has little to no ammo to explode, and Space SPC ignores ammo hit critical hits.
+
+To operate in any sector on the Capital Radar Map. The runway area must be at least 8 inches long for takeoff and 4 inches for landing. 56 Gamma Galaxy Command Cmd Binary Fighter Star L13 L14 L17 L18 2 / 2
+
+57 Bomb BOMB# Special heights Energy ENE Cmd Binary Fighter Star FUEL# Fuel OVL Unit can carry bombs. REAR #/#/# The number of bombs these units can carry are equal to the number in the ability's notation Overheat (so a unit with BOMM4 carries up to 4 bombs). For most units, these bombs may be of any long type. (As a special exception, Arrow IV missiles of all types may be carried as bombs, but a unit that uses Each Arrow 4 bomb must count the first Arrow V missile carried this way as 2 rear bombs.)
+
+Point Defence Unit has been equipped with a significant number of rear-facing weapons. Can be fired instead of, or together with forward arc weapons but if shot together, reduce Flak FLK #/#/# forward damage by the rear weapon value. Rear weapons +1 to Hit modifier, Fighter only tailing. To operate in any sector on the Capital Radar Map. The runway area must be at least 8 inches for long takeoff and 4 inches to land. The point defense system may engage Arrow IV, capital or sub-capital missiles and, SRM, and LRM specials. It has a 360-degree roll of fire, and so is always, no fire damage to hit, so no number of effective arrow points is required to generate a number of successful defensive points.
+
+For all other incoming missiles, 1 point of defensive damage will apply a +1 to-hit modifier to the missile's attack roll, and reduce the incoming attack's damage value by half (rounded down, to a minimum of 0 points). 2 points of PNT and attack. If a unit with this ability misses its to- hit roll by 2 points or less when attacking an airborne unit, the unit will deal damage to its target equal to its FLK rating at the appropriate range bracket.
+
+19 107 45 59 Special Heights Command Star Alpha CASE Units with this ability can minimize the catastrophic effects of an ammunition explosion and IF# thus can survive Ammo Hit critical hits but will suffer additional damage. Indirect Fire Ammo Hit: If the unit has CASE, it suffers 1 additional point of damage (roll again on the OMNI Determining Critical Hits Table if this damages structure). Omni REAR #/#/# ECM Allows a unit to attack a target without having a valid LOS to it via arcing missiles over the rear intervening obstacles.
+
+Because they attack when other weapons cannot, damage from an indirect attack applies in measures TAG place of the unit's normal weapon attack. OVL Active Probe ENE attacks use the range modifier of the attacking unit, the movement modifiers of the target, and terrain modifiers based on the spotter's LOS. An additional +1 to-hit modifier applies to Recon the attack itself, and another +1 applies if the spotters also makes an attack of its own in the target same turn.
+
+Rear weapons +1 to Hit modifier, Fighter only tailing. An ECM suite's area of effect covers a 12-inch radius Electronics (incl. PRB,C3) used by units friendly to the ECM-equipped unit will not be affected, nor will an ECM Suite affect other scanning and targeting devices like TAG. Against hostile electronics, ECM has the following effects: ECM vs. Active Probes, Drones, Narc and iN Systems: Active probes, drones, and the Narc/iN systems are all covered in the Advanced Options chapter, and will prevent the effects of those ECM systems vs. C3 enemy networks from disrupting their functioning.
+
+Depending on the type of C3 network. Provide information about targets without moving into the target's short range bracket. The active probe's effective range is 18", automatically confers the Recon (RCN) special ability on its user, and enables it to detect hidden units, identify incoming sensor blips, or even discover the capabilities of unknown hostile units that fall within this range like concealed units.
+
+60 Trinary Command Command Star Bravo 43 26 100 95 109 61 CASE CASE Special Heights Omni OMNI Command Star bravo Active PRB Units with this ability can minimize the catastrophic effects of an ammunition explosion probe and thus can survive Ammo Hit critical hits but will suffer additional damage.
+
+Flak FLK#/#/* Omni-unit; 'Mech and vehicle omnis can carry 1 unit with MEC or XMEC specials. Short range SRM #/# Missiles In standard Alpha Strike play, ground-based Omni units ('Mechs or vehicles) may transport a single battle armor unit using the mechanized battle armors rules. Indirect Fire IF# Provide information about targets without moving into the target's Short range bracket. The active probe's effective range is 18", automatically confers the ability to detect hidden units (RCN) special upon its user, and enables it to detect incoming conceps, or even discover capabilities of unknown units that fall within this range.
+
+If a unit with this ability misses its to-hit roll by 2 points or less when attacking an airborne aerospace unit, VTOL or WiGE target, the unit will deal damage to its target equal to its FLK rating at the appropriate range bracket. Unit delivers # damage with its SRM weapons; can use alternate SRM ammo. May fire SRMs as an alternative weapon attack instead of a weapon attack. Allows a unit to attack a target without having a valid LOS to it via arcing missiles over the intervening obstacles. This attack requires a friendly with a valid to act as a spotter. The numerical rating for this ability indicates the amount of indirect damage this unit will deliver.
+
+Because they attack when other weapons cannot, damage from an indirect attack applies in place of the unit's normal weapon attack. Attacks use the range modifier of the attacking unit, the movement modifiers of the target, and terrain modifiers based on the spotter's LOS. An additional +1 to hit modifier applies to the attack itself, and another +1 applies if the spotters also make an attack of its own in the same turn.
+
+Command Star Charlie CASE CASE Units with this ability can minimize the catastrophic effects of an ammunition explosion and thus can survive Ammo Hit critical hits but will suffer additional damage. Indirect Fire IF# Ammo Hit: If the unit has CASE, it suffers 1 additional point of damage (roll again on the Determining Critical Hits Table if this damages structure). Flak FLK#/#/* Allows a unit to attack a target without having a valid LOS to it via arcing missiles over Long Range LRM #/# or the intervening obstacles. This attack requires a friendly unit with a valid LES to act as a missile spotter.
+
+System attacks use the range modifier of the attacking unit, the movement modifiers of the target, and terrain modifiers based on the spotter's LOS. An additional +1 to-hit overheat OVL modifier applies to the attack itself, and another +1 applies if the spotters also make a Long PRB attack of its own in the same turn. Spotter for an indirect fire attack may be used to spot for more than one IF attack in an active turn, but cannot choose more than a target to spot in that same turn.[citation needed] Probe If a unit with this ability misses its to- hit roll by 2 points or less when attacking a Recon RCN airborne aerospace unit, VTOL or WiGE target, the unit will deal damage to its target equal to its FLK at the appropriate range.
+
+In standard Alpha Strike play, ground-based Omni units ('Mechs or vehicles') may transport a single battle armor unit using the mechanized battle armors rules. A unit with an AMS reduces the damage from any attack specifically delivered by the IF, SRM, or LRM special abilities by 1 point (to a minimum of 1) as long as the attack comes from the front. Unit can use Overheat ability at long range bracket. Provide information about targets without moving into the target's Short range brackets. The active probe's effective range is 18", automatically confers the Recon (RCN) special ability upon its user, and enables it to detect hidden, identify incoming conceps, or even discover capabilities within the range of unknown hostile units that fall within this range.
+
+Hostile ECM systems, including Angel ECM (AECM) and standard ECM will overwhelm the active probe's abilities.
+
+If the unit has CASE, it suffers 1 additional point of damage (roll again on the Determining Critical Hits Table if this damages structure). Long Range LRM #/#/# Missiles Allows a unit to attack a target without having a valid LOS to it via arcing missiles over the intervening obstacles. This attack requires a friendly unit with a valid Los to act as a spotter. Omni OMNI The numerical rating for this ability indicates the amount of damage a successful indirect attack will deliver. Flak FLK#/*/# Because they attack when other weapons cannot, from an indirect attack applies in place of the unit's normal attack. Overheat OVL Long Attacks use the range modifier of the movement unit, the modifiers of the target, and the modifier based on the LOS to apply additional spot-hitter to the target.
+
+The spotter for an indirect fire attack may be used to spot for more than one IF attack in a turn, but cannot choose more than a target to spot in that same turn. Unit delivers # damage with its LRM weapons; can use alternate LRM ammo. May fire LRMs as an alternative weapon attack instead of a standard weapon attack. Omni-unit; 'Mech and vehicle omnis can carry 1 unit with MEC or XMEC specials. In standard Alpha Strike play, ground-based omni units ('Mechs or vehicles) may transport a single battle armor unit using the mechanized battle armors rules. If a unit with this ability misses its to-hit roll by 2 points or less when attacking an airborne aerospace unit, VOLT or WiKGE, the target unit will deal to its target at the appropriate grade.
+
+Unit can use Overheat ability at Long Range bracket. 66 Trinary Battle Battle Star Bravo 29 13 46 108 41 67 Energy ENE Special Heights Omni OMNI Striker Star Charlie CASE CASE A unit with this ability has little to no ammo to explode, and Flak FLK#/#/ # ignores Ammo Hit critical hits. Indirect Fire IF# Omni-unit; 'Mech and vehicle omnis can carry 1 unit with MEC or XMEC specials.
+
+Active PRB In standard Alpha Strike play, ground-based Omni units ("Mechs or vehicles) may test transport a single battle armor unit using the mechanized battle armors rules. Recon RCN units with this ability can minimize the catastrophic effects of an ammunition explosion and thus can survive ammo hit critical hits but will suffer additional damage. Ammo Hit: If the unit has CASE, it suffers 1 additional point of damage (roll again on the Determining Critical Hits Table if this damages structure).
+
+a spotter. The numerical rating for this ability indicates the amount of damage a successful indirect attack will deliver. Because they attack when other weapons cannot, damage from an indirect attack applies in place of the unit's normal weapon attack. Attacks use the range modifier of the attacking unit, the movement modifiers of the target, and terrain modifiers based on the spotter's LOS. An additional +1 to-hit modifier applies to the attack itself, and another +1 applies if the spotters also make an attack of its own in the same turn.
+
+Recon (RCN) special ability upon its user, and enables it to detect hidden units, identify incoming sensor blips, or even discover the capabilities of unknown hostile units that fall within this range like concealed units. Hostile ECM systems, including Angel ECM (AECM) and standard ECM, will overwhelm the active probe's abilities.
+
+In standard Alpha Strike play, ground-based Omni units ('Mechs or vehicles) may measure transport a single battle armor unit using the mechanized battle armors rules. Indirect Fire IF# Unit can use Overheat ability at long range bracket. Recon RCN units with this ability can minimize the catastrophic effects of an ammunition explosion PRB and thus can Ammo Hit critical hits but will survive additional damage. Active Hit: If the unit has CASE, it suffers 1 additional point of damage (roll again on the Probe Determining Critical Hits Table if this structure damages). Target TAG An ECM's area of effect covers a 12-inch radius (including PRC), equipment used by the ECM and other equipment like the ECC will not be affected by the targeting equipment, and the ECG Gear will not affect an ECM.
+
+ECM vs. C3 Networks: ECM disrupts most enemy C3 networks, preventing their function depending on the type of C3 network. Allows a unit to attack a target without having a valid LOS to it via arcing missiles over the intervening obstacles. This attack requires a friendly unit with a valid to act as a spotter. The numerical rating for this ability indicates the amount of damage a successful indirect attack will deliver. Because they attack when other indirect weapons, damage from an indirect attack cannot apply in the normal attack of the unit's weapon.
+
+Attacks use the range modifier of the attacking unit, the movement modifiers of the target, and terrain modifiers based on the spotter's LOS. An additional +1 to-hit modifier applies to the attack itself, and another +1 applies if the spotters also make an attack of its own in the same turn. Spotter for an indirect fire attack may be used to spot for more than one IF attack in a turn, but cannot choose more than a target to spot in that same turn, adds to Battlefield Intelligence Rating RCN=2. Provide information about targets without moving into the target's Short range bracket. The active probe's effective range is 18", automatically confers the RCN (special ability upon its user), and enables it to detect hidden units, identify incoming sensor blips, or even discover the capabilities of unknown hostile units that fall within this range like concealed probes.
+
+Hostile ECM systems, including Angel ECM (AECM) and standard ECM will overwhelm the active probe's abilities. TAG is used to designate targets for homing artillery attacks. A unit with this ability may designate target in the Short and Medium range brackets. 70 Trinary Striker Striker Star Alpha 30 2 3 4 1 71 Energy ENE Special Heights Omni OMNI Striker star Charlie Overheat OVL
+
+Long CASE A unit with this ability has little to no ammo to explode, and ignores Ammo Hit critical hits. CASE Omni-unit; 'Mech and vehicle omnis can carry 1 unit with MEC or XMEC specials. Short Range SRM #/# Missiles In standard Alpha Strike play, ground-based Omni units ('Mechs or vehicles) may transport a single battle armor unit using the mechanized battle armors rules. Indirect Fire IF# Unit can use Overheat ability at Long Range bracket. Units with this capability can minimize the catastrophic effects of an ammo explosion and thus can survive Ammo Hit Critical Hit but will suffer additional damage.
+
+May fire SRMs as an alternative weapon attack instead of a standard weapon attack. Allows a unit to attack a target without having a valid LOS to it via arcing missiles over the intervening obstacles. This attack requires a friendly unit with a valid Los to act as a spotter. The numerical rating for this ability indicates the amount of damage a successful indirect attack will deliver. Because they attack when other weapons cannot, damage from an indirect attack applies in place of the unit's normal weapon attack . Attacks use the range modifier of the attacking unit, the movement modifiers of the target, and terrain modifiers based on the spotter's LOS. An additional +1 to-hit modifier applies to the attack itself, and another +1 applies if the spotters also make an attack of its own in the same turn.
+
+Spotter for an indirect fire attack may be used to spot for more than one IF attack in a turn, but cannot choose more than a target to spot in that same turn.
+
+If the unit has CASE, it suffers 1 additional point of damage (roll again on the Determining Critical Hits Table if this damages structure). Overheat OVL Long ENE allows a unit to attack a target without having a valid LOS to it via arcing missiles over RCN the intervening obstacles. This attack requires a friendly unit with a valid LO to act as an Energy PRB a spotter. The numerical rating for this ability indicates the amount of damage a successful indirect attack will deliver.
+
+Long Range LRM #/#/# modifier applies to the attack itself, and another +1 applies if the spotter also makes a missile attack of its own in the same turn. Spotter for an indirect fire attack may be used to spot for more than one IF attack in an Omni OMNI turn, but cannot choose more than a target to spot in that same turn, and enables it to detect hidden incoming units, concealed units, or even discover the capabilities of unknown users that fall within this range.
+
+Hostile ECM systems, including Angel ECM (AECM) and standard ECM will overwhelm the active probe's abilities. Unit delivers # damage with its LRM weapons; can use alternative LRM ammo. May fire LRMs as an alternative weapon attack instead of a standard weapon attack. Omni-unit; 'Mech and vehicle omnis can carry 1 unit with MEC or XMEC specials. In standard Alpha Strike play, ground-based Omni units ('Mechs or vehicles) may transport a single battle armor unit using the mechanized battle armors rules. 74 Trinary Striker Striker Star Charlie 111 78 38 49 50 75 Special Starfights Striker Charlie
+
+CASE CASE Units with this ability can minimize the catastrophic effects of an ammunition explosion and thus can survive Ammo Hit critical hits but will suffer additional damage. Energy ENE Ammo Hit: If the unit has CASE, it suffers 1 additional point of damage (roll again on the REAR #/#/# Determining Critical Hits Table if this damages structure). Rear Weapons A unit with this capability has little to no ammo to explode, and ignores Ammo Hit Critical hits. Unit has been equipped with a significant number of rear-facing weapons. Can be fired instead of, or together with forward arc weapons but if shot together, reduce forward damage by the rear weapon value. Rear weapons +1 to hit modifier, Fighter only tailing. 76 Elementary Trinal Elemental Alpha Star
+
+The following is the list of the main types of attacks: AM, CAR5, MEC, MEC 10 11 Special: AM.
+
+Attack against any ground units in base-to-base contact. Treated as a physical attack. ATTENTION IMMER! Weapon attack or close combat per round! CAR# Unit occupies # tons of transport space. Infantery can be carried by unit with infantry transport space (noted by the IT# special ability). Battle Armor unit may ride on 'Mech or vehicle units with OMNI special. Mounting to occur at the start of the transporting Omni's Movement Phase, at a cost of 2" of Move to the Omni, Dismounting to Occur at the end of the Ommi's Move Phase.
+
+78 Trinary Elemental Elemental Star Bravo 13 14 Special: AM, CAR5, MEC Special: Am, CAR5 MEC 15 16 Special:
+
+79 AM Anti-Mech Special Forces CAR5 Cargo MEC MEC Elemental Star Bravo Enables Infantry swarming attacks. Attack against any ground units in base-to-base contact. Treated as a physical attack. Attention IMMER! Weapon attack or close combat per round! CAR# Unit occupies # tons of transport space. Infantery can be carried by unit with infantry transport space (noted by the IT# special ability). Battle Armor unit may ride on 'Mech or vehicle units with OMNI special. Mounting to occur at the start of the transporting Omni's Movement 2', at a cost of Phase of Move to the Omni. Dismounting to happen at the end of the Omani's Move Phase. BAD attack in the turn it dismounts, it may not move. If a unit carrying it is hit, BAD may roll, but if it does, it does not move 1D.
+
+1-4, the carrying unit suffers the damage normally. 5-6, the BA takes the damage instead. If this destroys the BA unit, any excess damage will be transferred to the carryin unit. 80 Trinary Elemental Star Charlie 18 19 SPECIAL: AM, CAR5, MEC SPECiAL:AM, CAR 5, MEC 20 31 SPECiaL: AM , CAR5,MEC SPESIAL; CAR5, mEC 32 SPECIAL:AM , CAR 5, mEC 81 AM Anti-Mech Special heights CAR5 Cargo MEC MEC Elemental star Charlie Enables infantry swarming attacks. Attack against any units in base-to-base contact. Treated as a physical attack.
+
+CAR# unit occupies # tons of transport space. Infantery can be carried by unit with infantry transport space (noted by the IT# special ability). Battle Armor unit may ride on 'Mech or vehicle units with OMNI special. Mounting to occur at the start of the transporting Omni's Movement phase, at a cost of 2" of Move to the Omni. Dismounting to happen at the end of the Ommi's Move phase.
+
+Large units block LOS. AT#D# Large A unit with this special ability can transport, launch and recover the indicated number of aerospace or conventional fighters. Aerospace Transport The maximum number of Aerosphere units that can be launched by an aerosphere transport per turn is equal to the number of doors (D#) associated with the aeroscape transport bay. Mech Transport MT#D* Aeroscape units may be launched from grounded transports, but cannot be recovered Cargo Transport CT# unless the transport has a flight deck or helipad. Otherwise, they must embark and disembark as. A unit using this special capability can transport cargo, and the indicted number of dropships is usually used in conjunction with the dropshipping and transportation number.
+
+the door special ability. Door (D#) this ability indicates the number of ingress/egress doors available on a DropShip, small craft, or support vehicles' transport bays. Each door a unit has is tied to a particular bay, and can accommodate a limited number of units per turn. Units may not disembark into prohibited terrain. Embarking and disembarking must be performed during the ground movement phase. Mounting/embarking: Units may only mount from base-to-base contact with a transport unit. It costs the mounting unit 2" to enter the transport unit; dismounting/disembarking: It costs a dismount unit of Move to transport unit and is placed in base- to-base touch with the transport. with this special ability, bays or other internal space units are not generally suitable for carrying bulk cargo and exit munitions such as the bulk space supply unit 2" is set aside.
+
+This ability usually applies to DropShips, and is always used in conjunction with the Door (D#) special ability. the numerical value in this ability indicates how many tons of cargo the unit may transport. 84 Com Guards Level IV Beta - Command 1 2 3 4 5 6 85 Special Heights Com Guars Level IV
+
+Long Range LRM #/#/# spotter. The numerical rating for this ability indicates the amount of damage a successful missile indirect attack will deliver. Because they attack when other weapons cannot, damage from an indirect attack applies in Mobile MHQ# place of the unit's normal weapon attack. Headquarter Attacks use the range modifier of the attacking unit, the movement modifiers of the target, and terrain modifiers based on the spotter's LOS. An additional +1 to-hit modifier applies to the attack itself, and another +1 applies if the spotters also makes an attack of its own in the same spot.
+
+The standard MHQ is equipped with a wide array of special equipment to coordinate engagements over a large area. This ability provides different bonuses depending on the numerical rating. -> #Value adds this to factions Battlefield Intelligence rating. Electronic ECM An ECM suite's area of effect covers a 12-inch radius Electronics (incl. PRB,C3) used by counter units friendly to the ECM-equipped unit will not be affected, nor will an ECM Suite affect measures CASE other scanning and targeting devices like TAG. ENE Against hostile electronics, ECM has the following effects: ECM vs. Active Probes, Drones, CASE REAR #/#/# Narc and iNapons Systems: Active probes, drones, and the Narc/iNarc systems are all covered in the Advanced chapter, and will detail the effects of ECM systems against the most disruptive networks, depending upon the ECMs's performance: ECMs C3 Weapons, ECMs against the Carcity Weapons:
+
+Units with this ability can minimize the catastrophic effects of an ammunition explosion and thus can survive ammo hit critical hits but will suffer additional damage. Ammo Hit: If the unit has CASE, it suffers 1 additional point of damage (roll again on the Determining Critical Hits Table if this damages structure). A unit with this capability has little to no ammo to explode, and ignores ammo hit critical hits. Unit has been equipped with a significant number of rear-facing weapons. Can be fired instead of, or together with forward arc weapons but if shot together, reduce damage forward by the rear weapon. Rear weapons to hit modifier, fighter only tailing. 86 Com Guards Level III Alpha - Level II Alpha 7 8 9 10
+
+11 12 87 Special Heights Com Guards Level III Alpha - Level II Alpha Autocannon AC#/#/* Unit delivers # damage with its AC weapons; can use alternate AC ammo. Recon RCN may fire AC as an alternative weapon attack instead of a standard weapon attack. PRB Active Adds to Battlefield Intelligence Rating RCN= 2. Probe Provide information about targets without moving into the target's Short range Indirect Fire IF# bracket. The active probe's effective range is 18", and enables it to detect hidden units, identify Long LRM #/# /# incoming sensor blips, or even discover the capabilities of unknown hostile units that fall within this range like concealed missiles.
+
+Energy ENE allows a unit to attack a target without having a valid LOS to it via arcing missiles over the intervening obstacles. This attack requires a friendly unit with a valid Los to act as a spotter. The numerical rating for this ability indicates the amount of damage a successful indirect attack will deliver. Because they attack when other weapons cannot, damage from an indirect attack applies in place of the unit's normal weapon attack. Attacks use the range modifier of the attacking unit, the movement modifiers of the target, and terrain modifiers based on the spotter's LOS. An additional +1 to hit modifier applies to the attack itself, and another +1 applies if the spottor also makes an attack of its own in the same turn. Spotter for an indirect fire attack may be used to spot more than one IF in a turn, but cannot turn more than a single spot to target in that same turn
+
+Unit delivers # damage with its LRM weapons; can use alternate LRM ammo. May fire LRMs as an alternative weapon attack instead of a standard weapon attack. Units with this ability can minimize the catastrophic effects of an ammunition explosion and thus can survive Ammo Hit critical hits but will suffer additional damage. Ammo Hit: If the unit has CASE, it suffers 1 additional point of damage (roll again on the Determining Critical Hits Table if this damages structure).
+
+The unit can use alternate AC ammo. Indirect Fire IF# May fire AC as an alternative weapon attack instead of a standard weapon attack. CASE CASE allows a unit to attack a target without having a valid LOS to it via arcing missiles over Energy ENE the intervening obstacles. This attack requires a friendly unit with a valid Los to act as a spotter. The numerical rating for this ability indicates the amount of damage a successful indirect attack will deliver. Because they attack when other weapons cannot, damage from an indirect attack applies in place of the unit's normal weapon attack
+
+Spotter for an indirect fire attack may be used to spot for more than one IF attack in a turn, but cannot choose more than a target to spot in that same turn. Units with this ability can minimize the catastrophic effects of an ammunition explosion and thus can survive Ammo Hit critical hits but will suffer additional damage.
+
+Com Guards Level III Alpha - Level II Gamma Indirect Fire IF# allows a unit to attack a target without having a valid LOS to it via arcing missiles over the intervening obstacles. This attack requires a friendly unit with a valid Los to act as a CASE CASE a spotter. The numerical rating for this ability indicates the amount of damage a successful indirect attack will deliver. Rear REAR #/#/# Because they attack when other weapons cannot, damage from an indirect attack Weapons applies in place of the unit's normal weapon attack. Anti Missile AMS attacks use the range modifier of the attacking unit, the movement modifiers of the system target, and terrain modifier based on the spotter's LOS. An additional +1 to hit modifier applies to the spoter itself, and another applies the spottor modifier to an attack in the same turn for an indirect strike if one makes a +1 spotter for an attack.
+
+Units with this ability can minimize the catastrophic effects of an ammunition explosion and thus can survive ammo hit critical hits but will suffer additional damage. Ammo Hit: If the unit has CASE, it suffers 1 additional point of damage (roll again on the Determining Critical Hits Table if this damages structure). Unit has been equipped with a significant number of rear-facing weapons. Can be fired instead of, or together with forward arc weapons but if shot together, reduce forward hit damage by the rear weapon value. Rear weapons +1 to hit forward modifier, fighter only tailing. A unit with an AMS reduces the damage from any attack specifically delivered by the IF, SRM, or LRM special abilities by 1 point (to a minimum of 1) as long as the attack comes from the front.
+
+92 Com Guards Level III Alpha - Level II Delta 25 26 27 28 29 30 93 Special Highlands Com Guars Level III Alfa - Level 2 Delta Recon RCN Adds to Battlefield Intelligence Rating RCN= 2. PRB Active Provide information about targets without moving into the target's Short Range Probe bracket.
+
+Missiles overwhelm the active probe's abilities. CASE CASE allows a unit to attack a target without having a valid LOS to it via arcing missiles over the intervening obstacles. This attack requires a friendly unit with a valid Los to act as Energy ENE a spotter. The numerical rating for this ability indicates the amount of damage a successful indirect attack will deliver. Because they attack when other weapons cannot, damage from an indirect attack applies in place of the unit's normal weapon attack. Attacks use the range modifier of the attacking unit, the movement modifiers of the target, and terrain modifiers based on the spotter's LOS.
+
+may fire LRMs as an alternative weapon attack instead of a standard weapon attack. Units with this ability can minimize the catastrophic effects of an ammunition explosion and thus can survive ammo hit critical hits but will suffer additional damage. Ammo Hit: If the unit has CASE, it suffers 1 additional point of damage (roll again on the Determining Critical Hits Table if this damages structure).
+
+The active probe's effective range is 18", automatically confers the Recon (RCN) special ability upon its user, and enables it to detect hidden units, identify Indirect Fire IF# incoming sensor blips, or even discover the capabilities of unknown hostile units that fall within this range like concealed units. Long LRM #/#/# Hostile ECM systems, including Angel ECM (AECM) and standard ECM, will overwhelm the active probe"s abilities.
+
+Short range SRM #/# Because they attack when other weapons cannot, damage from an indirect attack missiles applies in place of the unit's normal weapon attack. Flak FLK#/#/* Attacks use the range modifier of the attacking unit, the movement modifiers of the target, and terrain modifiers based on the spotter's LOS. An additional +1 to-hit modifier applies to the attack itself, and another +1 applies if the spotters also make an attack of its own in the same turn.
+
+Units with this ability can minimize the catastrophic effects of an ammunition explosion and thus can survive ammo hit critical hits but will suffer additional damage. Ammo Hit: If the unit has CASE, it suffers 1 additional point of damage (roll again on the Determining Critical Hits Table if this damages structure). A unit with this capability has little to no ammo to explode, and ignores ammo hit critics hits. Unit delivers # damage with its SRM weapons; can use alternate SRM ammo. May fire SRMs as an alternative weapon attack instead of a standard weapon attack.
+
+Com Guards Level III Alpha - Level II Zeta 37 38 39 40 41 42 97 Special Heights Com Guars Level III Alfa - Level 2 Zeta CASE CASE Units with this ability can minimize the catastrophic effects of an ammunition explosion and thus can survive Ammo Hit critical hits but will suffer additional damage. Short Range SRM #/# Ammo Hit: If the unit has CASE, it suffers 1 additional point of damage (roll again on the Missiles Determining Critical Hits Table if this damages structure). Flak FLK#/#//#GE Unit delivers # damage with its SRM weapons; can use alternate SRM fire ammo. Electronic ECM may fire SRMs as an alternative weapon attack instead of a standard attack. Counter Measures a point with this roll when it misses its to- by 2 or less attack a targeted VOLT unit, or if the targeted Wi-Fi unit will deal with its damage, the target will hit the target, or the target.
+
+ECM suite has the following effects: ECM vs. Active Probes, Drones, Narc and iNarc Systems: Active probes, drones, and the Narc/iNarc systems are all covered in the Advanced Options chapter, and will detail the effects of ECM against those systems. ECM v. C3 Networks: ECm disrupts most enemy C3 networks, preventing their function depending on the type of C3 network. 98 Comards II - 44 Level 4 - 44 Alpha 45 47
+
+99 Special Heights Com Guards Level III Beta - Level II Alpha Indirect Fire IF# allows a unit to attack a target without having a valid LOS to it via arcing missiles over the intervening obstacles. This attack requires a friendly unit with a valid Los to act as a Long Range LRM#/#/ # a spotter. The numerical rating for this ability indicates the amount of damage a missile successful indirect attack will deliver. Because they attack when other weapons cannot, damage from an indirect attack CASE CASE applies in place of the unit's normal weapon attack. Energy ENE attacks use the modifier of the target range, the movement modifiers of the goal, and terrain modifiers based on the spotter's LOS. An additional +1 to hit modifier applies to the attack itself, and another +1 spotter applies the attack of its own turn if it also makes an attack of the same LOS in its own right.
+
+Spotter for an indirect fire attack may be used to spot for more than one IF attack in a turn, but cannot choose more than a target to spot in that same turn. Unit delivers # damage with its LRM weapons; can use alternative LRM ammo. May fire LRMs as an alternative weapon attack instead of a standard weapon attack. Units with this ability can minimize the catastrophic effects of an ammunition explosion and thus can survive ammo hit critical hits but will suffer additional damage.
+
+51 52 53 54 101 Special Heights Com Guards Level III Beta - Level II Beta Indirect Fire IF# allows a unit to attack a target without having a valid LOS to it via arcing missiles over the intervening obstacles. This attack requires a friendly unit with a valid Los to act as a Long Range LRM#/#/ # a spotter. The numerical rating for this ability indicates the amount of damage a missile successful indirect attack will deliver. Because they attack when other weapons cannot, damage from an indirect attack CASE CASE applies in place of the unit's normal weapon attack. Autocannon AC#/*/# attacks use the range modifier of the attacking unit, the movement spot modifiers of the target, and terrain modifier modifiers based on the spotter's. An additional to-rear REAR/##/ REAR modifier applies to the attack and the other one also applies if the LOS makes a +1 spot and the +1 spot modifier itself.
+
+Spotter for an indirect fire attack may be used to spot for more than one IF attack in an anti-missile AMS turn, but cannot choose more than a target to spot in that same turn. System Unit delivers # damage with its LRM weapons; can use alternative LRM ammo. May fire LRMs as an alternative weapon attack instead of a standard weapon attack. Units with this ability can minimize the catastrophic effects of an ammunition explosion and thus can survive ammo hit critical hits but will suffer additional damage. Ammo Hit: If the unit has CASE, it suffers 1 additional point of damage (roll again on the Determining Critical Hits Table if this damages structure). Unit delives # damage using its AC ammo; can utilize alternate AC fire AC as an alternate weapon instead of an standard weapon strike.
+
+Unit has been equipped with a significant number of rear-facing weapons. Can be fired instead of, or together with forward arc weapons but if shot together, reduce forward damage by the rear weapon value. Rear weapons +1 to Hit modifier, Fighter only tailing. A unit with an AMS reduces the damage from any attack specifically delivered by the IF, SRM, or LRM special abilities by 1 point (to a minimum of 1) as long as the attack comes from the front. 102 Com Guards Level III Beta - Level II Beta Gamma 55 56 57 58 59 60 103 Special Heights Com Guars Level III - Level 2 Gamma
+
+CASE CASE Units with this ability can minimize the catastrophic effects of an ammunition explosion and thus can survive ammo hit critical hits but will suffer additional damage. Short range SRM #/# Ammo Hit: If the unit has CASE, it suffers 1 additional point of damage (roll again on the Missiles Determining Critical Hits Table if this damages structure). Electronic ECM Unit delivers # damage with its SRM weapons; can use alternate SRM ammo. Countermeasures May fire SRMs as an alternative weapon attack instead of a standard weapon attack. Energy ENE An ECM suite's area of cover a 12-inch radius Electronics (PRB,C3) used by units to the ECM-equipped unit will not be affected, nor will Narcissus ECM other probing and TAG suite systems have hostile effects, including the following: ECM systems, ECM probes and drones vs. ECM Systems, and Narcassine Systems:
+
+ECM vs. C3 Networks: ECM disrupts most enemy C3 networks, preventing their function depending on the type of C3 network. A unit with this ability has little to no ammo to explode, and ignores ammo hit critical hits. 104 Com Guards Level III Beta - Level II Delta 61 62 63 64 65 66 105 Specialties Com Guars Level III - Level 2 Recon Delta RCN Adds to Battlefield Intelligence Rating RCN= 2. PRB moving Active Provide information about targets without entering the target's Short range Probe bracket. The active probe's effective range is automatically confers the 18",
+
+Recognize (RCN) special ability upon its user, and enables it to detect hidden units, identify Energy ENE incoming sensor blips, or even discover the capabilities of unknown hostile units that fall within this range like concealed units. Hostile ECM systems, including Angel ECM (AECM) and standard ECM, will overwhelm the active probe's abilities. A unit with this ability has little to no ammo to explode, and ignores Ammo Hit hits. 106 Com Guards critical level III Beta - Level II Epsilon 67 68 69 70 71 72 107 Specialties Com Guars level III - Level III Beta-II Epsillon Energy ENe A unit With this ability does little to any ammo to blow up, and Ammo Hit critical heats HT/###/# ignores.
+
+Autocannon AC#/#/* The Heat Special Ability has a numeric rating), which will indicate the number of additional heat points that will be applied to the target in the final phase of the turn when the attack hits. (This heat applies in addition to the indicated amount of the unit's normal weapon attack damage, so a unit that can deliver 3 points of damage and has the HT1 special will deliver 3 point of damage plus 1 point of heat.) A unit may be struck by multiple attacks that deliver heat, but no unit may gain more than 2 points of heat per turn in this fashion.
+
+A unit with this ability has little to no ammo to explode, and ignores Ammo Hit critical hits. Searchlight SRCH units equipped with a searchlight ignore the to-hit modifiers for combat in darkness. 110 Com Guards Level III Gamma - Level II Alpha S1/2 #79 #80 T3 T4 #81 W6 1-3 #82 W6 1-3. T3
+
+This special ability lets a unit make an artillery attack, with an abbreviation for each type of artillary replacing the "X" in the ability's acronym. Each different type of Elementary Engine EE artiltery a unit carries is listed separately, with the number indicating the number of that type carried.
+
+On a roll of 12, the Energy ENE unit explodes and is destroyed. Ability to tow other wheeled or tracked units and trailers. The standard MHQ is equipped with a wide array of special equipment to coordinate engagements over a large area. This ability provides different bonuses depending on the numerical rating. -> #Value adds this to factions Battlefield Intelligence rating. Units with a Mobile Headquarters (MHQ) special ability rated 7 or higher may use their communications equipment to duplicate the effects of a single ECM/ECCM field. While so, these units lose all other benefits of the MHQ special search.
+
+A unit with this ability has little to no ammo to explode, and ignores Ammo Hit critical hits. 112 Com Guards Level III Gamma - Level II Alpha S2/2 * * T7 T8 113 Special Heights Com Guars Level IIIGamma - level II AlphaS2/2 Searchlight SRCH units equipped with a searchlight ignore the to-hit modifiers for combat in darkness. Artillery ARTX-# This special ability lets a unit make an artillery attack, with an abbreviation for each Turret TUR type of artiltery replacing the "X" in the ability's acronym.
+
+Damage for all turret-mounted weapons are included in the base damage values for the unit, and then separately for the TUR special ability. Thus, when a unit with a turret wishes to make an attack outside of its normal forward field of fire, it must use the damage values of its TUR specific ability in place of the unit's standard damage values. Weapon attacks made using the turret cannot be combined with any other special attack ability (IF, FLK,...). 114 Com Guards Level III Gamma - Level II Beta S1/2 #85 #86 T5 T6
+
+#87 W6 1-3 #88 W6 1-3. T5 T6 #87W6 4-6 #88W6 4-6, T5T6 115 Special Heights Com Guards Level III Gamma - Level II Beta S1/2 Artillery ARTX-# This special ability lets a unit make an artillery attack, with an abbreviation for each type of artillary replacing the "X" in the ability's acronym.
+
+Trailer hitch HTC Arrow IV (IS) AIS; Arrow 4 (C) AC; Thumper T; Sniper S; Long Tom LT. Mobile Headquarters MHQ# Use non-fusion engines for power, not operate in vacuum; Heat-tracking units suffer no heat buildup Searchlight SRCH from an engine hit critical effect but for every turn after the hit the controlling player must tow 2D6 in cargo transport CT# the end phase of that game turn On a roll of 12, the unit explodes and is destroyed. Energy ENE Ability to other wheeled or tracked units and trailers.
+
+Unit has general-purpose carrying capacity; value is transport capacity in tons. A unit with this ability has little to no ammo to explode, and ignores ammo hit critical hits. 116 Com Guards Level III Gamma - Level II Beta S2/2 * * T9 T10 117 Specialties Com Guars Level IIIGamma - level II BetaS2/2 Searchlight SRCH units equipped with a searchlight ignore the to-hit modifiers for combat in darkness. Artillery ARTX-# This special ability lets a unit make an artillery attack, with an abbreviation for each
+
+Turret TUR type of artillery replacing the "X" in the ability's acronym. Each different type of (#/#/#) artillary a unit carries is listed separately, with the number indicating the number of that type carried. Arrow IV (IS) AIS; ArrowIV (C) AC; Thumper T; Sniper S; Long Tom LT. Weapons mounted with a 360-degree field of fire. Damage for all turret-mounted weapons is included in the base damage values for the unit, and then separately for the TUR special ability.
+
+T15 T18 T16 T19 119 Special Heights Com Guards Level III Gamma - Level II Gamma Energy ENE A unit with this ability has little to no ammo to explode, and ignores Ammo Hit critical hits. Searchlight SRCH Units equipped with a searchlight ignore the to-hit modifiers for combat in darkness.
+
+In the end phase of that game, the unit explodes and is destroyed. Indirect Fire IF# allows a unit to attack a target without having a valid LOS to it via arcing missiles over the intervening obstacles. This attack requires a friendly unit with a valid Los to act as a Long Range LRM#/#/* a spotter. The numerical rating for this ability indicates the amount of damage a missile will deliver. Because they attack when other weapons cannot, damage from an indirect attack Short SRM #/# applies in place of the unit's normal weapon attack. Missile attacks use the modifier of the target range, the movement modifiers of the Searchlight SRCH, and modifiers based on the target's terrain. An additional spotter applies to the target if the target attacks itself and the spotter makes a +1 and +1 to the spot, and if the unit does not hit the target, another +1 applies.
+
+Unit delivers # damage with its SRM weapons; can use alternate SRM ammo. May fire SRMs as an alternative weapon attack instead of a standard weapon attack. Units equipped with a searchlight ignore the to-hit modifiers for combat in darkness. 122 Com Guards Level III Gamma - II Epsilon 103 104 105 106 107 103 103
+
+ECM suite's area of effect covers a 12-inch radius Electronics (incl. PRB,C3) used by units Counter friendly to the ECM-equipped unit will not be affected, nor will an ECM Suite affect other measures scanning and targeting devices like TAG. Against hostile electronics, ECM has the following effects: ECM vs. Active Probes, Drones, Narc and Narc Systems: Active Probs, Drons, and the iNc/iN systems are all covered in the Advanced Options chapter, and will locate the detail of ECM against those systems. ECM v. C3 Networks: ECm disrupts most enemy C3 networks, preventing their functioning the type of C3 FUEL FUEL on the Inner Zone -> Inner Area -> Inversion of Fuel on the Central Zone -> Turnover of Fuels on the Land, LAM = Turnover on the Radar Zone -> LAM: Turnover = Turnup of Fuele per Turnover
+
+Battlemech LAMs are always considered BattleMech units, and thus will function according to the standard Alpha Strike rules for 'Mech Units except as follows: Wing-in WiGE Conversion and Movement Ground When a LAM switches between modes, its conversion always takes place at the start of the unit's Effect Movement phase. The action is incidental to the unit 's movement, and switches them unit to the movement type of its form: Energy ENE LAM's in BattleMex mode function as jump-capable BattleMechs, and may only use the movement rules and modifiers applied to standard ground and jumping movement types in this RCN mode. These movement ranges will be on the unit " s basic Move stats. LAM in Recon Mech mode functioned as BattleMeches with a WiGE movement and Probe Mode (#g) and may use only the PRB and active movement modifiers used for this mode.
+
+Combat phase target movement modifiers: Attacks against LAMs use the target movement modifiers appropriate to their current mode of operation. LAM in Fighter and AirMech mode are considered airborne units for targeting purposes, with attacks against AirMec mode LAM's treated as an attack against an airborne BattleMech, and attacks against Fighter mode Lams treated as attack against a airborne aerospace fighter. Weapon attack arcs: LAMes in all modes use the same weapon attack arks as aMech. Control Rolls: Lams in fighter mode make Control Roll when they would normally be required for aerosphere units.
+
+LAMs do not check for critical hits from damage that exceeds their armor threshold. Movement code of "g" on its Move stat. WiGE units have a ground movement allowance of 2 inches per turn and are treated as hover units for purposes of terrain restrictions--until they take off. Takeoff costs 4 inches of movement, which must be spent in a single turn, and places the vehicle at 1 inch of elevation above the level of the underlying terrain. While airborne in this fashion, WiGE vehicles must fly one inch of altitude above the underground terrain but must maneuver around woods or any other terrain types that rise 2 incks or more above the surface. To airborne, a WiGE vehicle must move at least 4 incks per turn; otherwise it must land at the end of its movement. (LGE does not cost a Wige vehicle that may only move in a clear terrain or crashes in any other WiGE landscape that may cause a Wi GE vehicle to crash, or a WiGA crash in any clear terrains.
+
+A unit with this ability has little to no ammo to explode, and ignores ammo hit critical hits. Adds to Battlefield Intelligence Rating RCN= 2. Provide information about targets without moving into the target's Short Range bracket. The active probe's effective range is 18", automatically confers the Recon (RCN) special ability upon its user, and enables it to detect hidden units, identify incoming sensor blips, or even discover the capabilities of unknown hostile units that fall within this range like concealed systems.
+
+The numerical rating associated with this special ability nindicates the amount of infantry transport space available. nThe unit may carry any number of infantey or battle armor transport units as long as these units' total cargo requirement does not exceed the transporting unit's infantrymodulation rating. Searchlight SRCH Turret units equipped with a searchlight ignore the to-hit modifiers for combat in darkness. TURapons (#/#/#) Weapons mounted with a 360-degree field of fire. Damage for all turret-mounted weapons are included in the damage base values for the unit, and then separately for the TUR special ability.
+
+Special ability in place of the unit's standard damage values. Weapon attacks made using the turret cannot be combined with any other special attack ability (IF, FLK,...). 126 Additional mission ~ Scorpion ~ Additional rules CASE II CASE 2 Ammo Hit: apply no additional damage and treat the result as No Critical Hit. Mobile MHQ# The standard MHQ is equipped with a wide array of special equipment to coordinate headquarters engagements over a large area. This ability provides different bonuses depending on the numerical rating. -> #Value adds this to factions Battlefield Intelligence rating.
+
+Control bracket as the network's closest active member with a valid LOS to it. (Even with this benefit, the actual attacker must also have its own valid LOSs to the target, and be able to deliver communication damage against it at its actual range. improved The C3i computer enables up to six units to be part of a C3 network and requires no C3 master computer to function. Because they have no master, C3I networks cannot be shut down by the loss or ECM interference over one network member. This also means the C3 i network cannot branch off to other networks, and works more like a closed system to itself.
+
+Large LG Large units cover a 2" radius area. Large Units block LOS. Operation Scorpion (May 1st, 3052 - May 3052) was a failed attempt to put the entire Inner Sphere, including Clan occupied territory, under ComStar control. The plan was designed by Primus My Waterly and called for insurrections on all Clan Occupied Worlds administered by ComStar, to tie down all garrisons, as well as complete HPG interdiction of the Successor States tons.
+
+This ability provides different bonuses depending on the Searchlight TUR numerical rating. -> #Value adds this to factions Battlefield Intelligence rating. Turret (#/#/#) Units with a Mobile Headquarters (MHQ) special ability rated 7 or higher may use their Elementary Engine EE communications equipment to duplicate the effects of a single ECM/ECCM field. While doing so, Energy ENE these units lose all other benefits of the MHQ special. Units equipped with a searchlight ignore the to-hit modifiers for combat in darkness. Weapons mounted with a 360-degree field of fire. Damage for all turret-mounted weapons are included in the base damage values for the unit, and then separately for the TUR special.
+
+Weapon attacks made using the turret cannot be combined with any other special attack ability (IF, FLK,...). Use non-fusion engines for power, not operate in vacuum; heat-tracking units suffer no heat buildup from an engine hit critical effect but for every turn after the hit the controlling player must roll 2D6 in the end phase of that game turn On a roll of 12, the unit explodes and is destroyed.
+
+Searchlight SRCH Ability to tow other wheeled or tracked units and trailers. Thus, when a unit with an ENE turret wishes to make an attack outside its normal forward field of fire, it must use the values for its TUR special ability in place of the unit's standard damage values. Weapon attacks made using the turret cannot be combined with any other special attack (IF, FLK,...). Use non-fusion for power engines, not operate in vacuum; must not build heat-tracking after every turn of the engine hit the critical player after controlling the hitup phase 2
+
+that game turn On a roll of 12, the unit explodes and is destroyed. A unit with this ability has little to no ammo to explode, and ignores Ammo Hit critical hits. 129 Additional rules side mission ~ Convoy ~ Additional Rules page 2/2 #3.1 #3.2 #4.1 #4.2 Cargo transport CT# Unit has general-purpose carrying capacity; value is transport capacity in tons. Trailer hitch HTC Searchlight SRCH Ability to tow other wheeled or tracked units and trailers. Turret TUR (#/#/#) Units equipped with a searchlight ignore the to-hit modifiers for combat in darkness.
+
+ENE turret wishes to make an attack outside of its normal forward field of fire, it must use the damage values for its TUR special ability in place of the unit's standard damage values. Weapon attacks made using the turret cannot be combined with any other special attack ability (IF, FLK,...). Use non-fusion engines for power, not operate in vacuum; heat-tracking units suffer no heat buildup from an engine hit critical effect but for every turn after the hit the controlling player must roll 2D6 in the end phase of that game turn On a roll of 12, the unit explodes and is destroyed.
+
+Radarrechos II 132 Minefields 133 Attention! Minefield diameter 2 inches, please note when printing! Mapmarker I 134 Mapmarquer II 135 Templates For balancing purposes mu airspace is a linear flight on the Central Zone (ground map) in the inner map zone (I1-I6) from which it attacks, the zone change takes 1 lap per zone.
+
+138

@@ -3,142 +3,82 @@ Source file: pages/campbthist/campbthist_regras_20261218.html
 Title: Campanha Battletech Histórias - regras
 Source URL: https://www.campbthist.club/regras
 Source language: Portuguese (pt)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 41441 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (41441 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://www.campbthist.club/regras
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/campbthist/campbthist_regras_20261218.html
-TITLE: Battletech Campaign Stories - rules
-top of page
-Login
-Home
-What is it?
-Rules
-Prelude
-Inner Sphere Missions
-Exodus Missions
-Posts
-Podcast
-Groups
-Chronology
-Members
-My Hangar
-Files
-Quiz
-Map Creation
-More
-Use tab to navigate through the menu items.
-RULES
-CAMPAIGN
-STORIES
-The Campaign
-Character Creation
-Gaining Experience (XP)
-MechWarrior Rank (Rank)
-Combat Force
-Earning C-Bills (Money)
-Repair Time and Availability
-Spending C-Bills (Money)
-Customizing your Mech
-Campaign Acts - Specifications
-Loan
-Black Market
-Salvage – Loot
-Company Reputation
-Legendary Feat
-Spending Experience (XP)
-Special Pilot Skills
-Special Abilities - Description
-The Campaign
-The BattleTech Stories Campaign is designed to offer a unique experience within the BattleTech universe, allowing players to immerse themselves in iconic events from the Inner Sphere timeline — and participate in them by piloting their own BattleMechs. More than combat, this campaign is a narrative journey, where each mission connects your MechWarrior to crucial moments in history.
-The missions are themed and chronologically follow important periods in the official lore, with specific objectives and scenarios inspired by real battles from the BattleTech universe. The game can be played remotely, via the free MegaMek platform, or adapted for in-person matches — the choice is up to the group.
-The basis of the campaign rules follows the original BattleTech system, respecting the principles of the official game. However, to enable narrative continuity, character evolution and prolonged campaign dynamics, exclusive additional rules were created, which function as a natural extension of the official rules. These additional rules can be seen below, and were designed to make the experience richer, more fun and immersive, without breaking the essence of the game.
-Each player controls an independent mercenary MechWarrior, who participates in missions hired by one of the forces in conflict. As you complete objectives and survive combat, the player accumulates Experience (XP), money (C-Bills) and reputation, which can be used to:
-Evolve piloting and artillery attributes;
-Acquire exclusive special abilities;
-Buy new Mechs or make modifications in the workshop;
-Repair post-mission damage and manage resources to stay functional.
-Players act as a Mercenary Company, facing enemies controlled by MegaMek's AI or the Game Master (GM), who can take on the role of the opponent in more complex missions — especially those with strategic objectives that require tactical flexibility not understood by the AI.
-When this happens, the GM can:
-Control enemy forces directly on a second MegaMek screen;
-Or temporarily give your MechWarrior to another player on the team.
-This mechanic ensures that everyone can play, collaborate and evolve together, even at different points in the campaign. Over time, the company grows stronger, the challenges increase, and the narrative advances according to the group's choices.
-Each mission is a piece of the larger puzzle of war.
-Each MechWarrior, a protagonist in this living story.
-And each fight, a step towards glory... or destruction.
-Download MegaMek 0.51.00.1 CBH Pt Br
-Download MegaMek 0.50.11 CBH
-Download MegaMek 0.50.06 CBH
-Download MegaMek 0.49.19 CBH
-Download MegaMek 0.48 CBH
-Download MegaMek 0.48
-Character Creation
+SOURCE: https://www.campbthist.club/regras LIVE FETCH: 20261218090000 UTC FILE: pages/campbtist/campcambbthis_regrs_20261218.html TITLE: Battletech Campaign Stories - rules top of page Login Start What is it? Rules Prelude Missions Interior Sphere Missions Exodus Posts Podcast Groups Chronology Members My Hangar Files Map Creation More Use tab to navigate through the menu items.
 
-Regardless of when the player enters the Campaign, he will start with a single "green" or "recruit" MechWarrior which has Artillery 5, Piloting 6. It is not permitted to have more than one MechWarrior under your command.
-For starting money, MechWarrior automatically has a value of 3,000,000 C-Bills, however he can choose to forego this amount and try his luck in the table below:
-A second step is for the player to define the name, surname, nickname, age and physical characteristics of their MechWarrior, informing the Game Master so that he can take notes, so that he can follow the character's evolution during the campaign.
-With the XP received after battles, the MechWarrior can improve his Artillery, Piloting skills or acquire Special Skills by spending XP according to the cost in the Artillery and Piloting Skill Evolution Table or the Special Skills Cost Table.
-With the initial resources he must acquire his first BattleMech among those allowed in the table below:
-As the Campaign progresses, he can improve, sell/buy and maintain his BattleMech. For future purchases, the player will be able to choose BattleMechs according to the MechWarrior Rank Table (Rank), which contains a reference to which technology is allowed to the MechWarrior depending on its rank. BattleMechs and their technologies can be consulted at the Master Unit List link or at MegaMekLab. You are allowed to have more than one BattleMech under your command, the maximum possible according to "Campaign Acts - Specifications", described below, but you can only use one of them in each mission/battle.
-For a new player who joins after the start of the Battletech Stories Campaign, they must choose a Battlemech from the historical period or faction (based on MegaMekLab program costs and which is in accordance with the MechWarrior Rank Table).
-Gaining Experience (XP)
-At the end of each Mission, each MechWarrior on the team of players who participated in the mission gains experience according to the following conditions:
-Special Rule – Mechwarrior Highlander: the purpose of this Campaign is to evolve your MechWarrior and not lose it by having to start from scratch, therefore, if any player's MechWarrior is killed or captured, consider that it survived or escaped in some way, and can be used in future missions.
-Optional: the player can choose to disable this special rule – MechWarrior Highlander If this is chosen, the announcement to the Game Master-GM must be made at the beginning of each chapter of the Campaign to be played.
-When disabling the MechWarrior Highlander rule, if the player's MechWarrior dies during one of the battles of the declared chapter, the player will keep his hangar, and money (including debts), but will have to hire another MechWarrior who will start with no experience and with Artillery 5 and Piloting 6 skills.
-The benefits of disabling the MechWarrior Highlander rule are 25% more gain in experience and pay (C-Bills) per battle in which the rule is disabled.
-The player with the MechWarrior Highlander rule disabled will only be able to activate it again at the beginning of another chapter of the Campaign.
-MechWarrior Rank (Rank)
-In the BattleTech Stories Campaign, each MechWarrior has a rank that represents its reputation, experience and trust gained throughout operations.
-The patent is not just aesthetic, it defines what you can access (black market, extra repair teams, level of customization, technologies and categories of 'Mechs, etc.).
-Evolution occurs based on two criteria:
-Career Points (earned per mission)
-Minimum skill (Artillery and Piloting)
-There is only promotion when you reach both.​
-​
-Career Points per mission ​ ​ ​ ​
+BattleTech Stories Campaign was developed to offer a unique experience within the BattleTech universe, allowing players to dive into iconic events of the Inner Sphere time line and participate in them by piloting their own BattleMechs. More than fighting, this campaign is a narrative journey, where each mission connects their MechWarrior to crucial moments in history.
 
-At the end of each mission, you add your Career Points using the rules below:
-Mission Result
-Condition of your BattleMech at the end of the mission
-Note: This rewards good management of the 'Mech (surviving well is also a victory).​
-Net Achievement Points (of the team)
-Legendary Feats
-How the promotion works
-Ranks are checked between missions (end of mission / repair period)​
-If the player is not present, he will not earn career points
-If there is a minimum score but you still don't have the minimum skill, you can spend XP to upgrade Artillery/Piloting and then promote the MechWarrior.​
-The patent benefits are cumulative (when leveling up, the MechWarrior keeps everything it has released before).
-MechWarrior Rank Table (Rank)
-​¹ Minimum Career Points: sum of points obtained in missions.
-² Minimum Skills: Artillery and Piloting values ​​at the campaign standard.
-³ Mech category allowed: weight classes (Light, Medium, Heavy and Assault) allowed for piloting.
-⁴ Allowed 'Mech Technologies:
-“IS Introductory Box Set” refers to the basic technology;
-“IS TW non-box set” are standard TW (Total Warfare) mechs out of the box;
-“Clan TW” are standard clan mechs;
-“IS Advanced” includes Endo Steel, Ferro-Fibrous, DHS etc.;
-“Clan Advanced” includes advanced clan versions;
-“Experimental” and “Unofficial” cover prototypes and designs outside the canon.
-⁵ Customization allowed: “Standard customization” corresponds to the rules already defined (weapons, armor, equipment). “Total customization” allows you to change any component (5× value), according to the campaign rules.
-Notes:
-"Clan" and "Advanced" technologies are only valid when the campaign period allows narrative/chronological access;​
-Customization (standard / medium / advanced / total) follows the rules and associated costs already described in the campaign;
-Successful Black Market on 8+ / 7+ / 6+ / 5+ uses the same luck test/roll defined in the campaign's Black Market rule.
-Combat Force
-Combat Strength is based on the calculation of Battle Worth (BV) updated each round, automatically by MegaMek.
-Optional: for matches where the special rule “Incapacitating Damage (Crippled/Crippled)” is used, the Combat Strength will be linked to the Mech's full BV, that is, if the Mech reaches the Crippled/Crippled condition, the team must deduct the total BV of that Mech to count the Combat Strength objectives of that mission.
-Earning C-Bills (Money)
-At the end of each Mission, the Game Master-GM counts the C-Bills of the team of players according to the following instruction:
-Add up the opponents' total BV and multiply by 1,500 to find the players' total Company remuneration.
-The value represents the total remuneration that the players' Company received, however there are maintenance costs, ammunition and repairs for the BattleMechs, which must be deducted from the calculated total.
-The calculation of net remuneration, discounting expenses at the end of the mission, is done as follows:
-Based on the final battle report in the MegaMek program, each player must identify in the table below in which situation their BattleMech finished the mission and use the corresponding percentage.
-Once all players have found the value of the repair cost of each of their BattleMech, the value of all must be added together and then subtracted from the total remuneration received on the mission by the Company, i.e. the expense of maintenance, repairs and ammunition for each individual BattleMech is covered by the entire Company of players.
+The base of the campaign rules follows the original BattleTech system while respecting the principles of the official game. However, to enable continuity of the narrative, character evolution and extended campaign dynamics, exclusive additional rules have been created, which function as a natural extension of the formal rules. These complementary rules can be observed below, and were designed to make the experience richer, funnier and more immersive without breaking the essence of the game. Each player controls an independent mercenary MechWarrior, who participates in missions contracted by one of the conflicting forces. As he completes objectives and survives the battles, the player accumulates Experience (XP), money (C-Bills) and reputation, which can be managed: use unique characteristics of the pilot; develop and maintain skills; add or modify new missions after the Mechs; and after the game, purchase and maintain special features to maintain the Mech.
 
-To the residual value, if positive, the mission/battle result factor is applied, where victory represents 100%, draw 50% and defeat 30%, then the resulting value is divided between the MechWarrios. If the residual value is negative, an equal division must be made between the MechWarriors participating in the mission.
-Example: in a mission with 3 MechWarriors where they have the following BattleMechs:
-At the end of the mission, players faced opponents with a total BV of 2,580 and drew, their BattleMechs suffered the following damage:
-The amount of payment to the Company is a total of 3,670,000 (opponent BV = 2,580 x 1,500), of this total, discounting the cost of repairing all players' BattleMechs, the residual value is 1,801,024 (3,870,000 – 2,068,976), which must be applied to the final condition of the battle (50% of 3,870,000 = 1,935,000), and finally divided equally between the MechWarrios, which gives 645,000 remuneration for each player (1,935,000
+When this happens, the GM can: control enemy forces directly on a second MegaMek screen; or temporarily cede their MechWarrior to another team player. This mechanics ensures that everyone can play, collaborate and evolve together, even at different times of the campaign. Over time, the company strengthens, challenges increase, and the narrative plays out according to the group's choices. Each piece of the story is a breakout from the battle of the MegaHek.
+
+Regardless of when the player enters the Campaign, he will start with a single "green" or "recruit" MechWarrior who has Artillery 5, Pilot 6. No more than one Mechwarrier is allowed under his command. For the initial money, MechWarrier has automatically the value of 3,000,000 C-Bills, but he can choose to forgo this value and try his luck in the table below: A second step is to set the name, surname, Battlefield, age and physical characteristics of his Mechwarrior, informing the Game Master to make the notes, so that he can first track the evolution of the character during the campaign. With the XP received after the battles below, the Mech Warrior can spend his skills, skills, or skills in the Artilogy or the Artillogy of the Game, or he must acquire the skills of the Artillerie or the Skills of the Table of Contents in the XP Mech Tabulation.
+
+As the Campaign progresses, he can improve, sell/buy and maintain his BattleMech. For future purchases, the player can choose BattleMechs according to the MechWarrior Patent Table (Rank), which contains the reference of which technology is allowed to Mechwarrier depending on his patent. BattleMeches and their technologies can be consulted at the Master Unit List link or MegaMekLab. He is allowed more than one BattleMeche under his command, with as much as possible "Camp Act - Specifications", as described below, but only one of them can be used in each mission/battle. For a new player entering the BattleMecha History Campaigns after the start of the BattleX, he must choose a Patchwarmer from the BattleMarch or the final battle battle (Message) team that is participating in the BattleWarrier (MissageWarriers) program according to experience and costs of the game, and the following players must:
+
+Special Rule  MechWarrior Highlander: the proposal of this Campaign is to evolve your Mechwarrior and not lose it by starting from scratch, so if any player's Mech Warrior is killed or captured, consider that he survived or escaped in some way, so that he can be used on future missions. Optional: the player can choose to disable this special rule  Highland Mech Warrior If he chooses this, the announcement to the Game Master must be made at the beginning of each chapter of the Campaigning to be disabled.
+
+In the BattleTech Stories Campaign, each MechWarrior has a patent (rank) that represents his reputation, experience and confidence gained over the course of operations. The patent is not only aesthetic, it defines what you can access (black market, extra repair teams, customization level, technologies and categories of Mechs, etc.). Evolution happens by two criteria: Career Points (gains per mission) Minimum Skill (Artillery and Piloting) Only promotion is available when you reach both. Career Per Mission Points At the end of each mission, you add up your CareerPoints using the following rules:
+
+Patent benefits are cumulative (as the MechWarrior goes up, the MecWarriors keep everything they've released before). Mechwarrior Patent Table (Rank) 1 Minimum Career Points: sum of points earned on missions. 2 Minimum Skills: Artillery and Piloting values in the campaign standard. 3 'Mech category allowed: weight classes (Light, Medium, Heavy and Assault) allowed for piloting. 4 'MecWarror' technologies allowed: IS Introductory Box (RANK) 1 Career Point: sums of points scored on mistions. 2 'Minimum Skills': Artilry and Pilotation values in campaign standard; Clan TW (Total Warfare) values outside of the campaign;  ??Clan Flan Flanders: Advanced version of the standard; 'Advanced' code; ¢Clan Clan Classification: ¢D; ‡Clan D; ̇Clan's: ‡D; and D Flan' s: ̇D; "Clan R T S are allowed for any advanced, including the newly defined rules of the Campaign; ′′Clan and ¢Flan ¢S; ̋Clan, Clon Props:
+
+Customization (standard/medium/advanced/total) follows the rules and associated costs already described in the campaign; Black Market successfully uses the same luck test/rolling as defined in the Black Market rule of the campaign. Combat Force The Combat force is based on the Battle Value (BV) calculation updated every round (round) by MegaMek. Optional: for matches where the special rule Dano Incapacitante (Aligned/Crippled) is used, the Combat Force will be tied to the Mech integral, i.e. if the Meche at Alech/Clipped condition represents the opponents, the BV team must be instructed to deduct the total wages of the players of the final round (Round) by G.M.B.C. and the total cost of the total costs of the Battle Team, which must be calculated by multiplying the total amount of the player's wages for each match, by the total number of players of M.B., and the sum of the costs of each player' s total cost, according to the G.Bill.
+
+Once all players have found the value of the repair cost of each of their BattleMechs, the value must be added up and then subtracted from the total of the reward received on the mission by the BattleMech Company, i.e. the maintenance, repair and ammunition expense of each individual BattleMeches is covered by the entire BattleMechan Company.
+
+The amount of payment to the Company is in the total of 3,670,000 (adversary BV = 2,580 x 1,500), of this total, minus the repair cost of all the players' BattleMechs the residual amount is 1,801,024 (3,870,000  2,068,976), which must be applied to the final condition of the battle (50% of 3,870,000 = 1,935,000), and finally divided equally among the MechWar players, which gives 645,000 remuneration for each player (1,935,000 / 3).
+
+The BattleTech Stories campaign already includes maintenance/repair costs after each mission. For missions with a short window between fights (when the Narrator indicates that there is a  mission restriction), in addition to the cost in C‐Bills, consideration must be given to the time each repair consumes in the campaign timeline. The missions follow a chronological calendar. As some battles take place with only 2 or 3 days of interval, a severely damaged Mech will not be ready in time for the next mission. This set of rules shows when and how the repair time is applied. When applying this rule 1. True Destruction (Tr Destroy) If the Central Torch is reached 0 of the internal structure, the  Mech is unrepairable and cannot be repaired. A repair Mach must be declared to be paid between the final mission and the final period of the mission. Repair can be completed only when the new Torch has been completed, but the final value of the  ?? Mech  is declared to have been completed for the final 8 days of the Mission.  
+
+Once the mission is over, check the damage status of your Mech (light, moderate, heavy, crippled or destroyed). See the Tonage Repair Time Table: locate the tonnage of yourMec and the damage level to know how much work time the repair requires. Compare this time to the interval up to the next mission: If the rebuilding is finished before the start of the next task, the  Mech will be available normally; if the repairing exceeds the interval, you will need to use another mech or hire a second repair team (see weighers) to speed up the service; note: 1 day on the table equals 8 hours of maintenance team work.
+
+Crippled: usually requires replacement of a member (arm/leg), rewiring and full reinstallation of armor on the member. Destroyed (Rebuilding): the Mech was destroyed in-game, but the Central Torso has not reached 0 of the Internal Structure; it can still be rebuilt as per the time indicated in the table. Time and cost modifiers In exceptional situations, you can adjust the repair time. These modifiers can be applied cumulatively: More staff (accelerate but increase) Hire Technician and +6 AsTechs to work in parallel Time: Halve (×0.5) the time listed in the Table. Time: Increases by +50% In the reworking of  Mecharo. In exceptionally rare situations, the rewrite time can be adjusted. These modificers can also be applied in a cumulative way: More team (accelesses but increases) Time: Time: Reduce (x0.5) time: Time Time: By replacing the time in the final table.
+
+Use MegaMekLab to make changes to your BattleMech. Each time MechWarrior is customizing your Battle Mech, you will have to pay the cost of 20% of the BattleMec (C-Bills) in service plus the value of the weapon, equipment, armor, etc. separately. The expense should come from your personal reserve. There is only one restriction to customization of the weapons of a BattleMex, each Model and Variant has a specific amount of weapons classified in Ballistics, Energy and Missile, and the places where these types of weapons are allocated, which cannot be changed to more or less. List of restrictions for customizations: Respect the types of arms (Baltics, Energy, and Missiles); Respect this amount of weapon types (if a Battle Mex has 2 left arms, these can only be replaced by a second type of weapon, Respect energy in any location of the battle, then the weapon has 2 power in the Battle Mechspace; Respecting the energy in the second type, then, Respection of the energy of the secondary weapon (BattleMech 2 has 2 arms); Respects the location of any other weapon in the Middle Arms (Battermech 2); Reserve the energy space; Respect the energy within the Battlemech 2.
+
+For example, an Atlas AS7-D has 4 average lasers, 1 LRM 20, 1 SRM 6 and 1 AC/20, i.e. in total it has 4 power weapons, 2 missile weapons and 1 ballistic weapon. If MechWarrior wants to customize its BattleMech with 6 average laser will not be allowed, but it can place up to 4 power guns of any kind, as long as the other weight, location and critical criteria allow. To facilitate the calculation of the customization, it is available as shown below.
+
+The weapons, armor, equipment (sensors, heatsinks, jump jets, etc.), the internal structure and reactor of BattleMech can be customized as per the above rules Respect the year of the story Total customization: The Mech can have any number of weapons, types of armor and differentiated equipment as long as it respects the rule of creating Mechs The cost of creating a Mech with Total Customization is the cost of the customizing service x10 Respecting the year as per BattleMechs campaign actions - specifications The chapters and missions progress in the game's modifications over the years of the gameplay, bringing with them periods in the story that fix the way characters interact with their environment. This may include fixing Mechs below, solving the challenges of a specific BattleMeches game and high costs, among other things.
+
+C-Bills gain factor for each character during a mission: normal, as long as there is no restriction on the mission; ( ( (adversary BV x 1500 ) - Maintenance of all Mechs) / Number of mission players) * Mission Result; Acquisition of new Mechs: the player can choose any Type (Type) in the MegaMekLab except those classified as advanced, experimental and unofficial; maximum amount of Mechs in each player's hangar: 10; Types of Mech available in each players' hangar; 01 Mechs with total customisation 10 Standard customising Mechs, see Restrictions on repair above; 10 Mechs without customisations; 16 Mechs repaired; no more than 10,000 players can participate in the C-Mills mission; 01C-Bill, the first part of the Cable Mechins mission; 02,00 players have been completely destroyed by the CBC; 01,00 players, the second part of each mission has been completed by the start of the first half of the mission: 02,000 players; 03,00 players with the first setup of the Mechills, the start date of the second round; 04,0000 players;
+
+C-Bills gain factor for each character during a mission: normal, as long as there is no restriction on the mission; ( ( (adversary BV x 1500*) - Maintenance of all Mechs) / Number of mission players) * Mission Result Purchasing new Mechs: the player can choose any Type (Type) in the MegaMekLab except those classified as advanced, experimental and unofficial Maximum amount of Mechs in each player's hangar: 10 Mechs types available in each players' hangar; 00 Mechs with total customization (except when a mission is allowed) 10 Mech with no standard customizing restriction, see customizations rules 10 Meches without customizes above: No customizers can be repaired by the player since the start of the mission: No Mechs can be completely repair by the Mechs, since the player has not had any customized Mechs since the beginning of the task: No repairs by the mission, since before the start, the Mech has been completely rebuilt by the Mission:
+
+During the Campaign, but never during the Mercenary's creation, if any player needs loans, this loan is at the discretion of the team. In any case, he can acquire a bank loan, having his individual reward in C-Bills reduced by 20% (interest) initially, which may be less depending on the patent, on each mission until he pays the full loan. For example: a player has in his reserve 500,000 C-bills and a Mech who bought for 2,000,000 C-bills, he wants to acquire new Mech that costs 3,000,000 C -Bills. For this, he sells his old Mech for 1,600,000 C'Bills (80% of the value) and takes a loan of 1,000 C- Bills, totaling 3,100,000 to buy a new one and receiving 100,000 C- Bills. After his mission, the player must pay the next 300,000 C-C-Bill's additional $400,000, and the remaining 400,000 C.Bills, the remainder of the loan amount, will be paid to the player in the form of 600,000 C.-Bills and the next 200,000 C-Mills, and his $100,000 C-.Bills will pay the remains to the remained 400,000.
+
+When purchasing a new BattleMech, a MechWarrior can choose to purchase it through the official market or try to find it on the Black Market. Buy it through an official market. Buy the official Market. When purchased officially, use the MegaMek or Master Unit List website reference value for the model and variant chosen. Buy on the black market (bet risk) When purchases the Black market, Mechwarrior is trying to locate the Mech desired by illegal routes, crossovers and dubious accounts.
+
+Hostage rights have been one of the most contested contract terms in a mercenary negotiation. Historically, forces have preferred to keep whatever they capture, as battlefield rescue can dramatically increase the profit margins of a successful mission. For many mercenaries and pirates, the spoils are the only way to make a profit. Employers, on the other hand, see the spoil rights as a way to recover some of the money they are spending, not to mention the reverse engineering potential of captured enemy technologies.
+
+The loot to be recovered will have its assessed damage condition (as in the Mech Condition table above) and will be sold for the residual value (discounting the damage suffered) to the employer, bank, etc. The value obtained from the sale will be divided equally among the players who participated in the mission; if one of the players has an interest in acquiring the loot, he must pay the other players the amount they would have received if the item had been sold; if more than one player has an Interest in acquering the loot they must agree to return the other player who has no interest in the item.
+
+As mercenaries contracted, each completed mission the group of players will receive a score that will raise the Company's reputation towards the Inner Sphere Faction that contracted them, these points must be noted to the Contracting Faction and negatively to the Opposite Faction: Just as mercenary earn points with the Contracted Faction, he will lose points with opposing Faction in the same proportion and based on the final condition of the mission.
+
+Example: Mercenary Company has a reputation of 57 with the Federated Suns and -27 with the Combined Draconis. Players were hired by the Federate Suns to invade a Combined Dragon factory, after a victorious mission the Mercenaries Company scores 3 points for the Federating Suns, totaling 60 and -3 Points for the Combine Dragon, totalling -30. After calculating the remuneration value, it obtained the value of 1,000,000 for each player, adjusted with the score of the Federative Suns, which is 60, representing 6% (0.1 x 60) of the more resources paid for the mission (before maintenance Mechs), the Merceres Company then each receives a total of 1.060,000.
+
+Each mission counts for the ranking, where the points earned favor better ratings and allow better payments from contractors, similarly losing a mission causes ranking to drop and consequently lower payment for contracts. For each successful mission the Mercenary Company earns 1 point, in the event of a tie it earns no points and in a defeat it loses 1 point. The points earns for each mission must be scored and added up, these points influence the value received at the end of the mission unit, where for each positive point it earned 0.1% more C-Bills, similarally if the total mercenary reputation is negative the Company will return less pay. The Company starts with 0% (0 points) in the rankings and must manage without limits, maximum or minimum remuneration. A Lendary or Lendarians are rewarded for achieving a common or exceptional performance, and when the mercenaries are logged into the battlefield, they are expected to perform more than a few strategic and logical actions, and, of course, they will be recognized as achieving the logical advantages of the historical and logistical achievements.
+
+Legendary Feat Types and Rewards: Absolute Tactical Superiority Condition: The Company destroys or disables the equivalent of twice its own force in enemy BattleMechs and successfully completes the mission. Reward: Final mission payment added to +25% at the end of the mission and +1 on the initiative for the next mission. Unlikely slaughter  Overthrow a Giant Condition - Destroy a BattleMech with two weight classes above its weight, with the enemy solely damaging that MechWarrior. Rewards; The Mech Warrior may add, on the next Mission, a light or medium-class combat vehicle, under its control, without reaching the final BV team. Mission Conditioning: Concluding all mission objectives during the mission without any loss of strength (Warriorship: One hundred percent or more) and Combat Mech Warfare: Combat the enemy with a value of less than one hundred pounds per hour.
+
+Condition: Perform a successful suicide attack, such as Death From Above (DFA) or Charge, directly contributing to the group's victory. Reward: The repair cost of the BattleMech used is reduced by -25% at the end of the mission if the mission is deemed to be victorious. Narratives Made Condition. Extraordinary situations not foreseen in the above conditions but representing acts of bravery, tactical genius or exceptional resistance. Rewards: The Narrator/Camp Master's criterion. Kill Condition - Destroy two BattleMechs in the same round, either by firearm or physical weapon attack. Revenue: +2 from XP to destroy the MechWarrior. Triple Condition:- Destroying three BattleMechanics in the Same Round, by firearms attack or physical firearm. Relief: +3 from XP or WM: Relief for the same firearm: +4 from Mechwarror. Request: Reward for the Same round, or Relief from XP: +5 from MechsWarriors: Rewards for the Battle Mechware: +8 from XP. Requirement: Request for the Mechs for the Game: Repair: +Warriord: Requirements for the Firearm for the Warfare: + 4 from XP, or the same physical weapon in the BattleWarrier: Revival of XP.
+
+Condition: destroy six BattleMechs in the same round, either by firearm attack or physical attack. Reward: +6 XP for MechWarrior. Living Legend Condition; destroy seven BattleMeches in the exact same round; either by gun or physical assault. Rewards: +7 XP forMechWarror. Titan Slayer Condition. destroy eight BattleMechches in a single round, whether by gun attack or physically. Rewarder: +8 XP for the Mechwaror. Remarks: The Legendary Faces are not cumulative in the single category in the very same mission, but can also be added if different events occur (e.g.: knock down 5 Mechs and overcome twice the enemy force). The evaluation and validation of the game made is always by the player's name/game, considering the campaign balance and the campaign's involvement in the Gallows.
+
+When a MechWarrior accumulates enough XP, he or she can evolve, improving one of his or her Skills or acquiring a Special Skill. Improving a skill level in Artillery or Piloting is required for the Mechwarrior to spend XP as below: Artillary Skills Development Table and Pilot Special Skills Pilot: It is necessary to enable the MegaMek to provide these Skills. Instead of improving any of his/her Skills, the player can choose to acquire a Special skill for his/ her Mech Warrior by paying his/hers cost in XP. The description of each Special Skilling is in MegaMekan and its cost in Xbox is given in the following table:
+
+The number of Special Abilities that pilots can have is limited based on their current Abilities as shown in the table below: Special Ability - Animal Mimicry Description  Animal Mimism Cost: 10 XP Allows a Quad Mech or ProtoMech, or a Mech, and ProtoMeh bipedal with the following animal peculiarity, benefits. -1 PM per hexagon or Forest and Forest terrain. In addition, quads score -1 in any related Pilot Test. Note: The quirk must be used only on bipedals that have an animal appearance All Weather  All Weather Conditions Cost: 50 XP This skill does not suffer in the pilot test due to climate.
+
+Dodge  Deviate Cost: 50 XP Allows the unit to make an elusive maneuver instead of a physical attack. This maneuvering adds +2 chance of hitting for physical attacks against the unit. NOTE: The elusive manoeuvre is declared during the weapon phase and this ability is only used for BattleMechs. Eagles Eyes  Eagle Eyes Cost: 25 XP Act as an active probe or extend the range of the existing active probe. It also makes it easier to avoid mined fields. Forward Observer  Advanced Observer Cost: 100 XP Improves the accuracy of your artillery.
+
+Jumping Jack  Jack Jumping The unit only suffers a penalty of +2 on the right to jump instead of a penalisation of +3 on the left. Hot Dog  Hot Dog Cost: 50 XP Reduces the value of heat-related roles (e.g. ammunition, damage, shutdown) in 1. Human TRO  Human TTO Cost:50 XP The Human Tro studied a certain type of battlefield unit giving the pilot a bonus per unit for a critical hit. This applies +1 when determining critical for a specific type of unit (Mek, Aero, etc.) Iron Man  Iron Man Cost: 25 XP A pilot with this ability can also control only 1 injury to the pilot when a bomb explodes. Jack Jumping  A Human Trojans: A+50 m C++++ A. C++ can also perform a penalism test with a minimum of 1 m of air force per minute, as well as a maximum of 1 km of a quarter.
+
+Melee Master  Cost Battle Master: 150 XP Allows the unit to make an additional kick, punch or key attack on the same opponent. Melee Specialist  Battle Specialist Cost: 100 XP Allowed the unit 1 additional point of damage with physical attacks and applied a -1 hit modifier to physical attacks. Note: This ability is used only for BattleMechs. Multi-Tasker  Multitasking Cost: 50 XP Secondary target modifiers are reduced to one. Natural Aptitude, Gunnery  Natural Ability for Artillery Cost: 300 XP Attachment 3d6 and to capture the best artillery tests.
+
+Note: This ability is used only for BattleMechs. RangeMaster  Master in Range Range Cost: 100 XP Range modifiers are exchanged for short range (Medium, Long or Extreme). Sandblaster Cost:100 XP A pilot with this ability receives +4, +3 or +2 in the short, medium or long range missile firing table respectively, but only with a specialized weapon. Shaky Stick  Uninstallerable Vara Cost: 25 XP Some ground units have more difficulty in reaching this target in the air. Attacking units receive a penalty to strike. Restriction: Only used with airborne units Small Cost:25 A small pilot can use the small pilots and some small cockpits without any problems and due to the lack of control of the cockpit. A pilot must once again have a special pilot's ability to strike a hot airship with a maximum of 150 rounds. A hot airships: 1 to 50 rounds, a hot runner must be able to strike the pilot' s.
+
+Note: there may only be one Tactical Genius per team. Terrain Master [Forest Ranger]  Terrain master [Ranger] Cost: 100 XP Movement in scattered/melt or dense forest costs 1 PM less. Using PM to Walk while in dense wood/malt gives you a +1 chance of being hit when attacked. In addition, you win -1 in densified forest field pilot tests. Terrane Master [Frogman]  ?? Terrainmaster [Homem-Man] Cost:100 XP Moving at depth 2 or greater also costs 1PM less. Including the pilot tests (drilling terrains), as well as all mud-crushing tests referring to water pressure.
+
+A pilot who specializes in a particular weapon receives a -2 modifier to hit every attack with that weapon. Weathered  Resistant Cost: 50 XP A pilot with this ability does not suffer the initial -1 to hit due to weather conditions. Zweihander Cost: 25 XP The Mech has to have 2 hand actors. You can cause more damage with physical attacks with two hands, risking to cause harm to yourself. You may hold a white weapon with 2 hands and cause more harm. Chance to damage the main arm of the weapon. campbthist@gmail.com Campaign Battletech© - created on 10/06/2022 Orgully developed by Rosemberg A. F. LLC with support from Fernando C. M. We are part of the Brazilian group Battlefield Community of Battlecraft Productions, The Battlefield Mechanic Games, the Battlefield Games, and the Battle Mecheries Company.

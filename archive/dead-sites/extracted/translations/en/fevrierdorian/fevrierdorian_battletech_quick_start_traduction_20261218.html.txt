@@ -3,164 +3,86 @@ Source file: pages/fevrierdorian/fevrierdorian_battletech_quick_start_traduction
 Title: BattleTech - Quick-Start Rules (Traduction française)
 Source URL: https://fevrierdorian.com/carnet/pages/battletech-quick-start-rules-traduction.html
 Source language: French (fr)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 41049 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (41049 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://fevrierdorian.com/carnet/pages/battletech-quick-start-rules-traduction.html
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/fevrierdorian/fevrierdorian_battletech_quick_start_traduction_20261218.html
-TITLE: BattleTech - Quick-Start Rules (French translation)
-Home
-All pages
-Mayan
-BattleTech - Quick-Start Rules
-About translation
-Introduction
-Quick Start Rules
-Fiction
-Green, Veteran and Elite
-Note
-Green
-Veteran
-Elite
-Pawns
-Record Sheets
-Game board
-The dice
-Training scenarios
-Green
-Game sequence
-Initiative Phase
-Movement Phase
-Weapon Attack Phase
-Resolve weapon fire
-Determine the damage
-End phase
-Travel
-The Basics of Travel
-Empty
-Lightly Woody
-Heavily Wooded
-Direction of Travel
-Moving backwards
-Guidance
-Change of direction
-Travel Mode
-Stay still
-Walk
-Run
-Crowding
-Combat
-Reporting of Attacks
-Line of Sight
-Interfering Terrain
-Lightly Woody
-Heavily Wooded
-Other units
-Weapon Attack
-Ammunition expenditure
-Shooting Bow
-Shooting Weapons
-Base to-hit number
-to-hit number Modified
-To-hit number modifiers
-Range Modifier
-Attacker Movement
-Target Movement
-Terrain Modifiers
-Lightly Woody
-Heavily Wooded
-Multiple Targets
-To-hit throw
-Location Affected
-Determine the Affected Location
-Damage
-Note the Damage
-Torso Destruction
-Leg Destruction
-Damage Resolution
-1. Does the location have an available armor point?
-2. Is there any unapplied damage left?
-Transfer Damage
-Destroy a Unit
-Green Training Scenario
-Setting up
-Defender
-Deployment
-Attacker
-Deployment
-Victory Conditions
-Special Rules
-BattleTech Introductory Box Set
-About translation
-This page is the translation of the PDF from Catalyst Game Labs: BattleTech - Quick-Start Rules.
-The images, logos and names presented in this translation are the exclusive property of Catalyst Game Labs.
-It is strongly recommended to keep the original PDF within reading range, as the translation refers to placements, diagrams and others that should be seen to best appreciate the explanations given.
-The two BattleCorps.com news items, as well as the Veteran (yellow) and Elite (red) portions of this PDF have not been translated.
-Certain terms have deliberately not been translated due to their importance in the rules and to avoid making the overall terminology too cumbersome. The idea being that a person who has read the rules below will not be lost if they read rules in English later.
-Introduction
-It's the 31st century, a time of endless wars rages in a space colonized by men. As star empires clash, these epic wars are won and lost by BattleMechs®, 30-foot-tall (10-meter) humanoid robots. Equipped with lasers, autocannons and dozens of other deadly weapons; enough firepower to demolish entire cities. MechWarriors®, your elite troops, lead these iron behemoths into battle, proudly brandishing your faction's flag, attempting to expand the power and glory of your kingdom. At their disposal, support units such as armored vehicles and heavy infantry can come to their aid for ultimate victory. Will they become legends, or forgotten victims? Only your skills and luck will determine their destinies!
-Quick Start Rules
+Source: https://fevrierdorian.com/carnet/pages/battletech-quick-start-rules-traduction.html LIVE FETCH: 20261218090000 UTC FILE: pages/fevriertorian/fevrerdorian_battlettech_quick_start_traduction_20261218.html TITLE: BattleTech - Quick-Start Rules (French translation) Home All pages Maya BattleTech-Quick-Stard Rules (translation) About the translation Introduction Quick-Starter Rules Fiction Green, Veteran and Elite Note Green Veteran Pions Plate of the game The Battlefields Training Scenarios of the Battlefield of the Fortress Base Stage of the Fighting Stage to the Battlefront of the Final Stage The Battlefront is the Battle of the Force Base Stages The Battle of Battlefield and the Battle for the Fortrenchment of the Borderline of the Arms of War The Battle for Battlefield The Battle Fortress Stage
 
-We have specially designed these quick-start rules to throw you into the battlefield of the 31st century in just a few minutes, with everything you need to play (a map and unit “tokens” are provided). All you need is your imagination and two six-sided dice!
-Fiction
-Fiction plays an important role in BattleTech, fleshing out and expanding its world and characters, bringing it to life. To throw players directly into the BattleTech universe, a complete, short story can be found on pages 4 and 5 of these quick-start rules. This little story is the first part of another, longer one; the second part can be found and read for free at www.battlecorps.com.
-Although the fiction provides information on the setting of the universe, players who wish can go directly to page 12 and begin learning the game itself. Fiction can be read during leisure time.
-Green, Veteran and Elite
-These quick-start rules are presented in the form of three easily digestible sections:
-Green: In blue. The section you are reading now.
-Veteran: In yellow.
-Elite: In red.
-These sections offer an easy-to-understand progression starting with the basics then adding more units and rules to intensify the fun of the game. At the end of each section, a training scenario propels players into the mechanics of BattleTech, adding what they have just learned to each step of the quick-start rules.
-Note
-The Green section is an introduction to the rules of Mechs, as presented in the BattleTech Introductory Rulebook,
-while the Veteran and Elite sections are an introduction to additional unit rules and concepts, as presented in BattleTech Total Warfare.
-Also note that the icons used in the various diagrams represent a generic Mech;
-players should not confuse these with the specific images of the Mechs used in the examples.
-Green
-For new BattleTech players, read this section once (it shouldn't take too long), then play the Green training scenario. Your first training scenario will be a quick fight between two Mechs but the basics described in the Green section (how to move, shoot and take damage) apply to the entire game, with specific exceptions for vehicles and infantry, respectively described in the Veteran and Elite sections.
-And remember: You don't have to read another section of this quick-start rules to get into the game.
-Veteran
-Once you're comfortable with the basics of movement and combat and have done the training scenario, the Veteran section introduces vehicles, as well as some advanced weapon rules. Once you have read this section, which builds on your knowledge of the Green section, you can move on to its training scenario.
-Elite
-Now that you're familiar with the first two sections, the Elite section introduces infantry. The training scenario in this section unleashes the entire BattleTech arsenal!
-Pawns
-This quick-start rules contains several tokens that you can cut out, representing your infantry, vehicles and BattleMechs.
-These tokens are used to display the position of each unit on the board and keep track of their movements during the game.
-Record Sheets
+Move the Attacker Target Move the Target Ground Modifiers Low-Breaded Highly-Braded Multiple Target Launched to-hit Touch Location Determine the Location Touched Damage Note the Damage Torse Destruction Stairs Destructions Resolution Damage 1. Does the location have an available armor point? 2. Is there any remaining unreadable damage? Transfer Damage Destroy a Green Training Scenario Setup Deployment Deployer Introduction See Deploy Deployments Victory Conditions Special Rules: Elite Battle Set A. This is the Quick Game Version of the BattleTech Rules - This is a translation of the original BattleTech Game, and the other versions of the Game are better suited to the original Game, as the original version of the game, the original versions of BattleTech and the new versions of GameCraft are not available.
 
-Mech, vehicle and infantry “Record Sheets” are used to keep track of damage done to each unit during combat as well as display unit weapons and movement stats (see: “Record Sheets” p.22).
-Game board
-In BattleTech, games are played on a 22-by-17-inch mapsheet, divided into six-dimensional squares called hexes, which regulate movement and combat between different units. The game board can contain woods, rivers, lakes, mountains, etc. To make the first games easier, the game board included in the quick-start rules only contains Weakly Wooded (“Light Woods”) and Heavily Wooded (“Heavy Woods”) terrain.
-The dice
-In BattleTech, you will use two six-sided dice. If the situation requires you to roll a dice, the rules indicate this via the shortcut: 1D6.
-Unless otherwise stated, the abbreviation 2D6 means that you must roll two dice and add their results.
-Training scenarios
-BattleTech is a game for two or more players. For the sake of simplicity, the Green section training scenario was designed for two players, with each player controlling a single Mech. Each Mech, vehicle or infantry troop is considered a unit. In the Veteran and Elite training scenarios, if additional players are available, they must be divided equally between the two teams, with each player supporting a single unit. If no additional players are available, the Veteran and Elite training scenarios have been designed to help the player approach control of a single unit and then build up to the pleasure of controlling several.
-In the many training scenarios provided with these rules, your only objective is to destroy the opposing team. The last one with at least one unit remaining on the game board wins the game. When you are more familiar with these rules, you can start maneuvering several units at the same time, propose your own objectives, move on to the next level of the complete rules of Mechs from the BattleTech Introductory Box Set, or even on the complete rules (vehicles, infantry and more...) with the BattleTech Total Warfare rulebook!
-Green
-Game sequence
-A game of BattleTech takes place in a series of rounds. During each turn, all units on the map have the opportunity to move and fire using their weapons. Each round is divided into several smaller segments of time called phases. During each phase, players engage in some type of action, such as moving or combat. Keep in mind that the word “unit” is used to indicate any unit: Mech, Vehicle, or Infantry.
-Each round includes the following phases, in order:
-Initiative Phase.
-Movement Phase.
-Weapon attack phase.
-End phase.
-Initiative Phase
-A player from each side rolls 2D6 to determine their team's Initiative. The team with the highest result has the Initiative until the end of the round.
-Movement Phase
-The team that loses the Initiative chooses a unit and moves it first.
-The team that won the Initiative then moves one of these units.
-Movements alternate between the two camps until all units have executed their movement.
-Whenever a player must move a unit, he may do so on any unit that has not been destroyed,
-even if the movement in question consists of simply remaining in place.
-Weapon Attack Phase
+Some terms were deliberately not translated because of their importance in the rules and to avoid making the terminology of the set too heavy. The idea being that a person who has read the rules below will not be lost if they read the English rules later. Introduction This is the 31st century, a time of endless wars raging in a man-dominated space. As the star empires clash, these epic wars are won and lost by BattleMe®, 30-foot (10-meter) humanoid robots. Equipped with lasers, cars and dozens of other deadly weapons; they are powerful enough to defeat your entire cities.
 
-The team that lost the Initiative chooses a unit and declares its shots first. The player must declare the attacks he plans to make using his unit's weapons, specifying which weapons he will fire and at which target(s).
-The team that won the Initiative then chooses a unit whose shots it wishes to declare. The player must declare the attacks he plans to make using his unit's weapons in the same way as specified above.
-The declaration of attacks alternates between players until all shots have been declared. Each time a player must declare an attack, they may do so for each unit that has not been destroyed, even if the attack in question is to not fire.
-Resolve weapon fire
-Players resolve weapon fire one unit at a time. The order in which attacks are resolved is chosen by the player controlling the unit. All weapon fires from a unit must be resolved before those from the next unit, in order to simplify tracking which weapons have been fired.
-Determine the damage
-Damage from weapon fire takes
+We have specially designed these quick-start rules to throw you into the 31st century battlefield in minutes, with everything you need to play (a map and jetons units are provided). All you need is your imagination and two six-sided dice! Fiction Fiction plays an important role in BattleTech, expanding and enlarging its universe and its characters, giving it life. To project players directly into the BattleTech universe, a complete and short story is found on pages 4 and 5 of these three quick-starter rules. This short story takes place in the first part of a longer, longer, second part can be found free of charge at www.battorps.com.
+
+Green: Blue. The section you are reading at the moment. Veteran: Yellow. Elite: Red. These sections offer an easy-to-understand progression by starting with the basics and then adding more units and rules to intensify the fun of the game. At the end of each section, a training scenario propels players into BattleTech mechanics, adding that they learn at each step the quick-start rules. Note The Green section is an introduction to the rules of Mechs, as presented in the BattleTech Introduction Rulebook, while the Veteran and Elite sections are an introducation to additional units and concepts, as shown in Total BattleTech. Note that the icons used in a specific scheme also do not confuse the various images represented in the game; the examples of the Green Mechs are not to be confused with the specific images representing the games in the Total Warfare.
+
+For new BattleTech players, read this section once (it shouldn't be too long), then play the Green training scenario. Your first training scenario will be a quick fight between two Mechs but the basics described in the Green section (how to move, shoot and cash in damage) applies to the whole game, with specific exceptions for vehicles and infantry, respectively, described in Veteran and Elite divisions. And remember: You don't have to read another section of this quick-start rules to dive into the game. Veteran Once you're comfortable with the basins of the Elite section and move to the Elite division and you've done the training scenario, you'll introduce the vehicles as well as the advanced scenarios of the BattleTech, which you'd be familiar with in the first two sections of the Military Elite section.
+
+Pions This quick-start rules contains several pawns that you can cut, representing your infantry, vehicles and BattleMechs. These pawns are used to display the position of each unit on the board and keep track of their movements during the game. Record Sheets The Record Sheets of the Mechs, vehicles, and infantrymen are used for keeping track of the damage done to each unit during combat as well as displaying the units' weapons and movement stats (cf. Rekord Sheet p.22).
+
+In BattleTech, you will use two six-sided dice. If the situation requires you to throw a dice, the rules indicate it via the abbreviation: 1D6. Unless otherwise stated, the abbrention 2D6 means you must throw two dice and add their result. BattleTech training scenarios is a game for two or more players. For simplicity, the Green section training scenario was designed for two players, with each player led by a single mech. Each mech, vehicle or infantry regiment is considered as one unit. In the Veteran and Elite training scenaries, if only one additional player is available, then they must balance each player between the two teams, with no additional player being available to help the player control the game.
+
+In the many training scenarios provided with these rules, your only goal is to destroy the opposing team. The last one with at least one remaining unit on the game board wins the game. When you become more familiar with these Rules, you can start to maneuver multiple units at once, propose your own objectives, move to the upper stage of the complete rules of the BattleTech Introductive Box Set Mechs, or on the complete Rules (vehicles, infantry and more...) with the TotalTech Warfare! Green game rule book.
+
+The player from each camp launches 2D6 to determine the Team Initiative. The team with the highest score has the Team Initiative until the end of the round. The Team that loses the Team Team Initiation chooses a unit and moves first. The winning team then moves one of these units. The moves alternate between the two camps until all the units have made their move. Each team must move one unit, then they can do so on any one unit that has not been destroyed, the player in question simply stays in the Attack Phase. The player who has considered the weapons and the player who is going to make the first move must make a precise decision on which one of the weapons he has chosen and the team who has chosen the weapons to use. The first player must make the decision on the same way.
+
+The declaration of attacks alternates between players until all the shots have been declared. Whenever a player must declare an attack, he may do so for each unit that has not been destroyed, even if the attack in question is not to fire. Solve the gunshots Players solve the gun shots one unit at a time. The order in which the attacks are resolved is chosen by the player controlling the unit. All gunshits from one unit must be resolved before those from the next unit, in order to simplify the follow-up of the fired weapons. Determine the damage from gunshells The players then note the damage at the end of the attack phase, but the damage that is done during the final phase of the offensive phase, if any of these weapons has the same effect, can be said to have the same immediate effect.
+
+Players repeat all of the above steps until one of the teams reaches the winning conditions of the scenario. In most cases, the team with the last surviving unit on the card wins the game. If the last unit of each team is destroyed simultaneously during the same round, the game is a zero-sum game. In BattleTech, units change position and location by making moves among those available. During the Move Phase of each round, players must choose a Move Mode for each of the units they wish to move during that round. In the case of the Mechs, the possible choices are to Walk or Go. When it is at the player's turn to move a game, he must always announce a Move or Move Mode by setting the rules for a move.
+
+As shown in the Movement Cost Table on page 30, a unit must spend 1 Movement Point (MP) to move on a tile. The type of tile in question increases the cost of MP, as shown in The Movement cost per hex/Terrain Type column of the table. Mechs can also perform an orientation change to the MP cost shown in a control panel. The player moving one to move always starts with a base cost of 1 MP corresponding to a move on the new tile.
+
+For example, a unit moving on an empty tile (Clear hex) will spend only one MP for this move. However, a Unit moving on a Fortement Boisee tile (Heavy woods hex)) and making a single change of orientation will spend 4 MP (1 base MP to move on a tile, +2 MP for the Fortement boisee tile, +1 MP for change of direction). The fortress and areas of a BattleTech game board are a set of terrain that can be found in the Inner Sphere (Inner S).
+
+Most units cannot cross this type of terrain as easily as a Clear terrain. Unless the wood is relatively large (covers several tiles), the units have a Line of sight (LOS) through the weakly interferee terrain (cf. Interfering terrain p.14, in the Combat section).
+
+A unit may move on a tile facing it or on a Tile behind it. It may not move on another tile under any circumstances unless it has previously changed its orientation (see orientation below). The side diagram shows the two tiles on which a unit can move without changing its orientations.
+
+Each tile on the board has six sides (hexsides). In BattleTech, each unit must orientate to one side of the tile. The orientation of a BattleMech is defined by that of these feet; to simplify matters, the markers provided with these quick-start rules have their orientation clearly identified by an arrow. The direction of a unit affects its movement (see below) and combat (see Combat, right), and can only be changed voluntarily during the Deposition Phase. However, changing the orientation to a unit 1 MP per tile, regardless of the type of field of the battle, will change the direction of the unit. For example, a change in direction from a 3 degree to a 3 degrees to a 2 degree angle, and the direction to a 180 degree, will only be altered during the BattleMechs Phase.
+
+If the player wanted to move his BattleMech on the D tile (without turning back), the BattleMeh would have to run two rotations, or a cost of 2 MP. Move mode At the start of each unit's move, a player must choose one of the following Move modes. A unit cannot combine multiple Move modes during a turn. Remain Immobile If the Player declares that a unit will remain motionless, the unit on the tile on which it started the turn may not spend any MP during that turn. It does not move, even to change orientation.
+
+If the player declares that a unit will march, the Mech can spend as much MP as his Walking MP rating allows. A Walking Mech suffers from a malus of +1 has its to-hit (to-touch) value when it runs attacks. As a moving target, a WalkingMech is also harder to hit. These combat effects appear on the Attack Modifier Table available at p.29 and are explained in more detail in Attack to the Gun, p.15.
+
+During its Displacement Phase, a unit may move through tiles occupied by other allied units. A unit may not, however, pass through tiled enemy units, and/or finish its move on a tile occupies by any other unit. Combat When all players complete the Displacing Phase of a turn, the units engage in combat. Perform weapon attacks using material such as missiles, lasers, autocannon, and many others. In BattleTech, they inflict damage on the weapon protecting each unit.
+
+For a unit to fire on another unit, it must have a Line Of Sight (LOS) valid to its target, and the target must be at the gate and in the Arrow of Fire of the weapons the player wishes to use. The attacking player then calculates the chances of his shot hitting the target based on the distance from the target, the movements of the target and the attacker, Interfering Grounds and other factors. Attack Declaration As described in the game sequence (cf. p.12 ), all attacks are declared before any of them is resolved. Only attacks declared during the Attack Statement are declared as a result of the Attacks during the Artact Phase 15 attack.
+
+A straight line connecting the center of the attacker's tile to the center is used for all attacks between the two units, and this until the end of the turn. All tiles containing the unit's unique and interconnected terrain are not taken into account by the attacking LDM and are never directly intersected with the Intersect. The effects of the Inter Intersects are called Intersecting Terrains (Intersect) and Intersectional Terrains.
+
+A tile of a weakly wooded field combined with a tile (or more) of a strongly woodeside field also blocks the LDM. Two tiles or more of a tightly woodedside field block the LMD. A tile from a strongely wooded ground combined With a tile of an weaklywooded field also locks the MDM. Other units The interfering units have no effect on the LDS or on attacks.
+
+The LDM to the D-tiles Mech passes directly between an empty tile and a weakly-coated tile. The target player decides that the weakly coated tile is taken into account in the LDM. This choice however does not block the LMD because the strongly-clad tile on which the target is placed is not taken into consideration and therefore has no effect. The LMDs to the E and F-tils Mechs are blocked because they interfere with at least one weaklycoated and one strongly coited tile. You can use the pattern to train yourself in establishing the LDs of the other two Mechs. Try to determine how many targets each Mechs can target, and compare your results with the following correction: four to three targets, three to the target, three target to the Cile E, and three to target the DDM target, two to the targets to the F-Arm target.
+
+During the Attack on Weapon Phase, players use the weapons of their units to attempt to inflict damage on their targets. Players should not consider the list below as a set of rules to be taken literally to solve the attacks on the weapon, but rather as a framework from which the specific rules of the rest of this section would be brought, to tend towards a comprehensive explanation of how to resolve the fighting in these quick-start rules. The approximate order of these actions is: A unit that fires one of these weapons on a targeted unit; If the weapon fires the next one, it inflicts a touch of damage; the attacker that fired a shot at a target until the location is determined; for this procedure, the location of the targeted weapon is the following; if the number of damage is repeated, the number is the same; if it is the targeting weapon, it will inflicted a touch to the target; if a target is not located, the resulting damage is the number that is being destroyed; if all the damage is moved to the next targeted location, the target is the next shot is the location; if any other is the result of the attack, the damage will be destroyed;
+
+Players shoot each weapon at a unit individually, and can shoot at their target as many weapons present on the unit as they wish, within the limits described on the following pages. Unless otherwise indicated, each weapon can fire only once per turn. Each weapon has only one to-hit shot per turn; if the attack hits the target, the attacking player determines which location receives the damage and the target player notes the result on the damaged unit's record sheet.
+
+Once the player has determined that the target is in the LDM and the  Arc of these weapons, the unit can perform an Attack on the Gun. The player determines the distance (in number of tiles) that separates the attacking unit from his target to find the Base to-hit number for the attack. For each weapon he decides to shoot, the player determining the difficulty of the shot by taking into account the field, the movement, the specific effects of the weapon and other conditions. These modifiers add to the Base-hit to create a new one.
+
+If the modified to-hit number is greater than 12, the to- hit number is automatically missed. If a player decides that his attacking unit will automatically miss his shot, he may choose not to fire, avoiding the expiring box, to waste ammunition. He may not transfer his attack to another target. If the to - hit number equals 2 or less, the to hit number will automaticly be missed.
+
+A short-range shot has no to-hit number modifiers. A medium-rangout shot has a to- hit modify of +2. A long-ranger shot has an to- Hit modify Of +4. The weapons cannot hit a target at a greater distance than the long range of the weapon.
+
+A moving target is harder to hit, so the to-hit number of an attacking unit is changed by moving its target using the values of the  Attack Modifiers Table on p.29. Target Displacement Modifier is based on the number of tiles passed rather than the number Of MPs spent. If the target advances and then retreats during the turn (regardless of its change of orientation), the displacement modifier is based upon the number to-kill tiles moving the tiles from the start of the move and the end. For example, if the target retreates three tiles forward of two, the target displacing modifier will determine only the final two tiles, i.e. a shift from the target to the Moving Target (Division Modifier) will be determined by the two final moves.
+
+The right-hand diagram (Playboard number 1) illustrates the to-hit number modifiers explained above. The Cicada used these 8 MPs of March to move from tile A to tile B. As you can see, although it spent 7 MPs to move, it actually crossed five tiles. The Hunchback has run from tile C to tile D to face the Cicada. It spent a total of 5 MPs but only crossed two tiles, while the Enforcer is 'Rested Immobile on tile E. The cicada therefore uses two medium lasers on the Enforce. The target is at four tuific distance, which is in the laser medium, adding a type of port of the tiles used to face Cicada, which uses a number of the modifiable number D. The modifiability of the number D is the modification of the D.
+
+The Hunchback attacked the Cicada with its AC/20. The Huncheback used a Run-type Move Mode this round, so it had to add a +2 Attacker Move Modifier to its to-hit number. The target ran five tiles, generating a +2. Target Move Modification. The range of the target is two tiles which is in the AC/20 short range. The modified to- hit number of the Hunch back AC/20 tui is 8 (4 (to-hit numbers of two Base) +0 (Port) +2 (Attacker Move) + 2 (Chitters Move) = 8).
+
+The field may interfere in the successful firing of a shot by requiring the attacker to take into account these characteristics. The Ground Modifiers appear below. The Low Boosed Add a +1 Ground Modfier if the target occupies a Low Booseed tile. Furthermore, +1 is added to the to-hit number by the Low Boosted tile present between the attacking and the target. (These must be interfering as defined in the Firing Line, p.14).
+
+Once the player has determined all the attack modifiers, he makes a to-hit launch. The player launches 2D6 for each of the Gun Attack performed. If the result is greater than or equal to the Modified to- hit number, the successful attack. The players choose the order in which they solve the to-hits launches for all the units attacks they have announced.
+
+If the left or right torso of a Mech sees all these armour points (circles) destroyed, the corresponding arm is immediately torn off and cannot sustain any further damage. The corresponding leg is not damaged. If the central part of the torso is destroyed (Center Torso ), the entire Mech is destroyed.
+
+No: Go to step 2. No: No: Do you have any damage left unattended? Yes: The damage is transferred to the armor of the next internal location (see Scheme of Damage Transfer from the Record Sheet of each Mech). Go to Step 1 to apply the remaining damage. No: The attack is completed.
+
+This principle is illustrated in the Damage Transfer Scheme of the record sheet of each Mech. Damage to a missing arm or leg is transferred to the torso of the same side (damage to the left leg or arm is transfered to the Left Torso), and to the Right Torso). Additional damage to a damaged lateral torso (left or right) is transferring to the central torso. Damages to a destroyed head or leg are not transferred. The left arm of a Hunchback is affected by the attack of an AC (Damage Value 10), a wide laser (Dame 8), and a laser (Laser Value 8), but the damage to the arm of the Hunch back is still reduced by only 10 points, while the left arm still has 10 points.
+
+The remaining 2 damage points of the wide laser are transferred to the armor of the next internal location, in this case, the left part of the torso. The player fills two circles of the location corresponding to the left side of the Torso, leaving intact 18 of the original 20 circles. The small laser reduces by 3 the armory points of left side the Torse, so three other circles are filled, leaving 15 of the 20 original circles.[citation needed] If in a next round the AC/10 and a wide laser the left half of the Tortus, the location will be destroyed, leaving 3 damage points to transfer to the central part of Torso (Tortus).
+
+The HBK-4G Hunchback from the Record Sheets section is the defender. Cut the markers and the appropriate record sheet to use in the game. Deployment The defensive player sets up first and places his unit anywhere at 3 tiles from the southern edge of the game board. Attacking The ENF-4R Enforcer from the record sheets section are the attacker. Cut down the markings and the proper record sheet for use in game.
+
+Once players have approached the Green training scenario, they are more than invited to move on to the Veteran and Elite sections of these quick-start rules, which introduce the basics of vehicles and infantry. Additionally, the Green section of these fast-start rule has been designed to bring players to more complete rules of the Mechs as detailed in the BattleTech Introductory Box Set.

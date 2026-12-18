@@ -3,267 +3,34 @@ Source file: pages/btbooks_ru/btbooks_ru_forum_t7560_20261218.html
 Title: Конференция Библиотеки Battletech • Просмотр темы - LHY-2X Leshy
 Source URL: http://forums.btbooks.ru/viewtopic.php?t=7560
 Source language: Russian (ru)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 16342 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (16342 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7560
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/btbooks_ru/btbooks_ru_forum_t7560_20261218.html
-TITLE: Battletech Library Conference • View topic - LHY-2X Leshy
-Battletech Library Conference
-forums.btbooks.ru
-Skip
-Advanced Search
-List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
-Change font size
-Print version
-FAQ
-Total awards
-Registration
-Login
-LHY-2X Leshy
-Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
-Moderator: Siberian-troll
-Reply
-Posts: 6
-• Page 1 of 1
-Reply with a quote
-LHY-2X Leshy
-Little Scorpio » March 08, 2025, 00:25
-Inspired by a picture from VKontakte...
-LHY-2X Leshy
-Chassis: Earthwerks LHY Standard
-Power Plant: Vlar 300 Fusion Engine
-Walking Speed: 54.0 km/h (64.8 km/h)
-Maximum Speed: 86.4 km/h (97.2 km/h)
-Jump Jets: None
-Jump Capacity: 0 meters
-Armor: Riese 300 Standard Armor
-Armament:
-8 Ceres Arms Medium Lasers
-2 Sian/Ceres Lynx SRM-2s
-Manufacturer: Earthwerks, Ltd.
-Primary Factory: Grand Base
-Communications System: Datacom 50
-Targeting and Tracking System: Salamander System CommPhase Unit
-REVIEW:
-After the successful adoption of the "cataphract" into service with the VSKK design bureau
-"Erswerks Limited" did not stop there, but proactively
-began developing a project for a high-speed heavy mech - a skirmisher. First
-three prototypes were assembled and began field testing on the 10th
-September 3028, just a week before Tikhonov appeared in the system
-Davion invasion fleet. Their test pilots immediately joined the 2nd
-Ariana Fusiliers Regiment defending Karaganda; in the subsequent battles two
-of the three prototypes were destroyed, and the last remaining one left the planet
-along with the retreating fusiliers and was then lost during an unsuccessful
-Fusiliers' counterattacks on Algota. However, the engineers evacuating from Tikhonov and
-Eerswerks managers took the project documentation to Grand Baise, where they tried
-restart production using technology captured from the Davions
-myomere of triple strength.
-OPPORTUNITIES:
-Four medium lasers in the right and left hands make up the main weapon
-"goblin"; it is complemented by two 2-tube short-range missile launchers on
-shoulders, fed from a general magazine, which is located behind the cockpit.
-The original design included placing it below - in the central
-sections of the torso, but the entire testing team, led by Captain Bo Huiqin,
-insisted on such a rework, pointing out that the probability of getting into the area
-the cabin is much lower than the torso, so despite the apparent danger of such
-neighborhood, the actual survivability of the fur will increase. Since myomeres
-triple strength were most effective at moderate overheating, cooling
-the contour of the second model was reduced, due to which the
-fur reservation.
-APPLICATION HISTORY:
-Due to the subsequent Andurien attack on Grand Baise in October, work on
-the prototype of the second model was delayed until the end of January next year, when
-the administrative complex "Erswerks" had already been captured by the Anduriens, and the fighting
-moved to the industrial zone. Senior Test Pilot Bo Huiqin
-led the attack of the remnants of the corporation's security detachment against the combined company of the 6th
-Andurien defenders to buy time to evacuate the factory
-equipment and personnel; in this battle two "goblin" were lost, but the other two
-turned out to be the only Capellan 'Mechs that managed to break through to their own and
-catch up with the retreating column of the Fujita military house.
-DEPLOYMENT:
-Since a significant part of the technical documentation was destroyed during the capture
-administrative complex "Erswerks" by the Anduriens on January 22, 3031,
+SoURCE: http://forums.btbooks.ru/viewtopic.php?t=7560 LIVE FETCH: 20261218090000 UTC FILE: pages/btbocks_ru/btbook_ru_forum_t7560_20261218.html TITLE: Conference of the Battletech Library: : View the topic - LHY-2X Leshy Conference of Battletex Library forums.ptbooks
 
-the company has frozen further work on the project for an indefinite period, gradually
-became permanent. At the end of 3032, two surviving prototypes of the second model
-were transferred to Kincaid's Ranger Regiment, recovering from
-successful recapture of Drozan and participated in its composition in the future
-VSKK counter-offensive on Ripulse and Rinaun. Both survived this war; in
-later one was hijacked by his deserted mech warrior, while the second remained
-in service before the Xin-Shen War, when it was lost in the battle for Tantara with troops
-Saint Ives Pact.
-OPTIONS:
-The first model of the "goblin" carried only seven tons of armor, which turned out to be completely
-not enough for a melee-oriented mech. At the same time, she
-had a more efficient cooling circuit, allowing it to use
-simultaneously up to seven medium lasers out of eight without overheating.
-FAMOUS MECH WARRIORS:
-Captain BO HUIQIN served twenty-two years in Kerr's Violator Regiment from
-Tikhonovsky Reserve VSKK and retired in January 3028, counting
-find a warm place at the head of the testing team of Eerswerks Limited. Fourth
-the war of inheritance shattered this hope. The captain didn't have time
-join field tests of the first group of "goblin" prototypes at
-training ground near Karaganda, and instead ended up in evacuation to Grand Baize, where
-Together with the engineers of the design bureau, he continued to work on this project.
-Ironically, he died from the detonation of an ammunition rack, blown up by an armored vehicle.
-damage when a stray missile hits its 'Mech's head
-subcommander VASILISA KOTOVA, known by the nickname Vasya the Cat among
-colleagues, began her career as a Hunchback-4P pilot and became famous in the regiment
-Kincaid as a medium laser specialist. Therefore, give her away
-“goblin” to replace the “hunchback” lost in the battles for Repulse in 3030
-a reasonable step by the regimental command. But soon after the war she came under
-suspicion of unreliability and was forced to leave the Confederacy and
-become a mercenary by stealing a battlemech
-Code: Select all
-Leshy LHY-2X
-Mass: 60 tons
-Tech Base: Inner Sphere
-Chassis Config: Biped
-Rules Level: Tournament Legal
-Era: Clan Invasion
-Tech Rating/Era Availability: E/X-X-E-D
-Production Year: 3031
-Dry Cost: 6,364,800 C-Bills
-Total Cost: 6,391,800 C-Bills
-Battle Value: 1,473
-Chassis: Earthwerks LHY Standard
-Power Plant: Vlar 300 Fusion Engine
-Walking Speed: 54.0 km/h (64.8 km/h)
-Maximum Speed: 86.4 km/h (97.2 km/h)
-Jump Jets: None
-Jump Capacity: 0 meters
-Armor: Riese 300 Standard Armor
-Armament:
-8 Ceres Arms Medium Lasers
-2 Sian/Ceres Lynx SRM-2s
-Manufacturer: Earthwerks, Ltd.
-Primary Factory: Grand Base
-Communications System: Datacom 50
-Targeting and Tracking System: Salamander System CommPhase Unit
-====================================================================================================
-Equipment           Type                     Rating                 Mass
---------------------------------------------------------------------------------
-Internal Structure: Standard 99 points 6.00
-Engine:          Fusion Engine               300                     19.00
-Walking MP: 5 (6)
-Running MP: 8 (9)
-Jumping MP: 0
-Heat Sinks:        Single Heat Sink             17                      7.00
-Heat Sink Locations: 1 CT, 2 LT, 2 RT
-Gyro:              Standard                                       3.00
-Cockpit:           Standard                                       3.00
-Actuators:     L: SH+UA+LA     R: SH+UA+LA
-TSM Locations: 1 LT, 1 RT, 2 LL, 2 RL
-Armor:             Standard Armor             AV - 176               11.00
-Internal       Armor
-Structure      Factor
-Head 3 9
-Center Torso 20 26
-Center Torso (rear) 7
-L/R Torso 14 22
+OBZOR: After the successful adoption of the "cataphrase" for the VSCK weapon system, just a week before the Devon invasion fleet appeared in the Tykhonov system, the design bureau of "Ersverks Limited" did not stop at what was achieved, but initially began the development of a project of a fast-moving heavy machine gun - a shooter. The first three prototypes were assembled and began testing on 10 September 3028, just a few weeks before the invasion of the Devian fleet in the Tikhonov systems. Their test pilots immediately attached themselves to the 2nd Aryan Fuselage Regiment, defending Karaganda; in the following prototyping operations, two of the three smaller ones were destroyed, and the last four were left behind the plane, but the last one was evacuated from the airfield and taken to the "Great Landing Machine" in the early morning, where the "Tyros" and the "NZ" were used to build the secondary fighter aircraft, which was then used by the "Bombs" and then the "Fuselage" in a secondary aircraft.
 
-L/R Torso (rear) 6
-L/R Arm 10 17
-L/R Leg 14 22
-====================================================================================================
-Equipment                             Location    Heat    Critical    Mass
---------------------------------------------------------------------------------
-SRM-2                                  RT        2         1         1.00
-SRM-2                                  LT        2         1         1.00
-4 Medium Lasers                          RA        12        4         4.00
-4 Medium Lasers                        LA        12        4         4.00
-@SRM-2 (50)                            HD        -         1         1.00
-Free Critical Slots: 27
-BattleForce Statistics
-MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:     6    Points: 15
-5          3       3       0       0      3     2   Structure: 5
-Special Abilities: TSM, SRCH, ES, SEAL, SOA
-Code: Select all
-Leshy LHY-1X
-Mass: 60 tons
-Tech Base: Inner Sphere
-Chassis Config: Biped
-Rules Level: Tournament Legal
-Era: Succession Wars
-Tech Rating/Era Availability: D/X-E-D-D
-Production Year: 3028
-Dry Cost: 4,969,600 C-Bills
-Total Cost: 4,996,600 C-Bills
-Battle Value: 1,210
-Chassis: Earthwerks LHY Standard
-Power Plant: Vlar 300 Fusion Engine
-Walking Speed: 54.0 km/h
-Maximum Speed: 86.4 km/h
-Jump Jets: None
-Jump Capacity: 0 meters
-Armor: Riese 300 Standard Armor
-Armament:
-8 Ceres Arms Medium Lasers
-2 Sian/Ceres Lynx SRM-2s
-Manufacturer: Earthwerks, Ltd.
-Primary Factory: Grand Base
-Communications System: Datacom 50
-Targeting and Tracking System: Salamander System CommPhase Unit
-====================================================================================================
-Equipment           Type                     Rating                 Mass
---------------------------------------------------------------------------------
-Internal Structure: Standard 99 points 6.00
-Engine:          Fusion Engine               300                     19.00
-Walking MP: 5
-Running MP: 8
-Jumping MP: 0
-Heat Sinks:        Single Heat Sink           21                     11.00
-Heat Sink Locations: 1 CT, 2 LT, 2 RT, 2 LL, 2 RL
-Gyro:              Standard                                       3.00
-Cockpit:           Standard                                       3.00
-Actuators:     L: SH+UA+LA     R: SH+UA+LA
-Armor:             Standard Armor             AV - 112                7.00
-Internal       Armor
-Structure      Factor
-Head 3 9
-Center Torso 20 17
-Center Torso (rear) 4
-L/R Torso 14 14
-L/R Torso (rear) 4
-L/R Arm 10
-L/R Leg 14 13
-====================================================================================================
-Equipment                             Location    Heat    Critical    Mass
---------------------------------------------------------------------------------
-SRM-2                                  RT        2         1         1.00
-SRM-2                                  LT        2         1         1.00
-4 Medium Lasers                          RA        12        4         4.00
-4 Medium Lasers                        LA        12        4         4.00
-@SRM-2 (50)                            HD        -         1         1.00
-Free Critical Slots: 29
-BattleForce Statistics
-MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:     4     Points: 12
-5          4       4       0       0      3     1   Structure: 5
-Special Abilities: SRCH, ES, SEAL, SOA
-Rp.: Acidum Ascobrinici 96% -- 100500
-D.t.d. No. ∞
-S. Take until full
----------------------------------------------
+The initial design foresees placing it lower - in the central section of the torso, but the entire test unit, headed by Captain Bo Huicsin, insisted on such a rework, indicating that the probability of getting into the cabin area is much lower than in the torse, so despite the apparent danger of such a neighborhood, the actual survival of the fur will increase. As the threshold strength miomers were most effective at moderate overheating, the cooling contour of the second model was reduced, further strengthening the fur armor.
 
-The certificate is valid upon presentation of a certificate confirming the availability of the certificate
-z.y. Your logic sucks, bro.
-Little Scorpio
-Moderator
-Messages: 13124
-Registered: 27 Mar 2007, 22:52
-From: cute sunny Herotitus, New Hedon, Big Boobs Street, 17
-Thanks (a): 2668 times.
-Thanked: 6184 times.
-Awards: 3
-Website
-Return to top
-Reply with a quote
-Strange_novice » Mar 08, 2025, 01:42 pm
-70 tons of weight, 8 medium lasers of which, God forbid, half can be used. There are no weapons for odd heating. Monsieur knows a lot)))
-Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
-Strange_novice
-Encyclopedist
-Messages: 1608
+RASVYORTIVATIONS: Since much of the technical documentation was destroyed during the capture of the administrative complex "Ersverks" by the Andurian on 22 January 3031, the company froze further work on the project for an indefinite period, which became indefinitely indefinate. At the end of 3032 two surviving prototypes of the second model were transferred to the Ranger Kincaid fleet, which restored the forces of the post-conquest of Drozán and it participated in the subsequent counter-attack of the VSCC on the Ovals and the Rinaws: the first model survived the war until the siege of the Rinnaws; one of these was subsequently ineffective, leaving more than seven troops in the line of duty, the second one unsuccessfully defeated the second, which was the second to defeat the two "TEN-TEN" troops at the Battle of the Strait of Kenza, which resulted in a loss of more than two tons of the remaining troops, the first one being the "Tennan" in the Battle for the second battle of the Second Battle of St.
+
+The fourth war of succession broke this hope in the backbone. The captain failed to join the field tests of the first group of "elego" prototypes at the Karaganda field yard, and instead ended up in evacuation to Grand Bay, where together with engineers from the design bureau continued to work on the project. Ironically, he died of a cannon fire detonation caused by a shell damage to the head of a rocket fired by his submachine gunner, the KASOV, and was known as the "Killer in the 30s" in the "Lessons of the Law: Tournament of the Lights" by the Confederate Army of the Confederacy: The KASK: The Tournaments of the K-4 and the Kase of the Tournants: The Confederates: The Battle of the Levant: The Lesser of the Tons: The Beginning of the War: The Flight of the Crusaders: The Lost in the Battle of Tournalism: The Crusade: The First Battle of Corps of the Corps: The War of the Column of the Conquer.
+
+Era: Clan Invasion Tech Rating/Era Availability: E/X-X-E-D Production Year: 3031 Dry Cost: 6 364 800 C-Bills Total Cost: 6,391,800 C- Bills Battle Value: 1 473 Chassis: Earthwerks LHY Standard Power Plant: Vlar 300 Fusion Engine Walking Speed: 54,0 km/h (64,8 km/hr) Maximum Speed: 86,4 km/hour (97,2 km/hs) Jump Jets: None Jump Capacity: 0 meters Armor: Riese 300 Standard Armor Armament: 8 Cars Medium Locers 2 Sian/Ceresurer SRM-2s Manufacturer: Earthworks, Ltd. Standard Factory: Grand Communications Base Finking System: 50 Targeting and 19 System: Commuter Heating System Heating Unit ======== ==== == ==== Heating system Heating systems ===== Heating and heating systems===== 6====
+
+Gyro: Standard 3,00 Cockpit: Standard 3.00 Actuators: L: SH+UA+LA R: SH +UA+La TSM Locations: 1 LT, 1 RT, 2 LL, 2 RL Armor: Standard Armor AV - 176 11,00 Internal Armor Structure Factor Head 3 9 Center Torso 20 26 Center Torse (rear) 7 L/R Torso 14 22 L/ R Torso (real) 6 L/r Arm 10 17 L/L Leg 14 22 ======== ==== == ========== ====
+
+@SRM-2 (50) HD - 1 1,00 Free Critical Slots: 27 BattleForce Statistics MV S (+0) M (+2) L (+4) E (+6) Wt Ov Armor: 6 Points: 15 5 3 3 0 0 3 2 Structure: 5 Special Abilities: TSM, SRCH, ES, SEAL, SOA Code: All of which are listed Leshy LHY-1X Mass: 60 tons Tech Base: Inner Sphere Chassis Config: Biped Rules: Tournament Era: Succession====== ===========
+
+------------------------------------ Internal Structure: Standard 99 points 6,00 Engine: Fusion Engine 300 19,00 Walking MP: 5 Running MP: 8 Jumping MP: 0 Heat Sinks: Single Heat Sink 21 11,00 HeatSink Locations: 1 CT, 2 LT, 2 RT, 2 LL, 2 RL Gyro: Standard 3,00 Cockpit: Standard 3.00 Actuators: L: SH+UA+LA R: SH +UA+La Armor: Standard Armor AV - 7,1200 Internal Armor Factor Head 3 9 Center Torso 20 17 Center Torse (rear) 4 L/R Torso 14 14 L/ R Torso (real) 4 ========= 10 L/r 14 13 Armament Location==== =========>====***====**====
+
+SRM-2 RT 2 1 1,00 SRM- 2 LT 2 1 1.00 4 Medium Lasers RA 12 4 4,00 4 Media Lasers LA 12 4 4.00 @SRM-2 (50) HD - 1 1,00, Free Critical Slots: 29 BattleForce Statistics MV S (+0) M (+2) L (+4) E (+6) Wt. Ov Armor: 4 Points: 12 5 4 4 0 0 0 1 Structure: 5 Special Abilities: SRCH, ES, SEAL, SOA: Acidum Ascobrinici 96% -- 100500 D.t.d. No ∞ S. Take until full circle ----------------------------- The form is valid for filing a reference on the presence of your logic sucks, small screenshot.
+
+70 tons of weight, 8 average lasers of which you can use, God forbid, half. No weapons for imprecise heating. Messiah knows the point.))) Luck as a reward will come to you again. And there is nothing to regret and despair about! Strange_novice Encyclopedia Message: 1608 Registered: 14 apr 2014, 13:44 From: St. Petersburg Thanked (a): 1935 times. Thanked: 1112 times. Return to the beginning Answer with the quote of Rodrivar Ticher  08 march 2025, 14:18 Strange _novices wrote: 70 tons, 8 averages of lasers which can be used without fat, god forbid.
+
+In principle, you could also play with the dabble-hitchens, saving weight at their expense to maximize the armor and make jumps, or - as an option - insert additional rackets. Rodrivar Ticher Advanced reader Message: 1037 Registered: 28 January 2009, 19:42 Thanks (a): 113 times. Thanks: 61 times. Rewards: 1 Return to the beginning Reply with the quote Little Scorpion  08 March 2025, 19:57 Strange_novice , only six tons) Strange _novices wrote: No weapons on the spot of 2 Moons plus Asperger (324×26) New York City examples: 26:52 = 9 minutes, but there was no evidence of the existence of the first two-stroke-type of the S.S.S.: 2300 - S.L.S: The first two hundred and twenty-second-tonne of the original S.M.S.-S.L.: The first three-strokes were developed in 2007, but the first one was not published.
+
+Thank you: 2668 times. Thank you. 6184 times. Rewards: 3 Site Return to the beginning Reply with a quote Fulcrum  09 Mar 2025, 15:24 Well actually eight medals on the inside is very, very mean, even with a little warmth. There's something jaguarish about this - almost like honey dog, only a neighbor.
+
+Thanked (a): 2668 times Thanked: 6184 times. Awards: 3 Site Return to the beginning Show messages for: All posts 1 day 7 days 2 weeks 1 month 3 months 6 months 1 year Sorting field Author Time of posting Headlines for age by decline Reply messages: 6 • Page 1 of 1 Return to Angar Customs Go ahead: Select forum -------------------------- General forum News of the universe Battletechn General forum Battlecorps.ru Fanfiction.

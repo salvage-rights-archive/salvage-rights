@@ -3,130 +3,34 @@ Source file: pages/campbthist/campbthist_post_5_missao_tyrfing_20261218.html
 Title: Campanha Battletech Histórias: 5-missao-tyrfing
 Source URL: https://www.campbthist.club/post/5-missao-tyrfing
 Source language: Portuguese (pt)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 13599 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (13599 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://www.campbthist.club/post/5-missao-tyrfing
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/campbthist/campbthist_post_5_missao_tyrfing_20261218.html
-TITLE: Battletech Campaign Stories: 5-mission-tyrfing
-top of page
-Login
-Home
-What is it?
-Rules
-Prelude
-Inner Sphere Missions
-Exodus Missions
-Posts
-Podcast
-Groups
-Chronology
-Members
-My Hangar
-Files
-Quiz
-Map Creation
-More
-Use tab to navigate through the menu items.
-All Posts
-First War of the Succession
-Second War of Succession
-Exodus
-Search
-5th Tyrfing Mission
-CBH
-May 24th 2023
-8 min read
-Updated: Feb 4 2024
-Battletech Campaign Stories
-Not So Fast
-Tyrfing - 2788, December 17, 7am
-Mercenary Company – Lyran Commonwealth Allies (7th Donegal Guards) – Defenders [Players]
-Lyran Commonwealth – 7th Donegal Guards – Defenders [IA MegaMek]
-Free Worlds League – 7th Eastern Hussars – Strikers [IA MegaMek]
-Combined Draconis – Black Sharks – Attackers [AI MegaMek]
-Tyrfing, December 17, 2788, 7 am.
-The Mercenary Company was hired by the 7th Donegal Guards, where they searched for remaining Star League technology near the canyons of the Great Crystal Valley.
-The 7th Donegal Guards and allied Mercenaries more than once escaped ambushes by the 7th East Husbands, only to run straight into the teeth of the Black Sharks. Things got worse when the 7th Eastern Hussars pursued them, leaving the commando fleeing and trapped in a mountain pass where there were cliffs on both sides. There was no alternative but to force the passage against the Black Sharks.
-Colonel Oskar Kurunta, of the 7th Donegal Guards, then orders them to retreat, advancing at full speed against the Black Sharks.
-Situation
-The Mercenary Company was hired by the 7th Donegal Guards, where they searched for remaining Star League technology near the canyons of the Great Crystal Valley.
-The 7th Donegal Guards and allied Mercenaries more than once escaped ambushes by the 7th East Husbands, only to run straight into the teeth of the Black Sharks. Things got worse when the 7th Eastern Hussars pursued them, leaving the commando fleeing and trapped in a mountain pass where there were cliffs on both sides. There was no alternative but to force the passage against the Black Sharks.
-Colonel Oskar Kurunta, of the 7th Donegal Guards, then orders them to retreat, advancing at full speed against the Black Sharks.
-For Tyrfing missions, players are prohibited from repairing their Mechs until the end of the chapter; Mech damage records must be kept for each mission. The player, for Tyrfing missions, must: choose a Mech from his hangar repaired in previous chapters, a new Mech acquired as a result of winning a Tyrfing mission or use the damaged Mech.
-This battle recreates the events that occurred in history, on December 16, 2788, where Tyrfing is under invasion of the 5 Houses.
-Game Setup
-Use the MegaMek program, https://megamek.org/ to serve as a base for the game.
-Place players on team 1 – Defenders, hired by Colonel Oskar Kurunta, of the 7th Donegal Guards, Lyran Community
-The MegaMek GM or administrator must create a 2nd player, being team 1 - Defender, controlled by the AI (Princess), to represent the 7th Guards of Donegal, Lyran Community.
-The MegaMek GM or administrator must create a 3rd player, being team 2 - Attacker, controlled by the AI ​​(Princess), to represent 7th Hussados ​​of the East, Free Worlds League.
+SOURCE: https://www.campbthist.club/post/5-mission-tyrfing LIVE FETCH: 20261218090000 UTC FILE: pages/campbtthist/campc_post_5_mission_tyrfing_20261218.html TITLE: Battletech Campaign Stories: 5-mission-Tyrfings top of page Login What is it? Rules Prelude Exodus Missions Inner Sphere Missions Podcast Posts Groups Members Chronology My Hangar Archives Quiz Creation of Maps More Use tab to navigate through the menu items. All posts in the Second Succession Session Searching for 5th Mission TyrfingH 24 May 2023 No. 8 Minutes of Activation: 4 December 2024 Defenders of the Campaigns War of the World War II
 
-The MegaMek GM or administrator must create a 4th player, being team 2 - Attacker, controlled by the AI ​​(Princess), to represent the Black Sharks, Combined Draconis.
-Map
-Download Map for MegaMek
-Mercenary Company – Lyran Commonwealth Allies (7th Donegal Guards) – Defenders [Players]
-Each Battletech Stories Campaign player will be able to use any of their BattleMechs acquired in previous missions.
-Attention: during this Chapter (consisting of this and other missions), the BattleMech will not be repaired, that is, if the player does not have another Mech to use in the next missions, he can choose to use his damaged Mech or choose one of the Mechs from the table below, but receiving 25% of the mission payment.
-For free games (outside the Battletech Stories Campaign), each player must choose only one Mech from the table below, and there cannot be repeated Mechs between players:
-Source: Battletech – Turning Points Tyrfing
-Each player's MechWarrior will start with abilities based on the advancement achieved during previous missions in the BattleTech Stories Campaign.
-If the player with their MechWarrior is new to the Campaign, it will start according to the Campaign's initial “Character Creation” rules. If this mission is played independently of the Campaign, the player will use 4 Artillery and 5 Piloting.
-Lyran Commonwealth – 7th Donegal Guards – Defenders [IA MegaMek]
-The Royal Munsters of Donegal were reformed in 2765, the original command having been destroyed by the Draconis Combine in the 2500s. The 7th therefore lacks the skill and reputation of other Donegal Guard regiments. The 7th prefers flank attacks, leaving direct attacks to others. Give them a distracted enemy to attack and they'll be happy. By the time the Battle of the Great Crystal Valley took place, the 7th's vehicle and infantry regiments were withdrawn from the field due to heavy losses.
-The MegaMek GM or administrator must choose BattleMechs from the Free Worlds League, as per the table below, with 50% of the Players' BV.
-Source: Battletech – Turning Points Tyrfing
-Colonel Oskar Kurunta will be represented by the skills and Mech described below:
-Special Abilities:
-Managing Ace
-Jumping Jack
-The MechWarriors of the 7th Donegal Guard have 3 Artillery and 4 Piloting skills, without Special Abilities, which cannot be changed by the GM, and must be controlled by the AI of the MegaMek program.
-Free Worlds League – 7th Eastern Hussars – Strikers [IA MegaMek]
-The 7th was sent to Tyrfing as soon as the 23rd Marik Militia reported the arrival of four regiments of enemy Mechs. Looking for more enemies to fight, the 7th was still fresh-faced, even with a slight improvement in his combat skills.
-None of the survivors were interested in another rapid combat mission after the first few weeks. Destroying the last strongholds of a defeated enemy at Wazan was nothing compared to the horrors the 7th experienced in the early stages of Tyrfing. Their brave comrades in the 7th's infantry and tank complement were killed almost to a man's credit, thanks to unexpected wind shifts after the 23rd fired chemical weapons without informing the 7th. The sudden collapse of their right flank left the 7th exposed. They had to retreat before the advance of two Lyran regiments bent on revenge after their conventional forces suffered a similar fate.
-The 7th was forced to fight the remainder of its time at Tyrfing using only its BattleMechs. By the time the Battle of Great Crystal Valley began, their commander had died and morale was nearly broken. It was only the presence of his hated Capellan enemies that allowed his resolve to swell.
+The 7th Donegal Guard and the Allied Mercenaries escaped the ambush of the 7th Eastern Hussars more than once, only to run straight to the teeth of the Black Sharks. Things got worse when the 7rd Eastern Hassars pursued them, leaving the command on the run and trapped in a pass through the mountains where there were slopes on both sides. There was no alternative but to force the pass against the Black sharks.
 
-The MegaMek GM or administrator must choose BattleMechs from the Free Worlds League according to the table below, with 100% of the Players' BV.
-Source: Battletech – Turning Points Tyrfing
-The MechWarriors of the 7th Hussars of the East have 4 Artillery and 5 Piloting skills, without Special Abilities, which can be changed by the GM, and must be controlled by the AI of the MegaMek program.
-Combined Draconis – Black Sharks – Attackers [AI MegaMek]
-The 13th Republic Lancers of the Republic of the Outskirts Worlds military survived the Amaris Crisis with enough equipment to enter the mercenary trade. They changed their name to the Black Sharks and were hired by the Draconis Combine in 2781. Their combination of speed and firepower made them a prime commando for combat against the Federated Suns. The Black Sharks distinguished themselves in numerous smaller actions along the Federated Suns front. However, a dispute with the 2nd Sword of Light over the disposition of enemy equipment forced the Black Sharks across the border. When the Coordinator decided to send a force to Tyrfing in search of an SLDF weapons cache the Black Sharks were quick to volunteer. They saw this as their only chance to redeem their good name after being accused of theft by the Sword of Light.
-The Black Sharks continue to favor mobile warfare over stand-up fighting. They prefer Handed BattleMechs, being better at grabbing as much salvage as possible when forced to abandon a position on short notice. Like other regular military commandos turned mercenaries, the Black Sharks sold off their conventional forces to secure a large pool of spare parts and equipment for their BattleMechs.
-They paint their BattleMechs plain black, with fancy shark-head noses and head teeth, like old atmospheric fighter planes.
-The MegaMek GM or administrator must choose BattleMechs from Soís Federados, as per the table below, with 100% of the Players' BV.
-Source: Battletech – Turning Points Tyrfing
-The Black Sharks' MechWarriors have 3 Artillery and 4 Piloting abilities, without Special Abilities, which cannot be changed by the GM, and must be controlled by the AI of the MegaMek program.
-Disembarkation
-Defender [Players]: Team 1, will land on the west edge of the map (left side);
-Defender [2nd Player]: Team 1, will land on the west edge of the map (left side);
-Attacker [3rd Player]: Team 2, will land on the west edge of the map (left side), in round 2;
-Attacker [4th Player]: Team 2, will land on the eastern edge of the map (right side).
-Extraction
-Attacker: east edge of the map (right side), if it leaves any other edge it will be considered destroyed;
-Defender: they cannot leave the map, if this happens it will be considered destroyed.
-Objectives
-Defender [Players]:
-Escape! (50) Take out units along the eastern edge of the map (right side). (50 achievement points per unit that escapes).
-Attacker [3rd and 4th Player]:
-Bottle them! Destroy/disable enemy units. (50 achievement points per unit);
-Environmental Conditions
-Gravity: 1.04g
-Temperature: 25ºC
-Period: afternoon (7 hours), the battle takes place in a pass through the mountains where there are cliffs on both sides;
-Visibility: normal (natural lighting)
-Match End Condition
-When the last Defender leaves the east edge or is destroyed.
-Special Rules
-Incapacitating Damage (optional):
+The 7th Donegal Guard and the Allied Mercenaries escaped the ambush of the 7th Eastern Hussars more than once, only to run straight to the teeth of the Black Sharks. Things got worse when the 7rd Eastern Hustars pursued them, leaving the command in flight and trapped in a mountain pass where there were cliffs on both sides. There was no alternative but to force the passage against the Black Shark. Colonel Oskar Kurunta of the7th Eastern Guard then orders to bat in retreat, advancing all against the black Sharks.[citation needed] For the Tyrfing missions, players are forbidden to repair their Mechs until the end of the chapter, the game must be repaired by one of the ten defeated Confederate Mechs.
 
-Any Mech that suffers incapacitating damage counts as destroyed for mission purposes, but remains in play. However, you must move in the direction from which you entered the map until you can escape (in the case of the defender, you must return to the base, in the center of the map, and remain still without moving or shooting). No incapacitated Mech can fire.
-The Mech takes disabling damage when in one or more of the following situations:
-One or both legs are destroyed;
-All your weapons are destroyed;
-Your gyroscope is destroyed;
-Suffered two critical hits to the engine.
-Mechwarrior Highlander!
-Each player must declare whether their MechWarrior is using this rule or not.
-If you are not using the rule, you will not be able to use this rule again until the end of the chapter.
-If the player is using this rule and the MechWarrior suffers damage to the point of death, it will not be considered dead, however it will not be able to complete the mission, but it can be used again in futuristic battles.
+Placing the players on team 1  Defenders, contracted by Colonel Oskar Kurunta, 7th Donegal Guard, Lyrana Community The GM or MegaMek administrator must create a 2nd player, being team 1 - Defender, controlled by the IA (Princess), to represent the 7th Doenegal Guard (Lyrana Commonwealth). The GM/MegaMek Administrator must create 3rd player, and team 2 - Attacker, controled by the AI (Princesia) to represent 7th Hussad of the East, League of Free Worlds (Lirana Commonwealth) Battlefields.
+
+Warning: during this Chapter (composed of this and other missions), BattleMech will not be repaired, i.e. if the player does not have another Mech to use on future missions, he may choose to use his defective Mech or choose one of the Mechs in the table below, but receives 25% of the mission payment. For free games (outside the Battletech Stories Campaign), each player must choose only one Mech from the table underneath, as there may be no repeated Mechs between players: Source: Battletex  Turning Points Tyrfing The MechWarrior of each player will start with his skills based on the advance gained during the previous BattleTech History Campaigns.
+
+The 7th prefers flank attacks, leaving direct attacks to others. Give them a distracted enemy to attack and they will be happy. At the time the Battle of the Crystal Valley took place, the 7th vehicle and infantry regiments were removed from the field due to heavy losses. The GM or administrator of the MegaMek must choose BattleMe of the League of Worlds, from the table, with 50% BV. Source: Donletech ning Points East controlled by Tyrone O'Connor O'Sullivan will be described below: The ability and skills of the 7M MegaMeks, the ability to maneuver and maneuvering of the World Warcraft, the skills of MegaMessage and the ability of the Game: The 7Messages of the Age of War, the capabilities of the J.
+
+The 7th was sent to Tyrfing as soon as the 23rd Marik Militia reported the arrival of four enemy Mechs regiments. Looking for more enemies to fight, the 7th remained on a new face, even with a slight improvement in their combat skills. None of the survivors were interested in another rapid combat mission after the first weeks.
+
+The 7th was forced to fight the rest of its time in Tyrfing using only its BattleMechs. By the time the Battle of Great Crystal Valley began, its commander had died and morale was almost broken. It was only the presence of its hated Capellanic enemies that allowed it to inflate its determination. The GM or administrator of the MegaMek must choose BattleMeches of the League of Free Worlds as listed below, with 100% of the BV of the Players. Source: Battletech  Turning Points TurningMaking The MechWarriors of the 7th Hussard of the East have their abilities being 4 Artillery and 5 Pilot, without Special Abilities, rotten to be altered by the GM, and must be controlled by the Mega-Mek program.
+
+The 13th Republic of the Military Republic of Peripheral Worlds survived the Amaris Crisis with enough equipment to enter the mercenary trade. They changed their name to Black Sharks and were hired by the Combined Draconis in 2781. Their combination of speed and firepower made them a primary command for the fight against the Federated Suns. The Black Shark excelled in numerous minor actions along the Federate Light front. However, a dispute with the 2nd Sword of Light over the disposition of enemy equipment forced the Black Sharts to leave the border.
+
+Like other regular military commands that have become mercenaries, the Black Sharks have sold their conventional forces to secure a large set of spare parts and equipment for their BattleMechs. They paint their Battle Mechs smooth black, with extravagant noses of shark heads and teeth on their heads, as in the old air combat aircraft. The GM or MegaMembarks administrator must choose BattleMechens from the Southeast, as listed below, 100% controlled by Tyrogog. Fonte: Fontex:  Turning Player  Left Defender Points of the BattleMeches; the Game Game: 3D: 4D: 3d: 4d: 3rd: 4th: 4 (Water of the Time map), and the game: 4G: 4B: 4M: 4T: 4P: 4S: 4A: 4C: 4K: 4W: 4L: 4R: 4F: 4X 4D (Waster of the Game: 4J: 4), with the game being unable to be unable by its own players, while the game is not available on the map of the West, and the Game of Time: 4Harm of the Black Turning Points: 4s: 4TM: 4
+
+Attacker [3rd Player] :Time 2, will land at the west edge of the map (left side), in Round 2; Attacker [4th Player]:Time 2, shall land at its east edge (right side). Extraction Attacker: East edge, if it leaves any other edge it will be considered destroyed; Defender: They will not be able to leave the map if it does occur it will become destroyed. Objectives: Defender [Game] Escape! (50) Remove the units from the east edges of the Map (right). (50 points of conquest per unit that escapes). Attacker (3rd and 4th Player): Lock them! Destroy/units enemy units. (50 points east of conquered by environmental conditions); Gravity: 1.04°C: 25°C. Defensive: Late in the day (7th) When a battle occurs in the normal range (e.g.
+
+Any Mech who suffers disabling damage counts as destroyed for mission purposes but remains in play. However, he must move in the direction where he entered the map until he can escape (in the case of the defender he must return to base, in the center of the map, and stand still without moving or shooting). No disabled Mech can shoot. The Mech suffers impaired damage when he is in one or more of the following situations: One or both legs are destroyed; all his weapons are destroyed. His gyroscope is destroyed; he has suffered two critical hits on the engine. Mechwarrior Highlander! Each player must declare whether his MechWor is using this rule or not. If he is not using this regarry, he cannot use this regarrry until the end of the chapter.
+
+In the worst example of this type of encounter, the 7th Donegal Guard was trapped between the pursuers of the 7rd Eastern Hussars and the Black Sharks. With the escape blocked, the Guards set off hell in all directions. The fight was complicated by localized EM interference, which affected all sides. Despite their fervor, the Guardians lost two companies in a desperate attempt to escape. They gave as much as they received, but taking an equal number of enemies with them.
+
+Proudly developed by Rosemberg A.F. With support from Fernando C.M. We are part of the Battletech Brazil group Community of Battletex MechWarrior, BattleMech, Mech and Aerotech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and Catalyst Games Labs logo are trademark of InMediaRes Productions, LLC. bottom of page

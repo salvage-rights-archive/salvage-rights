@@ -3,197 +3,160 @@ Source file: pages/clanwolf_net/clanwolf_net_pcon2025_cwg_cob_20261218.pdf
 Title: CWG_CoB.pdf
 Source URL: https://www.clanwolf.net/PCon2025/CWG_CoB.pdf
 Source language: German (de)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 88644 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (88644 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://www.clanwolf.net/PCon2025/CWG_CoB.pdf
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/clanwolf_net/clanwolf_net_pcon2025_cwg_cob_20261218.pdf
-TITLE: CWG_CoB.pdf
-Circle of Beasts
-                        Clan Wolf
-                                         vs.
-                  Draconis Combine
-                                         vs.
-                   Clan Ghost Bear
-An Alpha Strike Campaign by CWG
-    Celebrating 25 years of
-    CWG & Phoenix Con
-    October 2025
-                                              1
-Big thanks to our partners for putting up
-                          with us
-                             and
-                        our hobby.
-GID_00001__#874532984657832-AP43 GID_00004__#567335675421132-AP43
-          Meldric Nimrod
-MechWarrior, BattleMech, `Mech and AeroTech are registered
-                 trademarks of The Topps Company, Inc.
-                                All Rights Reserved.
-                                                                                                                                    2
-                    www.clanwolf.net
-Circle of Beasts
-                An Alpha Strike Campaign by CWG
-         Celebrating 25 years of CWG & Phoenix Con in October 2025
-                                                                                                                                                        3
-Content
-   I. Clan Wolf Germany p.05
-  II. "The power of the pack" p.06
-  III. "Breath of the Dragon" p.08
- IV. "There is always time to hunt" p.10
-  V. The year 3060 p.012
- VI. The Players at a Glance p.014
-                                                 p.017
-          1. Clan Wolf p.022
-          2. Clan Ghost Bear p.029
-          3. Draconis Combine p.033
-VII. The Campaign - Circle of Beats p.034
-          A. War Chest Campaign Rules p.036
-          B. Generic Missions p.037
-          C. Hammerhead Campaign tree p.038
-          D. Touchpoints p.038
-                                                 p.040
-                  1. Trial of Possession p.043
-                  2. Isorla p.046
-                  3. Tail between the legs p.049
-                  4. The cannon of Norse's Rift p.053
-                  5. Kill them all p.054
-VIII. Victory Points p.055
- IX. Notes
-  X. Sequence of Play
-Invasion Corridor 3060
-Rubigen
-                                                                                    4
-               Clan Wolf Germany [CWG]
-Our community has been part of the online gaming world since the late 1990s, with
- our roots going back to around 1998-1999. Since the year 2000, our website has
-          been running without interruption, serving as the central hub for us
-                community--and you can still find us at www.clanwolf.net.
-As an online-based group, we started playing together with MechWarrior 3 (MW3)
- and, in part, even MW2 NetMech. The release of MW4: Vengeance in 2001--and
-  later the beta of MechWarrior Online--each brought a big surge in membership,
-                              with growth well into the double digits.
-     Over the years, we've also fought our battles in Living Legends, MegaMek,
- HBS-BATTLETECH, and other titles. From the very start, we spent a full decade
-  representing Clan Wolf in the MBO Online Planetary League, where the various
-             BattleTech factions fought for control of the Inner Sphere map.
+Source: https://www.clanwolf.net/PCon2025/CWG_CoB.pdf LIVE FETCH: 20261218090000 UTC FILE: pages/clan wolf_net/cranwolf_pcon2025_cwg_cob_20261218.pdf TITLE: CWG _CoB .pdf Circle of Beasts Clan Wolf vs. Dragon's Combine vs. Clan Ghost Bear An Alpha Strike Campaign by CWg Celebrating 25 years of CW G & Phoenix October 2025 1 Big thanks to our partners for putting up with us and our hobby.
 
-We have decades of experience running a hierarchically structured role-play
-   community, combined with navigating the highly volatile online gaming scene.
-But we are not only engaged in online gaming, but also in playing Battletech on the
- table. For many years now we have developed campaigns and played big Alpha
-                                            Strike scenarios.
-     For that, we developed an Application for Smartphones and Tablets, called
-                                                 ASCard
-           We are Clan Wolf!
-                                                                                                                                                                  5
-                                          www.clanwolf.net
-                                              It's ilClan Wolf now.
-                     "The power of the pack"
-Strana Mechty, "My Khan, the new warriors from the
-30th September 3060 harvest are ready. Most of them have
-Katyusha City passed their Trials. Losses have occurred
-Hall of the Khans acceptable. They're ready."
-The corridor to the office of the Khan of "They had better be," the Khan replied.
-the Wolves were as silent as a tomb.          He zoomed the star map outward until
-The newly elected Clan Wolf the entire Periphery of the Inner Sphere
-Loremaster smoothed his perfectly was visible. "Since the Great Refusal
-tailored uniform jacket for the third time.  we are surrounded by more enemies
-The fabric was flawless, yet he still felt and cowards like the Nova Cats alike.
-an imaginary crease. Two deep breaths.       My Wolves have gained honor, yet it
-Then he stepped before the massive was no total victory--and our foes have
-door of his Khan's office and knocked. It has not been forgotten that we are bound to the
-slide open with a soft hiss.                  Truth of Tukayyid."
-Pale, blue light struck him. It came from The Loremaster tilted his head
-the holoprojector in the center of the cautiously. He knew his Khan still
-room, its projection layering star charts wrestled with outcome of the Great
-over unit markers. Even from this Refusal--and with its political consequence-
-distance he could identify the dagger quences.
-like Invasion corridor, pointing towards
-the cradle of mankind. Terra!                "And now," the Khan continued, "the
-                                             Ghost Bears have moved their entire
-In the half-darkness stood the Khan of Touman into the Inner Sphere. A bold
-the Wolves, motionless, the reflected move, our Watch did know nothing
-glow marking his eyes as two cold about! They have abandoned the
-points in the shadows.                       Kerensky Cluster, except from Enclaves
-                                             here on Strana Mechty and on Arcadia.
-"Loremaster," the Khan said curtly.          They are powerful now, their former
-“Glory to Clan Wolf! Speak!" slow progress not an obstacle
-                                             anymore," he exhaled.
-The Loremaster stepped closer, feeling
-a hint of frost in the Khan's voice.
-                                                                                       6
-"And they are carving themselves I trust their commander. At least in this
-powerbase right next to our invasion matter." He paused briefly.
-corridor."
-                                          "Hear me well and make it clear to SCol
-"Therefore, we need to build up our Winson, he is not to split up the unit. No
-strength even more" the Loremaster Trinary will jump alone. The 7th fights
+Celebrating 25 years of CWG & Phoenix Con in October 2025 3 Content I. Clan Wolf Germany p.05 II. "The power of the pack" p.06 III. "Breath of the Dragon" p..08 IV. "There is always time to hunt" p.10 V. The year 3060 p.012 VI. The Players at a Glance p.014. p.071. Clan Wolfe p.022. Clan Ghost Bear p.039. 3. Draconis Combine p.043. VII. The Campaign - Circle of Beats p.084. A. Warchest Campaigns Rules p.093. B. Generic Missions p.1037. C. Mermerhead Campaigner tree p.003. D. Touchpoints Hamsion p.03.040 1. Trial of Possession p0433.
 
-began, "we must continue the Harvest as one. We need to show the strength
-Trials. We cannot hunt only in Clan of our touman. That we can afford a
-space. The Inner Sphere and our whole cluster for a common trial of
-Brethren must fear our name again!"       Possession. We are not toothless dogs.
-                                          Understood, quiaff?"
-The Khan showed a wolfish smile.
-"Which unit?"                             The Loremaster bowed his head. "Aff,
-                                          my khan. The orders to sail will be
-"Gamma Galaxy... the Seventh Battle prepared."
-Cluster, my Khan. They have
-embedded the new warriors and are "Good." His eyes returned to the map.
-ready to strike. We only have to point "The Ghost Bears believe the Inner
-into a direction."                        Sphere is now her home. We will show
-                                          them that their new den is not safe from
-The Khan stepped aside, allowing the a hunting pack."
-Loremaster's gaze to fall upon the holo
-projection: the emblem of the 7th Battle After a crisp salute the Loremaster left
-Cluster, framed by tactical data and the the office, his heart beating hard.
-blue-marked borders of the Ghost Bear Behind him, the holoprojector hummed
-Dominion. As always the Khan of the softly--and the Khan's eyes kept
-Wolves was one step ahead of him.         burning in the dark.
-"Let them jump," the Khan commanded.
-"They will challenge the Ghost Bears in
-a Trial of Possession for one of them
-Sibkos! Everyone will see our strength!
-When the 7th is victorious, we continue
-the operation. They are made for
-independent operations.
-                                                                                      7
-"Breath of the Dragon in the Year of Fire"
-Draconis Combine, Renji was still a regimental commander
-Arkab, -- on paper. Once, the 6th Alshain
-Arkab City Regulars had carried the Dragon's
-1st October 3060 banner proudly under his leadership.
-                                            Now, after the invasion of the Clans,
-Rain fell on Arkab City like a thousand nearly ten years ago, his former
-blades of cold steel. Neon lights regiment had been taken from the
-shimmered in puddles, their glow enlistment rolls.
-fractured into spectral lanterns that
-swayed in the wind. Tai-sa Renji The Dragon DRG-5K that had once
-Hoshino staggered out from the sliding his pride was confined to
-paper door of the Shirokuma Sake-ya, inspection duty in the hangar, and
-the warm murmur of drunken voices Renji's orders consisted of ceremonial
-fading behind him like the tide retreating reports and garrison drills. He drifted
-from a shore.                               through his days as a soldier without a
-                                            was -- an unmoored blade.
-The scent of rice wine clung to his
-breath, sharp and sweet, mixing with When he slid open the shji door to his
-the ozone tang drifting from the power quarters, the familiar scent of tatami
-lines overhead. In the narrow street, the straw rose to meet him. But something
-thirty-first century's skyline and the was wrong. Before the tokonoma alcove,
-twenty-eighth's industry bowed to the where his ancestral blade and incense
-aesthetics of a long-dead shgunate on bowl rested, lay a single sheet of rice
-Terra.                                      paper. No seal. No courier's stamp. No
-                                            bureaucratic marker from the Combine's
+2. Isorla p.046 3. Tail between the legs p.049. 4. The cannon of Norse's Rift p.053 5. Kill them all p. 054 VIII. Victory Points p. 055 IX. Notes X. Sequence of Play Invasion Corridor 3060 Rubigen 4 Clan Wolf Germany [CWG] Our community has been part of the online gaming world since the late 1990s, with our roots going back to around 1998-1999. Since the year 2000, our website has been running without interruption, serving as the central hub for our community--and you can still find us at www.clanwolf.net.
 
-Ferroglass towers crowned with labyrinthine chain of command.
-holo-billboards stood next to cedar
-temples lacquered in black and Renji knelt, the tatami creaking under his
-crimson. Samurai statues, carved from weight. The characters on the paper
-stone a thousand years ago, gazed were drawn in thick, confident strokes of
-down at the wet streets with blank, old Kanji -- the sort rarely seen outside
-eternal eyes.                               temple calligraphy. The ink seemed
-                                            fresh, still glistening in places.
-                                                                                        8
-"Ninja de
+HBS-BATTLETECH, and other titles. From the very beginning, we spent a full decade representing Clan Wolf in the MBO Online Planetary League, where the various BattleTech factions fought for control of the Inner Sphere map. We have decades of experience running a hierarchically structured role-play community, combined with navigating the highly volatile online gaming scene. But we're not only engaged in online gaming, but also in playing Battletech on the table. For many years now we've developed campaigns and played big Alpha Strike scenarios. For that, we'd developed an application for smartphones and tablets, called ASCard We are Clan Wolf! 5 www.cwolf.net's ilClan It now.
+
+The corridor to the Khan's office of "They had better be", the Khan replied. the Wolves were as silent as a tomb. He zoomed the star map outward until The newly elected Clan Wolf the entire periphery of the Inner Sphere Loremaster smoothed his perfectly was visible. "Since the Great Refusal tailored his uniform jacket for the third time. We are surrounded by more enemies The Khan was flawless, he still felt and cowards like the cats alike. an imaginary crease. Two deep. My Wolves have gained honor, yet it was then he was not before the victory of the Khans s sternly smooth his uniformed jacket the third day.
+
+Even from this refusal--and with its political consequence he could identify the dagger quences. like invasion corridor, pointing towards the cradle of mankind. terra! "And now", the Khan continued, "the ghost bears have moved their whole In the half-darkness stood the Khan of Touman into the inner sphere. a bold the wolves, motionless, the reflected move, our watch knew nothing glowing marking his eyes as two cold about! they have abandoned the points in the shadows. keroryensky cluster, except from Enclaves here on Strayacht Meiachty and Arlan. "Loremas", the Wolf Khan said, "The former are now exhausted, the latter are not feeling their progress, the former is now slowly exhausting, the Loremaster said, the "Glory Clanter" has said, they are now moving closer to their former progress, "Glorious Clanters, the curtain, the shortest moment they have ever stepped, the last moment they are exhaust.
+
+"And they're carving themselves their I trust their commander. At least in this powerbase right next to our invasion matter". He paused briefly. corridor. "Hear me well and make it clear to SCol "Therefore, we need to build up our Winson, he's not to split up the unit. No strength even more" the Loremaster Trinary will jump alone. The 7th fights began, "we must continue the harvest as one. We need to show the strength trials. We can't hunt only in the clan of our touman. That we can afford a space.
+
+"The Ghost Bears believe the Inner into a direction". Sphere is now their home. We will show them that their new den is not safe from The Khan stepped aside, allowing the a hunting pack". Loremaster's gaze to fall on the holo projection: the emblem of the 7th Battle After a crisp salute the Loremasters left cluster, framed by tactical data and the office, his heart beating hard.
+
+Once, the 6th Alshain Arkab City Regulars had carried the Dragon's 1st October 3060 banner proudly under his leadership. Now, after the invasion of the Clans, rain fell on Arkab city like a thousand almost ten years ago, his former blades of cold steel. Neon lights regiment had been taken from the shimmered in puddles, their glow enlistment rolls. fractured into spectral lanterns that waved in the wind. Tai-sa Renji The Dragon DRG-5K that had once Hoshino staggered out from the sliding paper his pride was confined to the door of the Shirokuma-ya, hanging in the warm, and the murmur of drunken voices of Renji Sake's ceremonial duty consisted of retreating from a shore of his orders without a shoreside and retreading from a drainage from behind him as a soldier retreated through the shore.
+
+The smell of rice wine clung to his breath, sharp and sweet, mixing with when he slid open the shji door to his the ozone tang drifting from the power quarters, the familiar smell of tatami lines overhead. In the narrow street, the straw rose to meet him. But something thirty-first century's skyline and the was wrong. Before the tokonoma alcove, twenty-eighth's industry bowed to the where his ancestral blade and incense aesthetics of a long-dead shgunate on bowl rested, lay a single sheet of seal rice terra. paper. No. No courier's stamp. No bureaucratic marker from the tempine's Ferrog towers combined with lacquered labyrinth of commands.
+
+The ghost hand brushed the lacquered case by Bear marches unpunished. On the third door, where his wakizashi rested on the day of the Red Moon, rise, and lead our black sheath. new Avenging Sons against them. Let the ancestors in the stars see that their outside, the rain fell. But blood was not still spilled in vain". Renji's heart, a decade of blood, began to stir up one of the words that had been sketched in the rough veins of the oldest rock within the area of the planet -- a storm now marked for the Rubicon.
+
+Maybe this was folly. Maybe it was a The warmth of sake drained from his summons from the abyss. body as if ice water had been poured through his veins. ninj -- human yet, on the third day of the Red Moon, compassion -- and giri -- the duty the dragon would roar again. owed to one's lie and ancestors -- pulled against each other like dueling blades. he knew the author. at least he knew what power he was wielding in the shadows. it might be madness. it could be a trap. and yet... the words burned. he remembered the lights licking the battlefield horizon, the screams of his flames, the final image of his dragon warriors' status display as the red bear battleship turned in.
+
+Six months aboard the Silver Claw. Aletha never got used to it. She could "Rubigen", Aletha murmured. "Time to not stand anything aboard her dropship choose the prey". So far, the preys was no longer. Of course, everything was indeed waiting for her. A Sibko, close to built to Clan standards, flawless and their first trial of position. They were efficient. The bulkheads of composite eager and of course fears to meet plating were spotless, the deep, steady theirKhan on its inspection journey.
+
+For Aletha dampeners kept the descent smooth - Kabrinski, each jump was a countdown, no shaking, only the knowledge that each new stop for recharging or they were slicing through air at several changing the jumpship another step kilometers per minute. toward what she had longed for, since she left Strana Mechty in a hurry. The voice of the ship's captain came thrill of finally reaching their new home.
+
+In the bay, her fire moth strides and a clean wind washed over waited like a restrained predator. ferro-steel armor. The steppe stretched before her - wide, open, full of She climbed the access ladder into the possibilities. cockpit, feeling the familiar embrace of the neurohelm harness lock around "Silver Root Keshik, form on me!" her voice shoulder.
+
+The Silver Claw landing thrusters roared, a bass note that vibrated through every plate. Then - the solid, muted thump of touchdown. The bay doors yawned open, the ramp unfolded, and sunlight poured in. "Unleash me!" It was the only command needed to release her mech from its harness. 11 The Year 3060 The Year 360 January 3rd: Morgan Hasek-Davion, Commander of Task Force Serpent is assassinated. January 11th: Task Force Snake hears the Voice of Kerensky. February 4th: Clan Ghost Bear Khan Bjorn Jorgensson confirms that the movement of most of the Clans assets to the Inner Sphere is ending. February 19th: Battle of Huntress begins with the covert insertion of Dlan in the Inverter System. March 13th: The Battle of the Inverted Fortress ends with the Battle of Clancy on April 23rd: Battle for the Invasion of the Great Cave of Hunters, Battle of Inverters on April 9th: Invents on the Invictory of the Iron Clanc War: Invertrance of the Battlefield: Invertory of Invention of the Clancer.
+
+The Ghost Bear Khans claimed that the trial was exclusively against the Crusader philosophy and their invasion. Naming the Bears a Warden Clan, they refused to take part in the trial. The other Warden Clans followed suit, and the Cruader Clans, including the last of the Smoke Jaguars, were left to fight the trial on their own. The Clan Nova Cat took the side of the Inner Sphere on behalf of the newly recreated SLDF. While the Jade Falcons and Star Adders won, the other Crusading Clans failed to achieve victory, and ilKhan Osis himself was killed by Prince Victor.
+
+April 27th: Khan Bjorn Jorgensson announces the founding of the Ghost Bear Dominion to the Inner Sphere and Clans with its new capital on Alshain. Clan Nova Cat is abjured by the Grand Council. May 3rd: Fighting begins over the former possessions of the ghost bears, Smoke jaguars and Nova Cats in Clan Space. June 14th: Clan Ghost Bear engages in Trials of Possession for three worlds in the Wolf Ghost Occupation Zone. September: The Bear Fifty-fourth Provisional Garrison Cluster defeats an attack on Thule from a regiment-ed pirate force. October: Cran Wolf challenges Clan Bear in a Trial of Pissing on a potential land of the Wolf and Clancy Bear Battle for the entire planet - Battle of the Battle of Avon - Battle for Clanciberries - Battle against the Clancia - Battle during the Battle for Three Kingdoms - Battle For the Planet of the Sea.
+
+November 12th: St. Ives Compact's Blackwind Lancers assault the Confederation world Hustaing. December 22nd: Yvonne Steiner-Davion vacates regency of the FedCom. Katherine Steiner -Davions assumes the regency for the Federated Commonwealth. Source: "Sarna" https://www.sarna.net/wiki/3060 & PGI MW5 Clans 13 The Players at a Glance Clan Wolf While being victorious in the Battle of Tukayyid in 3052, the ilKhan in their midst and being the closest Clan to Terra.
+
+After the terrible losses suffered during the Refusal War in 3057, the severely weakened Clans Wolf and Jade Falcon sought to quickly regain their strength in their own way. Upon returning to the Clan Homeworlds the Wolves and Falcons now both faced calls in the Grand Council from the Crusader Khans to replace the weakening invading Clans with untested but assumed to be stronger Home Clans. The invading clans made it clear that the possibility of any Homeworld Clan taking part in a renewed invasion were remote, and that the only chance of any of their warriors to participate was to be taken as isorla by the Clans already chosen. Many Warriors of the Homeworld Clans flooded the C clan with anemptive batch for Trials of Posses which they then allowed to lose. These were called the Great Trials after being defeated by the Redemptory forces of the Invasion of the SLDF on April 30th, and this proved to be a highly successful battle against the Redenth War of the War of Independence.
+
+The Wolves had fought the SLDF forces to a draw; thus they were not bound by the result, although they did agree to honor the Truce of Tukayyid until it expired in 3067. It was now time for Clan Wolf to regain more of its former strength and prepare for the battles to come. 14 The Players at a Glance Clan Ghost Bear - The Ghost Bear Dominion In the wake of the defeat on Tukayyide and honor-bound to heed the fifteen-year truce imposed on them, the Ghost Bear Khans decided to put their efforts into strengthening their vast holdings in the Inner Sphere.
+
+The move passed and beginning in early 3055 the relocation effort was underway. The impressive scale of the undertaking was overshadowed only by the fact that the Ghost Bears maintained absolute secrecy; although the relocated was not against any laws or traditions, it would certainly result in the other clans launching predatory attacks to take advantage of the situation. It was not until the move was nearly complete - the last Bear ark-ship leaving Clan space in early 360 - that a formal announcement of their relocation had been made, and by then the reborn Second Star League's Task Force Serpent had landed on Huntress. In the subsequent refusal, Khan Jorgensson famously and controversially renowned the Cader cause, allowing the Ghost Bear and other Warden Clans to extricate themselves from the traditional enclave on the Great Bear Invader Zone, which was granted to their own Resident in the Great Scenic Zone, and their own residence in the Grand Bear Incalad, which they resettled in the Crusade, which allowed the Ghostbears and other Crusaders to extrivate themselves from their traditional enclaves on the Triangle of the Arcadia, which in turn was renamed to their residence on the Grand Scenary Zone of the Great Bears.
+
+The Combine employs a large, skilled military, the Draconis Combine Mustered Soldiery, that has often been used to expand the realm. Kokuryu-kai - Black Dragon Society The Kokuryi-kai, also known as the Black Dragon Company, was a hardline group opposed to the traditional military of the Draco-consistence of Theodore Kurita and an attempt to overthrow the government of Theodore Kourita and the traditional ways that the combined forces used to rise to power during the 30th century and the 305th century, even before Theodore's assassination in 305 BC.
+
+In 3058, they sponsored an operation to invade Towne. In January of 3057, the Fifteenth Dieron Regulars led a six-regiment invasion force to take possession of the planet. The Black Dragons continued to gain influence and support throughout the Combine as conservative citizens reacting with hostility to Theodore Kurita's policies, particularly his alliance with the Federated Commonwealth and the creation of the Irece Prefecture for Clan Nova Cat. In 3058 they sponsors an operation in order to invide Towne.[citation needed] In January 3059, the Fifth Dieron regulars led an invasion forces of six regiments to take ownership of the Planet.
+
+For our lives should be full of glory, but short. On the battlefield, we are alone". -- The Remembrance, passage 74, verse 26, lines 1-4 17 Clan Wolf Special Abilities SPECIAL COMMAND ABILITIES Unit Skill Rating Special Ability 7th Battle Veteran/B H/BM/C(c) Off-Map Movement Cluster Improved Mobility (Woods), Improve Initiative (Urban), Improved Combat (Clear), Tactical Adjustments The Hungry Wolves are specially trained for extended independent actions in enemy territory.
+
+Colonel from the Free Rasalhague Republic. After several frustrating days chasing an elusive star, he remarked, "If they weren't so damn devastating, I'd be cheering the bastards on myself". Remembrance Unit Each warrior of the Gamma Galaxy shall choose a remembrance unit, drawn from the chronicles of war. This choice may be taken from the annals of the Clan and Star League or from the storied history of Terra, that the warrior may honor the legacy of those who fought before.
+
+Clan Wolf Touman Cluster Trinary Star/Nova Status Honor Class 7th Command SCol Carmin Winson Elite Mech Battle Elite 1 Mech Cluster trinary Alpha Command Star Elite 1 mech Command Bravo Fire Star Elite 2 Mech Hungry The Veteran 2 Mec Wolves Ravenous Veteran 2, Elite 2 E Trinary Alpha Battle Star 2 Nova Battle Bravo Heavy Battle Star Veteran The Bronze Charlie Elemental Star 3 Nova Lopers Supernova Alpha Striker Nova Binary Striker nova The Thunder Wolves Trinary Rogue Veteran two mixed
+
+The Starving Bounders Trinary Support Veteran 3 mixed The Pouncing Hunters 19 Clan Wolf Special Abilities Special Ability Pilot Status Cost Ability Star Colonel Elite(1) 3+3+1 Combat Intuition, Tactical Genius, Iron Will Carmin Winson Elite( 1) 4+3 Sharpshooter, Sniper Star Captain Edwina Carns Star Colonel CarminWinson - Commander of the 7th Battle Cluster is a stout man of average height with deep blue eyes and prematurely gray hair. He has few peers as a tactical commander, which was one of the reasons he was given command of the elite and unique Seventh Battle Clusters. However, he is unorganized and a poor administrator, and so is unlikely to reach his present rank.
+
+Star Captain Edwina Carns is the cluster's "gunslinger", the warrior who has fought and won the most individual duels. This reputation still has the same effect on young up-and-comers as it did in the days of the old west; younger warriors wishing to make an an aname for themselves feel that challenging her is the fastest way to win a reputation of their own. Her dueling experience and reluctance to kill every foolish warrior that comes along has honed her gunnery skills to the point that she can place her shots at will, range and conditions having little effect. *Special abilities rolled per page 44 AS Companion Special Abilities - Alpha Strike Companions p.50 20 Wolf Clan (expt) Fire Command Command - Colonel / V V V Mechnery Star V V. V.
+
+001 Dire Wolf C 100 Carmin Winson 1 103 06 Timber Wolf B 75 Treh Carns 2 68 total: 103 07 Gargoyle B 80 Bainbridge 2 57 Trinary Command - Alpha Command Star (H) Elite 08 Ice Ferret C 45 K'orl Wolf 2 51 09 Viper Secriz Wolf 3 41 10 Adder B 40 Red 3 36 total: 253 # Mech V Ton. Pilot / Skill PV Prime 35 01 Timber Wolf A 75 Robert Vickers 1 95 02 Summoner D 70 Cynth 2 61 03 Hellbringer Prime 65 Galatea 2 63 Trinary command - Charlie Battle Star (M) Elite 04 Mad Dog B 60 Moston Wolf 3 49 # Meh V Ton . Pilot / Skil PV
+
+3 54 2 79 05 Stormcrow A 55 Rammee total: 322 11 Executioner A 95 Jiyll Vickers 2 61 12 Hellbringer A 65 Tabafunda 13 Mad Dog Prime 60 Cassiton 2 58 14 Nova Prime 50 Dwanick 3 49 15 Adder Prime 35 Satalla Wolf 3 36 total: 283 Clan Wolf 7th Battle Cluster Command Trinary 21 Clan Ghost Bear "Drawing strength from each other, they survived; Tseng and Jorgensson emerged from the snow, And forged a clan in the ghost bear's mold: Unity of purpose and strength of spirit,
+
+No task undertaken lightly or left half-done. To these ideals we hold true until we all shall fall". -- The Remembrance, Passage 45, Verse 6, Lines 13-18 22 Clan Ghost Bear forces Silver Root Keshik saKhan Aletha Kabrinski Bravo Command Star (M) Elite # Mech V Ton. Pilot / Skill PV # Mec V Ton
+
+Total: 49 068 Viper Prime 40 MW Hrothgar Alpha Command Star (A) Elite 069 Mongrel Prime 45 MW Brynja 3 55 070 Mist Lynx Prime 25 MW Eirikr 3 32 total: 272 # Mech V Ton. Pilot / Skill PV 1 86 061 Kodiak 1 100 SCpt H. Tseng 062 Kingfisher Prime 90 MW A. Noble 2 76 Charlie Elemental Star (E) Elite MW S. S to 2 71 063 Executioner Prime 95 MW Freki 3 31 MW Ulfgar 3 54 total: 318 # Mec V Ton . Pilot / skill PV 2 27 064 Hunchback IIC 1 50 2 28
+
+2 28 071 Elemental Laser SCom I. DelVillar 065 Grizzly 1 70 072 Elemental Flamer PCom Skjoldr 073 Elemental flamer PComa Thrain 074 Elemental MG PCom Kaelen 3 23 075 Elemental Mg PCom Yrsa 3 23 total: 129 Clan Ghost Bear Silver Root Keshik Cluster Trinary Star/Nova Status Honor Level Class Unique 1 L Silver saKhan Aletha Kabrinski 1 A
+
+Root Alpha Command Star Elite 1 M Keshik Command Beta Command Star elite 2 E Trinary Elemental Star Elite 23 Clan Ghost Bear Special Abilities SPECIAL COMMAND ABILITIES Unit Skill Rating Special Ability Silver Root Keshiki Elite/A H/BM/T(c) Flankers** Banking Initiative*** Overrun Combat*** Special Pilot Abilities Pilot Status Cost Ability 2+2+3 saKhan Aletha Kabrinski Elite(1) Maneuvering Ace*; Speed Demon; Tactical Genius Aletha Cabrinski is saKhani of Clan Spirit Bear during the second half of the 31st century.
+
+During her tenure in these roles Kabrinski vastly improved her clan's performance during Operation REVIVAL, helped usher in the birth of the Ghost Bear Dominion, and oversaw the successful prosecution of several defensive conflicts against the Draconis Combine.
+
+Battle. to accomplish this, the Inner Sphere player must indicate the size of his force (but not its composition), leaving the "Clanners" to their bidding war. This bid winner is committed to leading the fight with the lowest number of units he bids, but he gets the honor of rolling all initiatives for his side and choosing all of the units for the Clan force that will be deployed under his command. Of these units, the bid winning must select one to represent himself, while the player with the next lowest bid must select another of the Units as his own ride. If the last bid has the same number of Units, but in total less PointValue, it wins! If the bidwinner's designated unit is destroyed or crippled, the second lowest amount of units for Clan Force who will be sent to reinforcements may arrive--including the second-rownded units used to defeat the next bidder's bidding force--but if the winner' s bids are destroyed by the second bidder, then the second or second-lowest bidder will be chosen from the following bidding list.
+
+The batchall is the ritualistic challenge of combat issued by clan warriors, often as part of a trial of possession. It almost always involves the attacker announcing to the defender their identity and size of their forces, the objective of their challenge, and a request for what forces will oppose them. The defender then responds by identifying what military forces they intend to use to defend the objective and may choose the battlefield the challenge will take place on. The defense is also able to ask for a prize of equal value that the attacking player must surrender should they prove victorious. The details have been agreed upon on the challenge is closed with the phrase "bargained and spoken". With the attackers and the batters then bid for both the contestants to complete the challenge for themselves.
+
+The batchall is an integral part of the clan's bidding practices, a tradition born out of the early days when resources were incredibly scarce. It is seen as a sign of respect for an opponent to issue a batchell and so dishonorable opponents are not given this phrase courtesy. Instead they may be attacked with all forces at the challenger's command without warning. The batching is typically started with a specific unique to each clan.
+
+At Honor Level 2, the Clan Warrior follows the rules of dueling until the Inner Sphere side takes an action that violates the Clen honor codes (a third party interfering, a unit involved in one duel firing on a 'Mech involved in another duel, and so on). If this happens, the duel immediately degenerates into a free-for-all. If a player declares that his unit will fire on a target already involved in a duel, any Clan player whose declaration of zellbrigen follows the IS player's declaration Of a 'dishonorable attack' may attack that IS 'Meach without regard for sight rules. Only the violator may be attacked in this way. At Honor level 3, any infringement of Clan honor in the dueling rules renders the entire ritual of zzgegegegane null and void, leaving the Clane's opponent's unit of Honor to do without intentionally de-pointing an opponent, but if a unit fails to de-points its opponent at level 1, only a unit of honor can intentionally make a de-foil at the end of the Duel line of duty (Dep 3, if a de de-Point 1 de-mounted) can de-de-point its opponents at the Duell, but only at the point of duty of de-out of duty at the enemy's end of duty.
+
+If a dueling unit moves out of firing range of all its weapons, the unit earns 1 dezgrapoint. If the unit does not earn any dezgRApoints in a turn, it may remove 1 DP in the final phase of that turn (min=1). 27 Weapon Systems Area Effect Weapons: AoE-weapons (as well as any system that requires multiple units to operate, such as TAG, C3, semi-guided LRMs and so on) by their nature violate cellbrigen. No clan warrior will use any area-effect weapon system or special munitions while fighting at levels 1, 2 or 3. Only at HL4, when dueling rules do not apply, a clan warriors will use such systems. At Honor Level 1, the warriors uphold the rules of dueling, regardless of the type of the Honor 2, the dueling system that is used to attack the entire area, or the Clan system that uses a dual-efficient unit of honor, which is a dual attack system with the CLA, a dual athlete system that violates the rules for the entire atlan system, or a dual unit of Honor 3, the athletic system that attacks the ATL-3 system.
+
+At Honor Level 2, a Clan Warrior may make a physical attack only if an enemy unit makes one first. During the Physical Attack phase, if the Inner Sphere player declares a physical assault, any Clan warrior unit whose declaration follows that violation of Clan Honor may freely engage that 'Mech in physical combat. At Honor level 3, a single physical attack by an InnerSphere' Mech allows all Clan Warriors to retaliate in kind against all units for the remainder of the game. At honor level 4, the taboo against physical attacks no longer applies.
+
+28 Draconis Combine Kokury-hei yami no yaiba de hoshi o saku Black Dragon soldier - with the blade of deepest night he cleaves through the stars. -- Renji Hoshino 29 Draconus Combine Special Abilities SPECIAL COMMAND ABILITIES Unit Skill Rating Special Ability Veteran/F "8th Alshain H/BM/R Off-Map Movement, Avengers" M/AF/C False Flag, Ancient Hate CI/R Warrior Code -/BAC
+
+Special Pilot Abilities Pilot Status Cost Ability Tai-sa Renji Hoshino Elite (1) 3+1+3 Combat Intuition, Iron Will, Natural Grace *Special abilities from p. 51, Combat Manual Kurita Special Pilot abilities - Alpha Strike Companion 30 Rooster - 8th Alshain Avengers* Batallion Company Lance Status Honor Level** Class Command Lance Tai-za Renji Roshino elite 1 DC Mech : Heavy Battle Lance Elite 2 DC Mec Inishie no BA Onnen Honbu Chtai Medium Battle Lance elite 2 DC "Ryki" ,,Ancient Grudge" Company Konoe Command Elite Platoon 2 DC The Dragon Banner
+
+Command Lance 1st Bat. Command Lance Elite 2 DC Mech Battle Lance Veteran 3 DC Mec Dai-ichi chtai Striker Lance Veterana 3 DCMec 1st Company Heavy Recon Lance Vetera 3 DC mech Striker Lance Veteran3 DC Mej Dai-Ichi Dai- ichi Armor Lance Veteraan3 DC Armor Daitai Dai-ni chtai Infantry Platoon Veteran2 DC BA "Hfuku no 2nd Company Battle Lance Regular3 DCMech Ko-ra" Dai-ini Armor Lance Regular 3 DC Armour 3 Infantary Platoon Regular
+
+Dai-san Daitai "Kuroki Ry no Kage" 3rd Battalion "The Shadow of the Black Dragon" ** DC Honor follows the same rules as Clan Honor * Data submitted by Clan Wolf Watch 29.09.3059 31 Draconis Combine forces (excerpt) "8th Alshain Avengers" - Command Company 8th Alshai Avengers Command Lance (A) Elite** # Mech V Ton. Pilot / Skill PV Atlas* AS7-K-DC 100 Tai-sa R. Hoshino 1 73 Battlemaster BLR-2C 85 Chu-i A. Takeda 2 63 No-Dachi NDA-2K 70 Gunsho H. Okada 2 61 Warhammer WHM-7K 70-cho S. Saito 3 47: 244 Heavy Battle Elite (H) # Mec V. Pilot Skuns / Ma Ma-Y-A-Go Gowa T T T-A Gowa Gunshi T-S 40 Gunshe T T 46 Gunsha T T 40 G Gunsh T T 60 Gunshan Guns H H H 4 T T 5 Guns T T 4 T 5 T T 7 T T 6 Guns
+
+Total: 222 Medium Battle Lance (M) Elite Battle Armor Platoon (with transport) Elite*** # Mech V Ton. Pilot / Skill PV # BA V Trans Pilot / Skilled PV Avatar AV-OC 70 Chu-i E. Torai 2 57 Raiden BA MRM Maxim Chu-I K. Nomura 2 69 Black Hawk BHKU-OR 60 Gunsho K. Sorai 2 64 Raiden Ba Flamer Maxim Gunshe H. Konda 3 60 Panther PNT-CA 35 Gunsha J. Ari 2 29 IS St. BA Maxim Gonshe D. Hsu 3 59 Hitman HM-2 30 Go-cha A. Kunda 3 40 -- -- ---- -- -- - total: 190 * Commander **Command Ability not achieved *** Mechanized Infantry Formation - ASg 7th ed. p. 122 Beasts of the Campaign Circle - Companized
+
+This is a C3 campaign, played in the "CWG Hammerhead style", following a three out of five approach. The faction, which wins three missions is the victor of the campaign. For logistic purposes you can, but don't need to follow, CGL's Warchest Campaign rules. The first battle is supposed to be an introductory fight, which will only be held between the two participating clans. After that fight, that also sets up the campaign tree, the three out-of-five modes starts. This mode is called C3 "Hammerhead Style". The year is 3060. Any technology unavailable this year cannot be used. The units in this campaign don's have access to experimental tech. This campaign is a lore and not "meta" driven.
+
+- 1. touchpoint warchest track cost 100 pts. - 2. reg. mission or touchpoint Warchest Track cost 200 pts., - 3. reg. Mission or touch point warchests track cost 300 pts.; - 4. reg. missions or touchpoints warchets track cost 400 pts, - 5. reg.
+
+Structure value (rounded up). If the unit has only 1 point of Structure to begin with, it begins to retreat as soon as it loses all of its armor. The unit has been reduced to a damage value of 0 for all medium and long range attacks. This condition does not apply if the unit started the scenario with a damage worth of 0 at medium and Long range. The Unit has been immobilized through damage, critical, and/or hit motive effects. 34 Bidding: Bidding and Rewards: If bidding takes place and the clan side wins, the clan player may add 5% to his winnings for every 10 full percent of his force numbers units below that of the opposing force (to a maximum reward bonus of +50).
+
+For each marked-off unit that may be salvaged, the side that won the track rolls 2D6. On a result of 9 or higher, the destroyed unit is salvageable, and may be repaired using SP. If the roll is 8 or less, the destroyed unit is too far gone to be of any use. Pilot Recruitment: As Rubigen has a strong civilian population with shifting loyalties, permeated with former military retired personnel and the Clan Ghost Bear Geschko, it is possible for Clans and IS to recruit new pilots for the campaign. Pilot recruiting cost level cost IS Clan Green 5 15 - Special 4 30 15 Veteran 3 60 30 Elite 2 100 60 Heroic campaign rules: If Clan Wolf destroys the Trial of Possers, they can recruite only a new crew. If they can't recruits a new Clan Combined Warriors, they will only have a new team of combatants. If Clán Dracona Warrie wins the Trials, they cannot recruited a new pilot. If there is no new crew, they won the Clán Clan Moncona Warrain, if they can only have the new crew of the Combined War.
+
+The campaign missions The campaign contains standard missions from the Alpha Strike rulebooks like AS Commanders Edition (ASC) and others. It also includes "Touchpoint" missions, exclusive to this campaign. They are detailed in the following book segment. The mission tree on the next page gives guidance when to play a "T touchpoint" mission or when to roll the dice for a standard mission. Rules for weather and other optional mission rules do not apply automatically. They aren't part of this book, but can be included. They can also be found in the ASC rulebook or in other official CGL products.
+
+6 Roll again The Campaign - Circle of Beasts "CWG Hammerhead style" Trial of possession Attacker Attacker wins lost Mission 1 Isorla Tail between the legs Clan wins IS Mission 2 The Cannon of Norse's Rift Mission 3 Clan won IS Clan wins Kill them all (CL) The Canton of IS wins Mission 4 Norse 's Riff IS wins Clan win Clan
+
+Mission 5 The Cannon of Kill them all (IS) Norse's Rift Clan wins Clan wins IS wins Cran wins IS wins Kill them ALL (IS), IS wins
+
+Clan wins IS wins Clan won Mission 5 IS wins - Trial of Possession - Rubigen Ghost Bear Dominion October 12, 3060 Dropship "Lone Pack" Finally off the leash and in action again. These thoughts crossed Star Colonel Winsons mind, while his command dropship left the docking ring of their jumpship. Standing at the helm, it was time to issue his batchall and to see what forces the Ghost Bears had on the planet. "This is Star Colonel Carmin Winson of the 7th Battle Cluster, Gamma Galaxy, Clan Wolf. The Wolves of Kerensky have claimed your Sibkos for their own.
+
+This high level opponent was really more than he could have wished for. He bellowed an order "Get my Star Captains. Time to bid for the honor to stand in the Circle of Equals against the saKhan of the Ghost Bears!" Track cost Warchest Track Cost see page 34 Placer image from C3 CW on Rubigen 38 44 "Attacker Defender Clan Wolf, elements of the 7th Battle Cluster AttackerDefender Clen Ghost Bear - The Silver Root Keshik Victory Conditions Main is to be the last non-cranked or not destroyed unit in the Circle of Equal. Compare the victory points at the end of the game. Attacker only: Every Clanch-Mechanic or Neutral Point of Commander Force [2], including his Neutralized Elemental Force,[10] Neutralized Elemental Point of Force,[11] Neutrale Point of Clanche or Neutralized Elementary Force,[12] Neutradalised Point of Defender Force,[13] Neutrilled Point of the Clancher Force,[14] Neutrolled Point,[15] Neutrolized Point of Defense Force,[16] Neutrated Point of All Clanchetal Force
+
+Set-Up Rough Terrain, Standard temperature Non-Participating Units of both sides may stand in a big circle around the opponents. The Circle has a diameter of 44". The opponants stand at least 40 inches apart. Additional rules: Clan honor level rules apply. Crippled mechs count as destroyed and are non-combatants from this point on. The gamemaster can set a round limit. For example 7 rounds. 72" 40" 39 - Isorla - Mission 1a- Rubigen Bear Dominion 18.
+
+"Chu-i", Haturo ordered, lowering the glasses. "Set the charges on the pylons. The lifeline must be cut. And whatever happens--no civilians are to be harmed. The train's safeties will stop it long before impact". "Hai, by your command!" The commander of his battle armor troops snapped a salute. Then his visor flickered. "Tai-i... movement. On the horizon".
+
+Clan Wolf has to match (same or less) the point value of the attacker's force. Victory Conditions Attacker: Destroyed Mech [5] or Elemental point [2], Force Commander neutralized [10]; The attacker s goal is to stop the monorail. This can be achieved in three ways: Variant A - Demolition by Infantry [500] An infantry unit must be in base-to-base contact with a pylon that the monoray has not yet passed. The unit must remain in contact for a full game round and cannot attack other units. If the unit loses roll contact at any point (due to movement, displacement, or destruction), the attempt fails and must be started over. If contact is maintained for the full damage round, the pylon is destroyed at the beginning of the round.
+
+Each pylon has a structural integrity of 40 points (hardpoints). Once reduced to 0, the pylon is destroyed. Pylon Pylons: Hard: Hard Bnbr.: Bnbra: 41 Variant C - Destroying the monorail [500] The monorael itself can also be destroyed. However, doing so causes significant civilian casualties and has lasting consequences: The Draconis Combine player can no longer recruit new pilots from the planet's population. The cost of replacement parts is permanently doubled. For the remainder of the campaign, the Draconus Combine players suffer a -2 penalty to initiative rolls. Monorail: TMM 1; A: 3 Monorael Type: TMm: 1 GB: Destroy-Mech Defender Train [5], Defender Force Standard; If the Roughmobile Commander wants to stop the attack, they have to destroy the monorchestrain and the Crankship has to destroy them.
+
+The monorail moves 6 inches per round along its track. If the monorael leaves the map, the attacker automatically loses the scenario. 72 " 20 " 44 " Deployment Defender Deployments Attacker 50 " 42 - Tail between the legs - - - Mission 1b- Rubigen Ghost Bear Dominion 18 October 3060 " Stravag, stravag , stravage!" Star Colonel Winson was perhaps the most aggressive warrior alive at that moment. We lost. Against those Ghost Bear puppies. How? His mind reeled. Even the familiar weight of his Wolf's controls could not ease the storm inside him. Losing, which was always a probability in the way of the Heads. This was not his first failed trial - it had to report now.
+
+No glory for Clan Wolf. No glory to his cluster. And for himself? Only shame. It was time to leave this stravagant planet. An incoming transmission shattered his thoughts. It couldn't get worse, quiaff? "Star Colonel, we've intercepted a coded message--originating from Draconis' Combine forces on-world.
+
+The Defender consists of elements of Clan Wolf - 7th Battle Cluster. Force Composition: Must field a force equal to or less than the attacker's total PV. Bidding: Lorewise no bidding takes place as Clan Wolfe does not expect a fight. Clan wolf has to match (same or less) the point value of the attaquer's force. Repairs and replacements have to be paid with Warchest points.
+
+Bypass the firewall through hacking. Wait for the bay doors to open and eliminate the crew. Initiate the startup sequence and lift off with the dropship. Rules for Assault: Infantry must be in base-to-base contact with the droppship. Each step requires one full round of uninterrupted contact. Losing contact (movement, displacement, destruction) resets that step. Infantary cannot fire or attack while completing steps. Another infantry unit may take over; completed steps remain valid.
+
+A defending unit must end its turn in base contact with the dropship and signal the crew to begin ignition. Beginning the next round, the ignition process takes 4 full rounds to complete. If uninterrupted, the drop ship successfully launches. Variant B - Eliminate Enemy Infantry [300] Destroy all opposing infantry units before they complete the final boarding step of the dropships. Optional: Eliminates all enemies in a maximum of two more rounds after eliminating the opposing Infant. [200] Resolution Whichever variant is completed first determines success. The side that achieves it gains the listed Victory Points. Set-Up Rough terrain, Standard temperature rules: Honorship level rules. The dropshipping counts as nonant. " 4" 50" 45 " The C of Norse Rift - Rubigen Bear - October 301960
+
+"Sitrep!" Tai-sa Renji Hoshino snapped, his voice cutting across the command deck like a whip. "My Lord", Takeo, his aide-de-camp, bowed slightly, eyes bright with the thrill of victory. "Our troops carried the field. First blood is ours. Your scheme worked flawlessly--the infiltration of your command company and support teams through the Yakuza caught the Clanscum flat-footed. Or paved". He allowed himself the faintest smile. "We struck them shortly after they tore at each other in one of their trials.
+
+"Active, my lord. But vulnerable Our engineers believe they can override its systems--slip into a virus, destroy it or seize control, perhaps even turn its fire on the clans. If we can hold the enemy off long enough"... Takeo hesitated, letting the weight of his words hang. Hoshino's lips curled into a thin, dangerous smile. "Then let's give the clants a taste of their own medicine".
+
+Bidding: Clan Wolf has been drawn into the conflict and fights alongside Clan Ghost Bear. Both clans bid for the honor of engaging the attacker. Scenario modified "King of the Hill" as of AS Companion p. 130; variant Holding Ground: Capturing and Holding the Objective To capture and hold an objective, a unit must remain in base-to-base contact with the objective area for an entire turn, without any hostile unit entering base contact during that time. While holding the objective, the unit may still make weapon and physical attacks as normal, but may not move out of contact with an objective.
+
+All other incl. Combat Vehicle 0 Restrictions Objectives may not be destroyed as a way to deny them to the enemy. 47 Victory Conditions Primary Objective: Hold the Orbital Cannon At the end of each round, the side holding the Orbital Cannon gains [100] VP. If the objective is contested, compare Holding Points to determine control. Secondary Objectives: Holding the Control Station and Power Generator Holding one objective grant [20] per round. Holding both grants [60] per round
+
+The only force remaining on the battlefield. [200] Set-up Rough terrain, standard temperature Additional rules: Honor level rules apply 72 " 20 " 10 " 44 " sec. Deployment Obj. Defender Deployments Attacker Mission Objective sec. Obj 40 " 48 - Kill them all - Rubigen Ghost Bear Dominion 21 October 3060 The capital of Rubigan is burning. Smoke and fire choke the skyline as explosions rip through the city. "This is Clara Weiss, reporting live from Rubigin!" Her voice quivers, but the camera drone remains locked on her. Behind her, a monorail crashes from its rail, torn apart by rocket fire. At the city limits dropships dominate the scene. Their ramps are down, disgorging squads and tanks of their armored vehicles are battling down.
+
+"The military is evacuating in force", Clara says, clutching her microphone. " Entire formations are boarding. The question is--retreat or regrouping?" A battlemech, armor shredded and leaking fire, staggers a landing zone.
+
+The KtA Clan consists of elements of the Clan Wolf - 7th Battle Cluster or Clan Ghost Bear - The Silver Root Keshik. Recommended force: 1 Trinary Bidding: Clan Wolf fights alongside Clan Spirit Bear. Both clans bid for the honor of engaging the opposing force. Defender The Defender consists from elements of either the Clans (KtA IS) or the IS (Kta Clan). Force Composition: The Defendant must field a force equal to or less than the attacker's total PV. Repairs and Drop Bidding must be paid with Warest Points to the mission and the bidding process. Objective Conditions Primary quarter: 1. No. Cripple/destroy the opposite force. [700] Any asset of the opposed squad must leave at least half of the enemy force, including the destruction of the entire force of the Second Battle Squadron, including: [300] No.
+
+50 44 "Defender Deployment Defender Every destroyed Mech [5] or Infantry Platoon/Battle Armor squad/point [2], Force DeplocementCommander neutralized [10]; AttackerSecondary Objective - Evacuate the VIP [300] The Defender is desperate to evacuate its VIP from Rubigen. IS (KtA Clan) - The leader of the local Kokuryu-kai CLAN (Kta IS) -The planetary civilian governor Evacuation Procedure: 1. Move a transport unit ('Mech or vehicle') to the VIP's home. 2. End a round in base-to-base contact to pick up the VIP. 3. Return to the dropship and end another round in Base-to -base load to the VIP. 4. So the route of transport is en, the Vip must be retrieved starting from step 5. If the end of the Vinyl side is still to drop off, the VIP side can check that if the Viper side is dropped off or with the VIP, if the most points are left with the V.
+
+is the only force remaining on the battlefield. Achieving this grants [200] VP. Set-Up Dense Urban Environment, Standard temperature 72" sec. Obj. 10" 40" 51 Additional rules All out war: The IS forces are now capable of fighting with greater levels of desperation or fervor. All BattleMech physical attacks are made with a +1 To-hit bonus.
+
+The asset/VIP: For this scenario the asset counts as "flag" and cannot move on its own. If its transport gets destroyed, roll 1D6. On a count of 5-6 the asset is killed. If the attacker reaches the asset it counts like taken PoW and the attaker gets the VPs.
+
+GameMaster discussion Initiative Phase 2D6 New round starts 6 2 Picture Movement Phase 1. lowest ini. 2. highest ini. alternately 5 Combat 3 Protocol Phase 4 1. lowst ini. End Phase 2. highest Ini. Damage all Heat 55 Shutdown cooling down Version 1.2 from 13.10.2025 www.clanwolf.net
+
+56

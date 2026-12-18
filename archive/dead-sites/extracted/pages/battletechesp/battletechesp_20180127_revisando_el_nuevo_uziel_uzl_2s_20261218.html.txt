@@ -1,0 +1,235 @@
+SOURCE: https://battletechesp.blogspot.com/2018/01/revisando-el-nuevo-uziel-uzl-2s.html
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/battletechesp/battletechesp_20180127_revisando_el_nuevo_uziel_uzl_2s_20261218.html
+TITLE: Revisando el nuevo Uziel UZL-2S
+
+Ir al contenido principal
+Buscar este blog
+Revisando el nuevo Uziel UZL-2S
+Obtener enlace
+Facebook
+X
+Pinterest
+Correo electrónico
+Otras aplicaciones
+enero 27, 2018
+Hoy comentaremos una de las nuevas miniaturas que Iron Wind Metals (enlace aquí ) acaba de presentar en su lista de nuevos productos para Enero de 2018.
+Uziel UZL-3S, diseño en papel (izquierda).
+Uziel UZL-2S, miniatura metálica IWM (Abajo derecha).
+Hablando un poco sobre la miniatura en si, podemos ver que se ajusta fielmente al armamento que se describe a continuación. En sus brazos los dos lanzadores PPC, montado en ambos lados del torso dos ametralladoras para hacer frente a la posible infantería que encuentre la unidad y sobre la cabina, un lanzador de misiles de corto alcance SRM de capacidad de lanzamiento 6.
+Esta unidad de categoría "media" por sus 50 toneladas se puede ver que ha sido diseñada especificamene para ser una unidad rápida y de alcance corto-largo, dependiendo de la configuración de ataque que el jugador este usando para esta unidad.
+Una buena estrategia a utilizar con este 'Mech sería la de "hit & run", emplear la unidad de tres maneras:
+Usando el movimiento normal hasta 6 hexagonos y empleando ambos PPC para impactar a la unidad. En el siguiente turno emplear el modo "correr" para guardar la distancia al enemigo por si este se acerca a nosotros y emplear el siguiente turno para volver a disparar ambos PPC.
+Acercase a la unidad enemiga en modo "correr", una vez a una distancia corta 1 a 3 hexágonos, emplear el SMR 6 y las ametralladoras para "picar" al enemigo. Al comienzo del turno siguiente emplearemos de nuevo el modo "correr" y si nuestra generación de calor no es muy alta y hemos dejado atrás al enemigo, usar ambos PPC para inflingir un daño superior.
+Usar los cohetes de salto de la unidad para hacer alguna "DFA" (Death From Above - Muerte desde arriba) o para aterrizar muy cerca de la unidad enemiga y picarle con las ametralladoras, ya que nos podemos permitir perder munición de ambas armas y ahorrar en misiles para turnos posteriores.
+Problemas que pueden surgir al emplear esta unidad:
+Su capacidad de disipación de calor esta muy ajustada al los PPC, de manera que abrir fuego con ambas armas dejaría a nuestra unidad al límite de su capacidad calorífica.
+No emplear en toda la partida las ametralladoras montadas en el torso de la unidad.
+En general la unidad será capaz de hacer frente a unidades pesadas sin problemas, mientras se mantenga en constante movimiento. Para desviar la atención sobre esta unidad y sus dos PPC, emplearía varias unidades ligeras rápidas que se dedicasen a distraer al enemigo. Por ejemplo un Locust o un Commando, unidades baratas y que pueden emplearse con una estrategia tipo "swarm" (enjambre).
+La puntuación que le damos desde el blog es: 8/10
+-                                                                                                                                                                -
+DATOS TÉCNICOS:
+50 toneladas
+BV: 1,352
+Cost: 10,038,750 C-bills
+Fuente:
+TRO 3067
+Movimiento: 6/9/6 (hexágonos)
+Motor: 300 XL
+Doble disipadores de calor:
+10 [20]
+Giroscopio: Giroscopio Estandar
+Puntos de estructura interna: 83 (Endo-Steel)
+Armadura:
+128/169
+|
+Estructura Interna
+|
+Armadura
+|
+|
+|
+Head
+|
+3
+|
+9
+|
+|
+Center Torso
+|
+16
+|
+17
+|
+|
+Center Torso (rear)
+|
+|
+6
+|
+Right Torso
+|
+12
+|
+14
+|
+|
+Right Torso (rear)
+|
+|
+4
+|
+Left Torso
+|
+12
+|
+14
+|
+|
+Left Torso (rear)
+|
+|
+4
+|
+Right Arm
+|
+8
+|
+12
+|
+|
+Left Arm
+|
+8
+|
+12
+|
+|
+Right Leg
+|
+12
+|
+18
+|
+|
+Left Leg
+|
+12
+|
+18
+|
+|
+Armamento |
+Localización
+|
+Generación de calor
+|
+PPC
+|
+LA
+|
+10
+|
+|
+PPC
+|
+RA
+|
+10
+|
+|
+Machine Gun
+|
+LT
+|
+0
+|
+|
+Machine Gun
+|
+RT
+|
+0
+|
+|
+SRM 6
+|
+CT
+|
+4
+|
+-
+-
+FICHA ALPHA STRIKE:
+-
+-
+FICHA DE JUEGO (RECORD SHEET):
+IWM
+nuevo
+Uziel
+UZL-2S
+Obtener enlace
+Facebook
+X
+Pinterest
+Correo electrónico
+Otras aplicaciones
+Comentarios
+Publicar un comentario
+Entradas populares de este blog
+Tutorial MegaMek
+febrero 04, 2018
+-                                                                                                                                                                  Tutorial 1) Descarga  Nos dirigiremos al enlace desde el cual podremos descargar MegaMek : Página de descargas de MegaMek De todas las opciones disponibles para descargar, elegiremos aquella que dic...
+Leer más
+Impresiones con: Black Knight BL-9-KNT
+enero 13, 2017
+Black Knight BL-9-KNT / Caballero Oscuro BL-9-KNT IS TW non-box set 75 toneladas BV: 1,678 Precio: 15,438,500 C-bills Fuente: TRO 3050 - Clan Invasion (Invasión del Clan)
+Leer más
+Battletech: BattleMech Manual
+octubre 06, 2017
+¡Hola fanáticos del "heavy metal mayhem"! Con la entrada de hoy (tardía), os vengo a enseñar y comentar un poco uno de los nuevos libros de reglas que Catalyst publicó el 24 de Julio. Os hablo del nuevo "BattleTech: BattleMech Manual". Desde la web de BattleTech se nos ofrece la siguiente información sobre este nuevo libro: Your Avatar Awaits! Standing from seven to sixteen meters tall, and weighing from twenty to one hundred tons Powered by an armored and shielded fusion reactor Skeleton of honeycombed, foamed aluminum core wrapped with stressed silicon carbide monofilament and sheathed by a rigid, titanium-steel shell Locomotion generated via bundles of polyacetylene-fiber myomer muscles Protected by aligned-crystal steel over a layer of boron nitride impregnated with diamond monofilaments Mounting a swath of powerful weapons from charged particle beams to lasers, missiles to rapid-fire autocannons All at the command of the noble elite, the ...
+Leer más
+Con la tecnología de Blogger
+MechWarrior, BattleMech, ‘Mech and AeroTech are registered trademarks of The Topps Company, Inc
+Lord Draikus
+Visitar perfil
+Datos del Sistema
+febrero 2
+enero 2
+octubre 1
+enero 2
+marzo 1
+noviembre 1
+octubre 2
+Etiquetas
+3050
+3146
+ABS-5Y
+Anubis
+as7
+as7-k
+asalto
+atlas
+BattleTech
+bl-9-knt
+Catalyst
+era oscura
+ficha tecnica experimental
+IWM
+liao
+mech
+mech de asalto
+New
+nueva entrega
+nuevo
+republica
+Sourcebook
+the fall of terra
+tro3050
+tro3145
+Uziel
+UZL-2S
+Mostrar más
+Mostrar menos
+Denunciar abuso

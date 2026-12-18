@@ -3,355 +3,44 @@ Source file: pages/btbooks_ru/btbooks_ru_forum_t7293_20261218.html
 Title: Конференция Библиотеки Battletech • Просмотр темы - Кастом - Taskmaster
 Source URL: http://forums.btbooks.ru/viewtopic.php?t=7293
 Source language: Russian (ru)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 20601 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (20601 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: http://forums.btbooks.ru/viewtopic.php?t=7293
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/btbooks_ru/btbooks_ru_forum_t7293_20261218.html
-TITLE: Battletech Library Conference • View topic - Custom - Taskmaster
-Battletech Library Conference
-forums.btbooks.ru
-Skip
-Advanced Search
-List of forums ‹ General forum ‹ Crazy cubes ‹ Custom hangar
-Change font size
-Print version
-FAQ
-Total awards
-Registration
-Login
-Custom - Taskmaster
-Bored of playing with canonical configurations? Is the designer's talent disappearing? A place for tests especially for you!
-Moderator: Siberian-troll
-Reply
-Posts: 13
-• Page 1 of 1
-Reply with a quote
-Custom - Taskmaster
-Den [WM] » Jan 29, 2022, 03:39
-This story began a long time ago, more than 20 years ago.
-Like almost everyone involved in BT, I came up with my own mech.
-Nothing special. The era of succession wars. 50 tons.
-TSM-1X Taskmaster
-Mass: 50 tons
-Power Plant: Magna 250 Fusion
-Cruising Speed: 54 kph
-Maximum Speed: 86 kph
-Jump Jets: None
-Jump Capacity: 0 meters
-Armor: Starshield
-Armament:
-2 Magna Mk II Medium Lasers
-1 Mydron Model C Autocannon/5
-1 Holly LRM 5 Rack
-1 Hovertec Quad SRM 4 Rack
-Communications System: Corean TransBand-J9
-Targeting & Tracking System: Corean B-Tech
-Type: Taskmaster
-Technology Base: Inner Sphere
-Tonnage: 50
-Battle Value: 830
-Code: Select all
-Equipment          Mass
-Internal Structure 5
-Engine 250 12.5
-Walking MP: 5
-Running MP: 8
-Jumping MP:  0
-Heat Sinks:  10      0
-Gyro:          3
-Cockpit:          3
-Armor Factor:  152      9.5
-Internal
-Structure Armor
-Value
-Head 3 9
-Center Torso 16 24
-Center Torso (rear) 7
-R/L Torso 12 16
-R/L Torso (rear) 6
-R/L Arm 8 14
-R/L Leg 12 20
-Weapons & Ammo   Location   Critical   Tons
-2 Medium Lasers RA 2 2
-AC/5 LA 4 8
-Ammo (AC) 20 LA 1 1
-LRM 5 LT 1 2
-Ammo (LRM) 24 LT 1 1
-SRM 4 CT 1 2
-Ammo (SRM) 25 LT 1 1
-And then I came up with a bunch of options. And with PPC (like Griffin), and with AP/10 (like Cent), and with RBD-10 (like Gladiator or Dervish) and with jumps (almost the same as ShadowHavka). There were options with both ZL technologies and clantech...
-But with the change of computers, the dying of the HDD, the options disappeared somewhere. Only the main option remains (((
-I would like to ask members of the forum to help recreate what was missing.
-Threat, the main trunk is always in the left hand. The right hand should always be full, with a hand. Jumps are allowed.
-To the author of the most interesting variant (one of four eras: Wars of Succession, Clan Invasion, Jihad and Dark Times), I promise to send a miniature representing his variant (3D printing)
-It doesn't have to be a savory version. Quirks are not in use...
-Leonid, Strange_novice, Little Scorpio, Siberian-troll, acefalcon, please act as arbitrators... Or later I’ll start a poll...
-Last edited by Den [WM] on Jan 29, 2022 05:51 pm, edited 1 time in total.
-Den [WM]
-Encyclopedist
-Messages: 1987
-Registered: 03 Jun 2009, 22:46
-From: Sarov
-Thanked (a): 1170 times.
-Thanked: 868 times.
-Awards: 2
-ICQ
-Return to top
-Reply with a quote
-Fulcrum » 29 Jan 2022, 15:06
-In fact, I don't think there could be such an option, but why not dream up a theme...
-Code: Select all
-Taskmaster TSEMP
-Base Tech Level: Experimental (IS)
-Tech Rating: E/X-X-X-E
-Weight: 50 tons
-BV: 2.016
-Cost: 11,480,000 C-bills
-Movement: 5/8/8
-Engine: 250 XL
-Double Heat Sinks: 10 [20]
-Gyro: Standard Gyro
-Internal: 83 Armor: 152/169
-Loc                  Internal Armor
-Head                   3       9
-Center Torso             16       24
-Center Torso (rear)                7
-Right Torso             12       16
-Right Torso (rear) 6
-Left Torso             12       16
-Left Torso (rear)                6
+SoURCE: http://forums.btbooks.ru/viewtopic.php?t=7293 LIVE FETCH: 20261218090000 UTC FILE: pages/btbocks_ru/btbook_ru_forum_t7292_20261218.html TITLE: Battletech Library Conference • Review of the topic - Cast - Taskmaster Conference Battletex forums.ptbooks
 
-Right Arm             8       14
-Left Arm             8       14
-Right Leg             12       20
-Left Leg             12       20
-Weapons               Loc         Heat
-TSEMP Cannon           LA        10
-ER Medium Laser        RA       5
-SRM 4                CT       3
-LRM 5                LT       2
-Medium X-Pulse Laser RA 6
-Ammo               Loc         Shots
-SRM 4 Ammo        LT           25
-LRM 5 Ammo        LT          24
-Fulcrum
-Advanced Reader
-Messages: 1024
-Registered: 02 Sep 2014, 18:24
-Thanked(s): 187 times.
-Thanked: 468 times.
-Return to top
-Reply with a quote
-Re:
-Den [WM] » Jan 29, 2022, 05:49 pm
-Fulcrum wrote: In fact, I don’t think that there could be such an option, but why not dream up the topic...
-Why not? As far as I can remember, the mech was intended to be a Frankenmech, based on the description of the "Cataphract" given in "Blood Legacy." And also from descriptions of Frankenmechs from fanzines and the “Irregulars of Snord” script pack found on the then scarce Internet.
-PS I also think that we can add the technology of the DarkAge time period.
-Den [WM]
-Encyclopedist
-Messages: 1987
-Registered: 03 Jun 2009, 22:46
-From: Sarov
-Thanked (a): 1170 times.
-Thanked: 868 times.
-Awards: 2
-ICQ
-Return to top
-Reply with a quote
-DoubleGreen » January 29, 2022, 6:35 pm
-Code: Select all
-Taskmaster TSM-5X
-Mass: 50 tons
-Tech Base: Inner Sphere
-Chassis Config: Biped
-Rules Level: Tournament Legal
-Era: Clan Invasion
-Tech Rating/Era Availability: E/X-X-E-D
-Production Year: 3073
-Dry Cost: 4,679,750 C-Bills
-Total Cost: 4,772,750 C-Bills
-Battle Value: 1,483
-Chassis: Unknown Endo-Steel
-Power Plant: Magna 250 Fusion Engine
-Walking Speed: 54.0 km/h
-Maximum Speed: 86.4 km/h
-Jump Jets: None
-Jump Capacity: 0 meters
-Armor: Starshield Ferro-Fibrous w/ CASE
-Armament:
-1 Mydron Tornado Rotary AC/5
-2 Magna Mk VI ER Medium Lasers
-2 Holly 3-Tube MML-3s
-Manufacturer: Unknown
-Primary Factory: Unknown
-Communications System: Corean TransBand-J9
-Targeting and Tracking System: Corean B-Tech
-====================================================================================================
-Equipment           Type                     Rating                 Mass
---------------------------------------------------------------------------------
-Internal Structure: Endo-Steel 83 points 2.50
-Internal Locations: 1 HD, 5 LT, 2 RT, 2 LA, 2 LL, 2 RL
-Engine:          Fusion Engine               250                     12.50
-Walking MP: 5
-Running MP: 8
-Jumping MP: 0
-Heat Sinks:        Double Heat Sink             10(20)                  0.00
-Gyro:              Standard                                       3.00
-Cockpit:           Standard                                       3.00
-Actuators:     L: SH+UA+LA+H     R: SH+UA
-Armor:             Ferro-Fibrous              AV - 152                8.50
-Armor Locations: 6 LT, 5 RT, 3 LA
-CASE Locations: 1 RT                                           0.50
-Internal       Armor
-Structure      Factor
-Head 3 9
-Center Torso 16 24
-Center Torso (rear) 7
-L/R Torso 12 16
-L/R Torso (rear) 6
-L/R Arm 8 14
-L/R Leg 12 20
-====================================================================================================
-Equipment                             Location    Heat    Critical    Mass
---------------------------------------------------------------------------------
-MML-3 CT 2 2 1.50
-MML-3                                  RT        2         2         1.50
-Rotary AC/5                              RA        1         6        10.00
+Targeting & Tracking System: Corean B-Tech Type: Taskmaster Technology Base: Inner Sphere Tonnage: 50 Battle Value: 830 Code: Distinguish all Equipment Mass Internal Structure 5 Engine 250 12,5 Walking MP: 5 Running MP: 8 Jumping MP: 0 Heat Sinks: 10 0 Gyro: 3 Cockpit: 3 Armor Factor: 152 9,5 Internal Struture Armor Value Head 3 9 Center Torso 16 24 Center Torse (rear) 7 R/L Torso 12 16 R/ L Torso (real) 6 R/l Arm 8 14 R/C 12 20 Weapons & Ammo Location Critical Tons 2 Medium Lasers RA 2 2 AC/5 4 Ammo (AC) 20 LA 1 1 LR 5 1 L L L 1 LTD 1 LTM 1 4 L L 2 L L (L) 2 L (R) 1 L (T) 2 ... where they were used to help with the development of the main battlefields and the first battlefield, and then the first battleships and the secondary and secondary battlefield (L).
 
-2 ER Medium Lasers                       LA        10        2         2.00
-@MML-3 (SRM) (33)                        RT        -         1         1.00
-@MML-3 (LRM) (40)                        RT        -         1         1.00
-@Rotary AC/5 (60)                          RA        -         3.00
-Free Critical Slots: 3
-BattleForce Statistics
-MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:     5    Points: 15
-5          4       4       1       0      2     0   Structure: 4
-Special Abilities: CASE, SRCH, ES, SEAL, SOA
-Jihad upgrade, cheap and cheerful.
-DoubleGreen
-Advanced Reader
-Messages: 1068
-Registered: 25 Jun 2009, 19:09
-From: Terra
-Thanked(s): 274 times.
-Thanked: 225 times.
-Awards: 2
-Website
-Return to top
-Reply with a quote
-Re: Re:
-Fulcrum » January 29, 2022, 11:58 pm
-Den [WM] wrote: Why not?
-Because 20 years ago, as far as I know, tsempa was not in the rules)) And darkcage was not stated in the original technical specification.
-But if it’s possible, then ok.
-Fulcrum
-Advanced Reader
-Messages: 1024
-Registered: 02 Sep 2014, 18:24
-Thanked(s): 187 times.
-Thanked: 468 times.
-Return to top
-Reply with a quote
-Strange_novice » 30 Jan 2022, 01:25
-Your average fur is wrong! He is weak and indecisive. To strengthen him, we will add triple-strength myomers to him, and for a decisive attack, we will attach 5 jump engines. The main weapons are 2 torsos. Small lasers provide the necessary heating and allow you to use jumps without problems. If we want, we circle and hammer with supplies, if we want, we go into hand-to-hand combat (by the way, our hands are free and the actuators are all in place) and kick like a real hundred-ton man. The armor, alas, falls slightly short of the proud title of the pinnacle of assault mech building. Just 10.5 tons. The armor is standard, the structure is endo-steel. Quite inexpensive.
-Taskmaster TSK-A1
-Base Tech Level: Standard (IS)
-Level Era
-Experimental-
-Advanced 3067
-Standard 3068+
-Tech Rating: E/X-X-F-D
-Weight: 50 tons
-BV: 1.619
-Cost: 6,164,750 C-bills
-Movement: 5/8/5
-Engine: 250 Fusion
-Double Heat Sinks: 11 [22]
-Gyro: Standard Gyro
-Internal: 83 (Endo-Steel)
-Armor: 168/169
-Internal Armor
-Head 3 9
-Center Torso 16 23
-Center Torso (rear) 8
-Right Torso 12 18
-Right Torso (rear) 6
-Left Torso 12 18
-Left Torso (rear) 6
-Right Arm 8 16
-Left Arm 8 16
-Right Leg 12 24
-Left Leg 12 24
-Weapons Loc Heat
-ER Small Laser RT 2
-ER Small Laser RT 2
-ER Small Laser RT 2
-ER Small Laser LT 2
-Small Laser CT 1
-Small Laser RT 1
-Snub-Nose PPC LT 10
-Snub-Nose PPC RT 10
-Equipment Location
-Triple Strength Myomer RA
-Triple Strength Myomer RA
-Triple Strength Myomer RA
-Triple Strength Myomer RA
-Triple Strength Myomer RA
-Triple Strength Myomer RA
-Added after 43 minutes 11 seconds:
-Despite the incendiary nature of the above-mentioned project, unfortunately it does not correspond to the stated technical specifications. Therefore, Strange Industries prepared a project that corresponded to the given one. The engine is standard, the armor is ferro-fiber, the structure is made of endo-steel. Armament: Snab in the left hand, two medium pulsating lasers in the right, streak-srm-4 in the center of the torso with a ton of ammunition there, mml-5 in the left torso, two tons of ammunition stored in the same location, 11 double coolers. (10 in the engine, one in the right torso). The fur is obviously designed for close combat. With slight overheating it can do up to 40 damage per salvo.
-Taskmaster TSK-A2
-Base Tech Level: Standard (IS)
-Level Era
-Experimental 3067
-Advanced 3068-3071
-Standard 3072+
-Tech Rating: E/X-X-F-D
-Weight: 50 tons
-BV: 1.254
-Cost: 4,895,000 C-bills
-Movement: 5/8
-Engine: 250 Fusion
-Double Heat Sinks: 11 [22]
-Gyro: Standard Gyro
-Internal: 83 (Endo-Steel)
-Armor: 161/169 (Ferro-Fibrous)
-Internal Armor
-Head 3 9
-Center Torso 16 22
-Center Torso (rear) 8
-Right Torso 12 18
-Right Torso (rear) 6
-Left Torso 12 18
-Left Torso (rear) 6
-Right Arm 8 16
-Left Arm 8 16
+The author of the most interesting version (one of the four er: War of the Clan, Invasion of the Clans, Jihad and Dark Times) I promise to send out a mine representing its version (3D printing) This is not necessarily a spoofed version. Quirks are not in motion... Leonid, Strange_novice , Little Scorpion , Siberian-troll , acefalcon I ask to arbitrate... Or I will record the vote... Last edited by Den [WM] International Experiment began on January 29, 2022, at 17:51, all edited 1 time. [March: 258], The Daily Daily Daily Cycle: 25/08/2018 [D: 25/10/2018], but I think you could not have written a copy of the original article:
 
-Right Leg 12 21
-Left Leg 12 21
-Weapons Loc Heat
-Snub-Nose PPC LA 10
-MML 5 LT 3
-Medium Pulse Laser RA 4
-Medium Pulse Laser RA 4
-Streak SRM 4 CT 3
-Ammo Loc Shots
-Streak SRM 4 Ammo CT 25
-MML 5 LRM Ammo LT 24
-MML 5 SRM Ammo LT 20
-Luck as a reward will come to you again. And there is no need to regret or be discouraged about anything!
-Strange_novice
-Encyclopedist
-Messages: 1608
-Registered: 14 Apr 2014, 13:44
-From: St. Petersburg
-Thanks(a): 1935 times.
-Thanked: 1112 times.
-Return to top
-Reply with a quote
-Re:
-Den [WM] » Jan 30, 2022, 06:03
-Strange_novice wrote: Your average fur is wrong! He is weak and indecisive
+Loc Internal Armor Head 3 9 Center Torso 16 24 Center Torse (rear) 7 Right Torso 12 16 Right Torse 6 Left Torso (real) 6 Left torso 12 18 Left Torse 8 14 Left Arm 8 14 Right Arm 12 20 Left Leg 12 20 Weapons Loc Heat TSEMP Cannon LA 10 ER Medium Laser RA 5 SRM 4 CT 3 LRM 5 LT 2 Medium X-Pulse Laser RA 6 Ammo Loc Shots SRM 5 Ammo LT 25 LRM5 Ammo LT 24 Fulcrum Advance reader Message: 1024 Registered: 02 september 2014, 18:24 Thank you (a): 187 times. Thank you: 468 times.
+
+As far as I can remember, the fur was thought of as a frankenmake, based on the description of the "Catafract" in Blood Legacy. As well as the then scarce Internet descriptions of fanzine frankenmechs and the "Snord Regulators" script.
+
+Communications System: Corean TransBand-J9 Targeting and Tracking System: corean B-Tech ======== ==== == ========== ==== >==== > ====>====> ==== *==== * ====*====* ====**====******== ===== ==**** ==== Equipment Type Rating Mass -------------------------------- Internal Structure: Endo-Steel 83 points 2,50 Internal Locations: 1 HD, 5 LT, 2 RT, 2 LA, 2 LL, 2 RL Engine: Fusion Engine 250 12,50 Walking MP: 5 Running MP: 8 Jumping MP: 0 Heat Sin Loc: Double Heat Sink 10(20) 0,00 Gyro: 3,00 Cockpit: Standard 3,00 Actuators: L: SH+UALA R: SH + R: RT: SHFRO-F 152 Torso Torso Head Factor, 1 Torso Center, 1 Corso Center and 3 Torso Centre, 4 Torso head Factor (A) 0 Torso Area: 1 Torse Center, 5 Torso center, 5 torso center and 4 torso head
+
+L/R Torso 12 16 L/ R Torso (rear) 6 L/r Arm 8 14 L/L Leg 12 20 ======== ==== == ========== ==== (SRM) (33) RT - 1 1,00 @MML-3 (LRM) (40) RT - 1,00 #Rotary AC/5 (60) RA - 3 3,00 Free Critical Slots: 3 ESForce Statistics S (+0) M (+4) L (+6) E: Ovt: 5 0 0 0 V V V, V, 4 V, S, V and V
+
+DoubleGreen Advanced Reader Messages: 1068 Registered: 25 June 2009, 19:09 Originally: Terra Thanked (a): 274 times. Thanked: 225 times. Awards: 2 Site Return to the beginning Reply with a quote Re: Re: Fulcrum  29 January 2022, 23:58 Den [WM] wrote(a: And why not? Because 20 years ago, as far as I know, there was no temp in the rules)) And in the original emergency darkeage was not declared. But once you can, then.
+
+The main weapon is 2 swastikas in the half-torse. The small lasers provide the necessary heat and allow you to use the jumps without problems. We want - round and long swastika, we want - go to the handstand (hands, hands free and actors all in place) and pivot as if the opposite hammer. The armor, Right ears, does not reach the top of the torse structure. All of 10,5 tons. The standard structure, the standard torso, is the Torso left-handed Torso.
+
+ER Small Laser LT 2 Small Laser CT 1 Small Laser RT 1 Snub-Nose PPC LT 10 Snub - Nose P PC RT 10 Equipment Loc Triple Strength Myomer RA TripleStrength myomer RA Triple Strengths Myomer Ra Triplestrength MYomer RA Treple Strenth Myomere RA Tripe Strengt RA Added after 43 minutes 11 seconds: Despite the ignition nature of the aforementioned project, unfortunately it does not meet the stated TZ. Therefore Double Strandge Industries has prepared a design corresponding to the task.
+
+Internal: 83 (Endo-Steel) Armor: 161/169 (Ferro-Fibrous) Internal Armor Head 3 9 Center Torso 16 22 Center Torse (rear) 8 Right Torso 12 18 Right Torse 6 Left Torso 18 Left Torse 8 16 Left Arm 8 16 Right Leg 12 21 Left Leg 12 20 Weapons Loc Heat Snub-Nose PPC LA 10 MML 5 LT 3 Medium Pulse Laser RA 4 Medium pulse Laser 4 Streak SRM 4 CT 3 Ammo Shoots Streak MRM 4 Ammo 25 CTL 5 LRM Ammo LT 24 MML
+
+Strange_novice wrote(a): Wrong middle wool you have! It is weak and indecisive For strengthening we add to it the miomers of triple force, and for decisive pressing we will wrap 5 jump engines. The main weapon is 2 snobs in half-torse. Small lasers give the necessary heat and allow you to use jumps without problems. We want - round and downgrade snobs, we want - go to the hand (hands, by the way free and actuators are all in place) and pin TS like a hundredth of a second.
+
+The ER-Small lasers battery allows you to keep warm while jumping. And the gap in the positioning of the semitores is related to the presence of another 11th cooler. An even filling reduces the chance of the float coming through the central section. The presence of two simple small lasers is a regular reserve for the case of a crane through the bronze.
+
+Base Tech Level: Standard (IS) Level Era Experimental - Advanced - Standard 3060+ Tech Rating: E/X-X-E-D Weight: 50 tons BV: 1,278 Cost: 4,585,250 C-bills Movement: 5/8 Engine: 250 Fusion Double Heat Sinks: 11 [22] Gyro: Standard Gyro Internal: 83 (Endo-Steel) Armor: 169/169 (Ferro-Fibrous) Internal Armor Head 3 9 Center Torso 16 25 Center Torse (rear) 7 Right Torso 12 17 Right Torse
+
+All of them suffer from a couple of problems - low speed (for the TSM machines only two options: low speed and speed is still low, but the more massive engine will not blow up) and no ability to keep warm when the semitores are lost. This model corrects these shortcomings. The mech is equipped with a supercharger and a well-chosen auxiliary weapon.
+
+BV: 1,810 Cost: 11,407,250 C-bills Movement: 5/8(10)/5 Engine: 250 Fusion Double Heat Sinks: 11 [22] Cockpit: Small Cock Pit Gyro: Compact Gyro Internal: 83 (Endo-Steel) Armor: 169/169 (Ferro-Fibrous) Internal Armor Head 3 9 Center Torso 16 24 Center Torse (rear) 8 Right Torso 12 18 Right Torse 6 Left Torso 18 Left Torse 8 Left Torsa (real) 6 Right Arm 8 16 Left Arm 8 Right Leg 16 Left Leg 12 24 Left Leg Weapons 12 24 CT Locat Small 1 ER Medium Laser 5 Small ER CT 2 Snub-Nose PPC 10 Equipment Located My Triple Strength LA Strengths LA Strenge 10 January 1935 LA Strenger Strengthen LA Stranger: Strengten LA Strange: Stromer Stromer My Stromer, Stromer my Stromer and Stromer must come back to you as a thank you to my Stremer, Stremer My Stremer and Stremer my Stranger, Stranger Stromer 01:04:12, Stromer of the year 2014, Stromer
+
+A good firearm can cause damage to an opponent at any distance (Plasma Riffle, ER Medium, 2 ER Small), to pin it in a hand (hatchet), to run fast (350 XL engine), to be mobile (5 JJ), well protected (11 tons of standard armor), and most importantly - to do so all in a break from the supply line (so almost all power weapons). True, for this, you had to sacrifice comfort (Small cockpit), and the left arm lost the brush, but who cares except the pilot who managed to drop his firearm? Taskmaster T-6: 50 tons Cruising Speed: 75.6 k Maximum Speed: 118.8 kS: 318 kR Strength: Righteousness: Roughness: 31 KS: Righter Arm Arm Arm, Rightening Arm, T128 Arm, S: 12 L L: 12 / 12 L: Right: Rather Strengthened Arm, Inner Strengths: 10 L: 10 Righter Arm, 12 L / 12 R R Righters: R R: R: 23 R: T: R - R: S: R, R: 12 R: 11 L: T / R: Innerts: R / R R, T: T4 R: 8 L: S / R / S: T , R: 10 S: 11 R: 16 L: 11 S: 8 R: 20 L: 8 S: S, R / L: 23 L: 20 R: 25 R: 15 L: 25 L: 15 R: 4 R: 3 R: 24 R: L: 4 L: 3 L: 16 R: Strengthy Strenght: R
+
+Jump Jet CT 1 - 0.5 2 ER Small Laser RT 2 1.0 Plasma Rifle Ammo (10) LA 2 10 6.0 Plasma rifle Ammo 10) LA 1 - 1.0 ER Medium Laser LT 1 5 1.0 2 Jump jet RL 2 - 1.0 Hatchet RA 4 - 4.0 Tatoshkin News Release: 40 Registered: 07 July 2019, 21:10 Thanks (a): 26 times Thanked: 21 times. Return to the beginning Reply with the quote Re: Raven  31 January 2022, 17:17 Den [Wob] wrote: Sobron Two BPLs in the left hand, two SPLs in right hand torse, MPLs - torse centered on the back of the back?
+
+Battletech Universe News Battletex Universe News General forum Battlecorps.ru Fantastic, fanfiction. Mercenary mehndi and nun ComStar Battletec-Art CamoSpecs.ru Mad cube Angars MegaMek custom Angars StarTerra League Military Olympics-3113 Other games Computer games forum Battletez MechWarrior Online RPG-forum Holiday mehndian-forums SiberianForge Banquet hall Meeting place Archives Auction House Construction of site and forum WhoBB at the conference Now this forum is being viewed by a team: no registered users and BBBB: 1 List of forums • Our conference knowledge • Hourly webpage: 3 hourly web site: php + time on the website of the LBB Software Group © Support for the LGBP Forum

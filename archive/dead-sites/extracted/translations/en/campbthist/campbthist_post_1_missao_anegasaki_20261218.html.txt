@@ -3,125 +3,34 @@ Source file: pages/campbthist/campbthist_post_1_missao_anegasaki_20261218.html
 Title: Campanha Battletech Histórias: 1-missao-anegasaki
 Source URL: https://www.campbthist.club/post/1-missao-anegasaki
 Source language: Portuguese (pt)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 14357 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (14357 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://www.campbthist.club/post/1-missao-anegasaki
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/campbthist/campbthist_post_1_missao_anegasaki_20261218.html
-TITLE: Battletech Campaign Stories: 1-missao-anegasaki
-top of page
-Login
-Home
-What is it?
-Rules
-Prelude
-Inner Sphere Missions
-Exodus Missions
-Posts
-Podcast
-Groups
-Chronology
-Members
-My Hangar
-Files
-Quiz
-Map Creation
-More
-Use tab to navigate through the menu items.
-All Posts
-First War of the Succession
-Second War of Succession
-Exodus
-Search
-1st Anegasaki Mission
-CBH
-Feb 4th 2024
-8 min read
-Updated: Mar 3 2024
-Battletech Campaign Stories
-Posing as a Friend
-Striker [Players]
-21st Centauri Lancers - Capellana Confederation
-Defender [AI MegaMek]
-4th Marik Militia - Free Worlds League
-2793, May 1st, 9am - Anegasaki
-After the unexpected loss of Anegasaki to the Fourth Marik Militia, House Liao was determined to regain control of the planet, a strategic location for the Confederation's borders. Chancellor Barbara Liao sought skilled and experienced mercenaries for this crucial mission, offering unusual pay, something that could not be ignored.
-The Mercenary Company had a controversial history, having participated in the attempted capture of the Chancellor on Calloway VI and being involved in the tragic murder of her son. However, faced with the generous offer for this mission, the Company, seeing that it could not miss the opportunity, chose to hide its true identity and, with great cunning, act through intermediaries. They discreetly demonstrated to the Twenty-First Centauri Lancers that their pilots were worthy of being hired, without revealing their true flag. The opportunity was valuable, but exposing his identity could be fatal considering past events.
-Through an intermediary, acting under a different name, the Mercenary Company secured a contract for the operation to retake the planet Anegasaki, demonstrating, through third parties, the competence of its pilots to fight alongside the Centauri. The payment was substantial, but discretion was crucial to avoid retaliation due to past events.
-The mission involved strategically supporting the Centauri, offering combat skills and tactical expertise to neutralize the Fourth Marik Militia. While the Twenty-first Centauri Lancers engaged in the direct attack on the Fourth Marik Militia, the Mercenary Company aimed to destroy enemy support structures and any Mech protecting the base.
-The challenge was immense: prove the value of the mercenaries without revealing their past history with Chancellor Liao, contributing to the success of the operation. The outcome of the battle remained uncertain, but the mission was crucial to the control of Anegasaki, promising monumental rewards but carrying equally great risks.
-The fighting was intense, demonstrating the skill of the mercenaries and the tactical prowess of the Centauri. Both sides were determined to conquer or defend the territory. The clash involved strategy, tenacity and tactical expertise. The question remained: would the Mercenary Company be able to keep its flag hidden and destroy the base of the Fourth Marik Militia?
-Situation
-In the year 2793, the Capellan Confederation directed its efforts to recover the strategic planet Anegasaki, which was under the control of the League of Free Worlds. The crucial confrontation directly involved the Twenty-first Centauri Lancers, representing the interests of House Liao, against the Fourth Marik Militia. The planet possessed an undeniably crucial strategic position, the loss of which was not an option for the Liao, and they employed every means available to secure it.
+SOURCE: https://www.campbthist.club/post/1-mission-anegasaki LIVE FETCH: 20261218090000 UTC FILE: pages/campbtist/campc_post_1_mission_anegaski_20261218.html TITLE: Battletech Campaign Stories: 1-mission-aegasaki top of page Login What is it? Rules Prelude Missions Inner Sphere Exodus Missions Podcast Posts Groups Members Chronology My Hangar Archives More Use tab to navigate through the specified items.
 
-Considering its combat history with the Liao and aware of the substantial pay offered for the mission, the Mercenary Company opted for a low-profile approach, operating under the guise of another company, and was hired through an intermediary to work in conjunction with the Twenty-First Centauri Lancers. Their task was to annihilate the Fourth Marik Militia's base while the Centauri maintained that militia's attention.
-This confrontation recreates the historical events that marked the middle of 2793, a crucial moment where the fate of Anegasaki was at stake and forces engaged in an intense battle for control of the planet.
-Game Setup
-Use the MegaMek program, https://megamek.org/ to serve as a base for the game.
-For in-person games, place map sheets as similar as possible to the map shown below.
-Place the players on team 1 – Striker, hired by the 21st Centauri Lancers, representing the Capellana Confederation.
-The MegaMek GM or administrator must create a 2nd player, being team 2 - Defender, controlled by the AI ​​(Princess), to represent the 4th Marik Militia - Free Worlds League.
-The MegaMek GM or administrator must create a 3rd player, being team 2 - Defender, controlled by the AI ​​(Princess), to represent the defense towers of the base of the 4th Marik Militia - Free Worlds League.
-Map
-Download Map for MegaMek
-Striker [Players]
-21st Centauri Lancers - Capellana Confederation
-The 21st Centauri Lancers are one of the most important mercenary units in the Inner Sphere. Since their founding, the Centauri have built a reputation for honesty and loyalty, although they expect the same from their employers and are known for not accepting any mistreatment.
-The Twenty-First prefers to fight in the open air rather than restrictive terrain, and specializes in combat in high and low gravity environments and nighttime conditions. They are also known for their phenomenal artillery skills. The 21st employs independent command lances for each battalion and a command company for each regiment. They also insist on having full strategic and tactical control over all units with which they will work during a given contract; The fact that employers usually agree to this points to the level of trust the Centauri have built over the years.
-The Centauri Lancers were known to employ an unusual number of Grasshoppers, with at least one per Mech Company. On average, Lancers used heavy Mech designs, although each battalion had at least one light and one assault lance. The Centauri Lancer regiment was well trained to fight in any force, from the entire unit operating together to individual lancers operating independently. The Air Lancers were more focused on providing ground support with heavy fighters. Unlike Mech forces, Armored Lancers do not train to fight at battalion strength, instead each armored company is moved individually as needed (although Armored Reconnaissance was normally permanently attached to Lancer Command). Likewise, the Security Lancers served primarily to protect the 21st Company's bases of operations, with the 4th Company providing combat support in the form of two scout platoons and an artillery platoon.
-Each player in the Battletech Stories Campaign must only use BattleMechs of the Grasshopper GHR-5H type.
-For free play (outside of the Battletech Stories Campaign), each player must choose only the BattleMech Grasshopper GHR-5H.
+The Mercenary Company had a controversial history, having participated in the attempt to capture the Chancellor at Calloway VI and involved in the tragic murder of her son. However, faced with the generous offer for this mission, the Company, seeing that it could not miss the opportunity, chose to conceal its true identity and, very cunningly, to act through intermediaries. They demonstrated, discreetly, that their pilots were worthy of hiring, without revealing their true flag. The opportunity was valuable, but exposing their identity could be, considering past events.
 
-Each player's MechWarrior will start with abilities based on the advancement achieved during previous missions in the Battletech Stories Campaign.
-If the player with their MechWarrior is new to the Campaign, it will start according to the Campaign's “Character Creation” rules. If this mission is played independently of the Campaign, the player will use 4 Artillery and 5 Piloting.
-Defender [AI MegaMek]
-4th Marik Militia - Free Worlds League
-The Marik Militia brigade was formed in the early 23rd century as the main offensive and defensive brigade of the newly formed Free Worlds League; the 4th Marik Militia served the League for centuries. Like the other regiments of the brigade, the 4th Militia was dedicated to serving and defending the people of the League, rather than serving the Captain-General, a distinction that separated the Militia from other federal formations such as the Atrean Dragoons and the Free World Guards.
-The MegaMek GM or administrator must choose the Free Worlds League BattleMechs, as per the table below, with 100% of the Players' BV. Also for this mission, 6 LRM/20 towers must be used, which will not count towards the BV.
-Master Unit List
-The MechWarriors of the Free Worlds League have 3 Artillery and 4 Piloting skills, without Special Skills, which can be changed by the GM, and must be controlled by the AI of the MegaMek program.
-The 6 LRM/20 Towers must be allocated to hexes (1328, 1529, 2219, 2419, 3024 and 4025)
-Disembarkation
-Attacker [Players]: Team 1, will land on any desired side of the map;
-Defender [2nd Player]: Team 2, will land in the center of the map;
-Defender [3rd Player]: Team 2, the 6 LRM/20 Towers must be allocated to the hexes (1328, 1529, 2219, 2419, 3024 and 4025);
-Objectives
-Striker [Players]:
-Wrecking ball! (300) Destroy/disable all enemy units (300 achievement points);
-Strike! (350) Destroy the buildings in hexes 2223, 2224, 2226, 2227, 2228, 2329 and 2731 before the 16th turn (50 achievement points for each building);
-Defender [2nd and 3rd Players]:
-Hold everything! (300) Destroy/disable 75% of the opposing force (300 achievement points);
-Strong pillar! (350) Prevent buildings in hexes 2223, 2224, 2226, 2227, 2228, 2329 and 2731 from being destroyed before the 16th turn (50 achievement points for each building);
-Extraction
-Attacker and Defender: will not be able to leave the map, if any BattleMech leaves the map it will be considered destroyed.
-Match End Condition
-Once all Defender or Attacker BattleMechs are destroyed/disabled.
-Environmental Conditions
-Gravity: 0.84g;
-Temperature: 15ºC;
-Period: Morning (8 hours);
-Visibility: normal (natural lighting).
-Special Rules
-Incapacitating Damage (optional)
-Any Mech that suffers incapacitating damage counts as destroyed for mission purposes, but remains in play. However, you must move in the direction where you entered the map until you can escape (in the case of the defender, you must return to base). No incapacitated Mech can fire.
-The Mech takes disabling damage when in one or more of the following situations:
-One or both legs are destroyed;
-All your weapons are destroyed;
-Your gyroscope is destroyed;
-Suffered two critical hits to the engine.
-Mechwarrior Highlander! (optional)
-Each player must declare whether their MechWarrior is using this rule or not.
-If you are not using the rule, you will not be able to use this rule again until the end of the chapter.
-If the player is using this rule and the MechWarrior suffers damage to the point of death, it will not be considered dead, but it will not be able to complete the mission, but it can be used again in future battles.
-Booty
+The mission involved strategically supporting the Centauri, offering combat skills and tactical expertise to neutralize the Fourth Marik Militia. While the Twenty-first Centaur Lancers engaged in the direct attack on the Fourteenth Marik militia, the Mercenary Company aimed to destroy the enemy support structures and any Mech that protected the base. The challenge was immense: prove the mercenaries' worth without revealing their past history with Chancellor Liao, contributing to the success of the operation.
 
-The 21st Centauri Lancers - Capellan Confederation will grant each MechWarrior the ability to choose any opposing BattleMech that was defeated in the mission.
-MechWarriors will receive the following payment for the mission:
-Win: 3,000,000 C-Bills
-Draw: 1,500,000 C-Bills
-Defeat: 0 C-Bills
-Conclusion
-The battle at Anegasaki culminated in a surprising and shocking outcome. The joint effort of the Twenty-First Centauri Lancers and the Mercenary Company, under a subtle disguise, unleashed a strategic and withering attack against the Fourth Marik Militia. Committed to destroying support structures and dismantling enemy defenses, the mercenaries acted with surgical precision as the Centauri led a relentless frontal assault.
-The Mercenary Company, keeping its identity hidden, launched a series of precise attacks, neutralizing the
+In the year 2793, the Capellana Confederacy directed its efforts to recover the strategic planet Anegasaki, which was under the rule of the League of Free Worlds. The crucial confrontation directly involved the Twenty-first Centauri Lancers, representing the interests of the House of Liao against the Fourth Marik Militia. The planet possessed an undeniably crucial strategic position, the loss of which was not an option for the Liao, and they employed all available means to secure it. Considering its history of combat with the Liaos and aware of the substantial payment offered by the mission, the Mercenary Company opted for a discrete approach, operating under the guise of another Marik, and was contracted by a company working in an intermediate game where the First Marik was a crucial battle for the Confederates.
+
+The GM or MegaMek administrator must create a 2nd player, while team 2 - Defender, controlled by AI (Princess), to represent the 4th Marik Militia - League of the Worlds. The GM/MegaMek manager must create 3rd player, being team 2 -- Defender (Concessor), to play the defense of the base of the 4rd Marik - League Of the World. The MegaMex team's owners are not aware of the potential for the newly founded MegaMaker to build a new, more reputable, but the 21st and the 21th Caldenabase are not known to have built a reputation for their own.
+
+The 21st Army prefers to fight outdoors rather than restrictive terrain, and specializes in combat in high and low gravity environments and in night conditions. They are also known for their phenomenal artillery skills. The 21th Army employs independent command lances for each battalion and a command company for each regiment. They also insist on having total strategic and tactical control over all units with which they will work during a given contract; the fact that contractors usually agree with this points to the level of confidence the Centauri have built over the years.
+
+The Centauri Lancers were known to employ an unusual number of Grasshoppers, with at least one per Mech Company. On average, the Lancers used heavy Mech designs, although each battalion had at least a light and one assault lance. The Cantauri Lancer Regiment was well trained to fight in any force, from the entire unit operating together to individual lancers operating independently.
+
+For free games (outside of the Battletech Stories Campaign), each player must choose only the BattleMech Grasshopper GHR-5H. Each player's MechWarrior will start with their skills based on the advancement gained during previous Battletec Stories Campanish missions. If the player with their Mechwarrior is new to the Campaigns, they will start according to the rules of the Campanie's Character Creation. If this mission is played independently of the campaign, the player will use 4th Artillery and 5th Piloting. Defender [IA MegaMek] 4th Marik Militia - League of Free Worlds The Marik militia was formed in the early 23rd century as the main offensive and defensive brigade of the Free League; the other four centuries served as the division of the League of the Thousand and Fourth Legions, and the League served as a dedicated military brigade for the League's other four thousand warriors, as well as the League for the Defense of the World, the League and the Legion of the Millennials.
+
+The GM or MegaMek administrator must choose the Free World League BattleMechs as shown in the table below, with 100% of the Player's BV. Also for this mission 6 LRM/20 towers must be used, which will not count for the BV. Master Unit List The Free Worlds League MechWarriors have 3 Artillery and 4 Pilot skills, no Special Skills, which can be modified by the GM, and must be controlled by the AI of the MegaMok program. The 6 LR M/20 Towers must also be allocated in the hexes (1328, 1529, 2219, 2419, 3024 and 4025) Attackers' Time List: Time 1, make your landing on any desired side of the map: Players' time: Time Player 2, Defender, 2nd turn of the game, and can be changed by the G.M. The six LRM/20, 3rd towers, must be allocating the hex (3328, 1529), 2219, 229, 229, and 2225 points: Each Attacker must be landed on the desired end of the ball:: Time player 2, 329, 329, 222, 322, 323, 222, and 229, 322, and all of the other hex: Hex: Destroyer, 329, 232, 222, 229, 2329, 223, and 222, 232, and 329, and all the other targets on the map.
+
+Secure everything! (300) Destroy/disable 75% of the opponent's force (300 conquest points); Strong Pillar! (350) Prevent the buildings in hexes 2223, 2224, 2226, 2227, 2228, 2329 and 2731 from being destroyed before the 16th turn (50 conquest point per building); Attacker and Defender Extraction: they will not be able to leave the map if any BattleMech leaves the map will be considered destroyed. Any End of Game condition Once all the Defender or Attacker's BattleMechs are destroyed/desabled. Environmental conditions Gravity: 0.84g; Temperature: 15oC; Period: Tomorrow (8 hours); Visibility: Normal (lighting).
+
+If the player is using this rule and the MechWarrior is damaged to death, he will not be considered dead but will not complete the mission but may be used again in future battles. The 21st Centauri Lancers - Confederacy Capt. will grant each Mechwarrior the possibility to choose any adversary that has been defeated in the mission. The MechWarriors will receive the following payment for the mission: Victory: Battle-Brota: Empate: 1,500,000 Centauric Lancers-Chapter-Bills-Bill Census: 05,000 Census Cills-Cills-Delphic Mission
+
+The joint effort of the Twenty-first Centauri Lancers and the Mercenary Company, under a subtle disguise, unleashed a strategic and blistering attack on the Fourth Marik Militia. Committed to destroying the support structures and dismantling enemy defenses, the mercenaries acted with surgical precision while the Centaurs led a relentless frontal attack. The Mercenaries Company, while keeping their identity hidden, launched a series of precise attacks, neutralizing the peripheral defenses of the Militia and disengaging their lines of supporters.
+
+The victory was won, not only by superiority in combat, but by strategic skill and cooperation between two seemingly distinct forces, united by a common goal. With the Fourth Marik Militia eliminated and Anegasaki again under the control of the House of Liao, the crucial mission was completed. Once the challenge was over and the considerable risks now were taken, Anegaski stood as a symbol of victory.
+
+Campbthist@gmail.com Tags: Battletech Campaign MegaMek Battletex Stories First War of Succession Recent Posts See all 1st Mission Assumption Industries Kallon (History) Anegasaki (Historic) campbthest@gMail.com Battletec Campaigns Stories© - created on 10/06/2022 Proudly developed by Rosemberg A.F. With support from Fernando C.M. We are part of the Battleteche group Brazil Community of Battletechs MechWarrior, BattleMech, Mech and Aerotech are registered trademarks of The Top Gameps Company, Inc. All rights reserved. Catalyst Labs and the logo are registered brands of InMedia, GameResults of Productions LLC.

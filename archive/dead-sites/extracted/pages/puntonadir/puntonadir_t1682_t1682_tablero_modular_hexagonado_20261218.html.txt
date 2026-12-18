@@ -1,0 +1,250 @@
+SOURCE: https://puntonadir.foroactivo.com/t1682-tablero-modular-hexagonado
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/puntonadir/puntonadir_t1682_t1682_tablero_modular_hexagonado_20261218.html
+TITLE: Tablero modular hexagonado
+
+|
+¿Quieres reaccionar a este mensaje? Regístrate en el foro con unos pocos clics o inicia sesión para continuar. |
+El punto de encuentro de los aficionados a Battletech
+|
+Índice   Últimas imágenes   Buscar
+Buscar |
+|
+Resultados por: Mensajes Temas |
+Búsqueda avanzada |
+Registrarse   Conectarse   |
+|
+|  ::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+Tablero modular hexagonado
+|   |
+|
++2
+Rinahe
+Brian Cameron
+6 participantes
+|
+Autor | Mensaje |
+Brian Cameron
+Mensajes : 2840
+Localización : Comunidad Valenciana
+|
+Tema: Tablero modular hexagonado    Dom Mayo 29, 2016 9:49 pm | |
+|
+Buenas a todos!!
+Después de darle muchas vueltas, estoy contactando con algunas empresas de mecanizado cnc para ver el coste de producción de elementos para montar tableros/mapas en 3D. La idea es hacer un pequeño bloque modular apilable en forma de hexagono en algún tipo de material económico. La duda me surge cuando pienso en el tamaño de cada módulo. En principio, tal y como comentabamos en el hilo de la ciudad 3D, la altura estaría en torno a los 2-3cm. La duda está en el “radio” del hexágono:
+1. ¿lo hago para que sea compatible con los mapas que todos tenemos en casa (3,5cm de ancho)?
+La ventaja de hacerlos así es que todos podrían comprarlos y adaptarlos rápidamente a sus mapas, pero se perdería el poder montar un mápa con más elementos 3D, tales como arboles o rios…
+2. ¿lo hago más grande (6cm)?
+Así sería muy facil implementar escenografía 3D, pero habría que montar un tablero/mapa completamente desde cero…
+3. ¿los hago en 2 tamaños?
+Obviamente quizas sería la mejor solución, pero hasta que no tenga los presupuestos no sabré si es viable economicamente para mí o no…
+Si fuese para mí, que no tengo mucho material, preferiría la opción 2, porque permite mucho margen para hacer que las alturas de montañas o valles tengan menos aristas y al poder modelar mejor cada zona sería más realista. En cambio hacerlos para mapas convencionales significaría meter alturas hexagonadas en las que dar una forma realista sería más complicado, a parte que hacer escenografía para bosques en este tamaño sería casi imposible.
+Os pongo un ejemplo de lo que digo.Esto es lo que menos me gusta:
+Primero había pensado hacerlo con porexpan comprando una cortadora de hilo caliente, pero no me veo haciendo hexagonos si parar, de ahi que busque a alguna empresa que lo haga por mí y yo me dedique a pintar, montar y vender…
+¿Cómo lo veis vosotros? ¿Que tamaño escogeríais, pequeño o grande? ¿porque? ¿Estaríais dispuestos a comprar este tipo de escenografía? ¿porqué?
+Un saludo!!
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Rinahe
+Mensajes : 5481
+Localización : Madrid, España, Terra
+|
+Tema: Re: Tablero modular hexagonado    Lun Mayo 30, 2016 12:46 am | |
+|
+Puestos a pasar a escenografía 3D, yo optaría por un tamaño de hexágono mayor a los de los mapas, para que sea más "realista" y el terreno dé una mejor sensación (para abstracciones duras ya tenemos los mapas de papel), y para que sea más sencillo incorporar elementos como bosques (tal y como comentas).
+Otro motivo podría ser darle una mayor versatilidad al terreno, que sirva para otros juegos/ambientaciones.
+Y con esto último enlazo a la pregunta de si compraría una escenografía de ese tipo. La respuesta es que me encantaría, pero no tengo espacio en casa para guardarla, así que la veo más indicada para clubes de jugadores, que tienen más disponibilidad de medios y espacio.
+En ese caso sí que la recomendaría para mi Club (se me ocurren dos o tres juegos de tablero que no son BattleTech y que se podrían pasar a esa escenografía, como el juego de tanques "Panzer").
+Rinahe
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Contenido patrocinado
+|
+Tema: Re: Tablero modular hexagonado    | |
+|
+|
+|
+|
+|
+|
+agresor
+Mensajes : 578
+Localización : Canarias
+|
+Tema: Re: Tablero modular hexagonado    Lun Mayo 30, 2016 7:16 pm | |
+|
+Estupenda iniciativa Brian.
+Por mi parte podrías tener un futuro cliente siempre dependiendo del acabado final.Yo lo haría compatible con los mapas que todos tenemos en casa (3,5cm de ancho) porque estaría vendiendo algo compatible con las medidas comerciales y tú saldrías ganando mucho más.Lo de incorporar bosques en montañas ¿Acaso son imprescindibles ahí???
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Brian Cameron
+Mensajes : 2840
+Localización : Comunidad Valenciana
+|
+Tema: Re: Tablero modular hexagonado    Lun Mayo 30, 2016 7:40 pm | |
+|
+Como ya dije antes, coincido más con la idea de Rinahe de hacer los hexagonos más grandes.
+El problema de hacerlos al tamaño "Estandar" es que no se puede implementar nada de escenografía a los hexagonos sin penalizar el espacio para poder poner mechs. No necesariamente se trata de poner bosque en montaña. Si quisieramos hacer unas plantillas de bosque denso con el tamaño de los hexagonos estandar, simplemente es imposible, es decir, puedes plantar los arboles, pero a ver cómo metes las figuras en medio del bosque....
+La ventaja, obviamente, es que el público objetivo es mucho mayor...
+No obstante ya me han contestado de una empresa que trabaja el poliestireno, y el precio es prohibitivo, 0,8€ por hexagono cortado... Así que esta linea de trabajo está casi descartada. Voy a diseñar varios modelos en 3D huecos a ver en cuanto me los presupuestan...
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Figor
+Mensajes : 504
+|
+Tema: Re: Tablero modular hexagonado    Mar Mayo 31, 2016 11:48 am | |
+|
+Mi idea es trabajar sobre hexágonos mas grandes. En el club Alea (http://www.aleawargames.com/) utilizamos un mapa 1,75" de hexágono que compré en Hotz Matz, y la escenografía 3D la hemos hecho basándonos en esas medidas.
+Hoy en día, con la facilidad para imprimir en loneta no es necesario pedir a USA ni a ningún sitio. Te haces un mapa hexagonado del tamaño que quieres (creo que 1.5 o 1.75 son los tamaños ideales) y desarrollas la escenografía para ese tamaño. Tengo que bichear el MapMaker a ver si permite hacer hexágonos de ese tamaño (o si no se puede ver si no quedan mal al reescalarlo a 1.5/1.75). Esto último sería lo ideal porque te permitiría dibujar las zonas de rios y carreteras sin problemas y luego ya solo tendría que hacerse las elevaciones, bosques y edificios.
+Para tablero yo recomiendo poliestireno intruido ya que el extruido, el de las bolitas, es un coñazo para cortar hexágonos. Nosotros imprimimos en una transparencia un esquema hexagonado donde solo se marcaban los puntos de unión del hexágono y parcialmente los lados que confluyen en el punto, los recortamos y colocando sobre el poliestireno marcamos con spray. Luego, con una recortadora de mano (o bien te haces una fija de tablero como hemos hecho en otro club) que puede valerte en cualquier tienda de electronica unos 15€ empiezas a cortar. No te va a quedar exacto de forma pero tampoco importa mucho siempre que no te desvíes demasiado.
+Una vez cortadas, con la misma cortadora manual haces marcas en los lados para dar relieve. Echas una capa de cola y luego arena en la parte de arriba, pintas y vuelves a marcar los hexágonos con las plantillas. Para hacer varios niveles solo tienes que colocar una estructura encima de otra. Una idea para darle fijación podría ser utilizar antes de la capa de pintura echarle una capa de pintura magnética y colocarle algo metalico en la base de tal manera que fuera un poco mas complicado moverlo sin querer.
+Los laterales los pintamos de marrón cuando no son escarpaduras. Si quieres que una zona no pueda ser escalable por un meko, lo pintas de gris y dices que es acantilado y que por ahí no se puede subir como no sea utilizando actuadores de manos y pies.
+La idea que tenía yo para el concurso de escenografia y que al final no hice era, utilizando los patrones de hexágonos que puedes encontrarte por internet, juntar varios hexágonos de 1.75 y con masilla darle forma, respetando el espacio central que sería del tamaño de una peana estandar de BT. Luego, según el tipo de bosque, pintar la masilla de verde ligero o verde oscuro y en el hueco de la peana, colocar una peana con un arbolito (o varios). Que quieres meter un meko en el bosque? Facil. Quitas el bosque y pones el meko. Sabes el tipo de bosque que es porque está pintado alrededor.
+Figor dixit
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Brian Cameron
+Mensajes : 2840
+Localización : Comunidad Valenciana
+|
+Tema: Re: Tablero modular hexagonado    Miér Jun 01, 2016 7:38 pm | |
+|
+Está claro que si partiese de 0 lo ideal sería hacer los hexagonos más grandes (que es lo que a mí más me gusta), pero teniendo en cuenta que el fin es comercial, el gran handicap es, tal como comenta Rinahe, el espacio que ocupa y también la compatiblidad, ya que hacerlo de un tamaño grande limitaría su uso a clubs o gente que tuviese mucho sitio, mientras que los más pequeños serían más facilmente apilables y el público objetivo sería mayor...
+El tema del hilo caliente o cortarlo a mano lo he descartado porque se necesita mucho tiempo. La idea es reproducirlos por otros medios, todavía está por ver cómo.
+NOTA INFORMATIVA:
+Figor escribió:
+Para tablero yo recomiendo poliestireno intruido ya que el extruido, el de las bolitas, es un coñazo para cortar hexágonos...
+El poliestireno de bolitas se llama "expandido", y el más denso "extruido" o "extrusionado".
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Figor
+Mensajes : 504
+|
+Tema: Re: Tablero modular hexagonado    Miér Jun 01, 2016 8:12 pm | |
+|
+Lapsus linguistico...
+Figor dixit
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+moonspell
+Mensajes : 365
+Localización : Xatafi
+|
+Tema: Re: Tablero modular hexagonado    Miér Jun 01, 2016 9:39 pm | |
+|
+Tu referencia para todo esto debe ser heroscape de hasbro, mira imágenes por interenet son impresionantes
+https://www.google.es/search?q=heroscape&client=firefox-b&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjggZLqyYfNAhWC6xQKHXxnAsMQsAQIHw&biw=1876&bih=994&dpr=0.9
+Hace unos años que está descatalogado, pero se vendió mucho desde el punto de vista de hacer mapas para todo tipo de juegos de rol y de tablero, hay mucha foto de partidas de battletech en estos tableros rulando por internet a la par que van de vicio para jugar a rol
+Cuanto me arrepiento cuando hace seis u ocho años los estuvieron liquidando en el corte ingles y en el carrefour al insulso precio de 14E la caja basica
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+betsunin
+Mensajes : 16
+|
+Tema: Re: Tablero modular hexagonado    Miér Ago 28, 2019 11:54 am | |
+|
+Refloto el tema.
+Tengo un troquel profesional para hacer hexágonos del tamaño de los que se usan en el Memoir '44.
+Puedo hacer hexágonos perfectos de Espuma, Textil (Taka), Caucho.... la altura ideal es de 1-2cm pero se puede hacer de más. Puedo incluso hacerlo adhesivados por una o dos caras
+Si alguien está interesado que me contacte.
+Si hay gente interesado puedo hacer un troquel para hexágonos del tamaño de los mapas para Battletech.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Contenido patrocinado
+|
+Tema: Re: Tablero modular hexagonado    | |
+|
+|
+|
+|
+|
+|
+|
+Tablero modular hexagonado
+|   |
+|
+Página 1 de 1 . |
+|
+Temas similares
+| |
+|
+Temas similares
+| |
+|
+»  Mi tablero hexagonado en 3D
+»  Nave de Salto Modular
+»  Terreno hexagonado (impreso o stl)
+»  Tablero sin hexágonos
+»  Otro tablero en 3D
+|
+|
+Permisos de este foro: | No puedes responder a temas en este foro.
+|
+::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+|
+::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+|
+| Cambiar a:  Seleccionar un foro | |--Enlace GHP |   |--Alistamiento |   |--BattleTech en general |   |--Wolfnet |    |--ComStar News Bureau -CNB- |   |--Noticias y Novedades |    |--Solaris VII, el Mundo del Juego |   |--Valhalla |   |--El Coliseo |   |   |--ARENA: Duelo a muerte en La Trituradora |   |   |--ARENA: Mi gozo en un ocho |   |    |   |--La Arena de Xolara |   |--Battle-ROM |   |--Academia de MechWarriors de Sun Zhang |   |--Ciudad Solaris-Zona Internacional |       |--UN COLOR, UN DESTINO |       |--LOS MERODEADORES DE MONTGOMERY |       |--BARCELONA BLUES |       |--LOS CABALLEROS DE CAMACHO |    |--Galatea, la Estrella del Mercenario |   |--Biblioteca del ICNA |   |--Parada Militar, Ciudad Imperial, Luthien |   |--Defiance Industries, Hesperus II |   |--Hellespont 'Mechs Works, Planos de Construcción |   |--Parlamento de la Liga, Atreus |   |--Mercado Negro de Partheria, Murchison |   |--Equipo del Doctor B. Banzai |   |--Skobel MechWorks |    |--Núcleo de Memoria de Helm |   |--El Espíritu de la Perditecnia, Foro de Proyectos |    |--Primer Circuito     |--Hilton Head, Planeta Tierra         |--Normas Generales del foro Punto Nadir         |--Solicitudes al Foro Punto Nadir   |
+|
+|
+|
+|
+Crear un foro  |  © phpBB  |  Foro gratis de asistencia  |  Denunciar un abuso  |  Cookies  |  foro gratis
+|

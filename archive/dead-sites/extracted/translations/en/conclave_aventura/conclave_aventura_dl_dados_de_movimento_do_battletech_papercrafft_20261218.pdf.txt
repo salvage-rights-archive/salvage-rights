@@ -3,17 +3,8 @@ Source file: pages/conclave_aventura/conclave_aventura_dl_dados_de_movimento_do_
 Title: Dados+de+movimento+do+Battletech+-+Papercrafft.pdf
 Source URL: https://www.mediafire.com/file/eabkp84wo4h73sy/Dados+de+movimento+do+Battletech+-+Papercrafft.pdf/file
 Source language: Portuguese (pt)
-Method: Google Translate public endpoint (gtx), machine translation.
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
 Coverage: full extracted text (867 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://www.mediafire.com/file/eabkp84wo4h73sy/Dados+de+movimento+do+Battletech+-+Papercraftt.pdf/file
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/conclave_aventura/conclave_aventura_dl_dados_de_movimento_do_battletech_papercraft_20261218.pdf
-TITLE: Battletech+Motion+Data+-+Papercraftt.pdf
-Caption:
-Official Battletech movement marker data. File designed by Erivaldo Fernandes (Erivas).
-                                                                                                           Caption:
-Official Battletech movement marker data. File designed by Erivaldo Fernandes (Erivas).
-                                                                                                           Caption:
-Official Battletech movement marker data. File designed by Erivaldo Fernandes (Erivas).
+The Commission has also adopted a proposal for a directive on the protection of the environment and the environment of the marine environment, which is to be implemented by the Member States in accordance with the common fisheries policy.

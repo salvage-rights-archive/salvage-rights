@@ -1,0 +1,148 @@
+SOURCE: https://puntonadir.foroactivo.com/t1051-campana-sobre-mapa
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/puntonadir/puntonadir_t1051_t1051_campana_sobre_mapa_20261218.html
+TITLE: Campaña sobre Mapa
+
+|
+¿Quieres reaccionar a este mensaje? Regístrate en el foro con unos pocos clics o inicia sesión para continuar. |
+El punto de encuentro de los aficionados a Battletech
+|
+Índice   Últimas imágenes   Buscar
+Buscar |
+|
+Resultados por: Mensajes Temas |
+Búsqueda avanzada |
+Registrarse   Conectarse   |
+|
+|  ::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+Campaña sobre Mapa
+|   |
+|
+2 participantes
+|
+Autor | Mensaje |
+Shamael
+Mensajes : 60
+Localización : Perifería muy profunda
+|
+Tema: Campaña sobre Mapa    Lun Oct 21, 2013 4:13 pm | |
+|
+Desde que conozco y tengo juegos de miniaturas me ha entusiasmado la idea de desarrollar mapas y reglas para campañas, y BattleTech no es una excepción.
+En un principio plantee que sistema utilizaria para el juego, si el sistema de puntos BV o el monetario C-Bills. Tras plantear varios sistemas con ambos modelos me decidi por el BV y empece a desarrollar toda la base desde ahi. En un principio surgio la duda de como gestionar las unidades y su reparación/mantenimiento que ha terminado de este modo:
+Compra de Unidades
+Valor en BV
+Mantenimiento de unidades
+Battlemechs: 1%
+Vehiculos: 0.5%
+VTOLS: 1% (Aun no decidido)
+Reparacion
+Blindaje: Valor de BV del blindaje inicial - Valor de BV de blindaje tras la batalla
+Estructura interna: Mismo sistema que con el blindaje
+Actuadores: 1% del valor del mech por actuador
+Reactor/giroscopio: 5% del valor del mech por punto de daño
+Armas y municiones: Según el calculo inicial de BV de la unidad
+Mech decapitado (Sin blindaje o estructura en la cabeza/cabina): 10% del BV
+Los mechs iniciales serian aletorias y compondrian una compañia con dos lanzas medias y una pesada, para determinar los mechs de cada lanza se utilizaria la tabla de pesos de Total Warfare. Para la selección aleatoria de los mechs aconsejo las tablas FanMade de un usuario del foro de battletech (http://bg.battletech.com/forums/index.php/topic,1219.0.html), aunque van por epocas estan solamente 3028, 3034 y 3050/51 con las tablas de los primeros clanes. Hay que tener encuenta que las tablas del 3028 son ideales para jugar al 3025 si no cuentas el Wolhound o el Hachetman entre otros
+Eso es todo por ahora, esta semana ire ampliando las ideas que tengo y poniendolas por escrito
+El futuro...:
+Reglas especiales para cada Casa
+Opciones especiales para la adquisicion de mechs y VTOLS
+Movimiento en mapa
+Misiones y Asaltos
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Uriel
+Mensajes : 5539
+Localización : Alpheratz
+|
+Tema: Re: Campaña sobre Mapa    Mar Oct 22, 2013 8:17 am | |
+|
+Shamael escribió:
+Desde que conozco y tengo juegos de miniaturas me ha entusiasmado la idea de desarrollar mapas y reglas para campañas, y BattleTech no es una excepción.
+Pues nada, aquí estamos enctantados de que des rienda suelta a tu imaginación.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Contenido patrocinado
+|
+Tema: Re: Campaña sobre Mapa    | |
+|
+|
+|
+|
+|
+|
+Shamael
+Mensajes : 60
+Localización : Perifería muy profunda
+|
+Tema: Re: Campaña sobre Mapa    Mar Oct 22, 2013 4:36 pm | |
+|
+Ayer estuve revisando las tablas y realmente estan ordenadas por BV y con los porcentajes aproximados de los modelos (por eso que en 3028 apenas encuentres los nuevos modelos) pero creo que se pueden seguir usando. Ahora una pequeña ampliacion
+BV inicial y Adquisicion inicial
+Todo jugador empezara con 5.000 unidades de BV, no obstante puesto que es posible empezar con una gran diferencia en BV entre jugadores a estos 5.000 puntos se añadira la diferencia en BV entre la unidad de mayor valor y la de menor.
+Mechs modelos basicos y modelos exclusivos
+Debido a la necesidad o carencia de materiales muchas Casas modifican sus mechs. Cuando se hace una nueva adquisicion si el mech es un modelo estandar se podra cambiar por otro modelo de la misma casa efectuando una tirada de dados de +8. Si por el contrario es un modelo de una casa el cambio por otro modelo distinto (no estandar) sera de +6 y el cambio por un modelo basico seria automatico.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Contenido patrocinado
+|
+Tema: Re: Campaña sobre Mapa    | |
+|
+|
+|
+|
+|
+|
+|
+Campaña sobre Mapa
+|   |
+|
+Página 1 de 1 . |
+|
+Temas similares
+| |
+|
+Temas similares
+| |
+|
+»  Mapa 3D en desarrollo
+»  Mapa curioso
+»  Mapa en progreso
+»  recomendacion de mapa
+»  Mapa de Marte
+|
+|
+Permisos de este foro: | No puedes responder a temas en este foro.
+|
+::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+|
+::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+|
+| Cambiar a:  Seleccionar un foro | |--Enlace GHP |   |--Alistamiento |   |--BattleTech en general |   |--Wolfnet |    |--ComStar News Bureau -CNB- |   |--Noticias y Novedades |    |--Solaris VII, el Mundo del Juego |   |--Valhalla |   |--El Coliseo |   |   |--ARENA: Duelo a muerte en La Trituradora |   |   |--ARENA: Mi gozo en un ocho |   |    |   |--La Arena de Xolara |   |--Battle-ROM |   |--Academia de MechWarriors de Sun Zhang |   |--Ciudad Solaris-Zona Internacional |       |--UN COLOR, UN DESTINO |       |--LOS MERODEADORES DE MONTGOMERY |       |--BARCELONA BLUES |       |--LOS CABALLEROS DE CAMACHO |    |--Galatea, la Estrella del Mercenario |   |--Biblioteca del ICNA |   |--Parada Militar, Ciudad Imperial, Luthien |   |--Defiance Industries, Hesperus II |   |--Hellespont 'Mechs Works, Planos de Construcción |   |--Parlamento de la Liga, Atreus |   |--Mercado Negro de Partheria, Murchison |   |--Equipo del Doctor B. Banzai |   |--Skobel MechWorks |    |--Núcleo de Memoria de Helm |   |--El Espíritu de la Perditecnia, Foro de Proyectos |    |--Primer Circuito     |--Hilton Head, Planeta Tierra         |--Normas Generales del foro Punto Nadir         |--Solicitudes al Foro Punto Nadir   |
+|
+|
+|
+|
+Crea tu foro  |  © phpBB  |  Foro gratis de asistencia  |  Denunciar un abuso  |  Cookies  |  ForoActivo.com
+|

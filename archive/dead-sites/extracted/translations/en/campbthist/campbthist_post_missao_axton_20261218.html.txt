@@ -3,255 +3,34 @@ Source file: pages/campbthist/campbthist_post_missao_axton_20261218.html
 Title: Campanha Battletech Histórias: missao-axton
 Source URL: https://www.campbthist.club/post/missao-axton
 Source language: Portuguese (pt)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 15273 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (15273 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://www.campbthist.club/post/missao-axton
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/campbthist/campbthist_post_missao_axton_20261218.html
-TITLE: Battletech Campaign Stories: missao-axton
-top of page
-Login
-Home
-What is it?
-Rules
-Prelude
-Inner Sphere Missions
-Exodus Missions
-Posts
-Podcast
-Groups
-Chronology
-Members
-My Hangar
-Files
-Quiz
-Map Creation
-More
-Use tab to navigate through the menu items.
-All Posts
-First War of the Succession
-Second War of Succession
-Exodus
-Search
-EXODUS: Axton Mission
-Fernando Medalha
-June 17th
-9 min read
-Updated: Jul 1
-Battletech Campaign Stories - Clans
-Bear Trap
-Axton - 2784, June 28
-Location of the System in the Inner Sphere
-Solar System
-Technical Information
-AXTON
-|
-​
-|
-AXTON SYSTEM
-|
-​
-|
-Star Type (cooldown time)
-|
-K2V (176 hours)
-|
-Charging Station
-|
-Zenith, Nadir
-|
-PLANET AXTON
-|
-​
-|
-Belonging Faction
-|
-Capellana Confederation
-|
-Type of Planet
-|
-Terrestrial
-|
-Diameter
-|
-13,984.0 km
-|
-Position in the System
-|
-3 (0.490 AU)
-|
-Time to Jump Point
-|
-4.9 days
-|
-Length of the Year
-|
-0.9 Earth year
-|
-Length of Day
-|
-20 hours
-|
-Surface Gravity
-|
-1.0g
-|
-Atmosphere
-|
-Breathable
-|
-Atmospheric Pressure
-|
-Standard
-|
-Atmospheric Composition
-|
-Nitrogen and Oxygen, plus waste gases
-|
-Equatorial Temperature
-|
-22ºC
-|
-Surface Water
-|
-50%
-|
-Greater Native Life
-|
-Reptiles
-|
-Satellites
-|
-Jeremiah (giant)
-Greenback (medium)
-|
-Territories (Capital City)
-|
-Magdalena
-Capital: Barros
-Momposina
-Christmas
-Regrets
-|
-Population
-|
-964,584,621
-|
-Industrial Socio Level
-|
-Technological Sophistication  B:
-Advanced world. Access to many new technologies; hosts universities; good medical care available (although most cutting-edge medical technologies are lacking); basic microelectronics industry.
-Industrial Development   B :
-Moderately industrialized. Can produce a limited quantity and range of complex products.
-Raw Material Dependency   B :
-Mostly self-sufficient. The system produces all necessary raw materials and can export a small surplus.
-Industrial Production A:
-High yield. The world has a broad industrial and commercial base capable of exporting most of its surplus production if sufficient space transportation is available.
-Agricultural Dependency   C :
-Modest agriculture. Most food is produced locally, although some agricultural needs depend on imports.
-|
-HPG Class
-|
-Class HPG type B
-|
-Source: MegaMekHQ
-Planet Axton
-Axton is a temperate, if somewhat cold, planet that is home to a modest industry and has more than enough raw materials to fuel them. Cold temperatures limit growing seasons and the availability of arable land, although it can still produce enough food to feed its population without relying on imports from nearby planets.
-The planet is home to one of the facilities of the Wangker Aerospace corporation, a manufacturer of aerospace fighters important for supplying the Terran Hegemony and the Federated Suns.
-An SLDF regiment, the 442nd Heavy Assault Regiment, was installed on the planet to protect this factory, which, during the events of the Amaris Civil War, was important in supplying the SLDF with aerospace fighters needed to break through the Terran Hegemony's Space Defense System.
-Source: sarna.net
-Attackers [AI MegaMek or GM]
-The Lions & Tigers - Former SLDF: Confederação Capellana
-Defender [Players]
-Sakhara Cadets & The Bears - SLDF
-Exodus A01C01M02 Home
-2:05
-2784, June 28 - Low Planetary Orbit - Northern Axton Region
+Source: https://www.campbthist.club/post/mission-axton LIVE FETCH: 20261218090000 UTC File: pages/campbtist/campcambbthis_post_mission_axton_20261218.html Title: Battletech campaign Stories: mission-axson top of page Login What is it?
 
-Aboard the Overlord-class Kiwi dropship, in the meeting room, the sound of engines roars in the background as the recently graduated Sakhara Academy cadets line up in position, when a veteran officer, with an expression marked by years of campaigning, takes the floor in a firm voice:
-– Pay attention, cadets!
-– Our orders came directly from General DeChavilier, at the request of Commander Kerensky himself!
-The silence is absolute. The name Kerensky imposes more weight than any tactical weaponry.
-– We received a message from the 442nd Regiment. Colonel Mondevililov refuses to follow Kerensky's Plan, and two of his battalions, The Lions and The Tigers, have sworn loyalty to the Capellans. They had been on the planet long enough to be influenced by propaganda and pressured by local leaders, perhaps even under the influence of Maskirovka... in the end, they came to believe that it was the right choice. It's not up to us to judge them.
-– But Major Soult and his third battalion, The Bears, remain loyal to the SLDF. The problem is that they are isolated, with no access to space ports, no chance of evacuation, easy prey for their former compatriots. And that's where we come in!
-The officer points to a hologram of Axton's planet, more precisely in a volcanic area mixed with ice in the northern region, where signs of conflict flash across the region.
-– Our mission is simple: reinforce the Bears, stabilize the extraction zone and ensure everyone makes it out alive. Our transports will be busy with evacuation procedures. And you cadets… will hold the line until they're ready to take off!
-He looks at each of you seriously.
-– It’s not an exercise! It's not a simulation! It's your first real mission! And perhaps, the only chance those soldiers have!
-The dropship's alarm sounds as it begins planetary re-entry procedures.
-– Do what you were trained to do! And come back in one piece!
-Situation
-The SLDF's 442nd Heavy Assault Regiment, under the command of Colonel Mondevililov, refused to follow the SLDF and joined the Capellan Confederation. Unlike other SLDF commands that also did not follow the Fleet, instead of remaining neutral or providing assistance, Colonel Mondevililov prevented part of his formation, The Bears, loyal to the SLDF and led by Major Soult, from joining Kerensky's dream.
-The Bears battalion took refuge in the north of the planet, awaiting the arrival of DropShips and JumpShips that never left their routine maintenance in Khatil, in AFFS space.
-As part of the SLDF extraction group, the trainees (players), now SLDF cadets, must hold off the advance of former SLDF members who plan to capture The Bears until the entire battalion is safely inside SLDF transports.
-Note: mission based on the short story “When the Bears Left” by Dan C. Duval. In the original version, it takes place 10 days before the start of the Exodus (05.11.2784), but the required jump distance between Axton and New Samakand is impossible to accomplish in just 10 days (even with Recharge Stations or changing Jump Ships). For this reason, 10 days were considered before the order of the Exodus (07/08/2784), increasing the time to four months.
-|
-Game Setup
-Use the MegaMek program, https://megamek.org/ to serve as a base for the game.
-For in-person games, place map sheets as similar as possible to the map shown above.
-Forward: Team 1 [GM]: The Lions & The Tigers - Former SLDF
-Defender: Team 2 [Players]: Sakhara Academy Cadets - SLDF.
-Defender: Team 2 [Players]: The Bears (Catapult) - SLDF
-Defender: Team 2 [Players]: The Bears (Kinet Lat) - SLDF
-Map
-Download Map for MegaMek
-32x17 Fire and Ice 1 and 2 .zip
-Download ZIP • 2KB
+Atmospheric Pressure  Standard  Atmospherical Composition  Nitrogen and oxygen, more waste gases  Equatorial temperature  22°C  Surface water  50%  More native life  Reptiles  Satellites  Jeremiah (giant) Greenback  Medium  Territories  Capital  Magdalena  Capital  Barbershop  Weighty Christmas  Population  964.584.621  Industrial society  Technological sophistication  Advanced World  Access to many new technologies  Space universities  good medical care  Available  Most of the cutting-edge technologies  The basic microelectronics industry : There is a modern industrial development  B: Moderate industrialized  Can produce a wide range of complex industrial products  A limited range of industrial products can produce a large number of products   Commercial and commercial exports  The world's largest car manufacturing and transportation system  C: Small and large exports are needed 
 
-Two standard size maps 16x17 Fire and Ice 1 and Fire and Ice 2 from MegaMek, as shown above.
-Attention:  the bridge on the Fire and Ice 2 map  has only 2 CF; change to 120 CF (Game Options: CF for Bridges).
-Environmental Conditions
-Gravity: 1.00g;
-Temperature: 0ºC (cold region with slight volcanic activity);
-Period: morning (6 hours);
-Visibility: daytime (natural lighting) with light fog [+1 MP cost per hexagon].
-Capellana Confederation
-ATTACKER [MegaMek's GM or AI]
-Former SLDF: Confederação Capellana - The Lions & The Tigers
-The 442nd Heavy Assault Regiment is an SLDF regiment that survived the conflicts of the Periphery Uprising and the Hegemony Campaign by not having an active role in these conflicts, maintaining its original homogeneous composition:
-1st Battalion: The Lions, made up of Atlas AS7-D units.
-2nd Battalion: The Tigers, made up of STK-3F Stalker units.
-3rd Battalion: The Bears, made up of CPLT-C1 Catapult units (see Defender).
-The Attacker's Force is made up of 100% of the BV of the Defender's Force, with approximately half being Atlas units and the other half being Stalker units, with 5/5 rookie pilots (they haven't seen much action since their formation).
-SLDF
-DEFENDER [Players]
-SLDF - Sakhara Cadets & The Bears
-This team is made up of three teams, with only Team Sakhara and Team The Bears (Catapults) counting towards the calculation of the opposing team's BV:
-Team Sakhara: formed by players who must control their pilots and units from the Campaign Record.
-Team The Bears (Catapults): players, as they wish, also control among themselves a boom (4 units) of CPLT-C1 Catapult with 5/5 novice pilots.
-Team The Bears (Kinete Lat): And finally, players, as they wish, also control Kinete Lat's Firestarter FS9-H unit, a regular 4/4 driver with Edge 2.
-New Players: join the Sakhara Team as another graduating cadet 5/5, Edge 1 and Reputation 1, choosing their unit according to the guidelines in Mission 01 Sakhara.
-Disembarkation
-Attacker [MegaMek's GM or AI]: Team 1, will land as follows:
-within 3 hexes of the east (right) edge on turn 1 with two Atlas units and two Stalkers units.
-within 3 hexes of the east (right) edge at the start of turn 5 with the rest of your units.
-Defender [Players]: Team 2, will disembark as follows:
-within 3 hexes of the west (left) edge on turn 1 with Team Sakhara.
-within 3 hexes of the center of the map on turn 1 with The Bears Team (Catapult).
-within 3 hexes of the east (right) edge at the start of turn 4 with Team The Bears (Kinete Lat). Then read:
-The communicator's static gives way to an allied voice:
-"– Lat here! I found them... they were from my spear... they all sided with the capellans!"
-A new noise: the heavy sound of a 'Mech dragging itself down the slope.
-"- We don't have time for conversation! The main force is approaching! I need cover now! I have an idea that could open the way for evacuation!"
-|
-Objectives
-Shoot the Bears! (Attacker): destroy The Bears (Kinet Lat) unit and prevent The Bears (Catapults) and Sakhara units from leaving the map before the end of Turn 10. (1 Point per unit);
-Protect the Bears! (Defender): exit the map from the west (left) edge with the Bears (Catapult) and Sakhara units from Turn 8 and before the end of Turn 10. (1 Point per unit);
-Smoke Screen! (Defender): The Bears (Kinet Lat) unit must survive until the end of Turn 10 and cannot leave the map under any circumstances. (2 Points);
-Knock down the Bridge! (Defender):  destroy the bridge (120 CF) in hex 2908. (1 Point or -1 Point if failed);
-Extraction
+Most food is produced locally, although some agricultural needs depend on imports. ➡️HPG class ➡➡️ HPG class type B ➡ Source: MegaMekHQ Planet Axton Axton is a temperate, though somewhat cold planet that houses a modest industry and has more than enough raw material to supply it. Low temperatures limit growing stations and the availability of arable land, although it can still produce enough food for its population without depending on planetary imports.
 
-No units can leave the map. Leaving the map (voluntarily or not) is considered destroyed. The Defending Team can only leave the map from turn 8 onwards (see Objectives).
-Match End Condition
-after the end of Turn 10 or when all units on one of the teams are deactivated.
-Special Rules
-Incapacitating Damage (optional):
-Highlander: no pilot will be lost in this Mission. If something happens, consider that he managed to escape death somehow, being rescued at the end of the Mission.
-Conclusion
-Exodus A01C01M02 Final
-2:18
-The Main Force arrives! There is no way to face it! You must flee immediately!
-The D ropShip’s engines  roar, gaining pressure for takeoff. Enemy fire explodes all around, shaking the fuselage.
-The ship begins to rise. But not everyone is happy
+The Lions & Tigers - Ex-SLDF: Confederacy Capellana Defender [Players] Sakhara & The Bears Cadets - SLDF Exodus A01C01M02 Beginning 2:05 2784, 28 June - Low Planetary Orbit - North Axton Region On board the dropship Kiwi, Overlord class, in the meeting room, the sound of the engines rags to the bottom as the newly trained cadets of Sakhera Academy line up in position, when a veteran officer, with an expression marked by years of campaign, takes the floor firmly:  Pay attention, cadets!  Our orders came directly from DeChavilier, at the request of Commander No Kerensky himself, the pressure of the silent voice.
+
+ But Major Soult and his third battalion, the Bears, remain loyal to the SLDF. The problem is that they are isolated, without access to space ports, without a chance of evacuation, an easy prey for their former compatriots. And that's where we come in! The officer points to a hologram of the planet Axton, more precisely in a volcanic area mixed with ice in the northern region, where signs of conflict flash across the region.  Our mission is simple: to reinforce the Beards, stabilize the extraction zone and ensure that everyone leaves alive. Our transports will be busy with evacuation procedures. And you guys, cadets... you'll hold the line until you're ready to evacuate! He's facing every ship of the world with a threat.  ?? It's a real opportunity to launch the Bear, and maybe the first and only chance for those soldiers to return to the planet!  It'll be the first time they've had to do so! ‬ And the first, the first ever, the last time they have to do! ‭ ‬
+
+The SLDF's 442nd Heavy Assault Regiment, under the command of Colonel Mondevililov, refused to follow the SLDF and joined the Capellan Confederation. Unlike other SLDF commands who also did not follow the Fleet, instead of remaining neutral or providing assistance, Colonel Mondevillov prevented part of his formation, the SLFF's loyal The Bears, led by Major Soult, from joining Kerensky's dream. The Battalion The Beards took refuge in the north of the planet, awaiting the arrival of the DropShips and JumpShips who had left their routine maintenance at Khatil in AFFS space. As part of the SLFS' extraction group, the trainers (players) of theSLDF, now the SLF, must ensure that the former members of the Bears are safe from advancing until they capture all the transport personnel within the SLFL's space.
+
+Note: Mission based on the story When the Bears Left by Dan C. Duval. In the original version, it takes place 10 days before the start of the Exodus (05.11.2784), but the required jump distance between Axton and New Samakand is impossible to complete in just 10 days (even with Charging Stations or switching the Jumping Ships). For this reason they were considered 10 days prior to the Exodus order (08.07.2784).
+
+Attention: the Fire and Ice 2 map bridge is only 2 CF; change to 120 CF (Game Options: CF for Bridges). Environmental conditions Gravity: 1,00g; Temperature: 0oC (cold region with slight volcanic activity); Period: morning (6 hours); Visibility: daylight (natural lighting) with light fog [+1 MP cost per hexagon]. Confederacy Capellana ATACANTE [GM or IA of MegaMek] Ex-SLDF: Confederation units - The Lions & The Tigers The 442nd Heavy Assault Regiment is an SLDF regiment that survived the formation of the Periphery Uprising (Periphery) and the Confederation of the Hegemonia Revolt (HEFD) and is composed of the other half of the Confederace's (Hegemonians) Defence Campaign (CMP) by a newly formed, active force of approximately 3 units, comprising the St. Battalion, the Stort, the SS, the STORK, the ATL, and the Sturgeon, and its other half-Battery force (S: A.S.S.: A.C.S:S:A.S, 1st, 1/555)
+
+SLDF - Cadets of Sakhara & The Bears This team is composed of three teams, with only Team Sakhra and Team The Beards (Catapults) counting for the calculation of the BV of the opposing team: Team Sahara: formed by the players who must control their drivers and their units from the Campaign Register. Team The bears (Catapult) : the players, as they wish, also control among themselves a throw (4 units) of Catapult CPLT-C1 with new drivers 5/5 units. Team the Bears (Lat Kinete): and finally the players as they please, also manage Firestarter FSH from Kinembar-Lattara east, a regular 4/4 pilot 2.
+
+In the first round, the team will be in the middle of the map, in the first half of the first quarter, in three hexagons of the west edge (left) with Team Sakhara. In the third quarter, they will be at the center of the Map, in turn 1 with Team The Bears (Catapult). In the beginning of the fourth quarter, we will be able to see the hexagon of the east edge.
+
+The Defender Team can only leave the map from turn 8 (see Objectives). End of the Game condition after the end of Turn 10 or when all units of one of the teams are disabled. Special Damaging Rules (optional): Highlander: No pilot will be lost on this mission. If something happens, consider that he managed to escape form death by being rescued at the end.
+
+A voice cut the radio with familiarity and urgency:  Lat here! I used flamers in the ice of lava plates! Improvised cover! Consider a present! Everyone is surprised by the voice of Kinete Lat in the communicators. My 'Mech is badly damaged... only the flamers remain and one leg is damaged ... but it must be enough! Enveloped in the fog he himself created, Kinete appears to be wandering, piloting a sucking carcass that barely holds  but still advances! Fight! In the dropship hangar, the Soult Major ran:  ?? Keep the door open! run to the bar!  Get ready to receive!  Through the Kinet Firm, the ghost of the lone 'Meche was ready to go through the ram, but he was not able to resist the shock, but the next step, the Major's 'Mecha's' move, and the next move, the ship's load was to be broken.  The Major' s s s load, but it was not to be burned, and he was able to break the walls. ‬
+
+The fog allowed a transport to return and rescue those who could not board on time. No one was left behind today! ... Ten days later, a few jumps away from Axton, a priority message arrives from the SLDF high command on the DropShip communicators. Major Soult sighs of relief.  Navigator! Traces a new destination: New Samarkand!, orders. On one screen, everyone can see a single and shocking word: EXODUS! Campaign registration ATENCE: do not use Campaigns Rules except for the Missions and Recommands rules. Follow the rest of the instructions in this topic.
+
+There are no other rewards for this Mission. Battle of the Cadets Created by: Fernando C. M. Suggestions, reviews and compliments email to: campbthist@gmail.com Tags: Battletech Campaign Stories MegaMek Battletex Exodus Recent Posts See all Sakhara I (History) campbtist@ gmail. com Battletec Campaigns Stories© - Created on 10/06/2022 Proudly developed by Rosemberg A. F. With support from Fernando C M. We are part of the Battleteche group Brazil Community of Battletez MechWarrior, Inc. Mech, Mech and Aero are registered trademarks of The Topps, Inc.. All rights reserved.

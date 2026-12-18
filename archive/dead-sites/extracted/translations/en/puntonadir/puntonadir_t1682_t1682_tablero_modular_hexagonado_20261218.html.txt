@@ -1,0 +1,34 @@
+# English translation (machine translation)
+Source file: pages/puntonadir/puntonadir_t1682_t1682_tablero_modular_hexagonado_20261218.html
+Title: Tablero modular hexagonado
+Source URL: https://puntonadir.foroactivo.com/t1682-tablero-modular-hexagonado
+Source language: Spanish (es)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (13001 characters)
+Translation date: 2026-12-18
+---
+Source: https://point-admin.foroactive.com/t1682-tablet-modular-hexagonated LIVE FETCH: 20261218090000 UTC FILE: pages/point-addmin/pointed_t1682_t-1682_tablet_module_hexagonal_20261218.html TITLE: Modular hexagonous board: Do you want to react to this message? Register in the forum with a few clicks or log in to continue.
+
+After a lot of rounds, I'm contacting some CNC machining companies to see the production cost of elements to assemble 3D boards/maps. The idea is to make a small hexagonal stackable modular block in the form of a hexagon on some kind of economical material. The doubt arises when I think about the size of each module. In principle, as we commented on the 3D city thread, the height would be around 2-3cm. The question is in the radio of the hexagen: 1. do I do it so that it is compatible with the maps we all have at home (3.5cm wide)?
+
+If it were for me, who don't have much material, I'd prefer option 2, because it allows a lot of room to make the heights of mountains or valleys have fewer edges and if I could model each area better it would be more realistic. But doing them for conventional maps would mean putting hexagonal heights where giving a realistic shape would be harder, except that making a landscape for for forests of this size would be almost impossible.
+
+Now, as I move to 3D mapping, I would go for a hexagon size larger than the size of the maps, so that it's more "realistic" and the terrain feels better (for hard abstractions we already have the paper maps), and so that we can incorporate elements like forests (like commentary) and so on. Another reason could be to give the terraine more versatility, which is useful for other games/environments. And with this last link to the question of whether to buy a hexazone of that kind. The answer is that I would love to buy this kind of a scenario, but I don't have room at home to store it, so I see it more suitable for player clubs, which have more space and media. In that case, it does not recommend the Lunagon Game, but it does recommend the game for my game.
+
+I would make it compatible with the maps we all have at home (3.5cm wide) because I would be selling something compatible with commercial measures and you would make a lot more.Is it necessary to incorporate forests into mountains?
+
+But I've already been told by a company that works with polyester, and the price is prohibitive, 0.8€ per hexagon cut... So this line of work is almost ruined. I'm going to design several models in 3D holes to see as soon as I budget them... I like I don't like it. I like it I don 't like this.
+
+For board I recommend injected polystyrene since the extruded one, the balls, is a hexagon cutting tool. We printed a hexa-shaped scheme in a transparent one where only the hexagonal joining points were marked and partly the sides that converge at the point, we cut them and put them on the polystylene we spray mark. Then, with a hand cutter (or you make a flat board like we did in another club) that can be worth in any electronics store about 15 layers you start cutting. You're not going to get exactly right but it doesn't matter much as long as you don't deviate too much. Once you cut the base, you make the marbles in the base.
+
+The sides we paint them brown when they're not steep. If you want a zone not to be scalable by a meko, you paint it grey and you say it's cliffed and you can't climb it like that except by using hand and foot actuators. The idea I had for the setup contest and that I didn't do was, using the hexagon patterns you can find on the internet, to put together several hexagons of 1.75 and to shape it with massel, respecting the central space that would be the size of a standard Bt peen. Then, depending on the type of forest, paint the massel light green or dark green and in the junction of the peen, place a peen with a clay: (Messagons)   Messagones  messagone 
+
+Of course, if I started from zero, the ideal would be to make the larger hexagons (which is what I like best), but given that the end is commercial, the big handicap is, as Rinahe says, the space it takes and also the compatibility, because making it large would limit its use to clubs or people who have a lot of space, while the smaller ones would be more easily stacked up and the target audience would be larger... The topic of hot or cutting it by hand I've dropped it because it takes a lot more time. The idea is to reproduce it by other means, it's still to be seen.
+
+Your reference for all this must be Hasbro's heroscape, look at the internet images are impressive https://www.google.es/search?q=heroscape&client=firefox-b&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjZLqyYfNAhWC6xQKHXxnAsMQSAQSQIHw&biw=1876&bih=994&dpr=0.9 A few years ago it was unlisted but sold very well from the point of view of making maps for all kinds of role-playing games and all kinds, lots of professional batch games on these tables:
+
+If anyone is interested, I can make a hexagon trick the size of maps for Battletech. I like it. I don't like it! I don 't like 'em! Sponsored content! Subject: Re: Modular hexagonal board!
+
+Changing to: Select a forum, GHP link, Enrollment, BattleTech in general, Wolffnet, ComStar News Bureau, CNB, News and News, Solaris VII, the World of Games, Valhalla, Coliseum, ARENA, Death Duel at the Tritor, ARENNA, My pleasure in an eight-day war, Xolara Arena, Battle-ROM, Academy of MechWorks, Sun Zhang, the City of Solaris, the International Zone, the Color of the World, the Beauty, the Meroidity of the Monarchy, the League of the Blue, the Park of the Imperial Caminoes, the Black Sea, the Museum of the Museum, the Palace of the Arts, the National Museum of War, the Imperial Museum of Natural History, the Walls, the War Museum, and the Museum.
+
+Banzai, Captain America, Captain Earth, Captain Planet Earth, General Rules of the Nadir Point Forum, Applications to the Nadira Point Forum and create a forum and support free forum and report any abuse of cookies and free forum.

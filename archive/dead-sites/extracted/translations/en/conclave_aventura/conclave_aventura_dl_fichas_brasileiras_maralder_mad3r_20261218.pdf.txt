@@ -3,162 +3,34 @@ Source file: pages/conclave_aventura/conclave_aventura_dl_fichas_brasileiras_mar
 Title: Fichas+Brasileiras+-+maralder+MAD3R.pdf
 Source URL: https://www.mediafire.com/file/ork9zd7agv98j1e/Fichas+Brasileiras+-+maralder+MAD3R.pdf/file
 Source language: Portuguese (pt)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 15079 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (15079 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://www.mediafire.com/file/ork9zd7agv98j1e/Fichas+Brasileiras+-+maralder+MAD3R.pdf/file
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/conclave_aventura/conclave_aventura_dl_fichas_brasileiras_maralder_mad3r_20261218.pdf
-TITLE: Fichas+Brasileiras+-+maralder+MAD3R.pdf
-Model: Marauder MAD-3R
-Movement Points TONNNAGE: 75
-                                        Heavy
-Walking: 4 CATEGORY: Inner Sphere
-Running: 6 TECHNOLOGY:
-Skipping: 0
-Weapon Inventory +0 +2 +4
-Qnt Type Location Damage Min Curt M�d Long
-1 PPC (BE) 10 3 6 12 18
-1 PPC (BD) 10 3 6 12 18
-1 Autocannon 5 (DD) 5 3 6 12 18
-1 Medium Laser (BD) 5 -- 3 6 9
-1 Medium Laser (BE) 5 -- 3 6 9
-Type of Ammunition Loads
-* Autocannon 5 20
-2D6 Location 2D6 Location
-2 Central Back 8 Left Back
-3 Right Arm 9 Left Leg
-4 Right Arm 10 Left Arm
-5 Right Leg 11 Left Arm
-6 Right Back 12 Head
-7 Central Back
-Model: Marauder MAD-3R
-Movement Points TONNNAGE: 75
-                                        Heavy
-Walking: 4 CATEGORY: Inner Sphere
-Running: 6 TECHNOLOGY:
-Skipping: 0
-Weapon Inventory +0 +2 +4
-Qnt Type Location Damage Min Curt M�d Long
-1 PPC (BE) 10 3 6 12 18
-1 PPC (BD) 10 3 6 12 18
-1 Autocannon 5 (DD) 5 3 6 12 18
-1 Medium Laser (BD) 5 -- 3 6 9
-1 Medium Laser (BE) 5 -- 3 6 9
-Type of Ammunition Loads
-* Autocannon 5 20
-2D6 Location 2D6 Location
-2 Central Back 8 Left Back
-3 Right Arm 9 Left Leg
-4 Right Arm 10 Left Arm
-5 Right Leg 11 Left Arm
-6 Right Back 12 Head
-7 Central Back
-Model: Marauder MAD-3R
-Movement Points TONNNAGE: 75
-                                           Heavy
-Walking: 4 CATEGORY: Inner Sphere
-Running: 6 TECHNOLOGY:
-Skipping: 0
-Weapon Inventory +0 +2 +4
-Qnt Type Location Damage Min Curt M�d Long
-1 PPC (BE) 10 3 6 12 18
-1 PPC (BD) 10 3 6 12 18
-1 Autocannon 5 (DD) 5 3 6 12 18
-1 Medium Laser (BD) 5 -- 3 6 9
-1 Medium Laser (BE) 5 -- 3 6 9
-Type of Ammunition Loads
-* Autocannon 5 20
-2D6 Location 2D6 Location
-2 Central Back 8 Left Back
-3 Right Arm 9 Left Leg
-4 Right Arm 10 Left Arm
-5 Right Leg 11 Left Arm
-6 Right Back 12 Head
-7 Central Back
-Model: Marauder MAD-3R
-Movement Points TONNNAGE: 75
-                                           Heavy
-Walking: 4 CATEGORY: Inner Sphere
-Running: 6 TECHNOLOGY:
-Skipping: 0
-Weapon Inventory +0 +2 +4
-Qnt Type Location Damage Min Curt M�d Long
-1 PPC (BE) 10 3 6 12 18
-1 PPC (BD) 10 3 6 12 18
-1 Autocannon 5 (DD) 5 3 6 12 18
-1 Medium Laser (BD) 5 -- 3 6 9
-1 Medium Laser (BE) 5 -- 3 6 9
-Type of Ammunition Loads
-* Autocannon 5 20
-2D6 Location 2D6 Location
-2 Central Back 8 Left Back
-3 Right Arm 9 Left Leg
-4 Right Arm 10 Left Arm
+The following is the list of the official languages of the European Union: the European Communities, the European Economic Community, the United Kingdom, the Republic of Moldova, the Czech Republic, the Slovak Republic, Slovakia, the Netherlands, the Kingdom of the Netherlands and the Republic, and the Slovakia.
 
-5 Right Leg 11 Left Arm
-6 Right Back 12 Head
-7 Central Back
-Movement Points Artillery:_____ Piloting: ____ OOOO OOOOO OOOOO OOOOO OOOO
-                                                                                                                           OOOO OOOOO OOOOO OOOOO OOOO
-Walking: 4 Damage received: 1 2 3 4 5 6 OOOO OOOOO OOOOO OOOOO OOOO
-Running: 6 Awareness: 3 5 7 10 11
-Skipping: 0 OOOO OO OOOOO OOOO
-                                                                                                                                               OOOOO
-                                  TONNNAGE: 75 OO.             OOOOO OO
-                                  TECHNOLOGY:
-                                  Inner Sphere (x) Clans ( )
-Qnt Type Location Heat Damage Min Curt M�d Long
- 1 PPC
- 1 PPC (BE) 10 10 3 6 12 18 OOO OOO
- 1 Autocannon 5 (BD) 10 10 3 6 12 18 OOO OOO
- 1 Medium Laser (DD) 1 5 36 12 18 OOO OOO
- 1 Medium Laser (BD) 3 5 --3 6 9 OOO
-                     (BE) 3 5 --3 6 9 OOO OOO
-                                                                                                                                    OOO OOO
-                                                                                                                                                          OOO
-Weapon Ammunition Available / Used OOOO
-                                                                                                                                               OOOO
-*Auto Cannon 5 10 OOOO OOOO
-                                                                                                                                    OOOO OO OOOO
-          1 Shoulder 1 Life Support 1 Shoulder 30
-1-3 2 Arm Actuator 2 Sensors 2 Arm Actuator
-                                     3 Cokpit 1-3 3 Forearm Actuator 29
-          3 Forearm Actuator 4 Scroll Again.                                 4 PPC
+TONELING MOVEMENT PONTS: 75 Heavy Moving: 4 CATEGORY: Interior Sphere Current: 6 TECHNOLOGY: Jumping: 0 Inventory of weapons River +0 +2 +4 Qnt Local Type Dano Min Curt M d Long 1 PPC (BE) 10 3 6 12 18 1 P PC (BD) 103 3 6 6 12 12 181 Autocanh the 5 (DD) 5 3 6 18 1 Laser M dio 5 -- 3 6 9 1 Laser m dio 5 - 3 6 1 Laser type of the load * Autocan h the 5 20 2D6 Local 2D 6 Local 2 Dorso Central 8 Dorso Left 3 Right 9 Left 4 Right 10 Right 10 Left 5 Right Brazing Right 6 Right 6 Left Dorso Corso Central 12 Corso Modo 7 T T TORSO Central: CTU: MORSO MORT: MORE MORTO: MERTO: CUTT: CTO: DAN MORTA: MIRTO: REDO: MURTO: TORS: MRO: M
 
-4 PPC 5 Sensors 5 PPC 28
-          5 PPC 6 Life Support 6 PPC
-          6 PPC 1 Medium Laser 27
-          1 Medium Laser 1 Reactor 2 Roll Again.
-          2 Scroll Again.                 2 Reactor 26
-                                  1-3 3 Reactor 4-6 3 Roll Again.
-4-6 3 Roll Again.                       4 Gyroscope 25
-                                            5 Gyroscope 4 Roll Again.
-          4 Scroll Again.                 6 Gyroscope 5 Roll Again.                                                                   24
-          5 Scroll Again.                 1 Gyroscope 6 Roll Again.
-          6 Scroll Again.                 2 Reactor 23
-                                                                                       1 Autocannon 5
-          1 Ammunition (AC5) 20 4-6 3 Reactor 2 Autocannon 5 22
-          2 Scroll Again.                                                  1-3 3 Autocannon 5
-1-3 3 Roll Again.                       4 Reactor 4 Autocannon 5 21
-          4 Scroll Again.                 5 Scroll Again 5 Scroll Again.
-          5 Scroll Again.                 6 Roll Again 6 Roll Again.                                                                     20
-          6 Scroll Again.                                                            1 Scroll Again.
-          1 Scroll Again.                     Reactor: 2 Roll Again.                                                                     19
-          2 Scroll Again.              Gyroscope:
-                                                                             4-6 3 Roll Again.                                                                           18
-4-6 3 Roll Again.                       Sensors:
-                                  Life Support: 4 Roll Again.                                                                   17
-          4 Scroll Again.                                                            5 Scroll Again.
-          5 Scroll Again.                                                            6 Scroll Again.                                                                     16
-          6 Scroll Again.
-                                                                                                                                                                           15
-          1 Hip
-          2 Upper Actuator 14
+1 PPC (BE) 10 3 6 12 18 1 PCP (BD) 10 6 6 12 12 18 One Autocanh the 5 (DD) 5 3 6 612 18 1 Laser M dio (Bd) 5 -- 3 6 9 1 Laser m dio (BE), 5 --3 6 9 9 Type of Municipal Load * Autocan h the 5 20 2D6 Local 2D 6 Local 2 Central Dorso 8 Left Dors 3 Bra Right 9 Left Leg 4 Bra Right 10 Bra Left Leg 5 Right Leg 11 Bra Left leg 6 Right Dors 12 Cabe to 7 Central Dorsa Model: Marauder MAD-3R Points of movement TONELGEM: 75 Walking: 4 CATEGORIA: Local Sphere Length: 6 TCDN: Salting: 0 Invented River Arms Q0 + 12 + 12 M M 3 M 3 D 10 M 3 3 M 6 D 10 D 10 3 M 5 D 10 10 D 6 M 3 B 3 M 4 D 10 C 3 M 10 D 1 M 3 C 3 D 6 D 6 3 M 9 D 10
 
-3 Lower Actuator
-          4 Foot Actuator 30 Shutdown.                       13
-          5 Sinks
-          6 Heatsinks 28 Ammo Explosion (Suspension 8+) 12
-                                                                                                                                    26 Shutdown (sleep 10+)
+* Autocanh the 5 20 2D6 Local 2D 6 Local 2 Back Central 8 Back Left 3 Bra the Right 9 Left Leg 4 Bra the right 10 Bra the Left 5 Left Leg 5 Right 11 Bra the left 6 Right Back 12 Head to 7 Back Central Movement Points Artillery:_____ Pilot: ____ OOOOOOOOOOOO OOOOOOOO OOO OOOO OooOOO Walking: 4 Dano received: 1 2 3 4 5 6 OOO 0OOO Running: 6 Consciousness: 3 5 7 10 11 OOO
+
+Jumping: 0 OOOO OOOOOO TONELATION: 75 OOO OOOOO Technology: Inner Sphere (x) Clans ( ) Qnt Local type Heat Dano Min Curt M d Long 1 PPC 1 P PC (BE) 10 10 3 6 12 18 OOO OOO 1 Autocanh the 5 (BD) 10 3 3 6 6 12 12 18 oOO OO 1 Laser M dio (DD) 1 5 36 12 18
+
+1 Laser M dio (BD) 3 5 - 3 6 9 OOO (BE) 3
+
+OOOO OOOO OOO OOO 1 Shadow 1 Life Support 1 Shade 30 1-3 2 Bra actuator the 2 Sensors 2 Bra Actuator the 3 Cockpit 1-3 3 Front actuator 29 3 Front Actuator 4 Re-role 4 PPC 4 P PC 5 Sensors 5 PPC 28 5 P PC 6 Life Support 6 PPC 6 P PC 1 Laser M dio 27
+
+1 Laser M dio 1 Reator 2 Role Again 2 Roles Again 2 Reator 26 1-3 3 Reator 4-6 3 Role again 4-6 3 Reore. 4 Giroscope Pio 25 5 Giroscpe Pio 4 Role Back. 4 Roles Back. 6 Giroscape Pio 5 Role back. 24 5 Roles back. 1 Giroscphe Pio 6 Roleback. 6 Roles again. 2 Reater 23
+
+1 Autocanh the 5 1 Muni o(AC5) 20 4-6 3 Rector 2 Autocanch the 5 22 2 Role Again. 1-3 3 Autocanhe the 5 1-3 3 Role again. 4 Rector 4 Autocanha the 5 21 4 Role Back. 5 Role back. 5 Rector 6 Roleback 6 Roles back. 20 6 Roli back. 1 Role re. 1 Rector: 2 Roliback. 19 2 Roles again. Giroscope pio:
+
+4 - 6 Re-role. 16 - 6 - Re-roll. 15 1 Squad 2 upper actuator 14 3 lower actuator
+
+4 P 30 Disconnect. 13 5 Disruptors 6 Disrupters 28 Explosives of mun (suspended 8+) 12 26 Disconnection (suspened 10+) 25 -5 points of motion 11 24 Modifier of +4 in firing. 10 23 Explossions of mun
+
+9 22 Disconnect (suspended the 8+) 20 -4 movement points 8 19 Muni explosion the (suspension the 4+) 7 18 Disconnection (suspensation the 6+) 1 Squadron 6 2 Upper actuator 17 Modifier of +3 in firing.
+
+3 Lower actuator 4 P actuator 15 -3 movement points 5 5 Dispersors 6 Dispersers 14 Disconnect (suspended the 4+) 4 13 Modifier of +2 in shots. 3 Diagram of 10 -2 movement points Transfer ncia 8 Modifier +1 in shuts. 2
+
+1 Battletech file translated, file n the official, for personal use by Erivaldo Fernandes. (Erivas)

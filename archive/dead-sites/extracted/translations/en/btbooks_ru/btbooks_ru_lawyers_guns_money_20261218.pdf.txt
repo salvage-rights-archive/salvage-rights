@@ -3,265 +3,114 @@ Source file: pages/btbooks_ru/btbooks_ru_lawyers_guns_money_20261218.pdf
 Title: Адвокаты, оружие и деньги / Lawyers, Guns and Money (Russian fan translation)
 Source URL: http://www.1.btfiles.z8.ru/manuals/RUS/SP_Lawyers_Guns_and_Money_Rus.pdf
 Source language: Russian (ru)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 41858 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (63661 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: http://www.1.btfiles.z8.ru/manuals/RUS/SP_Lawyers_Guns_and_Money_Rus.pdf
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/btbooks_ru/btbooks_ru_lawyers_guns_money_20261218.pdf
-TITLE: Lawyers, Guns and Money (Russian fan translation)
-,
-                      .              ( )
-                      .
-                      .
-                                    , , ,
-                                   , , , ,
-                                    , , ,
-                                    , , ,
-                      .             , , ,
-                                    , ,
-  BattleTech , , ,
-                     .             .
-   �FanPro Commandos� "" , ""
-                                          ,
-                                   .    �Commandos� 
-               "Dinus"
-                                    .
-          "Duke"
-    �2003 WizKids LLC.   . CLASSIC BATTLETECH�, BATTLETECH�, 'MECH�,
-BATTLEMECH� WK Games� 
-                                                            .
-                                                    .
-                                                             - 1 -
-  � � � � 
-1- 1-
- , , � � 
-      - (2/2) - (3/2)
-                                               WHM-7M Warhammer BLR-3M Battlemaster
-      - (3/3) (4/3) AWS-9M Awesome
-                                               MAD-5D Marauder (4/3) AXM-1N Axman
-      - (3/2) (3/2) ARC-5R Archer
-                                               STK-5S Stalker
-         (3/3) ,
-                                               WVR-7K Wolverine � � 
- , � � (3/3) CP-10-Z Cyclops
-      - (3/3) (4/3) ZEU-6S Zeus
-                                               CRD-5M Crusader (2/3) GHR-5H Grasshopper
-         (4/3) ARC-4M Archer (4/2) HBK-4G Hunchback
-         (3/3) WHM-7M Warhammer
-         (3/2) MAD-5S Marauder, � � 
-                                                                           (3/2) PXH-3K Phoenix Hawk
- , � � C.C.   (4/3) WLF-1 Wolfhound
-      - (3/3) TR-1 Wraith (4/3) JA-KL-1532 Jackal
-         (4/3) ASN-23 Assassin (3/3) LCT-3M Locust
-         (4/4) MON-67 Mongoose
-         (5/4) LCT-1E Locust 2-
-2- , � � 
-                                                                           (4/3) OTL-5M Ostsol
-   , (3/3) GRF-3M Griffin
-                                              �- � (4/3) KW1-LH2 Lineholder
-                                                                         .  (4/3) LNX-9Q Lynx
-      - (3/2)
-                                               HCT-5S Hatchetman, � � 
-                                                                           (3/4) CPLT-C1 Catapult
+SoURCE: http://www.1.btfiles.z8.ru/manuals/RUS/SP_Lawyers_Guns_and_Money_Rus.pdf LIVE FETCH: 20261218090000 UTC FILE: pages/btbooks_ru/btbook_lawyers_money_20261218.pdf TITLE: Lawyers, weapons and money / Lawyors, Guns and Money (Russian fan translation) Lawyists, weapons, and money - 1 - LAWLED AUTHORS Charles Wilson Theodor Wilson Developers of the screenplay by R. Taylor Taylor Theodor Wilson Theodor WILSON Assistant to the authors of the R.
 
-(3/2) CGR-3K Charger (4/4) WTH-1 Whitworth
-         (4/3) SNK-1V Snake (4/3) TBT-5N Trebuchet
-         (3/3) VND-3L Vindicator (4/3) DV-6M Dervish
- , � � 
-      - (3/3) AS7-D Atlas, � � 
-         (4/3) AWS-8Q Awesome (3/3) WSP-3M Wasp
-         (4/3) BNC-3E Banshee (4/3) COM-5S Commando
-         (2/3) DRG-1N Dragon (3/2) FNHK-9K1A Falcon Hawk
- , � � (3/3) PNT-10K Panther
-      - (3/3)
-                                                                  3-
-                                               HCT-5S Hatchetman
-         (3/3) PXH-3D Phoenix Hawk, � � 
-         (3/3) GRF-3M Griffin - (3/3) GLT-5M Guillotine
-         (4/3) WSP-1D Wasp (4/3) TMP-3M Tempest
-                                                                           (3/2) GOL-3M Goliath
-3- (3/3) LGB-7Q Longbow
- , � � , � � 
-      - (3/3) (4/3) TDR-7M Thunderbolt
-                                               BJ2-OC Blackjack (4/3) SHD-5M Shadow Hawk
-         (3/2) MHL-X1 Marshal (4/3) RFL-5M Rifleman
-         (3/3) HEL-3D Helios (3/3) WVR-7D Wolverine
-         (4/3) MLN-1B Merlin
-                                                                   , � � 
- , � � (4/3) TLN-5W Talon
-      - (3/3) (4/3) SPR-5F Spector
-                                               ASN-21 Assassin (5/4) HSR-400-D Hussar
-         (4/3) ENF-4R Enforcer (5/4) SDR-8M Spider
-         (5/4) CLNT-2-3T Clint
-         (4/3) JR7-D Jenner
- , � � 
-      - (3/2)
-                                               SCP-10 Scorpion
-         (4/3) JR7-K Jenner
-         (4/3) RVN-3L Raven
-         (3/3) SDR-7M Spider
-- 2 -
- 1: ,
-                                 ,
-                                 , ,
-                                   ,
-: .
- : .                             ,
-: 25 3067
-: , 20-21 3067 .
-                                 , , ,
- !                                - 5- .
-          ,
-                                   ,
-                                 ,
-                                   .
-  , ,
-, .
- :
-                                           ,
-   "Antietam Creek", .
- , 11 2767 . 11
-                                 2767, , 2- 83-
-2- , 83- : -1, ,
-      -1, - 6. ,
-                                  .
- 5- ,
-         �Antietam Creek�: 6, - ,
-      1.                       /olossus
-                                 .  ,
- 6:-1,
-      .                          ,
-                                      .
--1: 6, ?
- 6: ... -1, .                 ,
-                                       ,
-        , .
-        .                        . , ,
--1: 6, , .                          ,
+The Wilson Brothers thank Scott Scepku Taylor, Ray Gideon Arrastia and Randall Bills for all their advice, assistance and hard work during the release of this project. A separate thank you Commandos for testing and promoting this project on the world wide web. ©2003 WizKids LLC. All rights are registered. CLASSIC BATETECH®, BATTLETECH ®, 'MECH® and BATTLECH® are registered trademarks in the United States of America and other countries. Printed in the Russian Federation. - 2nd Battalion - MADMARADMADMASTER MADDAMER MADNER MAMARADDASTERMARDAM MADRADMER MACHERMARMARK (3-33) MADSTERMAN MADERMAN (3-3-33) (March 3-33) - MDRAMMARCHER MERMERMEN (3-32) - MERCERMASERMAL (3-34) - MEMERMART MERRADER MEMARCHTERMER (3-35) - MESTERMALER MESERCY MER (3-43) - The French officer of the MERDAMMAN (MERC) and the officer of MERNAL (M) and MERLARCHARMAN (4-33) and the MEMBERMER (MARCERRAMMER) for the officer (MART) and his wife, who is the wife and mother of the first wife of the former President of the President of Canada.
 
-6, ,
-       .                             .
- 6: ... -1.
-      6.                               ,
--1: , , .                         .
- 6: , .   19,
-      , . 7,
-      , 9 - , , -
-       CP, , , .
-         .                          - ,
--1: , ?                         , .
- 6: -1, 44-
-      62. ,
--1: , ,
-                                   ,
-          ?                            (
- 6: , .
-      .    , , ,
-       .                            ).
--1: ,
-        , 83-
-         55-62.  , ,
-         .                          ,
- 6: -1, 55-62 - .
-      ?   ?
--1: ,
-      !    . . .
-      !  , � � 
-          .                           .
- 6: -1, .
-- 3 -
-         , , ,
-     83-
-                           , ,
- .                          20.
-  ,
- , ,
- , , , ,
-  , .
-Lineholder.
-                            ""
-. . .
-   ,
-    ��.                      ,
-                              . , , P.C.
-: , , .
-: .
-: , . , , ,
-        ?
-: , , , .  ,
-            .
-: .
-: , 27 , .    , .
-: ?
-: , , , .
-          .   .
-      , - .    .
-              , .    , , -
-            , .
-: ?
-: .   . . .       ,
-          .        ,
-             .
-: ?   , - ? ,
-       , ?
-: .      , ?  ,
-         .      ,
-      , .
-      . . . .
-: ?
-: , .         ,
-           " ".    .
-: ?
-: .  .  , .   , ,
-      .  , ?    !
-: ?
-: .  , , ,
-       .
-: � �, � �?
-: 1500.  - ,
-        .
-: , ?
-: , , .
-      . . .   , - .
-: .
-: , .   ,
-            .  , ,
-             .
-: , ?
-: , , - 70 .     - , ,
-               .   ,
-      , , , , ,
-      . . .
-    " " 25 3067
-                    - 4 -
-                                                                                                     20 3067 - 04 35
-                                                                                                     :
-        BattleTech.
- BattleTech.    BattleTech"
-    , 1501 1517
-.   -1 � � �, -
- �, -2 ��.
-                                                                                                       . -
-                                                                                                     ,
-                � �.                                                                                    ,
- � � . ,
-   , � � 
-                                                                                                       ,
-         (3, 3), Cyclops CP-10-Z
-         (4, 3), Zeus ZEU-6S
-         (2, 3), Grasshopper GHR-5H
-         ( 4, 2), - .
-                                                                                   Hunchback HBK-4G
-  , � � ".
-         (4, 3),
+The second battalion of the 2nd Battalion, the 2rd Battalions, the 1st Battalión, the 3rd Battery Division, the 4th Battalionaire, the 5th Battery Battaliony, the 6th Batterion, and the 2th Battered Battalione, the 7th Battachment, the 8th Batch, the 9th Battagley Battalionn, the 11th Batter, the 12th Batters, the 10th Battering Ranger, the 24th Batten, the 15th Battoyl Battalionna, the 17th Battern, the 16th Batton, the 18th Batting Ranger and the 16rd Batter.
 
-Catapult CPLT-C1
-         (4, 4), Whitworth WTH-1
-         (4, 3), Trebuchet TBT-5N Hunchback
-         (4, 3), Dervish DV-6M
-                                                                                                       ,
-              � � .   ,
-  � � ,
- , � �
+Warrior Andrew Thompson (4/3) JR7-D Jenner Copy of the pursuit, DeGrut's assistants Ranger sergeant John DeGrut (3/2) SCP-10 Scorpion MehWarrior Caroline Hancock (4/2) JR 7-K Jenner MehWarren Sarah Kimbrough (4/ 3) RVN-3L Raven Warrior Daniel Lynch (3/3) SDR-7M Spider Reneagates Redfield 1st Company Company Spear, Raiders Redfield  Colonel Sarah Redfield-Barness (3/1) BLR-3M Lieutenant Robert Dixon (4/9) AWSMaster Groundhog GHHG GHGGGHGHHHM 4/MXMXA AXM HINSON DID HINDON (3/Mx) 2/M3DON (4/ML-33) Lt-4L Lt-3L Lk-4L/M4L/Lt-3M Lt-5L/HGFGHM Lk-3L/DON Lt-6L/C-3L-4L-4M LK-3L-3L) Lt-1L/FGGWGHWL/GHF HINC-3M HHM H HINK-3M (33L/R) LK-4L-3M and Lt-2L/JL LK-2L LL/S HHGWL LC-33L and LK-L LDON (L LT-3L and HHF) and LL) are also known as the two most commonly known names in the field of the field.
+
+Lieutenant Miguel Ramirez (3/4) CPLT-C1 Catapult MechWin Andrea Hallock (4/3) COM-5S Commando MechWarner Adam Fake (4/2) TBT-5N Trebuchet Mechwarner Farid Jay (4/4) DV-6M Dervish The extinguishing spear, the arrows of Hankard Sergeant Kechie Hankard (3/3) W-3M Wasp Mech warner Michael Blodwin (4/5) COM-5s Commando mechwarner Sujoy (3/2) FNHK-9K1A Falcon Hawk Mech Warner Robert MacKalloch (3/6) PNT-10K Panther 3rd Battalion Capture of the SFL, the VLT V VG VG G G G.
+
+After meeting with Mrs. Deborah Meneno, who is the archivist for the archives of the pre-war war war wartime at the Epsilon City Library, I came across a copy that may shed some light on recent events: Star League Ship Antietam Creek, near the orbit of Epsillon Eridan, March 11, 2767 2nd Battalion, 83rd Division of BattleMech:
+
+Rivulga-1: Ripper, where are you now? Rivulg-6: Rivulgar-1: We are now in square 44-62. Rivulgo-1: Rivula, can you secure the evacuation platform and hold the perimeter for loading? Rivula 6: I don't know, sir. They are putting a lot of pressure on us. If we stay here, we will have to retreat. Rivulge-1: Okay, Ripper.
+
+The Epsilon Erydan was so far removed from the battlefield that no one could have even imagined that war could break out in such an important world of hegemony. With the Bryans Castle and various supply depots, the Erydana Erydaan was a priority target for the Amaris forces. Like most of the documents of the time of the SZL, the records are at best schematic.
+
+We have not found any records of the shuttle crew, but we have no evidence to support or refute the idea that they ever left the Epsilon Eridan. If Mrs. Meneno can't find anything, it would be logical to assume that they died in the battle. According to the library records, Mr. Santos' grandfather was looking at the documents related to the events described, and much later, Mr Santos himself was looking into them (he only found the original documents and didn't mention the location of the payroll division, which he saw in the last quarter century, and the company has a pretty large amount of money in his pocket, which Mr. Santos is sure to have known from the sources behind the company's deposits).
+
+Mr. Dehavilind confirmed the robot's authenticity and also mentioned in a private conversation that Cressley, as a former electronics engineer, is most likely to be able to create a new, more powerful version of the Mecha Lineholder. Since Eridan's technicians lost access to the work of scientists at the New Avalon Institute of Science, I'm not too sure that this idea hadn't come to the mind of a man who owned a significant portion of the Warvox stock.
+
+ASL: Very good robot, George. So tell me about the robot you found, and who you were talking to about it with? DS: Well, I scoured the mountains, following the instructions my grandfather gave me. I knew I had to start at a certain point and scour the area in a spiral. ASL; Not very well. DS: It took me 27 years to find it.
+
+I know that Prosperity Station is the only city that's miles away. I had to spend two full days before I could reach civilization, so I had fuel and water. I wasn't going to be in the desert without water. And I admit I wanted to celebrate a little bit.
+
+DS: There's no other bar in the 1,500 kilometers. Outback is the only place you can spend time. ASL: And that's when you showed them a security robot? DS: No, I had about five glasses of drinks before I did. I was getting up and I decided to show them who was crazy and who was going to be rich. That's not the best decision I've ever made.
+
+Use two regular BattleTech cards from the box set. Spread two BattleTech maps with your thumbs so that the sides with the hex numbers 1501 and 1517 are in contact. The left end of map-1 is the home edge of Single stars, and the right end of the map-2 is the Home edge Renegates.
+
+The assault spear, Avangard Wagnottschi Ranger Captain Steve Wagnottsy (Pilot 3, Strel 3), Dragon DRG-1N Strike Spear, Atlas AS7-D MechWin Carl Porter (Pil 4, Strel 3, Awesome AWS-8Q MechWar Bill Underhill (Pilo 4, Strell 3), Banshee BNC-3E Mech Plain Melissa Lopez (Pile 2, Strel 3) Dragon DR G-1N The strike spear is still 10 minutes away, ‡Golozes Davis Ringer Sergeant James Davis (Pila 3, Strell 3, Assassin's 4), ASN-21 Med Med Medieval Captain Bill Khanna (Pyl 4, Strelle Ench), 3F has said that he needs to turn away from his own enemy, and "Let's go back to the next level, and we'll see the next stage of the battle".
+
+Jenkins grinned, staring into the smoke from the other side of the glass, then cleared his throat. "Please repeat, Alpha, it's been ten clicks", Jenkinson leaned over the auxiliary monitor and clutched it. The static interference diminished for a moment. "Careful, Jenkings. I said move to ten... Shh... "The dynamic interference returned to his window, the dynamic interceptors just went right under the controls". "One, one!" he said. When you finished, you would turn the door on the other one, and then he would turn it over and then turn it off, and he would say, "I'll be right behind you".
+
+As in the slow motion footage, Jenkins watched as the small Mech stopped his movement under the power of shells fired from the 20th-class Tomodurou rocket. The blasts burst over the chest of the 40-ton Mech and smashed the cabin. The assailant shook and then fell on his back. "Oh, my God... what I did"... he whispered.
+
+What, Wharf-1, you're having trouble holding this old rig? - - - Thompson faked his friend. - - Davis leaned his Assassine forward, trusting his neuroscientist to send the signals needed to keep the 40-tonne Mech from falling. - He slowly caught up to Jenner and outrun him. - The next day, you were going to teach me this trick. -
+
+Assassin starts the game in the hex 0816 of the card-1 (face side looks at the hexe 0817 (east). Assassen starts the move on his back and may try to get up in the 1st move. Jenner starts the play in the 0510 of the cards-1 (facial side looks to the hexes 0511 (eastern) and hides from the West. The rest of the team starts the match with a 2-0 win over the home side of the Hunchback, only to lose their home field 2-0 to the Hunchesback.
+
+Unconvincing defeat Forced retreat from the battlefield All 8 Mechs One star  Lost  Renegacts Redfield : Convincing victory Forced  One star ٗ Retreat from battlefield, losing only 2 of their Mechs. Unconquering victory forced ٗ One star to retreat, losing just 4 of theirMechs.  Pirov  Fallen victory  Win Win Win  Single star ♂ Retreat, lost more than 4 of his Mechs
+
+For example, if at the beginning of the 4th movement there are 7 Mechs A single star and only 4 MechsRenegat, the coefficient is 1.75 (7 divided by 4). This will not be a condition for retreat. If at the start of the 5th movement 6 Mechs ??A single Star and 3 Mechs±Renehat, then the ratio is 2 to 1 (6 divided on 3). In this case Renegats must retreat before the start.
+
+Losses: Mech refers to losses if: 1. Mech is destroyed, due to destruction of the central torso, engine, cabin or head, or the pilot is killed. 2. Mech was dropped by falling due to the destruction of both legs or gyroscope. Mech with a destroyed gyroscop can still fight according to BMR rules, but one battle is still considered to be out of order. Roch with torso but no losses begins.
+
+"Hit-1, Hit-1, this is XO-1, did you take a copy?" asked the Ranger Captain Araneta. The ice needles pierced into Thompson's heart and then burned him, and the pilot's throat burst out. He started to broadcast radio on a broadband channel. "Hits hit!" the rocket's radar, which was now close to the Allied Command, and was the only one of the three units that had not been able to see each other in the area.
+
+Redfield-Barns sent MechWin to inspect the area and find the missing technology. His accidental jump from the machine gun struck Assassin, still knocking him out of his legs and severely damaging the pilot's hand. Before MechVoin realized the mistake and decided to retreat, MechGwiner had already been in a battle with the Germans for a year, but they had been able to escape the battle between the two men of the University of Lorraine and the University Of Lorraine, but had been forgotten by the men of Letonia, who had been killed by the battle of May 25th, 2067: 25th and 20th.
+
+Dehavilind said that the Assassin was the key to the answer. There was no damage to it except some damage to the hull and the destroyed cabin. It was strange that in such a fierce battle there was no other damage. No trace of lasers or rockets, nothing but minor damage to armor from the fall. But next to it... the Gorbin, attached to the boulder, looked like it was all torn apart by fire from the PII, lasers and rockets. It seemed that Mech had gone through hell and returned before the pilot was catalyzed.
+
+We have not had enough time to follow the battlefield carefully, so I recommend you immediately send a team of investigators here. It's been almost 3 days since the Renegades and the Lonely Stars attacked each other. We need to examine this battlefield before this defeat is discovered, or until the sandstone brown destroys all the evidence.
+
+Colonel Sarah Redfield-Barns (Pilot 3, Shooting 2) Battlemaster BLR-3M Lieutenant Robert Diaz (Piloting 4, Shooting 3) Awesome AWS-9M MechWoin Jeff Bowen (Piloating 4, Shoot 3) Axman AXM-1N MechWarney Amos (Piling 3, Shoot 2) Archer ARC-5R Reconnaissance Spear, Grenadier Gesser Sergeant Annes Gessar (Pilling 3, Shouting 2) Phoenix PXH-3K MechWain C.C.P. DiPonio (Plying 4, Shooter 3) WLF-1S Marine Corpsman Rachel (Paling 4, Shower 3) Jack Hatch 3 (Plinging 3, HMJ-Strein) The three-starred Lightning Star, the three-horseed Star, The three stars of the three stars, The third Star, and the third Star of the 3rd Star, which is the third star of the WHL, the third of the third, the second Star of WHLM, the 3th Star,
+
+MechWin There Berquist (Pilot 3, Shooting 3) Phoenix Hawk PXH-3D MechWarner Brian Fox (Pilot 3, Shoot 3) Griffin GRF-3M Mechwarner Jasmine Howell (Piloot 4, Shooting3) Wasp WSP-1D May 20, 3067  05:45 minutes Location: Epsilon Eridan XO: Colonel Bowen, I got an urgent call on the radio from Ranger Jones from Prosperity Station. He has a truth- that I think you should hear. PB: Connect him through... that's better.
+
+XO: XO, connect me to the whole company. XO; Yes, sir. PB: Okay, listen, guys, the Renegades are two times wrong: first, they're looking for lost tech in the Shamus Mountains. Second, they use it as an excuse for piracy. Xo: We're under the command of the Colonel. There's two Raid-class Mechs and more than two spears behind them.
+
+Q: Okay, everybody, get out of the way about 30 clicks. I think the answers to your questions are dead with Jenkins, but we need to get some working weapons. One minute... we still haven't got any answers from the Q.S.I.C. Q. Q: I'm not sure.
+
+I'll pay 1000 C-credits out of my pocket to the ranger who destroys Colonel Redfield. (A sound of gunfire and explosion) XO: Oh my god, destroy the Colonel, everyone start moving, get us out of here! (static interference) - A breakdown of the negotiation records made on May 20, 3067 at 5 45 minutes TC.
+
+Renegates Redfield  Goals: Successfully break through the ranks of the defenders One Star  To retreat from the opposite side of the map in 15 moves with minimal losses. TABLIC of WINNING WINS Battalion Ono Star : WIN NONE WIN All 3 goals. Invincible victory achieved 2 of 3 goals Pirov  Victory achieved 1 of 3 objectives. In vincible defeat of the Goal failed Invinciable defeal of All 8 Stars Win the Battle of Bennock Germany  Renegned Gergened Gergoned Gergned: Invince Unwinnable defeats All 15 goals: In this game, the goal is not achieved Loss of the goal  All 3 losses are not defeated  In this match, the goals are not achieved. ‡Tagged: 0-0-0-0: 0-2: 0-1: 0-10: 0-20: 0-15: 0-11: 0-4: 0-6: 0-3: 0-19: 0: 0-16: 0-8: 0-5: 0-18: 0-9: 0-12: 0-14: 0-17: 0-7: 0- 0-1-1: 10-0: 10: 0-21: 0-30: 0:1: 0-25: 0 - 0-1-0-0-1:0-0:0: 0 0-1
+
+According to the decrypted radio talk sheet I provided, the battle inside the Battalion Lone Star can be explained by the fact that the attorney was convinced that the actions of Colonel Brown were self-defense and the protection of his civilian personnel based on the actions taken by the Reneagats, possibly due to a previous dispute with the Assassin pilot, the fact that a reward was announced for Colonel Sarah Redfield-Barness's head is quite obvious.
+
+After believing that the cause of the unexpected attack was a rumor of some sort of forgery, such as the finding of a missing person, Colonel Brown sent a speeding reconnaissance spear to reinforce his comrades, while recalling two other patrols to the base. The Colonel assumed that the next target of the Renegades would be a base with command staff. He was not surprised to see two Battle Mechs spears approaching from the side of the Renegates base.
+
+The people. - Excerpt from the book Error, People and Mehi, Battle for the Erydan Epsonyl  Professor Vogue Willie, Eryadan University, College of History, 3067-12 - ASL: Can you continue, MehWoin McManus? Should I call the Duke doctor to examine your shoulder? KM: Sorry.
+
+We trusted her in the battle, understand me correctly, but it happened so soon after Davis died, well, I'll be honest, we all wanted Ranger Sergeant DeGroot to take over. The problem was that he and his Scorpion were two clicks behind us when the battle started.
+
+When the Ranger Colonel Brown was able to escape the canyon, he survived the battle and, using a portable radio, gave orders to his men. As a lieutenant colonel, Ranger Major Davis took two spears under his command and went on patrol hunting just as the RENEGATES were attacking. By the time she reached the canyons, the RENGATES had to reach the news that the lone stars were trying to kill Colonel Redfield-Bardis when she tried to solve her own problems.
+
+The attacking side is composed of elements of the Battalion The lone star  Battalions Lone star  Battalión  The command spear of the commander's deputy, Psy-Lawmen Davis  Ranger-Major Megan Davis (3/2) Hatchetman HCT-5S Hawk Hawk Hawk (3/ 2) Charger CGR-3K Hawk (4/3) Charger SCHARLES TALOR (4/2) SCHALK VINK VH-1VH Hawk (3/3K) VF Founder VND-3L Ranger of the pursuit, Raven John T. HENNER (3-33) John TENNERS (3/3M) John TINER (33D) John SCHERLER (3/M) J. J. W. WINKERLEN (4/M-53) J. M. WENNESTER (4/J. WILDENER (4/D) FONDER (4-3M) FOLDER SCHINDERS SCHADER (4/3M/MJ. MJ. SHARLENTER (4/3D) The main character is the first officer of the Royal Navy and the first captain of the first ship to be deployed to the Atlantic Ocean.
+
+The cost of entering from the home edge, through full or half hectares, is 1 MP. (continuation) It moved to the next target and the last thing I remember is the RDD bullet that was covering us. Sergeant DeGroot said he arrived as fast as he could and that his spear of pursuit had forced the enemy to retreat.
+
+Miller. This is just a report from Duke Benton, not an interview for the media. DM: Okay, (laughs) well, Colonel Redfield split the battalion into four separate units, about two spears in a unit. ASL: One spear left? DM: Yes, I suppose she wanted the spears of our heavy and assaulting Mechs to protect the civilian population, just in case. Well, we joined the exhausting B.
+
+Major Megan Davis? Yes. DM: Yes. I know that Hankard's exhausting spear tried to maneuver using its speed to make a pinpoint attack, while my spear provided fire from a distance. Just like in the war strategy textbook from the Deadly Gray. It happened when we saw Bandit. This crazy one didn't try to avoid any fire that was blocking her path, she just ran to the Ace of Kechies.
+
+Renegatov, with only 3 Mechs One Star , lost. Pirov victory Destroyed 4 or more Mechs of the Renegatos, without losing more than 4 MechsOne star, and without losing any more than 2 Mechs, with one Renega. Invincible defeat Forced retreat from the battlefield.
+
+No one can voluntarily start the retreat from the battlefield before 10 moves are made, except for the Mechs who are forced to start the recall. Note: The Mech is considered lost if he is destroyed by the usual rules of BMR. - 15 - POST-STVIA How I hate to talk to the Medes!  Always admit their successes:  This is so clear that we will tell you this nonsensical story, but I'm not going to tell you the answer to this nonsense story, which I'll never make it to the end of the year.
+
+ASL: Back to Bandit, Sergeant. DM: Yes, sir, I'm sorry. Well, Bandit got to the RSD and started punching her head, and Kechia didn't have a chance to give up or catapult. I think the Defender pilot was just as shocked as we were, as he was just standing there. Well that was what I was doing, until my exhausting spear hit him with a RSD.
+
+DM: I don't know about that, but I know exactly why she did it. ASL: And? DM: It turns out that her husband was the guy who started the mess. He was piloting the Assassin that Jenkins jumped on. Everyone there was swearing that Jens had no choice but to shoot. I guess she either felt guilty about what happened to him, or maybe she loved him so much that she couldn't imagine life without him.
+
+LF: This is Ranger Lieutenant Francisco, Battalion "Lone Star". You can't get out of this canyon, Captain, you're on the phone to save your life? QC: Lieutenant, we both know we're fighting in vain and what's threatening us here. There's been mistakes made on both sides over the course of the day.
+
+The Warhammer's Eric Kladki (3/3) Warhamper WHM-7M The Warhawmer' s Olav Mills (3/2) Marauder MAD-5S The Marauder's assault spear, the Raiders Yi Ranger Lieutenant Andrew Yi Blackjack BJ2-OC The home of the MechWhitter Terry Shwarz (3/ 2) Marshal MHL-X1 The MechWar by Bunhun Choi (3/ 3) Helios HINEL-3D The Mechs through Nicole Papadopoulos (4/3) Merlin MLN-1B WARRENDERS The defending side must make up the elements of the RENEGATES Redfields  Temptations of the Redfield Warriors  GQQQ  WARROWER  The GQ √ WARRAWER, James Cameron T. McMartin (3/Martin) and the LNGLNGLIND LNG LNGG  LNGT   HQ   MQ ̊  3  O'Q ′ LNGS  D's LNG  Q  T  RENN  A  K K K  S  N  E  V  4  / LNGM  (LNGT LNGt ) 
+
+The primary objective is to hold as many of the Mechs as possible through the Renegat's defensive orders and to leave the map through their home edge for 15 moves to outpace the Renesat's and to strengthen themselves in the warehouse. The secondary objective is not to allow any of the Meghs to retreat. The primary goal is to retain the forces of the Renégat' s for 15 steps to allow their spies to get inside the warehouses.
+
+LF: My children were at the base when your colonel stormed it and opened fire on our transportation, evacuating the personnel, I don't even know if my children were able to evacuate, alive or not. What can you say to change that?
+
+Confident that he could now contact the base of the Renegades, he reported his discovery and requested reinforcements. Unfortunately for him, the radio broadcast was intercepted by the Patrol of the Lonely Star and, according to his command communication, asked for help for himself. After his request, the Lonelines moved forward, trying to seize the warehouse, while their reinforcement began their journey through the mountains. When the enemy forces approached, the captain refused to participate in the madness that swept both units.
+
+Battle for the Erydan Epsilon by Professor Vogue Willie, Eryden University, College of History, 3067 TABLE OF WORLD WINNING BATALON A single star: A victory is achieved and a primary, and a secondary goal, through the home edge of the RENEGATES is achieved by 4 Mechs. A secondary victory over the home end is a second-place victory, and the secondary goals are a second secondary one, through a home end of the Renegates are only defeated by 4 corners. A first goal is a defeat, a first goal, a defeated goal, and 8 goals are defeated. All the first goals are the first goal.
+
+THE FACT OF THE INCIDENT: After considering the facts of this incident, I think you should take action against both the Renegades of Redfield and the Battalion of the Single Star, as well as their employers the General Atomics and Minrock Mines Industries. Although these companies bought the rights to develop the Shamus Mountains, it was about the mineral stresses, not the treasures of the lost equipment. But since the contents of the Battery are accurate, the Lone Star Company's actions will be unknown, and we will be able to move the robot to the next level of the Colosseum, which will be the first time we can solve a problem.
+
+The last thing we need is hundreds of explorers in the uninhabited outskirts killing each other trying to find the old bases of the Star League (please refer to the encrypted file attached to this message. It would show the likely locations of other warehouses on Epsilon Erie based on recent research by Mission Menjano). Second, the softness shown to them and their employers during the recovery process could help them build a new service for Epsilvan.
+
+In the long run, the company has already benefited from this incident by buying a security robot, and if the company can use the new technology, the Epsilon will also benefit. The convenient treatment provided to the tenants could also provide us with access to more losses if something valuable is still in stock. So I recommend that you do not raise this further. This incident, and the acceleration that has occurred during the two weeks of the independent parties, has only been a few weeks since the return of the citizens of Epsil, so I will not be affected by this incident.

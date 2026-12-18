@@ -1,0 +1,212 @@
+SOURCE: https://puntonadir.foroactivo.com/t3011-scouts-en-el-canon-del-dragon
+LIVE FETCH: 20261218090000 UTC
+FILE: pages/puntonadir/puntonadir_t3011_t3011_scouts_en_el_canon_del_dragon_20261218.html
+TITLE: Scouts en el Cañon del Dragón
+
+|
+¿Quieres reaccionar a este mensaje? Regístrate en el foro con unos pocos clics o inicia sesión para continuar. |
+El punto de encuentro de los aficionados a Battletech
+|
+Índice   Últimas imágenes   Buscar
+Buscar |
+|
+Resultados por: Mensajes Temas |
+Búsqueda avanzada |
+Registrarse   Conectarse   |
+|
+|  ::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+Scouts en el Cañon del Dragón
+|   |
+|
+|
+Autor | Mensaje |
+Mostrok
+Mensajes : 82
+Localización : Lima, Perú
+|
+Tema: Scouts en el Cañon del Dragón    Sáb Abr 26, 2025 12:11 am | |
+|
+Bueno... aquí les dejo mi segundo proyecto... una variación del Bombarderos sobre el río sulfuroso que sacara GW hace mil años...
+como podrán imaginar... hay una pequeña lanza de exploración recorriendo el Cañón del Dragón defendido por las tropas de la casa Kurita... Y la partida se desarrolla con la sutileza que sólo 4 Atlas bien equipados pueden tener en un ecosistema delicado...
+La misión de los exploradores es investigar los 3 puentes que cruzan el cañón y salir de él por el otro extremo... los defensores tienen algunas unidades en el interior del cañón y cada puente cuenta con una batería de defensa.
+El mapa lo he impreso en una hoja A3 y lo he laminado... y las minis las reescalé e imprimí a un 25% pero creo que las voy a reemplazar por otras más grandes...
+Y como podrán notar hay dos mapas... una primera versión que resultaba tener casillas muy pequeñas y una nueva versión con casillas más grandes y 3 puentes en lugar de 2.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Mostrok
+Mensajes : 82
+Localización : Lima, Perú
+|
+Tema: Re: Scouts en el Cañon del Dragón    Sáb Abr 26, 2025 12:12 am | |
+|
+les dejo el último mapa, y las reglas... las subo en un momento
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Contenido patrocinado
+|
+Tema: Re: Scouts en el Cañon del Dragón    | |
+|
+|
+|
+|
+|
+|
+Mostrok
+Mensajes : 82
+Localización : Lima, Perú
+|
+Tema: Re: Scouts en el Cañon del Dragón    Sáb Abr 26, 2025 12:30 am | |
+|
+Steiners en el Cañón del Dragón
+(Una retematización de "Bommerz Over Da Sulphur River")
+Bommerz fue un lanzamiento limitado de Andy Chambers, publicado como resultado de un concurso interno de diseño de juegos por Games Workshop. Es un juego bastante ligero.
+Materiales Necesarios
+Necesitarás el mapa, las fichas de encuentro y cuatro miniaturas de Atlas para tu lanza de reconocimiento. Para mayor durabilidad, puedes laminar el mapa y pegar las fichas de encuentro sobre cartón grueso.
+El mapa representa un cañón cruzado por puentes. Tu objetivo es destruir los puentes y salir del cañón por el borde opuesto.
+El mapa está marcado con hexágonos y deberás mover los Mechs según las reglas de movimiento de Classic BattleTech. Hay cuatro hexágonos con el logo de Steiner en el borde norte, que es tu punto de entrada.
+Estadísticas (para uso en la partida)
+Mechs (Altas o Hatamoto Chi)
+- Velocidad: 2D6 (elige uno de los resultados como velocidad del Mech).
+- Combate: 1D6.
+- Alpha Strike: 2D6 (TN = Velocidad).
+- Esquiva: 2D6 (TN = Velocidad).
+- Resistencia: 2 impactos.
+Puente:
+- Velocidad: -
+- Ataque: 2D6 (más cualquier ficha adyacente).
+- TN = Velocidad actual.
+- Resistencia: 4 impactos.
+Tanques Behemoth
+- Velocidad: -
+- Ataque: 1D6.
+- Resistencia: 1 impacto.
+Antes de iniciar
+Reúne los siguientes materiales:
+• 8 dados.
+• 1 tablero.
+• 8 fichas de encuentro:
+o 2 Tanques Behemoth.
+o 2 Mechs Hatamoto Chi.
+o 4 Tanques Ligeros Striker.
+• 4 Mechs Atlas.
+Preparación
+1. Baraja las fichas de defensa boca abajo.
+2. Coloca una ficha en cada símbolo de la Combine.
+3. Coloca un Atlas en cada espacio de inicio.
+Turnos del Juego
+Turno de Steiner
+Steiner siempre juega primero (porque Steiner manda).
+1. Determinar velocidad:
+o Lanza 2D6 por cada Atlas y elige uno de los dados como su velocidad.
+2. Movimiento:
+o Mueve cada Atlas en orden de velocidad de un espacio a otro.
+o Un Atlas puede atravesar un espacio ocupado por otro Atlas.
+o Si entra en un espacio adyacente a una ficha del Combine, se detiene y combate. Si vence, pude continuar su movimiento.
+o Voltea la ficha del Combine y resuelve el encuentro. (Nota: Todos los puentes tienen una torreta de 2D6).
+3. Ataques:
+o Si el espacio tiene un tanque o un puente y el Atlas no ha retrocedido, el Atlas puede realizar un Alpha Strike. Lanza 2D6 y por cada dado que iguale o supere la velocidad del Atlas causas 1 impacto.
+o Después de resolver el combate, el Atlas puede seguir moviéndose.
+o Un Atlas no puede regresar al espacio del que acaba de salir, salvo que sea forzado por el fuego enemigo o el combate.
+Turno de Combine
+1. Determinar velocidad de los Mechs:
+o Lanza 2D6 por cada Hatamoto Chi activado y utiliza el resultado mayor como velocidad.
+2. Movimiento:
+o Cada Hatamoto Chi se mueven hacia el Atlas más cercano.
+o Si pueden, inician combate, si logran hacer retroceder al objetivo y tienen movimiento restante, pueden iniciar otro combate.
+Combate
+1. Cada Mech lanza 1D6.
+o El ganador empuja al perdedor un espacio hacia atrás.
+o Si el ganador supera al perdedor por 3 o más, el perdedor sufre 1 impacto.
+o Todos los Mechs pueden recibir hasta 2 impactos antes de ser destruidos.
+Alpha Strike
+Después de resolver los enfrentamientos con los defensores, los Atlas pueden atacar con 2D6.
+• Cada dado que sea igual o superior a la velocidad del Atlas es un impacto en el objetivo elegido.
+Daño
+• Todos los Mechs pueden recibir 2 impactos.
+• Tras el primer impacto, todas sus tiradas tienen -1.
+• Tanques: Solo pueden recibir 1 impacto antes de ser destruidos.
+• Puentes: Requieren 4 impactos para ser destruidos.
+Fichas de Combine
+• Hatamoto Chi:
+o Si revelas una ficha de Hatamoto Chi, y hay un Atlas adyacente, se inicia un combate.
+o el Mech permanece en el tablero hasta ser destruido.
+• Tanque Ligero Striker:
+o Si revelas una ficha de Tanque Ligero Striker, y hay un Atlas adyacente, ataca inmediatamente al Atlas.
+o Lanza los dados indicados en la ficha.
+o Cada dado igual o superior a la velocidad del Atlas es un impacto.
+• Tanque Behemoth:
+o Si ya ha sido revelado y un Atlas entra en un espacio adyacente:
+ El Atlas debe esquivar con 2D6 y obtener un resultado igual o superior a su velocidad.
+ Si falla, es destruido.
+ Si logra esquivar, continúa su movimiento y puede hacer un Alpha Strike.
+ En cualquier caso, el Behemoth vuelve a quedar boca abajo tras disparar.
+Condiciones de Victoria
+ESTADO DE LOS PUENTES                 1 LANZA DE STEINER               2 LANZAS DE STEINER
+NINGÚN PUENTE DESTRUIDO            Victoria menor de Combine       Victoria mayor de Combine
+1 PUENTE DESTRUIDO Y 1 DAÑADO   Victoria menor de Steiner         Victoria menor de Combine
+TODOS LOS PUENTES DESTRUIDOS    Victoria mayor de Steiner        Victoria menor de Steiner
+Si todos los Atlas de Steiner son destruidos, se despliega una segunda lanza y se reponen todas las fichas destruidas de Combineal tablero.
+|
+Me gusta
+No me gusta
+|
+|
+|
+|
+|
+Contenido patrocinado
+|
+Tema: Re: Scouts en el Cañon del Dragón    | |
+|
+|
+|
+|
+|
+|
+|
+Scouts en el Cañon del Dragón
+|   |
+|
+Página 1 de 1 . |
+|
+Temas similares
+| |
+|
+Temas similares
+| |
+|
+»  Un verdadero "Dragón"
+»  MRT 3005: DRG-1N Dragon
+»  MAT Dragon (De Eridani)
+»  Dragon Baby
+»  HEREDERO DEL DRAGÓN
+|
+|
+Permisos de este foro: | No puedes responder a temas en este foro.
+|
+::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+|
+::  Núcleo de Memoria de Helm  ::  El Espíritu de la Perditecnia, Foro de Proyectos | |
+|
+|
+| Cambiar a:  Seleccionar un foro | |--Enlace GHP |   |--Alistamiento |   |--BattleTech en general |   |--Wolfnet |    |--ComStar News Bureau -CNB- |   |--Noticias y Novedades |    |--Solaris VII, el Mundo del Juego |   |--Valhalla |   |--El Coliseo |   |   |--ARENA: Duelo a muerte en La Trituradora |   |   |--ARENA: Mi gozo en un ocho |   |    |   |--La Arena de Xolara |   |--Battle-ROM |   |--Academia de MechWarriors de Sun Zhang |   |--Ciudad Solaris-Zona Internacional |       |--UN COLOR, UN DESTINO |       |--LOS MERODEADORES DE MONTGOMERY |       |--BARCELONA BLUES |       |--LOS CABALLEROS DE CAMACHO |    |--Galatea, la Estrella del Mercenario |   |--Biblioteca del ICNA |   |--Parada Militar, Ciudad Imperial, Luthien |   |--Defiance Industries, Hesperus II |   |--Hellespont 'Mechs Works, Planos de Construcción |   |--Parlamento de la Liga, Atreus |   |--Mercado Negro de Partheria, Murchison |   |--Equipo del Doctor B. Banzai |   |--Skobel MechWorks |    |--Núcleo de Memoria de Helm |   |--El Espíritu de la Perditecnia, Foro de Proyectos |    |--Primer Circuito     |--Hilton Head, Planeta Tierra         |--Normas Generales del foro Punto Nadir         |--Solicitudes al Foro Punto Nadir   |
+|
+|
+|
+|
+Crear un foro  |  © phpBB  |  Foro gratis de asistencia  |  Denunciar un abuso  |  Cookies  |  foro gratis
+|

@@ -3,62 +3,10 @@ Source file: pages/conclave_aventura/conclave_aventura_dl_fichas_preto_e_baranco
 Title: Fichas-preto-e-baranco-para-impress%25C3%25A3o-Battletech.pdf
 Source URL: http://www.mediafire.com/file/vpnrpj7gwdfdiy1/Fichas-preto-e-baranco-para-impress%25C3%25A3o-Battletech.pdf/file
 Source language: Portuguese (pt)
-Method: Google Translate public endpoint (gtx), machine translation.
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
 Coverage: full extracted text (1685 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: http://www.mediafire.com/file/vpnrpj7gwdfdiy1/Fichas-preto-e-baranco-para-impress%25C3%25A3o-Battletech.pdf/file
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/conclave_aventura/conclave_aventura_dl_fichas_preto_e_baranco_para_impress_25c3_25a3o_battl_20261218.pdf
-TITLE: Fichas-preto-e-baranco-para-impress%25C3%25A3o-Battletech.pdf
-Ammo Type Shots
-  LRM 15 15
-2D6 Location 2D6 Location
-2 Center Torso 8 Left Torso
-3 Right Arm 9 Left Leg
-4 Right Arm 10 Left Arm
-5 Right Leg 11 Left Arm
-6 Right Torso 12 Head
-7 Center Torso
-2D6 Location 2D6 Location
-2 Center Torso 8 Left Torso
-3 Right Arm 9 Left Leg
-4 Right Arm 10 Left Arm
-5 Right Leg 11 Left Arm
-6 Right Torso 12 Head
-7 Center Torso
-2D6 Location 2D6 Location
-2 Center Torso 8 Left Torso
-3 Right Arm 9 Left Leg
-4 Right Arm 10 Left Arm
-5 Right Leg 11 Left Arm
-6 Right Torso 12 Head
-7 Center Torso
-              Ammo Type Shots
-                 LRM 15 15
-                  SEM 2 15
-2D6 Location 2D6 Location
-2 Center Torso 8 Left Torso
-3 Right Arm 9 Left Leg
-4 Right Arm 10 Left Arm
-5 Right Leg 11 Left Arm
-6 Right Torso 12 Head
-7 Center Torso
-Ammo Type Shots
-   LRM 5 12
-2D6 Location 2D6 Location
-2 Center Torso 8 Left Torso
-3 Right Arm 9 Left Leg
-4 Right Arm 10 Left Arm
-5 Right Leg 11 Left Arm
-6 Right Torso 12 Head
-7 Center Torso
-Ammo Type Shots
-   SRM6 12
-2D6 Location 2D6 Location
-2 Center Torso 8 Left Torso
-3 Right Arm 9 Left Leg
-4 Right Arm 10 Left Arm
-5 Right Leg 11 Left Arm
-6 Right Torso 12 Head
-7 Center Torso
+The following is the list of the official languages of the European Union, including the official language of the Republic of Moldova, as well as the official official language and the official national language of Ukraine, as of the date of the first official publication of the Official Journal of the Russian Federation.
+
+6 Right Torso 12 Head 7 Center Torso Ammo Type Shots LRM 5 12 2D6 Location 2D 6 Location 3 Center 8 Left Torso 3 Right Arm 9 Left Leg 4 Right Arm 10 Left Arm 5 Right Leg 11 Left Arm 6 Right Arm 12 Head 6 Center Ammo Type Shoots SRM6 12 2 D6 Locations 2 Center 8 Right Torse 3 Right arm 9 Left leg 4 Right arm 10 Left arm 5 Right leg 11 Left arm 6 Right torse 12 Head 8 Center Torse

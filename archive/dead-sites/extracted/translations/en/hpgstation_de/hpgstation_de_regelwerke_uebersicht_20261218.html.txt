@@ -3,153 +3,38 @@ Source file: pages/hpgstation_de/hpgstation_de_regelwerke_uebersicht_20261218.ht
 Title: Battletech Regelwerke - Eine Übersicht
 Source URL: https://hpgstation.de/2022/10/24/battletech-regelwerke-eine-uebersicht/
 Source language: German (de)
-Method: Google Translate public endpoint (gtx), machine translation.
-Coverage: first 12000 of 16991 characters (partial)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (16991 characters)
 Translation date: 2026-12-18
 ---
-SOURCE: https://hpgstation.de/2022/10/24/battletech-regelwerke-eine-uebersicht/
-LIVE FETCH: 20261218090000 UTC
-FILE: pages/hpgstation_de/hpgstation_de_regelwerke_uebersicht_20261218.html
-TITLE: Battletech Rules - An Overview
-Skip to content
-HPG station
-Home page
-Announcements
-Battletech in German
-Literature
-German Battletech books
-German Battletech audio books
-CGL era (EN)
-Novels/Novellas – Chronological (EN) (2772 – 3149)
-Novels/Novellas – Chronological (EN) Page 2 (3150+)
-Anthologies (EN)
-Shrapnel
-Legends
-MechWarrior: Dark Age
-Source books
-Technical readouts
-Era TROs
-Annual TROs
-Battletech (re-)beginner's guide
-Battletech Rules – An Overview
-Alpha Strike beginner's guide
-Newcomers FAQ
-Miniature list
-How is the HPG Station financed?
-Kleiner Babymech / Little Baby Mech
-Archive
-Mech hangar 5
-Mech Warrior at Wallace
-conventions
-NordCon 2014
-BattleCon 2014
-Operation Götterdämmerung 2014
-Kittery 2013
-NordCon 2013
-BattleCon 2013
-NordCon 2012
-RPC 2012
-BattleCon 2012
-Kittery Con 2011
-Toblerone Con 2011
-Legal notice/data protection declaration
-newsletter
-Beginner help
-Battletech Rules – An Overview
-October 24, 2022
-DarkISI
-Content
-Ads
-1
-Core Rules era
-1.1
-Battletech Core Rulebook
-2
-Total Warfare era
-2.1
-BattleMech Manual
-2.2
-Alpha Strike Commander's Edition
-2.3
-Total Warfare
-2.4
-Tactical Operations: Advanced Rules
-2.5
-Tactical Operations: Advanced Units & Equipment
-Last updated on November 27, 2026 by DarkISI
-While the basic introduction to Battletech is relatively simple and orderly, the deeper entry with the extended rules is quite confusing. In the past, the titles of the rules provided only limited information, but with the introduction of the new Core Rules things are looking better. Hopefully other sets of rules will follow this naming trend.
-With the introduction of the new core rules, another problem arises: Some unit classes and some equipment/weapons have not yet found a place in the new rule system. That's why I'm leaving the current rule system in place, but I'm putting it under the heading Total Warfare Era. Please note that this currently affects all rules on this page and its subpages, with the exception of the Core Rules.
-So that you can cope with it and choose specifically what you need, I want to guide you through the rules and explain what you need for what. If you still have any questions, please ask them in the comments. Then I can answer them and adjust the article where necessary.
-The following applies to all regulations: They are in English. Yes, there are German versions of Total Warfare and Tactical Operations, but both are extremely outdated. Not only because of the new Core Rules, but also because many other English-language editions with corresponding errata have been added since then.
-Core Rules era
-Battletech Core Rulebook
-The new basic rules. It covers the rules for Mechs and a large set of weapons used by Mechs, although not everything that was available in the Total Warfare era. For fans of melee attacks, for example, Ram Plates are missing, which cause more damage during ramming attacks. Unlike in the Total Warfare era, artillery weapons are again included in the basic rules.
+The following is a list of the main types of military operations in the United States: military operations, military operations and military operations. The following are the main features of the military operations: military operation, military operation and military operation.
 
-In addition to the 'Mech rules, the rulebook also contains Battlefield Support Rules for other unit types. Battlefield Support Rules are simplified rules for these unit types, making them much easier to play. Unlike the full rules system (as you find for many of these types in Total Warfare), the units are abstracted down to a few values ​​and are very similar to the Alpha Strike System. This makes getting started with them much easier and, especially for those new to Battletech, it is easier to send not just mechs onto the field, but a mix of unit types.
-If you are interested in full rules for vehicles, helicopters, battle armor, etc., then you can currently choose Total Warfare.
-The structure of the rules is another leap forward from the BattleMech Manual. It's clear, the index is easy to use and you can find your way around.
-Buy on (Hardcover)
-Buy on – international link (hardcover)
-Buy on (PDF)
-Total Warfare era
-BattleMech Manual
-As mentioned above, all you need for Mech rules is the BattleMech Manual. It provides the full standard rules for BattleMechs from Total Warfare (more on that in a moment) plus a whole host of optional rules from Tactical Operation: Advanced Rules (further below).
-BattleMech Manual is well organized and clear. It is the ideal set of rules to get into the full rules after the Beginner Box and A Game of Armored Combat. The focus on mechs also makes it easy not to get lost in too many special rules.
-As explained in the beginner's article, there are also other options after the two boxes, but here I'm focusing on rules. The BattleMech Manual (or BMM) is definitely an absolute recommendation.
-Alpha Strike Commander's Edition
-Alpha Strike is an alternative game system in the Battletech universe. Battles here are not fought on hexes, but on a play mat with terrain.
-Units do not have an extremely detailed record sheet, but are summarized on a single card the size of a playing card. The advantage over the classic Battletech game system is the speed of the game. With the same number of units as under Battletech rules, I can build up a battle more quickly and resolve it more quickly.
-At the same time, Alpha Strike allows larger battles with significantly more units with the same or even shorter game length.
-At first glance, Alpha Strike is “simpler”, but this ignores the fact that the tactical depth here comes from the larger number of units and different unit types, which are easier to play. At the same time, a whole different target group is addressed. Alpha Strike is a tabletop, Classic Battletech is a hybrid of tabletop and role-playing game (and some people will probably want to add more here). None is “better”, each has its own charm. And neither replaces the other. Catalyst supports both control systems equally.
-Total Warfare
-Total Warfare was first released in 2006 and has been continually improved and updated with errata since then. At that time it replaced the generation of rules consisting of the Battletech Master Rules and Maximum Tech. Today, Total Warfare is still the accepted core rulebook (although the large number of errata has overtaken the 2006 edition). By the way, if you bought the PDF in the Catalyst Store or on Drivethru in 2006 (or any time later), you have been able to download the current version for free ever since.
+Note 1 Core Rules Era 1.1 Battletech Core Rulebook 2 Total Warfare Era 2.1 BattleMech Manual 2.2 Alpha Strike Commanders Edition 2.3 Total Warfire 2.4 Tactical Operations: Advanced Rules 2.5 Tactic Operations; Advanced Units & Equipment Last updated on 27 November 2026 by DarkISI While basic entry into Battletex is relatively simple and orderly, the deeper entry with the advanced rules is quite unclear. The titles of the rules have given only conditional clarification in the past, but with the introduction of the new Core Rules this looks better.
 
-It provides the basic rules for BattleMechs, Infantry, Battle Armors, Tanks & Helicopters and Aerospace Fighters. If you want to play anything that isn't a BattleMech, then you can't avoid Total Warfare.
-So why do I still advise you to get the BattleMech Manual first? Because TW (as it is often called) is confusing. The rules are sometimes not well structured and the flood of units and the special rules that come with them doesn't necessarily help with understanding everything. However, if you have previously familiarized yourself with the rules for mechs, then you can go deeper here.
-By the way, if you are interested in the different versions and the history of Total Warfare, I recommend my article on the different covers.
-Tactical Operations: Advanced Rules
-Tactical Operations was released in 2008 and brought more weapons, rules and unit types. The rulebook suffered from the same problems that Total Warfare still suffers from today: it was overloaded and confusing.
-But as I mentioned above, Catalyst is working on making it clearer. Therefore, Tactical Operations has now been split into Advanced Rules and Advanced Units & Equipment.
-So if you want to go deeper after Total Warfare and spice up your battlefield, then you've come to the right place. Advanced rules for all unit types from Total Warfare, weather, environmental conditions, artillery... You can find it all here.
-As far as Mechs are concerned, you will find many extended rules from the BattleMech Manual. If you're only interested in mechs, you don't need the book.
-Tactical Operations: Advanced Units & Equipment
-As I said, the original Tactical Operations was split up. Tactical Operations: Advanced Units & Equipment is the second part.
-It expands Total Warfare's unit types with more options and gives us more weapons. New unit types include support vehicles, trains, super heavy vehicles, mobile structures, satellites and so on. All not only with their respective rules on the battlefield, but also with their construction rules.
-The same goes for the new weapons that the book provides. You will immediately know how to use them and how to install them.
-Now you might be wondering: advanced construction rules? Don't I have to know the basic construction rules first? Yes. But since they're not relevant to playing, I'll get to them on the next few pages.
-As with Tactical Operations: Advanced Rules, the same applies here: If you only play with Mechs and already own the BattleMech Manual, then you can do without the book.
-Page 2 (Construction Rules, Campaigns, Aerospace, Battleforce and Eras)
-Page 3 (role-playing games)
-Do you like the HPG station? Do you want to support them? Then help finance it (web space costs money and the news here costs a lot of time).
-You can either follow one of the links on the page to Amazon or Drivethru or you can also use PayPal Me and leave a thank you. Or you buy and read my latest Battletech novella. You are also welcome to leave a review or rating.
-A PACK DIVIDED…
-Clan Wolf has gone to claim Terra to fulfill the promise made by Aleksandr Kerensky centuries ago. But for those left behind, their story is a very different one…
+So that you can handle it and also select what you need specifically, I want to walk you through the rules here and explain what you'll need. If you're still open to questions, put them in the comments. Then I can answer them and adjust the article where necessary. For all the rules, they're in English. Yes, there are German versions of Total Warfare and Tactical Operations, but both are extremely outdated. Not only because of the new Core Rules, but also because since then many other English language requirements with the corresponding Errata Warfare have been added.
 
-Star Captain Jacinda of Clan Wolf Is one such warrior. Stuck on Campbelton in the Wolf Empire due to injury, she commands a sibko training facility while stewing over her lost chance to go with the Wolf touman to achieve glory in the campaign for Terra. But heroism comes in many forms, and when a new invader targets Campbelton, Jacinda is able to unleash her primal warrior nature, and defend the Wolf's pups against all comers...
-Buy on (e-book)
-Buy on – International Link (eBook)
-Buy on (e-book)
-share
-donate
-patreon
-share
-share
-New Recognition Guides and printed editions announced
-Heavy Metal Map Mayhem XVIII: Grasslands 2
-You might also like this
-Which Mech is in which Force Pack/Boxed Set? [Update 11 – Aces & Kurita Force Packs]
-October 16, 2022
-DarkISI
-The ilClan era. Where to start?
-August 15, 2021
-DarkISI
-Battletech (re-)beginner's guide
-January 3, 2021
-DarkISI
-2 comments on “ Battletech Rulebooks – An Overview ”
-Marcel Ruppach
-November 11, 2026 at 2:35 pm
-Permalink
-I played Battletech in the mid-90s (what that sounds like 😄). Now I would like to get back into Classic Battletech. Now I noticed that some rules have changed. Is it possible to get this in German? Sometimes rules are difficult to understand even in German and I can't speak English well enough to be sufficient.
-Answers
-DarkISI At
+In addition to the rules for the game, the rules also include Battlefield Support rules for other unit types. Battlefield support rules are simplified rules for these unit types that make it much easier to play them. Unlike the full rule system (as you find for many of these types in Total Warfare), the units are subtracted to a few values and are very similar to the Alpha Strike system. This makes entering with them much simpler and just those starting out with Battletech, it's easier not only to send mechs to the field but a mix of units. If you're interested in full rules for vehicles, helicopters, total armors, etc., then you'll still be grabbing your rule.
+
+As mentioned above, you don't need anything more than the BattleMech manual for rules. It provides the full standard rules for BattleMechs from Total Warfare (more like this) and a whole bunch of optional rules from Tactical Operation: Advanced Rules (more below). BattleMex manual is well-ordered and clear. It is the ideal rulebook to get into the full rules after the beginner box and A Game of Armored Combat. The focus on BattleMeches also makes it easy to not lose yourself in many special rules. As explained in the introductory article, there are also other options after the two boxes, but here I'll focus on rules. Since the Battle Mech manual (or even BMM) is definitely an absolute game.
+
+Units do not have an extremely detailed record sheet, but are aggregated into a single card, in game card size. The advantage over the classic Battletech game system is the game speed. With the same number of units as under Battletex rules, I can build a battle faster and deal faster. At the same time, Alpha Strike allows larger battles with significantly more units at the same or even still lower game time. At first glance, Alpha Stake is simpler, which however discovers that the tactical depth here comes from the greater number of Units and different unit types that can be played simpler. At same time a whole different target group is addressed. Alpha Strikes is a classic form of battle, but it has a different Mistop, and it is not possible to make the two games of Total Warfare any better.
+
+Total Warfare was first released in 2006 and has been updated and updated with Errata ever since. It replaced the rulebook generation of Battletech Master Rules and Maximum Tech. Even today, Total Warfire is still the accepted rulebook (although the large number of Errata games has outpaced the 2006 edition). If you bought the PDF in 2006 (or later) by the way from the Catalyst Store or on Drivethru, then you get the latest version for free download. It provides the basic rules for BattleMechs, Interie, Battle Armors, Panzer & Hubscropers and Aerospace Fighter. If you don't want to trust that BattleMech is a Total Warcraft, then come to understand why I can't get you to the T-Mech then, because the rules are not made with you, and if you don 't like to play them, you can' t understand why, but if you're not familiar with the rules, then the rules and rules are made with them, then it's not a good way to get around them.
+
+Tactical Operations: Advanced Rules Tactic Operations was published in 2008 and brought in more weapons, rules and unit types. The rules system suffered from the same problems that Total War still suffers today: it was overloaded and unintelligible. As I mentioned above, but Catalyst is working to make it more clear. So Tactics Operations has now been divided into Advanced Rules and Advanced Units & Equipment. So if you want to go deeper and open your battlefield after Total War, you're right here.
+
+As I said, the original tactical operations were broken up. Tactical operations: Advaced Units & Equipment is the second part. It expands the unit types from Total Warfare with more options and gives us more weapons. New unit types include support vehicle, trains, super heavy vehicles, mobile structures, satellites and and so on. Not only with their respective rules on the battlefield, but also with their design rules. The same goes for the new weapons that the book provides. You can immediately know how to use them and how to build them. Now you may be asking yourself:
+
+You can either follow one of the links on the page to Amazon or Drivethru or you can either like to use PayPal Me and leave a thank you note. Or you can buy and read my last Battletech novel. You can also like to leave a review or a review. A PACK DIVIDED... Clan Wolf has gone to claim Terra to fulfill the promise made by Aleksandr Kerensky centuries ago. But for those left behind, their story is a very different one... Star Captain Jacinda of Clan Wolf Is one such warrior. Stuck on Campon in the teBook due to, she commands a sibkowing training facility while she oversteals her chance to go to the Wolf in the Tebook World but when she comes to defend her heroes against the invading Wolf in Tebooka, she is able to buy a new campaign against the tebooka...
+
+New Recognition Guides and printed issues announced Heavy Metal Map Mayhem XVIII: Grasland 2 That might also please You Which Mech is in which Force Pack/Boxed Set? [Update 11  Aces & Kurita Force Packs] 16 October 2022 DarkISI The ilClan era. Where to start? 15 August 2021 DarkISI Battletech (Re-) Initial guide 3 January 2021 Darkisi 2 Comments on  Battleteach Rules  An overview  Rup 11 November 2026 at 14:35 Permalink I was playing Battleteche in the mid 90s of the last century (as that sounds 😄) Now I like to get back into it and it's Classic Battletechen. I've changed some rules with Total DarkISI.
+
+I'll have to update the page again. But: Generally, the rule changes are kept in bounds. You're basically getting that clear as well and what's changed, your teammates are telling you when you're playing. That's not a thing. Check the re-entry guide https://hpgstation.de/2021/01/03/battletech-re-entering guide/ Answers Write a comment Reply Your email address won't be published. Required fields are marked with *commented *name *email address *website name, email address and in this browser for my next comment.
+
+Links to Amazon, Thalia and Drivethru are so-called affiliate links. If you make a purchase through such a link, I'll be involved with a commission. There's no extra cost for you. It's up to you, of course, where, when and how you buy a product.
+
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website . We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookie may affect your browsing experience.
+
+cookielawinfo-checkbox-necessary. ∙ 11 months ∙ This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Necessary". ∙ cookielaw Info-check box-others ∙ 10 months  This cookie was set by the GDPR Cookie consent plugin.
+
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc. Advertising Advertisement Advertisements cookies are employed to provide visitors with relevant ads and marketing campaigns. These Cookies track visitors across websites and collect information to provide customized ads. Others Others Other uncategorized cookies are those that are being analyzed and have not been classified into a category yet.
