@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-17",
+    kind: "patched",
+    title: "The Aces units list fits a phone again",
+    text: "On a phone, opening Damage by hand or left the table in the Aces units list pushed the page sideways: its list of extra effects was wider than the screen. The entry now keeps to the screen's width.",
+  },
+  {
+    date: "2026-12-17",
     kind: "added",
     title: "Hills and line of sight for Alpha Strike and Aces",
     text: "The same level rules now help at the Alpha Strike and Aces tables. Alpha Strike's battlefield page has a new calculator, Line of sight and partial cover by levels, from the Commander's Edition rules for hex maps: give each unit's ground and the hills, buildings, woods or water on the line, and it says whether the shot is blocked, whether woods intervene, and whether the target 'Mech has partial cover. It works in hexes or in inches on a table, where 1 inch of height is a level, so the cardboard hills and buildings of the Aces and Scouring Sands sortie maps read straight off their marked heights. On an Aces attack, open it under Terrain and press Tick the terrain boxes from this: it sets woods and partial cover for you, for your own attacks and for an automated unit's.",
