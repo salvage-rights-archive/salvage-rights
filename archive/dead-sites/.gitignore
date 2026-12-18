@@ -80,3 +80,12 @@ pages/scottsgameroom/*.pdf
 pages/builtforwar/*.pdf
 pages/aanhet/*.zip
 pages/aanhet/*.xls
+
+# Pass 12 Google Drive and fan TRO sources (2026-12-18): raw binaries stay local; HTML, MegaMek text files and extracts tracked.
+pages/zhukov_au/*.zip
+pages/battletechfanon/*.zip
+pages/battletechfanon/*.rar
+pages/battletechfanon/*.webp
+pages/operation_lancaster/*.rar
+pages/kieran_sheets/*
+!pages/kieran_sheets/*.html
