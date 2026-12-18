@@ -1122,7 +1122,11 @@ export const CAPITAL_FIGURES: CapitalFigures = {
   launch: [capShare(SO_ONLY("143"), { perDoor: 2, kinds: ["mech", "fighter", "small-craft", "protomech"] })],
   // Conflict 70 in the archive ledger: the rounding differs by book.
   rounding: [
-    capShare({ [E.at2]: "44-48" }, { engine: "exact", si: "exact", controls: "exact", drive: "exact", integrity: "exact", pumps: "exact", armorLimit: "exact", fireControl: "exact" }, "AeroTech 2 prints no rounding for these"),
+    capShare(
+      { [E.at2]: "44-48" },
+      { engine: "exact", si: "exact", controls: "exact", drive: "exact", integrity: "nearest", pumps: "exact", armorLimit: "exact", fireControl: "exact" },
+      "AeroTech 2 prints no rounding for these; its own filled sheets (AeroTech 2: Record Sheets, 2002) print the K-F drive and sail integrity to the nearest whole number (the Conqueror's sail 4.45 as 4, the Sovetskii Soyuz's 4.575 as 5, the Feng Huang's drive 19.56 as 20), so that is used",
+    ),
     capShare(
       { [E.at2r]: "61-66" },
       { engine: "exact", si: "exact", controls: "exact", drive: "nearest", integrity: "nearest", pumps: "up-whole", armorLimit: "exact", fireControl: "exact" },
