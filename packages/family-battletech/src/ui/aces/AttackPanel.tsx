@@ -12,7 +12,7 @@ import { COMBAT_CITE, abilityDamage, beginAttack, cannotAttack, combatActivatabl
 import { forceLabel, fromResolver, unitById } from "../../rules/aces-turn";
 import type { PanelProps } from "./ActivationCard";
 import { useStepHeading } from "./ActivationCard";
-import { ManualAttack, RollBlock, TERRAIN, TargetNumber } from "./AttackForm";
+import { ManualAttack, RollBlock, SightHelper, TERRAIN, TargetNumber, terrainFromSight } from "./AttackForm";
 import EdgePanel from "./EdgePanel";
 import QuestionView from "./QuestionView";
 import SupportPanel from "./SupportPanel";
@@ -95,6 +95,7 @@ function AutomatedAttack({ game, records, apply, unit, headingRef }: Pick<PanelP
                 {t.label}
               </label>
             ))}
+            <SightHelper onUse={(values) => { apply((g) => setTerrain(g, target.id, terrainFromSight(flags, values)), { undo: false }); }} />
           </fieldset>
           <details>
             <summary className="aces-summary">How we decided</summary>
