@@ -28,7 +28,8 @@ test.describe("dev edition", () => {
     await expectPage(tile.getByRole("link", { name: "Classic, BattleTech" }).locator("img")).toBeVisible();
     await expect(tile.getByRole("link", { name: /AeroTech/ })).toHaveCount(1);
     await expect(tile.getByText("AeroTech (coming soon)")).toHaveCount(0);
-    await expect(tile.getByText("AeroTech 2")).toHaveCount(0);
+    // A game entry would start with the name; a Dig Dispatch may mention the book in its text.
+    await expect(tile.getByText(/^AeroTech 2/)).toHaveCount(0);
     await expect(tile.getByText("Nova Combat (coming soon)")).toBeVisible();
     await expect(tile.getByText("MechWarrior RPG (coming soon)")).toHaveCount(0);
     await expect(tile.getByRole("link", { name: /MechWarrior RPG/ })).toHaveAttribute("href", /\/battletech\/mechwarrior-rpg\/home$/);
@@ -112,11 +113,12 @@ test.describe("dev edition", () => {
     await expect(page.getByText("Settings imported.")).toBeVisible();
   });
 
-  test("Tab reaches every link in order and each shows a focus outline", async ({ page, browserName }) => {
+  test("Tab reaches every link and Dig Dispatches box in order and each shows a focus outline", async ({ page, browserName }) => {
     await page.goto(`${DEV}/`);
     await expect(page.getByTestId("family-tile")).toHaveCount(3);
     // Every link in the page's own content, in document order: tiles that are one link, then the links inside the boxes.
-    const contentLinks = page.getByRole("main").getByRole("link");
+    // A Dig Dispatches summary is a stop too: each box ends on its own.
+    const contentLinks = page.getByRole("main").locator("a[href], summary");
     const expected = ["Skip to content", "Salvage Rights, back to Games", "Games", "About", "Settings"].map((name) => ({
       name,
       link: page.getByRole("link", { name, exact: true }),
