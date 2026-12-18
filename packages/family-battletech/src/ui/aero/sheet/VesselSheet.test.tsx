@@ -152,6 +152,31 @@ describe("The small craft, DropShip and capital ship record sheets", () => {
     expect(Math.min(...[...svg.querySelectorAll("[data-heat], [data-heat-arcs] text")].map((t) => Number(t.getAttribute("font-size"))))).toBeGreaterThanOrEqual(20);
   });
 
+  it("writes a capital ship's drive and sail integrity under the Structural Integrity circles, inside the box, and keeps the box clear of the facings", () => {
+    const box = (el: Element) => ({ x: Number(el.getAttribute("x")), y: Number(el.getAttribute("y")), w: Number(el.getAttribute("width")), h: Number(el.getAttribute("height")) });
+    const crosses = (a: ReturnType<typeof box>, b: ReturnType<typeof box>) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
+    const capital = VESSEL_SHEET_PROFILES.filter((profile) => profile.kind === "warship" || profile.kind === "jumpship");
+    expect(capital.length).toBeGreaterThan(0);
+    for (const profile of capital) {
+      for (const si of [3, 12, 50]) {
+        const { svg } = drawn(vesselFor(profile, { si }), profile);
+        const group = svg.querySelector("[data-si]");
+        const frame = group?.querySelector("rect");
+        if (!group || !frame) throw new Error(`${profile.id}: no SI box`);
+        const rect = box(frame);
+        const lines = [...group.querySelectorAll("text")].filter((t) => /Integrity: /.test(t.textContent));
+        expect([profile.id, si, lines.length > 0]).toEqual([profile.id, si, true]);
+        const lowest = Math.max(...[...group.querySelectorAll("circle")].map((c) => Number(c.getAttribute("cy")) + Number(c.getAttribute("r"))));
+        for (const line of lines) {
+          const baseline = Number(line.getAttribute("y"));
+          // A 20-unit line rises about 15 units above its baseline; it must clear the last row of circles and stay inside the box.
+          expect([profile.id, si, line.textContent, baseline - 16 > lowest, baseline + 6 < rect.y + rect.h]).toEqual([profile.id, si, line.textContent, true, true]);
+        }
+        for (const area of svg.querySelectorAll("[data-area] > rect")) expect([profile.id, si, area.parentElement?.getAttribute("data-area"), crosses(rect, box(area))]).toEqual([profile.id, si, area.parentElement?.getAttribute("data-area"), false]);
+      }
+    }
+  });
+
   it("stays quick and bounded with absurd counts of points, sinks and weapons", () => {
     const profile = sheetProfileFor("tw-tm-so", "small-craft");
     if (!profile) throw new Error("no current sheet");
