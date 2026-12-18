@@ -1,8 +1,0 @@
-SOURCE: https://www.sarna.net/files/download/programs/games/muse/utilities/dosmap15.zip
-LIVE FETCH: 20261218030112 UTC
-FILE: pages/sarna/sarna_programs_games_muse_utilities_dosmap15_zip_20261218.zip
-TITLE: dosmap15.zip
-
-ZIP archive with 2 entries:
-  DOSMAP.DOC (1120 bytes)
-  DOSMAP.EXE (113906 bytes)

@@ -1,9 +1,0 @@
-SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/alps.zip
-LIVE FETCH: 20261218030112 UTC
-FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_alps_zip_20261218.zip
-TITLE: alps.zip
-
-ZIP archive with 3 entries:
-  alps.mw4 (201698 bytes)
-  Alps.nfo (1020 bytes)
-  Alps.tga (37676 bytes)
