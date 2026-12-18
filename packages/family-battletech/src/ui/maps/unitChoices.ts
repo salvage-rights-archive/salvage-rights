@@ -34,7 +34,7 @@ export interface UnitChoice extends UnitKind {
   /** The weapons its record carries, with the range bands of the equipment table. */
   weapons?: BoardWeapon[];
   /** What a 'Mech's record gives the board: Jumping MP, heat sinks, whether it may flip its arms, armor and structure by location, critical slots. */
-  mech?: Pick<BoardUnit, "jump" | "sinks" | "canFlip" | "locations" | "slots" | "powerPack">;
+  mech?: Pick<BoardUnit, "jump" | "sinks" | "canFlip" | "locations" | "slots" | "powerPack" | "extTurret">;
   /** What a vehicle's or platoon's record gives the board: armor and structure by location, motive and crew state, troopers. */
   extra?: Pick<BoardUnit, "vehicle" | "locations" | "troopers">;
   /** A unit a scenario holds off the board: it brings its pilot, damage and side with it. */
@@ -119,6 +119,10 @@ function mechFromRecord(record: MechRecord, catalog: Catalog | null): { weapons:
   const canFlip = bodyOf(record.configuration) === "biped" && record.levelThree?.armless !== true && bare("LA") && bare("RA") && !armSplit;
   const locations = tryRead(() => locationsFrom(record.armor, structurePoints(record))) ?? undefined;
   const slots = catalog === null ? undefined : (tryRead(() => slotsFrom(record, catalog)) ?? undefined);
+  // An extendable turret (data/extendable-turret.ts): its location, its mount and the weapons linked to it.
+  // Matched by id here: importing data/extendable-turret into the map board's code splits the bundle so that React loads twice.
+  const turret = record.mounts.find((mount) => /^extendable-turret-(is|clan)$/.test(mount.equipmentId ?? "") && mount.location !== null);
+  const extTurret = turret === undefined || turret.location === null ? undefined : { location: turret.location, mount: turret.id, weapons: record.mounts.filter((mount) => mount.linkedTo === turret.id).map((mount) => mount.id) };
   return {
     weapons: weaponsFor(mounts, catalog),
     mech: {
@@ -126,6 +130,7 @@ function mechFromRecord(record: MechRecord, catalog: Catalog | null): { weapons:
       ...(sinks === undefined ? {} : { sinks }),
       ...(canFlip ? { canFlip } : {}),
       ...(hasPowerPacks(record) ? { powerPack: true } : {}),
+      ...(extTurret === undefined ? {} : { extTurret }),
       ...(locations === undefined ? {} : { locations }),
       ...(slots === undefined ? {} : { slots }),
     },

@@ -14,6 +14,7 @@
  * ground the unit can stand on, and one unit to a hex. It draws nothing and keeps nothing; the board draws a unit and
  * the page keeps the list on the device.
  */
+import type { ExtendableTurret } from "./extendable-turret";
 import type { UnitModes } from "./modes";
 import { inBounds, terrainAt, type MapFile } from "./format";
 import type { BoardWeapon } from "./weapons";
@@ -127,6 +128,10 @@ export interface BoardUnit {
   vehicle?: VehicleState;
   /** A conventional infantry platoon's troopers (p. 212): one box each, and the damage divisor of its armor kit. */
   troopers?: TrooperState;
+  /** A 'Mech's extendable turret (Thunder's idea, maps/extendable-turret.ts): its location, its mount and the weapons in it. */
+  extTurret?: ExtendableTurret;
+  /** True while the extendable turret is raised (data/extendable-turret.ts, rule C). */
+  turretRaised?: boolean;
 }
 
 /** A piloting skill roll waiting for the end of the phase, or an automatic fall with its modifier to spare the warrior. */
@@ -405,7 +410,7 @@ export function withoutUnit(units: readonly BoardUnit[], column: number, row: nu
 
 /** What a screen reader hears for one unit. */
 export function unitLabel(unit: BoardUnit, sideName: string): string {
-  return `${unit.name}, ${kindLabel(unit)}, ${sideName}, column ${String(unit.column)}, row ${String(unit.row)}, facing ${facingLabel(unit.facing)}`;
+  return `${unit.name}, ${kindLabel(unit)}, ${sideName}, column ${String(unit.column)}, row ${String(unit.row)}, facing ${facingLabel(unit.facing)}${unit.extTurret !== undefined && unit.turretRaised === true ? ", turret raised" : ""}`;
 }
 
 const isObject = (value: unknown): value is Record<string, unknown> =>
@@ -499,6 +504,11 @@ function readUnit(map: MapFile, value: unknown): BoardUnit | null {
   const jump = count(value.jump);
   if (jump !== undefined && jump > 0) unit.jump = jump;
   if (value.powerPack === true && unit.role === "mech") unit.powerPack = true;
+  const ext = value.extTurret;
+  if (unit.role === "mech" && isObject(ext) && typeof ext.location === "string" && typeof ext.mount === "string" && Array.isArray(ext.weapons)) {
+    unit.extTurret = { location: ext.location, mount: ext.mount, weapons: ext.weapons.filter((w): w is string => typeof w === "string") };
+    if (value.turretRaised === true) unit.turretRaised = true;
+  }
   const hexes = count(value.hexes);
   if (hexes !== undefined && hexes > 0) unit.hexes = hexes;
   const heatBuilt = count(value.heatBuilt);

@@ -2,7 +2,7 @@
 // mechanics Thunder gave (weapons fire as from a level higher, the 'Mech is fired on as if that location stood a level higher, under partial cover
 // only what can be seen can be hit, 20 percent of the weapons' weight, 2 critical slots) are Thunder's; the rules as written out, the choices that
 // fill the gaps and the fluff are the team's own. Thunder's post is linked from the bay entry, not copied. docs/house-rule-extendable-turret.md
-// is this file for players.
+// is this file for players. The Classic map board plays it in maps/extendable-turret.ts.
 import type { Cite } from "./chassis";
 import type { EquipmentGroup } from "../rules/catalog";
 import type { HexapodRule } from "./hexapod";
