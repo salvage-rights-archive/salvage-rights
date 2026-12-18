@@ -32,7 +32,7 @@ describe("The Archaeology-TRO", () => {
     expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Sampson Mechanized Industries (Nic's BattleTech Page)");
     expect(screen.getByText("Ultra PPC")).toBeTruthy();
     expect(screen.getByText("Posted by")).toBeTruthy();
-    expect(screen.getByRole("heading", { name: "Catalog rows (21)" })).toBeTruthy();
+    expect(screen.getByRole("heading", { name: "Catalog rows (22)" })).toBeTruthy();
     expect(screen.getByRole("heading", { name: "Designs (31)" })).toBeTruthy();
     expect(screen.getByRole("heading", { name: "Pages of the site (36)" })).toBeTruthy();
     expect(screen.getByRole("region", { name: "The History of Sampson" }).textContent).toContain("3rd Panzer Brigade");
@@ -43,6 +43,21 @@ describe("The Archaeology-TRO", () => {
     expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Pryde Rock Industries / The Human Sphere");
     expect(screen.getAllByText("Blazer Armor").length).toBeGreaterThan(0);
     expect(screen.queryByText("Ultra PPC")).toBeNull();
+  });
+
+  it("prints each Sampson stat page's TRO header above its notes, as the page prints it, and none for the Net Mechs pages", () => {
+    show(ArchaeologySitePage, "/?id=sampson");
+    const jaeger = screen.getByLabelText("Jaeger HNT-03J: technical readout");
+    expect(jaeger.textContent).toContain("Sampson 937HNT Carbon Core");
+    expect(jaeger.textContent).toContain("Sampson God-Eye 2");
+    expect([...jaeger.querySelectorAll(".ft-tro__items li")].map((li) => li.textContent)).toEqual([
+      "1 Sampson Iron Fist Gauss Cannon",
+      "1 Sampson Purifier ER Particle Cannon",
+      "1 Sampson Hellripper Ultra-10 100mm Autocannon",
+    ]);
+    expect(screen.getByLabelText("Halifax Exploratory Cruiser: technical readout").textContent).toContain("Drive core integrity");
+    expect(screen.queryByLabelText("Night Wolf: technical readout")).toBeNull();
+    expect(document.querySelectorAll(".ft-tro")).toHaveLength(24);
   });
 
   it("gives Solaris7 a tile for every author, and no works on that page", () => {

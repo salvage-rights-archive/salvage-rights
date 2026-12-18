@@ -63,7 +63,7 @@ const ADDED_SINCE = new Set([
   "conversion-gear-is", "vtolam-jet-booster-is", "tandem-rotor-is", "transformable-bay-infantry-foot-is", "transformable-quarters-steerage-is",
   // Archaeology-TRO fan equipment from dead sites, held by rules/archaeology-tro.test.ts.
   "mini-grenade-is", "mech-grenade-is", "demolition-charge-is", "small-emp-cannon-is", "medium-emp-cannon-is", "large-emp-cannon-is",
-  "ground-effect-jump-jets-is", "ammo-screamer-narc-pods-is", "medium-flamer-is", "block-clearer-ultra-heavy-flamer-is", "ultra-ppc-is",
+  "ground-effect-jump-jets-is", "ammo-screamer-narc-pods-is", "medium-flamer-is", "sampson-heavy-flamer-is", "block-clearer-ultra-heavy-flamer-is", "ultra-ppc-is",
   "mech-buster-light-is", "mech-buster-heavy-is", "ammo-mech-buster-light-is", "ammo-mech-buster-heavy-is",
   "basic-spider-drone-is", "advanced-spider-drone-is", "spider-drone-bomb-module-is", "spider-drone-sensor-module-is", "spider-drone-courier-module-is", "stealth-cloak-is",
 ]);
