@@ -460,3 +460,9 @@
   align-items: center;
   gap: 0.4rem;
 }
+
+// A design entry's own list of the special equipment it carries, under its readout and story.
+.ft-entry__subhead {
+  margin: var(--sr-space-3) 0 var(--sr-space-2);
+  font-size: 1rem;
+}

@@ -12,6 +12,10 @@ import { loadCatalog } from "../../rules/catalog";
 import type { MechRecord } from "../../rules/mech";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 import { homebrewDesignOf } from "../../rules/homebrew-designs";
+import { SAMPSON_FIGHTERS, SAMPSON_LARGE, sampsonFighterId, sampsonLargeId } from "../../data/sampson-aero";
+import { DEFAULT_AERO_EDITION } from "../../data/aero";
+import { sampsonAeroOf } from "../../rules/sampson-aero";
+import { aeroConversionDraft, convertAero } from "../../rules/as-convert-aero";
 import { teamSampleSpecOf } from "../../data/team-samples";
 import { teamSampleCardOf } from "../../rules/team-samples";
 import { formatDamage, formatMove, formatSpecials, newAsUnit, parseDamage, parseMove, parseSpecials, unitFindings, unitTitle } from "../../rules/as-unit";
@@ -280,7 +284,15 @@ export default function AsUnitPage() {
           // A Pleiades design (BattleMech or Combat Vehicle) or a team sample opens as a converted card for review when it is not saved on this device yet.
           const spec = homebrewSpecOf(id);
           const team = teamSampleSpecOf(id);
-          if (spec !== undefined || team !== undefined) {
+          // A Sampson aerospace design (data/sampson-aero.ts) converts under the current aerospace rules.
+          const sampsonAero = [...SAMPSON_FIGHTERS.map(sampsonFighterId), ...SAMPSON_LARGE.map(sampsonLargeId)].includes(id);
+          if (sampsonAero) {
+            const catalog = await loadCatalog();
+            if (!live) return;
+            const record = sampsonAeroOf(id, catalog, DEFAULT_AERO_EDITION);
+            if (record === undefined) setLoaded({ state: "missing" });
+            else setLoaded({ state: "ready", storage, unit: aeroConversionDraft(record, convertAero(record, catalog), id, new Date().toISOString()), isNew: true, review: true });
+          } else if (spec !== undefined || team !== undefined) {
             const catalog = await loadCatalog();
             if (!live) return;
             if (team !== undefined) {

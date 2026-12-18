@@ -234,13 +234,20 @@ export const AT2_OTHER_OFFERED: string[] = ["case-is"];
 
 /** Whether an edition's books list the item, which is no weapon, for a unit (the current edition offers the catalog's own; this is for the older AeroTech books): the AeroTech 2 books' own list, and
  * what BattleTechnology prints, which the AeroTech editions of the FASA years printed in or after the issue's year take as canon (owner ruling 2026-12-11). Later books hide it, and keep it on a unit that holds it. */
-export function aeroOtherOffered(editionId: string, id: string): boolean {
+/** A fan work's row (only fan works carry a credit): owner ruling 13 (2026-12-03) sends Fan-made work to every edition at its own figures. The AeroTech books keep no rules levels,
+ * so every edition with a weapon list offers it (the picker marks it Fan-made); BattleSpace, which lists no weapons yet, does not. */
+const fanOffered = (editionId: string, row: { credit?: string } | undefined): boolean =>
+  row?.credit !== undefined && (Object.values(AERO_WEAPON_EDITIONS) as string[]).includes(editionId);
+
+export function aeroOtherOffered(editionId: string, id: string, row?: { credit?: string }): boolean {
+  if (fanOffered(editionId, row)) return true;
   if ((editionId === AERO_WEAPON_EDITIONS.at2 || editionId === AERO_WEAPON_EDITIONS.at2r) && AT2_OTHER_OFFERED.includes(id)) return true;
   return BATTLETECHNOLOGY_AERO_ITEMS.some(([item, , issue]) => item === id && magazineEditionsOf(issueYear(issue), AERO_EDITIONS).canon.includes(editionId));
 }
 
 /** Whether an edition lists the item. AeroTech (1986) lists 17 weapons and BattleSpace (Fire Factors, a later piece) none yet. */
-export function aeroWeaponOffered(editionId: string, id: string): boolean {
+export function aeroWeaponOffered(editionId: string, id: string, row?: { credit?: string }): boolean {
+  if (fanOffered(editionId, row)) return true;
   switch (editionId) {
     case AERO_WEAPON_EDITIONS.at1:
     case AERO_WEAPON_EDITIONS.m87:

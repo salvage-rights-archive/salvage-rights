@@ -14,6 +14,8 @@ export interface SampsonPage {
   readonly archivedWhen: string;
   /** The day the page itself prints (its "Last Updated" line), where it prints one: an earlier date than the capture. */
   readonly printedWhen?: string;
+  /** The page is where the site's equipment comes from: the site page lists it under Equipment, beside the rows. */
+  readonly equipment?: true;
 }
 
 /** One line of a page's TRO header: the label and value as printed, and the lines listed under it (the armament). */
@@ -57,7 +59,7 @@ export const SAMPSON_PAGES: readonly SampsonPage[] = [
   page("menu.html", "Sampson Catalog (frame menu)", "The same catalogue links as the no-frames page.", "20000119160843", "19 January 2000"),
   page("catalog.html", "Sampson Frames Catalog (frame welcome)", "Welcome text for the framed catalogue and the jukebox play list.", "20000119144532", "19 January 2000"),
   page("music.html", "Sampson Midi Jukebox (frame)", "A MIDI jukebox of film and TV tunes (Batman, Indiana Jones and others). Not Sampson's work; not reproduced.", "20000119172958", "19 January 2000"),
-  page("equip.html", "New Equipment Page (R+D Special Equipment)", "Nine sections of special equipment: the 22 catalog rows on this page.", "19990220164930", "20 February 1999"),
+  { ...page("equip.html", "New Equipment Page (R+D Special Equipment)", "Nine sections of special equipment: the 22 catalog rows on this page.", "19990220164930", "20 February 1999"), equipment: true },
   page("hud-5q.html", "HUD-5Q Hudson", "Stat page and notes: Hudson HUD-5Q.", "19981206045746", "6 December 1998"),
   page("lct-6f.html", "LCT-6F Flyswatter", "Stat page and notes: Flyswatter LCT-6F.", "19981205233652", "5 December 1998"),
   page("blsn-63.html", "BLSN-63 Black Sunshine", "Stat page and notes: Black Sunshine BLSN-63.", "19981206042529", "6 December 1998"),

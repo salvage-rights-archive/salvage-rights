@@ -204,7 +204,8 @@ function TroHeader({ name, lines }: { name: string; lines: readonly SampsonTroLi
 
 const MARKS = { "*": "uses Tactical Handbook equipment", "#": "uses special equipment from the R+D page or another site" } as const;
 
-export function DesignEntry({ design, page }: { design: SampsonDesign; page?: SampsonPage }) {
+/** `items`: the site's own catalog rows the design's units carry, shown inside its entry so that everything of the design is in one place. */
+export function DesignEntry({ design, page, items = [] }: { design: SampsonDesign; page?: SampsonPage; items?: readonly EquipmentRow[] }) {
   const mass = design.tons === null ? "mass not printed" : `${design.tons.toLocaleString("en")} t`;
   const fields: Field[] = [
     { label: "Catalogue", value: design.catalogClass },
@@ -217,7 +218,7 @@ export function DesignEntry({ design, page }: { design: SampsonDesign; page?: Sa
   const units = sampsonUnitsOf(design.id);
   if (units.length === 0) fields.push({ label: "Built", value: "Not yet: the record is still to be built and checked." });
   return (
-    <details className="ft-entry">
+    <details className="ft-entry" id={`ft-design-${design.id}`}>
       <summary>
         <span className="ft-entry__name">
           {design.name}
@@ -254,6 +255,18 @@ export function DesignEntry({ design, page }: { design: SampsonDesign; page?: Sa
               ))}
             </ul>
           </>
+        )}
+        {items.length > 0 && (
+          <section aria-label={`${design.name}: special equipment`}>
+            <h4 className="ft-entry__subhead">Special equipment it carries</h4>
+            <ul className="ft-entries">
+              {items.map((row) => (
+                <li key={row.id}>
+                  <EquipmentEntry row={row} />
+                </li>
+              ))}
+            </ul>
+          </section>
         )}
         {page !== undefined && <PageLinks page={page} />}
       </div>

@@ -352,7 +352,8 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
       kind: "weapon",
       rulesLevel: "unlimited",
       credit: ARCHAEOLOGY_ULTRA_PPC_CREDIT,
-      units: ["mech", "industrialmech", "vehicle"],
+      // The Arrow II heavy assault carries two in its nose, so fighters take it as well.
+      units: ["mech", "industrialmech", "vehicle", "aero"],
       type: "DE",
       directFire: true,
     },

@@ -300,7 +300,7 @@ const equipmentCheck: AeroCheck = {
         out.push({ check: "equipment", level: "note", message: `${mount.name || mount.equipmentId} is not in our table, so it was not checked.`, where: { mountId: mount.id } });
         continue;
       }
-      if (row.kind === "weapon" && hasTable(record.editionId) && !aeroWeaponOffered(record.editionId, mount.equipmentId)) {
+      if (row.kind === "weapon" && hasTable(record.editionId) && !aeroWeaponOffered(record.editionId, mount.equipmentId, row)) {
         out.push({ check: "equipment", level: "warning", message: `${row.name} is not in ${edition}'s weapon list; it stays on the unit.`, where: { mountId: mount.id } });
       }
       // IO:AE's rules text lists DropShips for both tactical computers, its construction table (p. 215) marks them NA; the owner follows the text.

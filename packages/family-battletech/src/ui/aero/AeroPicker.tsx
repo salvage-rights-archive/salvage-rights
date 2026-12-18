@@ -34,6 +34,8 @@ function factsLine(row: EquipmentRow, record: AeroRecord, catalog: Catalog): str
   }
   const level = equipmentLevel(row);
   if (record.editionId === DEFAULT_AERO_EDITION && level !== DEFAULT_LEVEL && level !== "introductory") parts.push(`${levelRow(level).label} level`);
+  // The older AeroTech books keep no levels; a fan work's row they offer says what it is.
+  else if (record.editionId !== DEFAULT_AERO_EDITION && row.credit !== undefined) parts.push("Fan-made (custom)");
   return parts.join(", ");
 }
 

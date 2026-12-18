@@ -24,6 +24,9 @@ const ENTRY_IDS = new Set(SAMPSON_DESIGNS.map((design) => design.id));
 const CLASSIC = "Classic: the Master Rules (1998 and Revised), Total Warfare and the Core Rulebook; Fan-made";
 const AERO = "AeroTech: BattleSpace, AeroTech 2 (and Revised) and the current rules; Fan-made";
 
+/** The Alpha Strike card page, which converts a design not yet saved on this device for review. */
+const cardHref = (id: string): string => `/battletech/alpha-strike/unit?id=${encodeURIComponent(id)}`;
+
 const groundLink = (spec: PleiadesMechSpec | PleiadesVehicleSpec): SampsonUnitLink => {
   const id = encodeURIComponent(sampsonDesignId(spec));
   const mech = spec.family === "mech";
@@ -32,7 +35,7 @@ const groundLink = (spec: PleiadesMechSpec | PleiadesVehicleSpec): SampsonUnitLi
     name: spec.name,
     editor: `${mech ? "/battletech/classic/editor" : "/battletech/classic/vehicle-editor"}?id=${id}`,
     sheet: `${mech ? "/battletech/classic/sheet" : "/battletech/classic/vehicle-sheet"}?id=${id}`,
-    card: `/battletech/alpha-strike/unit?id=${id}`,
+    card: cardHref(sampsonDesignId(spec)),
     where: CLASSIC,
   };
 };
@@ -40,12 +43,27 @@ const groundLink = (spec: PleiadesMechSpec | PleiadesVehicleSpec): SampsonUnitLi
 const UNITS: readonly (SampsonUnitLink & { entry: string | undefined })[] = [
   ...SAMPSON_SPECS.map((spec) => ({ ...groundLink(spec), entry: sampsonEntryOf(spec) })),
   ...SAMPSON_FIGHTERS.map((spec) => ({
-    id: sampsonFighterId(spec), name: spec.name, editor: editorHref(sampsonFighterId(spec)), sheet: sheetHref(sampsonFighterId(spec)), where: AERO, entry: spec.entry,
+    id: sampsonFighterId(spec), name: spec.name, editor: editorHref(sampsonFighterId(spec)), sheet: sheetHref(sampsonFighterId(spec)), card: cardHref(sampsonFighterId(spec)), where: AERO, entry: spec.entry,
   })),
   ...SAMPSON_LARGE.map((spec) => ({
-    id: sampsonLargeId(spec), name: sampsonLargeName(spec), editor: editorHref(sampsonLargeId(spec)), sheet: sheetHref(sampsonLargeId(spec)), where: AERO, entry: spec.entry,
+    id: sampsonLargeId(spec), name: sampsonLargeName(spec), editor: editorHref(sampsonLargeId(spec)), sheet: sheetHref(sampsonLargeId(spec)), card: cardHref(sampsonLargeId(spec)), where: AERO, entry: spec.entry,
   })),
 ];
+
+/** Every catalog id a design entry's units mount, from their specs (a ground mount is [id, location, n], an aerospace one [arc, id, n]). */
+const MOUNTED = new Map<string, Set<string>>();
+for (const [entry, mounts] of [
+  ...SAMPSON_SPECS.map((spec) => [sampsonEntryOf(spec), spec.mounts] as const),
+  ...SAMPSON_FIGHTERS.map((spec) => [spec.entry, spec.mounts] as const),
+]) {
+  if (entry === undefined) continue;
+  const ids = MOUNTED.get(entry) ?? new Set<string>();
+  for (const mount of mounts as readonly (readonly unknown[])[]) for (const part of mount) if (typeof part === "string") ids.add(part);
+  MOUNTED.set(entry, ids);
+}
+
+/** Of `among` (a site's own catalog rows), the ones a design entry's units carry, in the order given: what the entry shows as its special equipment. */
+export const sampsonItemsOf = (entryId: string, among: readonly string[]): string[] => among.filter((id) => MOUNTED.get(entryId)?.has(id) === true);
 
 /** The units built from a design entry, in the order of the specs. */
 export const sampsonUnitsOf = (entryId: string): readonly SampsonUnitLink[] => UNITS.filter((unit) => unit.entry === entryId);
