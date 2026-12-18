@@ -244,6 +244,14 @@
   padding-bottom: var(--sr-space-1);
 }
 
+// The table page's bare fields (the atmosphere list, the Initiative boxes) keep to a 320 px phone and are 44 px targets;
+// a select otherwise sizes to its longest option.
+.as-table select,
+.as-table input:not([type="checkbox"]) {
+  max-width: 100%;
+  min-height: 44px;
+}
+
 .as-table__list {
   display: grid;
   grid-template-columns: minmax(0, 1fr);

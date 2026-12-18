@@ -88,7 +88,7 @@ function HeatChoices({ game, apply }: Pick<PanelProps, "game" | "apply">) {
         {hot.map((u) => (
           <li key={u.id}>
             <strong>{u.name}</strong>{" "}
-            <label>
+            <label className="bt-check">
               <input
                 type="checkbox"
                 checked={choices[u.id]?.inWater === true}
@@ -97,7 +97,7 @@ function HeatChoices({ game, apply }: Pick<PanelProps, "game" | "apply">) {
               in water 1&quot; deep or more (sheds 1 heat)
             </label>{" "}
             {canOverheatOnPurpose(u) && (
-              <label>
+              <label className="bt-check">
                 <input
                   type="checkbox"
                   checked={choices[u.id]?.deliberate === true}
@@ -107,7 +107,7 @@ function HeatChoices({ game, apply }: Pick<PanelProps, "game" | "apply">) {
               </label>
             )}{" "}
             {canFlush(u) && (
-              <label>
+              <label className="bt-check">
                 <input
                   type="checkbox"
                   checked={choices[u.id]?.flush === true}
